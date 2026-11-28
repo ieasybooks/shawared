@@ -1,0 +1,2497 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Tarafa's Muallaqa",
+  "intro": "Tarafa moves from Khawla's deserted camp and a powerful travelling camel to a defence of generosity, danger and pleasure. Al-Tabrizi connects his grievance against his cousin Malik with a request for help over his brother Ma'bad's lost camels, while preserving different accounts of their loss. Death repeatedly gives urgency to enjoyment and sets a limit that neither courage nor wealth can remove. Osama al-Nahari performs 104 bayts here: the same number as the numbered Zawzani printing, but with a different selection and order.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Khawla has traces of a camp at Burqat Thahmad,",
+        "showing like the faded tattoo on the back of a hand."
+      ],
+      "sharh": "The deserted camp preserves Khawla's presence as a faded tattoo preserves a pattern. The comparison makes absence visible through the few marks that survive."
+    },
+    "2": {
+      "translation": [
+        "My companions halt their mounts beside me there,",
+        "saying, “Do not die of sorrow; stand firm.”"
+      ],
+      "sharh": "His mounted companions stop beside him and urge him to master his grief. Their readiness to travel contrasts with his attachment to the abandoned camp."
+    },
+    "3": {
+      "translation": [
+        "The Maliki woman's howdahs that morning seemed",
+        "great ships in the broad valleys of Dad,"
+      ],
+      "sharh": "The howdahs sway like a fleet. The valley belongs to the actual caravan, not to the imagined ships: the Arabic places the location inside the comparison."
+    },
+    "4": {
+      "translation": [
+        "ships of Adawla, or of Ibn Yamin,",
+        "whose sailor steers them now aside, now straight."
+      ],
+      "sharh": "Specific ships give substance to the comparison. Their helmsman alternately turns and straightens their course, matching the caravan's swaying movement."
+    },
+    "5": {
+      "translation": [
+        "Their bows cleave the ripples of the water,",
+        "as a player's hand divides a mound of earth."
+      ],
+      "sharh": "The bow parts the water like a hand splitting the earth in a guessing game. A small familiar action explains the movement of the much larger ship."
+    },
+    "6": {
+      "translation": [
+        "In the tribe, a dark-eyed fawn shakes arak berries,",
+        "wearing two strings of pearls and green gems."
+      ],
+      "sharh": "The beloved becomes a young gazelle reaching for berries. Her necklaces remain visible within the animal image, joining its grace to her human adornment."
+    },
+    "7": {
+      "translation": [
+        "A doe apart watches a herd in a thicket,",
+        "reaching for berry-laden tips and cloaking herself in leaves."
+      ],
+      "sharh": "The image shifts to a solitary female watching the herd while feeding. The foliage clothes her, and her watchfulness lets the poet dwell on the grace of her neck and eyes."
+    },
+    "8": {
+      "translation": [
+        "She smiles upon dark gums, as though a flowering daisy,",
+        "set in clean sand, had a moist dune beneath it."
+      ],
+      "sharh": "The dark gums set off white teeth. A fresh daisy in moist, clean sand supplies both colour and freshness; the Arabic leaves part of the comparison understood."
+    },
+    "9": {
+      "translation": [
+        "Sunlight has watered it, save for its gums,",
+        "dark as if dusted with kohl, untouched by biting."
+      ],
+      "sharh": "Sunlight seems to have filled the teeth with brightness while leaving the gums dark. The commentaries differ over the final construction, but preserve the contrast of sound white teeth and kohl-dark gums."
+    },
+    "10": {
+      "translation": [
+        "And a face on which the sun has laid",
+        "its robe: pure in colour, with no furrows."
+      ],
+      "sharh": "The sun lends her its robe of light. The uncreased face completes the sequence of images of brightness and freshness."
+    },
+    "11": {
+      "translation": [
+        "I drive sorrow away whenever it comes near,",
+        "on a lean, swift camel, travelling morning and evening."
+      ],
+      "sharh": "Travel becomes his answer to grief. The camel's sustained movement replaces the stillness at the ruins and introduces the long account of her strength."
+    },
+    "12": {
+      "translation": [
+        "Sure-footed, her frame like a bier's planks, I urge her",
+        "along a clear road like a striped cloak's back."
+      ],
+      "sharh": "Her broad, firm frame resembles the planks of a bier. The marked road resembles striped cloth: the comparisons stress dependable construction and a visible route."
+    },
+    "13": {
+      "translation": [
+        "She races noble, swift camels, placing",
+        "one shank after another on the beaten road."
+      ],
+      "sharh": "She keeps pace with well-bred racing camels. Her hind feet follow the forefeet's tracks, making speed a matter of coordinated movement rather than disorderly rushing."
+    },
+    "14": {
+      "translation": [
+        "She grazed the two uplands in spring with dry-milked camels,",
+        "in lush valley gardens watered by following rains."
+      ],
+      "sharh": "The account moves back to the pasture that nourished her. Rich spring grazing among camels no longer nursing heavily helps explain her present strength."
+    },
+    "15": {
+      "translation": [
+        "She turns back at the driver's call, shielding herself",
+        "with a tufted tail from a dark, matted stallion."
+      ],
+      "sharh": "She obeys the driver's call but uses her tufted tail to fend off the stallion. That tail now becomes the focus of the description."
+    },
+    "16": {
+      "translation": [
+        "As though a white eagle's two wings flanked it,",
+        "pinned into the tailbone with an awl."
+      ],
+      "sharh": "The spreading tail hair resembles an eagle's wings fixed to a central shaft. The awl image gives the plumelike tail a firm, almost crafted construction."
+    },
+    "17": {
+      "translation": [
+        "Now she strikes behind the rider with it,",
+        "now her shrivelled udder, like a dry, worn waterskin."
+      ],
+      "sharh": "The tail alternates between the rider's rear and her contracted udder. The old waterskin comparison describes its dryness and recalls that she is no longer nursing heavily."
+    },
+    "18": {
+      "translation": [
+        "Her two thighs are fully clothed in flesh,",
+        "like the doors of a high, smoothly plastered palace."
+      ],
+      "sharh": "Her thighs resemble the substantial doors of a tall plastered building. The architectural comparison stresses the mass and firmness that support her movement."
+    },
+    "19": {
+      "translation": [
+        "Her spine is tightly built, the ribs curved like bows,",
+        "and a broad chest braced by ordered vertebrae."
+      ],
+      "sharh": "The vertebrae, curved ribs and chest form one tightly joined structure. This continues the architectural imagery of the preceding bayt."
+    },
+    "20": {
+      "translation": [
+        "As though two wild beasts' tree-dens flanked her,",
+        "and bent bows lay beneath a mighty spine."
+      ],
+      "sharh": "The hollows beside her body resemble two animal shelters beneath a tree. Curving ribs become bows under a strong backbone, leaving room for her legs to move."
+    },
+    "21": {
+      "translation": [
+        "Her elbows turn out, as though",
+        "twisted round a straining water-carrier's two buckets."
+      ],
+      "sharh": "Her elbows stand clear of her sides like the arms of a man carrying two full buckets. The performance uses a different verb from the commentaries' main text; the physical comparison remains the same."
+    },
+    "22": {
+      "translation": [
+        "Like a Roman bridge whose builder swore",
+        "to shore its sides until it rose in brick."
+      ],
+      "sharh": "The camel's whole frame becomes a carefully supported brick bridge. The builder's oath emphasises the thoroughness of the construction."
+    },
+    "23": {
+      "translation": [
+        "Reddish-bearded, firm along the back,",
+        "long in her hind stride, sweeping with her forelegs."
+      ],
+      "sharh": "A colour detail leads into the traits that matter on the road: a firm back, a long hind stride and freely moving forelegs."
+    },
+    "24": {
+      "translation": [
+        "Her forelegs are tightly twisted like reversed rope;",
+        "her upper arms splay from a braced, slablike chest."
+      ],
+      "sharh": "Tightly twisted rope describes the limbs' strength; supported slabs describe the chest. Her upper arms angle out from that solid centre."
+    },
+    "25": {
+      "translation": [
+        "Leaning, surging, large-headed, with shoulders",
+        "raised high upon an elevated frame."
+      ],
+      "sharh": "Her size is described in motion: leaning forward, surging ahead, carrying her shoulders high. The sequence makes her powerful frame seem continuously active."
+    },
+    "26": {
+      "translation": [
+        "The girth-marks across her ribs seem",
+        "watercourses from smooth rock on a hard ridge."
+      ],
+      "sharh": "The straps leave lines like runnels on smooth stone. The comparison describes both their pattern and the toughness of the surface that bears them."
+    },
+    "27": {
+      "translation": [
+        "They meet, then sometimes part, like",
+        "white gussets in a shirt cut into panels."
+      ],
+      "sharh": "The strap-marks converge and separate like the widening panels sewn into a shirt. Cloth-making provides a second way to describe the pattern on her body."
+    },
+    "28": {
+      "translation": [
+        "A long, rising neck, when she lifts it,",
+        "like the rudder of a boat ascending the Tigris."
+      ],
+      "sharh": "Her high neck resembles the steering oar of a boat working upstream. The poem returns to shipping imagery, now to describe strength and control."
+    },
+    "29": {
+      "translation": [
+        "A skull like an anvil, whose joined parts",
+        "seem welded to the edge of a file."
+      ],
+      "sharh": "The anvil conveys hardness; the file conveys the close, even joining of the skull's parts. These are images of a sound frame rather than deformity."
+    },
+    "30": {
+      "translation": [
+        "Two eyes like mirrors, sheltered",
+        "in a rock's brow-caves, a rain-filled hollow,"
+      ],
+      "sharh": "Mirrorlike eyes sit safely in deep sockets. The rocky hollow adds a second image of clear water enclosed by a strong rim."
+    },
+    "31": {
+      "translation": [
+        "driving every hurtful speck away: you see them",
+        "like the kohl-dark eyes of a startled wild cow with her calf."
+      ],
+      "sharh": "The eyes seem to repel anything that could hurt them. A startled wild cow guarding her calf supplies the image of alert, naturally dark-rimmed eyes."
+    },
+    "32": {
+      "translation": [
+        "A cheek like Syrian parchment, and a lip",
+        "like Yemeni leather, evenly cut,"
+      ],
+      "sharh": "Smooth parchment describes the cheek, supple leather the lip. The transmitted variants of the final verb all concern its even, unwarped shape."
+    },
+    "33": {
+      "translation": [
+        "Two ears that truly catch sounds on a night journey,",
+        "a faint rustle or a ringing call,"
+      ],
+      "sharh": "Her hearing is trustworthy in darkness, from the smallest sound to a loud call. Alert senses complement the bodily strength needed for travel."
+    },
+    "34": {
+      "translation": [
+        "pointed ears whose fine breeding you can see,",
+        "like a lone wild beast's ears at Hawmal,"
+      ],
+      "sharh": "Their fine points suggest good breeding. A solitary wild animal must hear for itself, so the comparison reinforces vigilance."
+    },
+    "35": {
+      "translation": [
+        "and a quick, beating, compact heart,",
+        "like a pounding stone of hard, solid rock."
+      ],
+      "sharh": "The heart is responsive and quick-beating, yet compact and strong as a pounding stone. Sensitivity to danger becomes readiness to move."
+    },
+    "36": {
+      "translation": [
+        "If you wish, her head rises above the saddle-bow,",
+        "and her upper arms swim with an ostrich's speed."
+      ],
+      "sharh": "At the rider's wish she lifts her head and drives forward. Swimming arms and a running ostrich together convey the sweep and speed of her movement."
+    },
+    "37": {
+      "translation": [
+        "If you wish, she slows; if you wish, she trots,",
+        "fearing a tightly braided thong of hide."
+      ],
+      "sharh": "Her pace remains under the rider's control. The braided whip represents the command she understands, balancing power with responsiveness."
+    },
+    "38": {
+      "translation": [
+        "A cleft, pierced, supple, finely shaped muzzle:",
+        "whenever she thrusts it earthwards, her pace increases."
+      ],
+      "sharh": "The supple muzzle completes the description of her head. Lowering it towards the ground accompanies a fresh increase in speed."
+    },
+    "39": {
+      "translation": [
+        "On such a camel I travel when my companion says,",
+        "“If only I could ransom you from this wilderness, and myself,”"
+      ],
+      "sharh": "The description now returns to its purpose. Such a camel carries him through country that makes his companion wish he could buy their escape."
+    },
+    "40": {
+      "translation": [
+        "his spirit surging within him in fear, imagining himself",
+        "struck down, though no ambush lay ahead."
+      ],
+      "sharh": "The frightened companion anticipates death even without an actual ambush. The wilderness itself produces the fear against which the speaker defines his courage."
+    },
+    "41": {
+      "translation": [
+        "When people say, “Who will act?”, I think",
+        "they mean me; I neither slacken nor lose my wits."
+      ],
+      "sharh": "He takes a general call for help as a personal summons. His boast centres on readiness and presence of mind."
+    },
+    "42": {
+      "translation": [
+        "I bring the whip upon her, and she hastens,",
+        "while mirage quivers over the burning stony plain."
+      ],
+      "sharh": "The burning gravel plain puts the camel's virtues to use. She responds at once while the heat makes the mirage seem to run."
+    },
+    "43": {
+      "translation": [
+        "She sways as a slave-girl at a gathering sways,",
+        "showing her master the trailing folds of a long white robe."
+      ],
+      "sharh": "A woman displaying a long robe supplies the image of an easy, swaying gait. The comparison adds grace to the camel's strength."
+    },
+    "44": {
+      "translation": [
+        "I do not hide in ravines from fear;",
+        "whenever people ask for help, I give it."
+      ],
+      "sharh": "He refuses the hidden dwelling of someone avoiding guests or obligations. Courage and generosity meet in his willingness to be found."
+    },
+    "45": {
+      "translation": [
+        "Seek me in the people's council: you will find me;",
+        "hunt me in the taverns: you will catch me."
+      ],
+      "sharh": "He claims a place both in public deliberation and in drinking company. The hunting language gives the second claim a playful turn."
+    },
+    "46": {
+      "translation": [
+        "Come to me: I will give you a brimming morning cup;",
+        "if you need none, keep your plenty and add to it."
+      ],
+      "sharh": "Hospitality takes the form of a generous morning cup. The guest who already has enough remains welcome to his own abundance."
+    },
+    "47": {
+      "translation": [
+        "When the whole tribe assembles, you will find me",
+        "at the summit of its honoured, much-sought house."
+      ],
+      "sharh": "The house is a lineage, not simply a building. He places himself at the height of a distinguished family to which others turn."
+    },
+    "48": {
+      "translation": [
+        "My drinking companions shine like stars; a singing slave-girl",
+        "comes among us in a cloak and saffron-dyed dress,"
+      ],
+      "sharh": "The companions' brightness is also social distinction. Fine clothes and the singer's arrival make the convivial scene visible before her voice is heard."
+    },
+    "49": {
+      "translation": [
+        "wide at the opening of her dress, yielding",
+        "to her companions' touch, soft where her body is bare."
+      ],
+      "sharh": "The principal reading is physical touch in an intimate drinking scene. Al-Tabrizi also records an interpretation involving the companions' musical requests; the surrounding bodily description favours the former."
+    },
+    "50": {
+      "translation": [
+        "When we say, “Sing to us,” she begins,",
+        "unhurried, with languid eyes and no strain."
+      ],
+      "sharh": "She begins without hurry or effort. Her relaxed manner is as important to the scene as the song itself."
+    },
+    "51": {
+      "translation": [
+        "When she trills, you would think her voice",
+        "the answering cries of foster-camels over a dead calf."
+      ],
+      "sharh": "The responding camels supply a model of moving, plaintive sound. Grief enters the pleasure scene through the quality of the singer's voice."
+    },
+    "52": {
+      "translation": [
+        "My wine-drinking and pleasures, my selling",
+        "and spending what I earned and inherited, went on"
+      ],
+      "sharh": "The list accumulates forms of expenditure. Its sentence continues into the next bayt, where enjoyment acquires a social cost."
+    },
+    "53": {
+      "translation": [
+        "until my whole clan kept away from me,",
+        "and I was isolated like a mangy camel."
+      ],
+      "sharh": "His clan's withdrawal makes him resemble a diseased camel set apart from the herd. Animal imagery now expresses exclusion rather than strength."
+    },
+    "54": {
+      "translation": [
+        "Yet I found the earth's poor children did not disown me,",
+        "nor those who own the great, outstretched leather tent."
+      ],
+      "sharh": "He answers his clan's rejection with recognition elsewhere: both poor recipients and wealthy hosts still know him. His social world is wider than the relatives who blame him."
+    },
+    "55": {
+      "translation": [
+        "You who forbid me to enter battle",
+        "and taste pleasures: can you make me live for ever?"
+      ],
+      "sharh": "Battle and pleasure expose him to different kinds of loss. He challenges the adviser to justify restraint when no adviser can prevent death."
+    },
+    "56": {
+      "translation": [
+        "If you cannot turn my death away,",
+        "let me outrun it with what my hand possesses."
+      ],
+      "sharh": "He cannot beat death by surviving it, but can act before it arrives. Spending becomes his answer to an unavoidable limit."
+    },
+    "57": {
+      "translation": [
+        "Were it not for three things in a young man's life,",
+        "by your fortune, I would not care when mourners rose."
+      ],
+      "sharh": "Three experiences make life worth keeping. The coming list joins private enjoyment to the public act of answering someone in distress."
+    },
+    "58": {
+      "translation": [
+        "One is forestalling the reproachful women with a draught",
+        "of dark wine that foams when water is poured upon it;"
+      ],
+      "sharh": "He takes his morning pleasure before reproach can stop him. The wine's dark colour and foam give this first chosen experience a physical immediacy."
+    },
+    "59": {
+      "translation": [
+        "another, charging when the distressed man calls, on a curved-legged horse,",
+        "like a thirsty ghada-wolf you have startled;"
+      ],
+      "sharh": "The second pleasure is a rescue charge. A startled, thirsty wolf supplies the energy of the horse that carries him towards someone else's danger."
+    },
+    "60": {
+      "translation": [
+        "and shortening a cloudy day, pleasing in its gloom,",
+        "with a full-formed woman beneath the outstretched leather tent."
+      ],
+      "sharh": "Companionship makes a cloudy day pass quickly. This third pleasure is measured by the felt movement of time, not by the day's actual length."
+    },
+    "61": {
+      "translation": [
+        "As though her anklets and bracelets were hung",
+        "on smooth ushar or castor stems, never bent,"
+      ],
+      "sharh": "The smooth stems represent her limbs, with jewellery resting on them. The image concerns softness and even shape rather than the plants' size."
+    },
+    "62": {
+      "translation": [
+        "so let me quench my head's thirst while it lives,",
+        "fearing a scant, grudged drink in life."
+      ],
+      "sharh": "He wants a full share of enjoyment while he can still feel it. The head and thirst imagery prepares the following challenge over what remains after death."
+    },
+    "63": {
+      "translation": [
+        "A generous man gives his soul drink while he lives;",
+        "tomorrow, if we die, you will know which is thirsty."
+      ],
+      "sharh": "He sets present enjoyment against a future neither man can control. The word for thirst also carried associations with death, but the argument rests on what each has allowed himself while alive."
+    },
+    "64": {
+      "translation": [
+        "I see the grave of a groaning miser",
+        "like the grave of a wastrel ruined by pleasure:"
+      ],
+      "sharh": "Miser and spendthrift reach the same grave. Their different relations to money make no visible difference to the end he describes."
+    },
+    "65": {
+      "translation": [
+        "two mounds of earth, with solid slabs",
+        "of stone laid in layers above them."
+      ],
+      "sharh": "The abstract equality becomes a pair of indistinguishable burial mounds. Earth and stone conceal the distinctions that mattered during life."
+    },
+    "66": {
+      "translation": [
+        "I see death selecting noble men, and choosing",
+        "the choicest treasure of the harshest miser."
+      ],
+      "sharh": "Death takes both valued people and a miser's most prized possession. Neither nobility nor possessiveness gives protection."
+    },
+    "67": {
+      "translation": [
+        "I see life as a treasure diminished every night;",
+        "what days and time diminish must run out."
+      ],
+      "sharh": "Life is a finite reserve spent by time itself. Unlike money, this treasure cannot be replenished by refusing to use it."
+    },
+    "68": {
+      "translation": [
+        "By your life, death, while it misses a man,",
+        "is a slackened tether whose two ends remain held."
+      ],
+      "sharh": "A tethered animal can range while the rope is slack, but its keeper still holds it. Apparent freedom from death is only a temporary allowance."
+    },
+    "69": {
+      "translation": [
+        "Why do I find that, with my cousin Malik,",
+        "the nearer I draw, the farther he withdraws?"
+      ],
+      "sharh": "The argument turns from mortality to a particular family grievance. His attempt to close the distance only seems to increase it."
+    },
+    "70": {
+      "translation": [
+        "He blames me, and I do not know for what,",
+        "as Qurt ibn A'bad blamed me among the tribe."
+      ],
+      "sharh": "Malik's reproach recalls an earlier critic. The speaker presents the repeated blame as something others impose without understanding him."
+    },
+    "71": {
+      "translation": [
+        "He has made me despair of every kindness I sought,",
+        "as though we had laid him in a buried grave."
+      ],
+      "sharh": "The cousin is alive, but hope of help from him is as dead as a buried man. The harshness comes from the expectation of support between relatives."
+    },
+    "72": {
+      "translation": [
+        "For nothing I had said, except that",
+        "I searched and did not neglect Ma'bad's pack-camels."
+      ],
+      "sharh": "He treats his search for Ma'bad's lost camels as the only possible charge against him. The commentary preserves differing accounts of how they were lost; the grievance does not depend on choosing one."
+    },
+    "73": {
+      "translation": [
+        "I pleaded kinship; by your fortune,",
+        "whenever a pledge demands endurance, I am there."
+      ],
+      "sharh": "His appeal to kinship is backed by a claim of reciprocal loyalty. He will be present when keeping a pledge becomes difficult."
+    },
+    "74": {
+      "translation": [
+        "If called to a grave affair, I am among its defenders;",
+        "if enemies press you hard, I exert myself."
+      ],
+      "sharh": "He spells out what his loyalty would do: answer a major danger and meet an enemy's pressure with effort of his own."
+    },
+    "75": {
+      "translation": [
+        "If they hurl foul words at your honour, I give them",
+        "a cup from death's pools before any threat."
+      ],
+      "sharh": "He claims action before warning when his cousin's honour is attacked. The cup, earlier an image of hospitality, becomes a means of death."
+    },
+    "76": {
+      "translation": [
+        "Though I committed no offence, as an offender",
+        "I am reviled, accused and driven away."
+      ],
+      "sharh": "He contrasts his asserted innocence with the treatment of an offender. The three injuries prepare his account of failed family protection."
+    },
+    "77": {
+      "translation": [
+        "Had my protector been another man,",
+        "he would have eased my distress or allowed me till tomorrow."
+      ],
+      "sharh": "Even time to recover would count as help. The modest alternative to complete relief makes his actual treatment seem more severe."
+    },
+    "78": {
+      "translation": [
+        "But my protector is a man who grips my throat",
+        "for thanks and begging, unless I ransom myself."
+      ],
+      "sharh": "The protector becomes the captor. Gratitude, petition and ransom are all signs of a relationship the speaker experiences as coercive."
+    },
+    "79": {
+      "translation": [
+        "The injustice of kinsmen burns more bitterly",
+        "than the stroke of an Indian sword."
+      ],
+      "sharh": "Kinship deepens injury because support was expected there. Al-Tabrizi records an attribution of this bayt to Adi ibn Zayd; it is retained in the recited version of Tarafa's ode with that caveat."
+    },
+    "80": {
+      "translation": [
+        "Leave me to my nature; I will thank you,",
+        "even if my home lies far away at Darghad."
+      ],
+      "sharh": "He would rather be allowed his own disposition than forced into dependence. Even distance would not prevent gratitude for that freedom."
+    },
+    "81": {
+      "translation": [
+        "Had my Lord wished, I would have been Qays ibn Khalid;",
+        "had my Lord wished, I would have been Amr ibn Marthad,"
+      ],
+      "sharh": "The named men embody wealth and family standing. He separates those allotted advantages from the qualities he claims for himself."
+    },
+    "82": {
+      "translation": [
+        "then I would have had abundant wealth, visited",
+        "by noble sons, chiefs born to a chief."
+      ],
+      "sharh": "This remains the imagined outcome of the preceding condition. Wealth and distinguished sons are what he might have had, not a new claim about his actual household."
+    },
+    "83": {
+      "translation": [
+        "I am the lean man you know,",
+        "quick and penetrating as a snake's alert head."
+      ],
+      "sharh": "He returns from hypothetical riches to his own lean energy. The snake's head conveys alertness and swift response, not a moral judgement."
+    },
+    "84": {
+      "translation": [
+        "I swear my flank will never cease to line",
+        "a sharp Indian blade with two keen edges,"
+      ],
+      "sharh": "The sword is as close as a lining against his side. Permanent readiness replaces dependence on an unreliable protector."
+    },
+    "85": {
+      "translation": [
+        "a trusted brother that never turns from a stroke:",
+        "when someone cries “Gently,” its restrainer says, “Already done.”"
+      ],
+      "sharh": "The blade becomes a dependable brother. Its stroke is finished before a plea for restraint can take effect."
+    },
+    "86": {
+      "translation": [
+        "A cutting sword: when I rise to defend myself,",
+        "its first stroke spares a second; no wood-lopper, this."
+      ],
+      "sharh": "The first blow does the work of a repeated attack. The wood-cutting tool is the contrasting image of a blade unsuited to combat."
+    },
+    "87": {
+      "translation": [
+        "When men rush for weapons, you find me",
+        "unassailable, once my hand has secured its hilt."
+      ],
+      "sharh": "Possession of the hilt turns confidence into practical defence. The bayt places him among others arming themselves, not outside danger altogether."
+    },
+    "88": {
+      "translation": [
+        "A sleeping camel-herd: fear of me has stirred",
+        "its outlying beasts as I walk with a naked sword."
+      ],
+      "sharh": "The herd wakes in alarm as he approaches with a drawn sword. This begins an episode in which his boast of lavish giving also exposes his disregard for ownership."
+    },
+    "89": {
+      "translation": [
+        "A great, full-uddered she-camel passes,",
+        "the prized beast of an old man, hard as a staff, quarrelsome."
+      ],
+      "sharh": "The camel is explicitly someone else's treasured animal. Describing the owner's toughness makes the coming quarrel part of the boast."
+    },
+    "90": {
+      "translation": [
+        "He says, as her shank and leg fall severed,",
+        "“Do you not see what a terrible thing you have done?”"
+      ],
+      "sharh": "The owner's protest follows the disabling stroke. His words preserve the loss behind the feast the speaker will describe."
+    },
+    "91": {
+      "translation": [
+        "He says, “What do you think of a drinker",
+        "whose deliberate wrongdoing bears so hard upon you?”"
+      ],
+      "sharh": "The owner appeals to those present. The performed “upon you” widens the complaint to the group; the printed commentaries read “upon us”."
+    },
+    "92": {
+      "translation": [
+        "Then one says, “Leave him; its benefit is his;",
+        "unless you restrain the herd's straggler, he will do more.”"
+      ],
+      "sharh": "An unnamed reply urges restraint of the remaining herd. The commentaries differ over who receives the benefit; the singular “he said” does not identify the respondent."
+    },
+    "93": {
+      "translation": [
+        "The slave-women keep roasting her calf in hot ashes,",
+        "while rich slices of hump-fat are brought to us."
+      ],
+      "sharh": "Calf and camel supply the feast. The abundance fulfils the speaker's claim to lavish living, though the preceding protest complicates its generosity."
+    },
+    "94": {
+      "translation": [
+        "If I die, mourn me for what I deserve,",
+        "and tear your dress's opening for me, daughter of Ma'bad."
+      ],
+      "sharh": "He imagines the mourning he wishes to receive. The gesture belongs to the lamentation custom represented in the poem, and the following bayts specify the reputation he wants preserved."
+    },
+    "95": {
+      "translation": [
+        "Do not make me like a man whose concerns",
+        "are not mine, who offers neither my service nor my presence,"
+      ],
+      "sharh": "He asks for distinctions, not a conventional lament. His desired memorial rests on contribution and presence when needed."
+    },
+    "96": {
+      "translation": [
+        "slow to face great affairs, quick to speak foully,",
+        "despised by all men, pushed about."
+      ],
+      "sharh": "The rejected figure is active only in wrongdoing and passive where courage matters. This negative portrait sharpens the virtues he claims."
+    },
+    "97": {
+      "translation": [
+        "Had I been an intruder among men, I would suffer",
+        "from the enmity of both the well-supported and the lone,"
+      ],
+      "sharh": "A man without standing is vulnerable to any enemy. The conditional prepares his claim that he has resources against such vulnerability."
+    },
+    "98": {
+      "translation": [
+        "but my boldness keeps hostile men away,",
+        "my endurance, my advance against them, and my lineage."
+      ],
+      "sharh": "Courage, endurance, aggressive resolve and lineage together form his protection. The performance varies the printed lists of qualities while preserving their argument."
+    },
+    "99": {
+      "translation": [
+        "By your life, my affairs are not clouded by day,",
+        "nor does my night stretch endlessly over me."
+      ],
+      "sharh": "He claims decisiveness rather than a trouble-free life. Action prevents uncertainty from occupying the day or making the night seem endless."
+    },
+    "100": {
+      "translation": [
+        "Many a day I held myself firm in its conflict,",
+        "guarding its exposed places against threats,"
+      ],
+      "sharh": "He holds his ground to protect vulnerable positions. The sentence continues into the next bayt, identifying the danger against which this self-command matters."
+    },
+    "101": {
+      "translation": [
+        "at a place where a man fears death,",
+        "where crowded hearts make the flesh tremble."
+      ],
+      "sharh": "The body still trembles in a deadly place. Courage consists in remaining there despite fear, not in denying that fear exists."
+    },
+    "102": {
+      "translation": [
+        "I see death as souls' unfailing wells; I do not see",
+        "tomorrow far away: how near today is to tomorrow."
+      ],
+      "sharh": "Al-Zawzani explains a'dad as inexhaustible water sources: every soul must eventually come to drink. The next half brings tomorrow close, joining the certainty of that destination to the shortness of the journey."
+    },
+    "103": {
+      "translation": [
+        "Days will show you what you did not know,",
+        "and news will come from someone you never provisioned;"
+      ],
+      "sharh": "Knowledge arrives through time and uncommissioned messengers. The proverb opens the future beyond what a person has deliberately arranged."
+    },
+    "104": {
+      "translation": [
+        "news will come from one for whom you bought no travel gear",
+        "and fixed no time of meeting."
+      ],
+      "sharh": "The final bayt expands the uncommissioned messenger into a traveller with no supplied equipment or appointment. Events exceed the arrangements people make for them."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "لِخَولَةَ",
+      "head": "خَولَة",
+      "meaning": "Khawla: the beloved whose abandoned camp opens the poem. The commentaries disagree over her tribal affiliation."
+    },
+    "1.1.2": {
+      "word": "أَطلالٌ",
+      "head": "طَلَل",
+      "root": "ط ل ل",
+      "meaning": "Visible remains of a dwelling after its people have left."
+    },
+    "1.1.3-4": {
+      "word": "بِبُرقَةِ ثَهمَدِ",
+      "head": "بُرقَة ثَهمَد",
+      "meaning": "Burqat Thahmad: a place of mixed stone and sand; Thahmad is the name, burqa the terrain."
+    },
+    "1.2.3": {
+      "word": "الوَشمِ",
+      "head": "الوَشم",
+      "root": "و ش م",
+      "meaning": "A tattoo, made by puncturing the skin and applying pigment."
+    },
+    "2.1.5": {
+      "word": "مَطِيَّهُم",
+      "head": "مَطِيَّة",
+      "root": "م ط و",
+      "meaning": "Riding animals, here the companions' camels."
+    },
+    "2.2.4": {
+      "word": "أَسىً",
+      "head": "أَسىً",
+      "root": "أ س ي",
+      "meaning": "From grief; it gives the cause of the death his companions fear."
+    },
+    "2.2.5": {
+      "word": "وَتَجَلَّدِ",
+      "head": "تَجَلَّدَ",
+      "root": "ج ل د",
+      "meaning": "Bear hardship with firmness; hold yourself together."
+    },
+    "3.1.2": {
+      "word": "حُدوجَ",
+      "head": "حِدج",
+      "root": "ح د ج",
+      "meaning": "Women's camel litters or howdahs."
+    },
+    "3.1.3": {
+      "word": "المالِكِيَّةِ",
+      "head": "المالِكِيَّة",
+      "meaning": "Al-Malikiyya: the woman of Malik's people; al-Tabrizi names Malik ibn Sa'd ibn Dubay'a."
+    },
+    "3.2.1-2": {
+      "word": "خَلايا سَفينٍ",
+      "head": "خَلايا سَفين",
+      "meaning": "“Great ships”: khaliyya is explained as a large vessel, especially one accompanied by a small boat."
+    },
+    "3.2.3": {
+      "word": "بِالنَّواصِفِ",
+      "head": "ناصِفَة",
+      "root": "ن ص ف",
+      "meaning": "Broad, open valley bottoms; the caravan, not the imagined fleet, is located there."
+    },
+    "3.2.5": {
+      "word": "دَدِ",
+      "head": "دَد",
+      "meaning": "Dad: the place named here; its form varies in the transmitted readings."
+    },
+    "4.1.1": {
+      "word": "عَدَولِيَّةٌ",
+      "head": "عَدَولِيَّة",
+      "meaning": "Adawli: associated with Adawla, variously explained as a place or a people known for ships."
+    },
+    "4.1.5-6": {
+      "word": "اِبنِ يامِنٍ",
+      "head": "اِبن يامِن",
+      "meaning": "Ibn Yamin: associated with ships; al-Tabrizi describes him as a sailor or merchant from Hajar."
+    },
+    "4.2.1": {
+      "word": "يَجورُ",
+      "head": "جارَ",
+      "root": "ج و ر",
+      "meaning": "Veers from a straight course; here a vessel's movement, not injustice."
+    },
+    "5.1.2": {
+      "word": "حَبابَ",
+      "head": "حَباب",
+      "root": "ح ب ب",
+      "meaning": "The ripples or small waves on the water's surface."
+    },
+    "5.1.4": {
+      "word": "حَيزومُها",
+      "head": "حَيزوم",
+      "root": "ح ز م",
+      "meaning": "The breast; here the vessel's bow cutting through water."
+    },
+    "5.2.4": {
+      "word": "المُفايِلُ",
+      "head": "المُفايِل",
+      "root": "ف ي ل",
+      "meaning": "A player of fiyal, a guessing game in which something is hidden in earth and the mound divided."
+    },
+    "6.1.3": {
+      "word": "أَحوى",
+      "head": "أَحوى",
+      "root": "ح و ي",
+      "meaning": "A gazelle dark around the eyes, used as an image of the beloved."
+    },
+    "6.1.5": {
+      "word": "المَردَ",
+      "head": "المَرد",
+      "root": "م ر د",
+      "meaning": "Ripe berries of the arak tree."
+    },
+    "6.1.6": {
+      "word": "شادِنٌ",
+      "head": "شادِن",
+      "root": "ش د ن",
+      "meaning": "A young gazelle strong enough to do without its mother."
+    },
+    "6.2.1-2": {
+      "word": "مُظاهِرُ سِمطَي",
+      "head": "مُظاهِر سِمطَين",
+      "meaning": "“Wearing two strings one over the other”: the woman's necklaces remain in the gazelle image."
+    },
+    "6.2.4": {
+      "word": "وَزَبَرجَدِ",
+      "head": "زَبَرجَد",
+      "meaning": "Zabarjad: a green gemstone used with pearls in jewellery."
+    },
+    "7.1.1": {
+      "word": "خَذولٌ",
+      "head": "خَذول",
+      "root": "خ ذ ل",
+      "meaning": "A female wild animal that leaves the herd to tend her young."
+    },
+    "7.1.3": {
+      "word": "رَبرَباً",
+      "head": "رَبرَب",
+      "root": "ر ب ر ب",
+      "meaning": "A herd of wild cattle or gazelles."
+    },
+    "7.1.4": {
+      "word": "بِخَميلَةٍ",
+      "head": "خَميلَة",
+      "root": "خ م ل",
+      "meaning": "A lush thicket or tract of dense vegetation."
+    },
+    "7.2.3": {
+      "word": "البَريرِ",
+      "head": "البَرير",
+      "root": "ب ر ر",
+      "meaning": "Arak berries, whether still green or ripe."
+    },
+    "7.2.4": {
+      "word": "وَتَرتَدي",
+      "head": "اِرتَدى",
+      "root": "ر د ي",
+      "meaning": "Clothes herself; here the foliage becomes her covering."
+    },
+    "8.1.3": {
+      "word": "أَلمى",
+      "head": "أَلمى",
+      "root": "ل م ي",
+      "meaning": "A mouth with dark gums that set off the whiteness of its teeth."
+    },
+    "8.1.5": {
+      "word": "مُنَوِّراً",
+      "head": "مُنَوِّر",
+      "root": "ن و ر",
+      "meaning": "A flowering plant, identified here as a daisy."
+    },
+    "8.2.2-3": {
+      "word": "حُرَّ الرَّملِ",
+      "head": "حُرّ الرَّمل",
+      "meaning": "“Pure sand”: clean sand free of admixture."
+    },
+    "8.2.4": {
+      "word": "دِعصٌ",
+      "head": "دِعص",
+      "root": "د ع ص",
+      "meaning": "A mound or dune of sand."
+    },
+    "8.2.6": {
+      "word": "نَدي",
+      "head": "نَدي",
+      "root": "ن د ي",
+      "meaning": "Moist or dewy; the transmitted rhyme form ends in ya."
+    },
+    "9.1.2": {
+      "word": "إِياةُ",
+      "head": "إِياة",
+      "meaning": "Sunlight or the sun's radiance; a shorter form is also transmitted."
+    },
+    "9.1.5": {
+      "word": "لِثاتِهِ",
+      "head": "لِثَة",
+      "root": "ل ث ي",
+      "meaning": "The gums surrounding the roots of the teeth."
+    },
+    "9.2.1": {
+      "word": "أُسِفَّ",
+      "head": "أُسِفَّ",
+      "root": "س ف ف",
+      "meaning": "Was dusted with powder; the gum's colour is compared to kohl."
+    },
+    "9.2.3": {
+      "word": "تَكدِم",
+      "head": "كَدَمَ",
+      "root": "ك د م",
+      "meaning": "Bites; here the teeth have not been damaged by biting hard things."
+    },
+    "9.2.5": {
+      "word": "بِإِثمِدِ",
+      "head": "إِثمِد",
+      "meaning": "Ithmid: a mineral ground for use as kohl."
+    },
+    "10.2.5": {
+      "word": "يَتَخَدَّدِ",
+      "head": "تَخَدَّدَ",
+      "root": "خ د د",
+      "meaning": "Became furrowed or wrinkled."
+    },
+    "11.1.2": {
+      "word": "لَأُمضي",
+      "head": "أَمضى",
+      "root": "م ض ي",
+      "meaning": "Drive away or dispel sorrow, not prolong it."
+    },
+    "11.2.1": {
+      "word": "بِعَوجاءَ",
+      "head": "عَوجاء",
+      "root": "ع و ج",
+      "meaning": "A lean travelling camel, described as curved or slanting in outline."
+    },
+    "11.2.2": {
+      "word": "مِرقالٍ",
+      "head": "مِرقال",
+      "root": "ر ق ل",
+      "meaning": "A camel given to a swift trotting gait."
+    },
+    "12.1.1": {
+      "word": "أَمونٍ",
+      "head": "أَمون",
+      "root": "أ م ن",
+      "meaning": "A dependable, sure-footed camel."
+    },
+    "12.1.3": {
+      "word": "الإِرانِ",
+      "head": "الإِران",
+      "meaning": "Iran: a bier or coffin used to carry the dead."
+    },
+    "12.1.4": {
+      "word": "نَسَأتُها",
+      "head": "نَسَأَ",
+      "root": "ن س أ",
+      "meaning": "Urged her on, particularly with a staff; a form with sad instead of sin is also transmitted."
+    },
+    "12.2.2": {
+      "word": "لاحِبٍ",
+      "head": "لاحِب",
+      "root": "ل ح ب",
+      "meaning": "A clearly marked, well-trodden road."
+    },
+    "12.2.5": {
+      "word": "بُرجُدِ",
+      "head": "بُرجُد",
+      "meaning": "Burjud: a striped cloak or cloth."
+    },
+    "13.1.2": {
+      "word": "عِتاقاً",
+      "head": "عَتيق",
+      "root": "ع ت ق",
+      "meaning": "Camels of fine breeding."
+    },
+    "13.1.3": {
+      "word": "ناجِياتٍ",
+      "head": "ناجِيَة",
+      "root": "ن ج و",
+      "meaning": "Swift-moving camels."
+    },
+    "13.2.1-2": {
+      "word": "وَظيفاً وَظيفاً",
+      "head": "وَظيف",
+      "root": "و ظ ف",
+      "meaning": "The shank; the repeated word describes hind and forelimbs following one another's tracks."
+    },
+    "13.2.4": {
+      "word": "مَورٍ",
+      "head": "مَور",
+      "root": "م و ر",
+      "meaning": "A travelled way; distinguished in the commentary from mur, dust."
+    },
+    "13.2.5": {
+      "word": "مُعَبَّدِ",
+      "head": "مُعَبَّد",
+      "root": "ع ب د",
+      "meaning": "Beaten down and made easy by passage."
+    },
+    "14.1.1": {
+      "word": "تَرَبَّعَتِ",
+      "head": "تَرَبَّعَ",
+      "root": "ر ب ع",
+      "meaning": "Spent the spring grazing."
+    },
+    "14.1.2": {
+      "word": "القُفَّينِ",
+      "head": "قُفّ",
+      "root": "ق ف ف",
+      "meaning": "Two uplands of rough ground, below the size of mountains."
+    },
+    "14.1.4": {
+      "word": "الشَّولِ",
+      "head": "شَول",
+      "root": "ش و ل",
+      "meaning": "Camels whose milk has diminished some months after calving."
+    },
+    "14.2.2": {
+      "word": "مَولِيِّ",
+      "head": "مَولِيّ",
+      "root": "و ل ي",
+      "meaning": "Land watered by rain following the first seasonal rain."
+    },
+    "14.2.3": {
+      "word": "الأَسِرَّةِ",
+      "head": "سِرارَة",
+      "root": "س ر ر",
+      "meaning": "The fertile inner bottoms of valleys."
+    },
+    "14.2.4": {
+      "word": "أَغيَدِ",
+      "head": "أَغيَد",
+      "root": "غ ي د",
+      "meaning": "Soft and luxuriant with growth."
+    },
+    "15.1.1": {
+      "word": "تَريعُ",
+      "head": "راعَ",
+      "root": "ر ي ع",
+      "meaning": "Turns back in response to a call."
+    },
+    "15.1.4": {
+      "word": "المُهيبِ",
+      "head": "المُهيب",
+      "root": "ه ي ب",
+      "meaning": "The driver calling to the camels."
+    },
+    "15.2.1-2": {
+      "word": "بِذي خُصَلٍ",
+      "head": "ذو خُصَل",
+      "meaning": "“The tufted one”: her tail, used to fend off the stallion."
+    },
+    "15.2.4-5": {
+      "word": "أَكلَفَ مُلبِدِ",
+      "head": "أَكلَف مُلبِد",
+      "meaning": "A dark-coloured stallion with matted hair."
+    },
+    "16.1.3": {
+      "word": "مَضرَحِيٍّ",
+      "head": "مَضرَحِيّ",
+      "root": "ض ر ح",
+      "meaning": "A white or broad-winged eagle."
+    },
+    "16.2.1": {
+      "word": "حِفافَيهِ",
+      "head": "حِفاف",
+      "root": "ح ف ف",
+      "meaning": "The two sides of the tail."
+    },
+    "16.2.2": {
+      "word": "شُكّا",
+      "head": "شُكَّ",
+      "root": "ش ك ك",
+      "meaning": "Were pierced and fixed in place, referring to the imagined wings."
+    },
+    "16.2.4": {
+      "word": "العَسيبِ",
+      "head": "العَسيب",
+      "root": "ع س ب",
+      "meaning": "The bony shaft of the tail."
+    },
+    "16.2.5": {
+      "word": "بِمِسرَدِ",
+      "head": "مِسرَد",
+      "root": "س ر د",
+      "meaning": "An awl used to pierce leather. The transcriptions give sad here; the scoring system cannot distinguish it from sin. Both commentaries and the independent phone trace support retaining sin."
+    },
+    "17.1.4": {
+      "word": "الزَّميلِ",
+      "head": "الزَّميل",
+      "root": "ز م ل",
+      "meaning": "A rider seated behind another, or the rear position by the saddle."
+    },
+    "17.2.2": {
+      "word": "حَشَفٍ",
+      "head": "حَشَف",
+      "root": "ح ش ف",
+      "meaning": "A contracted udder with no milk."
+    },
+    "17.2.3": {
+      "word": "كَالشَّنِّ",
+      "head": "الشَّنّ",
+      "root": "ش ن ن",
+      "meaning": "An old, dried-out waterskin."
+    },
+    "17.2.4-5": {
+      "word": "ذاوٍ مُجَدَّدِ",
+      "head": "ذاوٍ مُجَدَّد",
+      "meaning": "Dry and without milk, describing the udder."
+    },
+    "18.1.4": {
+      "word": "النَّحضُ",
+      "head": "النَّحض",
+      "root": "ن ح ض",
+      "meaning": "Firm flesh, particularly on the thighs."
+    },
+    "18.2.3-4": {
+      "word": "مُنيفٍ مُمَرَّدِ",
+      "head": "مُنيف مُمَرَّد",
+      "meaning": "A high building with a smooth or plastered surface."
+    },
+    "19.1.2": {
+      "word": "مَحالٍ",
+      "head": "مَحال",
+      "root": "م ح ل",
+      "meaning": "The vertebrae, described as tightly built together."
+    },
+    "19.1.3": {
+      "word": "كَالحَنِيِّ",
+      "head": "الحَنِيّ",
+      "root": "ح ن ي",
+      "meaning": "Bent bows. The performed a vowel is attested in Nashwan’s Shams al-ulum; al-Tabrizi records u and i."
+    },
+    "19.1.4": {
+      "word": "خُلوفُهُ",
+      "head": "خُلوف",
+      "root": "خ ل ف",
+      "meaning": "Ribs adjoining the back, in the commentaries' explanation."
+    },
+    "19.2.1": {
+      "word": "وَأَجرِنَةٌ",
+      "head": "جِران",
+      "root": "ج ر ن",
+      "meaning": "The broad underside of the neck and adjoining chest."
+    },
+    "19.2.2": {
+      "word": "لُزَّت",
+      "head": "لُزَّ",
+      "root": "ل ز ز",
+      "meaning": "Were pressed and fastened closely together."
+    },
+    "19.2.3-4": {
+      "word": "بِدَأيٍ مُنَضَّدِ",
+      "head": "دَأي مُنَضَّد",
+      "meaning": "Ordered vertebrae laid closely together."
+    },
+    "20.1.2-3": {
+      "word": "كِناسَي ضالَةٍ",
+      "head": "كِناس ضالَة",
+      "meaning": "Two wild animals' shelters beneath a wild lote tree."
+    },
+    "20.2.1-2": {
+      "word": "وَأَطرَ قِسِيٍّ",
+      "head": "أَطر قِسِيّ",
+      "meaning": "“The bending of bows”: curved bows representing the ribs."
+    },
+    "20.2.5": {
+      "word": "مُؤَيَّدِ",
+      "head": "مُؤَيَّد",
+      "root": "أ ي د",
+      "meaning": "Strong and firmly supported."
+    },
+    "21.1.3": {
+      "word": "أَفتَلانِ",
+      "head": "أَفتَل",
+      "root": "ف ت ل",
+      "meaning": "Turned outwards, clear of the sides."
+    },
+    "21.2.1": {
+      "word": "أُمِرّا",
+      "head": "أُمِرَّ",
+      "root": "م ر ر",
+      "meaning": "Were tightly twisted. This is the performed reading; the commentaries' main texts use tamurr/tumarr with different explanations."
+    },
+    "21.2.2": {
+      "word": "بِسَلمَي",
+      "head": "سَلم",
+      "root": "س ل م",
+      "meaning": "Two buckets, each with a single handle."
+    },
+    "21.2.3": {
+      "word": "دالِجٍ",
+      "head": "دالِج",
+      "root": "د ل ج",
+      "meaning": "A water-carrier walking between well and trough."
+    },
+    "22.1.1": {
+      "word": "كَقَنطَرَةِ",
+      "head": "قَنطَرَة",
+      "root": "ق ن ط ر",
+      "meaning": "A built bridge carrying a roadway."
+    },
+    "22.1.2": {
+      "word": "الرّومِيِّ",
+      "head": "الرّومِيّ",
+      "meaning": "Rumi: Roman or Byzantine; the bridge evokes their substantial masonry."
+    },
+    "22.2.1": {
+      "word": "لَتُكتَنَفَن",
+      "head": "اِكتَنَفَ",
+      "root": "ك ن ف",
+      "meaning": "To be built up or supported from its sides; the verb has a light emphatic ending."
+    },
+    "22.2.4": {
+      "word": "بِقَرمَدِ",
+      "head": "قَرمَد",
+      "meaning": "Qarmad: brick or tile used in construction."
+    },
+    "23.1.1": {
+      "word": "صُهابِيَّةُ",
+      "head": "صُهابِيَّة",
+      "root": "ص ه ب",
+      "meaning": "Reddish or tawny against a lighter ground."
+    },
+    "23.1.2": {
+      "word": "العُثنونِ",
+      "head": "العُثنون",
+      "root": "ع ث ن",
+      "meaning": "The hair beneath the jaws, a beardlike tuft."
+    },
+    "23.1.3-4": {
+      "word": "موجَدَةُ القَرا",
+      "head": "موجَدَة القَرا",
+      "meaning": "“Firm-backed”: the back is strongly constructed."
+    },
+    "23.2.2": {
+      "word": "وَخدِ",
+      "head": "وَخد",
+      "root": "و خ د",
+      "meaning": "A swift, extended stride."
+    },
+    "23.2.4": {
+      "word": "مَوّارَةُ",
+      "head": "مَوّارَة",
+      "root": "م و ر",
+      "meaning": "Moving freely and widely."
+    },
+    "24.1.1": {
+      "word": "أُمِرَّت",
+      "head": "أُمِرَّ",
+      "root": "م ر ر",
+      "meaning": "Were tightly twisted, likening the limbs to strong rope."
+    },
+    "24.1.4": {
+      "word": "شَزرٍ",
+      "head": "شَزر",
+      "root": "ش ز ر",
+      "meaning": "A reversed or contrary twist that tightens a rope."
+    },
+    "24.1.5": {
+      "word": "وَأُجنِحَت",
+      "head": "أُجنِحَ",
+      "root": "ج ن ح",
+      "meaning": "Were angled outwards."
+    },
+    "24.2.4-5": {
+      "word": "سَقيفٍ مُسَنَّدِ",
+      "head": "سَقيف مُسَنَّد",
+      "meaning": "“Supported slabs”: closely braced stonework, likened to her chest or upper frame."
+    },
+    "25.1.1": {
+      "word": "جَنوحٌ",
+      "head": "جَنوح",
+      "root": "ج ن ح",
+      "meaning": "Leaning strongly as she moves, to one side or forwards in the commentaries."
+    },
+    "25.1.2": {
+      "word": "دُفاقٌ",
+      "head": "دُفاق",
+      "root": "د ف ق",
+      "meaning": "Surging forward in her gait."
+    },
+    "25.1.3": {
+      "word": "عَندَلٌ",
+      "head": "عَندَل",
+      "root": "ع ن د ل",
+      "meaning": "Large-headed or large-framed."
+    },
+    "25.1.5": {
+      "word": "أُفرِعَت",
+      "head": "أُفرِعَ",
+      "root": "ف ر ع",
+      "meaning": "Were raised high."
+    },
+    "26.1.2": {
+      "word": "عُلوبَ",
+      "head": "عَلب",
+      "root": "ع ل ب",
+      "meaning": "Marks or grooves left by pressure."
+    },
+    "26.1.3": {
+      "word": "النِّسعِ",
+      "head": "النِّسع",
+      "root": "ن س ع",
+      "meaning": "A plaited strap securing the saddle."
+    },
+    "26.1.5": {
+      "word": "دَأَياتِها",
+      "head": "دَأَيات",
+      "root": "د أ ي",
+      "meaning": "The rib attachments at the back or chest."
+    },
+    "26.2.3": {
+      "word": "خَلقاءَ",
+      "head": "خَلقاء",
+      "root": "خ ل ق",
+      "meaning": "A smooth rock."
+    },
+    "26.2.6": {
+      "word": "قَردَدِ",
+      "head": "قَردَد",
+      "root": "ق ر د",
+      "meaning": "Hard elevated ground or a flat-topped ridge."
+    },
+    "27.2.1": {
+      "word": "بَنائِقُ",
+      "head": "بَنيقَة",
+      "root": "ب ن ق",
+      "meaning": "Gussets: inserted cloth panels that widen a shirt."
+    },
+    "27.2.2": {
+      "word": "غُرٌّ",
+      "head": "غُرّ",
+      "root": "غ ر ر",
+      "meaning": "White or conspicuously bright."
+    },
+    "27.2.5": {
+      "word": "مُقَدَّدِ",
+      "head": "مُقَدَّد",
+      "root": "ق د د",
+      "meaning": "Slit or cut into panels."
+    },
+    "28.1.1": {
+      "word": "وَأَتلَعُ",
+      "head": "أَتلَع",
+      "root": "ت ل ع",
+      "meaning": "A long, high-reaching neck."
+    },
+    "28.1.2": {
+      "word": "نَهّاضٌ",
+      "head": "نَهّاض",
+      "root": "ن ه ض",
+      "meaning": "Rising readily and strongly with movement."
+    },
+    "28.2.1": {
+      "word": "كَسُكّانِ",
+      "head": "سُكّان",
+      "root": "س ك ن",
+      "meaning": "A boat's rudder or steering oar."
+    },
+    "28.2.2": {
+      "word": "بوصِيٍّ",
+      "head": "بوصِيّ",
+      "meaning": "Busi: a kind of boat; al-Tabrizi treats the word as a borrowing."
+    },
+    "28.2.3": {
+      "word": "بِدِجلَةَ",
+      "head": "دِجلَة",
+      "meaning": "Dijla: the Tigris in Iraq."
+    },
+    "28.2.4": {
+      "word": "مُصعِدِ",
+      "head": "مُصعِد",
+      "root": "ص ع د",
+      "meaning": "Travelling upstream, against the current."
+    },
+    "29.1.3": {
+      "word": "العَلاةِ",
+      "head": "العَلاة",
+      "root": "ع ل و",
+      "meaning": "An anvil on which a smith hammers metal."
+    },
+    "29.2.1": {
+      "word": "وَعى",
+      "head": "وَعى",
+      "root": "و ع ي",
+      "meaning": "Joined and held together, referring to the skull bones."
+    },
+    "29.2.6": {
+      "word": "مِبرَدِ",
+      "head": "مِبرَد",
+      "root": "ب ر د",
+      "meaning": "A file used to shape or smooth metal."
+    },
+    "30.1.2": {
+      "word": "كَالماوِيَّتَينِ",
+      "head": "ماوِيَّة",
+      "meaning": "Two clear mirrors."
+    },
+    "30.2.1-2": {
+      "word": "بِكَهفَي حِجاجَي",
+      "head": "كَهف حِجاج",
+      "meaning": "The hollows of the eye sockets beneath the brow bones."
+    },
+    "30.2.4-5": {
+      "word": "قَلتِ مَورِدِ",
+      "head": "قَلت مَورِد",
+      "meaning": "A hollow in rock that receives and holds rainwater."
+    },
+    "31.1.1": {
+      "word": "طَحورانِ",
+      "head": "طَحور",
+      "root": "ط ح ر",
+      "meaning": "Repelling what would hurt the eye."
+    },
+    "31.1.2-3": {
+      "word": "عُوّارَ القَذى",
+      "head": "عُوّار القَذى",
+      "meaning": "“Harmful specks”: dust or debris that irritates the eyes."
+    },
+    "31.2.1": {
+      "word": "كَمَكحولَتَي",
+      "head": "مَكحولَة",
+      "root": "ك ح ل",
+      "meaning": "Eyes whose natural dark rims resemble kohl."
+    },
+    "31.2.3-4": {
+      "word": "أُمِّ فَرقَدِ",
+      "head": "أُمّ فَرقَد",
+      "meaning": "“Mother of a calf”: a wild cow with her young."
+    },
+    "32.1.3": {
+      "word": "الشَّآمي",
+      "head": "الشَّآمِيّ",
+      "meaning": "Shami: from Syria, qualifying the writing material."
+    },
+    "32.1.4": {
+      "word": "وَمِشفَرٌ",
+      "head": "مِشفَر",
+      "root": "ش ف ر",
+      "meaning": "A camel's lip."
+    },
+    "32.2.1-2": {
+      "word": "كَسِبتِ اليَماني",
+      "head": "سِبت يَماني",
+      "meaning": "“Yemeni leather”: soft dressed hide, also used for sandals."
+    },
+    "32.2.5": {
+      "word": "يُجَرَّدِ",
+      "head": "جُرِّدَ",
+      "root": "ج ر د",
+      "meaning": "Al-Zawzani explains the verb here as uneven cutting, which is denied. Al-Tabrizi reads yuharrad, become bent or askew."
+    },
+    "33.1.3": {
+      "word": "التَّوَجُّسِ",
+      "head": "التَّوَجُّس",
+      "root": "و ج س",
+      "meaning": "Listening warily for a faint sound."
+    },
+    "33.1.4": {
+      "word": "لِلسُّرى",
+      "head": "السُّرى",
+      "root": "س ر ي",
+      "meaning": "Night travel; here “during the night journey”."
+    },
+    "33.2.1": {
+      "word": "لِجَرسٍ",
+      "head": "جَرس",
+      "root": "ج ر س",
+      "meaning": "A faint sound. The performance uses jars; the commentaries read hajs, with a closely related meaning."
+    },
+    "33.2.5": {
+      "word": "مُنَدَّدِ",
+      "head": "مُنَدَّد",
+      "root": "ن د د",
+      "meaning": "A raised or resounding voice."
+    },
+    "34.1.1": {
+      "word": "مُؤَلَّلَتانِ",
+      "head": "مُؤَلَّلَة",
+      "root": "أ ل ل",
+      "meaning": "Fine and pointed like a spearhead."
+    },
+    "34.1.3": {
+      "word": "العِتقَ",
+      "head": "العِتق",
+      "root": "ع ت ق",
+      "meaning": "Fine breeding and clean, well-formed features."
+    },
+    "34.2.2": {
+      "word": "شاةٍ",
+      "head": "شاة",
+      "meaning": "A wild bovine in this comparison, not a domestic sheep."
+    },
+    "34.2.3": {
+      "word": "بِحَومَلَ",
+      "head": "حَومَل",
+      "meaning": "Hawmal: a place named in early Arabic poetry."
+    },
+    "35.1.1": {
+      "word": "وَأَروَعُ",
+      "head": "أَروَع",
+      "root": "ر و ع",
+      "meaning": "A heart quick to respond or take alarm."
+    },
+    "35.1.3": {
+      "word": "أَحَذُّ",
+      "head": "أَحَذّ",
+      "root": "ح ذ ذ",
+      "meaning": "Light and smooth, without trailing attachments in the commentaries' explanation."
+    },
+    "35.1.4": {
+      "word": "مُلَملَمٌ",
+      "head": "مُلَملَم",
+      "root": "ل م م",
+      "meaning": "Compact and gathered firmly together."
+    },
+    "35.2.1": {
+      "word": "كَمِرداةِ",
+      "head": "مِرداة",
+      "root": "ر د ي",
+      "meaning": "A stone used to pound another stone."
+    },
+    "35.2.4-5": {
+      "word": "صَفيحٍ مُصَمَّدِ",
+      "head": "صَفيح مُصَمَّد",
+      "meaning": "Broad, solid stone with no soft core."
+    },
+    "36.1.4-5": {
+      "word": "واسِطَ الكورِ",
+      "head": "واسِط الكور",
+      "meaning": "The raised wooden bow or upright at the front of the camel saddle."
+    },
+    "36.2.2": {
+      "word": "بِضَبعَيها",
+      "head": "ضَبع",
+      "root": "ض ب ع",
+      "meaning": "The camel's upper forelimbs."
+    },
+    "36.2.4": {
+      "word": "الخَفَيدَدِ",
+      "head": "الخَفَيدَد",
+      "meaning": "Khafaydad: a swift male ostrich."
+    },
+    "37.2.2": {
+      "word": "مَلوِيٍّ",
+      "head": "مَلوِيّ",
+      "root": "ل و ي",
+      "meaning": "A twisted whip."
+    },
+    "37.2.4": {
+      "word": "القِدِّ",
+      "head": "القِدّ",
+      "root": "ق د د",
+      "meaning": "Hide cut into thongs."
+    },
+    "37.2.5": {
+      "word": "مُحصَدِ",
+      "head": "مُحصَد",
+      "root": "ح ص د",
+      "meaning": "Tightly and strongly braided."
+    },
+    "38.1.1": {
+      "word": "وَأَعلَمُ",
+      "head": "أَعلَم",
+      "root": "ع ل م",
+      "meaning": "A cleft lip, a natural feature of the camel."
+    },
+    "38.1.2": {
+      "word": "مَخروتٌ",
+      "head": "مَخروت",
+      "root": "خ ر ت",
+      "meaning": "Cleft or pierced."
+    },
+    "38.1.5": {
+      "word": "مارِنٌ",
+      "head": "مارِن",
+      "root": "م ر ن",
+      "meaning": "Supple and flexible, describing the muzzle."
+    },
+    "38.2.3-5": {
+      "word": "تَرجُم بِهِ الأَرضَ",
+      "head": "رَجَمَ",
+      "root": "ر ج م",
+      "meaning": "Thrusts her head downwards in fast movement, rather than literally striking the ground."
+    },
+    "39.2.4": {
+      "word": "مِنها",
+      "meaning": "From the dangerous wilderness, understood from the travel context."
+    },
+    "40.1.1": {
+      "word": "وَجاشَت",
+      "head": "جاشَ",
+      "root": "ج ي ش",
+      "meaning": "Surged or churned with fear, like a boiling pot."
+    },
+    "40.2.6": {
+      "word": "مَرصَدِ",
+      "head": "مَرصَد",
+      "root": "ر ص د",
+      "meaning": "A place of watching or ambush."
+    },
+    "41.2.1": {
+      "word": "عُنيتُ",
+      "head": "عُنيَ",
+      "root": "ع ن ي",
+      "meaning": "Was meant or addressed by the call."
+    },
+    "41.2.5": {
+      "word": "أَتَبَلَّدِ",
+      "head": "تَبَلَّدَ",
+      "root": "ب ل د",
+      "meaning": "Lost presence of mind or became unable to act resourcefully."
+    },
+    "42.1.1": {
+      "word": "أَحَلتُ",
+      "head": "أَحالَ",
+      "root": "ح و ل",
+      "meaning": "Turned upon her, urging her with the whip."
+    },
+    "42.1.3": {
+      "word": "بِالقَطيعِ",
+      "head": "القَطيع",
+      "root": "ق ط ع",
+      "meaning": "A whip made from a strip of hide."
+    },
+    "42.1.4": {
+      "word": "فَأَجذَمَت",
+      "head": "أَجذَمَ",
+      "root": "ج ذ م",
+      "meaning": "Hastened forward."
+    },
+    "42.2.3": {
+      "word": "آلُ",
+      "head": "آل",
+      "root": "أ و ل",
+      "meaning": "Mirage shimmering in the heat."
+    },
+    "42.2.4": {
+      "word": "الأَمعَزِ",
+      "head": "الأَمعَز",
+      "root": "م ع ز",
+      "meaning": "A rough, gravel-covered tract."
+    },
+    "43.1.1": {
+      "word": "فَذالَت",
+      "head": "ذالَ",
+      "root": "ذ ي ل",
+      "meaning": "Swayed or moved with a trailing, graceful gait."
+    },
+    "43.1.4-5": {
+      "word": "وَليدَةُ مَجلِسٍ",
+      "head": "وَليدَة مَجلِس",
+      "meaning": "A slave-woman attending a gathering, distinguished in the commentary from one doing rough labour."
+    },
+    "43.2.4": {
+      "word": "سَحلٍ",
+      "head": "سَحل",
+      "root": "س ح ل",
+      "meaning": "A white cloth or robe."
+    },
+    "44.1.2-3": {
+      "word": "بِحَلّالِ التِّلاعِ",
+      "head": "حَلّال التِّلاع",
+      "meaning": "“A dweller in ravines”: someone hiding from those who might ask for help."
+    },
+    "44.2.3": {
+      "word": "يَستَرفِدِ",
+      "head": "اِستَرفَدَ",
+      "root": "ر ف د",
+      "meaning": "Asked for aid or a gift."
+    },
+    "44.2.5": {
+      "word": "أَرفِدِ",
+      "head": "رَفَدَ",
+      "root": "ر ف د",
+      "meaning": "Give support or assistance."
+    },
+    "45.1.4-5": {
+      "word": "حَلقَةِ القَومِ",
+      "head": "حَلقَة القَوم",
+      "meaning": "The assembly where the people meet for counsel."
+    },
+    "45.2.4": {
+      "word": "الحَوانيتِ",
+      "head": "حانوت",
+      "meaning": "Taverns or wine shops in this context."
+    },
+    "45.2.5": {
+      "word": "تَصطَدِ",
+      "head": "اِصطادَ",
+      "root": "ص ي د",
+      "meaning": "Catch your quarry; a playful metaphor for finding him."
+    },
+    "46.1.3": {
+      "word": "أَصبَحكَ",
+      "head": "صَبَحَ",
+      "root": "ص ب ح",
+      "meaning": "Give you a morning drink."
+    },
+    "46.1.5": {
+      "word": "رَوِيَّةً",
+      "head": "رَوِيَّة",
+      "root": "ر و ي",
+      "meaning": "Satisfying thirst, generously filled."
+    },
+    "47.2.2": {
+      "word": "ذِروَةِ",
+      "head": "ذِروَة",
+      "root": "ذ ر و",
+      "meaning": "The summit; here the highest standing."
+    },
+    "47.2.3": {
+      "word": "البَيتِ",
+      "head": "البَيت",
+      "root": "ب ي ت",
+      "meaning": "A family or lineage, not merely a dwelling."
+    },
+    "47.2.5": {
+      "word": "المُصَمَّدِ",
+      "head": "المُصَمَّد",
+      "root": "ص م د",
+      "meaning": "Sought out by those with needs."
+    },
+    "48.1.1": {
+      "word": "نَدامايَ",
+      "head": "نَديم",
+      "root": "ن د م",
+      "meaning": "Companions at a drinking gathering."
+    },
+    "48.1.4": {
+      "word": "وَقَينَةٌ",
+      "head": "قَينَة",
+      "root": "ق ي ن",
+      "meaning": "A slave-woman who sings here; the word can have a broader sense elsewhere."
+    },
+    "48.2.4": {
+      "word": "بُردٍ",
+      "head": "بُرد",
+      "root": "ب ر د",
+      "meaning": "A woven, patterned cloak."
+    },
+    "48.2.5": {
+      "word": "وَمُجسَدِ",
+      "head": "مُجسَد",
+      "root": "ج س د",
+      "meaning": "A saffron-dyed or deeply coloured garment."
+    },
+    "49.1.2-3": {
+      "word": "قِطابُ الجَيبِ",
+      "head": "قِطاب الجَيب",
+      "meaning": "The opening where the dress meets around the neck."
+    },
+    "49.2.1-2": {
+      "word": "بِجَسِّ النَّدامى",
+      "head": "جَسّ النَّدامى",
+      "meaning": "The companions' touch; al-Tabrizi also records an interpretation involving their requests for songs."
+    },
+    "49.2.3-4": {
+      "word": "بَضَّةُ المُتَجَرَّدِ",
+      "head": "بَضَّة المُتَجَرَّد",
+      "meaning": "Soft-skinned where her body is uncovered."
+    },
+    "50.1.5": {
+      "word": "اِنبَرَت",
+      "head": "اِنبَرى",
+      "root": "ب ر ي",
+      "meaning": "Came forward or began to sing."
+    },
+    "50.2.1-2": {
+      "word": "عَلى رِسلِها",
+      "head": "عَلى رِسلِها",
+      "meaning": "“At her ease”: gently and without haste."
+    },
+    "50.2.3": {
+      "word": "مَطروفَةً",
+      "head": "مَطروفَة",
+      "root": "ط ر ف",
+      "meaning": "Languid-eyed, in one of the commentaries' explanations."
+    },
+    "51.1.2": {
+      "word": "رَجَّعَت",
+      "head": "رَجَّعَ",
+      "root": "ر ج ع",
+      "meaning": "Trilled or modulated her voice in repeated notes."
+    },
+    "51.2.2": {
+      "word": "أَظآرٍ",
+      "head": "ظِئر",
+      "root": "ظ أ ر",
+      "meaning": "Foster-camels attached to a calf they nurse. The acoustic distinction between za and dad remains uncertain; the meaningful form with za in both commentaries is retained."
+    },
+    "51.2.4-5": {
+      "word": "رُبَعٍ رَدي",
+      "head": "رُبَع رَدي",
+      "meaning": "A spring-born camel calf that has died."
+    },
+    "52.1.3": {
+      "word": "تَشرابي",
+      "head": "تَشراب",
+      "root": "ش ر ب",
+      "meaning": "Repeated or habitual drinking."
+    },
+    "52.2.3-4": {
+      "word": "طَريفي وَمُتلَدي",
+      "head": "طَريف وَمُتلَد",
+      "meaning": "Newly acquired wealth and inherited possessions."
+    },
+    "53.1.3": {
+      "word": "تَحامَتني",
+      "head": "تَحامى",
+      "root": "ح م ي",
+      "meaning": "Avoided and kept away from me."
+    },
+    "53.2.4": {
+      "word": "المُعَبَّدِ",
+      "head": "المُعَبَّد",
+      "root": "ع ب د",
+      "meaning": "A mangy camel isolated from the herd, often treated with tar."
+    },
+    "54.1.2-3": {
+      "word": "بَني غَبراءَ",
+      "head": "بَنو غَبراء",
+      "meaning": "“Children of the dusty earth”: poor people and wanderers."
+    },
+    "54.2.4": {
+      "word": "الطِّرافِ",
+      "head": "الطِّراف",
+      "root": "ط ر ف",
+      "meaning": "A leather tent associated with the prosperous."
+    },
+    "55.1.3": {
+      "word": "الزّاجِري",
+      "head": "الزّاجِر",
+      "root": "ز ج ر",
+      "meaning": "The person restraining or reproaching him, a reading recorded by al-Tabrizi."
+    },
+    "55.1.5": {
+      "word": "الوَغى",
+      "head": "الوَغى",
+      "root": "و غ ي",
+      "meaning": "Battle; originally the mingled noise of fighting."
+    },
+    "55.2.6": {
+      "word": "مُخلِدي",
+      "head": "مُخلِد",
+      "root": "خ ل د",
+      "meaning": "One who can make me live for ever."
+    },
+    "56.1.6": {
+      "word": "مَنِيَّتي",
+      "head": "مَنِيَّة",
+      "root": "م ن ي",
+      "meaning": "The appointed death."
+    },
+    "56.2.2": {
+      "word": "أُبادِرها",
+      "head": "بادَرَ",
+      "root": "ب د ر",
+      "meaning": "Act before death arrives, using what I possess."
+    },
+    "57.2.1": {
+      "word": "وَجَدِّكَ",
+      "head": "جَدّ",
+      "root": "ج د د",
+      "meaning": "An oath by the addressee's fortune or standing; other interpretations refer to an ancestor."
+    },
+    "57.2.6": {
+      "word": "عُوَّدي",
+      "head": "عُوَّد",
+      "root": "ع و د",
+      "meaning": "Visitors at his sickbed, or those gathered when he dies."
+    },
+    "58.1.3": {
+      "word": "العاذِلاتِ",
+      "head": "عاذِلَة",
+      "root": "ع ذ ل",
+      "meaning": "Women reproaching him for drinking and spending."
+    },
+    "58.2.1": {
+      "word": "كُمَيتٍ",
+      "head": "كُمَيت",
+      "root": "ك م ت",
+      "meaning": "Dark reddish wine."
+    },
+    "58.2.4": {
+      "word": "تُعلَ",
+      "head": "عُلَّ",
+      "root": "ع ل ل",
+      "meaning": "Is mixed or topped up with water."
+    },
+    "59.1.4": {
+      "word": "المُضافُ",
+      "head": "المُضاف",
+      "root": "ض ي ف",
+      "meaning": "Someone pressed by danger into seeking help."
+    },
+    "59.1.5": {
+      "word": "مُحَنَّباً",
+      "head": "مُحَنَّب",
+      "root": "ح ن ب",
+      "meaning": "A horse with the curved limb formation prized for running."
+    },
+    "59.2.1-2": {
+      "word": "كَسيدِ الغَضا",
+      "head": "سيد الغَضا",
+      "meaning": "“A ghada-wolf”: a wolf among ghada trees, proverbial for its fierce spring."
+    },
+    "59.2.4": {
+      "word": "المُتَوَرِّدِ",
+      "head": "المُتَوَرِّد",
+      "root": "و ر د",
+      "meaning": "Seeking water to drink."
+    },
+    "60.1.3": {
+      "word": "الدَّجنِ",
+      "head": "الدَّجن",
+      "root": "د ج ن",
+      "meaning": "Overcast weather, sometimes with light rain."
+    },
+    "60.2.1": {
+      "word": "بِبَهكَنَةٍ",
+      "head": "بَهكَنَة",
+      "root": "ب ه ك ن",
+      "meaning": "A full-formed, softly built woman."
+    },
+    "61.1.2": {
+      "word": "البُرينَ",
+      "head": "بُرَة",
+      "root": "ب ر و",
+      "meaning": "Anklets or rings of jewellery."
+    },
+    "61.1.3": {
+      "word": "وَالدَّماليجَ",
+      "head": "دُملُج",
+      "meaning": "Bracelets or armlets."
+    },
+    "61.2.2": {
+      "word": "عُشَرٍ",
+      "head": "عُشَر",
+      "meaning": "Ushar: a shrub with smooth, soft stems."
+    },
+    "61.2.4": {
+      "word": "خِروَعٍ",
+      "head": "خِروَع",
+      "meaning": "Khirwa': the castor-oil plant, known here for its smooth stem."
+    },
+    "61.2.6": {
+      "word": "يُخَضَّدِ",
+      "head": "خُضِّدَ",
+      "root": "خ ض د",
+      "meaning": "Is bent or broken."
+    },
+    "62.1.3": {
+      "word": "هامَتي",
+      "head": "هامَة",
+      "root": "ه و م",
+      "meaning": "My head; here standing for his living self."
+    },
+    "62.2.5": {
+      "word": "مُصَرَّدِ",
+      "head": "مُصَرَّد",
+      "root": "ص ر د",
+      "meaning": "Scant and grudged, insufficient to satisfy thirst."
+    },
+    "63.2.6": {
+      "word": "الصَّدي",
+      "head": "الصَّدي",
+      "root": "ص د ي",
+      "meaning": "The thirsty one. The commentaries also discuss associations of sada with the dead in other readings."
+    },
+    "64.1.3": {
+      "word": "نَحّامٍ",
+      "head": "نَحّام",
+      "root": "ن ح م",
+      "meaning": "A miser who clears his throat or groans when asked to give."
+    },
+    "64.2.2": {
+      "word": "غَوِيٍّ",
+      "head": "غَوِيّ",
+      "root": "غ و ي",
+      "meaning": "A heedless follower of pleasure."
+    },
+    "65.1.2": {
+      "word": "جُثوَتَينِ",
+      "head": "جُثوَة",
+      "root": "ج ث و",
+      "meaning": "Two heaps or mounds of earth."
+    },
+    "65.2.1-2": {
+      "word": "صَفائِحُ صُمٌّ",
+      "head": "صَفائِح صُمّ",
+      "meaning": "Broad, solid stone slabs."
+    },
+    "66.1.3": {
+      "word": "يَعتامُ",
+      "head": "اِعتامَ",
+      "root": "ع ي م",
+      "meaning": "Selects or chooses."
+    },
+    "66.2.1": {
+      "word": "عَقيلَةَ",
+      "head": "عَقيلَة",
+      "root": "ع ق ل",
+      "meaning": "The choicest, most treasured part of something."
+    },
+    "66.2.3-4": {
+      "word": "الفاحِشِ المُتَشَدِّدِ",
+      "head": "الفاحِش المُتَشَدِّد",
+      "meaning": "The harsh, grasping miser."
+    },
+    "67.2.5": {
+      "word": "يَنفَدِ",
+      "head": "نَفِدَ",
+      "root": "ن ف د",
+      "meaning": "Runs out or is exhausted."
+    },
+    "68.2.1": {
+      "word": "لَكَالطِّوَلِ",
+      "head": "الطِّوَل",
+      "root": "ط و ل",
+      "meaning": "A long tether allowing an animal to graze within its reach."
+    },
+    "68.2.3": {
+      "word": "وَثِنياهُ",
+      "head": "ثِني",
+      "root": "ث ن ي",
+      "meaning": "Its two ends, or the folded part held by the keeper."
+    },
+    "69.1.6": {
+      "word": "مالِكاً",
+      "head": "مالِك",
+      "meaning": "Malik: Tarafa's cousin, addressed in the grievance over family loyalty."
+    },
+    "70.2.5-7": {
+      "word": "قُرطُ بنُ أَعبَدِ",
+      "head": "قُرط بن أَعبَد",
+      "meaning": "Qurt ibn A'bad: named in the commentary as a man who reproached Tarafa."
+    },
+    "71.2.4-5": {
+      "word": "رَمسِ مُلحَدِ",
+      "head": "رَمس مُلحَد",
+      "meaning": "A grave with a side niche for the body."
+    },
+    "72.2.1": {
+      "word": "نَشَدتُ",
+      "head": "نَشَدَ",
+      "root": "ن ش د",
+      "meaning": "Searched for a lost animal or possession. The decoders lose the sh sound here, and the consonant remains acoustically uncertain; the meaningful reading of both commentaries is retained."
+    },
+    "72.2.4": {
+      "word": "حَمولَةَ",
+      "head": "حَمولَة",
+      "root": "ح م ل",
+      "meaning": "Camels used to carry loads."
+    },
+    "72.2.5": {
+      "word": "مَعبَدِ",
+      "head": "مَعبَد",
+      "meaning": "Ma'bad: Tarafa's brother, whose lost camels figure in the commentaries' account."
+    },
+    "73.1.1-2": {
+      "word": "وَقَرَّبتُ بِالقُربى",
+      "head": "قَرَّبَ بِالقُربى",
+      "meaning": "“I drew near through kinship”: appealed to the obligations of family relationship."
+    },
+    "73.2.4": {
+      "word": "لِلنَّكيثَةِ",
+      "head": "النَّكيثَة",
+      "root": "ن ك ث",
+      "meaning": "The utmost exertion, a test of endurance or resolve."
+    },
+    "74.1.3": {
+      "word": "لِلجُلّى",
+      "head": "الجُلّى",
+      "root": "ج ل ل",
+      "meaning": "A grave event or undertaking."
+    },
+    "75.1.3": {
+      "word": "بِالقَذعِ",
+      "head": "القَذع",
+      "root": "ق ذ ع",
+      "meaning": "With foul abuse or insulting speech."
+    },
+    "75.2.2-3": {
+      "word": "حِياضِ المَوتِ",
+      "head": "حِياض المَوت",
+      "meaning": "“Death's pools”: places of destruction, imagined as water to be drunk."
+    },
+    "76.2.3": {
+      "word": "بِالشَّكاةِ",
+      "head": "الشَّكاة",
+      "root": "ش ك و",
+      "meaning": "With complaint and accusation."
+    },
+    "76.2.4": {
+      "word": "وَمُطرَدي",
+      "head": "مُطرَد",
+      "root": "ط ر د",
+      "meaning": "My expulsion or being made an outcast."
+    },
+    "77.1.3": {
+      "word": "مَولايَ",
+      "head": "مَولى",
+      "root": "و ل ي",
+      "meaning": "My kinsman and expected protector, not my owner in this context."
+    },
+    "77.2.4": {
+      "word": "لَأَنظَرَني",
+      "head": "أَنظَرَ",
+      "root": "ن ظ ر",
+      "meaning": "Would have granted me time or respite."
+    },
+    "78.2.3": {
+      "word": "وَالتَّسآلِ",
+      "head": "التَّسآل",
+      "root": "س أ ل",
+      "meaning": "Repeated asking or petitioning."
+    },
+    "78.2.6": {
+      "word": "مُفتَدي",
+      "head": "مُفتَدٍ",
+      "root": "ف د ي",
+      "meaning": "One who buys his own release with a ransom."
+    },
+    "79.1.5": {
+      "word": "مَضاضَةً",
+      "head": "مَضاضَة",
+      "root": "م ض ض",
+      "meaning": "Bitter pain. Al-Tabrizi records an attribution of this bayt to Adi ibn Zayd while transmitting it in the ode."
+    },
+    "79.2.5-6": {
+      "word": "الحُسامِ المُهَنَّدِ",
+      "head": "حُسام مُهَنَّد",
+      "meaning": "A keen Indian sword."
+    },
+    "80.2.6": {
+      "word": "ضَرغَدِ",
+      "head": "ضَرغَد",
+      "meaning": "Darghad: a mountain or lava tract in Ghatafan territory, according to differing explanations."
+    },
+    "81.1.5-7": {
+      "word": "قَيسَ بنَ خالِدٍ",
+      "head": "قَيس بن خالِد",
+      "meaning": "Qays ibn Khalid: a man of Shayban, cited as an example of wealth and sons."
+    },
+    "81.2.5-7": {
+      "word": "عَمرَو بنَ مَرثَدِ",
+      "head": "عَمرو بن مَرثَد",
+      "meaning": "Amr ibn Marthad: a cousin of Tarafa, described as wealthy and the father of many sons."
+    },
+    "82.2.4": {
+      "word": "لِمُسَوَّدِ",
+      "head": "مُسَوَّد",
+      "root": "س و د",
+      "meaning": "To an acknowledged chief: the sons are chiefs born to a chief."
+    },
+    "83.1.3": {
+      "word": "الضَّربُ",
+      "head": "الضَّرب",
+      "root": "ض ر ب",
+      "meaning": "Lean and lightly built."
+    },
+    "83.2.1": {
+      "word": "خَشاشٌ",
+      "head": "خَشاش",
+      "root": "خ ش ش",
+      "meaning": "Quick and penetrating in action and judgement."
+    },
+    "84.1.1": {
+      "word": "وَآلَيتُ",
+      "head": "آلى",
+      "root": "أ ل و",
+      "meaning": "Swore an oath."
+    },
+    "84.1.4": {
+      "word": "كَشحي",
+      "head": "كَشح",
+      "root": "ك ش ح",
+      "meaning": "My flank, between ribs and hip."
+    },
+    "84.1.5": {
+      "word": "بِطانَةً",
+      "head": "بِطانَة",
+      "root": "ب ط ن",
+      "meaning": "A garment's inner lining; the sword is kept that close to his side."
+    },
+    "84.2.1": {
+      "word": "لِعَضبٍ",
+      "head": "عَضب",
+      "root": "ع ض ب",
+      "meaning": "A sharp, cutting sword."
+    },
+    "85.1.1-2": {
+      "word": "أَخي ثِقَةٍ",
+      "head": "أَخو ثِقَة",
+      "meaning": "“A trusted brother”: the sword as a dependable companion."
+    },
+    "85.1.6": {
+      "word": "ضَريبَةٍ",
+      "head": "ضَريبَة",
+      "root": "ض ر ب",
+      "meaning": "The object struck by the blade."
+    },
+    "85.2.6": {
+      "word": "قَدي",
+      "head": "قَدي",
+      "meaning": "“Enough” or “already done”: the answer arrives when the cut is complete."
+    },
+    "86.2.6": {
+      "word": "بِمِعضَدِ",
+      "head": "مِعضَد",
+      "root": "ع ض د",
+      "meaning": "A tool for lopping branches, contrasted with a keen fighting sword."
+    },
+    "87.2.3": {
+      "word": "بَلَّت",
+      "head": "بَلَّ",
+      "root": "ب ل ل",
+      "meaning": "Secured or gained possession, not became wet."
+    },
+    "87.2.4": {
+      "word": "بِقائِمِهِ",
+      "head": "قائِم",
+      "root": "ق و م",
+      "meaning": "The sword's hilt."
+    },
+    "88.1.1": {
+      "word": "وَبَركٍ",
+      "head": "بَرك",
+      "root": "ب ر ك",
+      "meaning": "A herd of kneeling camels."
+    },
+    "88.1.2": {
+      "word": "هُجودٍ",
+      "head": "هُجود",
+      "root": "ه ج د",
+      "meaning": "Asleep."
+    },
+    "88.2.1": {
+      "word": "بَواديَها",
+      "head": "بَوادي",
+      "root": "ب د و",
+      "meaning": "Its exposed or outlying beasts in the performed reading. Al-Tabrizi has nawādiha, its strays, and also records hawādiha, its leaders."
+    },
+    "88.2.4": {
+      "word": "مُجَرَّدِ",
+      "head": "مُجَرَّد",
+      "root": "ج ر د",
+      "meaning": "Drawn from its sheath."
+    },
+    "89.1.2": {
+      "word": "كَهاةٌ",
+      "head": "كَهاة",
+      "meaning": "Kahat: a large, mature she-camel."
+    },
+    "89.1.4": {
+      "word": "خَيفٍ",
+      "head": "خَيف",
+      "root": "خ ي ف",
+      "meaning": "The udder's skin or pouch, here indicating a large udder."
+    },
+    "89.1.5": {
+      "word": "جُلالَةٌ",
+      "head": "جُلالَة",
+      "root": "ج ل ل",
+      "meaning": "Large-bodied."
+    },
+    "89.2.3": {
+      "word": "كَالوَبيلِ",
+      "head": "الوَبيل",
+      "root": "و ب ل",
+      "meaning": "A heavy staff or thick wooden implement."
+    },
+    "89.2.4": {
+      "word": "يَلَندَدِ",
+      "head": "يَلَندَد",
+      "root": "ل د د",
+      "meaning": "Fiercely argumentative and stubborn."
+    },
+    "90.1.3": {
+      "word": "تَرَّ",
+      "head": "تَرَّ",
+      "root": "ت ر ر",
+      "meaning": "Was severed and fell away."
+    },
+    "90.1.4": {
+      "word": "الوَظيفُ",
+      "head": "الوَظيف",
+      "root": "و ظ ف",
+      "meaning": "The shank bone above the hoof."
+    },
+    "90.2.6": {
+      "word": "بِمُؤيِدِ",
+      "head": "مُؤيِد",
+      "root": "أ ي د",
+      "meaning": "A grave or appalling deed."
+    },
+    "91.2.2": {
+      "word": "عَلَيكُم",
+      "meaning": "Upon you, addressing the group in the performance. Both commentaries print “upon us”."
+    },
+    "92.2.3-4": {
+      "word": "قاصِيَ البَركِ",
+      "head": "قاصي البَرك",
+      "meaning": "The herd's straggling camels, to be restrained before more slaughter or dispersal."
+    },
+    "93.1.2": {
+      "word": "الإِماءُ",
+      "head": "أَمَة",
+      "meaning": "Enslaved women preparing the food in this scene."
+    },
+    "93.1.3": {
+      "word": "يَمتَلِلنَ",
+      "head": "اِمتَلَّ",
+      "root": "م ل ل",
+      "meaning": "Roast in hot ashes."
+    },
+    "93.1.4": {
+      "word": "حُوارَها",
+      "head": "حُوار",
+      "root": "ح و ر",
+      "meaning": "Her young camel calf."
+    },
+    "93.2.3": {
+      "word": "بِالسَّديفِ",
+      "head": "السَّديف",
+      "root": "س د ف",
+      "meaning": "Slices of camel hump or fat."
+    },
+    "93.2.4": {
+      "word": "المُسَرهَدِ",
+      "head": "المُسَرهَد",
+      "root": "س ر ه د",
+      "meaning": "Plump and richly fatty."
+    },
+    "94.1.3": {
+      "word": "فَانعَيني",
+      "head": "اِنعَي",
+      "root": "ن ع ي",
+      "meaning": "Announce my death and speak of my qualities in mourning."
+    },
+    "94.2.3": {
+      "word": "الجَيبَ",
+      "head": "الجَيب",
+      "root": "ج ي ب",
+      "meaning": "The opening of the dress at the neck; tearing it is a mourning gesture represented in the poem."
+    },
+    "94.2.5-6": {
+      "word": "اِبنَةَ مَعبَدِ",
+      "head": "اِبنَة مَعبَد",
+      "meaning": "The addressed “daughter of Ma'bad”; explanations of her relationship differ, and the bayt gives no personal name."
+    },
+    "95.2.4": {
+      "word": "غَنائي",
+      "head": "غَناء",
+      "root": "غ ن ي",
+      "meaning": "My effective service or contribution, not singing."
+    },
+    "96.2.4": {
+      "word": "مُلَهَّدِ",
+      "head": "مُلَهَّد",
+      "root": "ل ه د",
+      "meaning": "Pushed about, humiliated or roughly treated."
+    },
+    "97.1.3": {
+      "word": "وَغلاً",
+      "head": "وَغل",
+      "root": "و غ ل",
+      "meaning": "An intruder or man without established standing among the group."
+    },
+    "97.2.4": {
+      "word": "وَالمُتَوَحِّدِ",
+      "head": "المُتَوَحِّد",
+      "root": "و ح د",
+      "meaning": "Someone acting alone, without supporters."
+    },
+    "98.2.4": {
+      "word": "وَمَحتِدي",
+      "head": "مَحتِد",
+      "root": "ح ت د",
+      "meaning": "My origin or lineage."
+    },
+    "99.1.5": {
+      "word": "بِغُمَّةٍ",
+      "head": "غُمَّة",
+      "root": "غ م م",
+      "meaning": "An obscurity or perplexity that causes distress."
+    },
+    "99.2.5": {
+      "word": "بِسَرمَدِ",
+      "head": "سَرمَد",
+      "root": "س ر م د",
+      "meaning": "Endlessly prolonged."
+    },
+    "100.1.5": {
+      "word": "عِراكِها",
+      "head": "عِراك",
+      "root": "ع ر ك",
+      "meaning": "The press of battle; the feminine pronoun refers to the understood fighting."
+    },
+    "100.2.3": {
+      "word": "عَوراتِهِ",
+      "head": "عَورَة",
+      "root": "ع و ر",
+      "meaning": "Exposed or vulnerable positions during the day's fighting."
+    },
+    "101.1.6": {
+      "word": "الرَّدى",
+      "head": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "101.2.4": {
+      "word": "الفَرائِصُ",
+      "head": "فَريصَة",
+      "root": "ف ر ص",
+      "meaning": "The flesh near the shoulder and flank, seen to quiver in fear."
+    },
+    "102.1.3-4": {
+      "word": "أَعدادَ النُّفوسِ",
+      "head": "عِدّ",
+      "root": "ع د د",
+      "meaning": "Unfailing water sources, plural of idd. Al-Zawzani explains death as water every soul must reach, not as a numerical count of souls."
+    },
+    "103.2.5": {
+      "word": "تُزَوِّدِ",
+      "head": "زَوَّدَ",
+      "root": "ز و د",
+      "meaning": "Supply travel provisions; here a messenger not commissioned to bring the news."
+    },
+    "104.1.5-6": {
+      "word": "تَبِع لَهُ",
+      "head": "باعَ",
+      "root": "ب ي ع",
+      "meaning": "Buy for him; the verb for selling is used here in the reciprocal sense of buying."
+    },
+    "104.2.1": {
+      "word": "بَتاتاً",
+      "head": "بَتات",
+      "root": "ب ت ت",
+      "meaning": "A traveller's gear or supplies."
+    },
+    "58.2.3": {
+      "word": "ما",
+      "meaning": "A particle present in both commentaries and needed by the metre. It appears omitted in the performance: neither full nor clipped transcription, nor the phone trace, recovers it. It is restored as an explicit correction."
+    },
+    "46.2.4-5": {
+      "word": "ذا غِنىً",
+      "head": "ذو غِنىً",
+      "meaning": "Having no need of it, the performed wording. Al-Tabrizi prints ghaniyan, with the same meaning."
+    },
+    "73.2.3": {
+      "word": "عَهدٌ",
+      "head": "عَهد",
+      "root": "ع ه د",
+      "meaning": "A pledge or obligation, the performed word. Both commentaries print amr, an affair, instead."
+    }
+  }
+}
