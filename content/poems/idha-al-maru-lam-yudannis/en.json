@@ -1,0 +1,510 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "If a man's honour is unstained by baseness",
+  "intro": "Al-Tabrizi attributes this poem to al-Samaw'al, while al-Marzuqi first names Abd al-Malik ibn Abd al-Rahim al-Harithi; the disagreement is already present in the older sources. It begins with character and self-restraint, then answers a taunt about small numbers with images of protection, courage, hospitality and enduring leadership. Osama al-Nahari recites twenty-three bayts, including the al-Ablaq verse preserved in the diwan's supplement and a closing bayt al-Tabrizi specifically assigns to al-Harithi. This edition keeps the familiar attribution used by the recording while making its limits explicit.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "If a man's honour is unstained by baseness,",
+        "every cloak he wears is beautiful."
+      ],
+      "sharh": "Character gives outward appearance its value. The cloak may be read literally, or, as al-Marzuqi suggests, as an image for the deeds through which a person becomes known."
+    },
+    "2": {
+      "translation": [
+        "If he will not impose hardship upon himself,",
+        "there is no path to honourable praise."
+      ],
+      "sharh": "Honour requires self-restraint and the willingness to undertake difficult duties. Both commentaries distinguish this discipline from meekly accepting another person's oppression."
+    },
+    "3": {
+      "translation": [
+        "She taunts us that our numbers are few;",
+        "I tell her, “The noble are few.”"
+      ],
+      "sharh": "He accepts the numerical fact while rejecting her judgement of it. The answer shifts the measure of a people from quantity to the rarity of noble conduct."
+    },
+    "4": {
+      "translation": [
+        "Those whose descendants are like us are never few:",
+        "young men striving for greatness, and mature men."
+      ],
+      "sharh": "The ancestors survive through worthy descendants rather than sheer numbers. Young and mature men together sustain the inherited reputation."
+    },
+    "5": {
+      "translation": [
+        "Our fewness does not harm us: our protected neighbour",
+        "is secure; the many leave their neighbour humbled."
+      ],
+      "sharh": "The boast is tested by the safety offered to a person under their protection. A small community that fulfils this obligation surpasses a larger one that cannot."
+    },
+    "6": {
+      "translation": [
+        "We have a mountain where those we protect may dwell,",
+        "unassailable, sending the gaze back weary."
+      ],
+      "sharh": "The height and strength of the mountain embody secure protection. Al-Marzuqi reads it as an image of honour; al-Tabrizi also records the fortress interpretation made explicit in this recording's eighth bayt."
+    },
+    "7": {
+      "translation": [
+        "Its root is anchored beneath the earth; above it",
+        "a tall, unreachable branch rises to the stars."
+      ],
+      "sharh": "Firm roots and an unreachable summit express stability and eminence. The mountain takes on the language of a tree, joining depth below ground to height above it."
+    },
+    "8": {
+      "translation": [
+        "It is peerless al-Ablaq, whose fame has spread,",
+        "beyond the reach of anyone who seeks it."
+      ],
+      "sharh": "The named fortress gives a physical location to the preceding image of protection. This bayt appears in the diwan's supplement, while the two consulted Hamasa commentaries pass directly from the mountain to the martial boast."
+    },
+    "9": {
+      "translation": [
+        "We are a people who find no shame in being killed,",
+        "though Amir and Salul consider it shameful."
+      ],
+      "sharh": "The speaker claims that his people value steadfastness above survival and casts their rivals in the opposite role. This is partisan tribal boasting, not an independent account of either community."
+    },
+    "10": {
+      "translation": [
+        "Our love of death brings our allotted ends nearer;",
+        "their lifespans hate it, and so grow long."
+      ],
+      "sharh": "Risk in battle shortens the lives of his own people, while caution prolongs their rivals' lives. The second half personifies their allotted lifespans as disliking death."
+    },
+    "11": {
+      "translation": [
+        "No chief of ours has died a natural death;",
+        "no slain man of ours, anywhere, goes unavenged."
+      ],
+      "sharh": "Martial courage is joined to the obligation of vengeance. The absolute claims belong to the poem's idealised self-portrait, rather than a count of how every chief died."
+    },
+    "12": {
+      "translation": [
+        "Our lifeblood flows along the edges of blades;",
+        "it flows on nothing but those blades."
+      ],
+      "sharh": "“Souls” here carries the old sense of lifeblood. The repeated sword-edge image presents their deaths as open combat, a form of death the speaker regards as honourable."
+    },
+    "13": {
+      "translation": [
+        "We stayed clear, unclouded; our stock was kept pure",
+        "by mothers who bore us nobly, and fathers."
+      ],
+      "sharh": "Clear water becomes an image for the speaker's claim of distinguished ancestry on both sides. Mothers and fathers share in the inherited standing he celebrates."
+    },
+    "14": {
+      "translation": [
+        "We rose into the finest backs; in due time",
+        "a descent brought us into the finest wombs."
+      ],
+      "sharh": "Backs and wombs refer to fathers and mothers in the account of generation. The movement between them repeats the claim to honour on both sides of the family."
+    },
+    "15": {
+      "translation": [
+        "We are like rainwater: among our stock",
+        "none is dull, and none is counted miserly."
+      ],
+      "sharh": "The rainwater image continues the claim of purity, while the blunt blade supplies an image for ineffectiveness. Courage and generosity are presented as qualities shared by everyone."
+    },
+    "16": {
+      "translation": [
+        "We challenge others' words whenever we wish;",
+        "they do not challenge ours when we speak."
+      ],
+      "sharh": "Authority in speech complements military strength. He claims that others defer to his people's judgement while his people remain free to question theirs."
+    },
+    "17": {
+      "translation": [
+        "When one chief of ours departs, another rises,",
+        "ready to speak noble words and act on them."
+      ],
+      "sharh": "Leadership survives the loss of an individual because another can fulfil its obligations. The paired intensive forms stress the agreement between noble speech and action."
+    },
+    "18": {
+      "translation": [
+        "No fire of ours is quenched before a night visitor;",
+        "no guest among those lodging with us speaks ill of us."
+      ],
+      "sharh": "The fire guides travellers and signals a welcome at night. The guest's good report supplies evidence for generosity beyond the speaker's own claims."
+    },
+    "19": {
+      "translation": [
+        "Our battle-days are famous among our enemies,",
+        "with well-known blazes and white markings at the feet."
+      ],
+      "sharh": "The victories are imagined as horses recognisable by white facial blazes and white lower legs. The image gives their reputation visible, distinguishing marks."
+    },
+    "20": {
+      "translation": [
+        "Our swords, in every east and west,",
+        "bear notches from striking armoured fighters."
+      ],
+      "sharh": "Damage to the blades is evidence of service, rather than failure. Armoured opponents make the encounters formidable, and east and west suggest their wide reach."
+    },
+    "21": {
+      "translation": [
+        "Their blades are accustomed never to be drawn",
+        "and sheathed again until a host is overrun."
+      ],
+      "sharh": "The boast concerns weapons used to complete an encounter, not merely displayed. The group defeated is a host or band, which need not all descend from a single ancestor."
+    },
+    "22": {
+      "translation": [
+        "Ask people about us and them, if you do not know;",
+        "the informed and the ignorant are not alike."
+      ],
+      "sharh": "He returns to the woman who mocked their numbers and invites outside testimony. Public knowledge is offered as confirmation of the qualities he has listed."
+    },
+    "23": {
+      "translation": [
+        "Banu al-Rayyan are the pivot of their people;",
+        "their millstone turns and circles about them."
+      ],
+      "sharh": "The millstone needs its central pin, as the people are said to need these leaders. The recording's al-Rayyan is an attested variant; both commentaries print al-Dayyan, and al-Tabrizi specifically attributes this closing bayt to al-Harithi."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "يَدنَس",
+      "head": "دَنِسَ",
+      "root": "د ن س",
+      "meaning": "Becomes stained or dishonoured. The recording supports the intransitive form, with honour as its subject."
+    },
+    "1.1.6": {
+      "word": "اللُّؤمِ",
+      "head": "لُؤم",
+      "root": "ل ء م",
+      "meaning": "Baseness of character, including miserliness and conduct beneath one's honour."
+    },
+    "1.1.7": {
+      "word": "عِرضُهُ",
+      "head": "عِرض",
+      "root": "ع ر ض",
+      "meaning": "Honour or reputation: the part of a person's standing exposed to praise or blame."
+    },
+    "1.2.2": {
+      "word": "رِداءٍ",
+      "head": "رِداء",
+      "root": "ر د ي",
+      "meaning": "Rida': a cloak worn over the shoulders. Al-Marzuqi reads it here as an image for a person's deeds."
+    },
+    "2.1.7": {
+      "word": "ضَيمَها",
+      "head": "ضَيم",
+      "root": "ض ي م",
+      "meaning": "Hardship imposed on oneself in fulfilling honourable obligations, rather than submitting to others' humiliation."
+    },
+    "3.1.1": {
+      "word": "تُعَيِّرُنا",
+      "head": "عَيَّرَ",
+      "root": "ع ي ر",
+      "meaning": "Taunts or reproaches someone for an alleged fault."
+    },
+    "3.1.4": {
+      "word": "عَديدُنا",
+      "head": "عَديد",
+      "root": "ع د د",
+      "meaning": "The number of people in a group."
+    },
+    "4.1.5": {
+      "word": "بَقاياهُ",
+      "head": "بَقايا",
+      "root": "ب ق ي",
+      "meaning": "Those who remain: here the descendants who carry on their ancestors' standing."
+    },
+    "4.2.2": {
+      "word": "تَسامى",
+      "head": "تَسامى",
+      "root": "س م و",
+      "meaning": "Strive upwards for distinction. Here the form is a present-tense verb shortened from tatasama."
+    },
+    "4.2.4": {
+      "word": "وَكُهولُ",
+      "head": "كَهل",
+      "root": "ك ه ل",
+      "meaning": "Men beyond youth, in mature adulthood."
+    },
+    "5.1.5": {
+      "word": "وَجارُنا",
+      "head": "جار",
+      "root": "ج و ر",
+      "meaning": "A person under the tribe's protection, rather than merely someone living nearby."
+    },
+    "6.1.3": {
+      "word": "يَحتَلُّهُ",
+      "head": "اِحتَلَّ",
+      "root": "ح ل ل",
+      "meaning": "Dwells or takes up residence; it does not carry the modern sense of military occupation here."
+    },
+    "6.1.5": {
+      "word": "نُجيرُهُ",
+      "head": "أَجارَ",
+      "root": "ج و ر",
+      "meaning": "Grant refuge and protection against a pursuer."
+    },
+    "6.2.1": {
+      "word": "مَنيعٌ",
+      "head": "مَنيع",
+      "root": "م ن ع",
+      "meaning": "Unassailable, protected against those seeking to reach it."
+    },
+    "6.2.3": {
+      "word": "الطَّرفَ",
+      "head": "طَرف",
+      "root": "ط ر ف",
+      "meaning": "The gaze, or the eye that looks."
+    },
+    "6.2.5": {
+      "word": "كَليلُ",
+      "head": "كَليل",
+      "root": "ك ل ل",
+      "meaning": "Weary or blunted: the gaze fails to reach the summit."
+    },
+    "7.1.1": {
+      "word": "رَسا",
+      "head": "رَسا",
+      "root": "ر س و",
+      "meaning": "Became firmly anchored or established."
+    },
+    "7.1.4": {
+      "word": "الثَّرى",
+      "head": "ثَرى",
+      "root": "ث ر ي",
+      "meaning": "Moist earth; here the ground beneath the mountain."
+    },
+    "8.1.2-3": {
+      "word": "الأَبلَقُ الفَردُ",
+      "head": "الأَبلَق الفَرد",
+      "meaning": "Al-Ablaq al-Fard: the fortress at Tayma associated with al-Samaw'al. This bayt is in the diwan's supplement, outside the text in the two Hamasa commentaries."
+    },
+    "9.1.6": {
+      "word": "سُبَّةً",
+      "head": "سُبَّة",
+      "root": "س ب ب",
+      "meaning": "A disgrace used to reproach someone."
+    },
+    "9.2.4": {
+      "word": "عامِرٌ",
+      "head": "عامِر",
+      "meaning": "Amir: a tribe named as a rival in this boast. The poem's taunt is not independent historical evidence about its people."
+    },
+    "9.2.5": {
+      "word": "وَسَلولُ",
+      "head": "سَلول",
+      "meaning": "Salul: the tribe placed alongside Amir as a rival in the speaker's boast."
+    },
+    "10.1.4": {
+      "word": "آجالَنا",
+      "head": "أَجَل",
+      "root": "ء ج ل",
+      "meaning": "The appointed ends of our lives."
+    },
+    "11.1.5-6": {
+      "word": "حَتفَ أَنفِهِ",
+      "head": "حَتف أَنفِهِ",
+      "meaning": "“The death of his own nose”: natural death, rather than death by violence."
+    },
+    "11.2.2": {
+      "word": "طُلَّ",
+      "head": "طُلَّ",
+      "root": "ط ل ل",
+      "meaning": "Had his blood go unavenged. The verb is passive."
+    },
+    "12.1.4": {
+      "word": "الظُّباتِ",
+      "head": "ظُبَة",
+      "root": "ظ ب ي",
+      "meaning": "Sword edges, standing here for the blades or their cutting portions. Clip decoders confuse the dental consonant and ending; independent phones do not settle the initial consonant. The written witnesses support the retained form."
+    },
+    "12.1.5": {
+      "word": "نُفوسُنا",
+      "head": "نَفس",
+      "root": "ن ف س",
+      "meaning": "Our lifeblood. Nafs can mean blood as well as soul or self in older usage."
+    },
+    "12.2.4": {
+      "word": "الظُّباتِ",
+      "head": "ظُبَة",
+      "root": "ظ ب ي",
+      "meaning": "Sword edges. The recording repeats this word, as al-Tabrizi does; al-Marzuqi prints ‘swords’ in this half."
+    },
+    "13.1.3": {
+      "word": "نَكدَر",
+      "head": "كَدِرَ",
+      "root": "ك د ر",
+      "meaning": "Become clouded after clarity, an image within the poem's boast of ancestry."
+    },
+    "13.1.5": {
+      "word": "سِرَّنا",
+      "head": "سِرّ",
+      "root": "س ر ر",
+      "meaning": "The inner stock or line of descent; the commentaries also connect it with marriage and parentage."
+    },
+    "13.2.4": {
+      "word": "وَفُحولُ",
+      "head": "فَحل",
+      "root": "ف ح ل",
+      "meaning": "Males: here the fathers, paired with the mothers."
+    },
+    "14.1.4": {
+      "word": "الظُّهورِ",
+      "head": "ظَهر",
+      "root": "ظ ه ر",
+      "meaning": "The fathers' backs or loins, referring to paternal descent."
+    },
+    "14.1.5": {
+      "word": "وَحَطَّنا",
+      "head": "حَطَّ",
+      "root": "ح ط ط",
+      "meaning": "Brought us down from a higher place."
+    },
+    "14.2.4": {
+      "word": "البُطونِ",
+      "head": "بَطن",
+      "root": "ب ط ن",
+      "meaning": "The mothers' wombs, where the child develops."
+    },
+    "15.1.3": {
+      "word": "المُزنِ",
+      "head": "مُزن",
+      "root": "م ز ن",
+      "meaning": "Rain-bearing clouds."
+    },
+    "15.1.6": {
+      "word": "نِصابِنا",
+      "head": "نِصاب",
+      "root": "ن ص ب",
+      "meaning": "Our stock or ancestry."
+    },
+    "15.2.1": {
+      "word": "كَهامٌ",
+      "head": "كَهام",
+      "root": "ك ه م",
+      "meaning": "A blunt blade; figuratively an ineffectual or weak man."
+    },
+    "17.1.4": {
+      "word": "خَلا",
+      "head": "خَلا",
+      "root": "خ ل و",
+      "meaning": "Departed or died, leaving his place vacant."
+    },
+    "17.2.1": {
+      "word": "قَؤولٌ",
+      "head": "قَؤول",
+      "root": "ق و ل",
+      "meaning": "Ready and able to speak nobly, an intensive form paired with fa'ul. The sources and continuous Cohere transcript support it where some short-clip decoding reduces it to qawl. The phones do not clearly separate the internal hamza and vowel length; a plain qawl would shorten the metrical foot."
+    },
+    "17.2.5": {
+      "word": "فَعولُ",
+      "head": "فَعول",
+      "root": "ف ع ل",
+      "meaning": "One who repeatedly carries out the noble deeds he speaks of."
+    },
+    "18.1.2": {
+      "word": "أُخمِدَت",
+      "head": "أُخمِدَ",
+      "root": "خ م د",
+      "meaning": "Was extinguished: here the hospitality fire guiding arrivals at night."
+    },
+    "18.1.6": {
+      "word": "طارِقٍ",
+      "head": "طارِق",
+      "root": "ط ر ق",
+      "meaning": "A visitor arriving by night."
+    },
+    "18.2.5": {
+      "word": "نَزيلُ",
+      "head": "نَزيل",
+      "root": "ن ز ل",
+      "meaning": "A guest lodging with a household or community."
+    },
+    "19.1.1": {
+      "word": "وَأَيّامُنا",
+      "head": "يَوم",
+      "root": "ي و م",
+      "meaning": "Our battles or memorable encounters, conventionally called ‘days’ in tribal accounts."
+    },
+    "19.2.2": {
+      "word": "غُرَرٌ",
+      "head": "غُرَّة",
+      "root": "غ ر ر",
+      "meaning": "White blazes on horses' faces, used as an image for visible marks of distinction."
+    },
+    "19.2.4": {
+      "word": "وَحُجولُ",
+      "head": "حَجل",
+      "root": "ح ج ل",
+      "meaning": "White markings on horses' lower legs, paired with facial blazes."
+    },
+    "20.2.3": {
+      "word": "قِراعِ",
+      "head": "قِراع",
+      "root": "ق ر ع",
+      "meaning": "Clashing and exchanging blows in battle."
+    },
+    "20.2.4": {
+      "word": "الدّارِعينَ",
+      "head": "دارِع",
+      "root": "د ر ع",
+      "meaning": "Fighters wearing armour."
+    },
+    "20.2.5": {
+      "word": "فُلولُ",
+      "head": "فَلّ",
+      "root": "ف ل ل",
+      "meaning": "Notches in a sword-edge caused by repeated blows."
+    },
+    "21.1.4": {
+      "word": "نِصالُها",
+      "head": "نَصل",
+      "root": "ن ص ل",
+      "meaning": "The metal blades of the swords, excluding their hilts."
+    },
+    "21.2.1": {
+      "word": "فَتُغمَدَ",
+      "head": "أَغمَدَ",
+      "root": "غ م د",
+      "meaning": "Are returned to their sheaths, the covers enclosing the blades."
+    },
+    "21.2.3": {
+      "word": "يُستَباحَ",
+      "head": "اِستُبيحَ",
+      "root": "ب و ح",
+      "meaning": "Is overrun and left without protection."
+    },
+    "21.2.4": {
+      "word": "قَبيلُ",
+      "head": "قَبيل",
+      "root": "ق ب ل",
+      "meaning": "A group or host, potentially of different ancestries; al-Tabrizi distinguishes it from a tribe descended from one ancestor."
+    },
+    "22.1.1": {
+      "word": "سَلي",
+      "head": "سَأَلَ",
+      "root": "س ء ل",
+      "meaning": "Ask for information, addressed to a woman; the imperative omits the root's hamza."
+    },
+    "23.1.2-3": {
+      "word": "بَني الرَّيّانِ",
+      "head": "بَنو الرَّيّان",
+      "meaning": "Banu al-Rayyan: the group named in both full transcriptions. The diwan editor records this variant from al-Mustatraf; both commentaries print Banu al-Dayyan. Acoustic scoring gives r only a modest lead."
+    },
+    "23.1.4": {
+      "word": "قُطبٌ",
+      "head": "قُطب",
+      "root": "ق ط ب",
+      "meaning": "The central pin of a millstone; figuratively the leader around whom a people organise their affairs."
+    },
+    "23.2.2": {
+      "word": "رَحاهُم",
+      "head": "رَحى",
+      "root": "ر ح ي",
+      "meaning": "A handmill, whose upper stone turns on the lower one; here an image for the community's affairs."
+    }
+  }
+}
