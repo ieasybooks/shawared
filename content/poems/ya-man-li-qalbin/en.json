@@ -1,0 +1,804 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Who will help a heart long troubled and grieving?",
+  "intro": "Dhu al-Isba' al-Adwani begins with memories of Rayya, then turns to a quarrel with his cousin Amr, answering hostility with claims to independence, generosity and sound judgement. The Mufaddaliyat preserves an eighteen-bayt version and an expanded thirty-six-bayt version, while al-Qali’s Amali transmits the longer poem with differences in wording and order. Osama al-Nahari also performs thirty-six bayts, but not the identical set: he omits the verse beginning “Azra bina”, moves the verse about his hand, and adds an appeal-for-help verse that Lyall’s apparatus associates with al-Fadl ibn al-Abbas. This edition follows the performance and explains those textual and attribution differences.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Who will help a heart long troubled and grieving?",
+        "It spends the evening remembering Rayya, Umm Harun."
+      ],
+      "sharh": "The opening seeks relief for a heart absorbed in remembering an absent woman. Naming her twice makes the recollection intimate; the poem will turn from lost affection to hostility within the family."
+    },
+    "2": {
+      "translation": [
+        "It remembers her now that she has gone far away;",
+        "time can be harsh, and time can be kind."
+      ],
+      "sharh": "Distance has replaced intimacy. The contrast between harsh and gentle time prepares the contrast between affection remembered and enmity experienced."
+    },
+    "3": {
+      "translation": [
+        "Though loving her has now become a sorrow,",
+        "and her promise no longer comes to meet me,"
+      ],
+      "sharh": "The conditional sentence continues into the next bayt. Present sorrow and an unfulfilled promise cannot erase the earlier happiness he is about to recall."
+    },
+    "4": {
+      "translation": [
+        "we once lived together, held within one home;",
+        "I obeyed Rayya, and Rayya never crossed me."
+      ],
+      "sharh": "The memory is of shared life and mutual accommodation. The balanced halves make affection reciprocal, unlike the family relationship developed later."
+    },
+    "5": {
+      "translation": [
+        "We struck the slanderers, never missing a vital spot,",
+        "with the hidden truth of our unclouded love."
+      ],
+      "sharh": "Their sincere attachment defeats attempts to separate them. Love becomes an accurate weapon, while the slanderers become targets whose vulnerable points it never misses."
+    },
+    "6": {
+      "translation": [
+        "I have a cousin; whatever character we share,",
+        "we differ: I hate him, and he hates me."
+      ],
+      "sharh": "The balanced affection of the opening gives way to balanced hatred. Kinship, even with a likeness of character, has failed to make the cousins allies."
+    },
+    "7": {
+      "translation": [
+        "Such a cousin—you surpass me in no honour;",
+        "you are no master of mine, to rule over me."
+      ],
+      "sharh": "He rejects both inherited superiority and any right to command him. The opening is an old expression of astonishment, here sharpened into disapproval, before the direct rebuke."
+    },
+    "8": {
+      "translation": [
+        "You do not feed my household in a famine,",
+        "nor shield me yourself when hardship comes."
+      ],
+      "sharh": "The cousin provides neither food nor practical protection. These concrete failures undermine the authority he apparently claims."
+    },
+    "9": {
+      "translation": [
+        "If you seek worldly gain by belittling me,",
+        "that is not something that will engulf me."
+      ],
+      "sharh": "He refuses to be overwhelmed by an attempt to profit at his expense. The performed verb can mean “cover or envelop”; the written editions instead have “grieve me”. The translation follows the probable recorded consonant."
+    },
+    "10": {
+      "translation": [
+        "No fault is found in me except my patience;",
+        "for everything besides, God will suffice me."
+      ],
+      "sharh": "His forbearance is the only failing he concedes: restraint can be mistaken for weakness in this quarrel. The appeal to God leads into his reasons for holding back."
+    },
+    "11": {
+      "translation": [
+        "Were it not for kinship bonds you fail to honour,",
+        "and fear of God concerning a kinsman who hates me,"
+      ],
+      "sharh": "Family obligation and fear of God restrain him even when the relative is hostile. The threat answering this conditional opening follows in the next bayt."
+    },
+    "12": {
+      "translation": [
+        "I would wear you down beyond all mending;",
+        "I see you never cease to wear me down."
+      ],
+      "sharh": "The image is of shaving away a stick until it cannot be repaired. He threatens to return the relentless damage he says he has received."
+    },
+    "13": {
+      "translation": [
+        "He who withholds the world and opens it wide,",
+        "if He made you need me less, will enrich me too."
+      ],
+      "sharh": "The cousin’s independence is no permanent proof of superiority. The same divine power that gave him means can give the speaker means as well."
+    },
+    "14": {
+      "translation": [
+        "God knows you, and God knows me;",
+        "God will repay you for me, and repay me."
+      ],
+      "sharh": "He appeals to a judge who knows both sides. Recompense extends to the speaker as well as his opponents, making the claim broader than a curse against them."
+    },
+    "15": {
+      "translation": [
+        "What blame is mine, though you are my kin,",
+        "if I withhold love from those who do not love me?"
+      ],
+      "sharh": "The address broadens from one cousin to a group. Kinship does not, in his argument, require one-sided affection."
+    },
+    "16": {
+      "translation": [
+        "If you drank my blood, your thirst would remain;",
+        "nor would all your blood together quench mine."
+      ],
+      "sharh": "Blood-drinking makes the feud a thirst that cannot be satisfied. He acknowledges an answering hatred in himself rather than presenting the hostility as wholly one-sided."
+    },
+    "17": {
+      "translation": [
+        "I have a cousin who, were everyone in distress,",
+        "would still gird on arrows and shoot at me."
+      ],
+      "sharh": "Even a common crisis would not turn the cousin into an ally. The arrows turn a family grievance into the image of deliberate attack."
+    },
+    "18": {
+      "translation": [
+        "Amr, unless you stop insulting and belittling me,",
+        "I will strike you till the death-owl cries, “Give me drink.”"
+      ],
+      "sharh": "The threat invokes an old belief that an unavenged victim’s owl calls for drink until blood is shed in vengeance. The poem uses that belief to intensify the threat; it is not a factual account of death."
+    },
+    "19": {
+      "translation": [
+        "Away from me: my mother is no herdswoman",
+        "tending pregnant camels, nor is my judgement easily cheated."
+      ],
+      "sharh": "He boasts of his mother’s status and his own sound judgement. Al-Bakri explains that tending pregnant camels was especially burdensome work assigned to those held in low regard; the insult depends on that social hierarchy."
+    },
+    "20": {
+      "translation": [
+        "I am unyielding, unyielding, a guardian of honour,",
+        "son of an unyielding man, from an unyielding line."
+      ],
+      "sharh": "Repeated forms of “unyielding” give the boast its insistence. The quality belongs to him, his father and his ancestors, while guardianship gives that stubbornness an ethical object."
+    },
+    "21": {
+      "translation": [
+        "Force draws nothing from me but refusal;",
+        "I will not soften for one who seeks no gentleness."
+      ],
+      "sharh": "Coercion only strengthens his resistance. Yet gentleness remains possible: the refusal is directed at those who approach him without it."
+    },
+    "22": {
+      "translation": [
+        "Self-respecting and quick to leave, if I fear disgrace",
+        "in any land, I do not linger there."
+      ],
+      "sharh": "His independence includes the ability to leave. Departure is presented as an active defence of dignity rather than an admission of defeat."
+    },
+    "23": {
+      "translation": [
+        "By God, if my own hand hated my company,",
+        "I would tell it, since it hated closeness, “Leave me.”"
+      ],
+      "sharh": "Even his own hand would be dismissed if it resented belonging to him. The impossible separation measures how firmly he rejects an unwilling relationship."
+    },
+    "24": {
+      "translation": [
+        "Each person comes back one day to their nature,",
+        "though they assume another character for a time."
+      ],
+      "sharh": "Conduct eventually reveals a settled character beneath an adopted manner. The family dispute briefly widens into a general observation about pretence."
+    },
+    "25": {
+      "translation": [
+        "By your life, my door is never locked",
+        "against a friend, nor does my kindness bring reproaches."
+      ],
+      "sharh": "An open door and gifts free of reproach define his generosity. This supplies the positive counterpart to the cousin’s failure to support him."
+    },
+    "26": {
+      "translation": [
+        "My tongue does not run loose against my kin",
+        "with vile words, nor is my sudden blow harmless."
+      ],
+      "sharh": "He claims restraint in speech without surrendering the threat of force. His opponent is warned against confusing courtesy with helplessness."
+    },
+    "27": {
+      "translation": [
+        "I possess the qualities of people of honour;",
+        "many others fall below me."
+      ],
+      "sharh": "He claims the recognised virtues of honourable people and places himself above others. This sustains the argument that his cousin has no grounds for treating him as inferior."
+    },
+    "28": {
+      "translation": [
+        "You are a company of more than a hundred;",
+        "join all your counsels, then plot against me."
+      ],
+      "sharh": "The large number of opponents is turned into an advantage for his boast. A solitary speaker dares the whole group to unite against him."
+    },
+    "29": {
+      "translation": [
+        "If you know the right path, go along it;",
+        "if you do not know it, come to me."
+      ],
+      "sharh": "He shifts from resisting their strength to claiming superior judgement. The challenge becomes an offer of guidance, though its tone remains proud."
+    },
+    "30": {
+      "translation": [
+        "Many a cloth, its edges as fine as its centre,",
+        "faultless in its beauty and its softness,"
+      ],
+      "sharh": "The fine fabric is uniformly good, right to its edges. The sentence continues: its beauty will be set against the wound for which it becomes a dressing."
+    },
+    "31": {
+      "translation": [
+        "I once bound over a gaping, streaming wound",
+        "that would, from time to time, resist me."
+      ],
+      "sharh": "The commentary identifies a wide stab wound pouring blood, bound with the cloth to stop it. Its renewed resistance personifies the wound as an adversary he struggles to control."
+    },
+    "32": {
+      "translation": [
+        "What blame is mine when you call me in alarm,",
+        "if I do not answer, since you never answered me?"
+      ],
+      "sharh": "He answers a call for help by recalling earlier neglect. Lyall’s apparatus identifies this added verse with al-Fadl ibn al-Abbas in the Hamasa tradition; its inclusion follows the recording, without resolving the attribution."
+    },
+    "33": {
+      "translation": [
+        "I used to give you my wealth and offer",
+        "my affection, despite the grudge fixed deep within your breast."
+      ],
+      "sharh": "The gifts and affection persisted despite resentment he knew they concealed. The recollection presents his present refusal as the end of patience, not its beginning."
+    },
+    "34": {
+      "translation": [
+        "Many a clan, loud in quarrel and clamour,",
+        "I challenged, winners and losers alike."
+      ],
+      "sharh": "He recalls confronting noisy and contentious groups, regardless of who had previously won or lost. The following bayt makes the contest one of rebuttal and argument."
+    },
+    "35": {
+      "translation": [
+        "I hurled their falsehood back upon its speaker",
+        "until they all were scattered among shifting moods."
+      ],
+      "sharh": "False claims are thrown back at their source. The opponents lose their composure and common front, completing his boast of strength in debate."
+    },
+    "36": {
+      "translation": [
+        "Amr, if you were gentle, you would find me easy,",
+        "open-handed, generous, returning what I receive."
+      ],
+      "sharh": "The close offers a possible settlement. Reciprocity, previously used to justify hatred and refusal, can also sustain generosity if the cousin changes his approach."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "البَثِّ",
+      "head": "بَثّ",
+      "root": "ب ث ث",
+      "meaning": "Deep grief that presses for expression or consolation."
+    },
+    "1.2.3": {
+      "word": "رَيّا",
+      "head": "رَيّا",
+      "meaning": "Rayya: the beloved in the opening, also called Umm Harun. The verses do not establish a fuller biography."
+    },
+    "1.2.4-5": {
+      "word": "أُمَّ هارونِ",
+      "head": "أُمّ هارون",
+      "meaning": "Umm Harun: Rayya’s kunya, a name formed as “mother of Harun”; not a second woman."
+    },
+    "2.1.6": {
+      "word": "شَحَطَت",
+      "head": "شَحَطَ",
+      "root": "ش ح ط",
+      "meaning": "Went far away; became distant."
+    },
+    "2.2.3": {
+      "word": "غِلظَةٍ",
+      "head": "غِلظَة",
+      "root": "غ ل ظ",
+      "meaning": "Harshness: the hardship that time brings."
+    },
+    "3.1.6": {
+      "word": "شَجَناً",
+      "head": "شَجَن",
+      "root": "ش ج ن",
+      "meaning": "Grief or sorrow."
+    },
+    "3.2.2": {
+      "word": "الوَأيُ",
+      "head": "وَأي",
+      "root": "و أ ي",
+      "meaning": "A promise, here of continued affection or reunion."
+    },
+    "3.2.5": {
+      "word": "يُواتيني",
+      "head": "واتى",
+      "root": "و أ ت",
+      "meaning": "Comes readily or favourably; her promise no longer brings the fulfilment he hopes for."
+    },
+    "4.1.2": {
+      "word": "غَنينا",
+      "head": "غَنِيَ",
+      "root": "غ ن ي",
+      "meaning": "Lived or dwelt together, rather than became wealthy."
+    },
+    "4.1.3": {
+      "word": "وَشَملُ",
+      "head": "شَمل",
+      "root": "ش م ل",
+      "meaning": "“The household’s togetherness”: the closeness and companionship of shared life."
+    },
+    "4.2.5": {
+      "word": "تُعاصيني",
+      "head": "عاصى",
+      "root": "ع ص ي",
+      "meaning": "Opposes or refuses to accommodate me."
+    },
+    "5.1.2": {
+      "word": "الوُشاةَ",
+      "head": "واشٍ",
+      "root": "و ش ي",
+      "meaning": "Slanderers or informers who try to turn lovers against one another."
+    },
+    "5.1.4": {
+      "word": "نُخطي",
+      "head": "أَخطَأَ",
+      "root": "خ ط أ",
+      "meaning": "Miss the target. The verb appears here in a poetic form with the hamza eased."
+    },
+    "5.1.5": {
+      "word": "مَقاتِلَهُم",
+      "head": "مَقتَل",
+      "root": "ق ت ل",
+      "meaning": "Vital spots: figuratively, the points at which the slanderers’ attempts can be defeated."
+    },
+    "5.2.5": {
+      "word": "مَكنونِ",
+      "head": "مَكنون",
+      "root": "ك ن ن",
+      "meaning": "Kept safe within: the sincerity of love preserved in the heart."
+    },
+    "6.2.2": {
+      "word": "فَأَقليهِ",
+      "head": "قَلى",
+      "root": "ق ل ي",
+      "meaning": "I hate or detest him."
+    },
+    "6.2.3": {
+      "word": "وَيَقليني",
+      "head": "قَلى",
+      "root": "ق ل ي",
+      "meaning": "He hates me in return."
+    },
+    "7.1.1-3": {
+      "word": "لاهِ اِبنُ عَمِّكَ",
+      "head": "لاهِ اِبنُ عَمِّكَ",
+      "meaning": "“To God belongs your cousin”: an old expression of astonishment, here disapproval. Lahi is a reduced form of lillahi, not the negative la."
+    },
+    "7.1.7": {
+      "word": "حَسَبٍ",
+      "head": "حَسَب",
+      "root": "ح س ب",
+      "meaning": "Honour measured by a person’s deeds and ancestral standing."
+    },
+    "7.2.4": {
+      "word": "دَيّاني",
+      "head": "دَيّان",
+      "root": "د ي ن",
+      "meaning": "A ruler or master entitled to obedience."
+    },
+    "7.2.5": {
+      "word": "فَتَخزوني",
+      "head": "خَزا",
+      "root": "خ ز و",
+      "meaning": "To govern, subdue or humble me."
+    },
+    "8.1.2": {
+      "word": "تَقوتُ",
+      "head": "قاتَ",
+      "root": "ق و ت",
+      "meaning": "Feeds; provides the means of subsistence."
+    },
+    "8.1.5": {
+      "word": "مَسغَبَةٍ",
+      "head": "مَسغَبَة",
+      "root": "س غ ب",
+      "meaning": "Famine or severe hunger."
+    },
+    "8.2.4": {
+      "word": "العَزّاءِ",
+      "head": "عَزّاء",
+      "root": "ع ز ز",
+      "meaning": "Hardship or a difficult situation, not condolence after a death."
+    },
+    "9.1.3-4": {
+      "word": "عَرَضَ الدُّنيا",
+      "head": "عَرَض الدُّنيا",
+      "meaning": "“The world’s passing goods”: wealth, status and other temporary advantages."
+    },
+    "9.1.5": {
+      "word": "بِمَنقَصَتي",
+      "head": "مَنقَصَة",
+      "root": "ن ق ص",
+      "meaning": "By belittling me or diminishing my standing."
+    },
+    "9.2.5": {
+      "word": "يُسجيني",
+      "head": "أَسجى",
+      "root": "س ج و",
+      "meaning": "Covers or envelops me; Taj al-Arus attests asja, yusji in this sense. This follows the probable performed s, while the Mufaddaliyat and al-Qali read yushjini, “grieves me”."
+    },
+    "10.1.4-5": {
+      "word": "غَيرَ الصَّبرِ",
+      "head": "غَير الصَّبر",
+      "meaning": "“Except patience”: the only fault he concedes is bearing the cousin’s abuse, since restraint may be mistaken for weakness."
+    },
+    "11.1.2": {
+      "word": "أَواصِرُ",
+      "head": "آصِرَة",
+      "root": "أ ص ر",
+      "meaning": "Bonds of kinship and the obligations they carry."
+    },
+    "11.1.3": {
+      "word": "قُربى",
+      "head": "قُربى",
+      "root": "ق ر ب",
+      "meaning": "Kinship; relationship by descent."
+    },
+    "11.2.1": {
+      "word": "وَرَهبَةُ",
+      "head": "رَهبَة",
+      "root": "ر ه ب",
+      "meaning": "Fear and reverence that restrain wrongdoing."
+    },
+    "11.2.4": {
+      "word": "مَولىً",
+      "head": "مَولى",
+      "root": "و ل ي",
+      "meaning": "A kinsman or cousin here, rather than a master or an enslaved person."
+    },
+    "12.1.2": {
+      "word": "بَرَيتُكَ",
+      "head": "بَرى",
+      "root": "ب ر ي",
+      "meaning": "Wore you down, literally shaved away at you as at a stick."
+    },
+    "12.1.5": {
+      "word": "اِنجِبارَ",
+      "head": "اِنجِبار",
+      "root": "ج ب ر",
+      "meaning": "Mending or recovery after damage."
+    },
+    "12.2.3-4": {
+      "word": "لا تَنفَكُّ",
+      "head": "لا تَنفَكّ",
+      "meaning": "Never cease; keep doing something."
+    },
+    "13.1.3-5": {
+      "word": "يَقبِضُ الدُّنيا وَيَبسُطُها",
+      "head": "قَبَضَ وَبَسَطَ",
+      "meaning": "“Withholds the world and opens it wide”: restricts or expands people’s means of living."
+    },
+    "14.2.2": {
+      "word": "يَجزيكُم",
+      "head": "جَزى",
+      "root": "ج ز ي",
+      "meaning": "Repays or requites actions, whether for good or ill."
+    },
+    "15.1.6": {
+      "word": "رَحِمي",
+      "head": "رَحِم",
+      "root": "ر ح م",
+      "meaning": "Kinship; those joined by family ties."
+    },
+    "16.1.5": {
+      "word": "يَروَ",
+      "head": "رَوِيَ",
+      "root": "ر و ي",
+      "meaning": "Has enough to drink; is no longer thirsty."
+    },
+    "16.2.4": {
+      "word": "تُرَوّيني",
+      "head": "رَوّى",
+      "root": "ر و ي",
+      "meaning": "Quenches my thirst; here the thirst figures hatred that cannot be satisfied."
+    },
+    "17.1.8": {
+      "word": "كَبَدٍ",
+      "head": "كَبَد",
+      "root": "ك ب د",
+      "meaning": "Toil or distress, with a in the second syllable. The continuous transcripts give kabidi and the phone trace suggests i; the vowel remains uncertain. The edition retains the sources’ reading, appropriate to the sense."
+    },
+    "17.2.2": {
+      "word": "مُحتَجِراً",
+      "head": "اِحتَجَرَ",
+      "root": "ح ج ر",
+      "meaning": "Girded or equipped with arrows. Al-Qali has r in muhtajir; the Mufaddaliyat has z, muhtajiz."
+    },
+    "17.2.3": {
+      "word": "بِالنَّبلِ",
+      "head": "نَبل",
+      "root": "ن ب ل",
+      "meaning": "Arrows."
+    },
+    "18.1.2": {
+      "word": "عَمرو",
+      "head": "عَمرو",
+      "meaning": "Amr: the cousin addressed in the poem’s rebuke and threats."
+    },
+    "18.1.3-4": {
+      "word": "إِلّا تَدَع",
+      "head": "إِن لا تَدَع",
+      "meaning": "“Unless you stop”: illa here joins conditional in and negative la."
+    },
+    "18.2.4": {
+      "word": "الهامَةُ",
+      "head": "هامَة",
+      "root": "ه و م",
+      "meaning": "Hama: the death-owl of an old belief, calling for vengeance for a slain person. The word can also mean the head; the owl interpretation explains its cry for drink."
+    },
+    "19.1.1-2": {
+      "word": "عَنّي إِلَيكَ",
+      "head": "عَنّي إِلَيكَ",
+      "meaning": "“Away from me, back to yourself”: leave me alone."
+    },
+    "19.2.2": {
+      "word": "المَخاضَ",
+      "head": "مَخاض",
+      "root": "م خ ض",
+      "meaning": "Pregnant she-camels, a collective term."
+    },
+    "19.2.5": {
+      "word": "بِمَغبونِ",
+      "head": "مَغبون",
+      "root": "غ ب ن",
+      "meaning": "Cheated or outwitted; he denies that his judgement is easily deceived."
+    },
+    "20.1.2-3": {
+      "word": "أَبِيٌّ أَبِيٌّ",
+      "head": "أَبِيّ",
+      "root": "أ ب ي",
+      "meaning": "Unyielding; the repetition emphasises a refusal to submit to humiliation."
+    },
+    "20.1.5": {
+      "word": "مُحافَظَةٍ",
+      "head": "مُحافَظَة",
+      "root": "ح ف ظ",
+      "meaning": "Guardianship of honour, obligations and things one must defend."
+    },
+    "20.2.5": {
+      "word": "أَبِيّينِ",
+      "head": "أَبِيّ",
+      "root": "أ ب ي",
+      "meaning": "Unyielding forebears. The plural’s final vowel is altered to fit the poem’s rhyme."
+    },
+    "21.1.3": {
+      "word": "القَسرُ",
+      "head": "قَسر",
+      "root": "ق س ر",
+      "meaning": "Coercion or compulsion."
+    },
+    "21.1.6": {
+      "word": "مَأبِيَةٍ",
+      "head": "مَأبِيَة",
+      "root": "أ ب ي",
+      "meaning": "Refusal; an unwillingness to submit."
+    },
+    "22.1.1": {
+      "word": "عَفٌّ",
+      "head": "عَفّ",
+      "root": "ع ف ف",
+      "meaning": "Self-respecting; keeping clear of what would dishonour him."
+    },
+    "22.1.2": {
+      "word": "نَدودٌ",
+      "head": "نَدود",
+      "root": "ن د د",
+      "meaning": "Quick to depart or break away, especially from humiliation."
+    },
+    "22.2.1": {
+      "word": "هوناً",
+      "head": "هون",
+      "root": "ه و ن",
+      "meaning": "Humiliation or disgrace."
+    },
+    "22.2.3": {
+      "word": "بِوَقّافٍ",
+      "head": "وَقّاف",
+      "root": "و ق ف",
+      "meaning": "One who stays or lingers; he refuses to remain where he is humiliated."
+    },
+    "23.2.6": {
+      "word": "بيني",
+      "head": "بيني",
+      "root": "ب ي ن",
+      "meaning": "Leave or separate: a feminine imperative addressed to his hand."
+    },
+    "24.1.5": {
+      "word": "لِشيمَتِهِ",
+      "head": "شيمَة",
+      "root": "ش ي م",
+      "meaning": "Settled nature or characteristic disposition."
+    },
+    "24.2.2": {
+      "word": "تَخَلَّقَ",
+      "head": "تَخَلَّقَ",
+      "root": "خ ل ق",
+      "meaning": "Assumed or affected a character not naturally his own."
+    },
+    "25.1.6": {
+      "word": "غَلَقٍ",
+      "head": "غَلَق",
+      "root": "غ ل ق",
+      "meaning": "A lock or fastening; the closing of a door."
+    },
+    "25.2.5": {
+      "word": "بِمَمنونِ",
+      "head": "مَمنون",
+      "root": "م ن ن",
+      "meaning": "A gift burdened with reminders and reproaches. Another interpretation is “cut off”, making the claim one of unfailing generosity."
+    },
+    "26.1.4": {
+      "word": "الأَدنى",
+      "head": "أَدنى",
+      "root": "د ن و",
+      "meaning": "The nearest in kinship."
+    },
+    "26.2.3": {
+      "word": "فَتكي",
+      "head": "فَتك",
+      "root": "ف ت ك",
+      "meaning": "A sudden violent attack; the force his opponents should fear."
+    },
+    "27.1.2": {
+      "word": "خَلائِقُ",
+      "head": "خَليقَة",
+      "root": "خ ل ق",
+      "meaning": "Traits of character or dispositions."
+    },
+    "27.1.3": {
+      "word": "أَقوامٍ",
+      "head": "قَوم",
+      "root": "ق و م",
+      "meaning": "Groups of people, qualified by “of honour”. The phrase is aqwamin dhawī, not aqwa min, “stronger than”, despite the similar sound in connected speech."
+    },
+    "28.1.2": {
+      "word": "مَعشَرٌ",
+      "head": "مَعشَر",
+      "root": "ع ش ر",
+      "meaning": "A company or community joined by a common bond."
+    },
+    "28.1.3": {
+      "word": "زَيدٌ",
+      "head": "زَيد",
+      "root": "ز ي د",
+      "meaning": "An excess: the group numbers more than a hundred. Also explained as a plural of za'id, “additional”."
+    },
+    "28.2.1-2": {
+      "word": "فَأَجمِعوا أَمرَكُم",
+      "head": "أَجمَعَ أَمرَهُ",
+      "meaning": "Unite your resolve and settle on a common plan."
+    },
+    "28.2.3": {
+      "word": "طُرّاً",
+      "head": "طُرّاً",
+      "root": "ط ر ر",
+      "meaning": "All together; without exception."
+    },
+    "29.1.4": {
+      "word": "الرُّشدِ",
+      "head": "رُشد",
+      "root": "ر ش د",
+      "meaning": "Right judgement and the sound course of action."
+    },
+    "30.1.4": {
+      "word": "حَواشيهِ",
+      "head": "حاشِيَة",
+      "root": "ح ش و",
+      "meaning": "Its edges, said to be as fine as its centre."
+    },
+    "31.1.4": {
+      "word": "فَرغاءَ",
+      "head": "فَرغاء",
+      "root": "ف ر غ",
+      "meaning": "Wide or gaping; the Mufaddaliyat commentary identifies the noun understood as a stab wound."
+    },
+    "31.1.5": {
+      "word": "فاهِقَةٍ",
+      "head": "فاهِقَة",
+      "root": "ف ه ق",
+      "meaning": "Streaming or pouring out blood, describing the wound."
+    },
+    "31.2.1": {
+      "word": "طَوراً",
+      "head": "طَور",
+      "root": "ط و ر",
+      "meaning": "At a time; on an occasion."
+    },
+    "31.2.4": {
+      "word": "تاراتٍ",
+      "head": "تارَة",
+      "root": "ت و ر",
+      "meaning": "Repeated times; again and again."
+    },
+    "31.2.5": {
+      "word": "تُماريني",
+      "head": "مارى",
+      "root": "م ر ي",
+      "meaning": "Contends with or resists me: the wound is personified as opposing his efforts to bind it."
+    },
+    "32.1.5": {
+      "word": "فَزَعاً",
+      "head": "فَزَع",
+      "root": "ف ز ع",
+      "meaning": "In alarm, seeking help. Lyall’s apparatus also associates this verse with al-Fadl ibn al-Abbas."
+    },
+    "33.2.3": {
+      "word": "مُثبَتٍ",
+      "head": "مُثبَت",
+      "root": "ث ب ت",
+      "meaning": "Something fixed within: the grudge they concealed despite his continuing kindness."
+    },
+    "33.2.6": {
+      "word": "مَكنونِ",
+      "head": "مَكنون",
+      "root": "ك ن ن",
+      "meaning": "Concealed in the breast."
+    },
+    "34.1.3": {
+      "word": "حَيٍّ",
+      "head": "حَيّ",
+      "root": "ح ي ي",
+      "meaning": "A clan or community living together."
+    },
+    "34.1.5": {
+      "word": "الشَّغبِ",
+      "head": "شَغب",
+      "root": "ش غ ب",
+      "meaning": "Contention, quarrelling or provocation."
+    },
+    "34.1.7": {
+      "word": "لَجَبٍ",
+      "head": "لَجَب",
+      "root": "ل ج ب",
+      "meaning": "Clamour; loud and mingled voices."
+    },
+    "34.2.2": {
+      "word": "راهِنٍ",
+      "head": "راهِن",
+      "root": "ر ه ن",
+      "meaning": "A winner or victor, in al-Bakri’s explanation, contrasted with the defeated marhun."
+    },
+    "34.2.4": {
+      "word": "وَمَرهونِ",
+      "head": "مَرهون",
+      "root": "ر ه ن",
+      "meaning": "A loser or defeated party in al-Bakri’s explanation; the pair includes both sides of a contest."
+    },
+    "35.2.5": {
+      "word": "أَفانينِ",
+      "head": "أَفانين",
+      "root": "ف ن ن",
+      "meaning": "Various kinds or states, here the opponents’ shifting states of confusion and contention."
+    },
+    "36.1.6": {
+      "word": "أَلفَيتَني",
+      "head": "أَلفى",
+      "root": "ل ف ي",
+      "meaning": "Found me to be."
+    },
+    "36.1.7": {
+      "word": "يَسِراً",
+      "head": "يَسِر",
+      "root": "ي س ر",
+      "meaning": "Easy to deal with; accommodating."
+    },
+    "36.2.1": {
+      "word": "سَمحاً",
+      "head": "سَمح",
+      "root": "س م ح",
+      "meaning": "Open-handed, generous and easy in dealings."
+    },
+    "36.2.3": {
+      "word": "أُجازي",
+      "head": "جازى",
+      "root": "ج ز ي",
+      "meaning": "Return the treatment I receive; here, gentleness for gentleness."
+    },
+    "18.2.2": {
+      "word": "حَتّى",
+      "head": "حَتّى",
+      "meaning": "Until: the performed reading, where the Mufaddaliyat and al-Qali print haythu, “where”."
+    }
+  }
+}
