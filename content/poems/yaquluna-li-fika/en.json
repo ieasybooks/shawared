@@ -1,0 +1,218 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "They tell me I am withdrawn",
+  "intro": "Al-Qadi Abu al-Hasan al-Jurjani defends his refusal to accept humiliation, treating self-respect as part of his duty to learning. Lightning, water and cultivation test the promise of material gain before he turns to scholars who cheapen knowledge through greed. Abd al-Rahman al-Saeed performs ten bayts in the order found in Shadharat al-Dhahab; Tarikh Dimashq preserves a longer version in another order. This selection presents his argument for a scholar’s independence.",
+  "abyat": {
+    "1": {
+      "sharh": "They call his reserve unsociable, but he understands it as refusal to submit to humiliation. The opening sets other people's judgement against his own account of his conduct.",
+      "translation": [
+        "They tell me, “You are withdrawn”; yet all they see",
+        "is a man who holds back from humiliation."
+      ]
+    },
+    "2": {
+      "sharh": "He argues that courting people too eagerly diminishes one's standing. Self-respect can command the honour that dependence seeks unsuccessfully.",
+      "translation": [
+        "I see people despise whoever courts them,",
+        "and honour those whom self-respect has honoured."
+      ]
+    },
+    "3": {
+      "sharh": "Lightning promises rain, just as a patron's favour promises benefit. He refuses to pursue every promise or accept everyone he meets as a benefactor.",
+      "translation": [
+        "Not every flash of lightning stirs me into pursuit;",
+        "not everyone I meet will do as my benefactor."
+      ]
+    },
+    "4": {
+      "sharh": "Turning the hand conveys helpless regret. He claims the discipline to let a missed opportunity pass without spending the night reproaching himself.",
+      "translation": [
+        "When an opportunity escapes me, I do not spend the night",
+        "turning my hand over in regret for it."
+      ]
+    },
+    "5": {
+      "sharh": "Knowledge becomes a ladder to whatever advantage appears. He treats that use of learning as a failure to honour the thing he has studied.",
+      "translation": [
+        "I have not honoured learning if, whenever",
+        "desire appears, I make it my ladder."
+      ]
+    },
+    "6": {
+      "sharh": "The watering place stands for an opportunity to gain support. He sees it clearly but would rather endure need than drink on humiliating terms.",
+      "translation": [
+        "When told, “Here is water,” I answer, “I see it;",
+        "but a free person's soul can bear thirst.”"
+      ]
+    },
+    "7": {
+      "sharh": "He contrasts serving learning with becoming a servant to every acquaintance. The final passive, “to be served”, expresses the status he believes learning should earn him.",
+      "translation": [
+        "I did not expend my life in learning's service",
+        "to serve everyone I meet, but to be served."
+      ]
+    },
+    "8": {
+      "sharh": "Learning is a crop planted with labour. If humiliation is its harvest, he argues, ignorance would have been the more prudent choice; the target is learning sold cheaply.",
+      "translation": [
+        "Must I toil at planting it, then harvest humiliation?",
+        "Then choosing ignorance would have been wiser."
+      ]
+    },
+    "9": {
+      "sharh": "The repeated verb makes the protection reciprocal: scholars preserve learning, and learning preserves them. Its public standing depends on their treatment of it.",
+      "translation": [
+        "Had scholars guarded learning, it would have guarded them;",
+        "had they honoured it in people's hearts, it would be honoured."
+      ]
+    },
+    "10": {
+      "sharh": "Learning is personified with a face, stained by greed until it grows grim. The ending turns the defence of personal independence into criticism of the scholarly community.",
+      "translation": [
+        "But they debased it; it fell low, and they stained",
+        "its face with greed until it grew grim."
+      ]
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "اِنقِباضٌ",
+      "head": "اِنقِباض",
+      "root": "ق ب ض",
+      "meaning": "Reserve or reluctance to mix with people; not a medical diagnosis here."
+    },
+    "1.2.6": {
+      "word": "أَحجَما",
+      "head": "أَحجَمَ",
+      "root": "ح ج م",
+      "meaning": "Held back or refrained."
+    },
+    "2.1.4": {
+      "word": "داناهُمُ",
+      "head": "دانى",
+      "root": "د ن و",
+      "meaning": "Courted their company or favour, here with a loss of dignity."
+    },
+    "2.2.5": {
+      "word": "أُكرِما",
+      "head": "أُكرِمَ",
+      "root": "ك ر م",
+      "meaning": "Was honoured; a passive verb, with self-respect earning others' regard."
+    },
+    "3.1.6": {
+      "word": "يَستَفِزُّني",
+      "head": "اِستَفَزَّ",
+      "root": "ف ز ز",
+      "meaning": "Stirs or impels me to pursue something."
+    },
+    "3.2.6": {
+      "word": "مُنعِما",
+      "head": "مُنعِم",
+      "root": "ن ع م",
+      "meaning": "A benefactor, someone whose gifts or patronage he would accept."
+    },
+    "4.2.1-2": {
+      "word": "أُقَلِّبُ كَفّي",
+      "head": "قَلَّبَ الكَفّ",
+      "meaning": "“Turn my hand over”: a gesture of helpless regret."
+    },
+    "4.2.3": {
+      "word": "إِثرَهُ",
+      "head": "إِثر",
+      "root": "أ ث ر",
+      "meaning": "After it, in consequence of it."
+    },
+    "5.1.2-4": {
+      "word": "أَقضِ حَقَّ العِلمِ",
+      "head": "قَضى الحَقّ",
+      "meaning": "“Discharge learning's right”: give it the respect and protection it deserves."
+    },
+    "5.2.5": {
+      "word": "سُلَّما",
+      "head": "سُلَّم",
+      "root": "س ل م",
+      "meaning": "A ladder, figuratively a means of climbing towards desired advantage."
+    },
+    "6.1.4": {
+      "word": "مَنهَلٌ",
+      "head": "مَنهَل",
+      "root": "ن ه ل",
+      "meaning": "A watering place, here an opportunity for material benefit."
+    },
+    "6.2.3": {
+      "word": "الحُرِّ",
+      "head": "حُرّ",
+      "root": "ح ر ر",
+      "meaning": "A person of independent, honourable character."
+    },
+    "6.2.5": {
+      "word": "الظَّما",
+      "head": "ظَمَأ",
+      "root": "ظ م أ",
+      "meaning": "Thirst; the hamza is lightened for the rhyme. Here it images enduring need."
+    },
+    "7.1.2": {
+      "word": "أَبتَذِل",
+      "head": "اِبتَذَلَ",
+      "root": "ب ذ ل",
+      "meaning": "Expend or wear out, referring to the life and effort spent studying."
+    },
+    "7.1.6": {
+      "word": "مُهجَتي",
+      "head": "مُهجَة",
+      "root": "م ه ج",
+      "meaning": "The heart's lifeblood, hence one's life or very self."
+    },
+    "7.2.5": {
+      "word": "لِأُخدَما",
+      "head": "خُدِمَ",
+      "root": "خ د م",
+      "meaning": "To be served, the passive contrasted with the earlier active “to serve”."
+    },
+    "8.1.3": {
+      "word": "غَرساً",
+      "head": "غَرس",
+      "root": "غ ر س",
+      "meaning": "Planting: learning is a crop whose harvest follows prolonged labour."
+    },
+    "8.1.4": {
+      "word": "وَأَجنيهِ",
+      "head": "جَنى",
+      "root": "ج ن ي",
+      "meaning": "And harvest it; reap the outcome of study."
+    },
+    "8.2.6": {
+      "word": "أَحزَما",
+      "head": "أَحزَم",
+      "root": "ح ز م",
+      "meaning": "More prudent or careful about consequences."
+    },
+    "9.1.5-6": {
+      "word": "صانوهُ صانَهُم",
+      "head": "صانَ",
+      "root": "ص و ن",
+      "meaning": "They protected its dignity and it protected theirs: reciprocal preservation."
+    },
+    "10.1.4": {
+      "word": "وَدَنَّسوا",
+      "head": "دَنَّسَ",
+      "root": "د ن س",
+      "meaning": "Stained or sullied, here damaging learning's reputation."
+    },
+    "10.2.1": {
+      "word": "مُحَيّاهُ",
+      "head": "مُحَيّا",
+      "root": "ح ي ي",
+      "meaning": "Its face; learning is given a human appearance."
+    },
+    "10.2.4": {
+      "word": "تَجَهَّما",
+      "head": "تَجَهَّمَ",
+      "root": "ج ه م",
+      "meaning": "Grew grim or scowling."
+    }
+  }
+}
