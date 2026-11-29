@@ -1,0 +1,1715 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Jazariyya Primer",
+  "intro": "Ibn al-Jazari’s didactic poem gathers the foundations of Quran recitation, from articulation and sound qualities to pauses, spelling and connecting hamza. Rules, examples and letter mnemonics support memorisation and practice with a teacher. The uploader states that Khalid al-Sharafi follows the text adopted in Bahrain, reviewed by Walid Janahi; this edition preserves that performance while identifying differences from printed editions. Its 109 bayts include a counting verse and an additional closing blessing outside al-Qasim’s 107-bayt main text.",
+  "abyat": {
+    "1": {
+      "sharh": "Ibn al-Jazari names himself and his Shafi'i affiliation after expressing hope for forgiveness. The opening frames his teaching as a servant's work before a God who hears him.",
+      "translation": [
+        "Hoping for a hearing Lord’s pardon, there speaks",
+        "Muhammad ibn al-Jazari, the Shafi'i."
+      ]
+    },
+    "2": {
+      "sharh": "Praise leads into a blessing on the chosen Prophet. The sentence continues through the names and groups in the next bayt.",
+      "translation": [
+        "Praise belongs to God; may God bless",
+        "His Prophet and chosen one,"
+      ]
+    },
+    "3": {
+      "sharh": "The blessing extends to Muhammad's family and companions, then to Quran teachers and those who love them. Teaching belongs to the devotional setting of the poem.",
+      "translation": [
+        "Muhammad, his family and companions,",
+        "and the Quran’s teacher and those who love him."
+      ]
+    },
+    "4": {
+      "sharh": "He presents a primer of what a Quran reader needs to know. Its subject is correct recitation, rather than an exhaustive account of all transmitted readings.",
+      "translation": [
+        "To proceed: this is a primer",
+        "of what its reader needs to know."
+      ]
+    },
+    "5": {
+      "sharh": "The beginner must first learn the principles named next. The sentence runs into the following bayt, where articulation and letter qualities complete its meaning.",
+      "translation": [
+        "It is an imperative duty for them,",
+        "before beginning, first to learn"
+      ]
+    },
+    "6": {
+      "sharh": "Articulation points and sound qualities distinguish Arabic letters. Learning their names matters because it enables accurate pronunciation.",
+      "translation": [
+        "the letters’ articulation points and qualities,",
+        "to pronounce the most eloquent of tongues,"
+      ]
+    },
+    "7": {
+      "sharh": "His syllabus combines pronunciation, appropriate stopping points and Quranic spelling. These are connected disciplines, though each receives its own treatment later.",
+      "translation": [
+        "mastering recitation and its stopping points,",
+        "and what is written in the codices:"
+      ]
+    },
+    "8": {
+      "sharh": "The spelling topics are joined and separate words, and feminine endings written with open t. “Ha” names the letter heard when pausing on an ordinary tied feminine ending; it is not a pronoun.",
+      "translation": [
+        "what is written separately or joined,",
+        "and feminine t not written as h."
+      ]
+    },
+    "9": {
+      "sharh": "He adopts seventeen specific articulation points. This is the classification he judges strongest, rather than the only historical way scholars grouped the sounds.",
+      "translation": [
+        "The letters have seventeen articulation points,",
+        "according to the choice of those who test them."
+      ]
+    },
+    "10": {
+      "sharh": "Alif and its two companions are the long vowels. Their sound extends through the open vocal cavity, unlike consonants formed by a particular contact or narrowing.",
+      "translation": [
+        "The cavity’s alif and its two companions",
+        "are prolonging sounds that end in the air."
+      ]
+    },
+    "11": {
+      "sharh": "The throat is divided into levels. Hamza and h are assigned to its deepest part; ayn and the stronger, breathy h to its middle.",
+      "translation": [
+        "Deepest in the throat are hamza and soft ha;",
+        "at its middle are ayn and strong ha."
+      ]
+    },
+    "12": {
+      "sharh": "Gh and kh lie nearest the mouth within the throat grouping. Qaf then uses the back of the tongue against the palate; kaf's slightly lower position is completed next.",
+      "translation": [
+        "Nearest are ghayn and kha; qaf uses",
+        "the tongue’s farthest part above, then kaf"
+      ]
+    },
+    "13": {
+      "sharh": "Kaf lies slightly below qaf. Jim, sh and consonantal y use the middle of the tongue; dad begins the account of the tongue's edge and adjoining molars.",
+      "translation": [
+        "lies below; the middle gives jim, shin and ya;",
+        "dad uses its edge where it meets"
+      ]
+    },
+    "14": {
+      "sharh": "Dad involves the tongue's edge and upper molars, on either side. Lam uses the forward edge, extending towards the tip and adjacent gum.",
+      "translation": [
+        "the molars, on its left or right side;",
+        "lam uses the forward edge to its end."
+      ]
+    },
+    "15": {
+      "sharh": "Nun uses the tip below lam's position. Ra is nearby, involving more of the tip's upper surface; proximity does not make these letters identical.",
+      "translation": [
+        "Place nun at its tip below;",
+        "ra is close, farther into its upper surface."
+      ]
+    },
+    "16": {
+      "sharh": "Ta, dal and the emphatic ta use the tongue tip and the roots of the upper incisors. The whistling letters begin the next articulation group.",
+      "translation": [
+        "Emphatic ta, dal and plain ta use it and",
+        "the upper incisors; the whistling sounds are lodged"
+      ]
+    },
+    "17": {
+      "sharh": "S, z and emphatic s are formed near the lower incisors. The three dental fricatives instead involve the tongue tip and the edges of the upper incisors.",
+      "translation": [
+        "at the tip above the lower incisors;",
+        "za, dhal and tha use the upper ones,"
+      ]
+    },
+    "18": {
+      "sharh": "The dental sounds use the tongue tip and upper tooth edges. Fa uses the inner lower lip against the upper incisors; these are physical descriptions, not spelling rules.",
+      "translation": [
+        "at their two tips; from the lip’s inner surface",
+        "fa meets the edges of the projecting incisors."
+      ]
+    },
+    "19": {
+      "sharh": "Consonantal w, b and m involve the lips, but with different degrees of closure. Nasal resonance comes through the nasal passage and accompanies nun and mim.",
+      "translation": [
+        "The lips give waw, ba and mim;",
+        "nasal resonance comes from the nasal passage."
+      ]
+    },
+    "20": {
+      "sharh": "He lists paired categories: breath restraint, flowing sound, a lowered tongue, openness and non-fluency. Each letter takes one member of each pair; the list is not a description of every letter at once.",
+      "translation": [
+        "Their qualities include jahr, softness and lowered position,",
+        "openness and ismat; name their opposites."
+      ]
+    },
+    "21": {
+      "sharh": "The two phrases are memory aids made from the letters being classified. Hams concerns escaping breath; shidda concerns blockage of the sound, so these are separate tests.",
+      "translation": [
+        "The whispered letters are “fa-haththahu shakhsun sakat”;",
+        "the stopped ones are in “ajid qatin bakat”."
+      ]
+    },
+    "22": {
+      "sharh": "“Lin Umar” gathers the five intermediate consonants. The second mnemonic gathers the seven raised-tongue letters, which produce the heavier sound called tafkhim.",
+      "translation": [
+        "Between flowing and stopped are those in “lin Umar”;",
+        "“khussa daghtin qiz” gathers the seven raised letters."
+      ]
+    },
+    "23": {
+      "sharh": "Four consonants have the tongue-enclosure quality called itbaq. The second phrase collects the six readily articulated letters associated with the tongue tip or lips.",
+      "translation": [
+        "Sad, dad, ta and za are enclosed;",
+        "“farra min lubb” contains the fluent letters."
+      ]
+    },
+    "24": {
+      "sharh": "Sad, zay and sin have a whistling quality. “Qutbu jadd” collects the five consonants whose unvowelled release has qalqala; the final term leads into the next bayt.",
+      "translation": [
+        "Its whistlers are sad, zay and sin;",
+        "qalqala belongs to “qutbu jadd”; softness belongs to"
+      ]
+    },
+    "25": {
+      "sharh": "Unvowelled w and y after a short a are the two soft glides, as in khawf and bayt. The next quality is the deflection associated with lam and ra.",
+      "translation": [
+        "waw and ya when still, with an opening vowel",
+        "before them; deflection is established"
+      ]
+    },
+    "26": {
+      "sharh": "Lam and ra have deflection, and ra has a tendency to repeated contact that the reader must control. Shin spreads its sound; dad extends along the tongue's edge.",
+      "translation": [
+        "in lam and ra, with repetition assigned;",
+        "shin spreads its sound; give dad its extension."
+      ]
+    },
+    "27": {
+      "sharh": "Ibn al-Jazari treats correct recitation as an obligation. This performance has “perfect the recitation”, where al-Qasim's edition prefers “correct”; the warning concerns culpable neglect, not a learner unable to pronounce a sound.",
+      "translation": [
+        "Observing proper recitation is a binding duty;",
+        "whoever neglects it in the Quran incurs sin."
+      ]
+    },
+    "28": {
+      "sharh": "He grounds the duty in revelation and transmission. Correct performance is received through teaching rather than invented by individual preference.",
+      "translation": [
+        "For God sent it down with this,",
+        "and thus it has reached us from Him."
+      ]
+    },
+    "29": {
+      "sharh": "Accurate recitation also makes the reading beautiful. Beauty follows correct articulation rather than replacing it with melody alone.",
+      "translation": [
+        "It is also the ornament of recitation,",
+        "the beauty of performance and reading."
+      ]
+    },
+    "30": {
+      "sharh": "Each letter has inherent qualities and further requirements created by its setting. The definition embraces both, rather than isolated pronunciation alone.",
+      "translation": [
+        "It gives each letter its rightful qualities",
+        "and the further treatment those qualities require,"
+      ]
+    },
+    "31": {
+      "sharh": "Each consonant returns to its own articulation point. Like sounds in like conditions should receive consistent treatment throughout the reading.",
+      "translation": [
+        "returning each one to its origin,",
+        "pronouncing its counterpart in the same way,"
+      ]
+    },
+    "32": {
+      "sharh": "Completeness does not require forcing the voice or exaggerating mouth movements. The goal is accurate, gentle articulation that practice makes natural.",
+      "translation": [
+        "fully, without affected effort,",
+        "gently in speech, without strain."
+      ]
+    },
+    "33": {
+      "sharh": "The practical difference lies in training the mouth through correct repetition. Memorising definitions alone does not create the necessary habit.",
+      "translation": [
+        "Nothing separates it from abandoning it",
+        "except a person’s practice with the jaw."
+      ]
+    },
+    "34": {
+      "sharh": "Keep the lowered-tongue letters light. Alif follows the heaviness or lightness of the preceding consonant; it should not be made heavy indiscriminately.",
+      "translation": [
+        "Keep the lowered letters light;",
+        "beware of making alif heavy,"
+      ]
+    },
+    "35": {
+      "sharh": "The examples train the reader not to spread a nearby heavy sound into hamza or lam. The lesson crosses the bayt boundary and continues with further lam and mim examples.",
+      "translation": [
+        "and the hamza of al-hamdu, a'udhu and ihdina,",
+        "Allah; then the lam of lillahi and lana,"
+      ]
+    },
+    "36": {
+      "sharh": "Lam must stay light even before emphatic dad in wa-la al-dallin, abbreviated here. Mim likewise remains light beside the heavy sounds in makhmasa and marad.",
+      "translation": [
+        "wa-lyatalattaf, ala Allahi and wa-la al-da—;",
+        "and mim in makhmasa and marad,"
+      ]
+    },
+    "37": {
+      "sharh": "Ba remains light in these examples, but it must keep its firm closure and breath restraint. Lightness is not the same as weakening a consonant.",
+      "translation": [
+        "and ba in barq, batil, bihim and bi-dhi;",
+        "preserve its firmness and breath restraint,"
+      ]
+    },
+    "38": {
+      "sharh": "The examples continue the instruction about ba and jim. Their closure must remain audible rather than dissolving into a flowing or whispered sound.",
+      "translation": [
+        "in ba and jim, as in hubb and al-sabr,",
+        "rabwa, ujtuththat, hajj and al-fajr."
+      ]
+    },
+    "39": {
+      "sharh": "Qalqala is clearer when its consonant is unvowelled, especially at a stop. It is a controlled release, not the addition of a new full vowel.",
+      "translation": [
+        "Make the qalqala clear when the letter is still;",
+        "at a stop, let it be clearer still."
+      ]
+    },
+    "40": {
+      "sharh": "Ha must remain distinct, and sin must not turn into emphatic sad beside heavier consonants. The examples show how neighbouring sounds can tempt the reader away from the proper letter.",
+      "translation": [
+        "And ha in hashasa, ahattu and al-haqq;",
+        "and sin in mustaqim, yastu and yasqu."
+      ]
+    },
+    "41": {
+      "sharh": "Ra is light when it carries i, and generally when an unvowelled ra follows i. The next bayt supplies qualifications, so the rule is not applied to every preceding kasra without distinction.",
+      "translation": [
+        "Make ra light when it has kasra,",
+        "and when still after a kasra,"
+      ]
+    },
+    "42": {
+      "sharh": "A following raised-tongue consonant in the same word, or a merely incidental preceding kasra, can prevent light ra. The clause limits the preceding rule; it does not make an incidental kasra a reason for lightness.",
+      "translation": [
+        "provided no raised consonant follows it,",
+        "nor the preceding kasra is incidental."
+      ]
+    },
+    "43": {
+      "sharh": "Both treatments of ra in firq are transmitted because the following heavy qaf has i. A doubled ra must also be controlled, without turning its vibration into several extra letters.",
+      "translation": [
+        "Firq allows disagreement because of its kasra;",
+        "restrain repetition when ra is doubled."
+      ]
+    },
+    "44": {
+      "sharh": "Lam in Allah is heavy after a or u and light after i. The example Abdullahi illustrates the preceding u; the rule depends on the connected pronunciation.",
+      "translation": [
+        "Make the lam in God’s name heavy",
+        "after a or u, as in Abdullahi."
+      ]
+    },
+    "45": {
+      "sharh": "All raised-tongue letters are heavy, but the enclosed ones have a stronger degree. Qaf in qala and sad in al-asa illustrate the contrast.",
+      "translation": [
+        "Make raised letters heavy, reserving greater strength",
+        "for enclosed ones, as in qala and al-asa."
+      ]
+    },
+    "46": {
+      "sharh": "When emphatic ta meets ordinary ta, its enclosure remains even though articulation merges. Nakhluqkum has a transmitted disagreement over whether qaf's quality remains when it merges into kaf.",
+      "translation": [
+        "Preserve enclosure in ahattu and",
+        "basatta; nakhluqkum has a disputed treatment."
+      ]
+    },
+    "47": {
+      "sharh": "Keep the indicated consonants truly unvowelled. An inserted helping vowel in these clusters changes the word instead of improving its articulation.",
+      "translation": [
+        "Guard the stillness in ja'alna,",
+        "an'amta, al-maghdub and dalalna."
+      ]
+    },
+    "48": {
+      "sharh": "Keep dhal and sin open rather than emphatic. Confusing them with za and sad can turn one word into another, as the two pairs demonstrate.",
+      "translation": [
+        "Keep mahdhuran and asa light,",
+        "distinct from mahzuran and asa with sad."
+      ]
+    },
+    "49": {
+      "sharh": "Closely recurring kaf or ta still need their proper closure. The examples train the reader not to blur or swallow repeated consonants.",
+      "translation": [
+        "Preserve firmness in kaf and ta,",
+        "as in shirkikum, tatawaffa and fitnata."
+      ]
+    },
+    "50": {
+      "sharh": "The first of identical or homogeneous consonants merges when unvowelled in the transmitted cases. The final command begins a contrasting list of sounds that must remain distinct.",
+      "translation": [
+        "Merge the first identical or homogeneous consonant when still,",
+        "as in qul rabbi and bal la; distinguish"
+      ]
+    },
+    "51": {
+      "sharh": "Long y and w remain distinct before consonantal y and w. The remaining examples protect lam, ha and ghayn from unwarranted assimilation to the following letter.",
+      "translation": [
+        "fi yawmi, qalu wa-hum and qul na'am;",
+        "sabbihhu, la tuzigh quluba and fa-ltaqam."
+      ]
+    },
+    "52": {
+      "sharh": "Dad differs from za in both its articulation point and its extension along the tongue. A list of Quranic za words follows, helping the learner distinguish the two letters in writing and sound.",
+      "translation": [
+        "Distinguish dad by its extension and articulation",
+        "from za; all its occurrences come"
+      ]
+    },
+    "53": {
+      "sharh": "The listed words are cues to Quranic roots containing za. Similar-looking items distinguish greatness from bone, and noon from back; the list is lexical, not a continuous sentence.",
+      "translation": [
+        "in departure, shade, noon, greatness and preservation;",
+        "awaken, grant respite, bone, back and utterance;"
+      ]
+    },
+    "54": {
+      "sharh": "More cues cover appearance, flame, restraint, injustice, harshness, darkness, a claw, waiting and thirst. Their poetic forms can be shortened; the glossary identifies the full words.",
+      "translation": [
+        "appearance, Laza, flame, restraint and wrongdoing;",
+        "be harsh, darkness, claw, wait and thirst;"
+      ]
+    },
+    "55": {
+      "sharh": "Azfara, zann and exhortation contain za. Idin has dad, while zalla in al-Nahl and al-Zukhruf means becoming or remaining, not going astray.",
+      "translation": [
+        "give victory, think, however formed, and exhort—except",
+        "idin; zalla in al-Nahl and al-Zukhruf alike;"
+      ]
+    },
+    "56": {
+      "sharh": "The list continues the verb meaning to remain or continue. References to al-Rum, al-Hijr and al-Shu'ara identify the intended occurrences and distinguish them from the verb for going astray.",
+      "translation": [
+        "zalta, zaltum, and zallu in al-Rum;",
+        "likewise zallat in al-Hijr and nazallu in al-Shu'ara;"
+      ]
+    },
+    "57": {
+      "sharh": "The remaining examples include stillness, prohibition, the enclosure-maker and harshness. Words of looking normally take za; the next bayt separates them from similar words of freshness and radiance.",
+      "translation": [
+        "yazlalna, mahzuran, al-muhtazir,",
+        "kunta fazzan, and every word of looking,"
+      ]
+    },
+    "58": {
+      "sharh": "Radiance in al-Mutaffifin, al-Insan and the first of the paired words in al-Qiyama has dad. Anger has za, but the water's decrease in al-Ra'd and Hud has dad.",
+      "translation": [
+        "except in Wayl, Hal and the first nadira;",
+        "anger too, except al-Ra'd and Hud: water decreasing."
+      ]
+    },
+    "59": {
+      "sharh": "Hazz is a share; hadd is urging others to feed the needy. Quran 81:24 has transmitted readings with dad, meaning not withholding, and za, meaning not accused; this performance names the dad form.",
+      "translation": [
+        "A share, not urging people to feed others;",
+        "in danin, the difference of reading is well known."
+      ]
+    },
+    "60": {
+      "sharh": "Adjacent dad and za must both remain distinct. The two examples bring the letters together and expose the temptation to merge them.",
+      "translation": [
+        "When the two meet, distinction is necessary:",
+        "anqada zahraka and ya'addu al-zalim."
+      ]
+    },
+    "61": {
+      "sharh": "The first examples preserve dad and za beside stops. The second instruction keeps h clear, especially where repeated h or neighbouring m can blur it.",
+      "translation": [
+        "Udturra, wa'azta and afadtum;",
+        "make ha clear in jibahuhum and alayhimu."
+      ]
+    },
+    "62": {
+      "sharh": "Doubled nun and mim carry clear nasal resonance. The command to conceal mim continues into the following bayt, where its condition is specified.",
+      "translation": [
+        "Make nasal resonance clear in nun and",
+        "mim when doubled; conceal"
+      ]
+    },
+    "63": {
+      "sharh": "Unvowelled mim before b has labial concealment with nasal resonance. Ibn al-Jazari identifies this as the chosen transmitted treatment, not the disappearance of the consonant.",
+      "translation": [
+        "a still mim with nasal resonance before",
+        "ba, as the recitation authorities prefer."
+      ]
+    },
+    "64": {
+      "sharh": "Keep mim distinct before the other letters, with particular care before w and f because their articulation is nearby. Mim followed by mim belongs to the separate assimilation rule.",
+      "translation": [
+        "Make it clear before the remaining letters;",
+        "beware of hiding it before waw or fa."
+      ]
+    },
+    "65": {
+      "sharh": "Unvowelled nun and nunation have four treatments determined by the next sound. The following bayts distribute the letters among those categories.",
+      "translation": [
+        "Nunation and nun receive four treatments:",
+        "clarity, merging, conversion and concealment."
+      ]
+    },
+    "66": {
+      "sharh": "Nun and nunation remain clear before the six throat letters. Before lam and ra they merge without a retained nasal component.",
+      "translation": [
+        "Before a throat letter, make them clear; merge",
+        "into lam and ra without nasal resonance."
+      ]
+    },
+    "67": {
+      "sharh": "The mnemonic gathers y, w, m and n for nasal assimilation. A nun followed by the relevant letter within the same word, as in dunya, remains clear; anwanū means “identify it by this example”.",
+      "translation": [
+        "Merge with nasal resonance into “yumin”,",
+        "except within one word, exemplified by dunya."
+      ]
+    },
+    "68": {
+      "sharh": "Before b, nun or nunation becomes a concealed nasal m. Before the other fifteen consonants it has concealment, between full clarity and complete assimilation.",
+      "translation": [
+        "Before ba, convert with nasal resonance; likewise",
+        "conceal before the remaining letters, as transmitted."
+      ]
+    },
+    "69": {
+      "sharh": "Extra vowel length is classified as necessary, obligatory or permitted. “Permitted” refers to transmitted alternatives of lengthening and shortening, not arbitrary duration.",
+      "translation": [
+        "Prolongation is necessary, obligatory,",
+        "or permitted, where lengthening and shortening are established."
+      ]
+    },
+    "70": {
+      "sharh": "Necessary prolongation precedes a consonant that remains unvowelled both in connected reading and at a stop. It receives the full six-count length.",
+      "translation": [
+        "It is necessary when a long vowel is followed",
+        "by stillness in both states; give it full length."
+      ]
+    },
+    "71": {
+      "sharh": "The connected obligatory lengthening places a long vowel and the following hamza within one word. “Connected” names that spelling relationship.",
+      "translation": [
+        "It is obligatory before a hamza,",
+        "connected when both occur within one word."
+      ]
+    },
+    "72": {
+      "sharh": "Permitted lengthening includes a long vowel before a hamza in the next word, and a consonant made still only by stopping. Each follows the lengths allowed by the chosen reading tradition.",
+      "translation": [
+        "It is permitted when they are separate,",
+        "or stillness arises through a stop."
+      ]
+    },
+    "73": {
+      "sharh": "Accurate sounds are followed by the study of stopping. Correct articulation alone is insufficient if the reader breaks a sentence in a way that distorts its meaning.",
+      "translation": [
+        "After mastering the letters’ recitation,",
+        "one must know the stopping points"
+      ]
+    },
+    "74": {
+      "sharh": "Where to restart matters as much as where to stop. The three acceptable categories distinguish complete sense and the grammatical or semantic connection that remains.",
+      "translation": [
+        "and how to begin; these divide",
+        "into three: complete, sufficient and good."
+      ]
+    },
+    "75": {
+      "sharh": "A complete stop leaves no grammatical or semantic dependence on what follows. If only a semantic connection remains, stopping and restarting are still allowed; this is the sufficient category.",
+      "translation": [
+        "They concern completed sense: if there is no",
+        "connection, or only meaning connects, begin anew—"
+      ]
+    },
+    "76": {
+      "sharh": "These are complete and sufficient stops. A good stop leaves grammatical dependence, so restarting at the next word is normally unsuitable; the poet gives verse endings a special allowance.",
+      "translation": [
+        "complete, then sufficient; where grammar binds, refrain,",
+        "except at verse endings: allow it as good."
+      ]
+    },
+    "77": {
+      "sharh": "An incomplete or misleading break is unsuitable by choice. If breath or another necessity forces it, the reader restarts earlier to restore a complete meaning.",
+      "translation": [
+        "What lacks completed sense is an unsuitable stop; there",
+        "one stops by necessity, then begins before it."
+      ]
+    },
+    "78": {
+      "sharh": "Technical stopping labels do not automatically create religious obligations or prohibitions. A specific reason, such as deliberately distorting meaning, is needed for that stronger judgment.",
+      "translation": [
+        "No stop in the Quran is inherently obligatory",
+        "or forbidden, except where a reason makes it so."
+      ]
+    },
+    "79": {
+      "sharh": "The poem turns to word separation, joining and feminine t in the authoritative Quranic spelling tradition. This matters when testing a stop or stopping by necessity; modern spelling alone cannot supply the rules.",
+      "translation": [
+        "Know the separated and joined forms, and ta,",
+        "as transmitted in the exemplar codex."
+      ]
+    },
+    "80": {
+      "sharh": "Ten specified occurrences write an and la separately. The phrases beginning “no refuge” and “no god except” identify the first two, and the list continues.",
+      "translation": [
+        "Separate an la in ten expressions:",
+        "with malja'an and la ilaha illa,"
+      ]
+    },
+    "81": {
+      "sharh": "The cues identify further separate an la spellings. Ya-Sin and the second occurrence in Hud are followed by shortened verbal cues, not a new prose sentence.",
+      "translation": [
+        "ta'budu in Ya-Sin, the second in Hud; la",
+        "yushrikna, tushrik, yadkhulan and ta'lu ala,"
+      ]
+    },
+    "82": {
+      "sharh": "The ten an la cases finish here. Conditional in ma in al-Ra'd is separate, whereas anma with a is joined; an ma with ayn begins the next rule.",
+      "translation": [
+        "an la yaqulu, la aqula; in ma",
+        "in al-Ra'd; join the open-vowelled form; an ma"
+      ]
+    },
+    "83": {
+      "sharh": "An and ma are separate in the prohibition phrase; min and ma are separate in the specified al-Rum and al-Nisa passages, with disagreement in al-Munafiqun. The rule then turns to separate am man.",
+      "translation": [
+        "in nuhu is separate; min ma in al-Rum and al-Nisa,",
+        "disputed in al-Munafiqun; am man in assasa,"
+      ]
+    },
+    "84": {
+      "sharh": "The am man list continues in three suras, with al-Saffat named through its sacrifice passage. Haythu ma and an lam are also separate; the final phrase leads into inna ma in al-An'am.",
+      "translation": [
+        "Fussilat, al-Nisa and Sacrifice; haythu ma,",
+        "and open-vowelled an lam; the broken-vowelled inna ma"
+      ]
+    },
+    "85": {
+      "sharh": "Inna ma in al-An'am is separate, as is anna ma before yad'una in al-Hajj and Luqman. Al-Anfal and al-Nahl have recorded spelling differences.",
+      "translation": [
+        "in al-An'am; the open form before both yad'una;",
+        "al-Anfal and al-Nahl have disputed forms."
+      ]
+    },
+    "86": {
+      "sharh": "Kull and ma are separate in “all that you asked”. The occurrences before ruddu and after qul have disputed forms; the next bayt gives the joined bi'sama examples.",
+      "translation": [
+        "Kulli ma sa'altumuhu; disputed is",
+        "ruddu, also qul bi'sama; prescribe joining in"
+      ]
+    },
+    "87": {
+      "sharh": "Bi'sama is joined before khalaftumuni and ishtaraw. The remaining cues begin the special occurrences where fi ma is separate, including both passages with yablu.",
+      "translation": [
+        "khalaftumuni and ishtaraw; separate fi ma in",
+        "uhi, afadtum, ishtahat and both yablu passages,"
+      ]
+    },
+    "88": {
+      "sharh": "The separate fi ma list ends with the second fa'alna, al-Waqi'a, al-Rum, two occurrences in al-Zumar and one in al-Shu'ara. “Tanzil” names al-Zumar here; other cases are joined. The recording says Shuara, but the text adopts al-Qasim’s metrically regular Zulla, another name for that sura.",
+      "translation": [
+        "the second fa'alna, al-Waqi'a, al-Rum, both",
+        "in Tanzil, then Zulla; join the others."
+      ]
+    },
+    "89": {
+      "sharh": "Aynama is joined in the specified al-Baqara and al-Nahl passages. Three other occurrences have differing written traditions; this is an orthographic distinction, not necessarily a change in pronunciation.",
+      "translation": [
+        "Join aynama as in al-Nahl; disagreement",
+        "is recorded in al-Shu'ara, al-Ahzab and al-Nisa."
+      ]
+    },
+    "90": {
+      "sharh": "Fa-illam in Hud and allan before naj'ala and najma'a are joined. The four joined kayla examples begin here and continue into the next bayt.",
+      "translation": [
+        "Join fa-illam in Hud; allan before naj'ala,",
+        "najma'a; kayla with tahzanu and ta'saw ala,"
+      ]
+    },
+    "91": {
+      "sharh": "Al-Hajj and the “hardship upon you” passage complete the kayla list. An man is separate in the two named contexts, as is yawma hum in its two occurrences.",
+      "translation": [
+        "al-Hajj and alayka haraj; their separation applies to",
+        "an man yasha'u, man tawalla and yawma hum."
+      ]
+    },
+    "92": {
+      "sharh": "The l of these ma li expressions is written apart from the following noun. The second half reports a claim that t joins hin in Quran 38:3, then marks that report as mistaken.",
+      "translation": [
+        "And ma li hadha, alladhina and ha'ula;",
+        "“Join tahina in the exemplar”—that was judged mistaken."
+      ]
+    },
+    "93": {
+      "sharh": "The object pronoun hum belongs to the two verbs and is not an independent word. The article al and the attention and vocative particles ha and ya likewise join their following words in this spelling tradition.",
+      "translation": [
+        "Join wazanuhum and kaluhum;",
+        "likewise do not separate al, ha or ya."
+      ]
+    },
+    "94": {
+      "sharh": "These are the occurrences where rahmat ends in open t. Kaf is a mnemonic for Maryam through its opening disconnected letters, not the name of another sura.",
+      "translation": [
+        "Rahmat in al-Zukhruf is written with open t;",
+        "also al-A'raf, al-Rum, Hud, Kaf and al-Baqara."
+      ]
+    },
+    "95": {
+      "sharh": "The open-t list for ni'mat begins with al-Baqara, the last three relevant occurrences in al-Nahl, both in Ibrahim and the second in al-Ma'ida. Ibraham is the shortened poetic name. Hamm cues the verb in 5:11, identifying which occurrence is intended.",
+      "translation": [
+        "Its ni'mat, three in al-Nahl, both in Ibrahim—",
+        "the final ones; al-Uqud’s second, at hamm;"
+      ]
+    },
+    "96": {
+      "sharh": "Luqman, Fatir, al-Tur and Al Imran complete ni'mat. The rule then moves to la'nat in Al Imran and al-Nur.",
+      "translation": [
+        "Luqman, then Fatir, al-Tur",
+        "and Al Imran; la'nat there and in al-Nur."
+      ]
+    },
+    "97": {
+      "sharh": "Imra'at takes open t in the specified references to a man's wife. Ma'siyat has that spelling in the two al-Mujadila passages, identified by the sura's opening words.",
+      "translation": [
+        "Imra'at in Yusuf, Al Imran, al-Qasas",
+        "and al-Tahrim; ma'siyat belongs to Qad Sami'."
+      ]
+    },
+    "98": {
+      "sharh": "Shajarat in al-Dukhan and the listed sunnat occurrences have open t. “All” refers to the three in Fatir; the last relevant occurrence in Ghafir is also specified.",
+      "translation": [
+        "Shajarat in al-Dukhan; sunnat throughout Fatir,",
+        "in al-Anfal and the last in Ghafir;"
+      ]
+    },
+    "99": {
+      "sharh": "The list continues with qurrat ayn, jannat, fitrat, baqiyyat, ibnat and kalimat. The location for kalimat is completed in the next bayt; these are spelling examples, not one sentence.",
+      "translation": [
+        "Qurrat ayn, jannat in al-Waqi'a,",
+        "fitrat, baqiyyat, ibnat and kalimat"
+      ]
+    },
+    "100": {
+      "sharh": "Kalimat is located in the middle of al-A'raf. Open t also accommodates the specified words read as singular in one transmitted reading and plural in another.",
+      "translation": [
+        "in mid al-A'raf; whatever is read differently,",
+        "plural or singular, is known with open t."
+      ]
+    },
+    "101": {
+      "sharh": "An initial connecting hamza takes u when the verb's third letter has an original u. An incidental vowel does not trigger this rule.",
+      "translation": [
+        "Begin a verb’s connecting hamza with u",
+        "if the verb’s third letter has u."
+      ]
+    },
+    "102": {
+      "sharh": "Use i when the verb's third letter has i or a. The listed nouns also begin with i; the definite article al is the exception and begins with a.",
+      "translation": [
+        "Use i with i or a;",
+        "in nouns other than al, its i is established:"
+      ]
+    },
+    "103": {
+      "sharh": "Seven noun forms illustrate the initial i: son, daughter, man, two, woman, name and the feminine two. The connecting hamza disappears when speech runs into the word from before it.",
+      "translation": [
+        "ibn, ibna, imri' and ithnayn,",
+        "imra'a, ism and ithnatayn."
+      ]
+    },
+    "104": {
+      "sharh": "At a stop the final consonant is normally left without its full vowel. Rawm allows only a faint part of that vowel, audible to someone nearby.",
+      "translation": [
+        "Avoid stopping with the entire vowel,",
+        "except in rawm, where only part remains,"
+      ]
+    },
+    "105": {
+      "sharh": "Rawm does not apply to a. Ishmam is a visible rounding of the lips after stopping, indicating an underlying u without sounding a full vowel.",
+      "translation": [
+        "except with a or the accusative; show ishmam,",
+        "a lip-sign for u in nominative or fixed u."
+      ]
+    },
+    "106": {
+      "sharh": "He closes the composition and offers it to the Quran reader. Muqaddima, “primer”, echoes taqdima, “offering”, joining the work's title to its purpose.",
+      "translation": [
+        "My composing of the Primer is now complete,",
+        "an offering from me to the Quran’s reader."
+      ]
+    },
+    "107": {
+      "sharh": "Qaf and zay give 100 plus 7 in letter numerals. This familiar counting verse is absent from al-Qasim's 107-bayt main text; the recording includes it in an expanded 109-bayt version.",
+      "translation": [
+        "Its verses number qaf and zay;",
+        "whoever recites well gains right guidance."
+      ]
+    },
+    "108": {
+      "sharh": "Praise returns at the end, echoing the opening. The blessing continues into the extra closing bayt used in this performance.",
+      "translation": [
+        "Praise to God forms its ending,",
+        "then blessing and peace"
+      ]
+    },
+    "109": {
+      "sharh": "The performed ending blesses Muhammad, his family and companions. Al-Qasim excludes an added closing bayt from his main text and records several alternative endings; this edition preserves the one actually performed.",
+      "translation": [
+        "upon the chosen Prophet Muhammad,",
+        "his family and his rightly guided companions."
+      ]
+    }
+  },
+  "words": {
+    "1.2.3": {
+      "word": "الجَزَرِيِّ",
+      "head": "الجَزَرِيّ",
+      "meaning": "Ibn al-Jazari: the Quranic scholar who died in 833 AH (1429 CE); his name refers to Jazirat Ibn Umar."
+    },
+    "1.2.4": {
+      "word": "الشّافِعي",
+      "head": "الشّافِعي",
+      "meaning": "Shafi'i: belonging to the legal school of al-Shafi'i."
+    },
+    "3.2.1": {
+      "word": "وَمُقرِئِ",
+      "head": "مُقرِئ",
+      "root": "ق ر أ",
+      "meaning": "Muqri': a teacher who transmits Quran recitation and its authorised readings."
+    },
+    "4.1.4": {
+      "word": "مُقَدِّمَة",
+      "head": "مُقَدِّمَة",
+      "root": "ق د م",
+      "meaning": "Muqaddima: an introductory work collecting what a beginner needs; both active and passive vocalisations are transmitted."
+    },
+    "5.1.4": {
+      "word": "مُحَتَّمُ",
+      "head": "مُحَتَّم",
+      "root": "ح ت م",
+      "meaning": "Firmly required; reinforces the obligation to learn before performing."
+    },
+    "6.1.1": {
+      "word": "مَخارِجَ",
+      "head": "مَخرَج",
+      "root": "خ ر ج",
+      "meaning": "Makharij: the places where letter sounds are articulated."
+    },
+    "6.1.3": {
+      "word": "وَالصِّفاتِ",
+      "head": "صِفَة",
+      "root": "و ص ف",
+      "meaning": "Sifat: sound qualities such as breath flow, closure and tongue elevation."
+    },
+    "7.1.1": {
+      "word": "مُحَرِّري",
+      "head": "مُحَرِّر",
+      "root": "ح ر ر",
+      "meaning": "Mastering precisely; a plural participle whose ending is shortened by the following genitive."
+    },
+    "7.1.3": {
+      "word": "وَالمَواقِفِ",
+      "head": "مَوقِف",
+      "root": "و ق ف",
+      "meaning": "Mawaqif: places to pause in recitation, judged by meaning and connection."
+    },
+    "8.1.3": {
+      "word": "مَقطوعٍ",
+      "head": "مَقطوع",
+      "root": "ق ط ع",
+      "meaning": "Written separately from the next unit in the Quranic script, even if spoken continuously."
+    },
+    "8.1.4": {
+      "word": "وَمَوصولٍ",
+      "head": "مَوصول",
+      "root": "و ص ل",
+      "meaning": "Written joined to the following unit."
+    },
+    "8.2.6": {
+      "word": "بِها",
+      "head": "هاء",
+      "meaning": "Ha: the letter h, its name shortened for metre; this is not the pronoun “in it”. The rule concerns feminine endings."
+    },
+    "10.1.2": {
+      "word": "الجَوفِ",
+      "head": "جَوف",
+      "root": "ج و ف",
+      "meaning": "Jawf: the open throat and mouth cavity used for the long vowels."
+    },
+    "10.1.3": {
+      "word": "وَأُختاها",
+      "head": "أُخت",
+      "meaning": "The two companions of alif: long u and long i, represented by waw and ya."
+    },
+    "11.1.4-5": {
+      "word": "هَمزٌ هاءُ",
+      "head": "هَمز هاء",
+      "meaning": "Hamza and ha: the glottal stop and breathy h, grouped in the deepest throat region by the traditional scheme."
+    },
+    "11.2.3-4": {
+      "word": "فَعَينٌ حاءُ",
+      "head": "عَين حاء",
+      "meaning": "Ayn and ha: the voiced and voiceless pharyngeal consonants assigned to the middle throat."
+    },
+    "12.1.2-3": {
+      "word": "غَينٌ خاؤُها",
+      "head": "غَين خاء",
+      "meaning": "Ghayn and kha: the two friction sounds assigned nearest the mouth within the throat group."
+    },
+    "13.2.3": {
+      "word": "حافَتِهِ",
+      "head": "حافَة",
+      "root": "ح ف ف",
+      "meaning": "The tongue's lateral edge, contacting the molars for dad."
+    },
+    "14.1.1": {
+      "word": "لَاضراسَ",
+      "head": "أَضراس",
+      "root": "ض ر س",
+      "meaning": "Molars; the poem contracts al-adras by transferring the hamza's vowel to lam."
+    },
+    "15.2.3": {
+      "word": "لِظَهرٍ",
+      "head": "ظَهر",
+      "root": "ظ ه ر",
+      "meaning": "The upper surface of the tongue tip, not a person's back."
+    },
+    "15.2.4": {
+      "word": "أَدخَلُ",
+      "head": "أَدخَل",
+      "root": "د خ ل",
+      "meaning": "Farther inward along the tongue's upper surface. Some witnesses have adkhalu; a prolonged final u can sound like the plural spelling."
+    },
+    "16.2.2": {
+      "word": "الثَّنايا",
+      "head": "ثَنِيَّة",
+      "root": "ث ن ي",
+      "meaning": "Thanaya: the two central incisors in each jaw."
+    },
+    "16.2.3": {
+      "word": "وَالصَّفيرُ",
+      "head": "صَفير",
+      "root": "ص ف ر",
+      "meaning": "Safir: the whistling quality of sad, zay and sin."
+    },
+    "18.2.3": {
+      "word": "اطرافِ",
+      "head": "أَطراف",
+      "root": "ط ر ف",
+      "meaning": "The upper teeth’s edges. In the poetic contraction, ma loses its own vowel and receives the following hamza’s vowel. The studio and editions have plural atraf; the decoders’ singular taraf does not resolve that contraction."
+    },
+    "18.2.5": {
+      "word": "المُشرِفَة",
+      "head": "مُشرِف",
+      "root": "ش ر ف",
+      "meaning": "Projecting over the lower lip; describes the upper incisors."
+    },
+    "19.2.1": {
+      "word": "وَغُنَّةٌ",
+      "head": "غُنَّة",
+      "root": "غ ن ن",
+      "meaning": "Ghunna: nasal resonance associated with nun and mim, treated according to their context."
+    },
+    "19.2.3": {
+      "word": "الخَيشومُ",
+      "head": "خَيشوم",
+      "meaning": "Khayshum: the nasal passage through which nasal resonance sounds."
+    },
+    "20.1.2": {
+      "word": "جَهرٌ",
+      "head": "جَهر",
+      "root": "ج ه ر",
+      "meaning": "Jahr: restraint of escaping breath in traditional recitation terminology; it does not map exactly onto modern phonetic voicing."
+    },
+    "20.1.3": {
+      "word": "وَرِخوٌ",
+      "head": "رِخو",
+      "root": "ر خ و",
+      "meaning": "Rikhw: allowing the sound to flow, opposite to complete closure, with an intermediate group between them."
+    },
+    "20.1.4": {
+      "word": "مُستَفِل",
+      "head": "مُستَفِل",
+      "root": "س ف ل",
+      "meaning": "Mustafil: a lowered-tongue consonant, opposite to a raised one."
+    },
+    "20.2.2": {
+      "word": "مُصمَتَةٌ",
+      "head": "مُصمَت",
+      "root": "ص م ت",
+      "meaning": "Musmat: outside the six idhlaq letters; a traditional classification concerning the composition of Arabic word roots."
+    },
+    "21.1.2-4": {
+      "word": "فَحَثَّهُ شَخصٌ سَكَت",
+      "meaning": "A mnemonic containing the ten hams letters: f, h, th, h, sh, kh, emphatic s, s, k and t; its literal sentence is not the lesson."
+    },
+    "21.2.3-5": {
+      "word": "أَجِد قَطٍ بَكَت",
+      "meaning": "A mnemonic for the eight complete-closure consonants: hamza, jim, dal, qaf, emphatic ta, ba, kaf and ta."
+    },
+    "22.1.4-5": {
+      "word": "لِن عُمَر",
+      "meaning": "A mnemonic for the five intermediate letters: lam, nun, ayn, mim and ra."
+    },
+    "22.2.3-5": {
+      "word": "خُصَّ ضَغطٍ قِظ",
+      "meaning": "A mnemonic for the seven raised-tongue letters: kha, sad, dad, ghayn, ta, qaf and za."
+    },
+    "23.1.5": {
+      "word": "مُطبَقَة",
+      "head": "مُطبَق",
+      "root": "ط ب ق",
+      "meaning": "Mutbaq: one of the four enclosed consonants, with the tongue shaped close to the palate."
+    },
+    "23.2.1-3": {
+      "word": "وَفَرَّ مِن لُبِّ",
+      "meaning": "A mnemonic for fa, ra, mim, nun, lam and ba. The first vowel varies in transmission without changing the letters collected."
+    },
+    "24.2.1": {
+      "word": "قَلقَلَةٌ",
+      "head": "قَلقَلَة",
+      "root": "ق ل ق ل",
+      "meaning": "Qalqala: the audible release of a stopped, unvowelled consonant, without adding a full vowel."
+    },
+    "24.2.2-3": {
+      "word": "قُطبُ جَدٍ",
+      "meaning": "Qutbu jadd: the mnemonic for qaf, emphatic ta, ba, jim and dal."
+    },
+    "25.1.3": {
+      "word": "سَكَنا",
+      "head": "سَكَنَ",
+      "root": "س ك ن",
+      "meaning": "Were unvowelled. The facsimile uses the passive sukkina; the critical apparatus also records the simple verb sakana."
+    },
+    "25.2.2": {
+      "word": "والِانحِرافُ",
+      "head": "اِنحِراف",
+      "root": "ح ر ف",
+      "meaning": "Inhiraf: deflection of the sound path associated with lam and ra."
+    },
+    "26.1.4": {
+      "word": "وَبِتَكريرٍ",
+      "head": "تَكرير",
+      "root": "ك ر ر",
+      "meaning": "Takrir: the tongue tip's tendency to repeated contact in ra, which the reader controls rather than exaggerates."
+    },
+    "26.2.1": {
+      "word": "وَلِلتَّفَشّي",
+      "head": "تَفَشٍّ",
+      "root": "ف ش و",
+      "meaning": "Tafashshi: the spreading of shin's sound through the mouth."
+    },
+    "26.2.4": {
+      "word": "اِستَطِل",
+      "head": "اِستَطِل",
+      "root": "ط و ل",
+      "meaning": "Preserve dad's lateral extension, rather than lengthening its vowel."
+    },
+    "27.2.3": {
+      "word": "يُجَوِّدِ",
+      "head": "جَوَّدَ",
+      "root": "ج و د",
+      "meaning": "Perfects the letters' delivery. The recording and al-Mughni print yujawwid; al-Qasim prefers yusahhih, “correct”, with the warning framed by ability and culpable neglect."
+    },
+    "29.1.3": {
+      "word": "حِليَةُ",
+      "head": "حِليَة",
+      "root": "ح ل ي",
+      "meaning": "An ornament, describing the beauty of accurate recitation."
+    },
+    "30.2.4": {
+      "word": "وَمُستَحَقَّها",
+      "head": "مُستَحَقّ",
+      "root": "ح ق ق",
+      "meaning": "The treatment required by a letter's inherent qualities and context, such as heaviness or assimilation."
+    },
+    "32.2.5": {
+      "word": "تَعَسُّفِ",
+      "head": "تَعَسُّف",
+      "root": "ع س ف",
+      "meaning": "Forced, strained articulation instead of natural precision."
+    },
+    "33.2.2": {
+      "word": "رِياضَةُ",
+      "head": "رِياضَة",
+      "root": "ر و ض",
+      "meaning": "Repeated training of the articulators in correct performance."
+    },
+    "34.1.1": {
+      "word": "فَرَقِّقَن",
+      "head": "رَقِّق",
+      "root": "ر ق ق",
+      "meaning": "Make the consonant light. The light emphatic n can become a in pausal pronunciation."
+    },
+    "34.2.2": {
+      "word": "تَفخيمَ",
+      "head": "تَفخيم",
+      "root": "ف خ م",
+      "meaning": "Tafkhim: a heavier resonance from tongue shaping, not simply increased loudness."
+    },
+    "35.1.2": {
+      "word": "أَلحَمدُ",
+      "meaning": "Al-hamdu: an example of the initial hamza sound. The marked onset quotes the pronunciation exercise, not a new normal spelling of the word."
+    },
+    "36.1.5": {
+      "word": "الضّ",
+      "meaning": "The beginning of al-dallin in Quran 1:7, abbreviated for metre; the preceding lam must remain light beside heavy dad."
+    },
+    "36.2.3": {
+      "word": "مَخمَصَةٍ",
+      "head": "مَخمَصَة",
+      "root": "خ م ص",
+      "meaning": "Makhmasa: severe hunger, as in Quran 5:3; the example protects light mim beside heavy kha."
+    },
+    "38.2.1": {
+      "word": "رَبوَةٍ",
+      "head": "رَبوَة",
+      "root": "ر ب و",
+      "meaning": "Rabwa: raised ground; an example of unvowelled ba retaining its closure."
+    },
+    "38.2.2": {
+      "word": "اِجتُثَّت",
+      "head": "اِجتُثَّت",
+      "root": "ج ث ث",
+      "meaning": "Was uprooted, in Quran 14:26; the example protects jim before ta."
+    },
+    "40.1.2": {
+      "word": "حَصحَصَ",
+      "head": "حَصحَصَ",
+      "root": "ح ص ح ص",
+      "meaning": "Became manifest, in Quran 12:51; the repeated ha must remain clear beside sad."
+    },
+    "40.2.3": {
+      "word": "يَسطو",
+      "head": "سَطا",
+      "root": "س ط و",
+      "meaning": "Attacks forcefully; the sin must not become sad beside emphatic ta."
+    },
+    "41.1.5": {
+      "word": "كُسِرَت",
+      "head": "كَسَرَ",
+      "root": "ك س ر",
+      "meaning": "Given the short i vowel, rather than physically broken."
+    },
+    "42.1.7": {
+      "word": "اِستِعلا",
+      "head": "اِستِعلاء",
+      "root": "ع ل و",
+      "meaning": "Isti'la: tongue elevation; the name is shortened for metre and refers to the seven letters in its mnemonic."
+    },
+    "42.2.5": {
+      "word": "أَصلا",
+      "head": "أَصل",
+      "root": "أ ص ل",
+      "meaning": "An original part of the word, as opposed to an incidental i such as that used at an initial connecting hamza."
+    },
+    "43.1.3": {
+      "word": "فِرقٍ",
+      "head": "فِرق",
+      "root": "ف ر ق",
+      "meaning": "Firq: a separate part, in Quran 26:63; the following qaf with i permits two transmitted treatments of ra."
+    },
+    "43.2.1": {
+      "word": "وَأَخفِ",
+      "head": "أَخفِ",
+      "root": "خ ف ي",
+      "meaning": "Restrain excess repetition; neither omit ra nor immobilise the tongue completely."
+    },
+    "44.2.5-6": {
+      "word": "كَعَبدُ اللَّهِ",
+      "head": "عَبدُ اللَّه",
+      "meaning": "Abdullahi: the preceding u makes the lam of Allah heavy; an i before it would give a different result."
+    },
+    "45.2.1": {
+      "word": "لِاطباقَ",
+      "head": "إِطباق",
+      "root": "ط ب ق",
+      "meaning": "Itbaq: enclosure; the poem transfers the hamza's vowel to the article's lam, not a separate preposition."
+    },
+    "46.1.4": {
+      "word": "أَحَطتُ",
+      "head": "أَحاطَ",
+      "root": "ح و ط",
+      "meaning": "Ahattu, “I comprehended”, in Quran 27:22; emphatic ta merges into ta while its enclosure remains."
+    },
+    "46.2.3": {
+      "word": "بِنَخلُقكُم",
+      "head": "خَلَقَ",
+      "root": "خ ل ق",
+      "meaning": "Nakhluqkum in Quran 77:20: authorities differ over retaining qaf's quality as it merges into kaf."
+    },
+    "48.1.3": {
+      "word": "مَحذوراً",
+      "head": "مَحذور",
+      "root": "ح ذ ر",
+      "meaning": "Mahdhur: feared, with dhal, distinct from mahzur, prohibited, with za."
+    },
+    "48.1.4": {
+      "word": "عَسى",
+      "head": "عَسى",
+      "meaning": "Asa with sin expresses hope; asa with sad means disobeyed."
+    },
+    "49.2.3": {
+      "word": "فِتنَتا",
+      "head": "فِتنَة",
+      "root": "ف ت ن",
+      "meaning": "The beginning of fitnatuka in Quran 7:155, adapted for metre; it exercises the two ta sounds, not a grammatical dual."
+    },
+    "50.1.1": {
+      "word": "وَأَوَّلَي",
+      "head": "أَوَّل",
+      "meaning": "The first members of the two pairs: identical letters and homogeneous letters."
+    },
+    "50.1.2-3": {
+      "word": "مِثلٍ وَجِنسٍ",
+      "meaning": "Identical consonants share identity; homogeneous consonants share an articulation point but differ in qualities."
+    },
+    "50.2.6": {
+      "word": "وَأَبِن",
+      "head": "أَبِن",
+      "root": "ب ي ن",
+      "meaning": "Make distinct; the command governs the examples in the next bayt."
+    },
+    "51.1.1-2": {
+      "word": "في يَومِ",
+      "meaning": "Fi yawmi: long i does not merge into the following consonantal y."
+    },
+    "51.1.4-5": {
+      "word": "قالوا وَهُم",
+      "meaning": "Qalu wa-hum: long u remains distinct from the following consonantal w."
+    },
+    "51.2.2-4": {
+      "word": "لا تُزِغ قُلوبَ",
+      "meaning": "La tuzigh quluba, from Quran 3:8: ghayn must remain distinct before qaf."
+    },
+    "52.1.2": {
+      "word": "بِاستِطالَةٍ",
+      "head": "اِستِطالَة",
+      "root": "ط و ل",
+      "meaning": "Istitala: dad's extension along the tongue edge, distinguishing it from za."
+    },
+    "53.1.2": {
+      "word": "الظَّعنِ",
+      "head": "ظَعن",
+      "root": "ظ ع ن",
+      "meaning": "Za'n: departure, as in Quran 16:80, a cue for the letter za."
+    },
+    "53.2.2": {
+      "word": "وَأَنظِر",
+      "head": "أَنظِر",
+      "root": "ن ظ ر",
+      "meaning": "Grant respite, as in Quran 7:14; distinct from unzur, “look”."
+    },
+    "54.1.2": {
+      "word": "لَظى",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "Laza: fierce flame, also a name for the Fire in Quran 70:15."
+    },
+    "54.1.3": {
+      "word": "شُواظُ",
+      "head": "شُواظ",
+      "root": "ش و ظ",
+      "meaning": "Shuwaz: a flame of fire, in Quran 55:35."
+    },
+    "54.1.4": {
+      "word": "كَظمٍ",
+      "head": "كَظم",
+      "root": "ك ظ م",
+      "meaning": "Kazm: restraining anger, as in Quran 3:134."
+    },
+    "55.1.5": {
+      "word": "وَعِظ",
+      "head": "عِظ",
+      "root": "و ع ظ",
+      "meaning": "Exhort or admonish, from wa'z; unrelated to the following idin."
+    },
+    "55.2.1": {
+      "word": "عِضينَ",
+      "head": "عِضين",
+      "meaning": "Idin: divided portions, in Quran 15:91; it has dad and is not a form of exhortation."
+    },
+    "56.2.4": {
+      "word": "نَظَلُّ",
+      "head": "ظَلَّ",
+      "root": "ظ ل ل",
+      "meaning": "Nazallu: we continue or remain, in Quran 26:71, with za."
+    },
+    "57.1.4": {
+      "word": "المُحتَظِرِ",
+      "head": "مُحتَظِر",
+      "root": "ح ظ ر",
+      "meaning": "Muhtazir: one who makes an enclosure, in Quran 54:31, with za."
+    },
+    "57.2.2": {
+      "word": "فَظّاً",
+      "head": "فَظّ",
+      "root": "ف ظ ظ",
+      "meaning": "Fazz: harsh or rough in dealings, in Quran 3:159."
+    },
+    "58.1.2": {
+      "word": "بِوَيلٌ",
+      "head": "وَيل",
+      "meaning": "Wayl points to al-Mutaffifin, whose opening word it is; nadra in 83:24 has dad."
+    },
+    "58.1.3": {
+      "word": "هَل",
+      "head": "هَل",
+      "meaning": "Hal points to al-Insan, beginning Hal ata; nadra in 76:11 has dad."
+    },
+    "58.1.5": {
+      "word": "ناضِرَة",
+      "head": "ناضِرَة",
+      "root": "ن ض ر",
+      "meaning": "Nadira: radiant, in Quran 75:22 with dad, distinct from looking, with za, in the next verse."
+    },
+    "58.2.3-4": {
+      "word": "الرَّعدُ وَهودٌ",
+      "meaning": "Al-Ra'd 13:8 and Hud 11:44 concern decrease of water, with dad, not anger, with za."
+    },
+    "59.1.1": {
+      "word": "وَالحَظُّ",
+      "head": "حَظّ",
+      "root": "ح ظ ظ",
+      "meaning": "Hazz: a share, with za; hadd, with dad, means urging someone to act."
+    },
+    "59.2.2": {
+      "word": "ضَنينٍ",
+      "head": "ضَنين",
+      "root": "ض ن ن",
+      "meaning": "Danin with dad means withholding revelation; zanin with za means accused. Both readings of Quran 81:24 are transmitted."
+    },
+    "60.2.1-2": {
+      "word": "أَنقَضَ ظَهرَكَ",
+      "meaning": "Anqada zahraka in Quran 94:3 places dad next to za; neither should swallow the other."
+    },
+    "61.2.1": {
+      "word": "وَصَفِّ",
+      "head": "صَفِّ",
+      "root": "ص ف و",
+      "meaning": "Make clear or pure: an imperative referring to ha, not the verb “described”."
+    },
+    "62.2.5": {
+      "word": "وَأَخفِيَن",
+      "head": "أَخفِ",
+      "root": "خ ف ي",
+      "meaning": "Conceal: an emphatic command completed by the next bayt's condition, mim before ba."
+    },
+    "63.2.6": {
+      "word": "الأَدا",
+      "head": "أَداء",
+      "root": "أ د ي",
+      "meaning": "Ada': performance, shortened for metre; its authorities transmit the recitation's sound practices."
+    },
+    "65.1.2": {
+      "word": "تَنوينٍ",
+      "head": "تَنوين",
+      "root": "ن و ن",
+      "meaning": "Tanwin: a final n pronounced in certain noun endings but not written as a separate letter."
+    },
+    "65.2.1": {
+      "word": "إِظهارٌ",
+      "head": "إِظهار",
+      "root": "ظ ه ر",
+      "meaning": "Izhar: giving nun its distinct articulation without merging or concealment."
+    },
+    "65.2.2": {
+      "word": "إِدغامٌ",
+      "head": "إِدغام",
+      "root": "د غ م",
+      "meaning": "Idgham: merging the first consonant into the next as a doubled sound."
+    },
+    "65.2.3": {
+      "word": "وَقَلبٌ",
+      "head": "قَلب",
+      "root": "ق ل ب",
+      "meaning": "Iqlab: converting nun into a concealed m before b."
+    },
+    "65.2.4": {
+      "word": "إِخفا",
+      "head": "إِخفاء",
+      "root": "خ ف ي",
+      "meaning": "Ikhfa': concealment between full clarity and assimilation, retaining nasal resonance; the name is shortened."
+    },
+    "67.1.4": {
+      "word": "يومِنُ",
+      "meaning": "Yumin: a mnemonic for y, w, m and n; it is written without hamza to gather those letters."
+    },
+    "67.2.3": {
+      "word": "كَدُنيا",
+      "head": "دُنيا",
+      "root": "د ن و",
+      "meaning": "Dunya: an example of nun before y within one word, where nun remains distinct."
+    },
+    "67.2.4": {
+      "word": "عَنوَنوا",
+      "head": "عَنوَنَ",
+      "root": "ع ن و ن",
+      "meaning": "They supplied a heading or example; anwanū is the poet's instruction, not a Quranic example here."
+    },
+    "70.2.2": {
+      "word": "حالَينِ",
+      "head": "حال",
+      "root": "ح و ل",
+      "meaning": "The two states of continuing and stopping, in both of which the consonant remains unvowelled."
+    },
+    "70.2.3": {
+      "word": "وَبِالطّولِ",
+      "head": "طول",
+      "root": "ط و ل",
+      "meaning": "At full length: six counts for necessary prolongation."
+    },
+    "72.2.5": {
+      "word": "مُسجَلا",
+      "head": "مُسجَل",
+      "root": "س ج ل",
+      "meaning": "Unrestricted or absolute; describes the stopping that creates incidental stillness."
+    },
+    "74.2.2": {
+      "word": "تامٌ",
+      "head": "تامّ",
+      "root": "ت م م",
+      "meaning": "Tamm: a complete stop, with neither grammatical nor semantic dependence on what follows."
+    },
+    "74.2.3": {
+      "word": "وَكافٍ",
+      "head": "كافٍ",
+      "root": "ك ف ي",
+      "meaning": "Kafi: a sufficient stop, grammatically complete but still connected in meaning."
+    },
+    "74.2.4": {
+      "word": "وَحَسَن",
+      "head": "حَسَن",
+      "root": "ح س ن",
+      "meaning": "Hasan: a good stop that leaves grammatical dependence; restarting normally requires going back."
+    },
+    "76.2.2-3": {
+      "word": "رُؤوسَ الآيِ",
+      "head": "رَأس آيَة",
+      "meaning": "Verse endings, given a special allowance in the rule for a good stop."
+    },
+    "77.2.2": {
+      "word": "مُضطَرّاً",
+      "head": "مُضطَرّ",
+      "root": "ض ر ر",
+      "meaning": "Forced by lack of breath or another interruption; the reader resumes from a place that restores sense."
+    },
+    "79.2.2-3": {
+      "word": "مُصحَفِ الإِمامِ",
+      "head": "مُصحَف الإِمام",
+      "meaning": "The authoritative Uthmanic exemplar or exemplars used as the reference for Quranic spelling."
+    },
+    "80.1.1": {
+      "word": "فَاقطَع",
+      "head": "اِقطَع",
+      "root": "ق ط ع",
+      "meaning": "Write the two units separately; this does not command a pause in normal recitation at every such place."
+    },
+    "80.1.4-5": {
+      "word": "أَن لا",
+      "meaning": "An plus negative la, with ten separately written occurrences identified by the following cues."
+    },
+    "80.2.2": {
+      "word": "مَلجَأً",
+      "head": "مَلجَأ",
+      "root": "ل ج أ",
+      "meaning": "Malja': refuge; identifies the separate an la in Quran 9:118."
+    },
+    "81.1.3-4": {
+      "word": "ثاني هودَ",
+      "meaning": "The second “worship none but God” passage in Hud, 11:26, rather than its earlier occurrence at 11:2."
+    },
+    "81.2.3": {
+      "word": "يَدخُلَن",
+      "head": "دَخَلَ",
+      "root": "د خ ل",
+      "meaning": "A shortened cue for an la yadkhulannaha in Quran 68:24, with the emphatic ending reduced for metre."
+    },
+    "82.1.4-5": {
+      "word": "لا أَقولَ",
+      "meaning": "The cue for Quran 7:105, “that I say of God only the truth”; an is omitted from this abbreviated listing."
+    },
+    "82.2.2": {
+      "word": "وَالمَفتوحَ",
+      "head": "مَفتوح",
+      "root": "ف ت ح",
+      "meaning": "An with initial a, contrasted here with conditional in in al-Ra'd, not every word beginning with a."
+    },
+    "83.1.1": {
+      "word": "نُهوا",
+      "head": "نَهى",
+      "root": "ن ه ي",
+      "meaning": "Nuhu: “they were forbidden”, identifying Quran 7:166 and its separate an ma spelling."
+    },
+    "83.2.1-2": {
+      "word": "خُلفُ المُنافِقينَ",
+      "head": "خُلف",
+      "root": "خ ل ف",
+      "meaning": "A reported spelling disagreement in min ma razaqnakum, Quran 63:10."
+    },
+    "83.2.5": {
+      "word": "أَسَّسا",
+      "head": "أَسَّسَ",
+      "root": "أ س س",
+      "meaning": "Assasa: founded, identifying Quran 9:109; the final long a serves the verse."
+    },
+    "84.1.3": {
+      "word": "وَذِبحٍ",
+      "head": "ذِبح",
+      "root": "ذ ب ح",
+      "meaning": "Sacrifice names al-Saffat through its sacrifice passage; the spelling example is am man khalaqna at 37:11."
+    },
+    "84.2.1-2": {
+      "word": "وَأَن لَمِ",
+      "meaning": "An lam is written separately; the exceptional fa-illam in Hud is listed later."
+    },
+    "85.1.1": {
+      "word": "لَانعامَ",
+      "head": "الأَنعام",
+      "meaning": "Al-An'am, with the hamza contracted in the poem; identifies inna ma tu'aduna in 6:134."
+    },
+    "85.1.3-4": {
+      "word": "يَدعونَ مَعا",
+      "meaning": "Both occurrences of anna ma yad'una min dunihi, Quran 22:62 and 31:30."
+    },
+    "86.1.1-3": {
+      "word": "وَكُلِّ ما سَأَلتُموهُ",
+      "meaning": "Kulli ma sa'altumuhu in Quran 14:34, where kull and ma are separate."
+    },
+    "86.2.1": {
+      "word": "رُدّوا",
+      "head": "رَدَّ",
+      "root": "ر د د",
+      "meaning": "Ruddu identifies Quran 4:91, with reported variation in the joining of kullama."
+    },
+    "87.1.1": {
+      "word": "خَلَفتُموني",
+      "head": "خَلَفَ",
+      "root": "خ ل ف",
+      "meaning": "Khalaftumuni identifies the joined bi'sama in Quran 7:150."
+    },
+    "87.1.2": {
+      "word": "وَاِشتَرَوا",
+      "head": "اِشتَرى",
+      "root": "ش ر ي",
+      "meaning": "Ishtaraw identifies the joined bi'sama in Quran 2:90."
+    },
+    "88.1.1-2": {
+      "word": "ثاني فَعَلنَ",
+      "meaning": "The second fa'alna passage, Quran 2:240, after its counterpart at 2:234."
+    },
+    "88.1.3": {
+      "word": "وَقَعَت",
+      "head": "وَقَعَت",
+      "meaning": "Waqa'at names al-Waqi'a through its opening; the example is 56:61."
+    },
+    "88.2.1": {
+      "word": "تَنزيلُ",
+      "head": "تَنزيل",
+      "meaning": "Tanzil here names al-Zumar, with fi ma at 39:3 and 39:46, not al-Sajda."
+    },
+    "88.2.2": {
+      "word": "ظُلَّةٍ",
+      "head": "ظُلَّة",
+      "root": "ظ ل ل",
+      "meaning": "Zulla, “the canopy”, names al-Shuara through 26:189; the spelling example is 26:146. The reciter and studio use Shuara. This text follows al-Qasim’s Zulla because Shuara breaks the metre here; both name the same sura."
+    },
+    "89.1.1": {
+      "word": "فَأَينَما",
+      "head": "أَينَما",
+      "meaning": "Aynama: wherever; joined in Quran 2:115 and 16:76."
+    },
+    "90.1.2": {
+      "word": "فَإِلَّم",
+      "meaning": "Fa-illam: the exceptional joined spelling of fa-in lam in Quran 11:14."
+    },
+    "90.1.4": {
+      "word": "أَلَّن",
+      "head": "أَلَّن",
+      "meaning": "Allan: an plus lan, joined at 18:48 and 75:3, identified by naj'ala and najma'a."
+    },
+    "90.2.2": {
+      "word": "كَيلا",
+      "head": "كَيلا",
+      "meaning": "Kayla: kay plus la, joined in the specified occurrences at 3:153, 22:5, 33:50 and 57:23."
+    },
+    "91.2.6-7": {
+      "word": "يَومَ هُم",
+      "meaning": "Yawma hum is written as two units at Quran 40:16 and 51:13."
+    },
+    "92.1.1": {
+      "word": "وَمالِ",
+      "head": "ما لِ",
+      "meaning": "Ma li: interrogative ma and the preposition l; the l stands apart from the following noun in the listed cases."
+    },
+    "92.2.1": {
+      "word": "تَحينَ",
+      "head": "تَحين",
+      "meaning": "Tahin refers to wa-lata hina manas at 38:3; a claimed joining of t to hin is reported, then rejected as a mistake."
+    },
+    "92.2.5": {
+      "word": "وَوُهِّلا",
+      "head": "وُهِّلَ",
+      "root": "و ه ل",
+      "meaning": "Was judged mistaken; this qualification rejects the joining reported immediately before it."
+    },
+    "93.1.1": {
+      "word": "وَوَزَنوهُمُ",
+      "head": "وَزَنَ",
+      "root": "و ز ن",
+      "meaning": "Wazanuhum: weighed out for them, paired with kaluhum at 83:3; hum is attached to the verb."
+    },
+    "93.2.3": {
+      "word": "ال",
+      "meaning": "Al: the definite article named as an object of discussion; it appears separately here because the poem is describing it."
+    },
+    "93.2.4": {
+      "word": "وَها",
+      "head": "ها",
+      "meaning": "Ha: the attention particle, as in hadhihi, not the feminine possessive pronoun."
+    },
+    "94.1.1": {
+      "word": "وَرَحمَتُ",
+      "head": "رَحمَة",
+      "root": "ر ح م",
+      "meaning": "Rahmat: the spelling of rahma with open t, deliberately retained because that spelling is the subject."
+    },
+    "94.1.4": {
+      "word": "زَبَرَه",
+      "head": "زَبَرَ",
+      "root": "ز ب ر",
+      "meaning": "Wrote it; refers to the transmitted scribal spelling of the codex."
+    },
+    "94.2.4": {
+      "word": "كافَ",
+      "head": "كاف",
+      "meaning": "Kaf points to Maryam through its opening letters, identifying rahmat at 19:2."
+    },
+    "95.1.1": {
+      "word": "نِعمَتُها",
+      "head": "نِعمَة",
+      "root": "ن ع م",
+      "meaning": "Ni'mat in al-Baqara 2:231; the pronoun refers to the previously named sura, with open t retained as the subject of the rule."
+    },
+    "95.1.4": {
+      "word": "إِبرَهَم",
+      "head": "إِبراهيم",
+      "meaning": "Ibraham is the metrical form of Ibrahim, identifying ni'mat at 14:28 and 14:34."
+    },
+    "95.2.3": {
+      "word": "عُقودُ",
+      "head": "عُقود",
+      "meaning": "Uqud names al-Ma'ida from its opening command about covenants; the second relevant occurrence is 5:11."
+    },
+    "96.2.2": {
+      "word": "لَعنَتٌ",
+      "head": "لَعنَة",
+      "root": "ل ع ن",
+      "meaning": "La'nat: open-t spelling in Quran 3:61 and 24:7."
+    },
+    "97.2.3-4": {
+      "word": "بِقَد سَمِع",
+      "head": "قَد سَمِعَ",
+      "meaning": "Qad Sami' names al-Mujadila by its opening; ma'siyat al-rasul occurs at 58:8 and 58:9."
+    },
+    "98.1.3": {
+      "word": "سُنَّت",
+      "head": "سُنَّة",
+      "root": "س ن ن",
+      "meaning": "Sunnat: established practice; the lesson concerns its specified open-t spellings."
+    },
+    "99.1.1-2": {
+      "word": "قُرَّتُ عَينٍ",
+      "head": "قُرَّة عَين",
+      "meaning": "Qurrat ayn: delight to the eyes and heart, at 28:9; the open t is the spelling under discussion."
+    },
+    "99.2.1": {
+      "word": "فِطرَت",
+      "head": "فِطرَة",
+      "root": "ف ط ر",
+      "meaning": "Fitrat: the created disposition in Quran 30:30, cited for its open t."
+    },
+    "99.2.2": {
+      "word": "بَقِيَّت",
+      "head": "بَقِيَّة",
+      "root": "ب ق ي",
+      "meaning": "Baqiyyat Allah in Quran 11:86, another open-t spelling."
+    },
+    "99.2.3": {
+      "word": "وَابنَتٌ",
+      "head": "اِبنَة",
+      "meaning": "Ibnat Imran in Quran 66:12, written with open t."
+    },
+    "100.1.1-2": {
+      "word": "أَوسَطَ الَاعرافِ",
+      "meaning": "The middle al-A'raf passage, 7:137, completing the preceding reference to kalimat."
+    },
+    "101.1.3": {
+      "word": "الوَصلِ",
+      "head": "وَصل",
+      "root": "و ص ل",
+      "meaning": "Wasl: the connecting hamza, pronounced initially but omitted when speech continues from the previous word."
+    },
+    "102.2.1": {
+      "word": "لَاسماءِ",
+      "head": "أَسماء",
+      "meaning": "Nouns; al-asma' is contracted by transferring the hamza's vowel to lam."
+    },
+    "102.2.5": {
+      "word": "وَفِيّ",
+      "head": "وَفِيّ",
+      "root": "و ف ي",
+      "meaning": "Wafiyy: complete or established, describing the i vowel; this is an adjective, not the preposition fi."
+    },
+    "104.2.3": {
+      "word": "رُمتَ",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Used rawm: a faint partial vowel at a stop, not merely “wanted”."
+    },
+    "105.1.5": {
+      "word": "وَأَشِم",
+      "head": "أَشِم",
+      "root": "ش م م",
+      "meaning": "Use ishmam: round the lips to indicate u after stopping; the gesture is visible, not a fully sounded vowel."
+    },
+    "106.2.4": {
+      "word": "تَقدِمَة",
+      "head": "تَقدِمَة",
+      "root": "ق د م",
+      "meaning": "An offering to the reader, echoing muqaddima, “primer”."
+    },
+    "107.1.2-3": {
+      "word": "قافٌ وَزايٌ",
+      "meaning": "Qaf is 100 and zay is 7 in letter numerals; this counting bayt is itself absent from al-Qasim's 107-bayt main text."
+    },
+    "107.2.5": {
+      "word": "بِالرَّشَد",
+      "head": "رَشَد",
+      "root": "ر ش د",
+      "meaning": "Right guidance or sound conduct, linking accurate recitation with the poem's devotional purpose."
+    },
+    "95.2.5": {
+      "word": "هَم",
+      "head": "هَمَّ",
+      "root": "ه م م",
+      "meaning": "Hamm, “intended”, cues “when a people intended” in Quran 5:11, identifying the second ni'mat occurrence in al-Ma'ida. Its final consonant is lightened for metre; it is not the pronoun hum."
+    },
+    "107.2.4": {
+      "word": "يَظفَر",
+      "head": "ظَفِرَ",
+      "root": "ظ ف ر",
+      "meaning": "Gains or attains. The studio and text have yazfar; both short transcriptions give yaghfir. The independent consonant trace favours za, but cannot establish it alone."
+    }
+  }
+}

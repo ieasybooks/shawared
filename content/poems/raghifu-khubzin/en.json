@@ -1,0 +1,199 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "A loaf of dry bread",
+  "intro": "This short poem attributed to Abu al-Atahiya commends contentment, reading and reflection on earlier generations. Its list begins with dry bread and water, reaching its conclusion only when these are compared with hours of palace luxury and their feared consequences. It closes as an explicit counsel, signed by the poet’s name in the rhyme. Abd al-Rahman al-Humayn performs the eleven-bayt sequence preserved in the diwan and Majmu’at al-Qasa’id al-Zuhdiyyat, with small differences of wording and vocalisation.",
+  "abyat": {
+    "1": {
+      "sharh": "A dry loaf begins a list of modest necessities. The sentence remains open until the comparison with palace life in bayt 7.",
+      "translation": [
+        "A loaf of dry bread",
+        "that you eat in a corner,"
+      ]
+    },
+    "2": {
+      "sharh": "Cool, clear water supplies the second basic need. Plain food and drink prepare the contrast between bodily sufficiency and costly luxury.",
+      "translation": [
+        "a jug of cool water",
+        "that you drink from a clear spring,"
+      ]
+    },
+    "3": {
+      "sharh": "A small room can hold a mind free of burdens. Physical narrowness contrasts with inward ease rather than with a demand for more space.",
+      "translation": [
+        "a narrow room",
+        "where your mind is free,"
+      ]
+    },
+    "4": {
+      "sharh": "A quiet mosque offers another place of retreat. Its distance from the crowd makes room for the reading described next.",
+      "translation": [
+        "or a secluded mosque",
+        "away from people in some quiet place,"
+      ]
+    },
+    "5": {
+      "sharh": "Leaning against a column, the reader studies a book. Learning becomes one of the modest life’s positive occupations, not merely an absence of pleasure.",
+      "translation": [
+        "where you study a book,",
+        "leaning against a column,"
+      ]
+    },
+    "6": {
+      "sharh": "He takes a lesson from generations that have passed away. Remembering their fate changes the value placed on present comfort and power.",
+      "translation": [
+        "taking a lesson from those who passed",
+        "in generations gone—"
+      ]
+    },
+    "7": {
+      "sharh": "Here the long list reaches its conclusion: these simple provisions are better than hours in lofty palaces. The following bayt explains the feared consequence of that pleasure.",
+      "translation": [
+        "these are better than hours spent",
+        "in the shade of lofty palaces,"
+      ]
+    },
+    "8": {
+      "sharh": "The warning turns from present comfort to punishment after it. Palace luxury is weighed against its feared moral consequence.",
+      "translation": [
+        "followed by a punishment",
+        "that burns you in a blazing fire."
+      ]
+    },
+    "9": {
+      "sharh": "He names the preceding counsel as his own testament. It describes his position as well as advising the listener.",
+      "translation": [
+        "This is my counsel,",
+        "telling you of my condition."
+      ]
+    },
+    "10": {
+      "sharh": "He blesses the listener and swears that the counsel is sufficient. “By my life” is the conventional oath that gives this brief assurance emphasis.",
+      "translation": [
+        "Blessed is whoever hears it;",
+        "by my life, that counsel is enough."
+      ]
+    },
+    "11": {
+      "sharh": "He asks to be heard as a concerned adviser, then names himself. The final rhyme works as a signature to the counsel.",
+      "translation": [
+        "Listen to a concerned adviser",
+        "who is called Abu al-Atahiya."
+      ]
+    }
+  },
+  "words": {
+    "2.1.1": {
+      "word": "وَكوزُ",
+      "head": "كوز",
+      "meaning": "Kuz: a drinking vessel, often with a handle."
+    },
+    "2.2.3": {
+      "word": "صافِيَة",
+      "head": "صافِيَة",
+      "root": "ص ف و",
+      "meaning": "A clear spring or draught; an adjective standing for the pure water it describes."
+    },
+    "3.2.3": {
+      "word": "خالِيَة",
+      "head": "خالِيَة",
+      "root": "خ ل و",
+      "meaning": "Free of cares and distractions, not merely unoccupied."
+    },
+    "4.1.3": {
+      "word": "بِمَعزِلٍ",
+      "head": "مَعزِل",
+      "root": "ع ز ل",
+      "meaning": "A secluded place, apart from the crowd."
+    },
+    "4.2.2": {
+      "word": "الوَرى",
+      "head": "الوَرى",
+      "meaning": "People, humankind."
+    },
+    "5.1.1": {
+      "word": "تَدرُسُ",
+      "head": "دَرَسَ",
+      "root": "د ر س",
+      "meaning": "Read and study, returning to the text to understand and remember it."
+    },
+    "5.1.3": {
+      "word": "دَفتَراً",
+      "head": "دَفتَر",
+      "meaning": "Daftar: a book or gathering of written pages."
+    },
+    "5.2.2": {
+      "word": "لِسارِيَة",
+      "head": "سارِيَة",
+      "root": "س ر ي",
+      "meaning": "Sariya: a column supporting the mosque’s roof. The recording and al-Salman use li-; the diwan prints bi-, with the same sense of leaning against it."
+    },
+    "6.1.1": {
+      "word": "مُعتَبِراً",
+      "head": "اِعتَبَرَ",
+      "root": "ع ب ر",
+      "meaning": "Reflecting on earlier lives and drawing a lesson from them."
+    },
+    "6.2.2": {
+      "word": "القُرونِ",
+      "head": "القُرون",
+      "root": "ق ر ن",
+      "meaning": "Past generations or peoples, rather than fixed periods of a hundred years."
+    },
+    "6.2.3": {
+      "word": "الخالِيَة",
+      "head": "الخالِيَة",
+      "root": "خ ل و",
+      "meaning": "Gone by, belonging to the past."
+    },
+    "7.2.1": {
+      "word": "فَيءِ",
+      "head": "فَيء",
+      "root": "ف ي ء",
+      "meaning": "Shade, originally that cast after the sun passes its height; here the comfort of palace shade."
+    },
+    "8.2.1": {
+      "word": "تُصلي",
+      "head": "أَصلى",
+      "root": "ص ل ي",
+      "meaning": "Burns or casts into fire: the punishment is the subject and its victim is understood. The studio prints tusli and the acoustic evidence leans towards it; the diwan and al-Salman have the passive tusla, “you are made to burn”. The sound difference is small."
+    },
+    "8.2.3": {
+      "word": "حامِيَة",
+      "head": "حامِيَة",
+      "root": "ح م ي",
+      "meaning": "Fiercely hot, echoing “a blazing fire” in Quran 101:11."
+    },
+    "9.2.2": {
+      "word": "بِحالِيَه",
+      "head": "حال",
+      "root": "ح و ل",
+      "meaning": "“Of my condition”: the y means “my”, and the final h is a pausal addition, not a feminine ending."
+    },
+    "10.1.1": {
+      "word": "طوبى",
+      "head": "طوبى",
+      "root": "ط ي ب",
+      "meaning": "Blessedness or good fortune, here a blessing on the listener."
+    },
+    "10.2.2": {
+      "word": "لَعَمري",
+      "head": "لَعَمري",
+      "root": "ع م ر",
+      "meaning": "“By my life”: a conventional oath."
+    },
+    "11.1.3": {
+      "word": "مُشفِقٍ",
+      "head": "مُشفِق",
+      "root": "ش ف ق",
+      "meaning": "An adviser concerned for the listener’s welfare."
+    },
+    "11.2.2-3": {
+      "word": "أَبا العَتاهِيَة",
+      "head": "أَبو العَتاهِيَة",
+      "meaning": "Abu al-Atahiya: the byname of Isma’il ibn al-Qasim, to whom the poem is attributed; his name signs its closing line."
+    }
+  }
+}

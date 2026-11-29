@@ -1,0 +1,289 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Longing has a whisper among my ribs",
+  "intro": "Hasan Kamil al-Sayrafi tentatively dates this reproach to Ali ibn Yahya al-Munajjim to 233 AH (847–848 CE), when al-Buhturi hoped Ali would remind al-Fath ibn Khaqan of a promised introduction to al-Mutawakkil. Restless longing leads into a complaint about Baghdad’s cold reception and an appointment long overdue. The poet asserts his achievement, offers his poems and announces his departure. Poetry becomes both his claim to recognition and a gift that will remain after he leaves.",
+  "abyat": {
+    "1": {
+      "sharh": "Longing stirs within him, and recollection brings anxious thoughts. The unsettled opening prepares for his decision to leave a city where his hopes have failed.",
+      "translation": [
+        "Longing has a whisper among my ribs;",
+        "recollection fills my breast with anxious thoughts."
+      ]
+    },
+    "2": {
+      "sharh": "The swift movement of camels through darkness can release a man from distress. Departure offers relief from the place that has disappointed him.",
+      "translation": [
+        "Often a man is rescued from his cares",
+        "by the camels’ swift pace and their dark night."
+      ]
+    },
+    "3": {
+      "sharh": "Baghdad, famed for company and sociability, has made its guest feel a stranger. The city becomes responsible for the coldness of its inhabitants.",
+      "translation": [
+        "Baghdad was unjust when she grew estranged",
+        "from her guest, though hers is a welcoming home."
+      ]
+    },
+    "4": {
+      "sharh": "Neither tribal kinship nor friendship has brought him support in Baghdad. Tayy and Persia stand for the two circles from which he expected help.",
+      "translation": [
+        "Tayy has not honoured my kinship’s claim",
+        "there, nor Persia the claim of friendship."
+      ]
+    },
+    "5": {
+      "sharh": "He addresses Ali directly: neglecting their friendship has destroyed his own hope and gives others reason to distrust Ali. The general complaint now names its recipient.",
+      "translation": [
+        "Ali, who can trust you after a friendship",
+        "you squandered with me? I have lost hope."
+      ]
+    },
+    "6": {
+      "sharh": "The fifth Thursday since the appointed Thursday has now passed. This precise count turns disappointment into a charge of prolonged neglect.",
+      "translation": [
+        "You promised me Thursday, and now has passed",
+        "the fifth Thursday since your appointed day."
+      ]
+    },
+    "7": {
+      "sharh": "He asks Ali to carry his complaint to the emir, first praising the ruler’s power to brighten adversity. The flattering moon image prepares the sharper address that follows.",
+      "translation": [
+        "Tell the emir, for he is the moon",
+        "that made the days smile when they frowned:"
+      ]
+    },
+    "8": {
+      "sharh": "The emir has advanced men whom the poet considers his inferiors. A race supplies the irony: those who lag behind his achievement have gone ahead in court favour.",
+      "translation": [
+        "You put men ahead of me, every one",
+        "lagging far behind my goal, hanging back."
+      ]
+    },
+    "9": {
+      "sharh": "Neglect has humiliated him and given his jealous rivals grounds to gloat. The lost reward matters also because it changes his standing among other poets.",
+      "translation": [
+        "You humbled me until you made them gloat—",
+        "those among them who envied and rivalled me."
+      ]
+    },
+    "10": {
+      "sharh": "He claims to have restored poetry’s neglected road, with no rival able to dispute his achievement. The boast supplies his argument for recognition.",
+      "translation": [
+        "I am the one who made clear, unchallenged,",
+        "poetry’s path when it was an effaced trace."
+      ]
+    },
+    "11": {
+      "sharh": "His reputation travels so widely that he seems present in every gathering. That imagined presence everywhere contrasts with his exclusion at this particular court.",
+      "translation": [
+        "I am known in the lands’ east and west,",
+        "as though I sit in every gathering."
+      ]
+    },
+    "12": {
+      "sharh": "He offers his finest poems like brides conducted to their new home. Even after reproach and self-assertion, the verse remains a gift to its recipient.",
+      "translation": [
+        "These verses—I have escorted their lovely ones,",
+        "offered to you as though they were brides."
+      ]
+    },
+    "13": {
+      "sharh": "He leaves but dedicates the poems to the patron’s glory. The farewell separates his departing person from the praise that remains, preserving a bond despite disappointment.",
+      "translation": [
+        "Safety and peace be yours. I am",
+        "leaving; they remain pledged to your glory."
+      ]
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "الأَضالِعِ",
+      "head": "ضِلع",
+      "root": "ض ل ع",
+      "meaning": "Ribs: the seat of the longing stirring inside him."
+    },
+    "1.1.5": {
+      "word": "هاجِسُ",
+      "head": "هاجِس",
+      "root": "ه ج س",
+      "meaning": "An inward prompting or whisper that returns to the mind."
+    },
+    "1.2.2-3": {
+      "word": "في الصَّدرِ",
+      "head": "الصَّدر",
+      "root": "ص د ر",
+      "meaning": "Within the breast. The performance and studio card have “in the breast”; both editions have “for the breast”. Both readings fit the metre and convey similar inward disturbance."
+    },
+    "1.2.5": {
+      "word": "وَساوِسُ",
+      "head": "وَسوَسَة",
+      "root": "و س و س",
+      "meaning": "Troubling thoughts that repeatedly stir within the mind."
+    },
+    "2.2.1": {
+      "word": "وَخدُ",
+      "head": "وَخد",
+      "root": "و خ د",
+      "meaning": "A swift camel gait. This pace is what rescues the traveller from his distress."
+    },
+    "2.2.2": {
+      "word": "القِلاصِ",
+      "head": "قَلوص",
+      "root": "ق ل ص",
+      "meaning": "Young she-camels, also described as long-legged; his travelling mounts."
+    },
+    "2.2.4": {
+      "word": "الدّامِسُ",
+      "head": "دامِس",
+      "root": "د م س",
+      "meaning": "Deeply dark, with little or no light."
+    },
+    "3.1.3": {
+      "word": "بَغدادُ",
+      "head": "بَغداد",
+      "meaning": "Baghdad: the Abbasid capital and a centre of learning and poetry. The city stands for the people who have failed him."
+    },
+    "3.2.1": {
+      "word": "لِنَزيلِها",
+      "head": "نَزيل",
+      "root": "ن ز ل",
+      "meaning": "A guest or newcomer staying in a place; here, the poet himself."
+    },
+    "3.2.4": {
+      "word": "الآنِسُ",
+      "head": "آنِس",
+      "root": "أ ن س",
+      "meaning": "Welcoming and familiar, giving companionship rather than estrangement."
+    },
+    "4.1.6": {
+      "word": "طَيِّئٌ",
+      "head": "طَيِّئ",
+      "meaning": "Tayy: al-Buhturi’s Arab tribe, contrasted with the Persian circle from which he expected friendship."
+    },
+    "4.2.5": {
+      "word": "فارِسُ",
+      "head": "فارِس",
+      "meaning": "Persia: here the people of Persian origin from whom he expected friendly support, including Ali ibn Yahya al-Munajjim."
+    },
+    "5.1.1": {
+      "word": "أَعَلِيُّ",
+      "head": "عَلِيّ",
+      "meaning": "Ali: Ali ibn Yahya al-Munajjim, a companion at al-Mutawakkil’s court. Al-Sayrafi identifies him as the intermediary the poet approached for help with al-Fath ibn Khaqan."
+    },
+    "5.2.4": {
+      "word": "آيِسُ",
+      "head": "آيِس",
+      "root": "أ ي س",
+      "meaning": "Despairing, having lost hope; a variant of ya’is."
+    },
+    "6.1.1": {
+      "word": "واعَدتَني",
+      "head": "واعَدَ",
+      "root": "و ع د",
+      "meaning": "Set an appointment for me. The performance follows al-Sayrafi’s wa'adtani; the Cairo edition has aw'adtani."
+    },
+    "7.1.2": {
+      "word": "لِلأَميرِ",
+      "head": "أَمير",
+      "root": "أ م ر",
+      "meaning": "The emir: in the context proposed by al-Sayrafi, al-Fath ibn Khaqan, who had promised to introduce the poet to al-Mutawakkil."
+    },
+    "7.2.5": {
+      "word": "عَوابِسُ",
+      "head": "عابِس",
+      "root": "ع ب س",
+      "meaning": "Frowning. The days are given faces to express the harshness of his circumstances."
+    },
+    "8.2.4": {
+      "word": "مُتَقاعِسُ",
+      "head": "مُتَقاعِس",
+      "root": "ق ع س",
+      "meaning": "Hanging back or lagging behind, unable to reach the goal."
+    },
+    "8.2.3": {
+      "word": "غايَتي",
+      "head": "غايَة",
+      "root": "غ ي ي",
+      "meaning": "My goal or level of achievement. Both editions and the studio card have the first-person ending; the two clipped transcriptions shorten it, and independent phonetic decoding does not settle its vowel length."
+    },
+    "9.1.1": {
+      "word": "وَأَذَلتَني",
+      "head": "أَذالَ",
+      "root": "ذ ي ل",
+      "meaning": "Humiliated or debased me. From adhala, to treat without honour; its conjugation here is adhalta."
+    },
+    "9.1.4-5": {
+      "word": "أَشمَتَّ بي",
+      "head": "أَشمَتَ",
+      "root": "ش م ت",
+      "meaning": "Made others gloat over my misfortune or humiliation."
+    },
+    "9.2.3": {
+      "word": "يَحسُدُ",
+      "head": "حَسَدَ",
+      "root": "ح س د",
+      "meaning": "Envied another’s standing. The text follows the performance and Cairo edition; al-Sayrafi’s main text instead has yuhmadu, “was praised”."
+    },
+    "10.1.4-5": {
+      "word": "غَيرَ مُدافَعٍ",
+      "head": "مُدافَع",
+      "root": "د ف ع",
+      "meaning": "Unchallenged in rank or achievement, rather than unable to defend himself."
+    },
+    "10.2.1-2": {
+      "word": "نَهجَ القَوافي",
+      "head": "نَهج القَوافي",
+      "meaning": "“The path of rhymes”: the practice of poetry as a whole, not merely the endings of verses."
+    },
+    "10.2.4-5": {
+      "word": "رَسمٌ دارِسُ",
+      "head": "رَسم دارِس",
+      "meaning": "“An effaced trace”: the worn remains of a dwelling, used for a poetic tradition whose path he claims to restore."
+    },
+    "11.2.4": {
+      "word": "نادٍ",
+      "head": "نادٍ",
+      "root": "ن د و",
+      "meaning": "A gathering or meeting place. His circulating poetry makes him seem present wherever people assemble."
+    },
+    "12.1.2": {
+      "word": "القَوافي",
+      "head": "قافِيَة",
+      "root": "ق ف و",
+      "meaning": "Rhymes, standing for whole poems. The performance agrees with al-Sayrafi; the Cairo edition explicitly reads “poems”."
+    },
+    "12.1.4": {
+      "word": "زَفَفتُ",
+      "head": "زَفَّ",
+      "root": "ز ف ف",
+      "meaning": "Escorted a bride to her husband; here, presented his poems in a bridal procession."
+    },
+    "12.1.5": {
+      "word": "صِباحَها",
+      "head": "صَبيح",
+      "root": "ص ب ح",
+      "meaning": "Its beautiful ones: the loveliest of his poems. Sibah is a plural of sabih, “beautiful”, not sabah, “morning”."
+    },
+    "13.2.1": {
+      "word": "غادٍ",
+      "head": "غادٍ",
+      "root": "غ د و",
+      "meaning": "Setting out, originally in the morning; here, leaving the place where he has waited."
+    },
+    "13.2.4": {
+      "word": "عُلاكَ",
+      "head": "عُلا",
+      "root": "ع ل و",
+      "meaning": "High standing or glory."
+    },
+    "13.2.5": {
+      "word": "حَبائِسُ",
+      "head": "حَبيسَة",
+      "root": "ح ب س",
+      "meaning": "Reserved or pledged exclusively; his poems remain dedicated to the patron’s glory after he leaves."
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "A woman said, as I meant to bid her farewell",
+  "intro": "Baha al-Din Zuhayr presents a farewell between two lovers, beginning with the woman's hope that the news of departure is false. Al-Umari quotes the nine bayts in Masalik al-Absar, and both consulted diwans give them in the same order, without identifying a particular historical occasion in these passages. A curtain, tears and a waving hand lead to the final fancy of ground made fertile by weeping. Osama al-Waaedh reads the complete poem; the recording repeats the final bayt as the sound gradually fades.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "A woman said, as I meant to bid her farewell:",
+        "“My love, will you truly wound me by leaving?"
+      ],
+      "sharh": "The beloved interrupts his farewell with an anxious question. Calling him “my love” makes the threatened separation feel especially painful."
+    },
+    "2": {
+      "translation": [
+        "“Lord, let the news I heard prove false;",
+        "what reached my ears has frightened my heart.”"
+      ],
+      "sharh": "She prays that the report of his departure is untrue. Her speech continues from the previous bayt; the lover then resumes his account."
+    },
+    "3": {
+      "translation": [
+        "She stood behind the curtain, weeping sadly,",
+        "having pierced it between us with her fingers."
+      ],
+      "sharh": "She makes an opening in the curtain with her fingers. The barrier still separates them, but her gesture allows contact before she steps into view."
+    },
+    "4": {
+      "translation": [
+        "She wept, showing me scattered pearls;",
+        "they fell, and she caught them in her trailing veils."
+      ],
+      "sharh": "Her tears become falling pearls, caught in the loose ends of her veils. The precious drops will become pools of water in the closing image."
+    },
+    "5": {
+      "translation": [
+        "When she saw that separation was certain,",
+        "and I was forced to leave, against my will,"
+      ],
+      "sharh": "She accepts that the departure is unavoidable and unwilling on his part. The sentence leads into her appearance in the next bayt."
+    },
+    "6": {
+      "translation": [
+        "she appeared; by God, the sun cannot match her,",
+        "when its rays shine out where it rises."
+      ],
+      "sharh": "She steps into view, and he ranks her radiance above sunrise. Her appearance answers the concealed figure of bayt 3 without ending the farewell."
+    },
+    "7": {
+      "translation": [
+        "Her right hand waves me farewell;",
+        "her left wipes the paths her tears have taken."
+      ],
+      "sharh": "The two hands perform different tasks at once. Her farewell gesture continues while she tries to wipe away the tears."
+    },
+    "8": {
+      "translation": [
+        "She kept weeping, and I wept with longing,",
+        "until we left the ground full of pools."
+      ],
+      "sharh": "Their shared tears supposedly pool on the ground. This deliberate exaggeration prepares the surprising image of growth in the final bayt."
+    },
+    "9": {
+      "translation": [
+        "Our tears will make that ground",
+        "richly fertile, with lovely, flourishing growth."
+      ],
+      "sharh": "The tears become irrigation for beautiful growth. The ending finds fertility in sorrow without promising that the lovers will be reunited."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "بِالبَينِ",
+      "head": "البَين",
+      "root": "ب ي ن",
+      "meaning": "Separation from loved ones."
+    },
+    "1.2.5": {
+      "word": "فاجِعي",
+      "head": "فاجِع",
+      "root": "ف ج ع",
+      "meaning": "Bringing me grievous sorrow by leaving."
+    },
+    "2.2.2": {
+      "word": "راعَ",
+      "head": "راعَ",
+      "root": "ر و ع",
+      "meaning": "Frightened, alarmed."
+    },
+    "2.2.7": {
+      "word": "مَسامِعي",
+      "head": "مَسامِع",
+      "root": "س م ع",
+      "meaning": "The ears; she is speaking of what she has heard."
+    },
+    "3.2.2": {
+      "word": "نَقَبَتهُ",
+      "head": "نَقَبَ",
+      "root": "ن ق ب",
+      "meaning": "Made an opening in the curtain with her fingers."
+    },
+    "4.1.3": {
+      "word": "لُؤلُؤاً",
+      "head": "لُؤلُؤ",
+      "meaning": "Pearls: an image for her clear, shining tears."
+    },
+    "4.1.4": {
+      "word": "مُتَناثِراً",
+      "head": "مُتَناثِر",
+      "root": "ن ث ر",
+      "meaning": "Scattered and falling. Dar Sadir prints this; Dar al-Ma'arif has “falling” in its main text and records this reading from Palmer."
+    },
+    "4.2.1": {
+      "word": "هَوى",
+      "head": "هَوى",
+      "root": "ه و ي",
+      "meaning": "Fell down: the tears pictured as pearls."
+    },
+    "4.2.2": {
+      "word": "فَالتَقَتهُ",
+      "head": "اِلتَقى",
+      "root": "ل ق ي",
+      "meaning": "Caught it: she gathers the falling tears in her clothing. The t is not doubled; the initial alif and lam belong to the verb."
+    },
+    "4.2.4-5": {
+      "word": "فُضولِ المَقانِعِ",
+      "head": "فُضول المَقانِع",
+      "meaning": "The loose, trailing ends of her head coverings, held out to catch the tears."
+    },
+    "5.2.3": {
+      "word": "مُكرَهٌ",
+      "head": "مُكرَه",
+      "root": "ك ر ه",
+      "meaning": "Compelled to depart against his wishes."
+    },
+    "5.2.5": {
+      "word": "طائِعِ",
+      "head": "طائِع",
+      "root": "ط و ع",
+      "meaning": "Willing; “not willing” emphasises that he does not choose the departure."
+    },
+    "6.1.1": {
+      "word": "تَبَدَّت",
+      "head": "تَبَدّى",
+      "root": "ب د و",
+      "meaning": "Came into view after standing behind the curtain."
+    },
+    "7.2.3-4": {
+      "word": "مَجاري المَدامِعِ",
+      "head": "مَجاري المَدامِع",
+      "meaning": "The tracks of tears down her cheeks, or the channels from which they flow."
+    },
+    "8.1.1-2": {
+      "word": "وَما بَرِحَت",
+      "head": "ما بَرِحَ",
+      "root": "ب ر ح",
+      "meaning": "Kept on; she continued weeping."
+    },
+    "8.1.5": {
+      "word": "صَبابَةً",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, ardent longing."
+    },
+    "8.2.6": {
+      "word": "نَقائِعِ",
+      "head": "نَقائِع",
+      "root": "ن ق ع",
+      "meaning": "Pools of collected water, or the hollows holding it. Their tears supposedly leave pools on the ground."
+    },
+    "9.1.5": {
+      "word": "عَبَراتِنا",
+      "head": "عَبَرات",
+      "root": "ع ب ر",
+      "meaning": "Our tears; the plural includes both lovers."
+    },
+    "9.2.2": {
+      "word": "خِصبٍ",
+      "head": "خِصب",
+      "root": "خ ص ب",
+      "meaning": "Fertility and abundant growth, imagined as the result of their tears watering the ground."
+    },
+    "9.2.3-5": {
+      "word": "رائِقِ النَّبتِ رائِعِ",
+      "head": "رائِق النَّبت رائِع",
+      "meaning": "With lovely growth, delightful to behold; these words describe the fertility of the ground, not something frightening."
+    },
+    "6.2.5": {
+      "word": "المَطالِعِ",
+      "head": "مَطالِع",
+      "root": "ط ل ع",
+      "meaning": "The places of sunrise. Both diwans print the plural, supported by the separate half-line transcription; the acoustic comparison alone cannot distinguish it securely from the singular."
+    },
+    "9.2.1": {
+      "word": "كَثيرَةَ",
+      "head": "كَثيرَة",
+      "root": "ك ث ر",
+      "meaning": "Abundant, describing the earth together with “fertility”. The sustained vowel before t makes the transcripts write a plural; both printed editions have the feminine singular agreeing with “earth”."
+    }
+  }
+}

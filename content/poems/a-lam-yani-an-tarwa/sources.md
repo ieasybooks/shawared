@@ -1,0 +1,75 @@
+# ألم يأن أن تروى الظماء الحوائم
+
+## Recording and extent
+
+Osama al-Nahari’s [recording x1lcAbfKAzA](https://www.youtube.com/watch?v=x1lcAbfKAzA), uploaded **1 April 2025**, contains all **35 bayts** in the two inspected commentaries, continuously and in their printed order. There are no repeated verses, internal omissions or spoken introductions. The source lasts **303.253 s**. The keep is **3.59–298.43 s**, approximately half a second before the detected onset at 4.088 and after the decay at 297.927. The app recording lasts **294.84 s**. A gain of **2.4 dB** gives **−21.5 LUFS**, peak **−1.2 dBTP**; preserving peak headroom limits the gain before the −20 LUFS target is reached.
+
+The plan contains **70 performed halves**, and the alignment contains **382 tokens**. The full-extent count follows al-Tabrizi’s no. 136, corroborated by al-Suli’s no. 138. The main purpose is **praise**, with substantial love poetry and reflections on generosity and fortune.
+
+The metre is **tawil**, independently scanned in the opening and at 23.2. The opening sadr divides `أَلَمْ يَأْ / نِ أَنْ تَرْوَظْ / ظِماءُلْ / حَوائِمو` into **فعولن مفاعيلن فعولن مفاعلن**. At 23.2, `سَمَتْ وَ / لَها مِنْهُلْ / بِنا وَدْ / دَعائِمو` gives **فعولُ مفاعيلن فعولن مفاعلن**. These are metrical pronunciations, not the orthographic text. This second scan also supports the shortened **البِنا**, without hamza, against the long-form spelling that an automatic transcript supplies. The rawiy is **mim with u**.
+
+## Sources inspected
+
+1. **Al-Tabrizi, Sharh Diwan Abi Tammam**, edited by Muhammad Abduh Azzam, **III, no. 136, printed pp. 176–183**. All eight pages, the 35 numbered bayts and their commentary were visually read. The rubric identifies **Ahmad ibn Abi Du’ad** as the addressee. [P. 176](https://archive.org/details/3901pdf/page/n1132/mode/1up) · [p. 178](https://archive.org/details/3901pdf/page/n1134/mode/1up) · [p. 180](https://archive.org/details/3901pdf/page/n1136/mode/1up) · [p. 183](https://archive.org/details/3901pdf/page/n1139/mode/1up).
+2. **Al-Suli, Sharh al-Suli li-Diwan Abi Tammam**, edited by Khalaf Rashid Nu'man, **II, no. 138, printed pp. 385–390**. All six pages and all 35 verses were visually read from the merged three-volume PDF. Its apparatus records manuscript variants and passages from al-Tabrizi, al-Marzuqi and Abu al-Ala; those explanatory passages are not treated as independent testimony merely because they appear in this edition too. [Merged PDF, p. 385](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%20.pdf#page=1070) · [p. 390](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%20.pdf#page=1075). The archive item also contains individual volumes: the links here deliberately select the merged file whose pages were inspected.
+
+The local comparison texts are `media/research/a-lam-yani-an-tarwa/tabrizi-136.txt` and `suli-138.txt`, with the bayt-by-bayt collation beside them. The first source gives **سرت** at 11.2 and **أمهاتهن** at 19.2; the recording follows variants independently recorded in al-Suli’s edition. The introductions make no unsupported date claim.
+
+The commentary follows the explanations of the jealous watcher’s tears at 2; **أملّ** as dictation at 3; the shortened plural **الحيازم** at 6; bright blazes and branding marks at 15; the ostrich’s haste to its nest at 18; the exaggerated ostrich ancestry at 19; the double sense of **معاصم** at 25; the genealogical pairing at 29; and **العمائم** meaning communities at 30. These readings are explained in plain language in both reader layers. The partisan ethnic contrast at 33 is attributed to the poem’s rhetoric, not stated as an editorial judgement.
+
+## Acoustic decisions and limits
+
+The review used independent full Cohere and Audar transcriptions, every half transcribed with Cohere, widened Audar clips, equal-word-count acoustic fits, unconstrained phone decoding, the studio cards and the scanned editions. **Direct playback was unavailable. These are not claims of direct listening.** Fit differences are supporting evidence, not probabilities; small margins do not independently settle weak consonants or vowels.
+
+- **1.1 تَروى**: the active vowel agrees with the sense “become quenched” and the studio card. The fit leads **−10.14 to −13.33** over تُروى; the free trace compresses the vowel between t and r and is not independently decisive.
+- **1.2 المشتت**: both full ASRs and both clips agree with al-Tabrizi; al-Suli prints **المبدد**, recording المشتت in the apparatus. Fit margin **10.54**, −19.44 versus −29.98.
+- **2.1 الغيور**: both full and clipped readings, the studio card and al-Tabrizi support the jealous watcher as subject. The fit leads **−23.38 to −29.33** over al-Suli’s العيون. The explanation follows al-Tabrizi’s explicit interpretation: the watcher stops weeping because separation pleases him, while the women’s grief increases.
+- **2.2 خدود نواعم**: both full transcripts insert an apparent article before نواعم. The narrow and widened clips instead recover the printed indefinite construction, as does the studio card. The independent sequence has `x o d o d u n n a w…`: tanwin joins the following n. No article is added.
+- **3.1 كان**: both full transcripts and both clips recover كان, agreeing with al-Tabrizi against al-Suli’s main كاد. The fit margin is **3.32**. The commentary explains the imperfect as approaching forgetfulness, not completed oblivion.
+- **6.2 ينفضّ**: the printed y form in al-Tabrizi agrees with both full ASRs, the studio card, both clips and the free initial `j e n f…`; al-Suli prints تنفض. The fit margin is only **2.01**, so it is not the sole evidence. The shortened plural الحيازم is printed and explained in the commentary.
+- **9.2 في**: both full readings, narrow Cohere and widened Audar have في rather than al-Suli’s من. The fit margin is **2.56**. Wider ويكذب is a decoding substitution for يكدي; narrow and both complete recordings retain the attested verb.
+- **10.1 الأرزاق**: both full and clipped transcriptions support al-Tabrizi against al-Suli’s الأقسام. Fit **−30.57 versus −36.56**, margin **5.99**.
+- **11.2 سعت**: both complete ASRs, narrow Cohere, widened Audar and the studio card support سعت. Both commentary main texts print سرت, and al-Suli explicitly records سعت in his apparatus. The one-word fit favours سرت by **3.51**, but the unconstrained trace gives `z a a t` without r. The combined evidence favours سعت; the paired cards disclose the printed alternative. The decision does not suppress the contrary fit.
+- **17.1 رامت**: both full ASRs, narrow Cohere and the studio text agree with al-Tabrizi. Al-Suli prints وافت and records أمت. The fit leads رامت **−8.31 to −17.84** over وافت. Wider Audar loses words and vowel length in this clip; its output does not override the full and narrow readings.
+- **18.1 خوانف / عدا**: both full transcripts and widened Audar give the kh word, as does al-Tabrizi. Al-Suli prints جوانف, but his editor expressly prefers خوانف. Narrow Cohere gives قوانف and the free trace begins with q-like sound; the kh/j fit is a **0.55** near-tie. The exact initial consonant remains uncertain, and both word cards say so. The meaningful attested خوانف is retained. For عدا rather than al-Suli’s غدا, both full and clipped transcriptions agree and the free trace has `ʕ a d a`; the **1.64** fit difference alone would not suffice.
+- **19.2 أمّاتهن**: full Cohere and the studio reading agree with al-Suli’s shorter plural, while full and widened Audar expand it to أمهاتهن, the form printed by al-Tabrizi. The fit margin is **7.45**, −12.38 versus −19.83, and the free trace gives `o m m aː t o h o n n a`, with no internal h before the long a. Both notes disclose the variant.
+- **21.1 جَديرٌ**: final proof corrected an initial draft’s genitive to the recorded nominative. The studio card shows the nominative and the free trace has `dʒ a d e r o n b…`. It begins a fresh predication, “he is worthy”. The independent half refresh leaves the half’s **170.04–173.80 s** bounds unchanged; the adjective occupies **170.04–170.58 s**.
+- **21.2 غارم**: full Audar, both clipped readings and both printed sources agree. Full Cohere’s غائب is rejected on that combined evidence and a **11.59** fit margin, −11.48 versus −23.07.
+- **23.2 البِنا**: al-Tabrizi prints the shortened singular; al-Suli prints البُنى. The fit favours البِنا **−16.73**, then البُنى **−19.37**, then the uncontracted البناء **−26.14**. The free sequence `l b i n aː w…` supplies i and no intervening hamza. The tawil scan above independently supports the shortened form. Refreshing the word left the half unchanged at **191.16–195.14 s**; the corrected word occupies **193.08–193.76 s**.
+- **33.2 أن**: both full transcripts, narrow Cohere and widened Audar agree with al-Tabrizi’s أن rather than al-Suli’s إن. The **0.70** fit difference is not conclusive on its own.
+
+## Final verification
+
+Release **b6065de921d75845** has **7 final flagged halves** and **21 widened review clips**. The previous release `b7a2b9632a4d2caa` preserves the earlier case ending at 21.1. After the independent refresh, all 70 narrow and all 21 wide clips remained byte-identical, allowing their actual transcriptions to be reused under the recorded PCM comparison. There are no verifier clip-edge notices.
+
+The table records the actual decoder outputs for every final flag and every additional widened check.
+
+| Half | Narrow Cohere | Widened Audar | Decision |
+|---|---|---|---|
+| 1.1 | أَلَمْ يَأْنِ أَنْ تَرْوَى الظِّمَاءُ الْحَوَائِمُ | ألم يأن تروى ضماء الحوائم | Retain all six aligned words. Wider decoding drops أن; narrow and both printed witnesses preserve it. Active vowel discussed above. |
+| 1.2 | وأن ينظم الشمل المشتت ناظم | وأن ينظم الشمل المشتت ناظموا | Both recover المشتت. Wider final ناظموا is a spelling of the sustained rhyme vowel, not a plural verb. |
+| 2.1 | لَئِنْ أَرْقَأَ الدَّمْعَ الْغَيُورُ وَقَدْ جَرَىٰ | لئن أرقى الدمع الغيور وقد جرى | Both recover الغيور. Their أرقى spells the sound of أرقأ; the printed hamza and meaning are retained. |
+| 2.2 | لَقَدْ رَوِيَتْ مِنْهُ خُدُودٌ نَوَاعِمُ | لقد رويت منه خدود نواعم | Both clips recover indefinite خدود نواعم. The apparent article in the complete transcriptions is joined tanwin and n. |
+| 3.1 | لَقَدْ كَانَ يَنْسَى عَهْدَ ظَمْيَاءَ بِاللِّوَا | لقد كان ينسى عهد ضم يأبى اللواء. | Both retain كان. Wider ضم يأبى اللواء is false segmentation of ظمياء باللوى, preserved in narrow Cohere and both editions. |
+| 6.2 | بِطُولِ جَوًى يَنْفَضُّ مِنْهُ الْحَيَازِمُ | كانت بطول جوان ينفض منه الحياز م | Both recover ينفض. Wider جوان and split الحياز م are decoding errors; the complete text, card and commentary agree on جوى and الحيازم. |
+| 7.1 · flag | رأت قسمات قد تقسم نظرها | رأيت قسمات قد تقسم نظرها | Both decoders confuse ض and ظ in نضرها. Both editions and the studio text support freshness, not eyesight; retain نضرها. Wider رأيت also substitutes the ending of رأت. |
+| 9.2 | ويكدي الفتى في دهره وهو عالم | ويكذب الفتى في دهره وهو عالم | Narrow and both full readings recover يكدي; wider يكذب is a lexical substitution. Both clips support في over من. |
+| 10.1 · flag | وَلَوْ كَانَتِ الْأَرْزَاقُ تَجْرِي عَلَى الْحِجَابِ | ولو كانت الأرزاق تجري على الحجى | Wider recovers الحجى where narrow adds b. Both preserve الأرزاق, supported by the variant fit. |
+| 11.2 | سَعَتْ فِي هَلَاكِ الْمَالِ وَالْمَالُ نَائِمُ | سعت فيها لاكل مالي والمال نائم | Both clips recover سعت. Wider فيها لاكل is false segmentation of في هلاك; retained on the combined evidence above despite the contrary single-word fit. |
+| 14.1 · flag | وَلَاكَ الْعُلَامَا لَمْ يُرَ الشِّعْرُ بَيْنَهَا | ولكن العلماء لم يروا الشعر بينها | Both clips misdivide ولا كالعلا ما. The continuous text, two editions and metre support the retained sequence; the wider العلماء is not a meaningful alternative in this syntax. |
+| 17.1 | إلى أحمد المحمود رامت بنا السرى | اللهم إلى أحمد محمود رمت بنسوراه | Narrow and both full ASRs preserve رامت بنا السرى. Wider محمود رمت بنسوراه loses the article and misdivides the phrase; its extra اللهم is not text. |
+| 18.1 · flag | قوانف يظلمنا الظليم اذا عدا | الخوانف يظلم الظالم إذا عدا | Retain خوانف with explicitly qualified initial consonant. Wider recovers kh and عدا; narrow q and the free q-like phone prevent a stronger acoustic claim. |
+| 19.2 | مِنَ الْمَرِّ أَوْ أُمَّاتُهُنَّ نَعَائِمُ | من المرء أو أمهاتهن نعائم إيمان | The shorter أماتهن has direct free-phone and fit support. Wider expands it to the familiar أمهاتهن; its final إيمان belongs to adjacent-sound decoding. |
+| 21.1 | جدير بألا يصبح المال عنده | جدير بألا يصبح المال عنده جزاء | The complete clause is recovered by both. The nominative جديرٌ is independently supported by the card and free o-n ending; extra wider جزاء is not text. |
+| 21.2 | [21] جَدِيراً بِأَنْ يَبْقَىٰ وَفِي الْأَرْضِ غَارِمٌ | جديرا بأن يبقى وفي الأرض غارم | Both clips support غارم, corroborated by the word fit and printed sources. |
+| 23.1 · flag | لَهُ مِنْ إِيَادٍ قِمَّةُ الْمَجْدِ حَيْثُ مَا | الله له من إياد قمة المجد حيثما سلم | حيث ما and حيثما have the same sounds. Standard joined spelling is retained; wider الله and final سلم are padding/adjacent-sound decoding. |
+| 23.2 | (1) سَمَتْ وَلَهَا مِنْهُ الْبِنَا وَالدَّعَائِمُ | سمت ولها منه البنى والدعائم | Retain shortened singular البِنا: i in the independent phones, the fit and tawil agree with al-Tabrizi. Wider البنى does not resolve the vowel. |
+| 28.1 · flag | (قَائَضْحَوْلَ وِاسْطَاعُوا لِفَرْطِ مَحَبَّةٍ ) | وأضحوا لو استاعوا لفرط محبة | Wider separates the words better but drops initial f. Both full readings and the two editions preserve فأضحوا لو; the reduced اسطاعوا is retained. |
+| 31.2 · flag | وأن في العلا من عطلة الشعر راغم | وأنفي العلا من عطلة الشعر راغم تجلى | Both clips misdivide وأنف, which both full ASRs and the editions preserve. Wider extra تجلى is a failed attempt at the following تداركه. |
+| 33.2 | وَلَا عَجَبًا أَنْ ضَيَّعَتْهُ الْأَعَاجِمُ | ولا عجبا أن ضيعته الأعاجم | Both clips preserve أن. The fit is too close to settle the vowel alone; combined evidence supports al-Tabrizi. |
+
+## Editorial checks
+
+The final edition has **35 individual Arabic and English explanations, 70 separately translated English halves and 92 exact paired lexical notes**. The house-diacritics and scoped content checks pass, with only the expected pending audio-upload warning. Integrity checks verify all 382 aligned tokens, the manifest, timeline and release signature, every paired note span, and the PCM bytes of all **70 narrow and 21 widened** excerpts against the master. The complete recording transcript is retained as `transcript.txt`.
+
+The kashida report identified 13 halves with wider word spaces. All were inspected at mobile and desktop sizes; none wraps or overlaps. The report and both proof images are retained under the poem’s research directory. Audio publication is deferred until the complete approved batch is ready.

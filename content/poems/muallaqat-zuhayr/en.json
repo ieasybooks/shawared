@@ -1,0 +1,1205 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Zuhayr’s Muallaqa",
+  "intro": "Zuhayr praises al-Harith ibn Awf and Harim ibn Sinan for reconciling Abs and Dhubyan and paying compensation for the dead. Al-Tabrizi relates that Husayn ibn Damdam’s concealed plan for revenge endangered the settlement, and that further compensation helped preserve it. The poem moves from Umm Awfa’s deserted home and a departing caravan to the work of peacemaking, the recurring destruction of war and the lessons of a long life. This recording contains sixty-one bayts, with some readings and ordering that differ from the versions in al-Tabrizi and al-Zawzani.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Is this Umm Awfa’s silent trace of home,",
+        "at Hawmanat al-Darraj and al-Mutathallam?"
+      ],
+      "sharh": "The deserted campsite gives no answer. Asking whether it was Umm Awfa’s home makes the opening an act of uncertain recognition, rather than a confident description."
+    },
+    "2": {
+      "translation": [
+        "Her dwelling at al-Raqmatayn seems",
+        "like tattooing renewed along a wrist’s sinews."
+      ],
+      "sharh": "The faint lines on the ground resemble a tattoo that has been retraced. The image joins an enduring mark to the fragile act of recognising it."
+    },
+    "3": {
+      "translation": [
+        "There wide-eyed cattle and white gazelles pass in turn;",
+        "their young rise from every resting place."
+      ],
+      "sharh": "Wild animals now move through the former settlement. Their young are at home where people once lived: the place is inhabited, but no longer by the people he remembers."
+    },
+    "4": {
+      "translation": [
+        "I stand there after twenty years;",
+        "only slowly, after guessing, do I recognise the dwelling."
+      ],
+      "sharh": "Twenty years make recognition difficult. He has to infer the former dwelling from what survives, and the delay prepares the close examination of its traces."
+    },
+    "5": {
+      "translation": [
+        "Blackened hearthstones where a cooking pot once rested,",
+        "and a trench like an unbroken basin’s base."
+      ],
+      "sharh": "The hearthstones and the trench around a tent are the physical evidence of habitation. The basin comparison describes the surviving circular outline of the earthwork."
+    },
+    "6": {
+      "translation": [
+        "Once I recognise the dwelling, I tell its ground:",
+        "“Good morning, campsite; may you remain unharmed.”"
+      ],
+      "sharh": "Recognition brings a greeting, as though the campsite could receive one. Addressing the place allows him to greet its absent inhabitants indirectly."
+    },
+    "7": {
+      "translation": [
+        "Look closely, my friend: do you see women in litters",
+        "departing through al-Alya above Jurthum?"
+      ],
+      "sharh": "The still campsite gives way to a moving caravan. Calling his companion to look turns recollection into a scene apparently unfolding before them."
+    },
+    "8": {
+      "translation": [
+        "They ride beneath fine patterned coverings and a canopy,",
+        "its borders red, the colour of blood."
+      ],
+      "sharh": "Fine cloth and red borders give the travelling litters their splendour. Blood supplies a colour comparison here; the later account of war gives it a harsher resonance."
+    },
+    "9": {
+      "translation": [
+        "Among them are delight for a friend and a sight",
+        "lovely to the discerning observer’s eye."
+      ],
+      "sharh": "The caravan offers both emotional delight and a pleasing spectacle. The observer is someone who looks attentively, rather than merely glimpsing the procession."
+    },
+    "10": {
+      "translation": [
+        "They leave early, setting out before dawn,",
+        "bound for Wadi al-Rass as a hand finds the mouth."
+      ],
+      "sharh": "Their course towards the valley is as direct and familiar as a hand moving to the mouth. The simile conveys certainty of direction, not a literal likeness of shape."
+    },
+    "11": {
+      "translation": [
+        "They leave al-Qanan and its rugged ground to their right,",
+        "with those there, unprotected or under sacred protection."
+      ],
+      "sharh": "The travellers pass a populated and potentially dangerous landscape. The paired terms distinguish protected people from those without protection; the commentaries also connect them with sacred and ordinary months."
+    },
+    "12": {
+      "translation": [
+        "They emerge from al-Suban, then cross it,",
+        "on every new, roomy litter made by al-Qayn."
+      ],
+      "sharh": "The verse moves from the caravan’s route to the workmanship of its litters. Their newness and breadth suggest comfortable travel and the standing of the women who occupy them."
+    },
+    "13": {
+      "translation": [
+        "The scraps of dyed wool at every stopping place",
+        "seem like uncrushed nightshade berries."
+      ],
+      "sharh": "Bits of dyed wool shed by the litters resemble intact berries. Their unbroken skin matters: crushing them would expose a different colour and spoil the comparison."
+    },
+    "14": {
+      "translation": [
+        "When they reach water whose pools shine blue,",
+        "they lay down the staffs of settled campers."
+      ],
+      "sharh": "Reaching clear water brings the journey to a halt. Laying down the travelling staff is an idiom for settling, here with the security of people already at home."
+    },
+    "15": {
+      "translation": [
+        "Ghayz ibn Murra’s two men labour for peace",
+        "after blood has split the bonds of kinship."
+      ],
+      "sharh": "The two peacemakers intervene after bloodshed has torn the tribes apart. Kinship becomes a wounded body whose bleeding their work must stop."
+    },
+    "16": {
+      "translation": [
+        "I swear by the House around which men walked,",
+        "built by men of Quraysh and Jurhum:"
+      ],
+      "sharh": "The oath invokes the Kaaba and the communities associated with its building and custody. This shared sanctuary gives authority to the praise that follows."
+    },
+    "17": {
+      "translation": [
+        "By that oath, you prove two excellent chiefs,",
+        "in every circumstance, loose-threaded or tightly twisted."
+      ],
+      "sharh": "Single and twisted threads stand for easy and difficult affairs. The chiefs’ excellence is tested in both, rather than confined to a fortunate occasion."
+    },
+    "18": {
+      "translation": [
+        "You rescue Abs and Dhubyan when they nearly perish,",
+        "having ground Manshim’s perfume between them."
+      ],
+      "sharh": "The chiefs intervene before mutual slaughter destroys both tribes. Manshim’s perfume is proverbial for a disastrous compact; the commentators offer different stories for its origin."
+    },
+    "19": {
+      "translation": [
+        "You say, “If peace lies within our reach,",
+        "through wealth and kindly speech we may escape unharmed.”"
+      ],
+      "sharh": "Money and persuasion work together. Compensation answers the claims created by killing, while conciliatory speech makes a settlement possible."
+    },
+    "20": {
+      "translation": [
+        "You emerge from it in the best position,",
+        "far from broken kinship and wrongdoing."
+      ],
+      "sharh": "Their standing comes from ending the conflict without adding to its wrongs. The praise measures success by restored relations rather than military victory."
+    },
+    "21": {
+      "translation": [
+        "Great among Maadd’s highest ranks—may you be rightly guided;",
+        "whoever wins a treasure of glory becomes great."
+      ],
+      "sharh": "The wealth they spend returns as a different kind of treasure: honour. The blessing interrupts the praise to acknowledge the value of their undertaking."
+    },
+    "22": {
+      "translation": [
+        "From your inherited herds there now flow among them",
+        "many gains, young camels of al-Muzannam’s stock."
+      ],
+      "sharh": "The recipients gain valuable livestock through the settlement. Calling these payments gains contrasts them with the violent taking of spoils."
+    },
+    "23": {
+      "translation": [
+        "Wounds are effaced by camels in their hundreds;",
+        "the instalments are paid by men innocent of the crime."
+      ],
+      "sharh": "Compensation cannot undo injury, but it can end the demands that prolong a feud. The moral emphasis falls on innocent people taking responsibility for its cost."
+    },
+    "24": {
+      "translation": [
+        "One people pays another in due instalments,",
+        "though they shed not a cupping vessel’s fill between them."
+      ],
+      "sharh": "The small cupping vessel makes the denial absolute: the payers have not shed even that amount of blood. Their payment is voluntary peacemaking, not an admission of guilt."
+    },
+    "25": {
+      "translation": [
+        "Who will carry my message to the allies",
+        "and Dhubyan: have you sworn every binding oath?"
+      ],
+      "sharh": "Praise turns into a public warning. The question tests whether the sworn settlement will govern conduct as well as words."
+    },
+    "26": {
+      "translation": [
+        "Do not hide what is in your hearts from God;",
+        "whatever is concealed from God, he knows."
+      ],
+      "sharh": "An outward agreement cannot conceal a private intention to betray it. The warning places loyalty to the settlement under divine knowledge."
+    },
+    "27": {
+      "translation": [
+        "It is delayed, set down in a book and stored",
+        "for reckoning, or hastened and avenged."
+      ],
+      "sharh": "The consequence of wrongdoing may be deferred or immediate. A written record makes delay different from escape."
+    },
+    "28": {
+      "translation": [
+        "War is only what you have known and tasted;",
+        "this account of it is no uncertain tale."
+      ],
+      "sharh": "The audience already knows war through experience. Tasting it turns knowledge into suffering and gives the warning more force than an untested report."
+    },
+    "29": {
+      "translation": [
+        "Whenever you rouse it, you rouse a thing of shame;",
+        "train it to ravage, and it catches fire."
+      ],
+      "sharh": "War becomes both a creature schooled in violence and a fire fed by its makers. Renewing it increases the force that will act against them."
+    },
+    "30": {
+      "translation": [
+        "It grinds you like a mill upon its leather sheet,",
+        "conceives without respite, carries young, then bears twins."
+      ],
+      "sharh": "The mill destroys its material, while the breeding animal multiplies the next generation. Together the images show a war that consumes people and continually creates fresh causes of suffering."
+    },
+    "31": {
+      "translation": [
+        "It bears you sons of ill omen, every one",
+        "like Ad’s red-haired man, then nurses and weans them."
+      ],
+      "sharh": "The offspring of war grow into new agents of destruction. The red-haired man is the proverbial killer of the sacred she-camel; the commentators discuss why the poem calls him a man of Ad rather than Thamud."
+    },
+    "32": {
+      "translation": [
+        "Its harvest exceeds what villages in Iraq",
+        "yield their people in grain measures and silver coins."
+      ],
+      "sharh": "The language of a rich harvest is bitterly ironic. War produces losses in greater abundance than productive villages yield grain and money."
+    },
+    "33": {
+      "translation": [
+        "By my life, excellent are the people upon whom",
+        "Husayn ibn Damdam brings what they cannot welcome."
+      ],
+      "sharh": "The community’s merit is distinguished from Husayn’s conduct. His private revenge burdens people who have worked to end the feud."
+    },
+    "34": {
+      "translation": [
+        "He has folded his flank around a hidden purpose,",
+        "neither revealing it nor hesitating."
+      ],
+      "sharh": "The folded flank encloses a concealed intention. His secrecy concerns his plan for revenge; it does not mean that he has abandoned it."
+    },
+    "35": {
+      "translation": [
+        "He says, “I shall fulfil my purpose, then defend myself",
+        "against my enemy, a thousand bridled horses behind me."
+      ],
+      "sharh": "He separates the private act from its collective consequences: revenge is his, but defence will fall to the armed men behind him. That confidence helps explain the danger he creates."
+    },
+    "36": {
+      "translation": [
+        "He attacks without alarming many households,",
+        "where Umm Qasham has laid down her load."
+      ],
+      "sharh": "The attack is sudden and narrowly directed before the wider settlement is roused. Death is personified as a traveller who has set down a load at the scene."
+    },
+    "37": {
+      "translation": [
+        "Beside a lion, sharp-armed and massively built,",
+        "with matted mane and claws left untrimmed."
+      ],
+      "sharh": "The warrior becomes a lion whose weapons remain intact. The untrimmed claws convey undiminished force; some commentators extend the image to the fighting force as a whole."
+    },
+    "38": {
+      "translation": [
+        "Bold: when wronged, he swiftly answers wrong;",
+        "if no one begins against him, he begins himself."
+      ],
+      "sharh": "His courage has an aggressive edge: he does not need an injury to begin fighting. In this account of a fragile peace, that readiness is a source of danger."
+    },
+    "39": {
+      "translation": [
+        "They graze through their interval of thirst, then come",
+        "to deep waters running with spears and blood."
+      ],
+      "sharh": "The ceasefire is an interval between visits to water. Returning to battle becomes a return to a pool, but its contents are weapons and blood."
+    },
+    "40": {
+      "translation": [
+        "They deal out deaths among themselves, then withdraw",
+        "to pasture that brings disease and sickness."
+      ],
+      "sharh": "The pastoral image continues after the fighting. Withdrawal offers no healthy rest: the supposed pasture carries the consequences of what they have done."
+    },
+    "41": {
+      "translation": [
+        "By your life, their spears did not bring upon them",
+        "the blood of Ibn Nahik or al-Muthallam’s victim."
+      ],
+      "sharh": "The praise returns to the people paying compensation. They accept liabilities created by killings for which their own weapons were not responsible."
+    },
+    "42": {
+      "translation": [
+        "They shared no part in the killing of Nawfal,",
+        "nor Wahb among them, nor Ibn al-Muhazzam."
+      ],
+      "sharh": "The named deaths make the scale of their undertaking concrete. The performed plural makes the peacemakers themselves, rather than their spears, the subject of the denial."
+    },
+    "43": {
+      "translation": [
+        "I see them now paying blood-money for them all,",
+        "another thousand after a thousand paid in full."
+      ],
+      "sharh": "A complete thousand is followed by further payment. The repeated amount represents sustained generosity rather than a single symbolic contribution."
+    },
+    "44": {
+      "translation": [
+        "Driven to a people, for another, as compensation:",
+        "wealth paid in full, climbing a mountain pass."
+      ],
+      "sharh": "The compensation becomes a moving herd of camels. Al-Baghdadi explains the soundness of the payment as actual delivery, without an empty promise or delay; the mountain passage makes fulfilment visible."
+    },
+    "45": {
+      "translation": [
+        "For a settled people whose resolve protects others",
+        "when a night arrives with some great calamity."
+      ],
+      "sharh": "The recipients of praise offer organised protection in a crisis. Their collective judgement, as much as their wealth, makes them a refuge."
+    },
+    "46": {
+      "translation": [
+        "Generous: no claimant gains his vengeance among them,",
+        "nor is one who wrongs them surrendered."
+      ],
+      "sharh": "Protection prevents another retaliatory killing, while compensation resolves the claim. Their generosity keeps people from being handed over to an endless cycle of revenge."
+    },
+    "47": {
+      "translation": [
+        "I weary of life’s burdens; whoever lives",
+        "eighty years—believe me—will grow weary."
+      ],
+      "sharh": "The long account of public conflict gives way to an old man’s experience. Eighty years stand for the accumulated burden of living; the parenthetic expression adds emphasis, not a literal insult."
+    },
+    "48": {
+      "translation": [
+        "I see death strike like a night-blind camel: whom it hits",
+        "it kills; whom it misses ages into frailty."
+      ],
+      "sharh": "Death’s blows appear as indiscriminate as the tread of a poorly sighted camel. Being missed means growing old, not winning permanent exemption."
+    },
+    "49": {
+      "translation": [
+        "I know today, and yesterday before it;",
+        "but of what tomorrow holds I am blind."
+      ],
+      "sharh": "Experience reaches into the past and the present, but not the future. The admission limits the authority of the wise speaker rather than cancelling it."
+    },
+    "50": {
+      "translation": [
+        "Whoever will not accommodate others in many matters",
+        "is bitten by fangs and trampled under camel feet."
+      ],
+      "sharh": "Negotiating social life requires some accommodation. The animal violence figures the pressure that a rigid refusal to deal with others can provoke."
+    },
+    "51": {
+      "translation": [
+        "Whoever has abundance but withholds it from his people",
+        "will be dispensed with and condemned."
+      ],
+      "sharh": "Possession alone does not establish worth within the community. Refusing to share a surplus makes a person unnecessary to others and damages their reputation."
+    },
+    "52": {
+      "translation": [
+        "Whoever places kindness before his honour preserves it;",
+        "whoever does not guard against abuse is abused."
+      ],
+      "sharh": "Good deeds become a protective screen before one’s reputation. The verse links honour to what a person does for others, not merely to a claim of status."
+    },
+    "53": {
+      "translation": [
+        "Whoever will not defend his watering-place with weapons sees it ruined;",
+        "whoever wrongs no one is wronged."
+      ],
+      "sharh": "The watering-place represents what a person and community must protect. The harsh closing maxim describes a world of force and feud, in tension with the poem’s effort to make peace possible."
+    },
+    "54": {
+      "translation": [
+        "Whoever fears the paths of death will meet it,",
+        "even if he seeks heaven’s paths with a ladder."
+      ],
+      "sharh": "Fear cannot remove mortality. The impossible climb to heaven tests the furthest imaginable escape and finds it useless."
+    },
+    "55": {
+      "translation": [
+        "Whoever defies the butt-ends of spears",
+        "obeys their shafts, fitted with every keen blade."
+      ],
+      "sharh": "The harmless end of the spear stands for a peaceful approach; its blade stands for coercion. Refusing negotiation can leave a person facing harsher terms."
+    },
+    "56": {
+      "translation": [
+        "Whoever keeps faith escapes reproach; whose heart reaches",
+        "the security of goodness does not hesitate."
+      ],
+      "sharh": "Keeping one’s pledge removes the grounds for blame. A settled commitment to doing right also removes the wavering that threatens an agreement."
+    },
+    "57": {
+      "translation": [
+        "The stranger may mistake an enemy for a friend;",
+        "whoever does not honour himself will not be honoured."
+      ],
+      "sharh": "Away from familiar society, a person lacks the experience needed to recognise an enemy. Self-respect becomes especially important where old relationships offer no protection."
+    },
+    "58": {
+      "translation": [
+        "Whatever trait a person has,",
+        "though he thinks it hidden, people come to know it."
+      ],
+      "sharh": "Character eventually becomes visible through conduct. The maxim recalls the earlier warning that a concealed intention cannot make betrayal harmless."
+    },
+    "59": {
+      "translation": [
+        "How often a silent man impresses you;",
+        "his increase or deficiency lies in speaking."
+      ],
+      "sharh": "Silence permits an impression that speech may confirm or undo. The measure is what speaking reveals about judgement and character."
+    },
+    "60": {
+      "translation": [
+        "A young man is half tongue and half heart;",
+        "what remains is only flesh and blood’s outward form."
+      ],
+      "sharh": "Mind and expression together constitute human worth in this aphorism. The division is figurative: thought needs a voice, and speech needs judgement."
+    },
+    "61": {
+      "translation": [
+        "Whoever keeps making others bear his burden,",
+        "and never makes himself independent, becomes wearisome."
+      ],
+      "sharh": "The ending concerns habitual dependence rather than a single appeal for help. Making others continually responsible for one’s needs exhausts their willingness to bear the burden."
+    }
+  },
+  "words": {
+    "1.1.2-3": {
+      "word": "أُمِّ أَوفى",
+      "head": "أُمّ أَوفى",
+      "meaning": "Umm Awfa: the woman whose former dwellings Zuhayr recalls; biographical tradition identifies her as his former wife."
+    },
+    "1.1.4": {
+      "word": "دِمنَةٌ",
+      "head": "دِمنَة",
+      "root": "د م ن",
+      "meaning": "The dark trace left by a campsite, its ashes and accumulated refuse."
+    },
+    "1.2.1-2": {
+      "word": "بِحَومانَةِ الدَّرّاجِ",
+      "head": "حَومانَة الدَّرّاج",
+      "meaning": "Hawmanat al-Darraj: a place associated with Umm Awfa’s former home; hawmana denotes a tract of rough or sandy ground."
+    },
+    "1.2.3": {
+      "word": "فَالمُتَثَلَّمِ",
+      "head": "المُتَثَلَّم",
+      "meaning": "Al-Mutathallam: another place named in the opening description of the deserted dwellings."
+    },
+    "2.1.3": {
+      "word": "بِالرَّقمَتَينِ",
+      "head": "الرَّقمَتان",
+      "meaning": "Al-Raqmatayn: a pair of places whose location the commentators identify differently; here they locate the former dwelling."
+    },
+    "2.2.1-2": {
+      "word": "مَراجِعُ وَشمٍ",
+      "head": "مَراجِع وَشم",
+      "meaning": "Tattoo marks retraced after fading; the renewed lines resemble the remains of the dwelling."
+    },
+    "2.2.4-5": {
+      "word": "نَواشِرِ مِعصَمِ",
+      "head": "نَواشِر مِعصَم",
+      "meaning": "The visible veins or sinews of the wrist, where a bracelet is worn."
+    },
+    "3.1.2": {
+      "word": "العينُ",
+      "head": "العين",
+      "root": "ع ي ن",
+      "meaning": "Wide-eyed wild cattle, named for their large eyes."
+    },
+    "3.1.3": {
+      "word": "وَالأَرآمُ",
+      "head": "الأَرآم",
+      "root": "ر أ م",
+      "meaning": "White gazelles; the plural of ri'm."
+    },
+    "3.1.5": {
+      "word": "خِلفَةً",
+      "head": "خِلفَة",
+      "root": "خ ل ف",
+      "meaning": "Moving in different directions, or one group succeeding another."
+    },
+    "3.2.1": {
+      "word": "وَأَطلاؤُها",
+      "head": "طَلا",
+      "root": "ط ل و",
+      "meaning": "The young of gazelles and wild cattle."
+    },
+    "3.2.5": {
+      "word": "مَجثَمِ",
+      "head": "مَجثَم",
+      "root": "ج ث م",
+      "meaning": "A place where an animal settles or lies on the ground."
+    },
+    "4.1.6": {
+      "word": "حِجَّةً",
+      "head": "حِجَّة",
+      "root": "ح ج ج",
+      "meaning": "A year, rather than a single pilgrimage."
+    },
+    "4.2.1": {
+      "word": "فَلَأياً",
+      "head": "لَأي",
+      "root": "ل أ ي",
+      "meaning": "Only with difficulty and after some delay."
+    },
+    "5.1.1": {
+      "word": "أَثافِيَ",
+      "head": "أَثافٍ",
+      "root": "ث ف ي",
+      "meaning": "The stones supporting a cooking pot above the fire."
+    },
+    "5.1.2": {
+      "word": "سُفعاً",
+      "head": "أَسفَع",
+      "root": "س ف ع",
+      "meaning": "Dark or reddish-black; here, hearthstones blackened by fire."
+    },
+    "5.1.4-5": {
+      "word": "مُعَرَّسِ مِرجَلٍ",
+      "head": "مُعَرَّس مِرجَل",
+      "meaning": "The place where a cooking pot rested."
+    },
+    "5.2.1": {
+      "word": "وَنُؤياً",
+      "head": "نُؤي",
+      "root": "ن أ ي",
+      "meaning": "A bank or trench surrounding a tent to keep floodwater away."
+    },
+    "5.2.2-3": {
+      "word": "كَجِذمِ الحَوضِ",
+      "head": "جِذم الحَوض",
+      "meaning": "Like the remaining base of a water basin whose upper part has disappeared."
+    },
+    "5.2.5": {
+      "word": "يَتَثَلَّمِ",
+      "head": "تَثَلَّمَ",
+      "root": "ث ل م",
+      "meaning": "To become chipped or broken around the edge."
+    },
+    "6.1.5": {
+      "word": "لِرَبعِها",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "The site of a community’s dwelling, even after its inhabitants have gone."
+    },
+    "6.2.2-3": {
+      "word": "عِم صَباحاً",
+      "head": "عِم صَباحاً",
+      "meaning": "“Have a pleasant morning”: an old greeting. Al-Tabrizi records this shortened form on al-Asma'i’s authority."
+    },
+    "7.1.6": {
+      "word": "ظَعائِنٍ",
+      "head": "ظَعائِن",
+      "root": "ظ ع ن",
+      "meaning": "Women travelling in camel litters; the term can also denote the litters themselves. The commentaries have the letter za, while its distinction from dad in this recording remains uncertain."
+    },
+    "7.2.2": {
+      "word": "بِالعَلياءِ",
+      "head": "العَلياء",
+      "meaning": "Al-Alya: the upland place on the caravan’s route, treated as a place-name by al-Tabrizi."
+    },
+    "7.2.5": {
+      "word": "جُرثُمِ",
+      "head": "جُرثُم",
+      "meaning": "Jurthum: a watering-place belonging to Banu Asad in al-Tabrizi’s explanation."
+    },
+    "8.1.2": {
+      "word": "بِأَنماطٍ",
+      "head": "نَمَط",
+      "root": "ن م ط",
+      "meaning": "Patterned rugs or coverings laid over camel litters."
+    },
+    "8.1.3": {
+      "word": "عِتاقٍ",
+      "head": "عِتاق",
+      "root": "ع ت ق",
+      "meaning": "Fine and costly; the word does not necessarily mean old here."
+    },
+    "8.1.4": {
+      "word": "وَكِلَّةٍ",
+      "head": "كِلَّة",
+      "root": "ك ل ل",
+      "meaning": "A light curtain or canopy over a litter."
+    },
+    "8.2.1": {
+      "word": "وِرادٍ",
+      "head": "وِراد",
+      "root": "و ر د",
+      "meaning": "Red or rose-coloured, describing the borders of the coverings."
+    },
+    "8.2.3": {
+      "word": "مُشاكِهَةِ",
+      "head": "مُشاكِه",
+      "root": "ش ك ه",
+      "meaning": "Resembling or matching in colour."
+    },
+    "9.1.3": {
+      "word": "لِلصَّديقِ",
+      "head": "صَديق",
+      "root": "ص د ق",
+      "meaning": "For a friend or lover, as performed. Al-Tabrizi and al-Zawzani read “for the tender-hearted”, describing a sensitive lover."
+    },
+    "9.2.1": {
+      "word": "أَنيقٌ",
+      "head": "أَنيق",
+      "root": "أ ن ق",
+      "meaning": "Lovely and pleasing to look at."
+    },
+    "9.2.4": {
+      "word": "المُتَوَسِّمِ",
+      "head": "المُتَوَسِّم",
+      "root": "و س م",
+      "meaning": "An attentive observer who studies signs and visible qualities."
+    },
+    "10.1.3-4": {
+      "word": "وَاِستَحَرنَ بِسُحرَةٍ",
+      "head": "اِستَحَرَ",
+      "meaning": "Set out in the last part of the night, just before dawn."
+    },
+    "10.2.2-3": {
+      "word": "لِوادي الرَّسِّ",
+      "head": "وادي الرَّسّ",
+      "meaning": "Wadi al-Rass: the valley and watering-place towards which the caravan travels, in the territory of Banu Asad."
+    },
+    "11.1.2": {
+      "word": "القَنانَ",
+      "head": "القَنان",
+      "meaning": "Al-Qanan: a mountain in the territory of Banu Asad, passed by the caravan."
+    },
+    "11.1.5": {
+      "word": "وَحَزنَهُ",
+      "head": "حَزن",
+      "root": "ح ز ن",
+      "meaning": "Rough, elevated ground, as opposed to a plain."
+    },
+    "11.2.4-5": {
+      "word": "مُحِلٍّ وَمُحرِمِ",
+      "head": "مُحِلّ وَمُحرِم",
+      "meaning": "A person without sacred protection and one protected by it; also explained as people in ordinary and sacred months respectively."
+    },
+    "12.1.3": {
+      "word": "السّوبانِ",
+      "head": "السّوبان",
+      "meaning": "Al-Suban: a valley which the caravan leaves and crosses."
+    },
+    "12.1.5": {
+      "word": "جَزَعنَهُ",
+      "head": "جَزَعَ",
+      "root": "ج ز ع",
+      "meaning": "Crossed it from side to side."
+    },
+    "12.2.3": {
+      "word": "قَينِيٍّ",
+      "head": "قَينِيّ",
+      "root": "ق ي ن",
+      "meaning": "Qayni: attributed to Banu al-Qayn, or to a craftsman; the object described is a litter or saddle-frame."
+    },
+    "12.2.4": {
+      "word": "قَشيبٍ",
+      "head": "قَشيب",
+      "root": "ق ش ب",
+      "meaning": "New and well made."
+    },
+    "12.2.5": {
+      "word": "مُفَأَّمِ",
+      "head": "مُفَأَّم",
+      "root": "ف أ م",
+      "meaning": "Wide and spacious. The recording joins the two descriptions without the conjunction printed in al-Tabrizi and al-Zawzani."
+    },
+    "13.1.3": {
+      "word": "العِهنِ",
+      "head": "العِهن",
+      "root": "ع ه ن",
+      "meaning": "Dyed wool used to decorate the litter."
+    },
+    "13.2.4": {
+      "word": "الفَنا",
+      "head": "الفَنا",
+      "root": "ف ن ي",
+      "meaning": "A berry-bearing plant, identified by some commentators as nightshade; the comparison concerns the colour of its intact fruit."
+    },
+    "14.1.5": {
+      "word": "جِمامُهُ",
+      "head": "جِمام",
+      "root": "ج م م",
+      "meaning": "Pools or accumulated bodies of water. The initial consonant in the recording is difficult to distinguish from d; the commentaries read j."
+    },
+    "14.2.1-2": {
+      "word": "وَضَعنَ عِصِيَّ",
+      "head": "وَضَعَ العَصا",
+      "meaning": "“Laid down the staffs”: an idiom for ending a journey and settling."
+    },
+    "14.2.3-4": {
+      "word": "الحاضِرِ المُتَخَيِّمِ",
+      "head": "الحاضِر المُتَخَيِّم",
+      "meaning": "A person settled at a watering-place with a tent pitched there."
+    },
+    "15.1.2": {
+      "word": "ساعِيا",
+      "head": "ساعٍ",
+      "root": "س ع ي",
+      "meaning": "The two peacemakers, usually identified as al-Harith ibn Awf and Harim ibn Sinan."
+    },
+    "15.1.3-5": {
+      "word": "غَيظِ بنِ مُرَّةَ",
+      "head": "غَيظ بن مُرَّة",
+      "meaning": "Ghayz ibn Murra: the branch of Ghatafan to which the two peacemakers belong."
+    },
+    "15.2.1": {
+      "word": "تَبَزَّلَ",
+      "head": "تَبَزَّلَ",
+      "root": "ب ز ل",
+      "meaning": "Split open or burst, making the bloodshed resemble an open wound in relations between the tribes."
+    },
+    "16.1.2": {
+      "word": "بِالبَيتِ",
+      "head": "البَيت",
+      "meaning": "The House: the Kaaba, invoked for its sanctity in the oath."
+    },
+    "16.2.5": {
+      "word": "وَجُرهُمِ",
+      "head": "جُرهُم",
+      "meaning": "Jurhum: the tribe associated in Arabic tradition with early settlement at Mecca and custody of the Kaaba before Quraysh."
+    },
+    "17.2.5-6": {
+      "word": "سَحيلٍ وَمُبرَمِ",
+      "head": "سَحيل وَمُبرَم",
+      "meaning": "A single thread and a tightly twisted one: figures for easy and difficult affairs."
+    },
+    "18.1.2-3": {
+      "word": "عَبساً وَذُبيانَ",
+      "head": "عَبس وَذُبيان",
+      "meaning": "Abs and Dhubyan: the Ghatafan tribes involved in the feud known as Dahis and al-Ghabra'."
+    },
+    "18.2.4-5": {
+      "word": "عِطرَ مَنشَمِ",
+      "head": "عِطر مَنشَم",
+      "meaning": "“Manshim’s perfume”: a proverb for a fatal undertaking. Al-Tabrizi records several accounts connecting the perfume with a pact whose participants were killed."
+    },
+    "19.1.5": {
+      "word": "السِّلمَ",
+      "head": "السِّلم",
+      "root": "س ل م",
+      "meaning": "Peace or reconciliation; both silm and salm are transmitted forms."
+    },
+    "19.1.6": {
+      "word": "واسِعاً",
+      "head": "واسِع",
+      "root": "و س ع",
+      "meaning": "Within reach and practicable, rather than spatially wide."
+    },
+    "20.2.4": {
+      "word": "عُقوقٍ",
+      "head": "عُقوق",
+      "root": "ع ق ق",
+      "meaning": "Breaking the obligations of kinship and mistreating relatives."
+    },
+    "21.1.4": {
+      "word": "مَعَدٍّ",
+      "head": "مَعَدّ",
+      "meaning": "Maadd: an ancestor grouping many northern Arab tribes; the reference here is to their highest-ranking people."
+    },
+    "21.2.2": {
+      "word": "يَستَبِح",
+      "head": "اِستَباحَ",
+      "root": "ب و ح",
+      "meaning": "Wins possession of or gains access to something; here, the treasure of glory."
+    },
+    "22.1.5": {
+      "word": "تِلادِكُم",
+      "head": "تِلاد",
+      "root": "ت ل د",
+      "meaning": "Long-held or inherited wealth, especially livestock bred within one’s own herd."
+    },
+    "22.2.4": {
+      "word": "إِفالِ",
+      "head": "إِفال",
+      "root": "أ ف ل",
+      "meaning": "Young camels; the plural of afil."
+    },
+    "22.2.5": {
+      "word": "المُزَنَّمِ",
+      "head": "المُزَنَّم",
+      "root": "ز ن م",
+      "meaning": "Al-Muzannam: in one transmitted explanation, a named breeding stallion. Another reading describes fine camels marked by a hanging strip of skin at the ear."
+    },
+    "23.1.2": {
+      "word": "الكُلومُ",
+      "head": "كُلوم",
+      "root": "ك ل م",
+      "meaning": "Wounds; the plural of kalm."
+    },
+    "23.1.3": {
+      "word": "بِالمِئينَ",
+      "head": "مِئون",
+      "root": "م أ ي",
+      "meaning": "With hundreds of camels paid as compensation for injuries and deaths."
+    },
+    "23.2.1": {
+      "word": "يُنَجِّمُها",
+      "head": "نَجَّمَ",
+      "root": "ن ج م",
+      "meaning": "Arranges payment in instalments falling due at set times."
+    },
+    "24.1.4": {
+      "word": "غَرامَةً",
+      "head": "غَرامَة",
+      "root": "غ ر م",
+      "meaning": "A financial liability; here, compensation taken on for deaths caused by others."
+    },
+    "24.2.2": {
+      "word": "يُهَريقوا",
+      "head": "أَهراقَ",
+      "root": "ه ر ق",
+      "meaning": "Shed or pour out; a variant formation of the verb meaning to spill."
+    },
+    "24.2.5": {
+      "word": "مِحجَمِ",
+      "head": "مِحجَم",
+      "root": "ح ج م",
+      "meaning": "A cup used in bloodletting to collect the blood drawn."
+    },
+    "25.1.3": {
+      "word": "الأَحلافَ",
+      "head": "الأَحلاف",
+      "root": "ح ل ف",
+      "meaning": "The allied tribes, identified here by al-Tabrizi as Asad and Ghatafan."
+    },
+    "25.2.5": {
+      "word": "مُقسَمِ",
+      "head": "مُقسَم",
+      "root": "ق س م",
+      "meaning": "A sworn oath or act of solemn swearing."
+    },
+    "28.2.5": {
+      "word": "المُرَجَّمِ",
+      "head": "المُرَجَّم",
+      "root": "ر ج م",
+      "meaning": "Conjectural or based on guesswork rather than certain knowledge."
+    },
+    "29.2.1": {
+      "word": "وَتَضرَ",
+      "head": "ضَرِيَ",
+      "root": "ض ر ي",
+      "meaning": "Becomes accustomed and eager to ravage through repeated encouragement."
+    },
+    "29.2.4": {
+      "word": "فَتُضرَمِ",
+      "head": "أُضرِمَ",
+      "root": "ض ر م",
+      "meaning": "Is kindled and blazes up."
+    },
+    "30.1.4": {
+      "word": "بِثِفالِها",
+      "head": "ثِفال",
+      "root": "ث ف ل",
+      "meaning": "The leather or cloth spread beneath a hand-mill to catch flour, signalling that the mill is actively grinding."
+    },
+    "30.2.2": {
+      "word": "كِشافاً",
+      "head": "كِشاف",
+      "root": "ك ش ف",
+      "meaning": "Repeated conception without rest, explained by some commentators as twice in one year."
+    },
+    "30.2.4": {
+      "word": "تَحمِل",
+      "head": "حَمَلَ",
+      "root": "ح م ل",
+      "meaning": "Carries young or becomes pregnant, the performed reading. Al-Tabrizi and al-Zawzani instead read a verb meaning that she gives birth."
+    },
+    "30.2.5": {
+      "word": "فَتُتئِمِ",
+      "head": "أَتأَمَ",
+      "root": "ت أ م",
+      "meaning": "Brings forth twins, multiplying the offspring of war."
+    },
+    "31.1.3-4": {
+      "word": "غِلمانَ أَشأَمَ",
+      "head": "غِلمان أَشأَم",
+      "meaning": "The sons of an ill-omened man, or sons of ill omen in another grammatical explanation."
+    },
+    "31.2.1-2": {
+      "word": "كَأَحمَرِ عادٍ",
+      "head": "أَحمَر عاد",
+      "meaning": "“Ad’s red-haired man”: the killer of the sacred she-camel, normally associated with Thamud. Al-Asma'i calls the tribal name an error; al-Mubarrad explains Thamud as the later Ad."
+    },
+    "32.1.1": {
+      "word": "فَتُغلِل",
+      "head": "أَغَلَّ",
+      "root": "غ ل ل",
+      "meaning": "Yields a harvest or revenue, used ironically of the results of war."
+    },
+    "32.2.4": {
+      "word": "قَفيزٍ",
+      "head": "قَفيز",
+      "meaning": "Qafiz: a measure of grain whose size varied across places and periods."
+    },
+    "33.2.3": {
+      "word": "يُواتيهِم",
+      "head": "واتى",
+      "root": "و ت ي",
+      "meaning": "Accords with their wishes or interests."
+    },
+    "33.2.4-6": {
+      "word": "حُصَينُ بنُ ضَمضَمِ",
+      "head": "حُصَين بن ضَمضَم",
+      "meaning": "Husayn ibn Damdam: a man of Banu Murra who, in al-Tabrizi’s account, concealed a plan to avenge his brother and killed a man of Abs after the settlement."
+    },
+    "34.1.2-3": {
+      "word": "طَوى كَشحاً",
+      "head": "طَوى كَشحاً",
+      "meaning": "“Folded his flank”: concealed an intention within himself."
+    },
+    "34.1.5": {
+      "word": "مُستَكِنَّةٍ",
+      "head": "مُستَكِنَّة",
+      "root": "ك ن ن",
+      "meaning": "A hidden intention, here the plan to take revenge."
+    },
+    "34.2.5": {
+      "word": "يَتَجَمجَمِ",
+      "head": "تَجَمجَمَ",
+      "root": "ج م ج م",
+      "meaning": "Hesitates or wavers instead of carrying out a resolution."
+    },
+    "35.2.5": {
+      "word": "مُلجَمِ",
+      "head": "مُلجَم",
+      "root": "ل ج م",
+      "meaning": "A horse fitted with a bridle, so the thousand are horses. Al-Tabrizi also records muljim, which instead describes a rider bridling his horse."
+    },
+    "36.2.5-6": {
+      "word": "أُمُّ قَشعَمِ",
+      "head": "أُمّ قَشعَم",
+      "meaning": "Umm Qasham: a figurative name for death, or in another interpretation for war."
+    },
+    "37.1.3-4": {
+      "word": "شاكي السِّلاحِ",
+      "head": "شاكي السِّلاح",
+      "meaning": "Fully and formidably armed, with the sense of sharp, effective weapons."
+    },
+    "37.1.5": {
+      "word": "مُقَذَّفٍ",
+      "head": "مُقَذَّف",
+      "root": "ق ذ ف",
+      "meaning": "Massively built and powerful; also explained as repeatedly plunging into battles."
+    },
+    "37.2.2": {
+      "word": "لِبَدٌ",
+      "head": "لِبَد",
+      "root": "ل ب د",
+      "meaning": "The thick, matted locks of a lion’s mane."
+    },
+    "38.2.3": {
+      "word": "يُبدَ",
+      "head": "بُدِئَ",
+      "root": "ب د أ",
+      "meaning": "Is attacked first; the transmitted form suppresses the final hamza for the metre."
+    },
+    "39.1.5": {
+      "word": "ظِمئِهِم",
+      "head": "ظِمء",
+      "root": "ظ م أ",
+      "meaning": "The interval between two visits to water, used here for the pause between battles."
+    },
+    "39.2.1": {
+      "word": "غِماراً",
+      "head": "غِمار",
+      "root": "غ م ر",
+      "meaning": "Deep, abundant waters, representing the violence of battle."
+    },
+    "39.2.2-3": {
+      "word": "تَسيلُ بِالرِّماحِ",
+      "head": "سالَ",
+      "meaning": "Run as though filled with spears, the reading recovered by both full transcriptions. Al-Tabrizi and al-Zawzani instead describe waters splitting open with weapons."
+    },
+    "40.1.5": {
+      "word": "أَصدَروا",
+      "head": "أَصدَرَ",
+      "root": "ص د ر",
+      "meaning": "Withdrew from the watering-place or drove the animals away after drinking, continuing the battle metaphor."
+    },
+    "40.2.3-4": {
+      "word": "مُستَوبَلٍ مُتَوَخَّمِ",
+      "head": "مُستَوبَل مُتَوَخَّم",
+      "meaning": "Unhealthy pasture whose consequences are feared; the image describes the aftermath of war."
+    },
+    "41.2.2-3": {
+      "word": "اِبنِ نَهيكٍ",
+      "head": "اِبن نَهيك",
+      "meaning": "Ibn Nahik: one of the dead whose compensation the peacemakers undertake without having caused his death."
+    },
+    "41.2.5-6": {
+      "word": "قَتيلِ المُثَلَّمِ",
+      "head": "قَتيل المُثَلَّم",
+      "meaning": "Al-Muthallam’s victim: the man killed by al-Muthallam, rather than al-Muthallam himself."
+    },
+    "42.1.7": {
+      "word": "نَوفَلٍ",
+      "head": "نَوفَل",
+      "meaning": "Nawfal: another named victim in the account of compensation."
+    },
+    "42.1.2": {
+      "word": "شارَكوا",
+      "head": "شارَكَ",
+      "root": "ش ر ك",
+      "meaning": "The recording makes the peacemakers the subject. Al-Tabrizi and al-Zawzani read a feminine singular referring to their spears in the previous verse; both constructions deny responsibility for the killings."
+    },
+    "42.2.2": {
+      "word": "وَهَبٍ",
+      "head": "وَهَب",
+      "meaning": "Wahb: one of the dead for whom blood-money is being paid."
+    },
+    "42.2.5-6": {
+      "word": "اِبنِ المُحَزَّمِ",
+      "head": "اِبن المُحَزَّم",
+      "meaning": "Ibn al-Muhazzam: a named victim. Al-Tabrizi records both h and kh in the epithet."
+    },
+    "43.1.4": {
+      "word": "يَعقِلونَهُم",
+      "head": "عَقَلَ",
+      "root": "ع ق ل",
+      "meaning": "Pay their blood-money; the verb concerns compensation, not understanding."
+    },
+    "43.2.1": {
+      "word": "عُلالَةَ",
+      "head": "عُلالَة",
+      "root": "ع ل ل",
+      "meaning": "A further portion after an earlier one, originally a second drink."
+    },
+    "43.2.5": {
+      "word": "مُصَتَّمِ",
+      "head": "مُصَتَّم",
+      "root": "ص ت م",
+      "meaning": "Complete and undiminished."
+    },
+    "44.2.1-2": {
+      "word": "صَحيحاتِ مالٍ",
+      "head": "صَحيحات مال",
+      "meaning": "Wealth actually delivered in full, without an empty promise or delay, in al-Baghdadi’s explanation; here the wealth is compensation camels."
+    },
+    "44.2.4": {
+      "word": "بِمَخرَمِ",
+      "head": "مَخرَم",
+      "root": "خ ر م",
+      "meaning": "A path or opening through mountains."
+    },
+    "45.1.2": {
+      "word": "حِلالٍ",
+      "head": "حِلال",
+      "root": "ح ل ل",
+      "meaning": "A settled community living together; also explained as numerous households."
+    },
+    "45.2.2": {
+      "word": "طَلَعَت",
+      "head": "طَلَعَ",
+      "root": "ط ل ع",
+      "meaning": "Arrived or appeared, the reading in this recording. Al-Tabrizi and al-Zawzani read “came by night”."
+    },
+    "45.2.5": {
+      "word": "بِمُعظَمِ",
+      "head": "مُعظَم",
+      "root": "ع ظ م",
+      "meaning": "With a grave and formidable calamity."
+    },
+    "46.1.4": {
+      "word": "الوِترِ",
+      "head": "وِتر",
+      "root": "و ت ر",
+      "meaning": "A blood-claim or injury for which vengeance is sought."
+    },
+    "46.2.5": {
+      "word": "بِمُسلَمِ",
+      "head": "مُسلَم",
+      "root": "س ل م",
+      "meaning": "Handed over to an enemy or abandoned without protection."
+    },
+    "47.1.2": {
+      "word": "تَكاليفَ",
+      "head": "تَكاليف",
+      "root": "ك ل ف",
+      "meaning": "Burdens and hardships a person has to bear."
+    },
+    "47.2.3-5": {
+      "word": "لا أَبا لَكَ",
+      "head": "لا أَبا لَكَ",
+      "meaning": "An emphatic parenthesis, not a literal wish that the hearer should lose his father."
+    },
+    "48.1.3-4": {
+      "word": "خَبطَ عَشواءَ",
+      "head": "خَبط عَشواء",
+      "meaning": "“The tread of a night-blind camel”: blows falling without discernment of their target."
+    },
+    "49.2.7": {
+      "word": "عَمِ",
+      "head": "عَمٍ",
+      "root": "ع م ي",
+      "meaning": "Blind, figuratively unable to know what the future holds."
+    },
+    "50.1.3": {
+      "word": "يُصانِع",
+      "head": "صانَعَ",
+      "root": "ص ن ع",
+      "meaning": "Deals tactfully with others and makes accommodations."
+    },
+    "50.2.1": {
+      "word": "يُضَرَّس",
+      "head": "ضُرِّسَ",
+      "root": "ض ر س",
+      "meaning": "Is bitten with the teeth, a figure for being hurt and overpowered."
+    },
+    "50.2.4": {
+      "word": "بِمَنسِمِ",
+      "head": "مَنسِم",
+      "root": "ن س م",
+      "meaning": "The toe or front part of a camel’s foot."
+    },
+    "52.2.1": {
+      "word": "يَفِرهُ",
+      "head": "وَفَرَ",
+      "root": "و ف ر",
+      "meaning": "Keeps it intact; the object is the reputation protected by good deeds."
+    },
+    "53.1.3": {
+      "word": "يَذُد",
+      "head": "ذادَ",
+      "root": "ذ و د",
+      "meaning": "Repels and keeps intruders away."
+    },
+    "53.1.5": {
+      "word": "حَوضِهِ",
+      "head": "حَوض",
+      "root": "ح و ض",
+      "meaning": "A watering-trough, standing for the people, rights and resources one protects."
+    },
+    "54.1.3": {
+      "word": "أَسبابَ",
+      "head": "أَسباب",
+      "root": "س ب ب",
+      "meaning": "Ways, means or approaches, first to death and then to heaven."
+    },
+    "55.1.4": {
+      "word": "الزِّجاجِ",
+      "head": "زِجاج",
+      "root": "ز ج ج",
+      "meaning": "The metal butt-pieces of spears, as distinct from the piercing blades at the other end."
+    },
+    "55.2.2": {
+      "word": "العَوالي",
+      "head": "العَوالي",
+      "root": "ع ل و",
+      "meaning": "The upper parts of spear-shafts where the blades are fitted."
+    },
+    "55.2.5": {
+      "word": "لَهذَمِ",
+      "head": "لَهذَم",
+      "root": "ل ه ذ م",
+      "meaning": "A keen, cutting spearhead."
+    },
+    "56.2.2-3": {
+      "word": "مُطمَئِنِّ البِرِّ",
+      "head": "مُطمَئِنّ البِرّ",
+      "meaning": "The settled security of goodness and faithfulness."
+    },
+    "57.1.2": {
+      "word": "يَغتَرِب",
+      "head": "اِغتَرَبَ",
+      "root": "غ ر ب",
+      "meaning": "Lives away from his own people among those whose character he has not yet tested."
+    },
+    "58.1.6": {
+      "word": "خَليقَةٍ",
+      "head": "خَليقَة",
+      "root": "خ ل ق",
+      "meaning": "A settled trait or disposition."
+    },
+    "59.1.1": {
+      "word": "وَكائِن",
+      "head": "كائِن",
+      "meaning": "A form of ka'ayyin, expressing how often or how many."
+    },
+    "60.1.5": {
+      "word": "فُؤادُهُ",
+      "head": "فُؤاد",
+      "root": "ف أ د",
+      "meaning": "The heart, here as the seat of thought and understanding."
+    },
+    "61.1.4": {
+      "word": "يَستَحمِلُ",
+      "head": "اِستَحمَلَ",
+      "root": "ح م ل",
+      "meaning": "Makes others carry the burden of his needs. The commentaries also transmit a verb that likens him to a riding-beast used by others."
+    }
+  }
+}

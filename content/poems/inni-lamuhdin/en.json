@@ -1,0 +1,305 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "I offer a gift of praise",
+  "intro": "These verses are transmitted under Ta’abbata Sharran's name in praise of Shams ibn Malik, addressed as the speaker's cousin and thanked for a gift of camels. Al-Marzuqi qualifies the attribution with “it is said to be by Ta’abbata Sharran”, while Ali Dhu al-Fiqar Shakir includes it in the collected diwan. Gratitude opens into a portrait of a man who shares food with a wolf, crosses wastes alone and remains alert even in sleep. This recording contains all ten verses collected by Shakir, including the wolf-sharing verse absent from the nine-verse Hamasa recension.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I offer a gift of praise, intended",
+        "for my true cousin, Shams ibn Malik."
+      ],
+      "sharh": "The speaker addresses his praise to his worthy cousin, naming him immediately. The poem offers words in return for generosity, without a love prelude."
+    },
+    "2": {
+      "translation": [
+        "With it I stir him in the tribe's assembly,",
+        "as his white camels grazing on arak stirred me."
+      ],
+      "sharh": "He wants his praise to delight his cousin publicly, just as the cousin's gift of fine camels delighted him. The same verb describes both men's physical response to pleasure."
+    },
+    "3": {
+      "translation": [
+        "Lean-bellied, he divides his provisions",
+        "equally between himself and the wolf, as partners share."
+      ],
+      "sharh": "His lean belly suggests restraint in eating; even his travelling provisions are shared equally with a wolf. The image makes generosity independent of abundance or human company."
+    },
+    "4": {
+      "translation": [
+        "He seldom complains of the troubles that strike him;",
+        "his desires are many, his destinations and paths varied."
+      ],
+      "sharh": "He bears trouble without complaint, yet pursues many aims along different routes. “Desire” here concerns the breadth of his ambitions, not a succession of lovers."
+    },
+    "5": {
+      "translation": [
+        "He spends the day in one waste, evening in another,",
+        "alone, riding the backs of perils bareback."
+      ],
+      "sharh": "By evening he has crossed from one wilderness into another, travelling alone. Danger becomes a mount he rides bareback: the image stresses exposure as well as courage."
+    },
+    "6": {
+      "translation": [
+        "He outruns the wind's advance wherever he turns,",
+        "with the sweeping stride of his unbroken run."
+      ],
+      "sharh": "His wide, unbroken stride outruns the wind itself. After describing the distances he covers, the poem makes speed another part of his independence."
+    },
+    "7": {
+      "translation": [
+        "When drowsiness passes over his eyes, he still has",
+        "a watchman in his alert, daring heart."
+      ],
+      "sharh": "Even when drowsiness passes over his eyes, his heart remains on guard. Al-Marzuqi understands the verb as “passes through”, rather than sewing the eyelids tightly shut."
+    },
+    "8": {
+      "translation": [
+        "He makes his eyes his heart's lookout,",
+        "until he draws a smooth, keen-cutting blade."
+      ],
+      "sharh": "Awake, his eyes keep watch for his heart until he draws his sword. Al-Marzuqi distinguishes this waking vigilance from the previous verse's sleeping eyes and wakeful heart."
+    },
+    "9": {
+      "translation": [
+        "When he strikes a rival's bone with it,",
+        "the laughing mouths of death bare their teeth."
+      ],
+      "sharh": "When his sword strikes a worthy opponent, death grins at its success. The bared teeth belong to personified deaths, not to the warrior who delivers the blow."
+    },
+    "10": {
+      "translation": [
+        "He finds familiar company in solitude, and finds his way",
+        "where the mother of the clustered stars finds hers."
+      ],
+      "sharh": "Solitude gives him the companionship others seek among people, and he needs no guide through the waste. “Mother of the stars” has several classical explanations; the image makes his knowledge of the way as sure as the heavens'."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "لَمُهدٍ",
+      "head": "مُهدٍ",
+      "root": "ه د ي",
+      "meaning": "Offering a gift; his praise repays a gift with words."
+    },
+    "1.2.2-4": {
+      "word": "لِابنِ عَمِّ الصِّدقِ",
+      "head": "اِبن عَمّ الصِّدق",
+      "meaning": "“A cousin of truth”: a worthy, loyal cousin, not merely someone who tells the truth."
+    },
+    "1.2.5-7": {
+      "word": "شَمسِ بنِ مالِكِ",
+      "head": "شَمس بن مالِك",
+      "meaning": "Shams ibn Malik: the cousin praised here. Al-Marzuqi records both Shams and Shums; the recording supports Shams. The verse alone does not establish a fuller identification."
+    },
+    "2.1.4-5": {
+      "word": "نَدوَةِ الحَيِّ",
+      "head": "نَدوَة الحَيّ",
+      "meaning": "The tribe's assembly, where his praise is heard publicly."
+    },
+    "2.1.6": {
+      "word": "عِطفَهُ",
+      "head": "عِطف",
+      "root": "ع ط ف",
+      "meaning": "The side of the body; stirring it describes the bodily response to delight."
+    },
+    "2.2.4": {
+      "word": "بِالهِجانِ",
+      "head": "هِجان",
+      "root": "ه ج ن",
+      "meaning": "Fine white camels, given to the speaker as a gift."
+    },
+    "2.2.5": {
+      "word": "الأَوارِكِ",
+      "head": "آرِك",
+      "root": "أ ر ك",
+      "meaning": "Camels grazing on arak trees, or on a plant called ark in another gloss; not “hips”."
+    },
+    "3.1.2": {
+      "word": "الحَوايا",
+      "head": "حَوايا",
+      "root": "ح و ي",
+      "meaning": "The entrails; their slenderness describes a lean belly and little appetite. The recording appears to say al-hashaya. The sources' al-hawaya is restored: hashaya means stuffed bedding, not the entrails described here."
+    },
+    "3.2.4-5": {
+      "word": "قَسمَ المُشارِكِ",
+      "head": "قَسم المُشارِك",
+      "meaning": "Sharing as equal partners do; he treats the wolf as a travelling companion."
+    },
+    "4.1.2": {
+      "word": "التَّشَكّي",
+      "head": "تَشَكٍّ",
+      "root": "ش ك و",
+      "meaning": "Voicing complaints about suffering; its absence signals endurance."
+    },
+    "4.1.3": {
+      "word": "لِلمُهِمِّ",
+      "head": "مُهِمّ",
+      "root": "ه م م",
+      "meaning": "A troubling or burdensome event, not merely something “important”."
+    },
+    "4.2.2": {
+      "word": "الهَوى",
+      "head": "هَوى",
+      "root": "ه و ي",
+      "meaning": "Desire and ambition: the many aims he pursues, rather than romantic love here."
+    },
+    "4.2.3-4": {
+      "word": "شَتّى النَّوى",
+      "head": "شَتّى النَّوى",
+      "meaning": "Varied destinations: the different places towards which he intends to travel."
+    },
+    "5.1.2": {
+      "word": "بِمَوماةٍ",
+      "head": "مَوماة",
+      "meaning": "In a broad, desolate waste; the plural is mawam."
+    },
+    "5.2.1": {
+      "word": "جَحيشاً",
+      "head": "جَحيش",
+      "meaning": "Alone, without a companion."
+    },
+    "5.2.2": {
+      "word": "وَيَعرَوري",
+      "head": "اِعرَورى",
+      "root": "ع ر ي",
+      "meaning": "Rides bareback; dangers become mounts he rides without protection."
+    },
+    "5.2.4": {
+      "word": "المَهالِكِ",
+      "head": "مَهلَكَة",
+      "root": "ه ل ك",
+      "meaning": "Places of destruction or extreme danger."
+    },
+    "6.1.2-3": {
+      "word": "وَفدَ الرّيحِ",
+      "head": "وَفد الرّيح",
+      "meaning": "“The wind's delegation”: its swift advance, pictured as an arriving party."
+    },
+    "6.1.6": {
+      "word": "يَنتَحي",
+      "head": "اِنتَحى",
+      "root": "ن ح و",
+      "meaning": "Heads in a direction; chooses a course."
+    },
+    "6.2.1": {
+      "word": "بِمُنخَرِقٍ",
+      "head": "مُنخَرِق",
+      "root": "خ ر ق",
+      "meaning": "With a wide, swift run, as though cleaving the ground."
+    },
+    "6.2.3": {
+      "word": "شَدِّهِ",
+      "head": "شَدّ",
+      "root": "ش د د",
+      "meaning": "His running or charging, not the tightening of a rope."
+    },
+    "6.2.4": {
+      "word": "المُتَدارِكِ",
+      "head": "مُتَدارِك",
+      "root": "د ر ك",
+      "meaning": "Successive and unbroken; each stride follows closely on the last."
+    },
+    "7.1.2": {
+      "word": "خاطَ",
+      "head": "خاطَ",
+      "root": "خ ي ط",
+      "meaning": "Passed through; al-Marzuqi takes this as drowsiness passing over the eyes, rather than sewing the eyelids shut."
+    },
+    "7.1.4-5": {
+      "word": "كَرى النَّومِ",
+      "head": "كَرى النَّوم",
+      "meaning": "Drowsiness or light sleep that does not wholly overcome him."
+    },
+    "7.2.2": {
+      "word": "كالِئٌ",
+      "head": "كالِئ",
+      "root": "ك ل أ",
+      "meaning": "A guardian or watchman alert to danger."
+    },
+    "7.2.5": {
+      "word": "شَيحانَ",
+      "head": "شَيحان",
+      "root": "ش ي ح",
+      "meaning": "Vigilant, resolute and energetic; describes the man whose heart stays awake."
+    },
+    "7.2.6": {
+      "word": "فاتِكِ",
+      "head": "فاتِك",
+      "root": "ف ت ك",
+      "meaning": "Daring and decisive, capable of taking an enemy by surprise."
+    },
+    "8.1.3": {
+      "word": "رَبيئَةَ",
+      "head": "رَبيئَة",
+      "root": "ر ب أ",
+      "meaning": "A lookout; the eyes keep the heart informed of danger."
+    },
+    "8.2.2": {
+      "word": "سَلَّةٍ",
+      "head": "سَلَّة",
+      "root": "س ل ل",
+      "meaning": "A drawing of the sword from its sheath, not a basket."
+    },
+    "8.2.5": {
+      "word": "أَخلَقَ",
+      "head": "أَخلَق",
+      "root": "خ ل ق",
+      "meaning": "Smooth; the diwan's editor also relates it to a blade bearing the marks of use."
+    },
+    "8.2.6": {
+      "word": "باتِكِ",
+      "head": "باتِك",
+      "root": "ب ت ك",
+      "meaning": "Keen-cutting; severing what it strikes."
+    },
+    "9.1.5": {
+      "word": "قِرنٍ",
+      "head": "قِرن",
+      "root": "ق ر ن",
+      "meaning": "A matched opponent in combat, not an animal's horn."
+    },
+    "9.1.6": {
+      "word": "تَهَلَّلَت",
+      "head": "تَهَلَّلَ",
+      "root": "ه ل ل",
+      "meaning": "Lit up with joy; death is imagined rejoicing at the stroke."
+    },
+    "9.2.1": {
+      "word": "نَواجِذُ",
+      "head": "ناجِذ",
+      "root": "ن ج ذ",
+      "meaning": "The back teeth; baring them conveys a broad grin."
+    },
+    "9.2.3": {
+      "word": "المَنايا",
+      "head": "مَنِيَّة",
+      "root": "م ن ي",
+      "meaning": "Deaths, personified here as laughing mouths."
+    },
+    "10.1.2": {
+      "word": "الوَحشَةَ",
+      "head": "وَحشَة",
+      "root": "و ح ش",
+      "meaning": "Solitude and isolation that would make others uneasy."
+    },
+    "10.1.3-4": {
+      "word": "الأُنسَ الأَنيسَ",
+      "head": "الأُنس الأَنيس",
+      "meaning": "Thoroughly familiar company; the repeated root intensifies his ease in solitude."
+    },
+    "10.2.3-4": {
+      "word": "أُمُّ النُّجومِ",
+      "head": "أُمّ النُّجوم",
+      "meaning": "“Mother of the stars”: variously explained as the sun, the Milky Way or the Pleiades. The image associates his certainty of direction with the heavens."
+    },
+    "10.2.5": {
+      "word": "الشَّوابِكِ",
+      "head": "شابِك",
+      "root": "ش ب ك",
+      "meaning": "Clustered together, appearing interwoven in the sky."
+    }
+  }
+}

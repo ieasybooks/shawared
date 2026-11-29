@@ -1,0 +1,835 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "My burning heart, and his so cold",
+  "intro": "Ibn al-Iflili places this poem at Sayf al-Dawla’s court after repeated slights against al-Mutanabbi when his praise was slow to arrive. Praise gives way to a demand for justice, declarations of poetic and martial distinction, and a threat to leave, before the close insists that reproach is an expression of love. Osama al-Nahari performs thirty-eight bayts, including ‘Those gathered in our assembly will know’, quoted in al-Badi'i’s account but absent from the thirty-seven-bayt sequences in al-Wahidi, Mu'jiz Ahmad and Ibn al-Iflili. This edition follows the performed wording and explains significant differences from those commentaries in the word notes.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My heart burns for one whose heart is cold,",
+        "in whose eyes my body and my standing are sick."
+      ],
+      "sharh": "His burning attachment meets Sayf al-Dawla’s coldness. Illness describes both his body and his damaged standing with the prince, making private pain a complaint about patronage."
+    },
+    "2": {
+      "translation": [
+        "Why conceal a love that has wasted my body,",
+        "while nations claim to love Sayf al-Dawla?"
+      ],
+      "sharh": "He has suffered from concealing what everyone else publicly claims. The contrast prepares his argument that sincere attachment deserves greater recognition than courtly professions of loyalty."
+    },
+    "3": {
+      "translation": [
+        "If love of his radiant face unites us,",
+        "let our shares be measured by our love."
+      ],
+      "sharh": "The shares are the prince’s favour, gifts and proximity. Al-Mutanabbi claims that measuring them by devotion would give him precedence over rivals who merely profess affection."
+    },
+    "4": {
+      "translation": [
+        "I visited him when Indian swords were sheathed;",
+        "I saw him too when the swords were blood."
+      ],
+      "sharh": "Sheathed swords stand for peace; swords so bloodied that they seem to be blood stand for battle. His praise claims the authority of someone who has seen his patron in both conditions."
+    },
+    "5": {
+      "translation": [
+        "He was the finest of all God’s creatures;",
+        "the finest thing in that finest man was his character."
+      ],
+      "sharh": "The repeated superlative culminates in character. What matters most is not the prince’s appearance but the qualities that remain admirable in peace and danger alike."
+    },
+    "6": {
+      "translation": [
+        "The enemy you sought escaping you is victory;",
+        "within it grief, and within that grief blessings."
+      ],
+      "sharh": "An enemy’s flight proves the prince’s power, even as it frustrates his wish to capture or kill him. The frustration also contains a benefit: victory without the dangers and expense of fighting."
+    },
+    "7": {
+      "translation": [
+        "Their intense fear has acted in your place;",
+        "your awe achieves what champions cannot."
+      ],
+      "sharh": "Fear fights on the prince’s behalf before his soldiers need to act. The claim explains why an enemy’s retreat is a victory, even without a clash of armies."
+    },
+    "8": {
+      "translation": [
+        "You have bound yourself to what does not bind you:",
+        "that neither land nor mountain should conceal them."
+      ],
+      "sharh": "The prince demands more than victory: no fugitive must find shelter. The apparent advice to moderate this demand also praises the extraordinary reach of his ambition."
+    },
+    "9": {
+      "translation": [
+        "Whenever you seek an army and it turns in flight,",
+        "must your ambitions carry you along its tracks?"
+      ],
+      "sharh": "Every retreat provokes another pursuit. The question gently challenges an ambition that cannot accept an enemy’s flight as a sufficient victory."
+    },
+    "10": {
+      "translation": [
+        "Defeating them in every battle is your task;",
+        "their flight brings you no disgrace."
+      ],
+      "sharh": "The shame belongs to the defeated army. Its escape cannot diminish the victor’s standing or turn a victory into a failure."
+    },
+    "11": {
+      "translation": [
+        "Can no victory taste sweet to you except one",
+        "where Indian blades clasp hands with locks of hair?"
+      ],
+      "sharh": "The meeting of swords and hair is a deadly handshake. The image makes the prince’s appetite for direct combat the climax of the preceding praise."
+    },
+    "12": {
+      "translation": [
+        "Most just of men, except in dealing with me,",
+        "you are my dispute, my opponent and my judge."
+      ],
+      "sharh": "The compliment turns into a charge. Sayf al-Dawla controls the very judgement that al-Mutanabbi seeks against him, so the appeal must ask the prince to rule against his own conduct."
+    },
+    "13": {
+      "translation": [
+        "I would protect your truthful gaze",
+        "from mistaking swelling for healthy flesh."
+      ],
+      "sharh": "Al-Wahidi and Mu'jiz Ahmad read the contrast as genuine poetic merit versus pretension. Ibn al-Iflili instead emphasises the poet’s concealed distress: an outwardly prosperous appearance may hide illness and need."
+    },
+    "14": {
+      "translation": [
+        "What use is a man’s sight",
+        "if light and darkness look the same to him?"
+      ],
+      "sharh": "Vision has value only when it distinguishes things correctly. The analogy presses the prince to recognise the difference between al-Mutanabbi and his rivals."
+    },
+    "15": {
+      "translation": [
+        "Those gathered in our assembly will know",
+        "that I am the best whom any foot carries."
+      ],
+      "sharh": "The boast is made before the court itself. This performed bayt is quoted in al-Badi'i’s account of the gathering, but is absent from the thirty-seven-bayt sequences in the three early commentaries consulted here."
+    },
+    "16": {
+      "translation": [
+        "I am the one whose art the blind have seen;",
+        "my words have made the deaf hear."
+      ],
+      "sharh": "His poetry’s fame supposedly overcomes even the loss of sight and hearing. Against the preceding appeal for discernment, the boast implies that the prince has less excuse for failing to recognise him."
+    },
+    "17": {
+      "translation": [
+        "I sleep soundly, leaving my wandering verses,",
+        "while others lose sleep over them and dispute."
+      ],
+      "sharh": "His verses travel independently of their author. The contrast is between his effortless confidence and the labour of readers who preserve, interpret and debate what he has written."
+    },
+    "18": {
+      "translation": [
+        "My laughter prolonged one fool’s folly",
+        "until a rending hand and mouth reached him."
+      ],
+      "sharh": "A smile is mistaken for harmlessness. The hand threatens physical force and the mouth biting speech, while both anticipate the lion’s attack in the next bayt."
+    },
+    "19": {
+      "translation": [
+        "When you see a lion’s fangs exposed,",
+        "do not imagine that the lion smiles."
+      ],
+      "sharh": "Bared teeth resemble a smile but announce an attack. The proverb-like warning completes the account of the fool who mistook courtesy for weakness."
+    },
+    "20": {
+      "translation": [
+        "A life whose owner sought my own",
+        "I reached on a horse whose back was sanctuary."
+      ],
+      "sharh": "He overtakes an enemy who intended to kill him. The horse’s speed lets its rider catch an opponent and escape pursuit, making its back a place of safety amid violence."
+    },
+    "21": {
+      "translation": [
+        "Its hind legs run as one, its forelegs as one;",
+        "its action is what hand and foot desire."
+      ],
+      "sharh": "The paired legs move with such coordination that each pair seems a single limb. The horse also responds perfectly to the rider’s hand and foot, uniting speed with obedience."
+    },
+    "22": {
+      "translation": [
+        "With a keen blade I passed between two armies",
+        "and struck where the waves of death collided."
+      ],
+      "sharh": "The two armies become the setting for a sea of death. His sword and willingness to enter that turbulence supply the martial half of his claim to distinction."
+    },
+    "23": {
+      "translation": [
+        "Horses, night and the desert know me;",
+        "so do sword, spear, paper and pen."
+      ],
+      "sharh": "His familiar companions testify for him: riding and travel, warfare and writing. The recording uses the famous “sword and spear” reading where the early commentaries consulted print “war and striking”."
+    },
+    "24": {
+      "translation": [
+        "Alone, I kept wild beasts company in the wastes,",
+        "until the rocky hills and mounds marvelled at me."
+      ],
+      "sharh": "He treats the desert’s animals as companions rather than dangers. The astonished landscape enlarges the claim that he can travel alone where others would need protection and guides."
+    },
+    "25": {
+      "translation": [
+        "You whom it pains us so deeply to leave,",
+        "all we gain after you is nothing."
+      ],
+      "sharh": "After asserting his independence, he admits how much the prince matters. Wealth or success elsewhere would be empty compensation for this particular relationship."
+    },
+    "26": {
+      "translation": [
+        "How worthy we were of honour from you,",
+        "if your feeling had been close to ours."
+      ],
+      "sharh": "He claims both personal merit and an affection the prince does not return equally. The imbalance recalls the opening contrast between a burning heart and a cold one."
+    },
+    "27": {
+      "translation": [
+        "If what our envier said has pleased you,",
+        "a wound that pleases you gives us no pain."
+      ],
+      "sharh": "He professes to endure even slander for the prince’s pleasure. The apparently submissive statement is also a sharp rebuke: his patron is taking satisfaction in his injury."
+    },
+    "28": {
+      "translation": [
+        "Between us lies an acquaintance, if you would honour it;",
+        "among the wise, old acquaintances are binding pledges."
+      ],
+      "sharh": "Even if affection has failed, a shared past creates obligations. He lowers the demand from love to the basic loyalty that reasonable people owe those they have known."
+    },
+    "29": {
+      "translation": [
+        "How often you seek a fault in us and fail;",
+        "God and generosity detest what you do."
+      ],
+      "sharh": "He claims that their search exposes their own conduct rather than any failing in him. Invoking both God and generosity makes the charge moral as well as personal."
+    },
+    "30": {
+      "translation": [
+        "How far fault and deficiency lie from my honour;",
+        "I am the Pleiades, and those two are age and grey hair."
+      ],
+      "sharh": "Fault and deficiency are compared to the ageing that cannot reach a star cluster. The boast claims lasting honour, rather than literal exemption from bodily ageing."
+    },
+    "31": {
+      "translation": [
+        "If only the cloud whose thunderbolts fall on me",
+        "would send them to those who receive its gentle rains."
+      ],
+      "sharh": "The patron is a cloud whose gifts fall as rain on others, while his anger strikes the poet. Al-Mutanabbi asks that those who enjoy the benefits also bear the harm."
+    },
+    "32": {
+      "translation": [
+        "Separation demands of me each stage of a journey",
+        "that even swift, striding camels cannot bear."
+      ],
+      "sharh": "Distance becomes a creditor demanding payment in exhausting travel. The prospect of departure takes concrete shape through the endurance required of his mounts."
+    },
+    "33": {
+      "translation": [
+        "If they leave Dumayr upon our right,",
+        "those I have left will surely feel regret."
+      ],
+      "sharh": "The camels are the subject of “they”. Passing Dumayr makes the threatened departure tangible; the conditional statement predicts regret rather than reporting an already completed journey."
+    },
+    "34": {
+      "translation": [
+        "When you leave people who could have kept you,",
+        "they are the ones who depart."
+      ],
+      "sharh": "Physical movement and moral responsibility are separated. Those who could have sustained the relationship but failed to do so are its true deserters."
+    },
+    "35": {
+      "translation": [
+        "The worst place is one without a friend;",
+        "the worst gain is what brings a person shame."
+      ],
+      "sharh": "A place is judged by companionship and a reward by its effect on honour. The two maxims explain why even a wealthy court might be worth leaving."
+    },
+    "36": {
+      "translation": [
+        "The worst prey my hand has caught is prey",
+        "in which pale hawks and vultures share alike."
+      ],
+      "sharh": "In his polemic, the hunting hawk represents his own ability and the scavenging vulture his rivals. A reward loses value when it makes no distinction between them."
+    },
+    "37": {
+      "translation": [
+        "In what language do these hangers-on make poetry,",
+        "passing with you as neither Arabs nor foreigners?"
+      ],
+      "sharh": "He dismisses his rivals as lacking eloquence while also lacking a foreign speaker’s excuse for imperfect Arabic. The ethnic contrast belongs to his hostile rhetoric about competence at court."
+    },
+    "38": {
+      "translation": [
+        "This is your rebuke, yet it is love;",
+        "it holds pearls, though they are words."
+      ],
+      "sharh": "He asks the prince to read affection beneath the reproach. Calling the words pearls also maintains the claim to exceptional poetic worth with which he has defended himself."
+    }
+  },
+  "words": {
+    "1.1.1-3": {
+      "word": "وا حَرَّ قَلباهُ",
+      "meaning": "“Alas for my heart’s burning”: a cry of distress, set against the other heart’s coldness. The recitation retains the lament-ending h in connected speech; the commentaries discuss both -hu and -hi."
+    },
+    "1.1.6": {
+      "word": "شَبِمُ",
+      "head": "شَبِم",
+      "root": "ش ب م",
+      "meaning": "Cold; here, lacking the warmth of affection and concern."
+    },
+    "1.2.3": {
+      "word": "وَحالي",
+      "head": "حال",
+      "root": "ح و ل",
+      "meaning": "His condition and standing with the prince, alongside his bodily condition."
+    },
+    "1.2.5": {
+      "word": "سَقَمُ",
+      "head": "سَقَم",
+      "root": "س ق م",
+      "meaning": "Illness; applied both to his body and to the disorder of his relationship with his patron."
+    },
+    "2.1.3": {
+      "word": "أُكَتِّمُ",
+      "head": "كَتَّمَ",
+      "root": "ك ت م",
+      "meaning": "Conceal persistently. Mu'jiz Ahmad also records the alternative akatimu, “I keep hidden”."
+    },
+    "2.1.6": {
+      "word": "بَرى",
+      "head": "بَرى",
+      "root": "ب ر ي",
+      "meaning": "Wore away, wasted; love seems to shave substance from the body."
+    },
+    "2.2.3-4": {
+      "word": "سَيفِ الدَّولَةِ",
+      "head": "سَيف الدَّولَة",
+      "meaning": "Sayf al-Dawla: Ali ibn Abd Allah al-Hamdani, the ruler of Aleppo and al-Mutanabbi’s patron; died in 356 AH (967 CE)."
+    },
+    "3.1.5": {
+      "word": "لِغُرَّتِهِ",
+      "head": "غُرَّة",
+      "root": "غ ر ر",
+      "meaning": "The radiant face; a reference to the prince himself and his splendour."
+    },
+    "3.2.5": {
+      "word": "نَقتَسِمُ",
+      "head": "اِقتَسَمَ",
+      "root": "ق س م",
+      "meaning": "Divide the shares of favour, gifts and access to the patron."
+    },
+    "4.1.3-4": {
+      "word": "وَسُيوفُ الهِندِ",
+      "head": "سُيوف الهِند",
+      "meaning": "Indian swords: blades prized for their steel and manufacture."
+    },
+    "4.1.5": {
+      "word": "مُغمَدَةٌ",
+      "head": "مُغمَد",
+      "root": "غ م د",
+      "meaning": "Sheathed; indicating a time of peace."
+    },
+    "4.2.4-5": {
+      "word": "وَالسُّيوفُ دَمُ",
+      "meaning": "“The swords are blood”: their blood-covered surfaces make them seem made of blood."
+    },
+    "5.2.6": {
+      "word": "الشِّيَمُ",
+      "head": "شيمَة",
+      "root": "ش ي م",
+      "meaning": "Qualities of character and habitual conduct; plural of shima."
+    },
+    "6.1.1": {
+      "word": "فَوتُ",
+      "head": "فَوت",
+      "root": "ف و ت",
+      "meaning": "Escape beyond reach before the enemy can be captured."
+    },
+    "6.1.4": {
+      "word": "يَمَّمتَهُ",
+      "head": "يَمَّمَ",
+      "root": "ي م م",
+      "meaning": "Sought out, directed oneself towards."
+    },
+    "6.2.1-3": {
+      "word": "في طَيِّهِ أَسَفٌ",
+      "meaning": "“Within its fold is grief”: the victory contains regret at losing the chance to kill or capture the enemy, like something hidden in folded material."
+    },
+    "7.1.2": {
+      "word": "نابَ",
+      "head": "نابَ",
+      "root": "ن و ب",
+      "meaning": "Acted in another’s place, performed the task on their behalf."
+    },
+    "7.1.6": {
+      "word": "وَاِصطَنَعَت",
+      "head": "اِصطَنَعَ",
+      "root": "ص ن ع",
+      "meaning": "Made or achieved; awe is personified as performing a champion’s work."
+    },
+    "7.2.2": {
+      "word": "المَهابَةُ",
+      "head": "مَهابَة",
+      "root": "ه ي ب",
+      "meaning": "Awe inspired by someone’s authority and power."
+    },
+    "7.2.6": {
+      "word": "البُهَمُ",
+      "head": "بُهمَة",
+      "root": "ب ه م",
+      "meaning": "Champions whose courage makes them formidable opponents; plural of buhma."
+    },
+    "8.2.2": {
+      "word": "يُوارِيَهُم",
+      "head": "وارى",
+      "root": "و ر ي",
+      "meaning": "Conceals them. The recording has the masculine verb where the commentaries have the feminine tuwarihim; masculine agreement is possible with the non-human feminine subject “land” following at a distance."
+    },
+    "8.2.5": {
+      "word": "عَلَمُ",
+      "head": "عَلَم",
+      "root": "ع ل م",
+      "meaning": "A prominent mountain, offering a place to hide."
+    },
+    "9.1.2": {
+      "word": "رُمتَ",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Sought, set out to reach."
+    },
+    "9.1.4": {
+      "word": "فَاِنثَنى",
+      "head": "اِنثَنى",
+      "root": "ث ن ي",
+      "meaning": "Turned back; here, fled from an encounter."
+    },
+    "9.2.1-2": {
+      "word": "تَصَرَّفَت بِكَ",
+      "head": "تَصَرَّفَ",
+      "root": "ص ر ف",
+      "meaning": "Carried and directed you along the paths of pursuit."
+    },
+    "9.2.5": {
+      "word": "الهِمَمُ",
+      "head": "هِمَّة",
+      "root": "ه م م",
+      "meaning": "Resolutions and ambitions to attain a goal."
+    },
+    "10.1.5": {
+      "word": "مُعتَرَكٍ",
+      "head": "مُعتَرَك",
+      "root": "ع ر ك",
+      "meaning": "A battlefield, where opposing forces meet and press together."
+    },
+    "11.2.1": {
+      "word": "تَصافَحَت",
+      "head": "تَصافَحَ",
+      "root": "ص ف ح",
+      "meaning": "Clasped hands; an image for blades meeting the hair on enemy heads."
+    },
+    "11.2.3-4": {
+      "word": "بيضُ الهِندِ",
+      "head": "بيض الهِند",
+      "meaning": "“The white blades of India”: gleaming Indian swords."
+    },
+    "11.2.5": {
+      "word": "وَاللِّمَمُ",
+      "head": "لِمَّة",
+      "root": "ل م م",
+      "meaning": "Locks of hair reaching below the ears or towards the shoulders; here, the heads struck by swords."
+    },
+    "12.2.2": {
+      "word": "الخِصامُ",
+      "head": "خِصام",
+      "root": "خ ص م",
+      "meaning": "The dispute over his standing with the prince."
+    },
+    "12.2.5": {
+      "word": "وَالحَكَمُ",
+      "head": "حَكَم",
+      "root": "ح ك م",
+      "meaning": "The judge who decides a dispute; here the prince is also a party to it."
+    },
+    "13.1.1": {
+      "word": "أُعيذُها",
+      "head": "أَعاذَ",
+      "root": "ع و ذ",
+      "meaning": "Seek protection for them; “them” anticipates the following word “glances”."
+    },
+    "13.2.3": {
+      "word": "الشَّحمَ",
+      "head": "شَحم",
+      "root": "ش ح م",
+      "meaning": "Body fat, representing healthy fullness in contrast to pathological swelling."
+    },
+    "13.2.6": {
+      "word": "وَرَمُ",
+      "head": "وَرَم",
+      "root": "و ر م",
+      "meaning": "Swelling caused by illness, outwardly resembling healthy flesh; for al-Wahidi, an image of false merit."
+    },
+    "14.1.3-4": {
+      "word": "أَخي الدُّنيا",
+      "meaning": "“A brother of this world”: a person living in it; akhu here means someone associated with a thing."
+    },
+    "14.1.5": {
+      "word": "بِناظِرِهِ",
+      "head": "ناظِر",
+      "root": "ن ظ ر",
+      "meaning": "His eye and power of sight."
+    },
+    "14.2.5": {
+      "word": "وَالظُّلَمُ",
+      "head": "ظُلمَة",
+      "root": "ظ ل م",
+      "meaning": "Darknesses; plural of zulma."
+    },
+    "15.1.1-2": {
+      "word": "سَيَعلَمُ الجَمعُ",
+      "meaning": "A performed bayt quoted by al-Badi'i in al-Subh al-Munbi immediately before “I am the one”. It is absent from the sequences in al-Wahidi, Mu'jiz Ahmad and Ibn al-Iflili consulted here."
+    },
+    "16.1.6": {
+      "word": "أَدَبي",
+      "head": "أَدَب",
+      "root": "أ د ب",
+      "meaning": "His poetry and mastery of literary expression."
+    },
+    "17.1.2-3": {
+      "word": "مِلءَ جُفوني",
+      "meaning": "“To the fullness of my eyelids”: sound, untroubled sleep."
+    },
+    "17.1.5": {
+      "word": "شَوارِدِها",
+      "head": "شارِدَة",
+      "root": "ش ر د",
+      "meaning": "His widely circulating verses, imagined as wandering away from their origin."
+    },
+    "17.2.3": {
+      "word": "جَرّاها",
+      "head": "جَرّى",
+      "root": "ج ر ي",
+      "meaning": "Because of them, on their account."
+    },
+    "18.1.2": {
+      "word": "مَدَّهُ",
+      "head": "مَدَّ",
+      "root": "م د د",
+      "meaning": "Prolonged his persistence and encouraged him to continue."
+    },
+    "18.2.4": {
+      "word": "فَرّاسَةٌ",
+      "head": "فَرّاسَة",
+      "root": "ف ر س",
+      "meaning": "Rending, fiercely destructive; from tearing prey apart, not firasa, “insight”."
+    },
+    "19.1.3": {
+      "word": "نُيوبَ",
+      "head": "ناب",
+      "root": "ن ي ب",
+      "meaning": "Fangs, teeth used for tearing prey."
+    },
+    "19.1.4": {
+      "word": "اللَّيثِ",
+      "head": "لَيث",
+      "root": "ل ي ث",
+      "meaning": "A lion."
+    },
+    "19.2.1-2": {
+      "word": "فَلا تَظُنَّنَّ",
+      "meaning": "“Do not imagine”: the performance agrees with al-Wahidi; Ibn al-Iflili reads “do not let it deceive you”."
+    },
+    "19.2.5": {
+      "word": "يَبتَسِمُ",
+      "head": "اِبتَسَمَ",
+      "root": "ب س م",
+      "meaning": "Smiles. The recording and al-Wahidi use the verb; Mu'jiz Ahmad reads the participle “smiling”."
+    },
+    "20.1.1": {
+      "word": "وَمُهجَةٍ",
+      "head": "مُهجَة",
+      "root": "م ه ج",
+      "meaning": "Heart’s blood, hence life itself; here the enemy’s life."
+    },
+    "20.1.2": {
+      "word": "مُهجَتي",
+      "head": "مُهجَة",
+      "root": "م ه ج",
+      "meaning": "His own life, which his opponent seeks to take."
+    },
+    "20.2.2": {
+      "word": "بِجَوادٍ",
+      "head": "جَواد",
+      "root": "ج و د",
+      "meaning": "On a fine, swift horse."
+    },
+    "20.2.4": {
+      "word": "حَرَمُ",
+      "head": "حَرَم",
+      "root": "ح ر م",
+      "meaning": "A sanctuary where one is protected; the horse’s speed gives its rider similar safety."
+    },
+    "21.1.5": {
+      "word": "وَاليَدانِ",
+      "head": "يَد",
+      "root": "ي د ي",
+      "meaning": "The horse’s forelegs, contrasted with its hind legs."
+    },
+    "22.1.1": {
+      "word": "وَمُرهَفٍ",
+      "head": "مُرهَف",
+      "root": "ر ه ف",
+      "meaning": "A sword with a finely sharpened edge."
+    },
+    "22.1.4": {
+      "word": "الجَحفَلَينِ",
+      "head": "جَحفَل",
+      "root": "ج ح ف ل",
+      "meaning": "The two great armies. The recording agrees with al-Wahidi; Mu'jiz Ahmad gives this as an alternative to its main reading “the two waves”."
+    },
+    "22.2.5": {
+      "word": "يَلتَطِمُ",
+      "head": "اِلتَطَمَ",
+      "root": "ل ط م",
+      "meaning": "Collides and strikes against itself, like opposing waves."
+    },
+    "23.1.1": {
+      "word": "الخَيلُ",
+      "meaning": "The recording begins without a connective; the three commentaries consulted begin fa-al-khaylu, “so the horses”, linking the boast to what precedes."
+    },
+    "23.1.3": {
+      "word": "وَالبَيداءُ",
+      "head": "بَيداء",
+      "root": "ب ي د",
+      "meaning": "The wide desert."
+    },
+    "23.2.1-2": {
+      "word": "وَالسَّيفُ وَالرُّمحُ",
+      "meaning": "“Sword and spear”, as performed. The three commentaries consulted read “war and striking”; both versions unite experience of combat with writing."
+    },
+    "23.2.3": {
+      "word": "وَالقِرطاسُ",
+      "head": "قِرطاس",
+      "meaning": "Qirtas: paper or other material used for writing."
+    },
+    "24.1.3": {
+      "word": "الفَلَواتِ",
+      "head": "فَلاة",
+      "root": "ف ل و",
+      "meaning": "Open, desolate stretches of country."
+    },
+    "24.2.4": {
+      "word": "القورُ",
+      "head": "قارَة",
+      "root": "ق و ر",
+      "meaning": "Small rocky hills or isolated stony heights; plural of qara."
+    },
+    "24.2.5": {
+      "word": "وَالأَكَمُ",
+      "head": "أَكَمَة",
+      "root": "أ ك م",
+      "meaning": "Mounds and rounded hills; plural of akama."
+    },
+    "25.1.3": {
+      "word": "يَعِزُّ",
+      "head": "عَزَّ",
+      "root": "ع ز ز",
+      "meaning": "Is hard to bear, causes deep pain."
+    },
+    "25.2.1": {
+      "word": "وِجدانُنا",
+      "head": "وِجدان",
+      "root": "و ج د",
+      "meaning": "Our finding or obtaining something, rather than the modern sense “emotion” or “conscience”."
+    },
+    "26.1.3": {
+      "word": "أَخلَقَنا",
+      "head": "أَخلَق",
+      "root": "خ ل ق",
+      "meaning": "How deserving or worthy we are; an expression of emphatic worthiness."
+    },
+    "26.1.5": {
+      "word": "بِتَكرِمَةٍ",
+      "head": "تَكرِمَة",
+      "root": "ك ر م",
+      "meaning": "Honour and advancement in standing."
+    },
+    "26.2.6": {
+      "word": "أَمَمُ",
+      "head": "أَمَم",
+      "root": "أ م م",
+      "meaning": "Near; if your affection for us came close to ours for you."
+    },
+    "28.2.5": {
+      "word": "النُّهى",
+      "head": "نُهيَة",
+      "root": "ن ه ي",
+      "meaning": "Reason or understanding, so called because it restrains wrongful conduct."
+    },
+    "28.2.6": {
+      "word": "ذِمَمُ",
+      "head": "ذِمَّة",
+      "root": "ذ م م",
+      "meaning": "Pledges and obligations that must be honoured."
+    },
+    "30.2.2": {
+      "word": "الثُّرَيّا",
+      "head": "الثُّرَيّا",
+      "meaning": "The Pleiades: a star cluster, representing the height of his honour and its freedom from blemish."
+    },
+    "30.2.3": {
+      "word": "وَذانِ",
+      "meaning": "“Those two”: fault and deficiency in the first half, now compared to grey hair and old age."
+    },
+    "31.1.2": {
+      "word": "الغَمامَ",
+      "head": "غَمام",
+      "root": "غ م م",
+      "meaning": "Clouds; an image for Sayf al-Dawla as a source of both benefit and harm."
+    },
+    "31.1.5": {
+      "word": "صَواعِقُهُ",
+      "head": "صاعِقَة",
+      "root": "ص ع ق",
+      "meaning": "Destructive thunderbolts; the injuries he receives from the prince."
+    },
+    "31.2.5": {
+      "word": "الدِّيَمُ",
+      "head": "ديمَة",
+      "root": "د و م",
+      "meaning": "Steady, gentle rains, representing beneficial gifts."
+    },
+    "32.1.2": {
+      "word": "النَّوى",
+      "head": "نَوى",
+      "root": "ن و ي",
+      "meaning": "Distance and separation."
+    },
+    "32.1.3": {
+      "word": "تَقتَضيني",
+      "head": "اِقتَضى",
+      "root": "ق ض ي",
+      "meaning": "Demands payment from me, as a creditor would."
+    },
+    "32.1.5": {
+      "word": "مَرحَلَةٍ",
+      "head": "مَرحَلَة",
+      "root": "ر ح ل",
+      "meaning": "A stage of travel between stopping places."
+    },
+    "32.2.2-3": {
+      "word": "تَستَقِلُّ بِها",
+      "head": "اِستَقَلَّ",
+      "root": "ق ل ل",
+      "meaning": "Bears its burden or has the strength to complete it."
+    },
+    "32.2.4": {
+      "word": "الوَخّادَةُ",
+      "head": "وَخّادَة",
+      "root": "و خ د",
+      "meaning": "Camels that travel at a brisk pace, called wakhd."
+    },
+    "32.2.5": {
+      "word": "الرُّسُمُ",
+      "head": "رَسوم",
+      "root": "ر س م",
+      "meaning": "Camels moving at a swift gait called rasim; plural of rasum."
+    },
+    "33.1.3": {
+      "word": "ضُمَيراً",
+      "head": "ضُمَير",
+      "meaning": "Dumayr: al-Wahidi identifies a mountain to the right of a traveller from Syria towards Egypt; another explanation makes it a watering place in the Samawa desert. The departure is conditional."
+    },
+    "33.1.5": {
+      "word": "مَيامِنِنا",
+      "head": "مَيمَنَة",
+      "root": "ي م ن",
+      "meaning": "The right-hand side of our route."
+    },
+    "33.2.3": {
+      "word": "وَدَّعتُهُم",
+      "head": "وَدَّعَ",
+      "root": "و د ع",
+      "meaning": "Bade farewell to them. The recording agrees with al-Wahidi and Ibn al-Iflili; Mu'jiz Ahmad assigns the farewell to the camels instead."
+    },
+    "34.2.3-4": {
+      "word": "فَالرّاحِلونَ هُمُ",
+      "meaning": "“They are the ones who depart”: they caused the separation, although someone else physically leaves."
+    },
+    "35.1.3-6": {
+      "word": "مَكانٌ لا صَديقَ بِهِ",
+      "meaning": "“A place without a friend”: as in the recording, al-Wahidi and Ibn al-Iflili; Mu'jiz Ahmad reads “a country without a friend”, with the same sense."
+    },
+    "35.2.6": {
+      "word": "يَصِمُ",
+      "head": "وَصَمَ",
+      "root": "و ص م",
+      "meaning": "Brings disgrace or a blemish upon someone’s reputation."
+    },
+    "36.1.3": {
+      "word": "قَنَصَتهُ",
+      "head": "قَنَصَ",
+      "root": "ق ن ص",
+      "meaning": "Hunted down, captured; here, obtained as a reward."
+    },
+    "36.1.4": {
+      "word": "راحَتي",
+      "head": "راحَة",
+      "root": "ر و ح",
+      "meaning": "The palm of his hand, standing for his effort and acquisition."
+    },
+    "36.2.1-2": {
+      "word": "شُهبُ البُزاةِ",
+      "head": "شُهب البُزاة",
+      "meaning": "Pale hawks: prized hunting birds in the hierarchy he invokes."
+    },
+    "36.2.5": {
+      "word": "وَالرَّخَمُ",
+      "head": "رَخَمَة",
+      "root": "ر خ م",
+      "meaning": "Carrion-eating vultures, contrasted with hunting hawks in his attack on rival poets."
+    },
+    "37.1.5": {
+      "word": "زِعنِفَةٌ",
+      "head": "زِعنِفَة",
+      "root": "ز ع ن ف",
+      "meaning": "A contemptuous term for hangers-on or pretenders, from the scraps cut off a hide; the poet’s insult to his rivals."
+    },
+    "37.2.1-2": {
+      "word": "تَجوزُ عِندَكَ",
+      "head": "جازَ",
+      "root": "ج و ز",
+      "meaning": "Passes muster with you, despite the incompetence he alleges."
+    },
+    "38.1.5": {
+      "word": "مِقَةٌ",
+      "head": "مِقَة",
+      "root": "و م ق",
+      "meaning": "Affection, sincere love; from wamiqa, “to love”."
+    },
+    "38.2.2": {
+      "word": "ضُمِّنَ",
+      "head": "ضَمَّنَ",
+      "root": "ض م ن",
+      "meaning": "Was made to contain pearls; a passive construction describing the speech’s beauty and value."
+    },
+    "38.2.6": {
+      "word": "كَلِمُ",
+      "head": "كَلِمَة",
+      "root": "ك ل م",
+      "meaning": "Words, plural of kalima; not kalm, “a wound”."
+    },
+    "28.1.3": {
+      "word": "رَعَيتُم",
+      "head": "رَعى",
+      "root": "ر ع ي",
+      "meaning": "Honoured the obligations of acquaintance. The editions, both continuous transcripts and the widened clip support this reading; the narrow clip gives “you saw”, and the close acoustic scores do not independently settle the medial consonant."
+    }
+  }
+}

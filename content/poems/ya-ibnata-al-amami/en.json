@@ -1,0 +1,319 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Cousin, if you blame me, do not",
+  "intro": "Al-Bakri relates that Jalila bint Murra answered her husband Kulayb’s sister with this elegy after Jalila’s brother Jassas killed him and her departure was taken for rejoicing. She defends her concern for her brother without excusing his deed, then describes the destruction of both her homes and the fresh loss that vengeance would bring. Al-Wahshiyyat preserves sixteen bayts, the set Osama al-Nahari performs here with changes of order and wording. This edition follows its attribution to Jalila and al-Marzubani’s main account, while noting his alternative attribution, which reverses the speaker’s relationship to killer and victim, and the name Mawiya given to Kulayb’s wife in another source.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Cousin, if you blame me, do not",
+        "hurry to reproach me before you ask."
+      ],
+      "sharh": "She asks her husband’s sister to understand before condemning her. The appeal to kinship counters the accusation, reported in the story of the poem, that she welcomed her husband’s death."
+    },
+    "2": {
+      "translation": [
+        "Once you have understood what",
+        "calls for blame, then blame and rebuke me."
+      ],
+      "sharh": "She accepts the possibility of justified reproach, but only after inquiry. The sentence crosses the half-line boundary, keeping judgement dependent on understanding."
+    },
+    "3": {
+      "translation": [
+        "If a man’s sister is blamed",
+        "for the fear we feel for him, then blame me."
+      ],
+      "sharh": "Concern for a brother does not imply approval of his deed. Addressing another sister makes the emotional bond common to both women, though it pulls them in different directions."
+    },
+    "4": {
+      "translation": [
+        "What Jassas did weighs heavily upon me;",
+        "I grieve for what has come to light, and what will."
+      ],
+      "sharh": "She acknowledges the enormity of her brother’s action. Her sorrow reaches beyond the killing already known to consequences that have yet to unfold."
+    },
+    "5": {
+      "translation": [
+        "Jassas’s deed, though he is dear to me,",
+        "breaks my back and brings my end near."
+      ],
+      "sharh": "Her love for her brother does not soften the damage he has done. A broken back conveys both unbearable weight and the destruction of the support on which her life depended."
+    },
+    "6": {
+      "translation": [
+        "Had my eye been ransomed by one other than",
+        "its sister, I would not mind that eye being lost."
+      ],
+      "sharh": "Husband and brother become two eyes belonging to one person. The performed “ransomed” makes one eye the price of the other; the alternative “put out” makes one inflict the injury. Both versions turn family violence into damage within one body."
+    },
+    "7": {
+      "translation": [
+        "One eye bears the other eye’s hurt,",
+        "as a mother bears the hurt of the child she tends."
+      ],
+      "sharh": "The paired eyes and the mother’s patience explain why affection survives injury. The sense of rearing a child is explicit in the variant taftali; the precise sense of the performed ta’tali is uncertain, so the translation follows the image established by the context and that variant."
+    },
+    "8": {
+      "translation": [
+        "Slain man, through you time has pulled down",
+        "the roof of both my homes from above."
+      ],
+      "sharh": "Her married home and her birth family are both threatened. The husband is already dead; vengeance against her brother puts the other household in danger."
+    },
+    "9": {
+      "translation": [
+        "It destroyed the home I made anew,",
+        "then turned to demolish my first home."
+      ],
+      "sharh": "The new house is the marriage, and the first house is the family into which she was born. Returning to her own people cannot remove her from the disaster."
+    },
+    "10": {
+      "translation": [
+        "His killing struck me at close range,",
+        "a shot that kills its victim outright."
+      ],
+      "sharh": "The bereavement becomes a close-range arrow that drops its target immediately. She is alive, but describes the loss as a wound with the force of a direct killing."
+    },
+    "11": {
+      "translation": [
+        "Women, come to my aid today: time",
+        "has singled me out for a crushing loss."
+      ],
+      "sharh": "She calls the women to share and help bear her grief. The appeal answers the original suspicion of rejoicing by asking for the solidarity of mourning."
+    },
+    "12": {
+      "translation": [
+        "Kulayb’s killing has set a blaze",
+        "behind me, and a blaze before me."
+      ],
+      "sharh": "The fire behind is the killing already suffered; the fire ahead is the revenge that may strike her family. No direction of escape offers relief."
+    },
+    "13": {
+      "translation": [
+        "One who weeps for two days is unlike",
+        "one who weeps for a day that passes."
+      ],
+      "sharh": "Her “two days” are present loss and anticipated loss. They are not a literal duration of mourning, but two sides of a predicament that cannot simply pass."
+    },
+    "14": {
+      "translation": [
+        "The avenger finds relief in vengeance; but",
+        "taking my revenge means losing the one who bereaved me."
+      ],
+      "sharh": "The killer is also someone she loves. Revenge for the husband would bereave her of the brother, so the remedy expected by the feud would repeat the injury."
+    },
+    "15": {
+      "translation": [
+        "If only it were blood—then draw",
+        "my blood in streams from the vein in my arm."
+      ],
+      "sharh": "She imagines offering her own blood to satisfy the feud. Drawing it like milk makes her body a source from which the demanded payment could be taken, rather than another relative being killed."
+    },
+    "16": {
+      "translation": [
+        "I am both killer and killed;",
+        "perhaps God will look upon me with care."
+      ],
+      "sharh": "“Killer and killed” names her divided family allegiance, not a confession of homicide. The poem closes by seeking care beyond a feud in which every outcome brings her pain."
+    }
+  },
+  "words": {
+    "1.1.2-3": {
+      "word": "اِبنَةَ الأَعمامِ",
+      "head": "اِبنَة الأَعمام",
+      "meaning": "“Daughter of our uncles”: an appeal to kinship, addressed to Kulayb’s sister in the account followed here. The reciter says al-a'mam, as in Bashir Yamut’s collection; the earlier sources read al-aqwam, “the people”."
+    },
+    "2.2.4": {
+      "word": "وَاعذُلي",
+      "head": "عَذَلَ",
+      "root": "ع ذ ل",
+      "meaning": "Blame and reproach me, once you have established what happened."
+    },
+    "3.1.5": {
+      "word": "ليمَت",
+      "head": "لامَ",
+      "root": "ل و م",
+      "meaning": "Was blamed. A passive verb; it does not mean “you blamed”."
+    },
+    "3.2.1": {
+      "word": "شَفَقٍ",
+      "head": "شَفَق",
+      "root": "ش ف ق",
+      "meaning": "Anxious concern for someone dear, rather than the word’s other sense of twilight."
+    },
+    "3.2.2": {
+      "word": "مِنّا",
+      "meaning": "From us, as sisters. Both full transcriptions and independent phoneme decoding support the doubled n without a clear h. The written witnesses read minha, “from her”, referring to a sister’s concern for her brother."
+    },
+    "4.1.4": {
+      "word": "جَسّاسٍ",
+      "head": "جَسّاس",
+      "meaning": "Jassas ibn Murra al-Shaybani: Jalila’s brother and her husband Kulayb’s killer in the account followed here. The resulting feud is associated with the Basus war."
+    },
+    "4.2.3": {
+      "word": "اِنجَلى",
+      "head": "اِنجَلى",
+      "root": "ج ل و",
+      "meaning": "Became clear or unfolded. The recited masculine forms also occur in Yamut; other witnesses have feminine forms."
+    },
+    "5.1.4": {
+      "word": "وَجدي",
+      "head": "وَجد",
+      "root": "و ج د",
+      "meaning": "Deep attachment and love, here inseparable from distress."
+    },
+    "5.2.3": {
+      "word": "وَمُدنٍ",
+      "head": "أَدنى",
+      "root": "د ن و",
+      "meaning": "Bringing my death nearer. An active participle from adna, “to bring close”."
+    },
+    "5.2.4": {
+      "word": "أَجَلي",
+      "head": "أَجَل",
+      "root": "أ ج ل",
+      "meaning": "My appointed time of death. One clipped transcript writes “eternity”; the independent transcript and phoneme sequence support the j of ajal."
+    },
+    "6.1.3": {
+      "word": "فُدِيَت",
+      "head": "فَدى",
+      "root": "ف د ي",
+      "meaning": "Was ransomed or redeemed. The performed verb is also in Ibn Rashiq; al-Wahshiyyat has fuqi’at, “was put out”. Both readings picture the loss of one close relative for the other."
+    },
+    "6.2.4": {
+      "word": "أَحفَلِ",
+      "head": "حَفَلَ",
+      "root": "ح ف ل",
+      "meaning": "Care or take heed. The imagined indifference concerns an unrelated eye, not either of her two loved ones."
+    },
+    "7.2.5": {
+      "word": "تَعتَلي",
+      "head": "اِعتَلى",
+      "root": "ع ل و",
+      "meaning": "The precise sense of the attested ta‘tali here is uncertain. Other witnesses read taftali, “rears a child”, which clarifies the maternal image. Both full transcripts give l, while both clipped readings give r; the last consonant remains acoustically uncertain."
+    },
+    "8.1.3": {
+      "word": "قَوَّضَ",
+      "head": "قَوَّضَ",
+      "root": "ق و ض",
+      "meaning": "Pulled down or dismantled a building."
+    },
+    "8.2.2": {
+      "word": "بَيتَيَّ",
+      "head": "بَيت",
+      "meaning": "Her two homes: her birth family and her married household. The dual is confirmed by “both” and by the next bayt, even though the transcriptions do not mark the doubled y."
+    },
+    "8.2.4-5": {
+      "word": "مِن عَلِ",
+      "root": "ع ل و",
+      "meaning": "From above. This is a spatial expression, not the pronoun phrase “upon me”."
+    },
+    "9.1.4": {
+      "word": "اِستَحدَثتُهُ",
+      "head": "اِستَحدَثَ",
+      "root": "ح د ث",
+      "meaning": "Made anew: her home in marriage."
+    },
+    "9.2.1": {
+      "word": "وَاِنثَنى",
+      "head": "اِنثَنى",
+      "root": "ث ن ي",
+      "meaning": "Then turned back, directing the destruction towards the other home."
+    },
+    "10.1.3-4": {
+      "word": "مِن كَثَبٍ",
+      "head": "كَثَب",
+      "root": "ك ث ب",
+      "meaning": "At close range, making the shot more certain and destructive."
+    },
+    "10.2.2": {
+      "word": "المُصمى",
+      "head": "أَصمى",
+      "root": "ص م ي",
+      "meaning": "Struck dead by an arrow where the archer can still see the victim. The attested form is musma, without an extra doubled m."
+    },
+    "10.2.4": {
+      "word": "المُستَأصَلِ",
+      "head": "اِستَأصَلَ",
+      "root": "أ ص ل",
+      "meaning": "Utterly destroyed, as though uprooted."
+    },
+    "11.1.3": {
+      "word": "دونَكُنَّ",
+      "root": "د و ن",
+      "meaning": "A call to the women: come forward and help me bear this grief."
+    },
+    "11.2.3": {
+      "word": "بِرُزءٍ",
+      "head": "رُزء",
+      "root": "ر ز أ",
+      "meaning": "A grievous loss or bereavement."
+    },
+    "11.2.4": {
+      "word": "مُعضِلِ",
+      "head": "مُعضِل",
+      "root": "ع ض ل",
+      "meaning": "Grave and hard to resolve, with no apparent way out."
+    },
+    "12.1.3": {
+      "word": "كُلَيبٍ",
+      "head": "كُلَيب",
+      "meaning": "Kulayb ibn Rabi'a al-Taghlibi: Jalila’s husband and al-Muhalhil’s brother in the account followed here. Jassas’s killing of him is the elegy’s central loss."
+    },
+    "12.1.4": {
+      "word": "بِلَظىً",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "A blazing fire, the image of the grief surrounding her."
+    },
+    "12.2.4": {
+      "word": "مُستَقبِلي",
+      "head": "اِستَقبَلَ",
+      "root": "ق ب ل",
+      "meaning": "Coming towards me: the approaching danger of vengeance after the loss already suffered."
+    },
+    "14.1.1": {
+      "word": "يَشتَفي",
+      "head": "اِشتَفى",
+      "root": "ش ف ي",
+      "meaning": "Finds relief for anger and grief."
+    },
+    "14.1.3": {
+      "word": "بِالثَّأرِ",
+      "head": "ثَأر",
+      "root": "ث أ ر",
+      "meaning": "By avenging a killing. This expectation makes the husband’s death a threat to the brother’s life."
+    },
+    "14.2.1": {
+      "word": "دَرَكي",
+      "head": "دَرَك",
+      "root": "د ر ك",
+      "meaning": "My attaining what I seek: the vengeance due for the killing."
+    },
+    "14.2.3-4": {
+      "word": "ثُكلُ المُثكِلِ",
+      "head": "ثُكل المُثكِل",
+      "root": "ث ك ل",
+      "meaning": "“Loss of the one who bereaved me”: she would lose the brother who killed her husband. This vocalisation expresses the paradox. The acoustic evidence leans weakly towards muthkal, “the bereaved”, and does not conclusively settle the vowel."
+    },
+    "15.1.4": {
+      "word": "فَاحتَلِبوا",
+      "head": "اِحتَلَبَ",
+      "root": "ح ل ب",
+      "meaning": "Then draw my blood as milk is drawn. The text vocalises an imperative, fitting the appeal for substitution; the acoustic comparison weakly favours a and does not securely establish its i vowel."
+    },
+    "15.2.1": {
+      "word": "دَرَراً",
+      "head": "دَرَر",
+      "root": "د ر ر",
+      "meaning": "In abundant, successive streams, like milk flowing freely."
+    },
+    "15.2.5": {
+      "word": "أَكحَلي",
+      "head": "أَكحَل",
+      "meaning": "Akhal: a vein at the inner elbow used for bloodletting. She offers her own blood instead of another relative’s life."
+    }
+  }
+}

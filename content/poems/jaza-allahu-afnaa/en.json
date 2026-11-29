@@ -1,0 +1,984 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "intro": "The Mufaddaliyyat commentary connects this ode with the battle of Darat Mawdu', where al-Husayn ibn al-Humam and his allies fought relatives who had abandoned or opposed him. An accusation against the tribe leads into horses, weapons and close combat, then returns to broken alliances and failed leadership. The ending rejects survival bought with disgrace while acknowledging the courage of an enemy he killed. This performance combines the Mufaddaliyyat’s 42-bayt sequence with two bayts also transmitted in the Hamasa, making 44; the notes distinguish the additions and differing readings.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "May God repay every branch of the tribe",
+        "for the betrayal and wrongdoing at Darat Mawdu'."
+      ],
+      "sharh": "He calls for his relatives to be repaid for their betrayal at the battle. The opening is an accusation: kinship has failed to bring the support it should command."
+    },
+    "2": {
+      "translation": [
+        "Our nearest cousins among them, and our kinsmen,",
+        "Fazara, when war aimed a mighty blow at us."
+      ],
+      "sharh": "He singles out close cousins and Fazara when war threatens a crushing disaster. Their closeness makes their failure more painful, rather than excusing it."
+    },
+    "3": {
+      "translation": [
+        "Some are our allies through ties of birth,",
+        "others bound by an oath that holds them to their pledge."
+      ],
+      "sharh": "Support may be owed through blood or through a sworn alliance. The oath binds its parties to loyalty, so the absence of blood kinship provides no excuse."
+    },
+    "4": {
+      "translation": [
+        "When I saw that affection would not help me,",
+        "and the day was dark, a day of stars,"
+      ],
+      "sharh": "Old affection offers no protection, and battle makes the day seem dark enough for stars. This recognition leads into the next bayt’s answer: standing firm with swords."
+    },
+    "5": {
+      "translation": [
+        "we stood firm, as steadfastness was our nature,",
+        "with swords cutting hands and wrists."
+      ],
+      "sharh": "They hold their ground with the endurance they claim as habitual. Severed hands and wrists make the fighting immediate and physical, completing the preceding bayt’s turn from affection to force."
+    },
+    "6": {
+      "translation": [
+        "They split the skulls of men dear to us,",
+        "who had been more faithless and unjust."
+      ],
+      "sharh": "The swords strike men who were dear to them. The admission of attachment makes this a bitter family conflict; he justifies the violence by saying the other side first broke faith."
+    },
+    "7": {
+      "translation": [
+        "Enemy faces, though the hearts still held fresh affection;",
+        "then every trace of affection vanished utterly."
+      ],
+      "sharh": "The men now face one another as enemies despite recently shared affection. The second half closes that possibility of reconciliation: the old bond disappears completely."
+    },
+    "8": {
+      "translation": [
+        "If only Abu Shibl had seen our horses charge,",
+        "and theirs, between al-Sitar and Azlam."
+      ],
+      "sharh": "He wishes an absent man could witness the opposing cavalry charges. The named landmarks anchor the boast in a particular encounter rather than a general claim of bravery."
+    },
+    "9": {
+      "translation": [
+        "We pursue them, wresting away their sleek horses, straight as spears;",
+        "they wrest away our straightened spears."
+      ],
+      "sharh": "The repeated verb conceals a grim contrast. His side takes the enemy’s horses; the enemy “takes” spears left embedded in their bodies, as the commentary explains."
+    },
+    "10": {
+      "translation": [
+        "Our wounds do not bleed down upon our heels;",
+        "they drip blood upon the fronts of our feet."
+      ],
+      "sharh": "Blood falls forward because their wounds are received while facing the enemy, not fleeing. The performance inserts here a bayt also transmitted in the Hamasa, outside the main Mufaddaliyyat sequence."
+    },
+    "11": {
+      "translation": [
+        "That evening, spears could no longer serve their purpose,",
+        "nor arrows—only the bone-cleaving Mashrafi sword."
+      ],
+      "sharh": "The combatants have closed beyond the useful reach of arrows and spears. The exception is the sword that cuts through bone; the commentaries explain close combat, rather than darkness alone, as the cause."
+    },
+    "12": {
+      "translation": [
+        "From early morning until night arrived, you saw",
+        "only a horse outstanding beyond its breeding, marked for battle,"
+      ],
+      "sharh": "The battle lasts from morning until night, leaving only exceptional mounts in the field. “Outstanding beyond its breeding” describes a horse whose excellence surpasses its known ancestry, not a foreign breed."
+    },
+    "13": {
+      "translation": [
+        "and a sleek one like a wolf struck by rain,",
+        "and a strongly built mare, wolf-like, tall and tough."
+      ],
+      "sharh": "The rain-struck wolf suggests an animal hastening to shelter. The mare adds height and a tightly knit, durable body to the image of speed."
+    },
+    "14": {
+      "translation": [
+        "They tread a broken field of corpses and splintered spears,",
+        "running only with painful effort."
+      ],
+      "sharh": "Corpses and shattered shafts make the ground as difficult as soft, pitted earth. Their laborious progress reflects the battlefield’s obstacles, not inferior horses."
+    },
+    "15": {
+      "translation": [
+        "Young warriors ride them, clothed by Muharriq—",
+        "and when he clothed men, he gave finely and generously—"
+      ],
+      "sharh": "The riders have received a ruler’s fine equipment. “Clothed” deliberately anticipates the next bayt: the gifts are swords and armour rather than ordinary garments."
+    },
+    "16": {
+      "translation": [
+        "with Busra blades purified by their smiths,",
+        "and seamless, even armour of David’s weaving."
+      ],
+      "sharh": "The gifts are refined blades and armour with evenly joined rings. “David’s weaving” invokes the traditional association of David with armour-making; it is a description of workmanship, not provenance for each coat."
+    },
+    "17": {
+      "translation": [
+        "They brandish dark shafts, Rudayna’s spears;",
+        "when shaken, their points ooze blood."
+      ],
+      "sharh": "The warriors carry hard, dark shafts whose working ends run with blood. The image makes every movement of a spear seem inseparable from a successful thrust."
+    },
+    "18": {
+      "translation": [
+        "Tha'laba, had you been allies to us in such a battle,",
+        "we would have kept your pool from being destroyed."
+      ],
+      "sharh": "He contrasts their failure with the protection he would have offered. The pool stands for the group’s honour and protected life, rather than only a physical water supply."
+    },
+    "19": {
+      "translation": [
+        "But for men of Rizam ibn Malik,",
+        "and the house of Subay', or hurting you, Alqama,"
+      ],
+      "sharh": "Personal ties restrain the threat that follows: he would otherwise pursue the enemy without respite. The performed genealogy is preserved, but the notes explain the commentators’ correction of Malik to Mazin."
+    },
+    "20": {
+      "translation": [
+        "I would swear that Muharib would suffer at my hands",
+        "a harsh condition until it repented,"
+      ],
+      "sharh": "Without those restraints he would keep Muharib in distress until it regretted its actions. The difficult condition is imagined as an uncomfortable, hazardous mount."
+    },
+    "21": {
+      "translation": [
+        "until they saw men whose gums run with eagerness,",
+        "brandishing spears, and a vast army."
+      ],
+      "sharh": "The threat culminates in an enormous army and men almost salivating for battle. Appetite gives physical form to their eagerness for combat and spoil."
+    },
+    "22": {
+      "translation": [
+        "The only wonder is al-Khudr, Muharib’s al-Khudr,",
+        "strutting around me, unarmoured and armoured alike."
+      ],
+      "sharh": "He mocks this group’s swagger around him, whether wearing armour or not. The movement carries arrogance and provocation, not simply walking."
+    },
+    "23": {
+      "translation": [
+        "Jihash came in full force, small and great,",
+        "and Uwal’s host—how petty and mean."
+      ],
+      "sharh": "An entire clan turns out, followed by another contingent he disparages. The accumulation of forces does not win his respect: numerical strength is set against moral smallness."
+    },
+    "24": {
+      "translation": [
+        "Haribat al-Baq'a’s force took its place",
+        "ahead of the other hosts, at the front,"
+      ],
+      "sharh": "A named clan takes the foremost position among the assembled forces. Hariba is part of its name here, not a statement that these men are running away."
+    },
+    "25": {
+      "translation": [
+        "in a narrow battlefield strewn with broken shafts;",
+        "we stood firm there, our horses drenched in blood."
+      ],
+      "sharh": "The battlefield is cramped and littered with spear fragments, yet they remain. Blood soaking the horses makes the density of the fighting visible."
+    },
+    "26": {
+      "translation": [
+        "I said to them, “Dhubyan, what is wrong with you?",
+        "May you lose one another; you make no advance."
+      ],
+      "sharh": "He rebukes hesitation with a curse and a demand for action. The address is meant to shame the group into fulfilling its military obligations."
+    },
+    "27": {
+      "translation": [
+        "Do you not know today Urayna’s alliance,",
+        "and the oath sworn on al-Shatun’s plain?”"
+      ],
+      "sharh": "The remembered alliances and sworn pledges make present hesitation a breach of obligation. Their past commitments are being called in at the moment of danger."
+    },
+    "28": {
+      "translation": [
+        "Tell Unays, chief of the clan,",
+        "he follows a course when another would be wiser."
+      ],
+      "sharh": "He challenges the chief’s judgement, saying a different course would have shown greater prudence. Leadership is measured by the consequences of its decisions for the group."
+    },
+    "29": {
+      "translation": [
+        "Had you left us before this deed,",
+        "we would have raised mourners above your grave."
+      ],
+      "sharh": "Before this conduct, the chief’s death would have brought sincere mourning. The imagined funeral measures the affection and standing he has now forfeited."
+    },
+    "30": {
+      "translation": [
+        "And tell Talid ibn Malik, should you meet him—",
+        "knowledge benefits only the one who learns—"
+      ],
+      "sharh": "He asks that the message reach another man if the messenger encounters him. The intervening maxim insists that advice can help only someone willing to receive it."
+    },
+    "31": {
+      "translation": [
+        "if you turn away from your people’s ways,",
+        "seek refuge with Dubay' or Awf ibn Asram."
+      ],
+      "sharh": "The suggested refuge is a taunt aimed at someone rejecting his community’s standards. It continues the accusation of failed loyalty, rather than offering friendly travel advice."
+    },
+    "32": {
+      "translation": [
+        "Keep away, Abd Amr, and follow your allies",
+        "at every water where tents stand among Dhubyan."
+      ],
+      "sharh": "He dismisses the Abd Amr group and tells it to join its allies at their encampments. The feminine commands address a collective group, not an otherwise unidentified woman."
+    },
+    "33": {
+      "translation": [
+        "Seek protection among the tribe’s scattered branches;",
+        "the weak seeks the strong to keep him safe."
+      ],
+      "sharh": "He portrays those who withheld help as dependent on somebody else’s strength. Seeking protection exposes the weakness behind their earlier failure to support him."
+    },
+    "34": {
+      "translation": [
+        "May God repay Abd Amr for us with blame,",
+        "and Adwan of Sahm—how petty and mean."
+      ],
+      "sharh": "The curse returns to the groups accused of deserting him. Its echo of the opening gathers the catalogue of grievances back into the poem’s central charge."
+    },
+    "35": {
+      "translation": [
+        "and the clan of Manaf—we have seen their position—",
+        "and Qurran, who spurred and bridled his horse against us."
+      ],
+      "sharh": "He includes Manaf’s clan and Qurran among those on whom he calls down blame. Preparing and riding a mount against him makes their hostile part in the conflict clear."
+    },
+    "36": {
+      "translation": [
+        "As for Laqit’s house, I will not harm them;",
+        "otherwise I would clothe the whole gathering in a patterned cloak."
+      ],
+      "sharh": "He announces restraint towards Laqit’s house while hinting at the satire he could make public. “The gathering” is the old meaning of al-amm here; the patterned cloak figures a conspicuous, widely repeated lampoon."
+    },
+    "37": {
+      "translation": [
+        "They said, “Look: between Darij",
+        "and Nahy Akuff, can you see a caller who is not dumb?”"
+      ],
+      "sharh": "The challenge points to a battlefield emptied of human voices. A “dumb caller” is deliberately paradoxical: the commentators explain that no surviving person is there to answer."
+    },
+    "38": {
+      "translation": [
+        "The horses returned base men to their proper origin,",
+        "raised others’ honour, and came upon spoils."
+      ],
+      "sharh": "The horses carry men through an ordeal that exposes some as base and raises others’ reputation. The battle tests conduct rather than merely repeating inherited claims to status."
+    },
+    "39": {
+      "translation": [
+        "They saved those of us they kept alive, with a course",
+        "that left honour unstained, though the survivor was wounded."
+      ],
+      "sharh": "The survivors have fought enough to preserve their honour, rather than escaping through disgraceful flight. Their wounds remain, but their reputations are unstained."
+    },
+    "40": {
+      "translation": [
+        "Ibn Salma refuses shame, knowing he is not immortal,",
+        "and must meet death whichever way he turns."
+      ],
+      "sharh": "He names himself through Salma and refuses disgrace because no route can evade death. The first half leaves “shame” understood; the commentary supplies what his mortality prevents him from accepting."
+    },
+    "41": {
+      "translation": [
+        "I held back to preserve my life, but found",
+        "no life for myself like advancing."
+      ],
+      "sharh": "He finds that retreat offers less life than advancing: courage may deter an enemy, or secure a life in honourable memory. The Hamasa transmits this bayt separately; the recording places it here before the rejection of shameful survival."
+    },
+    "42": {
+      "translation": [
+        "I will not buy life at the price of disgrace,",
+        "nor seek a ladder through fear of death."
+      ],
+      "sharh": "Life is imagined as a purchase he will not make at the cost of dishonour. The ladder is a fanciful escape from death, rejected for the same reason."
+    },
+    "43": {
+      "translation": [
+        "Take me whenever you gain power over me,",
+        "and cut off my head to stop me speaking."
+      ],
+      "sharh": "He challenges his enemies to kill him if they want his voice silenced. The commentators understand the speech as the satire and accusation he intends to keep making while alive."
+    },
+    "44": {
+      "translation": [
+        "The proof is that I bereaved you of a horseman",
+        "who advanced, conspicuous, when other men fled."
+      ],
+      "sharh": "He ends by reminding the enemy of a brave horseman he killed. Acknowledging the victim’s courage strengthens his boast and explains the enemy’s desire for revenge; he is causing bereavement, not mourning his own loss."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "أَفناءَ",
+      "head": "أَفناء",
+      "root": "ف ن و",
+      "meaning": "Scattered groups or branches; here the different divisions of the tribe."
+    },
+    "1.2.1-2": {
+      "word": "بِدارَةِ مَوضوعٍ",
+      "head": "دارَة مَوضوع",
+      "meaning": "Darat Mawdu': the battlefield with which the Mufaddaliyyat commentary associates this ode."
+    },
+    "1.2.3": {
+      "word": "عُقوقاً",
+      "head": "عُقوق",
+      "root": "ع ق ق",
+      "meaning": "Breach of the obligations of kinship; here the punishment due for that breach."
+    },
+    "2.1.3": {
+      "word": "الأَدنَينَ",
+      "head": "الأَدنَون",
+      "root": "د ن و",
+      "meaning": "The nearest in kinship, not people of inferior standing."
+    },
+    "2.1.5": {
+      "word": "وَرَهطَنا",
+      "head": "رَهط",
+      "root": "ر ه ط",
+      "meaning": "Close kinsmen forming a family or tribal group."
+    },
+    "2.2.1": {
+      "word": "فَزارَةَ",
+      "head": "فَزارَة",
+      "meaning": "Fazara: a tribe of Ghatafan singled out in the accusation."
+    },
+    "2.2.3": {
+      "word": "رامَت",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Aimed at or sought; war is personified as seeking a crushing blow against them."
+    },
+    "3.1.1": {
+      "word": "مَوالي",
+      "head": "مَوالٍ",
+      "root": "و ل ي",
+      "meaning": "Protectors or allies bound by kinship or compact; the word does not mean slaves here."
+    },
+    "3.2.1-2": {
+      "word": "وَمَولى اليَمينِ",
+      "head": "مَولى اليَمين",
+      "meaning": "“The ally of the oath”: a sworn ally, contrasted with a relative by birth."
+    },
+    "3.2.3-4": {
+      "word": "حابِساً مُتَقَسَّما",
+      "head": "حابِس مُتَقَسَّم",
+      "meaning": "A binding, sworn compact that holds its parties to their obligations."
+    },
+    "4.2.4-5": {
+      "word": "ذا كَواكِبَ",
+      "head": "ذو كَواكِب",
+      "meaning": "“A day of stars”: battle makes daylight seem dark enough for stars to appear."
+    },
+    "5.1.5": {
+      "word": "سَجِيَّةً",
+      "head": "سَجِيَّة",
+      "root": "س ج و",
+      "meaning": "An ingrained disposition or habitual quality."
+    },
+    "5.2.4": {
+      "word": "وَمِعصَما",
+      "head": "مِعصَم",
+      "root": "ع ص م",
+      "meaning": "The wrist, where a bracelet is worn."
+    },
+    "6.1.1": {
+      "word": "يُفَلِّقنَ",
+      "head": "فَلَّقَ",
+      "root": "ف ل ق",
+      "meaning": "Split or cleave; the subject is the swords."
+    },
+    "6.1.2": {
+      "word": "هاماً",
+      "head": "هام",
+      "root": "ه و م",
+      "meaning": "Skulls or crowns of heads; plural of hama."
+    },
+    "6.2.4": {
+      "word": "أَعَقَّ",
+      "head": "أَعَقّ",
+      "root": "ع ق ق",
+      "meaning": "More faithless towards the obligations of kinship."
+    },
+    "7.2.2": {
+      "word": "فَأَودى",
+      "head": "أَودى",
+      "root": "و د ي",
+      "meaning": "Perished or vanished; the former affection is gone."
+    },
+    "7.2.5": {
+      "word": "فَأَنعَما",
+      "head": "أَنعَمَ",
+      "root": "ن ع م",
+      "meaning": "Went to the utmost; affection has vanished completely. It does not mean bestowed a favour here."
+    },
+    "8.1.2-3": {
+      "word": "أَبا شِبلٍ",
+      "head": "أَبو شِبل",
+      "meaning": "Abu Shibl: Malat ibn Ka'b al-Murri in the commentary. The written name and both continuous transcripts support Shibl; one short transcription confuses the final l with r."
+    },
+    "8.1.5": {
+      "word": "كَرَّ",
+      "head": "كَرّ",
+      "root": "ك ر ر",
+      "meaning": "A cavalry charge or return to the attack."
+    },
+    "8.2.3": {
+      "word": "السِّتارِ",
+      "head": "السِّتار",
+      "meaning": "Al-Sitar: a place named with Azlam to locate the encounter."
+    },
+    "8.2.4": {
+      "word": "فَأَظلَما",
+      "head": "أَظلَم",
+      "meaning": "Azlam: a place-name, not a verb meaning that darkness fell."
+    },
+    "9.1.2": {
+      "word": "نَستَنقِذُ",
+      "head": "اِستَنقَذَ",
+      "root": "ن ق ذ",
+      "meaning": "Wrest away or recover; its repetition for the spears lodged in the enemy is ironic."
+    },
+    "9.1.3": {
+      "word": "الجُردَ",
+      "head": "الجُرد",
+      "root": "ج ر د",
+      "meaning": "Sleek, short-coated horses, a prized quality."
+    },
+    "9.2.2": {
+      "word": "السَّمهَرِيَّ",
+      "head": "السَّمهَرِيّ",
+      "root": "س م ه ر",
+      "meaning": "Hard, straight spears; traditionally also associated with a maker named Samhar."
+    },
+    "9.2.3": {
+      "word": "المُقَوَّما",
+      "head": "مُقَوَّم",
+      "root": "ق و م",
+      "meaning": "Straightened and carefully dressed."
+    },
+    "10.1.3": {
+      "word": "الأَعقابِ",
+      "head": "أَعقاب",
+      "root": "ع ق ب",
+      "meaning": "Heels; blood reaching them would suggest wounds received in the back while fleeing."
+    },
+    "10.1.5": {
+      "word": "كُلومُنا",
+      "head": "كُلوم",
+      "root": "ك ل م",
+      "meaning": "Our wounds; plural of kalm. This bayt belongs to the Hamasa transmission and is outside the 42-bayt main text of the Mufaddaliyyat."
+    },
+    "11.2.2": {
+      "word": "النَّبلُ",
+      "head": "النَّبل",
+      "root": "ن ب ل",
+      "meaning": "Arrows, a collective noun."
+    },
+    "11.2.4": {
+      "word": "المَشرَفِيَّ",
+      "head": "المَشرَفِيّ",
+      "meaning": "Mashrafi: a sword traditionally associated with al-Masharif, settlements bordering cultivated lands."
+    },
+    "11.2.5": {
+      "word": "المُصَمِّما",
+      "head": "مُصَمِّم",
+      "root": "ص م م",
+      "meaning": "A sword that cuts through bone without being checked."
+    },
+    "12.1.1-2": {
+      "word": "لَدُن غُدوَةٍ",
+      "head": "لَدُن غُدوَة",
+      "meaning": "From early morning onwards."
+    },
+    "12.2.4": {
+      "word": "خارِجِيّاً",
+      "head": "خارِجِيّ",
+      "root": "خ ر ج",
+      "meaning": "A horse whose excellence surpasses its known breeding; not a foreign horse."
+    },
+    "12.2.5": {
+      "word": "مُسَوَّما",
+      "head": "مُسَوَّم",
+      "root": "س و م",
+      "meaning": "Marked so that it can be recognised in battle."
+    },
+    "13.1.1": {
+      "word": "وَأَجرَدَ",
+      "head": "أَجرَد",
+      "root": "ج ر د",
+      "meaning": "A sleek horse with a short, fine coat."
+    },
+    "13.1.2": {
+      "word": "كَالسِّرحانِ",
+      "head": "سِرحان",
+      "root": "س ر ح",
+      "meaning": "A wolf, evoking the horse’s speed and movement."
+    },
+    "13.1.4": {
+      "word": "النَّدى",
+      "head": "النَّدى",
+      "root": "ن د ي",
+      "meaning": "Rain or wetness; the wolf is imagined hastening to shelter."
+    },
+    "13.2.1": {
+      "word": "وَمَحبوكَةً",
+      "head": "مَحبوك",
+      "root": "ح ب ك",
+      "meaning": "Strongly knit and firmly built; describing a mare."
+    },
+    "13.2.2": {
+      "word": "كَالسّيدِ",
+      "head": "السّيد",
+      "meaning": "A wolf; pronounced sid, not sayyid, a lord."
+    },
+    "13.2.3": {
+      "word": "شَقّاءَ",
+      "head": "شَقّاء",
+      "root": "ش ق ق",
+      "meaning": "Tall or long-bodied; the feminine of ashaqq."
+    },
+    "13.2.4": {
+      "word": "صِلدِما",
+      "head": "صِلدِم",
+      "root": "ص ل د",
+      "meaning": "Hardy and strongly built; also explained as large-headed and long-necked."
+    },
+    "14.1.5-6": {
+      "word": "قِصَدِ القَنا",
+      "head": "قِصَد القَنا",
+      "meaning": "Fragments of broken spear shafts."
+    },
+    "14.2.1": {
+      "word": "خَباراً",
+      "head": "خَبار",
+      "root": "خ ب ر",
+      "meaning": "Soft, pitted ground; an image for the difficult footing among bodies and broken spears."
+    },
+    "14.2.5": {
+      "word": "تَجَشُّما",
+      "head": "تَجَشُّم",
+      "root": "ج ش م",
+      "meaning": "Laborious effort in moving across difficult ground."
+    },
+    "15.1.4": {
+      "word": "مُحَرِّقٌ",
+      "head": "مُحَرِّق",
+      "meaning": "Muharriq: a royal epithet for the ruler who equipped the warriors; the verse alone does not securely identify him."
+    },
+    "16.1.1-2": {
+      "word": "صَفائِحَ بُصرى",
+      "head": "صَفائِح بُصرى",
+      "meaning": "“Blades of Busra”: swords associated with Busra in southern Syria."
+    },
+    "16.1.4": {
+      "word": "قُيونُها",
+      "head": "قُيون",
+      "root": "ق ي ن",
+      "meaning": "Their smiths or metalworkers; plural of qayn."
+    },
+    "16.2.1": {
+      "word": "وَمُطَّرِداً",
+      "head": "مُطَّرِد",
+      "root": "ط ر د",
+      "meaning": "Evenly worked armour with regular, continuous rings."
+    },
+    "16.2.3-4": {
+      "word": "نَسجِ داوودَ",
+      "head": "نَسج داوود",
+      "meaning": "“David’s weaving”: armour-making associated with the prophet David in the literary and religious tradition."
+    },
+    "16.2.5": {
+      "word": "مُبهَما",
+      "head": "مُبهَم",
+      "root": "ب ه م",
+      "meaning": "Seamless and unbroken, with no gaps in its workmanship."
+    },
+    "17.1.2": {
+      "word": "سُمراً",
+      "head": "سُمر",
+      "root": "س م ر",
+      "meaning": "Dark, hard spear shafts, named from their colour."
+    },
+    "17.1.5": {
+      "word": "رُدَينَةٍ",
+      "head": "رُدَينَة",
+      "meaning": "Rudayna: a woman traditionally associated with making and straightening spears."
+    },
+    "17.2.3": {
+      "word": "بَضَّت",
+      "head": "بَضَّ",
+      "root": "ب ض ض",
+      "meaning": "Oozed or trickled."
+    },
+    "17.2.4": {
+      "word": "عَوامِلُها",
+      "head": "عَوامِل",
+      "root": "ع م ل",
+      "meaning": "The working ends of the spears; also explained as the portions immediately below their heads."
+    },
+    "18.1.1": {
+      "word": "أَثَعلَبَ",
+      "head": "ثَعلَبَة",
+      "meaning": "Tha'laba, addressed with the name shortened in the vocative; not a fox."
+    },
+    "18.2.3": {
+      "word": "حَوضَكُم",
+      "head": "حَوض",
+      "root": "ح و ض",
+      "meaning": "A watering pool, used here for the group’s honour and protected domain."
+    },
+    "19.1.4-6": {
+      "word": "رِزامِ بنِ مالِكٍ",
+      "head": "رِزام بن مالِك",
+      "meaning": "Rizam ibn Malik: the performed genealogy, also present in Ibn al-Anbari’s main text. His commentary and Shakir–Harun correct it to Rizam ibn Mazin; the recited form is not treated as reliable genealogical proof."
+    },
+    "19.2.2": {
+      "word": "سُبَيعٍ",
+      "head": "سُبَيع",
+      "meaning": "Subay': a man of Dhubyan whose family the poet wishes to spare; the commentaries connect him with hostages in the war of Abs and Dhubyan."
+    },
+    "19.2.5": {
+      "word": "عَلقَما",
+      "head": "عَلقَمَة",
+      "meaning": "Alqama: the addressee’s name shortened in direct address, not the bitter colocynth plant."
+    },
+    "20.1.5": {
+      "word": "مُحارِبٌ",
+      "head": "مُحارِب",
+      "meaning": "Muharib: the tribe of Muharib ibn Khasafa, of Qays Aylan."
+    },
+    "20.2.2-3": {
+      "word": "آلَةٍ حَدباءَ",
+      "head": "آلَة حَدباء",
+      "meaning": "A harsh, unsettled condition; ala here means a state or circumstance."
+    },
+    "21.1.4-5": {
+      "word": "تَضِبُّ لِثاتُهُم",
+      "head": "ضَبَّت لِثاتُه",
+      "meaning": "“Their gums run”: they salivate with eagerness for battle and spoil."
+    },
+    "21.2.4": {
+      "word": "عَرَمرَما",
+      "head": "عَرَمرَم",
+      "root": "ع ر م",
+      "meaning": "Vast and powerful; describing an army."
+    },
+    "22.1.2": {
+      "word": "غَروَ",
+      "head": "غَرو",
+      "root": "غ ر و",
+      "meaning": "Wonder or cause for astonishment."
+    },
+    "22.1.4": {
+      "word": "الخُضرُ",
+      "head": "الخُضر",
+      "meaning": "Al-Khudr: a group of Muharib named explicitly in this half."
+    },
+    "22.2.1": {
+      "word": "يُمَشّونَ",
+      "head": "مَشّى",
+      "root": "م ش ي",
+      "meaning": "Walk about or parade around; the context gives it a swaggering force."
+    },
+    "22.2.3-4": {
+      "word": "حاسِراً وَمُلَأَّما",
+      "head": "حاسِر ومُلَأَّم",
+      "meaning": "Unarmoured and armoured; more specifically, without a helmet and wearing a coat of mail."
+    },
+    "23.1.2": {
+      "word": "جِحاشٌ",
+      "head": "جِحاش",
+      "meaning": "Jihash: a clan of Dhubyan included among the fighting contingents."
+    },
+    "23.1.3-4": {
+      "word": "قَضَّها بِقَضيضِها",
+      "head": "قَضّها بِقَضيضِها",
+      "meaning": "“Its small stones with its large”: an idiom meaning everyone, small and great."
+    },
+    "23.2.2": {
+      "word": "عُوالٍ",
+      "head": "عُوال",
+      "meaning": "Uwal: a group of Ghatafan whose genealogy is disputed in the commentary."
+    },
+    "23.2.4": {
+      "word": "أَدَقَّ",
+      "head": "أَدَقّ",
+      "root": "د ق ق",
+      "meaning": "Meaner or more insignificant, not physically thinner."
+    },
+    "24.1.1-2": {
+      "word": "وَهارِبَةُ البَقعاءِ",
+      "head": "هارِبَة البَقعاء",
+      "meaning": "Haribat al-Baq'a: a group of Dhubyan. Hariba is part of its name, not a claim that it is fleeing here."
+    },
+    "25.1.1": {
+      "word": "بِمُعتَرَكٍ",
+      "head": "مُعتَرَك",
+      "root": "ع ر ك",
+      "meaning": "A place where combatants meet and crowd together."
+    },
+    "25.1.2": {
+      "word": "ضَنكٍ",
+      "head": "ضَنك",
+      "root": "ض ن ك",
+      "meaning": "Cramped and constricting."
+    },
+    "26.1.5": {
+      "word": "ذُبيانَ",
+      "head": "ذُبيان",
+      "meaning": "Dhubyan: a tribe of Ghatafan to which the poet and several of the groups he rebukes belong."
+    },
+    "26.2.1": {
+      "word": "تَفاقَدتُمُ",
+      "head": "تَفاقَدَ",
+      "root": "ف ق د",
+      "meaning": "“May you lose one another”: a curse used here to rebuke and spur them into action."
+    },
+    "27.1.5": {
+      "word": "عُرَينَةٍ",
+      "head": "عُرَينَة",
+      "meaning": "Urayna: a clan of Bajila whose alliance he recalls to his audience."
+    },
+    "27.2.3": {
+      "word": "الشَّطونِ",
+      "head": "الشَّطون",
+      "meaning": "Al-Shatun: a place associated with a sworn compact in this transmission."
+    },
+    "27.2.4": {
+      "word": "وَمُقسَما",
+      "head": "مُقسَم",
+      "root": "ق س م",
+      "meaning": "A sworn oath or compact."
+    },
+    "28.1.2": {
+      "word": "أُنَيساً",
+      "head": "أُنَيس",
+      "meaning": "Unays: identified by the commentary as Anas ibn Yazid ibn Amir al-Murri."
+    },
+    "28.2.1": {
+      "word": "يَسوسُ",
+      "head": "ساسَ",
+      "root": "س و س",
+      "meaning": "Directs or manages the community’s affairs."
+    },
+    "28.2.5": {
+      "word": "أَحزَما",
+      "head": "أَحزَم",
+      "root": "ح ز م",
+      "meaning": "More prudent and firmer in judgement."
+    },
+    "29.2.5": {
+      "word": "مَأتَما",
+      "head": "مَأتَم",
+      "root": "أ ت م",
+      "meaning": "A gathering, especially mourners assembled for a death."
+    },
+    "30.1.2": {
+      "word": "تَليداً",
+      "head": "تَليد",
+      "meaning": "Talid ibn Malik: the man addressed. The intervening phrase separates his given name from his patronymic."
+    },
+    "30.1.4": {
+      "word": "عَرَضتَ",
+      "head": "عَرَضَ",
+      "root": "ع ر ض",
+      "meaning": "Encountered or came upon."
+    },
+    "31.2.2": {
+      "word": "بِضُبَيعٍ",
+      "head": "ضُبَيع",
+      "meaning": "Dubay': a name in the group to whom the addressee is mockingly told to turn for protection."
+    },
+    "31.2.4-6": {
+      "word": "بِعَوفِ بنِ أَصرَما",
+      "head": "عَوف بن أَصرَم",
+      "meaning": "Awf ibn Asram: the other man named in the taunting suggestion of refuge."
+    },
+    "32.1.1-2": {
+      "word": "أَقيمي إِلَيكِ",
+      "head": "أَقيمي إِلَيكِ",
+      "meaning": "“Keep away”: a feminine command directed at the collective Abd Amr group."
+    },
+    "32.1.3-4": {
+      "word": "عَبدَ عَمرٍو",
+      "head": "عَبد عَمرِو",
+      "meaning": "Abd Amr: a group of Banu Sahm ibn Murra in this reading; the textual apparatus also records Abd Ghanm."
+    },
+    "32.1.5": {
+      "word": "وَشايِعي",
+      "head": "شايَعَ",
+      "root": "ش ي ع",
+      "meaning": "Follow or join those who support you."
+    },
+    "32.2.6": {
+      "word": "خُيِّما",
+      "head": "خُيِّمَ",
+      "root": "خ ي م",
+      "meaning": "Tents have been pitched there; describing a watering place used for encampment."
+    },
+    "33.1.1": {
+      "word": "وَعوذي",
+      "head": "عاذَ",
+      "root": "ع و ذ",
+      "meaning": "Seek shelter or protection; the feminine address to the group continues."
+    },
+    "33.2.4": {
+      "word": "لِيُعصَما",
+      "head": "عَصَمَ",
+      "root": "ع ص م",
+      "meaning": "To be protected and kept safe from harm."
+    },
+    "34.2.1-2": {
+      "word": "وَعُدوانَ سَهمٍ",
+      "head": "عُدوان سَهم",
+      "meaning": "Adwan of Sahm: a named group descended from Sahm ibn Murra, not the abstract noun aggression."
+    },
+    "35.1.1": {
+      "word": "وَحَيَّ",
+      "head": "حَيّ",
+      "root": "ح ي ي",
+      "meaning": "A clan or tribal group, continuing the list of those blamed. Manuscript readings cited in the commentary support this noun; another printed reading has hayyi, an imperative."
+    },
+    "35.1.2": {
+      "word": "مَنافٍ",
+      "head": "مَناف",
+      "meaning": "Manaf: the group censured here; the verse alone does not establish its full genealogy."
+    },
+    "35.2.1": {
+      "word": "وَقُرّانَ",
+      "head": "قُرّان",
+      "meaning": "Qurran: a named participant in the action against him, pictured preparing his mount."
+    },
+    "36.1.2": {
+      "word": "لَقيطٍ",
+      "head": "لَقيط",
+      "meaning": "Laqit: the ancestor after whom the house of Laqit is named."
+    },
+    "36.2.3": {
+      "word": "العَمَّ",
+      "head": "العَمّ",
+      "root": "ع م م",
+      "meaning": "The assembled people or groups, not a paternal uncle."
+    },
+    "36.2.4-5": {
+      "word": "بُرداً مُسَهَّما",
+      "head": "بُرد مُسَهَّم",
+      "meaning": "A patterned cloak whose markings resemble arrow feathers; an image of conspicuous, enduring satire."
+    },
+    "37.1.6": {
+      "word": "ضارِجٍ",
+      "head": "ضارِج",
+      "meaning": "Darij: a watering place; some transmissions instead have Wasit."
+    },
+    "37.2.1-2": {
+      "word": "وَنَهيِ أَكُفٍّ",
+      "head": "نَهي أَكُفّ",
+      "meaning": "Nahy Akuff: a place-name. Nahy denotes a hollow where water collects."
+    },
+    "37.2.3-5": {
+      "word": "صارِخاً غَيرَ أَعجَما",
+      "head": "صارِخ غَير أَعجَم",
+      "meaning": "“A caller who is not dumb”: a living human voice; the commentary explains the scene as emptied of survivors."
+    },
+    "38.2.1": {
+      "word": "وَشَيَّدنَ",
+      "head": "شَيَّدَ",
+      "root": "ش ي د",
+      "meaning": "Raised or made conspicuous; the horses and their riders’ conduct bring honour into view."
+    },
+    "39.2.2": {
+      "word": "العُذرِ",
+      "head": "العُذر",
+      "root": "ع ذ ر",
+      "meaning": "A justification for leaving battle after fighting creditably, rather than fleeing in disgrace."
+    },
+    "39.2.7": {
+      "word": "مُؤلَما",
+      "head": "مُؤلَم",
+      "root": "أ ل م",
+      "meaning": "In pain or wounded."
+    },
+    "40.1.2-3": {
+      "word": "لِابنِ سَلمى",
+      "head": "اِبن سَلمى",
+      "meaning": "Ibn Salma: the poet himself, named through his mother or grandmother; the commentary leaves the relationship open."
+    },
+    "40.2.3-4": {
+      "word": "أَيَّ صَرفٍ",
+      "head": "أَيّ صَرف",
+      "meaning": "Whichever direction or course he takes."
+    },
+    "40.2.5": {
+      "word": "تَيَمَّما",
+      "head": "تَيَمَّمَ",
+      "root": "ي م م",
+      "meaning": "Made for or directed himself towards; not ritual purification with earth."
+    },
+    "41.1.2": {
+      "word": "أَستَبقي",
+      "head": "اِستَبقى",
+      "root": "ب ق ي",
+      "meaning": "Seek to preserve. This bayt is transmitted in the Hamasa but is outside the 42-bayt main text of the Mufaddaliyyat."
+    },
+    "42.1.2": {
+      "word": "بِمُبتاعِ",
+      "head": "مُبتاع",
+      "root": "ب ي ع",
+      "meaning": "Buying; survival is imagined as a purchase paid for with dishonour."
+    },
+    "42.1.4": {
+      "word": "بِسُبَّةٍ",
+      "head": "سُبَّة",
+      "root": "س ب ب",
+      "meaning": "At the price of a disgrace for which he would be reviled."
+    },
+    "42.2.6": {
+      "word": "سُلَّما",
+      "head": "سُلَّم",
+      "root": "س ل م",
+      "meaning": "A ladder, imagined as a means of escaping death."
+    },
+    "43.2.2": {
+      "word": "فَحُزّوا",
+      "head": "حَزَّ",
+      "root": "ح ز ز",
+      "meaning": "Cut or sever with a blade."
+    },
+    "43.2.4-5": {
+      "word": "أَن أَتَكَلَّما",
+      "head": "أَن أَتَكَلَّمَ",
+      "meaning": "To prevent my speaking, or before I speak; he threatens to continue his satire while alive."
+    },
+    "44.1.1": {
+      "word": "بِآيَةِ",
+      "head": "آيَة",
+      "meaning": "As a sign or proof."
+    },
+    "44.1.4": {
+      "word": "فَجَعتُ",
+      "head": "فَجَعَ",
+      "root": "ف ج ع",
+      "meaning": "Bereaved them by killing their horseman. A passive variant, fuji'tu, would instead make the speaker the bereaved person."
+    },
+    "44.2.2": {
+      "word": "عَرَّدَ",
+      "head": "عَرَّدَ",
+      "root": "ع ر د",
+      "meaning": "Recoiled or fled in battle."
+    },
+    "44.2.5": {
+      "word": "مُعلِما",
+      "head": "مُعلِم",
+      "root": "ع ل م",
+      "meaning": "Wearing a distinguishing mark in battle so that he can be recognised, a sign of confidence."
+    }
+  },
+  "title": "May God repay every branch of the tribe"
+}

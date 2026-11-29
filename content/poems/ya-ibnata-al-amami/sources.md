@@ -1,0 +1,64 @@
+# يا ابنة الأعمام إن لمت فلا — جليلة بنت مرة
+
+## Recording and extent
+
+- [Osama al-Nahari, uploaded 18 November 2026](https://www.youtube.com/watch?v=5SbZMbsawA8). Original-clock keep **0.70–135.05 s**, with only leading and trailing silence removed. The app file is **134.35 s**, **−20.0 LUFS / −1.3 dBTP**. No internal omissions, cuts or repeats: **16 bayts / 32 performed halves**.
+- `abyat_in_full: 16` refers to **al-Wahshiyyat, poem 206**, whose full set is performed with changes of wording and order. Its printed bayt 11 comes after printed 15 in the recording: app 1–10 = print 1–10; app 11–14 = print 12–15; app 15 = print 11; app 16 = print 16. Other collections have different extents and orders, so “complete” here identifies this recension rather than a universal text.
+- The original file, intake, two continuous transcriptions, cut manifest, word alignment and narrow/wide clips are retained under `media/work/5SbZMbsawA8/`; research is under `media/research/ya-ibnata-al-amami/`. `transcript.txt` is the uncorrected full Cohere transcript, not a replacement for the edited poem.
+
+## Textual witnesses and attribution
+
+1. **Abu Tammam, *al-Wahshiyyat*, ed. Abd al-Aziz al-Maymani, with additions by Mahmud Muhammad Shakir**, Dar al-Ma'arif, third edition, poem **206, pp. 128–129**. The [downloaded scan](https://archive.org/download/wahshiaat/wahshiaat.pdf#page=128) was inspected at full size. It labels the speaker Jalila, Jassas’s sister and Kulayb’s wife, and prints sixteen numbered bayts. The [electronic text](https://shamela.ws/book/36082/123) has transcription errors: at printed 10 it writes فتله for قتله, and at printed 11 it duplicates another bayt’s ajuz. The scan instead prints «دركاً منه دمي من أكحلي» at 11.2. The untouched electronic text and corrected scan transcription are both retained; these are not counted as two independent witnesses.
+2. **Al-Mubarrad, *al-Ta'azi [wa-l-Marathi wa-l-Mawa'iz wa-l-Wasaya]*, ed. Ibrahim Muhammad Hasan al-Jamal**, Nahdat Misr, **pp. 278–279**, [Shamela 21554/232–233](https://shamela.ws/book/21554/232). A second sixteen-bayt text, here attributed to **Mawiya bint Murra**, Kulayb’s wife. It places «جل عندي» near the close and differs in a number of words. The full poem was collated, not merely its opening.
+3. **Al-Marzubani, *Ash'ar al-Nisa*, ed. Sami Makki al-Ani and Hilal Naji**, Alam al-Kutub, 1995, **pp. 117–119**, [Shamela 8189/93–95](https://shamela.ws/book/8189/93). Its main transmission names Jalila and relates that her husband’s sister barred her from the mourning assembly. It also quotes additional praise verses absent from this recording. Crucially, at p. 119 it records an alternative attribution to **Fatima bint Rabi'a**, Kulayb’s sister and Jassas’s wife: that account reverses the speaker’s relationships to killer and victim. Both introductions disclose this disagreement rather than presenting the familiar story as established history.
+4. **Al-Bakri, *Simt al-La'ali*, I, p. 756**, [Shamela 1586/751](https://shamela.ws/book/1586/751), expressly argues for Jalila as wife of Kulayb and sister of Jassas, and gives the accusation of rejoicing at her departure. This is the named source of the occasion in both introductions. **Ibn Rashiq, *al-Umda*, ed. Muhammad Muhyi al-Din Abd al-Hamid**, Dar al-Jil, 1981, **II, pp. 153–154**, [Shamela 10909/469–470](https://shamela.ws/book/10909/469), quotes fourteen bayts and discusses the intensity of the elegy. It supplies «فديت» and «درراً منه دمي».
+5. **Ibn al-Dawadari, *Kanz al-Durar*, II, ed. Edward Badin, pp. 383–384**, [Shamela 18147/825–826](https://shamela.ws/book/18147/825), has «تعتلي», «وانثنى», «يشتفي المدرك» and «ليته كان دماً». **Bashir Yamut, *Sha'irat al-Arab fi al-Jahiliyya wa-l-Islam***, Beirut, 1934, **pp. 37–38**, [Shamela 21508/26–27](https://shamela.ws/book/21508/26), has fifteen bayts, lacking «فعل جساس على وجدي به», but is particularly close to the recorded opening, «أذى العين» and final «فأنا … ينظر لي». It supplements rather than replaces the older witnesses.
+6. **Al-Nuwayri, *Nihayat al-Arab*, V, p. 218**, [Shamela 10283/1768](https://shamela.ws/book/10283/1768), explicitly glosses افتلى الصغير as “reared the child”, and records alternatives including فديت, قتله, وانثنى and يشتفي المدرك. This clarifies the maternal image at app 7 despite the uncertain sense of the performed/source variant تعتلي.
+7. **Al-Zirikli, *al-A'lam*, II, p. 133**, [Shamela 12286/1323–1324](https://shamela.ws/book/12286/1323), supplies the poet profile, the traditional identification and the approximate death date, **about 80 before the Hijra / 540 CE**. The biographies identify the date as an estimate and the life story as a literary account.
+
+`collation.txt` compares the saved texts; `collation-scan.txt` uses the inspected al-Wahshiyyat page to correct its electronic transcription. The poem and commentary preserve the conflict between marriage and birth family, without treating revenge as a resolution available to her.
+
+## Metre and reading decisions
+
+The opening and app 8 scan as **ramal**, `فاعلاتن فاعلاتن فَعِلُن`, with the usual permissible substitutions; for example the opening divides «يا ابنة الأعـ / مام إن لمـ / ت فلا». The rawiy is **l**, followed by the recited i/y release. Written line divisions are preserved even when syntax continues, as at «فيا / حسرتي».
+
+Equal-length acoustic comparisons below use the aligned word plus a 0.30 s margin. Scores are sums from the alignment model, so a less negative score fits better; they are not probabilities. The unconstrained phone model is a separate check. No shorter candidate was used to decide whether a word exists.
+
+| Half | Evidence | Decision |
+|---|---|---|
+| 1.1 | Both full transcripts, narrow Cohere and widened Audar have الأعمام. Yamut agrees; older texts have الأقوام. | Follow recorded الأعمام; disclose the older wording in the card. |
+| 3.2 | منا −6.59; منها −11.45. Both full transcripts and both clipped checks give منا; unconstrained phones have m-i-n-n-a and no h. | Follow **مِنّا**. It can express the sisters’ shared concern; the card gives the written منها. Refreshed alignment leaves the half at 21.50–25.14 s and the word at 22.44–22.98 s. |
+| 4.2 | انجلى −12.66; انجلت −17.92. The continuous transcript and Yamut support masculine انجلى / ينجلي. | Retain masculine forms. The competing feminine forms remain in the card. |
+| 5.2 | أجلي −11.57; أزلي −13.84. Independent Audar has أجلي and the phone sequence contains dʒ. | Retain أجلي; the isolated z is not supported by the other evidence or the line’s sense. |
+| 6.1 | فديت −14.63; فقئت −27.47. Both full transcripts, both clips and the independent d-phone support فديت; Ibn Rashiq prints it. | Follow فُدِيَت and explain the alternative eye-putting-out image. |
+| 7.1–2 | Both full transcripts give أذى / تعتلي. The two clips give تعتري, and the unconstrained final phone is r-like. تفتلي −23.82; تعتلي −25.46: inconclusive. The printed al-Wahshiyyat page clearly has تفتلي; al-Dawadari and Yamut transmit تعتلي. | Retain the attested and continuously transcribed **تعتلي**; do not claim the audio establishes l. The card and commentary explain the consonant and lexical uncertainty, using the independently glossed تفتلي to explain the maternal image. |
+| 8.2 | بيتيَّ −14.73; بيتي −16.19: weak. The dual is clear in print, in جميعاً and in the next bayt’s two houses. | Retain the dual; no claim that the weak acoustic gap alone proves it. |
+| 10.2 | المصمى −12.66; المصمّى −15.69. Printed witnesses have المصمى. | Retain the Form IV passive participle, the victim killed outright by an arrow. |
+| 14.2 | المُثكَل −21.99; المُثكِل −25.59. The unconstrained vowel is a-like; the enlarged al-Wahshiyyat page supplies kasra under k. | Retain the printed **المُثكِل**, “the one who bereaved me”, with the weaker competing acoustic vowel explicitly disclosed in both cards. |
+| 15.1 | دماً −9.19; دمي −12.51. Both continuous transcripts and the independent vowel sequence support دماً; al-Dawadari attests it. فاحتلبوا with a −22.92, with i −26.46: not decisive. | Follow دماً. Vocalise the appeal فاحتلِبوا as an imperative; the word card does not claim the recording settles its vowel. |
+| 15.2 | درراً −15.86; دُرراً −17.68; دركاً −21.36. دمي −9.14; دماً −11.79. Both continuous transcripts and widened Audar preserve درراً منه دمي; Ibn Rashiq agrees. | Follow درراً / دمي, rather than importing the al-Wahshiyyat variant دركاً. |
+| 16 | Both full transcripts and the independent widened closing clip recover فأنا … ينظر لي. Yamut agrees; older witnesses have إنني … يرتاح لي. | Follow the performed close and translate the appeal for divine care. |
+
+## Final verification
+
+Final signature **`770c96858a0b75c55d41d4bbefb27d6ec1986522a3b28f2bee2cd78094ccc705`**. The earlier `6989095d988cc5ab` release remains as evidence before the مِنّا correction. Final narrow verification checks all **32 halves** and flags **7**, with one clip-edge observation; all **8 distinct flagged halves** across the two passes are covered below. Fifteen widened Audar clips include every final flag, the earlier 3.2 flag and the additional variant checks. Direct listening was unavailable; the review uses the actual audio through independent transcription, phoneme decoding and word alignment, alongside the named written witnesses.
+
+| Half | Narrow Cohere, exact output | Widened Audar, exact output | Decision |
+|---|---|---|---|
+| 1.1 | يَا ابْنَةَ الْأَعْمَامِ إِنْ لُمْتِ فَلَا | يا إبنة الأعمام إن لمت فلا | Additional check. Confirms الأعمام, the performed/Yamut variant. |
+| 3.1 | إِنْ تَكُنْ أُخْتُ امْرِئٍ لِي مَتْعَلَىٰ | إن تكن أخت امرئ لي متعلا | Final flag. لي متعلا is the erroneous split of ليمت على, shared by narrow and wide decoders; the passive verb and following preposition are coherent and attested. |
+| 3.2 | شفق منا عليه فافعل | شفق منا عليه فافعلي | Earlier flag, cleared. Replace منها with performed منا on the combined evidence above; both readings are disclosed. |
+| 4.2 | (يَا حَسْرَتِي عَمَّا انْجَلَىٰ أَوْ يَنْجَلِي) | لا حسرتي عمن جلا أو ينجلي | Clip-edge notice. The narrow decoder supplies يا and the wide decoder لا. The preceding فيا ends at 29.42; this clip begins 30.13, and wide at 29.78, both after it. These outputs do not show a boundary overlap. Keep the independently aligned حسرتي at 30.18. |
+| 5.2 | قاطع ظهري ومدن أزلي | قاطع ظهري ومدن أجلي | Final flag. Widened Audar and the independent dʒ phone recover أجلي against narrow أزلي. |
+| 6.1 | لَوْ بِعَيْنٍ فُدِيَتْ عَيْنِي سِوَىٰ | لو بعين فديت عيني سواه | Additional check. Confirms فديت over the other source reading فقئت. |
+| 7.1 | تَحْمِلُ الْعَيْنُ أَذَى الْعَيْنِ كَمَا | تحمل العين أذى العين كما | Additional check. Confirms performed أذى العين, retained against printed قذى العين. |
+| 7.2 | تحمل الأم أذى ما تعتري | ما تحمل الأم أذا ما تعتري | Final flag. The r/l uncertainty and uncertain lexical sense are explicitly retained in both cards and both commentaries; see the qualified decision above. |
+| 8.2 | سَقْفَ بَيْتَيْ جَمِيعًا مِّنْ عَلِيمٍ | سقف بيت يجمعا من علي | Final flag. ASR collapses the dual and extends the rhyme; retain the written/grammatically required dual and attested من عل. |
+| 10.2 | رِمْيَةَ الْمُصْمَعِ بِهِ الْمُسْتَأْصَلِ | رميت المصم به المستأصل | Final flag. Both clips distort المصمى; retain the attested word, its context and the better ungeminated fit. No extra word or boundary change. |
+| 11.1 | يا نسائي دون كنا اليوم قد | يا نساء دونكنا اليوم قد خلقتكم | Final flag. Misdivision of دونكن. The widened appended خلقتكم has no support in the full transcripts, next half or aligned recording; it is not added to the poem. |
+| 14.2 | (2) دركي ثأري ثكل المثكل | دركي ثأري يا ثكل المثكل | Additional check. The consonantal phrase is recovered. The unresolved short vowel is disclosed in the paired note. |
+| 15.1 | لَيْتَهُ كَانَ دَمًا فَاحْتَلَبُوا | ليته كان دما فاحتلبه | Additional check. Follow دماً; disclose uncertainty in the imperative’s short vowel. |
+| 15.2 | [21] دِرَرًا مِّنْهُ دَمِيمٍ أَكْحَلِ | دررا منه دمي من أكحل | Final flag. The narrow result merges دمي من; wider Audar and both full transcripts recover the two words. Keep the text and alignment. |
+| 16.2 | وَلَعَلَّ اللَّهَ أَنْ يَنْظُرَ لِي | ولعل الله أن ينظر لي | Additional check. Confirms performed ينظر لي against the older textual يرتاح لي. |
+
+The integrity audit checks all 32 narrow clips and 15 widened clips byte-for-byte against their intervals in the app master; all 32 addressed halves and every aligned word agree with the final manifest and poem. The edition has 16 Arabic and English explanations, 32 individually translated English halves and 34 paired word notes. House-style and content checks pass, with audio publication deferred until the batch is ready. Mobile and desktop typesetting proofs have no wrapped halves; the marked mobile halves were inspected.

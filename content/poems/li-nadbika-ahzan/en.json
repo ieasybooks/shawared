@@ -1,0 +1,368 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "intro": "Al-Husayn ibn Mutayr mourns Ma'n ibn Za'ida and closes by consoling his son Abu al-Abbas. The poem has also been attributed to Marwan ibn Abi Hafsa; Husayn Atwan favours al-Husayn, who is also named for selections in the Hamasa and Mu'jam al-Udaba. The elegy moves from the survivor’s grief and continued enjoyment of the dead man’s gifts to a grave that holds generosity itself, before finding consolation in his son and lasting deeds. Osama al-Nahari recites all sixteen bayts, with some wording that varies between the transmitted texts.",
+  "abyat": {
+    "1": {
+      "sharh": "Grief and tears seem to draw fresh blood from deep within him. The bodily image makes mourning an injury, not simply a display of sorrow.",
+      "translation": [
+        "Grief and rushing tears mourn you,",
+        "drawing fresh blood from deep within my body."
+      ]
+    },
+    "2": {
+      "sharh": "He has swallowed the bitterness of Ma'n’s death, yet what the dead man suffered was worse. The shared image of drinking distinguishes the survivor’s grief from death itself.",
+      "translation": [
+        "I swallowed them after Ma'n, at his death;",
+        "greater still was what he drank and swallowed."
+      ]
+    },
+    "3": {
+      "sharh": "Ma'n lies dead while the poet still enjoys his gifts. The surviving benefits make him feel the unfairness of living on without his benefactor.",
+      "translation": [
+        "How strange that you lie stricken by death,",
+        "while I enjoy the gifts you gave me."
+      ]
+    },
+    "4": {
+      "sharh": "He imagines that perfect loyalty would have made them die together. The wish expresses the survivor’s sense of inadequacy; it is an extreme measure of affection.",
+      "translation": [
+        "Had I given your love its due, I would not survive",
+        "you: death would enfold us together."
+      ]
+    },
+    "5": {
+      "sharh": "He asks two companions to visit the grave and wish it recurring spring rain. Freshness and growth replace the barrenness of burial, extending care for the dead man beyond his life.",
+      "translation": [
+        "Visit Ma'n, you two, and say to his grave:",
+        "“May morning clouds water you, spring after spring.”"
+      ]
+    },
+    "6": {
+      "sharh": "The grave becomes generosity’s own resting place. Calling it the first such grave makes Ma'n’s loss seem unprecedented, as though the virtue itself has now died.",
+      "translation": [
+        "Ma'n’s grave, you are the first pit",
+        "dug in the earth as generosity’s resting place."
+      ]
+    },
+    "7": {
+      "sharh": "The little grave seems incapable of containing a generosity that filled land and sea. The contrast measures the dead man’s reach against the narrow space of burial.",
+      "translation": [
+        "Ma'n’s grave, how have you buried his generosity,",
+        "when land and sea were filled with it?"
+      ]
+    },
+    "8": {
+      "sharh": "He answers his own astonishment: only dead generosity can fit here. Living generosity would burst the grave apart, making death the force that has confined it.",
+      "translation": [
+        "Yes, you held generosity when generosity was dead;",
+        "alive, it would have cramped you till you split."
+      ]
+    },
+    "9": {
+      "sharh": "Ma'n’s death appears to end generosity itself. The mutilated nose is an image of disgrace: the virtues he upheld have lost both their dignity and their defender.",
+      "translation": [
+        "When Ma'n passed, generosity passed and ended;",
+        "the nose of noble deeds was cut away."
+      ]
+    },
+    "10": {
+      "sharh": "Generosity takes the shape of Ma'n’s face, and his life becomes a springtime for others. His departure ends that season of abundance, recalling the rain wished upon his grave.",
+      "translation": [
+        "His face was generosity itself;",
+        "he lived as springtime, then departed and bade farewell."
+      ]
+    },
+    "11": {
+      "sharh": "Ma'n kept generosity’s house inhabited; his absence leaves a wasteland. The ruined dwelling represents the collapse of the support others once found in him.",
+      "translation": [
+        "Ma'n, you kept generosity’s house inhabited;",
+        "now it stands empty of giving, a wasteland."
+      ]
+    },
+    "12": {
+      "sharh": "His gifts continue to sustain people after his death, like pasture left by a flood. The commentaries also allow the sense of bequests or endowments whose benefits outlive their giver.",
+      "translation": [
+        "A man whose kindness sustained people after his death,",
+        "as a flood’s course remains pasture when it has gone."
+      ]
+    },
+    "13": {
+      "sharh": "Others try to reach his standing and fail. Generosity becomes a race in which his would-be equals fall on their faces or limp far short of his achievement.",
+      "translation": [
+        "Some foolishly wished to reach his standing;",
+        "they fell on their chins, downed and limping."
+      ]
+    },
+    "14": {
+      "sharh": "He turns to Ma'n’s son and urges steadiness in grief. Honouring the father means carrying his responsibilities forward, rather than collapsing under the loss.",
+      "translation": [
+        "Take comfort, Abu al-Abbas, and do not",
+        "let your mourning for Ma'n make you crumble."
+      ]
+    },
+    "15": {
+      "sharh": "Ma'n’s remembered name keeps his deeds alive despite his bodily death. The distinction prepares the closing consolation: a life can continue through its effects.",
+      "translation": [
+        "Ma'n’s remembered name refuses to let his deeds die,",
+        "though he has met death and his fall."
+      ]
+    },
+    "16": {
+      "sharh": "A father lives on in a son who resembles him and in the good he leaves behind. The ending finds continuity in family and generosity after the opening’s overwhelming grief.",
+      "translation": [
+        "A man whose son you are has not died, nor one",
+        "who leaves what your father left and strove to achieve."
+      ]
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "لِنَدبِكَ",
+      "head": "نَدب",
+      "root": "ن د ب",
+      "meaning": "Lamenting the dead and recounting their virtues."
+    },
+    "1.1.4": {
+      "word": "عَبرَةٍ",
+      "head": "عَبرَة",
+      "root": "ع ب ر",
+      "meaning": "A tear shed in grief."
+    },
+    "1.2.1": {
+      "word": "أَثَرنَ",
+      "head": "أَثارَ",
+      "root": "ث و ر",
+      "meaning": "Stirred up or drew out; grief and tears seem to draw blood from within."
+    },
+    "1.2.6": {
+      "word": "مُنقَعا",
+      "head": "مُنقَع",
+      "root": "ن ق ع",
+      "meaning": "Fresh, pure blood, imagined in place of tears."
+    },
+    "2.1.1": {
+      "word": "تَجَرَّعتُها",
+      "head": "تَجَرَّعَ",
+      "root": "ج ر ع",
+      "meaning": "Swallowed something bitter, here endured grief."
+    },
+    "2.1.4": {
+      "word": "مَعنٍ",
+      "head": "مَعن",
+      "meaning": "Ma'n ibn Za'ida: the commander and governor renowned for generosity whom this poem mourns."
+    },
+    "2.2.4": {
+      "word": "اِحتَسى",
+      "head": "اِحتَسى",
+      "root": "ح س و",
+      "meaning": "Drank slowly; here, what the dead man tasted in dying."
+    },
+    "3.1.5": {
+      "word": "بِالرُّزءِ",
+      "head": "رُزء",
+      "root": "ر ز أ",
+      "meaning": "A grievous loss, especially the death of someone dear."
+    },
+    "3.1.6": {
+      "word": "ثاوِياً",
+      "head": "ثاوٍ",
+      "root": "ث و ي",
+      "meaning": "Remaining or dwelling, here lying in death."
+    },
+    "3.2.3": {
+      "word": "خَوَّلتَني",
+      "head": "خَوَّلَ",
+      "root": "خ و ل",
+      "meaning": "Bestowed possessions or benefits on someone."
+    },
+    "4.1.3-4": {
+      "word": "أَنصَفتُكَ الوُدَّ",
+      "head": "أَنصَفَ",
+      "root": "ن ص ف",
+      "meaning": "“Gave your love its due”: repaid affection with complete loyalty."
+    },
+    "4.2.1": {
+      "word": "خِلافَكَ",
+      "head": "خِلاف",
+      "root": "خ ل ف",
+      "meaning": "After you, surviving your departure."
+    },
+    "4.2.5": {
+      "word": "الرَّدى",
+      "head": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "5.1.1": {
+      "word": "أَلِمّا",
+      "head": "أَلَمَّ",
+      "root": "ل م م",
+      "meaning": "Visit or stop by; a command addressed to two imagined companions."
+    },
+    "5.2.2": {
+      "word": "الغَوادي",
+      "head": "غادِيَة",
+      "root": "غ د و",
+      "meaning": "Rainclouds that arrive in the morning."
+    },
+    "5.2.3-5": {
+      "word": "مَربَعاً ثُمَّ مَربَعا",
+      "head": "مَربَع",
+      "root": "ر ب ع",
+      "meaning": "“Spring after spring”: a wish for recurring rain and freshness; also understood as one watering after another."
+    },
+    "6.2.3": {
+      "word": "خُطَّت",
+      "head": "خَطَّ",
+      "root": "خ ط ط",
+      "meaning": "Marked out or prepared, as though the grave were laid out for generosity itself."
+    },
+    "6.2.4": {
+      "word": "لِلسَّماحَةِ",
+      "head": "السَّماحَة",
+      "root": "س م ح",
+      "meaning": "For generosity. The transcriptions give the plural, but the editions agree on the singular; the sustained vowel does not settle the distinction."
+    },
+    "6.2.5": {
+      "word": "مَضجَعا",
+      "head": "مَضجَع",
+      "root": "ض ج ع",
+      "meaning": "A place to lie down or sleep, making burial generosity’s repose."
+    },
+    "7.1.5": {
+      "word": "وارَيتَ",
+      "head": "وارى",
+      "root": "و ر ي",
+      "meaning": "Concealed or buried."
+    },
+    "7.2.6": {
+      "word": "مُترَعا",
+      "head": "مُترَع",
+      "root": "ت ر ع",
+      "meaning": "Filled to the brim, here with his generosity."
+    },
+    "8.2.6": {
+      "word": "تَصَدَّعا",
+      "head": "تَصَدَّعَ",
+      "root": "ص د ع",
+      "meaning": "Split apart; addressed to the grave."
+    },
+    "9.2.2": {
+      "word": "عِرنينُ",
+      "head": "عِرنين",
+      "root": "ع ر ن",
+      "meaning": "The bridge or upper part of the nose, given figuratively to noble conduct."
+    },
+    "9.2.4": {
+      "word": "أَجدَعا",
+      "head": "أَجدَع",
+      "root": "ج د ع",
+      "meaning": "With its nose cut off: an image of mutilation and disgrace."
+    },
+    "10.1.5-6": {
+      "word": "صورَةُ وَجهِهِ",
+      "head": "صورَة الوَجه",
+      "root": "ص و ر",
+      "meaning": "The shape of his face. The other collected text reads “the form of his nature”."
+    },
+    "10.2.2": {
+      "word": "رَبيعاً",
+      "head": "رَبيع",
+      "root": "ر ب ع",
+      "meaning": "Springtime, the season of growth, used for the abundance his life brought others."
+    },
+    "11.1.6": {
+      "word": "عامِراً",
+      "head": "عامِر",
+      "root": "ع م ر",
+      "meaning": "An inhabitant who keeps a place alive, here sustaining generosity’s house."
+    },
+    "11.2.3": {
+      "word": "قَفراً",
+      "head": "قَفر",
+      "root": "ق ف ر",
+      "meaning": "Deserted, empty of inhabitants and plenty."
+    },
+    "11.2.6": {
+      "word": "بَلقَعا",
+      "head": "بَلقَع",
+      "root": "ب ل ق ع",
+      "meaning": "A bare, empty wasteland."
+    },
+    "12.1.2-4": {
+      "word": "عيشَ في مَعروفِهِ",
+      "head": "عاشَ",
+      "root": "ع ي ش",
+      "meaning": "People lived on his kindness; the Arabic verb is passive."
+    },
+    "12.2.6": {
+      "word": "مَرتَعا",
+      "head": "مَرتَع",
+      "root": "ر ت ع",
+      "meaning": "A place of pasture and plentiful sustenance."
+    },
+    "13.1.3": {
+      "word": "شَأوَهُ",
+      "head": "شَأو",
+      "root": "ش أ و",
+      "meaning": "His farthest reach or level of achievement."
+    },
+    "13.2.4": {
+      "word": "صَرعى",
+      "head": "صَريع",
+      "root": "ص ر ع",
+      "meaning": "Thrown down or fallen, depicting those who could not match him."
+    },
+    "13.2.5": {
+      "word": "وَظُلَّعا",
+      "head": "ظالِع",
+      "root": "ظ ل ع",
+      "meaning": "Limping, suggesting failure to reach his standing. The transcripts spell the initial consonant as dad; the editions and independent phonetic trace support za."
+    },
+    "14.1.1": {
+      "word": "تَعَزَّ",
+      "head": "تَعَزّى",
+      "root": "ع ز ي",
+      "meaning": "Take comfort and bear the loss with patience."
+    },
+    "14.1.2-3": {
+      "word": "أَبا العَبّاسِ",
+      "head": "أَبو العَبّاس",
+      "meaning": "Abu al-Abbas: Ma'n’s son, addressed in consolation; the selection from Tabaqat al-Shu'ara names him Za'ida ibn Ma'n."
+    },
+    "14.2.5": {
+      "word": "تَتَضَعضَعا",
+      "head": "تَضَعضَعَ",
+      "root": "ض ع ض ع",
+      "meaning": "Weaken or crumble under grief."
+    },
+    "15.1.6": {
+      "word": "فَعالُهُ",
+      "head": "فَعال",
+      "root": "ف ع ل",
+      "meaning": "His noble deeds and achievements."
+    },
+    "15.2.5": {
+      "word": "حِماماً",
+      "head": "حِمام",
+      "root": "ح م م",
+      "meaning": "Appointed death."
+    },
+    "15.2.6": {
+      "word": "وَمَصرَعا",
+      "head": "مَصرَع",
+      "root": "ص ر ع",
+      "meaning": "A fatal fall, here death rather than a mere stumble."
+    },
+    "16.2.4": {
+      "word": "أَبقى",
+      "head": "أَبقى",
+      "root": "ب ق ي",
+      "meaning": "Left behind in good works and lasting effects; another reading has “bestowed”."
+    }
+  },
+  "title": "Grief and rushing tears mourn you"
+}

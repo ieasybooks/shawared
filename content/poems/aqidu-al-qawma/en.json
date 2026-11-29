@@ -1,0 +1,374 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Grant the people redress",
+  "intro": "The Hamasa tradition connects this poem with the Basus war between Bakr and Taghlib. Al-Find al-Zimmani explains the move from restraint to battle after peace is refused, combining memories of kinship with violent images and reflections on forbearance. Abd al-Rahman al-Saeed performs twenty of the twenty-one bayts in Hatim al-Damin’s collection, omitting one that the editor places in brackets. He follows the reading “the sons of Hind”, discussed in his own study of genealogy and poetic variants. Al-Damin also reports the longer passage under Abd Allah ibn Sabbah’s name, while its familiar core is transmitted as al-Find’s in the Hamasa.",
+  "abyat": {
+    "1": {
+      "sharh": "He demands redress before describing battle. The opening invokes a power that judges wrongdoing, making retaliation a response to an injustice rather than an end in itself.",
+      "translation": [
+        "Grant the people redress: injustice",
+        "finds no favour with the Judge."
+      ]
+    },
+    "2": {
+      "sharh": "One fire can become many. The image warns that an unsettled grievance spreads through a community instead of remaining a single quarrel.",
+      "translation": [
+        "A single fire may one day",
+        "become a multitude of fires."
+      ]
+    },
+    "3": {
+      "sharh": "He argues that answering aggression with force can weaken and subdue it. Calling both acts aggression makes the reply mirror the original wrong.",
+      "translation": [
+        "In answering aggression lies",
+        "its weakening and submission."
+      ]
+    },
+    "4": {
+      "sharh": "His people have fighters equal to their opponents. Their earlier restraint should not be mistaken for a lack of strength.",
+      "translation": [
+        "Among our people are the enemy’s",
+        "equals when battle comes."
+      ]
+    },
+    "5": {
+      "sharh": "Forbearance has a limit when the other side persists in violence. He distinguishes chosen restraint from submitting to humiliation.",
+      "translation": [
+        "Some forbearance in the face of folly",
+        "is submission to disgrace."
+      ]
+    },
+    "6": {
+      "sharh": "They held back because kinship still bound the two sides. The appeal to brotherhood establishes that they first tried to preserve their relationship.",
+      "translation": [
+        "We held back from the sons of Hind,",
+        "saying, “These people are our brothers.”"
+      ]
+    },
+    "7": {
+      "sharh": "They hoped time would restore their kinsmen’s former conduct. The wish looks back to a relationship that the conflict has damaged.",
+      "translation": [
+        "Perhaps the days would bring them back",
+        "to the people they once were."
+      ]
+    },
+    "8": {
+      "sharh": "Evil becomes visible and naked. The personification marks the point at which hope and excuses can no longer conceal what is happening.",
+      "translation": [
+        "But when evil declared itself,",
+        "it appeared stark naked."
+      ]
+    },
+    "9": {
+      "sharh": "He still acknowledges their common ancestry. Retaliation does not erase the kinship that makes the conflict especially bitter.",
+      "translation": [
+        "People from whom our own stock springs;",
+        "we repaid them as they dealt with us."
+      ]
+    },
+    "10": {
+      "sharh": "The two groups once fought on the same side. Now his people stand alone, and former cooperation becomes the measure of their separation.",
+      "translation": [
+        "We once shot beside them;",
+        "today we stand alone."
+      ]
+    },
+    "11": {
+      "sharh": "Obeying a reckless aggressor becomes disobedience to one’s own honour. The reversal explains why refusing him can be the proper response.",
+      "translation": [
+        "In obeying the fool",
+        "a free man finds disobedience."
+      ]
+    },
+    "12": {
+      "sharh": "The passive wording leaves the rejection of peace at the centre. The sentence prepares the charge described in the next bayt.",
+      "translation": [
+        "When peace was refused—",
+        "and that was a failure of support—"
+      ]
+    },
+    "13": {
+      "sharh": "Their attack follows the rejection of peace. The charging, angry lion turns their accumulated anger into a physical image.",
+      "translation": [
+        "we charged with the charge of a lion,",
+        "running in its anger."
+      ]
+    },
+    "14": {
+      "sharh": "The blows leave widows, bereaved families and cries of grief. The verse carries the consequences of fighting beyond the battlefield.",
+      "translation": [
+        "With blows that left women widowed,",
+        "brought bereavement and raised cries of grief."
+      ]
+    },
+    "15": {
+      "sharh": "Some have compromised with wrongdoing. Their indulgence helps explain why danger can spread to the wider community.",
+      "translation": [
+        "Some of the people had grown compliant,",
+        "showing indulgence towards oppression."
+      ]
+    },
+    "16": {
+      "sharh": "After the aggression, the whole tribe becomes vulnerable. The consequence reaches everyone, including those who did not begin the quarrel.",
+      "translation": [
+        "The whole tribe became exposed",
+        "after its wrongdoing."
+      ]
+    },
+    "17": {
+      "sharh": "The spear wound resembles the open mouth of a full skin. The comparison brings together the size of the wound and the flow of blood.",
+      "translation": [
+        "With spear wounds like a skin’s mouth,",
+        "pouring while the skin is full."
+      ]
+    },
+    "18": {
+      "sharh": "A first rush is followed by a stream of red blood. This completes the image of the full skin emptied through its opening.",
+      "translation": [
+        "From it comes a sudden rush",
+        "of the body’s red blood, then a stream."
+      ]
+    },
+    "19": {
+      "sharh": "He presents force as a last means of escape when kindness no longer protects its giver. The maxim follows the failed efforts at peace.",
+      "translation": [
+        "In force there is escape",
+        "when kindness cannot save you."
+      ]
+    },
+    "20": {
+      "sharh": "His opponents are humbled by meeting fighters equal to themselves. The closing answers the opening demand for redress with recognition of their strength.",
+      "translation": [
+        "What humbled them was that",
+        "their young warriors had met young warriors."
+      ]
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَقيدوا",
+      "head": "أَقادَ",
+      "root": "ق و د",
+      "meaning": "Allow those wronged to obtain redress or retaliation from the wrongdoer."
+    },
+    "1.1.4": {
+      "word": "الظُّل",
+      "head": "الظُّلم",
+      "root": "ظ ل م",
+      "meaning": "The first part of zulm, “injustice”; its final m begins the next metrical half."
+    },
+    "1.2.4": {
+      "word": "دَيّانُ",
+      "head": "دَيّان",
+      "root": "د ي ن",
+      "meaning": "The Judge who requites deeds and does not approve injustice."
+    },
+    "2.1.4": {
+      "word": "تُص",
+      "head": "أَصبَحَ",
+      "root": "ص ب ح",
+      "meaning": "The beginning of tusbihu, “becomes”; the word continues into the next half."
+    },
+    "3.1.2": {
+      "word": "العُدوانِ",
+      "head": "العُدوان",
+      "root": "ع د و",
+      "meaning": "Aggression; here the same word also names a forcible answer to aggression."
+    },
+    "3.2.2": {
+      "word": "تَوهينٌ",
+      "head": "تَوهين",
+      "root": "و ه ن",
+      "meaning": "Weakening, sapping strength."
+    },
+    "3.2.3": {
+      "word": "وَإِقرانُ",
+      "head": "إِقران",
+      "root": "ق ر ن",
+      "meaning": "Subduing or making yield; also explained as having the power to resist aggression."
+    },
+    "4.2.3": {
+      "word": "البَأسِ",
+      "head": "البَأس",
+      "root": "ب أ س",
+      "meaning": "The violence of battle."
+    },
+    "4.2.4": {
+      "word": "أَقرانُ",
+      "head": "أَقران",
+      "root": "ق ر ن",
+      "meaning": "Equals in strength, fighters capable of matching their opponents."
+    },
+    "5.1.2": {
+      "word": "الحِلمِ",
+      "head": "الحِلم",
+      "root": "ح ل م",
+      "meaning": "Forbearance, restraining oneself under provocation."
+    },
+    "5.1.4": {
+      "word": "الجَه",
+      "head": "الجَهل",
+      "root": "ج ه ل",
+      "meaning": "The start of jahl, completed in the next half: violent recklessness, rather than lack of knowledge."
+    },
+    "5.2.3": {
+      "word": "إِذعانُ",
+      "head": "إِذعان",
+      "root": "ذ ع ن",
+      "meaning": "Submission, yielding."
+    },
+    "6.1.1": {
+      "word": "كَفَفنا",
+      "head": "كَفَّ",
+      "root": "ك ف ف",
+      "meaning": "We held back from fighting; another transmission has safahna, “we forgave”."
+    },
+    "6.1.3-4": {
+      "word": "بَني هِندٍ",
+      "head": "بَنو هِند",
+      "meaning": "Banu Hind: Bakr and Taghlib traced to their mother Hind bint Murr in the genealogical tradition; here the opposing Taghlib. The reciter and al-Damin’s collection have Hind, where other Hamasa witnesses give Dhuhl. Al-Saeed discusses the variant in his published study."
+    },
+    "8.1.2": {
+      "word": "صَرَّحَ",
+      "head": "صَرَّحَ",
+      "root": "ص ر ح",
+      "meaning": "Became plain, revealed itself without concealment."
+    },
+    "9.2.1": {
+      "word": "وَدِنّا",
+      "head": "دانَ",
+      "root": "د ي ن",
+      "meaning": "We repaid them in kind; dana here means to requite."
+    },
+    "10.2.3": {
+      "word": "أُحدانُ",
+      "head": "أُحدان",
+      "root": "و ح د",
+      "meaning": "Alone, separated from former companions. Another transmitted reading is akhdan, “companions”; the recitation and al-Damin have uhdan."
+    },
+    "11.1.3": {
+      "word": "لِلجاهِ",
+      "head": "الجاهِل",
+      "root": "ج ه ل",
+      "meaning": "The first part of “to the reckless man”, completed in the next half; not a reference to an uneducated person."
+    },
+    "11.2.3": {
+      "word": "الحُرِّ",
+      "head": "الحُرّ",
+      "root": "ح ر ر",
+      "meaning": "A free, self-respecting person who refuses humiliation."
+    },
+    "12.1.2": {
+      "word": "أُبِيَ",
+      "head": "أَبى",
+      "root": "أ ب ي",
+      "meaning": "Was refused: a passive verb, with peace as its subject."
+    },
+    "12.2.3": {
+      "word": "خِذلانُ",
+      "head": "خِذلان",
+      "root": "خ ذ ل",
+      "meaning": "Failure of support or assistance, here the failure of the effort towards peace."
+    },
+    "13.1.1": {
+      "word": "شَدَدنا",
+      "head": "شَدَّ",
+      "root": "ش د د",
+      "meaning": "We charged at the enemy."
+    },
+    "13.1.3": {
+      "word": "اللَّيثِ",
+      "head": "اللَّيث",
+      "meaning": "Layth: a lion, an image of a fierce attack."
+    },
+    "13.2.1": {
+      "word": "عَدا",
+      "head": "عَدا",
+      "root": "ع د و",
+      "meaning": "Ran or charged. The reciter has ada; other sources give ghada, “went out in the morning”."
+    },
+    "14.1.3": {
+      "word": "تَأييمٌ",
+      "head": "تَأييم",
+      "root": "أ ي م",
+      "meaning": "Making women widows by killing their husbands."
+    },
+    "14.2.1": {
+      "word": "وَتَفجيعٌ",
+      "head": "تَفجيع",
+      "root": "ف ج ع",
+      "meaning": "Bringing the grief of losing a relative or loved one."
+    },
+    "14.2.2": {
+      "word": "وَإِرنانُ",
+      "head": "إِرنان",
+      "root": "ر ن ن",
+      "meaning": "Loud cries of mourning and pain."
+    },
+    "15.1.2": {
+      "word": "أَدهَنَ",
+      "head": "أَدهَنَ",
+      "root": "د ه ن",
+      "meaning": "Compromised or showed indulgence where resistance was called for."
+    },
+    "15.2.4": {
+      "word": "البَغيِ",
+      "head": "البَغي",
+      "root": "ب غ ي",
+      "meaning": "Oppression, overstepping another’s rights."
+    },
+    "16.2.3": {
+      "word": "إِمكانُ",
+      "head": "إِمكان",
+      "root": "م ك ن",
+      "meaning": "Vulnerability: the opportunity for an opponent to gain power over the tribe."
+    },
+    "17.1.3": {
+      "word": "الزِّقِّ",
+      "head": "الزِّقّ",
+      "meaning": "Ziqq: a skin container for liquids, its open mouth compared with a wound."
+    },
+    "17.2.1": {
+      "word": "غَذا",
+      "head": "غَذا",
+      "root": "غ ذ و",
+      "meaning": "Flowed or poured. The commentaries specify gh and dh. Clip transcriptions render a d-like consonant, so the recorded distinction is not certain."
+    },
+    "18.1.2": {
+      "word": "بادِرَةٌ",
+      "head": "بادِرَة",
+      "root": "ب د ر",
+      "meaning": "A sudden first gush of blood."
+    },
+    "18.2.1-2": {
+      "word": "أَحمَرِ الجَوفِ",
+      "head": "أَحمَر الجَوف",
+      "meaning": "“The body’s red”: the blood within it."
+    },
+    "18.2.3": {
+      "word": "وَثُعبانُ",
+      "head": "ثُعبان",
+      "root": "ث ع ب",
+      "meaning": "A rushing stream of blood; not a snake in this context."
+    },
+    "19.1.2": {
+      "word": "الشَّرِّ",
+      "head": "الشَّرّ",
+      "root": "ش ر ر",
+      "meaning": "Here, resisting evil by force, or harming an aggressor to escape his harm."
+    },
+    "20.1.1": {
+      "word": "وَدانَ",
+      "head": "دانَ",
+      "root": "د ي ن",
+      "meaning": "Humbled or subdued. Its subject is the fact expressed by “that the warriors had met warriors”."
+    },
+    "20.1.3-5": {
+      "word": "أَن قَد لَ",
+      "meaning": "The beginning of “that [they] had met”, completed in the next half. The recording includes qad, which is absent from al-Damin’s printed text."
+    }
+  }
+}

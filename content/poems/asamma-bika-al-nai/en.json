@@ -1,0 +1,254 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Your death’s herald deafened us, though he made us hear",
+  "intro": "Abu Tammam mourns Abu Nasr Muhammad ibn Humayd al-Tusi in this ten-bayt elegy, preserved in the commentaries of al-Suli and al-Tabrizi. Al-Zirikli identifies him as one of al-Ma’mun’s commanders, killed fighting Babak al-Khurrami’s followers in 214 AH (829 CE). Shock at the announcement and a blessing upon the grave lead into praise of generosity and courage, ending with a sword that breaks only after striking its target. The recording performs all ten bayts once.",
+  "abyat": {
+    "1": {
+      "sharh": "The news reaches the ear with such force that it seems to destroy hearing. The opening paradox leads straight to another loss: the home of generosity stands empty after its giver’s death.",
+      "translation": [
+        "Your death’s herald deafened us, though he made us hear;",
+        "generosity’s home lies desolate after you."
+      ]
+    },
+    "2": {
+      "sharh": "He wishes the grave a raincloud’s greeting, one that turns barren ground green. Rain answers the dead man’s generosity with another source of life and sustenance.",
+      "translation": [
+        "For Abu Nasr’s grave, a raincloud’s greeting:",
+        "barren ground turns lush wherever it greets."
+      ]
+    },
+    "3": {
+      "sharh": "Each hour of the farewell seems as long as an ordinary day. Grief distorts the measure of time, making a short interval carry an entire day’s burden.",
+      "translation": [
+        "Never have I seen a day whose hour so resembled",
+        "my whole day as the day he departed."
+      ]
+    },
+    "4": {
+      "sharh": "The summer of his loss seems transformed into spring by streams of tears. Grief supplies the water that the season lacks, echoing the rain wished upon the grave.",
+      "translation": [
+        "A summer where grief poured out streams",
+        "of tears, till I thought it had turned to spring."
+      ]
+    },
+    "5": {
+      "sharh": "No quantity of weeping can discharge what is owed to him. Even the eyes dissolving entirely into tears would leave their debt unpaid.",
+      "translation": [
+        "By God, eyes cannot repay what they owe him,",
+        "even if they turn, with their tears, to tears."
+      ]
+    },
+    "6": {
+      "sharh": "He was water and pasture to those seeking help; now swords feed upon him. Repeating the grazing image transforms his life-giving generosity into the violence inflicted upon his body.",
+      "translation": [
+        "A man who was drink and pasture for petitioners",
+        "became a feeding-ground for bright Indian swords."
+      ]
+    },
+    "7": {
+      "sharh": "Even a brave man looks for escape when danger closes in; this man seeks the place where he may fall. The contrast praises a courage that accepts the cost others try to avoid.",
+      "translation": [
+        "Whenever the brave sought an escape from death,",
+        "he sought a place to fall amid the strait."
+      ]
+    },
+    "8": {
+      "sharh": "He endures the battle’s dreadful sight because he knows its story will sound honourable afterwards. Immediate suffering and lasting reputation are contrasted through sight and hearing.",
+      "translation": [
+        "When battle’s day looked terrible to behold,",
+        "he faced its fire, knowing it would sound glorious."
+      ]
+    },
+    "9": {
+      "sharh": "Life becomes a bow whose range has shortened and whose draw can carry him no further. The end of his allotted span, rather than any failure of courage, prepares the final comparison.",
+      "translation": [
+        "If you were shot from a life whose range shortened,",
+        "betraying you till it could draw you no further,"
+      ]
+    },
+    "10": {
+      "sharh": "He is a sword that cuts through its target before breaking under the strain. As al-Sharishi explains, the image insists that he struck down enemies before he died; destruction does not cancel achievement.",
+      "translation": [
+        "you were only a sword that met a target,",
+        "cut through it, then bent back and broke."
+      ]
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "النّاعي",
+      "head": "ناعي",
+      "root": "ن ع ي",
+      "meaning": "The bearer of news of a death; his announcement is so shocking that it seems to deafen its hearers."
+    },
+    "1.2.2": {
+      "word": "مَغنى",
+      "head": "مَغنى",
+      "root": "غ ن ي",
+      "meaning": "A dwelling-place; generosity loses its home when its giver dies."
+    },
+    "1.2.5": {
+      "word": "بَلقَعا",
+      "head": "بَلقَع",
+      "root": "ب ل ق ع",
+      "meaning": "Empty and desolate, with no one left to inhabit it."
+    },
+    "2.1.1": {
+      "word": "لِلَحدِ",
+      "head": "لَحد",
+      "root": "ل ح د",
+      "meaning": "The burial recess in the side of a grave; here, the grave itself."
+    },
+    "2.1.2-3": {
+      "word": "أَبي نَصرٍ",
+      "head": "أَبو نَصر",
+      "meaning": "Abu Nasr: Muhammad ibn Humayd al-Tusi, the commander mourned here. Al-Zirikli dates his death fighting Babak’s followers to 214 AH (829 CE)."
+    },
+    "2.1.5": {
+      "word": "مُزنَةٍ",
+      "head": "مُزنَة",
+      "root": "م ز ن",
+      "meaning": "A rain-bearing cloud, invoked to water his grave."
+    },
+    "2.2.4": {
+      "word": "مُمعِراً",
+      "head": "مُمعِر",
+      "root": "م ع ر",
+      "meaning": "Barren ground, without vegetation."
+    },
+    "2.2.6": {
+      "word": "مُمرِعا",
+      "head": "مُمرِع",
+      "root": "م ر ع",
+      "meaning": "Lush with vegetation and pasture."
+    },
+    "3.2.1": {
+      "word": "بِيَومي",
+      "head": "يَوم",
+      "root": "ي و م",
+      "meaning": "An ordinary day of his life; one hour of bereavement feels that long. The text follows al-Tabrizi and the reciter’s card in “my day”; al-Suli prints “a day”. The acoustic distinction remains uncertain."
+    },
+    "4.1.1": {
+      "word": "مَصيفٌ",
+      "head": "مَصيف",
+      "root": "ص ي ف",
+      "meaning": "Summer, whose heat and dryness contrast with the flood of tears."
+    },
+    "4.1.2": {
+      "word": "أَفاضَ",
+      "head": "أَفاضَ",
+      "root": "ف ي ض",
+      "meaning": "Poured out in overflowing streams."
+    },
+    "4.1.5": {
+      "word": "جَداوِلاً",
+      "head": "جَدوَل",
+      "root": "ج د و ل",
+      "meaning": "Small streams, here the channels of flowing tears."
+    },
+    "4.2.6": {
+      "word": "مُربِعا",
+      "head": "مُربِع",
+      "root": "ر ب ع",
+      "meaning": "Spring-like, rich in water and growth."
+    },
+    "5.1.2-3": {
+      "word": "لا تَقضي",
+      "head": "قَضى",
+      "root": "ق ض ي",
+      "meaning": "Cannot discharge a debt; the eyes owe him a measure of mourning they cannot pay."
+    },
+    "6.1.3": {
+      "word": "شِرباً",
+      "head": "شِرب",
+      "root": "ش ر ب",
+      "meaning": "An allotted share of water; his generosity quenches those who seek it."
+    },
+    "6.1.4": {
+      "word": "لِلعُفاةِ",
+      "head": "عافٍ",
+      "root": "ع ف و",
+      "meaning": "For petitioners seeking generosity and help."
+    },
+    "6.1.5": {
+      "word": "وَمَرتَعاً",
+      "head": "مَرتَع",
+      "root": "ر ت ع",
+      "meaning": "A fertile pasture, an image of the sustenance he supplies."
+    },
+    "6.2.2-3": {
+      "word": "لِلهِندِيَّةِ البيضِ",
+      "head": "الهِندِيَّة البيض",
+      "meaning": "“Bright Indian blades”: swords named for India, gleaming with polished steel."
+    },
+    "6.2.4": {
+      "word": "مَرتَعا",
+      "head": "مَرتَع",
+      "root": "ر ت ع",
+      "meaning": "A feeding-ground for swords: his body receives their blows. The performance and studio card support initial mar-; al-Tabrizi prints mur- here."
+    },
+    "7.1.3": {
+      "word": "اِرتادَ",
+      "head": "اِرتادَ",
+      "root": "ر و د",
+      "meaning": "Sought out a place to go."
+    },
+    "7.1.6": {
+      "word": "الرَّدى",
+      "head": "رَدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "7.2.3": {
+      "word": "المَأزِقِ",
+      "head": "مَأزِق",
+      "root": "أ ز ق",
+      "meaning": "The strait of battle, where danger closes in."
+    },
+    "7.2.5": {
+      "word": "مَصرَعا",
+      "head": "مَصرَع",
+      "root": "ص ر ع",
+      "meaning": "A place to fall dead."
+    },
+    "8.1.5": {
+      "word": "الكَريهَةِ",
+      "head": "كَريهَة",
+      "root": "ك ر ه",
+      "meaning": "Battle, named for the suffering it brings."
+    },
+    "8.2.1": {
+      "word": "تَصَلّاهُ",
+      "head": "تَصَلّى",
+      "root": "ص ل ي",
+      "meaning": "Faced its burning heat; the day of battle is treated as a fire he enters."
+    },
+    "9.1.7": {
+      "word": "المَدى",
+      "head": "مَدى",
+      "root": "م د ي",
+      "meaning": "The limit of life; in the archery image, the range of bow and arrow."
+    },
+    "9.2.6": {
+      "word": "مَنزَعا",
+      "head": "مَنزَع",
+      "root": "ن ز ع",
+      "meaning": "Room to draw a bowstring for a shot; the exhausted span of life leaves no further draw."
+    },
+    "10.1.6": {
+      "word": "ضَريبَةً",
+      "head": "ضَريبَة",
+      "root": "ض ر ب",
+      "meaning": "The target struck by a sword, rather than a tax in the modern sense."
+    },
+    "10.2.3": {
+      "word": "اِنثَنى",
+      "head": "اِنثَنى",
+      "root": "ث ن ي",
+      "meaning": "Bent back after the stroke, before breaking apart."
+    }
+  }
+}

@@ -4,6 +4,67 @@ The original queue was added on 16 November 2026. Intake notes come from each vi
 
 Status: **transcribed** (`scripts/intake.ts` done), then **drafted** (all files written), **reviewed** (second reader done), **published**.
 
+## Fifty approved recordings, 29 November 2026
+
+All 50 approved selections are edited below, using other reciters in place of Tarnim as requested. This batch contains **1,975 distinct bayts, 3,950 individual English half-translations, 3,963 timed half occurrences, 5,259 paired bilingual word notes and 16 new bilingual poet profiles**. Every bayt has Arabic and English commentary. The mastered tracks total **4 h 50 min 12 s**.
+
+All final text/manifest signatures match their word alignments and release reports. The local audit compared **3,963 narrow clips and 1,597 widened clips** byte for byte with the masters. Every one of the **1,003 final flagged halves** has an individual documented decision, including retained uncertainties; earlier flags and edge checks are preserved in each dossier. Direct listening was unavailable: review used the recordings’ full and clipped transcriptions, independent phone traces, studio frames and scholarly witnesses.
+
+All 50 mastered recordings are published to audio.shawared.com under content-hashed immutable keys. Public ranged playback, CORS, content type and immutable caching pass for all 261 recordings in the library; the content check also passes with the published keys.
+
+| Selection | Source | Edition and evidence | Poet | Reciter | Bayts | App audio |
+| --- | --- | --- | --- | --- | ---: | --- |
+| 1 | [YouTube](https://www.youtube.com/watch?v=rbH1WN16fU8) | [مُعَلَّقَةُ زُهَيرِ بنِ أَبي سُلمى](poems/muallaqat-zuhayr/sources.md) | زُهَير بن أَبي سُلمى | أسامة النهاري | 61 | 8:51 |
+| 2 | [YouTube](https://www.youtube.com/watch?v=eXURoe_0RIc) | [مُعَلَّقَةُ طَرَفَةَ بنِ العَبدِ](poems/muallaqat-tarafa/sources.md) | طَرَفَة بن العَبد | أسامة النهاري | 104 | 14:37 |
+| 3 | [YouTube](https://www.youtube.com/watch?v=WjeCk3fPcTM) | [مُعَلَّقَةُ لَبيدِ بنِ رَبيعَةَ](poems/muallaqat-labid/sources.md) | لَبيد بن رَبيعة | أسامة النهاري | 88 | 13:48 |
+| 4 | [YouTube](https://www.youtube.com/watch?v=ghUwBolwj74) | [مُعَلَّقَةُ الأَعشى](poems/muallaqat-al-asha/sources.md) | الأَعشى | أسامة النهاري | 66 | 12:08 |
+| 5 | [YouTube](https://www.youtube.com/watch?v=rThL0TL7czk) | [مُعَلَّقَة الحارِث بن حِلِّزَة](poems/muallaqat-al-harith/sources.md) | الحارِث بن حِلِّزَة | أسامة النهاري | 85 | 11:11 |
+| 6 | [YouTube](https://www.youtube.com/watch?v=9I2SLe__8eU) | [لامِيَّة العَرَب](poems/lamiyyat-al-arab/sources.md) | الشَّنفَرى | أسامة النهاري | 68 | 10:01 |
+| 7 | [YouTube](https://www.youtube.com/watch?v=1_8uR253WL4) | [لامِيَّة العَجَم](poems/lamiyyat-al-ajam/sources.md) | الطُّغرائي | أسامة النهاري | 59 | 10:30 |
+| 8 | [YouTube](https://www.youtube.com/watch?v=HA4L6jRF6N4) | [أَلا لَيتَ شِعري هَل أَبيتَنَّ لَيلَةً](poems/ala-layta-shiri-hal-abitanna/sources.md) | مالِك بن الرَّيب | أسامة النهاري | 62 | 12:22 |
+| 9 | [YouTube](https://www.youtube.com/watch?v=jFRlbVg7z68) | [إِذا المَرءُ لَم يَدنَس مِنَ اللُّؤمِ عِرضُهُ](poems/idha-al-maru-lam-yudannis/sources.md) | السَّمَوأَل | أسامة النهاري | 23 | 3:21 |
+| 10 | [YouTube](https://www.youtube.com/watch?v=TQG7AXc4f5s) | [أَلا عِم صَباحاً أَيُّها الطَّلَلُ البالي](poems/ala-im-sabahan/sources.md) | اِمرُؤُ القَيس | أسامة النهاري | 54 | 8:50 |
+| 11 | [YouTube](https://www.youtube.com/watch?v=1eZtYPbbFYg) | [يا مَن لِقَلبٍ طَويلِ البَثِّ مَحزونِ](poems/ya-man-li-qalbin/sources.md) | ذو الإِصبَع العَدواني | أسامة النهاري | 36 | 6:08 |
+| 12 | [YouTube](https://www.youtube.com/watch?v=5SbZMbsawA8) | [يا اِبنَةَ الأَعمامِ إِن لُمتِ فَلا](poems/ya-ibnata-al-amami/sources.md) | جَليلة بنت مُرَّة | أسامة النهاري | 16 | 2:14 |
+| 13 | [YouTube](https://www.youtube.com/watch?v=RHZUiOVjXeA) | [قَذىً بِعَينِكِ أَم بِالعَينِ عُوّارُ](poems/qadha-bi-aynika/sources.md) | الخَنساء | أسامة النهاري | 35 | 5:50 |
+| 14 | [YouTube](https://www.youtube.com/watch?v=40YC-HShiRc) | [عَفَت ذاتُ الأَصابِعِ فَالجِواءُ](poems/afat-dhatu-al-asabii/sources.md) | حَسّان بن ثابِت | أسامة النهاري | 31 | 3:26 |
+| 15 | [YouTube](https://www.youtube.com/watch?v=KjyOk3kCAXY) | [يا دارَ عَمرَةَ مِن مُحتَلِّها الجَرَعا](poems/ya-dara-amrata/sources.md) | لَقيط الإِيادي | أسامة النهاري | 56 | 7:08 |
+| 16 | [YouTube](https://www.youtube.com/watch?v=bQM81WCg7LE) | [جَزى اللَّهُ أَفناءَ العَشيرَةِ كُلِّها](poems/jaza-allahu-afnaa/sources.md) | الحُصَين بن الحُمام | أسامة النهاري | 44 | 5:22 |
+| 17 | [YouTube](https://www.youtube.com/watch?v=PwiPbCett0I) | [إِنّي لَمُهدٍ مِن ثَنائي فَقاصِدٌ](poems/inni-lamuhdin/sources.md) | تَأَبَّطَ شَرّاً | أسامة النهاري | 10 | 1:56 |
+| 18 | [YouTube](https://www.youtube.com/watch?v=6PxCodvcdt8) | [تَقولُ سُلَيمى لا تَعَرَّض لِتَلفَةٍ](poems/taqulu-sulayma/sources.md) | عمرو بن بَرّاقة | أسامة النهاري | 18 | 2:26 |
+| 19 | [YouTube](https://www.youtube.com/watch?v=SmT7OBJ_noU) | [أَلا تَسأَلانِ المَرءَ ماذا يُحاوِلُ](poems/ala-tasalan-al-mara/sources.md) | لَبيد بن رَبيعة | أسامة النهاري | 52 | 7:07 |
+| 20 | [YouTube](https://www.youtube.com/watch?v=nGsJSom1s0A) | [وا حَرَّ قَلباهُ مِمَّن قَلبُهُ شَبِمُ](poems/wa-harra-qalbah/sources.md) | المُتَنَبّي | أسامة النهاري | 38 | 6:43 |
+| 21 | [YouTube](https://www.youtube.com/watch?v=bXrqjBDbjxc) | [عيدٌ بِأَيَّةِ حالٍ عُدتَ يا عيدُ](poems/idun-bi-ayyati-halin/sources.md) | المُتَنَبّي | أسامة النهاري | 28 | 4:17 |
+| 22 | [YouTube](https://www.youtube.com/watch?v=an4CZLBYZBE) | [أَيَدري الرَّبعُ أَيَّ دَمٍ أَراقا](poems/a-yadri-al-rabu/sources.md) | المُتَنَبّي | أسامة النهاري | 40 | 5:03 |
+| 23 | [YouTube](https://www.youtube.com/watch?v=B6UOxXpzbGU) | [بِأَبي الشُّموسُ الجانِحاتُ غَوارِبا](poems/bi-abi-al-shumusi/sources.md) | المُتَنَبّي | أسامة النهاري | 40 | 5:59 |
+| 24 | [YouTube](https://www.youtube.com/watch?v=wa6fErcS8MU) | [عَواذِلُ ذاتِ الخالِ فِيَّ حَواسِدُ](poems/awadhilu-dhati-al-khali/sources.md) | المُتَنَبّي | أسامة النهاري | 43 | 6:18 |
+| 25 | [YouTube](https://www.youtube.com/watch?v=EdFxac4cgNo) | [يا أُختَ خَيرِ أَخٍ يا بِنتَ خَيرِ أَبِ](poems/ya-ukhta-khayri-akhin/sources.md) | المُتَنَبّي | أسامة النهاري | 44 | 6:44 |
+| 26 | [YouTube](https://www.youtube.com/watch?v=6lFETTR20ho) | [دَعَوتُكَ لِلجَفنِ القَريحِ المُسَهَّدِ](poems/daawtuka-lil-jafni/sources.md) | أَبو فِراس الحَمداني | أسامة النهاري | 52 | 8:39 |
+| 27 | [YouTube](https://www.youtube.com/watch?v=LtToj4yoqTs) | [بُكاؤُكُما يَشفي وَإِن كانَ لا يُجدي](poems/bukaukuma-yashfi/sources.md) | اِبنُ الرّومي | أسامة النهاري | 41 | 6:34 |
+| 28 | [YouTube](https://www.youtube.com/watch?v=F22dxBvv-3g) | [سينيَّة البُحتُري](poems/siniyyat-al-buhturi/sources.md) | البُحتُري | أسامة النهاري | 56 | 7:34 |
+| 29 | [YouTube](https://www.youtube.com/watch?v=p1FeKCMFlOM) | [شَوقٌ لَهُ بَينَ الأَضالِعِ هاجِسُ](poems/shawqun-lahu-bayna/sources.md) | البُحتُري | أسامة النهاري | 13 | 2:05 |
+| 30 | [YouTube](https://www.youtube.com/watch?v=adxjBezeATM) | [رَحَلوا فَأَيَّةُ عَبرَةٍ لَم تُسكَبِ](poems/rahalu-fa-ayyatu/sources.md) | البُحتُري | أسامة النهاري | 38 | 4:59 |
+| 31 | [YouTube](https://www.youtube.com/watch?v=dY7uMif7RKU) | [فُؤادٌ بِذِكرِ الظّاعِنينَ مُوَكَّلُ](poems/fuadun-bi-dhikri/sources.md) | البُحتُري | أسامة النهاري | 36 | 5:07 |
+| 32 | [YouTube](https://www.youtube.com/watch?v=x1lcAbfKAzA) | [أَلَم يَأنِ أَن تَروى الظِّماءُ الحَوائِمُ](poems/a-lam-yani-an-tarwa/sources.md) | أَبو تَمّام | أسامة النهاري | 35 | 4:55 |
+| 33 | [YouTube](https://www.youtube.com/watch?v=a8VOF9iyZ4s) | [أَصَمَّ بِكَ النّاعي وَإِن كانَ أَسمَعا](poems/asamma-bika-al-nai/sources.md) | أَبو تَمّام | أسامة النهاري | 10 | 1:38 |
+| 34 | [YouTube](https://www.youtube.com/watch?v=l6Pgl4wUrqA) | [عَلى هَذِهِ كانَت تَدورُ النَّوائِبُ](poems/ala-hadhihi-kanat/sources.md) | ديك الجِنّ | أسامة النهاري | 27 | 4:22 |
+| 35 | [YouTube](https://www.youtube.com/watch?v=154dW-ypsXo) | [لِنَدبِكَ أَحزانٌ وَسابِقُ عَبرَةٍ](poems/li-nadbika-ahzan/sources.md) | الحُسَين بن مُطَير | أسامة النهاري | 16 | 3:10 |
+| 36 | [YouTube](https://www.youtube.com/watch?v=d5QlydIgqlU) | [أُجرِرتُ حَبلَ خَليعٍ في الصِّبا غَزِلِ](poems/ajrartu-habla-khaliin/sources.md) | مُسلِم بن الوَليد | أسامة النهاري | 79 | 11:26 |
+| 37 | [YouTube](https://www.youtube.com/watch?v=K3yambtLGB8) | [بَني الحَسَبِ الوَضّاحِ وَالشَّرَفِ الجَمِّ](poems/bani-al-hasabi/sources.md) | أَبو العَلاءِ المَعَرّي | أسامة النهاري | 46 | 7:16 |
+| 38 | [YouTube](https://www.youtube.com/watch?v=iJDo8Bd6XLo) | [حَيِّ الدِّيارَ إِذِ الزَّمانُ زَمانُ](poems/hayyi-al-diyara/sources.md) | أَبو نُواس | أسامة النهاري | 24 | 3:28 |
+| 39 | [YouTube](https://www.youtube.com/watch?v=MXXNXcYIZfs) | [لِمَن طَلَلٌ أُسائِلُهُ](poems/li-man-talalun/sources.md) | أَبو العَتاهِيَة | أسامة الواعظ | 39 | 3:16 |
+| 40 | [YouTube](https://www.youtube.com/watch?v=LFdv6xJItm8) | [وَقائِلَةٍ لَمّا أَرَدتُ وَداعَها](poems/wa-qailatin-lamma/sources.md) | بَهاء الدّين زُهَير | أسامة الواعظ | 9 | 2:37 |
+| 41 | [YouTube](https://www.youtube.com/watch?v=iOTOQG1RVpE) | [الوَطَن](poems/al-watan/sources.md) | أَحمَد شَوقي | أسامة الواعظ | 13 | 1:05 |
+| 42 | [YouTube](https://www.youtube.com/watch?v=ToqUgwIwtKs) | [أَيُّها الوَسمِيُّ زُر نَبتَ الرُّبا](poems/ayyuha-al-wasmiyyu/sources.md) | حافِظ إِبراهيم | أسامة الواعظ | 25 | 2:33 |
+| 43 | [YouTube](https://www.youtube.com/watch?v=uVHgmteha-E) | [في طائِرَة](poems/fi-tairatin/sources.md) | عُمَر أَبو ريشَة | أسامة الواعظ | 15 | 1:54 |
+| 44 | [YouTube](https://www.youtube.com/watch?v=YFzjMEqeW6U) | [أَلَيلَتَنا بِذي حُسُمٍ أَنيري](poems/a-laylatana/sources.md) | المُهَلهِل | عبد الرحمن السعيد | 9 | 1:28 |
+| 45 | [YouTube](https://www.youtube.com/watch?v=vstiLLUIiqE) | [لَيسَ الجَمالُ بِمِئزَرٍ](poems/laysa-al-jamalu/sources.md) | عَمرو بن مَعدي كَرِب | عبد الرحمن السعيد | 17 | 2:08 |
+| 46 | [YouTube](https://www.youtube.com/watch?v=Ahu4NC5cD1U) | [لَولا الحَياءُ لَهاجَني اِستِعبارُ](poems/lawla-al-hayau/sources.md) | جَرير | عبد الرحمن السعيد | 24 | 3:39 |
+| 47 | [YouTube](https://www.youtube.com/watch?v=E5cWzzGcNuI) | [يَقولونَ لي فيكَ اِنقِباضٌ وَإِنَّما](poems/yaquluna-li-fika/sources.md) | القاضي الجُرجاني | عبد الرحمن السعيد | 10 | 1:29 |
+| 48 | [YouTube](https://www.youtube.com/watch?v=r3J5ncyRDSM) | [أَقيدوا القَومَ إِنَّ الظُّل](poems/aqidu-al-qawma/sources.md) | الفِند الزِّمّاني | عبد الرحمن السعيد | 20 | 1:46 |
+| 49 | [YouTube](https://www.youtube.com/watch?v=2oW9D7vAc6E) | [رَغيفُ خُبزٍ يابِسٍ](poems/raghifu-khubzin/sources.md) | أَبو العَتاهِيَة | عبد الرحمن الحمين | 11 | 0:47 |
+| 50 | [YouTube](https://www.youtube.com/watch?v=o4mAnvzye2U) | [المُقَدِّمَةُ الجَزَرِيَّةُ](poems/al-muqaddima-al-jazariyya/sources.md) | اِبن الجَزَرِيّ | خالد الشرفي | 109 | 13:56 |
+
 ## Twenty-four poetry recordings, 24 November 2026
 
 The selection numbers follow the proposal. Durations are for the edited audio served by the player.

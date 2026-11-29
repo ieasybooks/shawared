@@ -1,0 +1,905 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Classical commentaries on al-Mutanabbi"
+  },
+  "title": "Her reproachers envy the beauty-spotted woman for my love",
+  "intro": "Al-Wahidi places this ode to Sayf al-Dawla at a planned march on Kharshana that snow prevented. Al-Mutanabbi moves from love and self-restraint through his mare and solitary ambition to his own distinction as a poet and his patron’s as a commander. The raids, fortresses and captives belong to the perspective of martial praise; the ending claims affection based on recognised merit rather than material comfort. The recording gives all forty-three bayts, including the maxim that one people’s calamities are another people’s gains.",
+  "abyat": {
+    "1": {
+      "sharh": "The women who blame his beloved for loving him are really jealous of her. He claims noble self-restraint: even as her bedfellow, he will not compromise her honour.",
+      "translation": [
+        "Her reproachers envy the beauty-spotted woman for my love;",
+        "the man who lies beside this beauty is indeed noble."
+      ]
+    },
+    "2": {
+      "sharh": "He refuses to touch her clothing despite having the opportunity, and claims the same restraint even towards her dream-image. Qadir, “able”, and raqid, “asleep”, rearrange the same consonants.",
+      "translation": [
+        "He draws his hand from her dress, though he could reach;",
+        "even asleep, he defies desire for her dream-image."
+      ]
+    },
+    "3": {
+      "sharh": "His chosen restraint keeps him distant even when she is physically close. The question exposes the cost of the chastity he has just praised: meeting her cannot cure his longing.",
+      "translation": [
+        "When can love’s burning in the heart be healed",
+        "for her lover, distant even in his nearness?"
+      ]
+    },
+    "4": {
+      "sharh": "He turns on himself: if he fears dishonour whenever they are alone, his attraction to beautiful women condemns him to frustration. The reproach continues the tension between desire and restraint.",
+      "translation": [
+        "If you fear dishonour whenever you are alone,",
+        "why do these beautiful, secluded women captivate you?"
+      ]
+    },
+    "5": {
+      "sharh": "Illness has become his familiar companion, while his doctor and visiting women grow weary of him. Their withdrawal measures how long the suffering has lasted.",
+      "translation": [
+        "Sickness pressed me so long that I grew used to it;",
+        "my doctor and the women visiting tired of my bedside."
+      ]
+    },
+    "6": {
+      "sharh": "His mare recognises his beloved’s house and nickers. He momentarily gives the animal his own nostalgia; the next bayt explains the familiar kindness that makes her remember.",
+      "translation": [
+        "I passed my beloved’s house, and she nickered,",
+        "my mare. Do familiar haunts grieve horses?"
+      ]
+    },
+    "7": {
+      "sharh": "The black mare remembers the place where enslaved attendants gave her thick camel’s milk. The recollection answers the preceding question through an animal’s experience of care.",
+      "translation": [
+        "The black mare does not fail to know the dwelling’s trace,",
+        "where the attendants gave her thick milk from late-lactation camels."
+      ]
+    },
+    "8": {
+      "sharh": "His unnamed ambition sets him against time itself. The pursuing and counter-pursuing nights turn the poem from frustrated love towards struggle and self-assertion.",
+      "translation": [
+        "I set my heart on something, and the nights seem",
+        "to drive me from it, while I drive them back."
+      ]
+    },
+    "9": {
+      "sharh": "He travels without friends able to share his purpose. The maxim makes his isolation a consequence of ambition: the greater the goal, the fewer the helpers.",
+      "translation": [
+        "Alone, without companions, in every town:",
+        "the greater the goal, the fewer the helpers."
+      ]
+    },
+    "10": {
+      "sharh": "His mare supplies the help that human companions cannot. Her own build displays her breeding; another commentary reading takes the signs as wounds proving her experience in battle.",
+      "translation": [
+        "She helps me through ordeal after ordeal,",
+        "a swimming mare whose own form attests her worth."
+      ]
+    },
+    "11": {
+      "sharh": "The mare turns readily with her rider’s thrusts. Her joints resemble the swivelling pins of bridle fittings; al-Wahidi rejects the alternative explanation involving kohl sticks.",
+      "translation": [
+        "She bends to meet the demands of spearfighting, as though",
+        "her joints beneath the lances were swivelling pins."
+      ]
+    },
+    "12": {
+      "sharh": "He takes himself into danger armed with his sword. Battle becomes a watering place from which an unskilled fighter cannot return: the movement in and out carries the image.",
+      "translation": [
+        "I lead myself, an Indian blade in my hand,",
+        "to watering places that release no man who cannot fight."
+      ]
+    },
+    "13": {
+      "sharh": "A strong forearm is useless without the courage that directs the hand. Physical strength depends on the will behind it.",
+      "translation": [
+        "But if the heart will not carry its hand",
+        "through an ordeal, no forearm will carry that hand."
+      ]
+    },
+    "14": {
+      "sharh": "He addresses the conventional two companions of the ode. Everyone claims to be a poet, but he reserves the actual poems for himself and leaves his rivals only the title.",
+      "translation": [
+        "My two friends, I see nothing but poets;",
+        "why are the claims theirs, and the poems mine?"
+      ]
+    },
+    "15": {
+      "sharh": "The turn to praise rests on Sayf al-Dawla’s title, “Sword of the State”. Many blades share the name “sword”, just as many rivals call themselves poets; excellence remains singular.",
+      "translation": [
+        "Do not marvel: swords are many,",
+        "but the Sword of the State today is one."
+      ]
+    },
+    "16": {
+      "sharh": "His noble nature draws this living sword for war; his habitual generosity and forgiveness sheath it. The opposed actions unite martial force and clemency.",
+      "translation": [
+        "His noble nature draws him forth in war;",
+        "his habit of kindness and pardon sheathes him."
+      ]
+    },
+    "17": {
+      "sharh": "Finding everyone below the patron, he imagines time as an assayer who has recognised each person’s value. Rank is presented as the result of merit.",
+      "translation": [
+        "When I saw all men below his station,",
+        "I knew that time assays the worth of men."
+      ]
+    },
+    "18": {
+      "sharh": "The best claimant to the sword is the man who wields it effectively; the bravest most deserves security. The recording uses “security”, an alternative expressly recorded by the commentaries to their main reading “command”.",
+      "translation": [
+        "Most worthy of the sword is he who strikes necks,",
+        "and of safety, he who finds hardships light."
+      ]
+    },
+    "19": {
+      "sharh": "Byzantine lands suffer most from his power, yet the poet claims even their inhabitants acknowledge his greatness. This is the praise-poem’s assertion, not independent testimony from his opponents.",
+      "translation": [
+        "Of God’s lands, those the Byzantines inhabit suffer most",
+        "from this man; yet none there denies your glory."
+      ]
+    },
+    "20": {
+      "sharh": "The raids spread fear so far that even a man beyond Frankish territory cannot sleep. The distant watcher magnifies the reach of the patron’s reputation.",
+      "translation": [
+        "You scattered raids through them until you left them—",
+        "while the eye beyond the Franks stayed wakeful—"
+      ]
+    },
+    "21": {
+      "sharh": "The blood-stained ground resembles mosques with bodies bent in prostration, though they are fallen enemies. The commentaries connect the red stain to perfuming a mosque; the disturbing comparison remains the poet’s martial image.",
+      "translation": [
+        "stained, their people fallen, as though the places were,",
+        "though none were prostrating, mosques."
+      ]
+    },
+    "22": {
+      "sharh": "Their mountain refuges become the swift horses from which he throws them, and his stratagems become spears. Another reading makes their actual horses mountain-like; the preferred reading continues the assault on inaccessible terrain.",
+      "translation": [
+        "You throw them down, their mountains serving as swift mounts;",
+        "you pierce them, your lances made of stratagems."
+      ]
+    },
+    "23": {
+      "sharh": "The enemies hide in hard ground, like black snakes burrowing in earth, but his blows still reach them. The hostile animal comparison belongs to the poem’s depiction of the defeated.",
+      "translation": [
+        "You hew them apart, though they have hidden in hard ground,",
+        "as black snakes inhabit the earth’s belly."
+      ]
+    },
+    "24": {
+      "sharh": "His cavalry surrounds fortresses on mountain summits as necklaces surround necks. Their height becomes part of an image of encirclement rather than protection.",
+      "translation": [
+        "The towering fortresses stand upon the heights,",
+        "your horses necklaces about their necks."
+      ]
+    },
+    "25": {
+      "sharh": "The horses devastate al-Laqan and drive captives from Hanzit to Amid. Mu'jiz Ahmad explains the whiteness as pale captives filling a city of dark stone: the image describes forced captivity, not welcome arrivals.",
+      "translation": [
+        "They swept through them at al-Laqan and drove them away",
+        "at Hanzit, till Amid whitened with captives."
+      ]
+    },
+    "26": {
+      "sharh": "Sabur is reduced to the same ruin as al-Safsaf. Both inhabitants and stonework “taste” death, extending the destruction from human lives to the fortresses themselves.",
+      "translation": [
+        "They joined Sabur to al-Safsaf in ruin, and it fell;",
+        "their people and their boulders tasted death."
+      ]
+    },
+    "27": {
+      "sharh": "The commander advances before dawn, brave, blessed in countenance and devout. Al-Wahidi understands the two coverings as the face-cloth and the mail hanging from his helmet.",
+      "translation": [
+        "Before dawn a fearless man led them through the valley,",
+        "blessed beneath his two face-coverings, devoted to worship."
+      ]
+    },
+    "28": {
+      "sharh": "He wishes for more land and more time because neither can contain his ambitions. “His time” depends on “length” just as “the lands” does: he wants both extended.",
+      "translation": [
+        "A young man craving longer lands and a longer span;",
+        "his hours and destinations are too narrow for him."
+      ]
+    },
+    "29": {
+      "sharh": "His campaigns seem unceasing until winter freezes the river. The exception recalls the commentaries’ occasion for the poem: snow prevented the planned advance.",
+      "translation": [
+        "A man of campaigns, whose swords spare their necks",
+        "only when the Sayhan is frozen."
+      ]
+    },
+    "30": {
+      "sharh": "The poem claims that only women remain, spared from killing for their beauty and taken captive. Their survival is described through the conquerors’ sexual interest, not through their own consent.",
+      "translation": [
+        "None remained except women shielded from the blades",
+        "by dark-tinted lips and rising breasts."
+      ]
+    },
+    "31": {
+      "sharh": "Byzantine dignitaries weep for their captive wives or daughters. The victors call the women unwanted stock, using the language of a market to boast of the scale of their suffering.",
+      "translation": [
+        "The patricians weep for them in the dark,",
+        "while here they lie cast aside, unwanted."
+      ]
+    },
+    "32": {
+      "sharh": "The famous maxim grows out of the captives’ situation: their families’ loss is their captors’ gain. It describes conflicting interests without making the suffering disappear.",
+      "translation": [
+        "Thus have the days judged between their people:",
+        "one people’s calamities are another people’s gains."
+      ]
+    },
+    "33": {
+      "sharh": "The praise reaches a deliberate paradox: even those he kills supposedly love him as though he were giving gifts. The claim expresses admiration for courage, rather than recording the victims’ feelings.",
+      "translation": [
+        "Such is the honour of courage that among them",
+        "you are loved for killing, as though you gave gifts."
+      ]
+    },
+    "34": {
+      "sharh": "The spilled blood boasts of its killer and the frightened heart praises him. Both clauses extend the previous bayt’s imagined honour of falling to a celebrated warrior.",
+      "translation": [
+        "And blood you have spilled takes pride in you,",
+        "and a heart you have terrified gives you praise."
+      ]
+    },
+    "35": {
+      "sharh": "Knowing the paths to courage and generosity does not make everyone follow them. The compliment is that the patron’s own disposition leads him there without pretence.",
+      "translation": [
+        "Everyone sees the paths of courage and generosity,",
+        "but the soul’s nature is the soul’s guide."
+      ]
+    },
+    "36": {
+      "sharh": "If he could add his victims’ lost years to his own, he would live for ever. Al-Wahidi notes the double compliment: immense martial power and a life whose continuance supposedly delights the world.",
+      "translation": [
+        "You plundered lifetimes which, if you possessed them,",
+        "would earn the world congratulations on your immortality."
+      ]
+    },
+    "37": {
+      "sharh": "He becomes the sword of rule and the banner of religion, wielded and fastened by God. Divine backing is the poet’s claim about his patron.",
+      "translation": [
+        "You are the sword of kingship, and God strikes;",
+        "you are religion’s banner, and God binds it."
+      ]
+    },
+    "38": {
+      "sharh": "He tells Sayf al-Dawla, “You are your father,” then explains the resemblance. Abu al-Hayja is the patron’s father; the line does not confuse their identities.",
+      "translation": [
+        "You are Abu al-Hayja ibn Hamdan, his own son:",
+        "a noble child and father resemble one another."
+      ]
+    },
+    "39": {
+      "sharh": "The resemblance passes through successive generations: each ancestor recalls the one before him. The commentaries preserve disagreement over the crowded names, while explaining their place in the praise of inherited virtue.",
+      "translation": [
+        "Hamdan is Hamdun, Hamdun is Harith;",
+        "Harith is Luqman, and Luqman is Rashid."
+      ]
+    },
+    "40": {
+      "sharh": "His family are the caliphate’s defensive fangs; other rulers are superfluous teeth. The bodily comparison claims that their service alone is indispensable.",
+      "translation": [
+        "Those men are all the caliphate’s fangs;",
+        "the other rulers of the lands are surplus teeth."
+      ]
+    },
+    "41": {
+      "sharh": "Sayf al-Dawla combines the sun’s and full moon’s brilliance. Lesser rulers become faint stars whose reproaches cannot change the poet’s allegiance.",
+      "translation": [
+        "I love you, sun and full moon of the age,",
+        "though al-Suha and the Farqadan stars reproach me for you."
+      ]
+    },
+    "42": {
+      "sharh": "He denies that comfort or patronage buys his loyalty. His stated reason is the patron’s outstanding merit, something he cannot find merely by seeking an easier livelihood.",
+      "translation": [
+        "That is because your excellence shines forth,",
+        "not because life with you is comfortable."
+      ]
+    },
+    "43": {
+      "sharh": "A little reasoned affection is worth more than much ignorant attachment. The conclusion presents his loyalty as informed judgement rather than appetite or passing excitement.",
+      "translation": [
+        "A little love grounded in reason is sound;",
+        "much love grounded in ignorance is corrupt."
+      ]
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "عَواذِلُ",
+      "head": "عاذِلَة",
+      "root": "ع ذ ل",
+      "meaning": "Women who reproach or blame; here their supposed advice conceals jealousy."
+    },
+    "1.1.2-3": {
+      "word": "ذاتِ الخالِ",
+      "head": "ذات الخال",
+      "meaning": "“The woman with the beauty spot”: his beloved. Mu'jiz Ahmad also records an interpretation involving proud bearing."
+    },
+    "1.2.2": {
+      "word": "ضَجيعَ",
+      "head": "ضَجيع",
+      "root": "ض ج ع",
+      "meaning": "A bedfellow, someone lying beside another; here the poet himself."
+    },
+    "1.2.3": {
+      "word": "الخَودِ",
+      "head": "خَود",
+      "root": "خ و د",
+      "meaning": "A beautiful, soft-skinned young woman."
+    },
+    "1.2.5": {
+      "word": "لَماجِدُ",
+      "head": "ماجِد",
+      "root": "م ج د",
+      "meaning": "Noble and honourable; the following bayt makes restraint the proof."
+    },
+    "2.2.4": {
+      "word": "طَيفِها",
+      "head": "طَيف",
+      "root": "ط ي ف",
+      "meaning": "The beloved’s apparition in a dream."
+    },
+    "3.1.4": {
+      "word": "لاعِجِ",
+      "head": "لاعِج",
+      "root": "ل ع ج",
+      "meaning": "A searing pain or burning; here the torment of longing."
+    },
+    "3.1.7": {
+      "word": "الحَشا",
+      "head": "حَشا",
+      "root": "ح ش و",
+      "meaning": "The body’s inner parts, imagined as the seat of emotion."
+    },
+    "4.2.2": {
+      "word": "تَتَصَبّاكَ",
+      "head": "تَصَبّى",
+      "root": "ص ب و",
+      "meaning": "Draw you into youthful passion; the commentaries explain the form as captivating the heart."
+    },
+    "4.2.4": {
+      "word": "الخَرائِدُ",
+      "head": "خَريدَة",
+      "root": "خ ر د",
+      "meaning": "Beautiful, secluded women; singular kharida."
+    },
+    "5.1.3": {
+      "word": "السُّقمُ",
+      "head": "سُقم",
+      "root": "س ق م",
+      "meaning": "Illness; here so persistent that the sufferer grows accustomed to it."
+    },
+    "5.2.4": {
+      "word": "وَالعَوائِدُ",
+      "head": "عائِدَة",
+      "root": "ع و د",
+      "meaning": "Women visiting a sick person, not habits or benefits."
+    },
+    "6.1.5": {
+      "word": "فَحَمحَمَت",
+      "head": "حَمحَمَ",
+      "root": "ح م ح م",
+      "meaning": "Nickered: made a low equine sound, softer than a neigh."
+    },
+    "6.2.1": {
+      "word": "جَوادي",
+      "head": "جَواد",
+      "root": "ج و د",
+      "meaning": "My fine, swift horse; jawad can describe either sex, and this animal is a mare."
+    },
+    "6.2.3": {
+      "word": "تُشجي",
+      "head": "أَشجى",
+      "root": "ش ج و",
+      "meaning": "Make sorrowful. The recording gives tushji, from ashja, a valid verb; the commentaries read tashju, from shaja, with the same sense."
+    },
+    "6.2.5": {
+      "word": "المَعاهِدُ",
+      "head": "مَعهَد",
+      "root": "ع ه د",
+      "meaning": "Familiar haunts, places associated with people one has known."
+    },
+    "7.1.3": {
+      "word": "الدَّهماءُ",
+      "head": "دَهماء",
+      "root": "د ه م",
+      "meaning": "The black mare mentioned in the preceding bayt."
+    },
+    "7.1.5": {
+      "word": "رَسمِ",
+      "head": "رَسم",
+      "root": "ر س م",
+      "meaning": "The surviving trace of an abandoned dwelling."
+    },
+    "7.2.2": {
+      "word": "ضَريبَ",
+      "head": "ضَريب",
+      "root": "ض ر ب",
+      "meaning": "Thick milk, formed by adding milkings together and allowing them to thicken."
+    },
+    "7.2.3": {
+      "word": "الشَّولِ",
+      "head": "شائِلَة",
+      "root": "ش و ل",
+      "meaning": "She-camels whose milk has diminished late in lactation; the commentary values this milk."
+    },
+    "7.2.5": {
+      "word": "الوَلائِدُ",
+      "head": "وَليدَة",
+      "root": "و ل د",
+      "meaning": "Enslaved female attendants who gave the mare milk."
+    },
+    "8.1.1": {
+      "word": "أَهُمُّ",
+      "head": "هَمَّ",
+      "root": "ه م م",
+      "meaning": "Set my mind on, intend or resolve to achieve something."
+    },
+    "8.2.1": {
+      "word": "تُطارِدُني",
+      "head": "طارَدَ",
+      "root": "ط ر د",
+      "meaning": "Drive me back or contend with me, as an opponent in a chase."
+    },
+    "9.1.1": {
+      "word": "وَحيدٌ",
+      "head": "وَحيد",
+      "root": "و ح د",
+      "meaning": "Alone, without helpers. The performed nominative is an alternative explicitly recorded by both main commentaries to accusative wahidan."
+    },
+    "9.1.3": {
+      "word": "الخُلّانِ",
+      "head": "خَليل",
+      "root": "خ ل ل",
+      "meaning": "Intimate friends or trusted companions."
+    },
+    "10.1.1": {
+      "word": "وَتُسعِدُني",
+      "head": "أَسعَدَ",
+      "root": "س ع د",
+      "meaning": "Helps or supports me; here it does not simply mean making someone happy."
+    },
+    "10.1.2-3": {
+      "word": "في غَمرَةٍ",
+      "head": "غَمرَة",
+      "root": "غ م ر",
+      "meaning": "An engulfing ordeal; here the dangers of battle."
+    },
+    "10.2.1": {
+      "word": "سَبوحٌ",
+      "head": "سَبوح",
+      "root": "س ب ح",
+      "meaning": "A swift, smooth-running mare, likened to a swimmer."
+    },
+    "10.2.2-5": {
+      "word": "لَها مِنها عَلَيها شَواهِدُ",
+      "meaning": "“She has, from herself, witnesses to herself”: her build attests her breeding; alternatively, battle marks attest her service."
+    },
+    "11.1.1": {
+      "word": "تَثَنّى",
+      "head": "تَثَنّى",
+      "root": "ث ن ي",
+      "meaning": "Bends and turns; a shortened form of tatathanna."
+    },
+    "11.1.4": {
+      "word": "الطِّعانِ",
+      "head": "طِعان",
+      "root": "ط ع ن",
+      "meaning": "Fighting with spears or lances."
+    },
+    "11.2.4": {
+      "word": "مَراوِدُ",
+      "head": "مِروَد",
+      "root": "ر و د",
+      "meaning": "Swivelling metal pins in bridle fittings. Al-Wahidi rejects “kohl sticks” here because the image concerns freely turning joints."
+    },
+    "12.1.3": {
+      "word": "وَالمُهَنَّدُ",
+      "head": "مُهَنَّد",
+      "root": "ه ن د",
+      "meaning": "An Indian blade, or one made in the Indian manner."
+    },
+    "12.2.1": {
+      "word": "مَوارِدَ",
+      "head": "مَورِد",
+      "root": "و ر د",
+      "meaning": "Watering places, used metaphorically for the dangers of combat."
+    },
+    "12.2.3": {
+      "word": "يُصدِرنَ",
+      "head": "أَصدَرَ",
+      "root": "ص د ر",
+      "meaning": "Send someone back from water. The “watering places” do not release an incapable fighter; the final nun marks a feminine plural subject."
+    },
+    "12.2.6": {
+      "word": "يُجالِدُ",
+      "head": "جالَدَ",
+      "root": "ج ل د",
+      "meaning": "Fights at close quarters with a sword."
+    },
+    "14.1.1": {
+      "word": "خَليلَيَّ",
+      "head": "خَليل",
+      "root": "خ ل ل",
+      "meaning": "An address to two friends, the conventional companions of the Arabic ode."
+    },
+    "15.2.2-3": {
+      "word": "سَيفَ الدَّولَةِ",
+      "head": "سَيف الدَّولَة",
+      "meaning": "Sayf al-Dawla, Ali ibn Abd Allah ibn Hamdan, Hamdanid ruler of Aleppo. His title means “Sword of the State”."
+    },
+    "16.1.7": {
+      "word": "مُنتَضٍ",
+      "head": "مُنتَضٍ",
+      "root": "ن ض و",
+      "meaning": "One who draws a sword from its sheath; here his noble disposition draws him for battle."
+    },
+    "16.2.4": {
+      "word": "وَالصَّفحِ",
+      "head": "صَفح",
+      "root": "ص ف ح",
+      "meaning": "Pardon, overlooking an offence."
+    },
+    "16.2.5": {
+      "word": "غامِدُ",
+      "head": "غامِد",
+      "root": "غ م د",
+      "meaning": "One who sheathes a sword; kindness and pardon restrain the patron’s force."
+    },
+    "17.2.5": {
+      "word": "ناقِدُ",
+      "head": "ناقِد",
+      "root": "ن ق د",
+      "meaning": "An assayer of coins, here time imagined as judging human worth."
+    },
+    "18.1.5": {
+      "word": "الطُّلى",
+      "head": "طُليَة",
+      "root": "ط ل ي",
+      "meaning": "Necks or the sides of the neck."
+    },
+    "18.2.1": {
+      "word": "وَبِالأَمنِ",
+      "head": "أَمن",
+      "root": "أ م ن",
+      "meaning": "Safety from enemies. Both commentaries record this performed alternative to their main reading “command” or “authority”."
+    },
+    "19.1.5": {
+      "word": "الرّومُ",
+      "head": "الرّوم",
+      "meaning": "The Byzantines, Sayf al-Dawla’s opponents in the campaigns described here."
+    },
+    "20.1.1": {
+      "word": "شَنَنتَ",
+      "head": "شَنَّ",
+      "root": "ش ن ن",
+      "meaning": "Scattered or poured raids across the land."
+    },
+    "20.2.4": {
+      "word": "الفَرَنجَةِ",
+      "head": "الفَرَنجَة",
+      "meaning": "The Franks and their lands. The commentaries differ over the geography; the line’s point is that fear reaches far beyond them."
+    },
+    "20.2.5": {
+      "word": "ساهِدُ",
+      "head": "ساهِد",
+      "root": "س ه د",
+      "meaning": "Wakeful, unable to sleep; here through fear."
+    },
+    "21.1.1": {
+      "word": "مُخَضَّبَةً",
+      "head": "مُخَضَّبَة",
+      "root": "خ ض ب",
+      "meaning": "Dyed or stained; here Byzantine ground covered with the blood of the fallen."
+    },
+    "22.1.1": {
+      "word": "تُنَكِّسُهُم",
+      "head": "نَكَسَ",
+      "root": "ن ك س",
+      "meaning": "Throw them headlong down from their position."
+    },
+    "22.1.2": {
+      "word": "وَالسّابِقاتُ",
+      "head": "سابِقَة",
+      "root": "س ب ق",
+      "meaning": "Swift horses; their mountain refuges are treated as mounts, though another reading makes their horses resemble mountains."
+    },
+    "22.2.4": {
+      "word": "المَكايِدُ",
+      "head": "مَكيدَة",
+      "root": "ك ي د",
+      "meaning": "Stratagems, imagined as spears that reach the enemy."
+    },
+    "23.1.2": {
+      "word": "هَبراً",
+      "head": "هَبر",
+      "root": "ه ب ر",
+      "meaning": "Hewing blows that cut flesh away from the body."
+    },
+    "23.1.5": {
+      "word": "الكُدى",
+      "head": "كُديَة",
+      "root": "ك د ي",
+      "meaning": "Hard ground or rocky elevations, here places where fugitives conceal themselves in shelters or pits."
+    },
+    "23.2.5": {
+      "word": "الأَساوِدُ",
+      "head": "أَسوَد",
+      "root": "س و د",
+      "meaning": "Black snakes; singular aswad."
+    },
+    "24.1.3": {
+      "word": "المُشمَخِرّاتُ",
+      "head": "مُشمَخِرّ",
+      "root": "ش م خ ر",
+      "meaning": "Lofty or towering, describing the fortresses."
+    },
+    "24.1.5": {
+      "word": "الذُّرى",
+      "head": "ذُروَة",
+      "root": "ذ ر و",
+      "meaning": "Mountain tops or summits; plural of dhurwa."
+    },
+    "25.1.1": {
+      "word": "عَصَفنَ",
+      "head": "عَصَفَ",
+      "root": "ع ص ف",
+      "meaning": "Swept through and devastated; the subject is the cavalry."
+    },
+    "25.1.4": {
+      "word": "اللُّقانِ",
+      "head": "اللُّقان",
+      "meaning": "Al-Laqan, a locality in Byzantine territory named in the campaign account."
+    },
+    "25.2.1": {
+      "word": "بِهِنزيطَ",
+      "head": "هِنزيط",
+      "meaning": "Hanzit, beyond Amid in Mu'jiz Ahmad. The recording sounds closer to Harnit, but its consonants remain uncertain; the edition keeps the attested place name."
+    },
+    "25.2.4": {
+      "word": "بِالسَّبيِ",
+      "head": "سَبي",
+      "root": "س ب ي",
+      "meaning": "War captives; the commentaries describe women and boys forcibly brought back by the army."
+    },
+    "25.2.5": {
+      "word": "آمِدُ",
+      "head": "آمِد",
+      "meaning": "Amid, Diyarbakir. Mu'jiz Ahmad explains its “whitening” through pale captives among its dark stone buildings."
+    },
+    "26.1.2": {
+      "word": "بِالصَّفصافِ",
+      "head": "الصَّفصاف",
+      "meaning": "Al-Safsaf, a Byzantine fortress said by the commentaries to have been demolished by Sayf al-Dawla."
+    },
+    "26.1.3": {
+      "word": "سابورَ",
+      "head": "سابور",
+      "meaning": "Sabur, a fortress paired with al-Safsaf in destruction; Ibn al-Iflili spells it Shabur."
+    },
+    "26.1.4": {
+      "word": "فَانهَوى",
+      "head": "اِنهَوى",
+      "root": "ه و ي",
+      "meaning": "Fell from a height; al-Wahidi notes the unusual formation of this verb from intransitive hawa."
+    },
+    "26.2.2": {
+      "word": "الرَّدى",
+      "head": "رَدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "26.2.4": {
+      "word": "وَالجَلامِدُ",
+      "head": "جَلمَد",
+      "root": "ج ل م د",
+      "meaning": "Hard boulders, here the fortresses’ stonework."
+    },
+    "27.1.1": {
+      "word": "وَغَلَّسَ",
+      "head": "غَلَّسَ",
+      "root": "غ ل س",
+      "meaning": "Travelled in the darkness just before dawn."
+    },
+    "27.1.5": {
+      "word": "مُشَيَّعٌ",
+      "head": "مُشَيَّع",
+      "root": "ش ي ع",
+      "meaning": "Fearless or stout-hearted; not someone being seen off at departure."
+    },
+    "27.2.4": {
+      "word": "اللِّثامَينِ",
+      "head": "لِثام",
+      "root": "ل ث م",
+      "meaning": "Two face-coverings: al-Wahidi identifies the ordinary face-cloth and the mail hanging from a helmet."
+    },
+    "28.1.5": {
+      "word": "وَوَقتِهِ",
+      "head": "وَقت",
+      "root": "و ق ت",
+      "meaning": "Genitive, coordinated with “the lands”: he desires both longer lands and longer time. Mu'jiz Ahmad explicitly explains this construction. The sound favours a nominative vowel; the edition restores the genitive required by that coordination."
+    },
+    "29.1.4": {
+      "word": "تُغِبُّ",
+      "head": "أَغَبَّ",
+      "root": "غ ب ب",
+      "meaning": "Pause or stay away; his swords cease attacking only because of winter."
+    },
+    "29.2.3": {
+      "word": "وَسَيحانُ",
+      "head": "سَيحان",
+      "meaning": "Sayhan, a river in Byzantine territory whose freezing marks severe winter; no exact modern identification is asserted here."
+    },
+    "30.1.7": {
+      "word": "الظُّبا",
+      "head": "ظُبَة",
+      "root": "ظ ب ي",
+      "meaning": "The cutting edges of swords; singular zuba."
+    },
+    "30.2.1": {
+      "word": "لَمى",
+      "head": "لَمى",
+      "root": "ل م ي",
+      "meaning": "A dark or dusky tint in the lips, conventionally admired in love poetry."
+    },
+    "30.2.3": {
+      "word": "وَالثُّدِيُّ",
+      "head": "ثَدي",
+      "root": "ث د ي",
+      "meaning": "Breasts, part of the poem’s description of the beauty for which women are spared killing."
+    },
+    "30.2.4": {
+      "word": "النَّواهِدُ",
+      "head": "ناهِد",
+      "root": "ن ه د",
+      "meaning": "Rising or prominent, describing breasts."
+    },
+    "31.1.3": {
+      "word": "البَطاريقُ",
+      "head": "بِطريق",
+      "meaning": "Patricians: Byzantine dignitaries or commanders, here the captives’ high-ranking relatives."
+    },
+    "31.1.5": {
+      "word": "الدُّجى",
+      "head": "دُجى",
+      "root": "د ج و",
+      "meaning": "The darkness of night."
+    },
+    "31.2.4": {
+      "word": "كَواسِدُ",
+      "head": "كاسِد",
+      "root": "ك س د",
+      "meaning": "Unwanted or unsold, comparing the captives to goods without buyers; this is the conquerors’ degrading description."
+    },
+    "32.1.1": {
+      "word": "بِذا",
+      "meaning": "“By this” or “thus”: referring to the different fortunes of the victors and the captives’ families."
+    },
+    "33.2.3": {
+      "word": "مَوموقٌ",
+      "head": "مَوموق",
+      "root": "و م ق",
+      "meaning": "Loved or cherished, from wamiqa, to love."
+    },
+    "33.2.5": {
+      "word": "شاكِدُ",
+      "head": "شاكِد",
+      "root": "ش ك د",
+      "meaning": "A giver who bestows freely, without repaying a previous favour."
+    },
+    "34.2.3": {
+      "word": "رُعتَهُ",
+      "head": "راعَ",
+      "root": "ر و ع",
+      "meaning": "Frightened or terrified it."
+    },
+    "35.1.3": {
+      "word": "طُرقَ",
+      "head": "طَريق",
+      "root": "ط ر ق",
+      "meaning": "Ways or paths to courage and generosity. The plural is contracted to turq, as the metre and printed witness require."
+    },
+    "35.1.5": {
+      "word": "وَالنَّدى",
+      "head": "نَدى",
+      "root": "ن د ي",
+      "meaning": "Generosity and giving, not morning dew."
+    },
+    "37.1.2": {
+      "word": "حُسامُ",
+      "head": "حُسام",
+      "root": "ح س م",
+      "meaning": "A keen-edged sword, the patron’s image as defender of rule."
+    },
+    "37.2.2": {
+      "word": "لِواءُ",
+      "head": "لِواء",
+      "root": "ل و ي",
+      "meaning": "A military standard fastened for a commander, here an image of defending religion."
+    },
+    "38.1.2-3": {
+      "word": "أَبو الهَيجا",
+      "head": "أَبو الهَيجاء",
+      "meaning": "Abu al-Hayja, Abd Allah ibn Hamdan, Sayf al-Dawla’s father. The final hamza of his title is shortened for the metre."
+    },
+    "38.1.5": {
+      "word": "حَمدانَ",
+      "head": "حَمدان",
+      "meaning": "Hamdan, Sayf al-Dawla’s grandfather and Abu al-Hayja’s father."
+    },
+    "39.1.1": {
+      "word": "وَحَمدانُ",
+      "head": "حَمدان",
+      "meaning": "Hamdan, the patron’s grandfather, here likened to his own father Hamdun in merit."
+    },
+    "39.1.2": {
+      "word": "حَمدونُ",
+      "head": "حَمدون",
+      "meaning": "Hamdun, Hamdan’s father in the genealogy given by the commentaries."
+    },
+    "39.1.4": {
+      "word": "حارِثُ",
+      "head": "حارِث",
+      "meaning": "Harith, an ancestor in the genealogy, part of the repeated father-and-son comparison."
+    },
+    "39.2.2": {
+      "word": "لُقمانُ",
+      "head": "لُقمان",
+      "meaning": "Luqman, an ancestor of Sayf al-Dawla named here, not Luqman the sage."
+    },
+    "39.2.4": {
+      "word": "راشِدُ",
+      "head": "راشِد",
+      "meaning": "Rashid, the last ancestor named in this bayt."
+    },
+    "40.1.2-3": {
+      "word": "أَنيابُ الخِلافَةِ",
+      "meaning": "“The caliphate’s fangs”: the family’s protective strength, like an animal’s defensive teeth."
+    },
+    "40.2.2": {
+      "word": "أَملاكِ",
+      "head": "مَلِك",
+      "root": "م ل ك",
+      "meaning": "Kings or rulers, not possessions."
+    },
+    "40.2.4": {
+      "word": "الزَّوائِدُ",
+      "head": "زائِدَة",
+      "root": "ز ي د",
+      "meaning": "Superfluous teeth, the comparison used for other rulers."
+    },
+    "41.2.4": {
+      "word": "السُّهى",
+      "head": "السُّها",
+      "meaning": "Al-Suha, the faint star Alcor in the Great Bear, used for something barely visible. Al-Wahidi’s witness spells the final vowel with alif maqsura."
+    },
+    "41.2.5": {
+      "word": "وَالفَراقِدُ",
+      "head": "الفَرقَدان",
+      "meaning": "The Farqadan: two stars in the Little Bear. The plural may stand for the pair or include the stars around them."
+    },
+    "42.1.5": {
+      "word": "باهِرٌ",
+      "head": "باهِر",
+      "root": "ب ه ر",
+      "meaning": "Dazzling, conspicuous and surpassing."
+    },
+    "42.2.5": {
+      "word": "بارِدُ",
+      "head": "بارِد",
+      "root": "ب ر د",
+      "meaning": "Pleasant and comfortable, not cold in temperature."
+    },
+    "31.1.1": {
+      "word": "تُبَكّي",
+      "head": "بَكّى",
+      "root": "ب ك ي",
+      "meaning": "Weep or lament repeatedly. This is the doubled verb tubakki; the metre, printed witness and word-level phone evidence support it."
+    }
+  }
+}
