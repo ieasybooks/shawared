@@ -1,0 +1,552 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Early rain, visit the plants upon the hills",
+  "intro": "Hafiz Ibrahim's diwan places this poem at a 1916 benefit held by the Syrian Union Society at the Sultanic Opera House for Syrian students at al-Azhar. Rain, flowers and birdsong open the poem, before the desire for song reveals an escape from news of the First World War. A catalogue of destruction leads to a reminder of the audience's relative security, preparing an appeal for generosity. Osama al-Waaedh recites the first twenty-five of thirty bayts, stopping before the five that explicitly request aid.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Early rain, visit the plants upon the hills;",
+        "reach the flower garden before dawn."
+      ],
+      "sharh": "He asks the early rain to reach the garden before dawn. This gentle setting will contrast with the war reports that trouble him."
+    },
+    "2": {
+      "translation": [
+        "Greet it, and scatter on its flower cups",
+        "clear drops of water resembling pearls."
+      ],
+      "sharh": "The rain greets the garden with pearl-like droplets. The flowers' coverings become vessels for this welcome offering."
+    },
+    "3": {
+      "translation": [
+        "Flowers, wake from slumber,",
+        "and take your morning draught of wine never pressed,"
+      ],
+      "sharh": "The flowers are invited to a morning drink. Calling it wine that was never pressed marks the image as a fancy about rainwater."
+    },
+    "4": {
+      "translation": [
+        "of nectar whose mother is a morning cloud,",
+        "driven through darkness by the breeze before dawn."
+      ],
+      "sharh": "The cloud is imagined as the rain's mother. A predawn breeze brings it through the darkness to nourish the flowers."
+    },
+    "5": {
+      "translation": [
+        "Breathe sweet fragrance through the garden;",
+        "perhaps it will wake the dwellers in the trees."
+      ],
+      "sharh": "The flowers' scent is asked to awaken the birds. Rain, blossom and birdsong form a chain leading towards the consolation he seeks."
+    },
+    "6": {
+      "translation": [
+        "I long for a resonant singer",
+        "to comfort me, now the night companions have slept."
+      ],
+      "sharh": "With his human companions asleep, he wants a bird's resonant song. The garden scene now reveals a lonely listener at its centre."
+    },
+    "7": {
+      "translation": [
+        "Sing on, bird; is there none to help?",
+        "Long wakefulness has worn me thin."
+      ],
+      "sharh": "He asks for help in the form of song. Wakefulness has become exhausting, and the bird is treated as a companion in his distress."
+    },
+    "8": {
+      "translation": [
+        "Rise, flap, sing at dawn, coo and lament;",
+        "sing us the inherited lore of Ishaq."
+      ],
+      "sharh": "A series of commands makes the bird a complete performer. Invoking Ishaq al-Mawsili playfully links its song to the classical musical tradition."
+    },
+    "9": {
+      "translation": [
+        "Dawn has appeared; you have accustomed me",
+        "to your singing whenever dawn appears."
+      ],
+      "sharh": "The bird's dawn song is an established comfort. Repeating “dawn” makes the request sound like a reminder of a familiar promise."
+    },
+    "10": {
+      "translation": [
+        "Sing; how many kindnesses I owe you",
+        "that lifted my sorrows and troubled thoughts."
+      ],
+      "sharh": "The bird's song counts as a kindness because it has relieved his grief before. The request rests on remembered consolation."
+    },
+    "11": {
+      "translation": [
+        "Pierce my hearing with something other than news",
+        "that pierces, bloodies and deafens the ear."
+      ],
+      "sharh": "He wants birdsong to displace the war news. The repeated piercing of the ear contrasts an arresting sound with reports that wound and deafen."
+    },
+    "12": {
+      "translation": [
+        "Every day a report reaches us",
+        "with some strange, terrible lesson."
+      ],
+      "sharh": "Each day's report brings another dreadful example. The coming catalogue makes these lessons concrete in the collapse of nations and lives."
+    },
+    "13": {
+      "translation": [
+        "Nations perish, their foundations give way;",
+        "thrones and royal seats come tumbling down."
+      ],
+      "sharh": "War destroys political foundations as well as people. Thrones and royal seats stand for the authority that once seemed secure."
+    },
+    "14": {
+      "translation": [
+        "Armies meet armies",
+        "like torrents rushing down a slope."
+      ],
+      "sharh": "The massed armies rush together like floodwater. The comparison stresses force and momentum rather than disciplined control."
+    },
+    "15": {
+      "translation": [
+        "Men race one another towards death,",
+        "heedless whether it is absent or close at hand."
+      ],
+      "sharh": "The soldiers seem indifferent to the presence of death. Their reckless eagerness prepares the unsettling comparison with children at play."
+    },
+    "16": {
+      "translation": [
+        "Whoever saw them in their battles would think them",
+        "children hurrying off to play at ball."
+      ],
+      "sharh": "The soldiers' eagerness resembles children rushing to a ball game. The playful image makes the deadly stakes more disturbing."
+    },
+    "17": {
+      "translation": [
+        "Grinding wars, whenever quenched,",
+        "flare up again with blazing fire."
+      ],
+      "sharh": "War both grinds people down and burns them. Repeated flare-ups deny the prospect of lasting relief."
+    },
+    "18": {
+      "translation": [
+        "The heavens cry out at their horrors;",
+        "the sun and moon seek refuge from them."
+      ],
+      "sharh": "The celestial world is personified as terrified. Sun and moon seek shelter from destruction that seems to reach beyond the earth."
+    },
+    "19": {
+      "translation": [
+        "On earth, in the air, upon the highest peaks,",
+        "on the swelling sea and along the rivers."
+      ],
+      "sharh": "The repeated locations spread war across land, air and water. Their accumulation suggests that no environment offers escape."
+    },
+    "20": {
+      "translation": [
+        "They have ravaged humankind almost",
+        "to extinction before humanity's appointed day."
+      ],
+      "sharh": "The destruction seems capable of ending humanity before its appointed end. This is the climax of the poem's catalogue of wartime horrors."
+    },
+    "21": {
+      "translation": [
+        "Press on, then thank God",
+        "for safety and a peaceful dwelling."
+      ],
+      "sharh": "He turns from the horrors abroad to his audience. Gratitude for their relative safety prepares the appeal for generosity in the complete poem."
+    },
+    "22": {
+      "translation": [
+        "The blessing of safety—how can you grasp",
+        "the blessing of safety when calamity darkens?"
+      ],
+      "sharh": "Repeated mention of safety gives it the weight of a blessing easily taken for granted. The threatening image of a darkening calamity supplies the contrast."
+    },
+    "23": {
+      "translation": [
+        "Thank Egypt's sultan, and thank",
+        "His Excellency, whose deeds deserve praise."
+      ],
+      "sharh": "The praise belongs to the public benefit's ceremonial setting. He credits Egypt's ruler and premier within his contrast between local security and suffering abroad."
+    },
+    "24": {
+      "translation": [
+        "We live a life whose lesser comforts",
+        "war-stricken nations in the West would wish for."
+      ],
+      "sharh": "He measures the audience's comfort against European wartime misery. Even less than their present security would be welcome to those suffering there."
+    },
+    "25": {
+      "translation": [
+        "They long for a single sleep in happiness,",
+        "untouched by the nights' assaults of grief."
+      ],
+      "sharh": "A peaceful sleep becomes the emblem of what war has taken away. The recording ends here; the printed poem next asks for aid to Syrian students affected by the war."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "الوَسمِيُّ",
+      "head": "الوَسمِيّ",
+      "root": "و س م",
+      "meaning": "The early rain that marks the ground with new growth; the diwan's note calls it the first rain of spring."
+    },
+    "1.1.5": {
+      "word": "الرُّبا",
+      "head": "رُبا",
+      "root": "ر ب و",
+      "meaning": "Hills or rises in the ground."
+    },
+    "2.1.4": {
+      "word": "أَكمامِهِ",
+      "head": "أَكمام",
+      "root": "ك م م",
+      "meaning": "The coverings enclosing flower buds."
+    },
+    "2.2.2": {
+      "word": "نِطافِ",
+      "head": "نِطاف",
+      "root": "ن ط ف",
+      "meaning": "Clear drops of water."
+    },
+    "2.2.5": {
+      "word": "الدُّرَر",
+      "head": "دُرَر",
+      "meaning": "Pearls, compared to the shining raindrops."
+    },
+    "3.1.5": {
+      "word": "سِنَةٍ",
+      "head": "سِنَة",
+      "root": "و س ن",
+      "meaning": "Drowsiness, the onset of sleep."
+    },
+    "3.2.1": {
+      "word": "وَاصطَبِح",
+      "head": "اِصطَبِح",
+      "root": "ص ب ح",
+      "meaning": "Take a morning drink; the flowers' rainwater is imagined as morning wine."
+    },
+    "3.2.5": {
+      "word": "تُعتَصَر",
+      "head": "اِعتَصَرَ",
+      "root": "ع ص ر",
+      "meaning": "Be pressed to extract juice; the negative signals rainwater rather than wine from grapes."
+    },
+    "4.1.2": {
+      "word": "رَحيقٍ",
+      "head": "رَحيق",
+      "root": "ر ح ق",
+      "meaning": "Pure wine, used metaphorically for the rainwater."
+    },
+    "4.1.4": {
+      "word": "غادِيَةٌ",
+      "head": "غادِيَة",
+      "root": "غ د و",
+      "meaning": "A morning raincloud."
+    },
+    "4.2.3": {
+      "word": "الدُّجى",
+      "head": "دُجى",
+      "root": "د ج و",
+      "meaning": "The darkness of night."
+    },
+    "4.2.4": {
+      "word": "رَوحُ",
+      "head": "رَوح",
+      "root": "ر و ح",
+      "meaning": "A breeze or wind; not ruh, “spirit”."
+    },
+    "5.1.1": {
+      "word": "وَانفَحِ",
+      "head": "اِنفَح",
+      "root": "ن ف ح",
+      "meaning": "Waft or spread a sweet scent."
+    },
+    "5.1.3": {
+      "word": "بِنَشرٍ",
+      "head": "نَشر",
+      "root": "ن ش ر",
+      "meaning": "With a wafting fragrance."
+    },
+    "5.2.1": {
+      "word": "عَلَّهُ",
+      "head": "عَلَّ",
+      "root": "ع ل ل",
+      "meaning": "Perhaps, in the hope that the scent will wake the birds."
+    },
+    "5.2.3-4": {
+      "word": "سُكّانَ الشَّجَر",
+      "head": "سُكّان الشَّجَر",
+      "meaning": "The birds that live in the trees."
+    },
+    "6.1.5-6": {
+      "word": "ذي غُنَّةٍ",
+      "head": "ذو غُنَّة",
+      "meaning": "A bird with a resonant, melodious voice. Both printings have ila dhi, supported by independent phones and metre; the initial transcripts compress it to li-dhi."
+    },
+    "6.2.5": {
+      "word": "السَّمَر",
+      "head": "سَمَر",
+      "root": "س م ر",
+      "meaning": "The night companions, those who converse after dark."
+    },
+    "7.1.1": {
+      "word": "إيهِ",
+      "head": "إيهِ",
+      "meaning": "“Go on”: a request for the bird to continue singing."
+    },
+    "7.1.6": {
+      "word": "مُسعِدٍ",
+      "head": "مُسعِد",
+      "root": "س ع د",
+      "meaning": "A helper or sympathetic companion."
+    },
+    "7.2.3": {
+      "word": "شَفَّني",
+      "head": "شَفَّ",
+      "root": "ش ف ف",
+      "meaning": "Wore me thin, weakened me."
+    },
+    "8.1.2": {
+      "word": "وَصَفِّق",
+      "head": "صَفِّق",
+      "root": "ص ف ق",
+      "meaning": "Beat your wings; the addressee is a bird, not a clapping audience."
+    },
+    "8.1.3": {
+      "word": "وَاستَحِر",
+      "head": "اِستَحِر",
+      "root": "س ح ر",
+      "meaning": "Sing before dawn; the diwan's note explains it as a bird's predawn song."
+    },
+    "8.1.4": {
+      "word": "وَاسجَع",
+      "head": "اِسجَع",
+      "root": "س ج ع",
+      "meaning": "Coo or repeat a melodious call, like a dove."
+    },
+    "8.1.5": {
+      "word": "وَنُح",
+      "head": "نُح",
+      "root": "ن و ح",
+      "meaning": "Make a mournful call, like lamentation."
+    },
+    "8.2.3": {
+      "word": "إِسحاقَ",
+      "head": "إِسحاق",
+      "meaning": "Ishaq ibn Ibrahim al-Mawsili, the Abbasid singer and musician; the bird is asked to imitate his art."
+    },
+    "8.2.4-5": {
+      "word": "مَأثورَ الخَبَر",
+      "head": "مَأثور الخَبَر",
+      "meaning": "The transmitted lore and songs; birdsong becomes a performance inherited from an earlier musician."
+    },
+    "10.1.6": {
+      "word": "يَدٍ",
+      "head": "يَد",
+      "root": "ي د ي",
+      "meaning": "A kindness or favour, referring to the relief brought by song."
+    },
+    "10.2.1": {
+      "word": "سَرَتِ",
+      "head": "سَرا",
+      "root": "س ر و",
+      "meaning": "Lifted or dispelled; those kindnesses relieved his sorrows."
+    },
+    "10.2.2": {
+      "word": "الأَشجانَ",
+      "head": "أَشجان",
+      "root": "ش ج ن",
+      "meaning": "Griefs and anxieties."
+    },
+    "11.2.4": {
+      "word": "فَوَقَر",
+      "head": "وَقَرَ",
+      "root": "و ق ر",
+      "meaning": "Deafened or dulled the ear, an exaggeration of the effect of war reports."
+    },
+    "12.1.3": {
+      "word": "نَبَأَةٌ",
+      "head": "نَبَأَة",
+      "root": "ن ب أ",
+      "meaning": "A sound or a report reaching the listener; here, recurring news of war."
+    },
+    "12.1.4": {
+      "word": "تَطرُقُنا",
+      "head": "طَرَقَ",
+      "root": "ط ر ق",
+      "meaning": "Comes upon us, arrives unexpectedly."
+    },
+    "12.2.4": {
+      "word": "العِبَر",
+      "head": "عِبَر",
+      "root": "ع ب ر",
+      "meaning": "Events that furnish lessons or warnings."
+    },
+    "13.1.4": {
+      "word": "تَهي",
+      "head": "وَهى",
+      "root": "و ه ي",
+      "meaning": "Weaken, give way."
+    },
+    "13.2.2": {
+      "word": "تَتَهاوى",
+      "head": "تَهاوى",
+      "root": "ه و ي",
+      "meaning": "Come tumbling down."
+    },
+    "13.2.3": {
+      "word": "وَسُرُر",
+      "head": "سُرُر",
+      "root": "س ر ر",
+      "meaning": "Royal seats or couches, paired with thrones as signs of power."
+    },
+    "14.2.2": {
+      "word": "دَفَقَت",
+      "head": "دَفَقَ",
+      "root": "د ف ق",
+      "meaning": "Poured or rushed forcefully."
+    },
+    "15.1.3": {
+      "word": "لِلرَّدى",
+      "head": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Towards death and destruction."
+    },
+    "16.1.4": {
+      "word": "وَغاها",
+      "head": "وَغى",
+      "root": "و غ ي",
+      "meaning": "Their battles; originally the clamour of fighting."
+    },
+    "16.1.5": {
+      "word": "خالَها",
+      "head": "خالَ",
+      "root": "خ ي ل",
+      "meaning": "Thought them, took them to be."
+    },
+    "16.2.2": {
+      "word": "خَفَّت",
+      "head": "خَفَّ",
+      "root": "خ ف ف",
+      "meaning": "Hurried eagerly and lightly."
+    },
+    "16.2.5": {
+      "word": "الأُكَر",
+      "head": "أُكَر",
+      "meaning": "Balls used in games; the plural of kura."
+    },
+    "17.2.3": {
+      "word": "لَظاها",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "Its blazing flame."
+    },
+    "17.2.4": {
+      "word": "وَاستَعَر",
+      "head": "اِستَعَرَ",
+      "root": "س ع ر",
+      "meaning": "Flared up, burned fiercely."
+    },
+    "18.1.2": {
+      "word": "الأَفلاكُ",
+      "head": "أَفلاك",
+      "root": "ف ل ك",
+      "meaning": "The celestial spheres, personified as crying out at the war."
+    },
+    "19.1.2": {
+      "word": "الثَّرى",
+      "head": "ثَرى",
+      "root": "ث ر ي",
+      "meaning": "Earth or soil; here, the land theatres of war."
+    },
+    "19.1.6-7": {
+      "word": "شُمِّ الذُّرى",
+      "head": "شُمّ الذُّرى",
+      "meaning": "Lofty summits; the diwan's note also points to high structures."
+    },
+    "19.2.2": {
+      "word": "عُبابِ",
+      "head": "عُباب",
+      "root": "ع ب ب",
+      "meaning": "The swelling mass or surge of the sea."
+    },
+    "20.2.2": {
+      "word": "يَبيدوا",
+      "head": "بادَ",
+      "root": "ب ي د",
+      "meaning": "Perish, become extinct."
+    },
+    "20.2.4-5": {
+      "word": "ميعادِ البَشَر",
+      "head": "ميعاد البَشَر",
+      "meaning": "Humanity's appointed end; war seems close to bringing it forward."
+    },
+    "21.1.1": {
+      "word": "فَاصمُدوا",
+      "head": "اُصمُد",
+      "root": "ص م د",
+      "meaning": "Press on or proceed; the diwan explains samd as heading towards something and, by extension, travelling."
+    },
+    "22.2.4": {
+      "word": "الخَطبُ",
+      "head": "خَطب",
+      "root": "خ ط ب",
+      "meaning": "A grave calamity or momentous event."
+    },
+    "22.2.5": {
+      "word": "اِكفَهَرَّ",
+      "head": "اِكفَهَرَّ",
+      "root": "ك ف ه ر",
+      "meaning": "Darkened or grew forbidding, as though calamity had a scowling face."
+    },
+    "23.1.2-3": {
+      "word": "سُلطانَ مِصرَ",
+      "head": "سُلطان مِصر",
+      "meaning": "Husayn Kamil, Sultan of Egypt at the time of the benefit in 1916."
+    },
+    "23.2.1-2": {
+      "word": "صاحِبَ الدَّولَةِ",
+      "head": "صاحِب الدَّولَة",
+      "meaning": "His Excellency: the premier, identified in the diwan's note as Husayn Rushdi Pasha."
+    },
+    "23.2.3-4": {
+      "word": "مَحمودَ الأَثَر",
+      "head": "مَحمود الأَثَر",
+      "meaning": "Praiseworthy in his deeds and their effect; this is a description, not a man named Mahmud."
+    },
+    "24.1.5": {
+      "word": "دونَهُ",
+      "head": "دون",
+      "meaning": "Something less comfortable than this way of life."
+    },
+    "25.1.2": {
+      "word": "هَجعَةً",
+      "head": "هَجعَة",
+      "root": "ه ج ع",
+      "meaning": "A sleep, a period of rest."
+    },
+    "25.1.4": {
+      "word": "غِبطَةٍ",
+      "head": "غِبطَة",
+      "root": "غ ب ط",
+      "meaning": "Happiness and contentment free from fear."
+    },
+    "25.2.2": {
+      "word": "تُساوِرها",
+      "head": "ساوَرَ",
+      "root": "س و ر",
+      "meaning": "Assault or spring upon it; the nights are imagined as an attacking enemy."
+    },
+    "25.2.4": {
+      "word": "بِالكَدَر",
+      "head": "كَدَر",
+      "root": "ك د ر",
+      "meaning": "With grief and trouble that spoil life's tranquillity."
+    },
+    "9.1.1": {
+      "word": "ظَهَرَ",
+      "head": "ظَهَرَ",
+      "root": "ظ ه ر",
+      "meaning": "Appeared, rose. The diwan has zahara; the recording's first consonant is indistinct and the short transcriptions render it as w. The printed word is retained for its coherent sense."
+    }
+  }
+}
