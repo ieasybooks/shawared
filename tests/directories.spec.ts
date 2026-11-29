@@ -96,17 +96,35 @@ test("reciters sort by recordings, including two performances of the same poem",
     const c: Catalog = await response.json();
     const poem = c.poems.find((p) => p.recitations.some((r) => r.reciter === "abd-al-rahman-al-humayn"))!;
     const recording = poem.recitations.find((r) => r.reciter === "abd-al-rahman-al-humayn")!;
-    poem.recitations.push({ ...recording, id: "second-performance" });
+    const other = c.poems.find((p) => p.id !== poem.id)!;
+    c.poems = [
+      { ...poem, recitations: [recording] },
+      {
+        ...other,
+        recitations: [
+          { ...recording, reciter: "osama-alwaaedh" },
+          { ...recording, reciter: "osama-alwaaedh", id: "second-performance" },
+        ],
+      },
+    ];
+    // Equal poem counts make sorting by distinct poems choose the wrong leader.
+    c.reciters = {
+      "abd-al-rahman-al-humayn": { ...c.reciters["abd-al-rahman-al-humayn"]!, poems: 1 },
+      "osama-alwaaedh": { ...c.reciters["osama-alwaaedh"]!, poems: 1 },
+    };
     await route.fulfill({ response, json: c });
   });
   await page.goto("/en/reciters");
   await waitForApp(page);
   const rows = page.locator('a[href^="/en/reciters/"]');
+  await expect(rows).toHaveCount(2);
   await expect(rows.first()).toContainText("Abd al-Rahman al-Humayn");
-  await expect(rows.first()).toContainText("4 recordings");
+  await expect(rows.first()).toContainText("1 recording");
+  await expect(rows.last()).toContainText("2 recordings");
   await page.getByRole("button", { name: "Alphabetical" }).click();
   await page.getByRole("radio", { name: "By recording count" }).click();
   await expect(rows.first()).toContainText("Osama Al-Waaedh");
+  await expect(rows.first()).toContainText("2 recordings");
 });
 
 test("the poem opens its rhyme and meter, and both indexes sort", async ({ page, request }, info) => {
