@@ -1,0 +1,389 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Beauty is not a waistcloth",
+  "intro": "Amr ibn Ma'di Karib begins by denying that beauty lies in clothing, then locates worth in character and readiness for hardship. His armour and horse lead into a confrontation with the enemy leader when the women are in danger. He ends with the companions he has buried and the solitude of surviving them. Abd al-Rahman al-Saeed recites all seventeen bayts in Muta' al-Tarabishi's collected edition; several words run across the metrical half-line boundary.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Beauty is not a waistcloth—",
+        "know this—even with a mantle round you."
+      ],
+      "sharh": "He rejects clothing as the measure of a person's worth. The emphatic “know this” prepares for the positive account of beauty in the next bayt."
+    },
+    "2": {
+      "translation": [
+        "Beauty lies in noble origins",
+        "and virtues that bequeath renown."
+      ],
+      "sharh": "Inherited worth is joined to qualities proved in action. Beauty becomes a source of lasting honour, rather than a pleasing surface."
+    },
+    "3": {
+      "translation": [
+        "For fortune's blows I have prepared mail",
+        "that covers well, and a sturdy running horse,"
+      ],
+      "sharh": "He moves from a general claim to his own preparations. Armour and a strong horse embody foresight: he equips himself before trouble arrives."
+    },
+    "4": {
+      "translation": [
+        "a great horse, and a grooved blade that cleaves",
+        "helmets and body armour through."
+      ],
+      "sharh": "The horse's description continues before the sword is introduced. The objects it splits are helmets and cuirasses: the boast concerns a blade that defeats protective armour."
+    },
+    "5": {
+      "translation": [
+        "I knew that on that day",
+        "I must face Ka'b and Nahd,"
+      ],
+      "sharh": "Knowing whom he must face explains the equipment he has listed. Courage is presented alongside judgement and preparation."
+    },
+    "6": {
+      "translation": [
+        "men who, when they put on iron,",
+        "turn to leopards in mail and hide."
+      ],
+      "sharh": "His enemies become leopards when armed. Their iron rings and leather armour make them formidable; praising their strength also raises the stakes of his own challenge."
+    },
+    "7": {
+      "translation": [
+        "Each man comes running",
+        "to battle with what he has prepared."
+      ],
+      "sharh": "This maxim closes the account of his equipment. What a man has prepared beforehand is what he can bring to the crisis that follows."
+    },
+    "8": {
+      "translation": [
+        "When I saw our women",
+        "scrape the stony ground in flight,"
+      ],
+      "sharh": "The women's frantic running marks even the hard ground. This begins the sentence whose answer is his challenge to the enemy leader in bayt 11."
+    },
+    "9": {
+      "translation": [
+        "and Lamis appeared",
+        "like the full moon emerging in the sky,"
+      ],
+      "sharh": "The familiar comparison to a full moon appears within the raid. Lamis's uncovered face is part of the scene of danger, rather than an unrelated love passage."
+    },
+    "10": {
+      "translation": [
+        "and her beauties showed that she",
+        "would hide—the matter now was grave—"
+      ],
+      "sharh": "What she normally conceals is now exposed. The closing words return attention from beauty to the urgency of the attack."
+    },
+    "11": {
+      "translation": [
+        "I faced their ram, and saw",
+        "no way to shun the ram's encounter."
+      ],
+      "sharh": "This answers “when I saw”: he responds by confronting their leader. Calling the man a ram combines force with command, and the speaker presents the encounter as unavoidable."
+    },
+    "12": {
+      "translation": [
+        "They vow to shed my blood; I vow,",
+        "if we meet, to charge."
+      ],
+      "sharh": "Their vow of his death is answered by a vow to attack. He shifts the emphasis from what they intend to do to him to what he will do himself."
+    },
+    "13": {
+      "translation": [
+        "How many a worthy brother",
+        "I have laid in a grave with my own hands."
+      ],
+      "sharh": "The boast turns from fighting to endurance. Burying trusted companions himself makes the loss intimate and tangible."
+    },
+    "14": {
+      "translation": [
+        "I neither gave way nor despaired;",
+        "my tears would bring no smallest thing back."
+      ],
+      "sharh": "He claims restraint because tears cannot restore even the smallest loss. The final word is an image of something negligible, not the personal name Zayd found in another reading."
+    },
+    "15": {
+      "translation": [
+        "I clothed him in his garments;",
+        "I was made enduring from the day I was made."
+      ],
+      "sharh": "He completes the burial preparations, then calls endurance part of his original nature. The practical care of the dead gives substance to his claim of toughness."
+    },
+    "16": {
+      "translation": [
+        "I serve in place of those departed;",
+        "against the enemy, I count for many."
+      ],
+      "sharh": "He makes up for the companions who are gone. The commentators take the counting image to mean that he stands for several fighters, combining pride with the burden of survival."
+    },
+    "17": {
+      "translation": [
+        "Those I love have gone;",
+        "I remain alone, like a sword."
+      ],
+      "sharh": "The solitary sword suggests both strength and isolation. Al-Marzuqi notes that two swords do not share one sheath: the ending leaves the survivor powerful but alone."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "بِمِئزَرٍ",
+      "head": "مِئزَر",
+      "root": "أ ز ر",
+      "meaning": "A waistcloth worn around the lower body; dress alone does not confer worth."
+    },
+    "1.2.3": {
+      "word": "رُدّيتَ",
+      "head": "رَدّى",
+      "root": "ر د ي",
+      "meaning": "Were clothed in an outer wrap; the verb is passive."
+    },
+    "1.2.4": {
+      "word": "بُردا",
+      "head": "بُرد",
+      "root": "ب ر د",
+      "meaning": "A mantle or outer cloth, often patterned."
+    },
+    "2.1.3": {
+      "word": "مَعادِنٌ",
+      "head": "مَعدِن",
+      "root": "ع د ن",
+      "meaning": "Noble origins and enduring qualities, imagined as the sources of a person's worth."
+    },
+    "2.2.1": {
+      "word": "وَمَناقِبٌ",
+      "head": "مَنقَبَة",
+      "root": "ن ق ب",
+      "meaning": "Praiseworthy qualities and deeds by which someone is remembered."
+    },
+    "3.1.2": {
+      "word": "لِلحَدَثانِ",
+      "head": "حَدَثان",
+      "root": "ح د ث",
+      "meaning": "For the calamities and changes of fortune."
+    },
+    "3.1.3": {
+      "word": "سا",
+      "head": "سابِغَة",
+      "root": "س ب غ",
+      "meaning": "The beginning of sabigha, completed in the next half: a coat of mail that covers well."
+    },
+    "3.2.1": {
+      "word": "بِغَةً",
+      "head": "سابِغَة",
+      "root": "س ب غ",
+      "meaning": "The completion of sabigha, the ample coat of mail begun in the first half."
+    },
+    "3.2.2": {
+      "word": "وَعَدّاءً",
+      "head": "عَدّاء",
+      "root": "ع د و",
+      "meaning": "A horse that runs strongly and often."
+    },
+    "3.2.3": {
+      "word": "عَلَندى",
+      "head": "عَلَندى",
+      "root": "ع ل د",
+      "meaning": "Powerfully built and sturdy, of a horse or similar animal."
+    },
+    "4.1.1": {
+      "word": "نَهداً",
+      "head": "نَهد",
+      "root": "ن ه د",
+      "meaning": "Large and high-built, continuing the description of the horse."
+    },
+    "4.1.2-3": {
+      "word": "وَذا شُطَبٍ",
+      "head": "ذو شُطَب",
+      "meaning": "A sword with grooves or streaks along its blade."
+    },
+    "4.1.4": {
+      "word": "يَقُد",
+      "head": "قَدَّ",
+      "root": "ق د د",
+      "meaning": "The first part of yaquddu, “cleaves lengthwise”; the second d begins the next half."
+    },
+    "4.2.1": {
+      "word": "دُ",
+      "head": "قَدَّ",
+      "root": "ق د د",
+      "meaning": "The end of yaquddu, the verb begun in the preceding half."
+    },
+    "4.2.2": {
+      "word": "البَيضَ",
+      "head": "بَيض",
+      "root": "ب ي ض",
+      "meaning": "Iron helmets, plural of bayda."
+    },
+    "4.2.3": {
+      "word": "وَالأَبدانَ",
+      "head": "بَدَن",
+      "root": "ب د ن",
+      "meaning": "Cuirasses, or the body-covering parts of armour; not human bodies here."
+    },
+    "5.1.4": {
+      "word": "ذا",
+      "head": "ذاك",
+      "meaning": "The beginning of dhaka, “that”; its final k starts the next half."
+    },
+    "5.2.1": {
+      "word": "كَ",
+      "head": "ذاك",
+      "meaning": "The end of “that” in “on that day”, begun in the preceding half."
+    },
+    "5.2.3-4": {
+      "word": "كَعباً وَنَهدا",
+      "head": "كَعب ونَهد",
+      "meaning": "Two tribes: the commentary identifies Ka'b as Banu al-Harith ibn Ka'b, and Nahd as a branch of Quda'a."
+    },
+    "6.1.4": {
+      "word": "الحَدي",
+      "head": "حَديد",
+      "root": "ح د د",
+      "meaning": "The beginning of al-hadid, “iron”, completed in the next half; here, arms and armour."
+    },
+    "6.2.1": {
+      "word": "دَ",
+      "head": "حَديد",
+      "root": "ح د د",
+      "meaning": "The final consonant of “iron” in the preceding half."
+    },
+    "6.2.2": {
+      "word": "تَنَمَّروا",
+      "head": "تَنَمَّرَ",
+      "root": "ن م ر",
+      "meaning": "Became like leopards in fierceness."
+    },
+    "6.2.3-4": {
+      "word": "حَلَقاً وَقَدّا",
+      "head": "حَلَق وقَدّ",
+      "meaning": "The rings of mail and hide used for leather armour."
+    },
+    "7.2.2": {
+      "word": "الهِياجِ",
+      "head": "هِياج",
+      "root": "ه ي ج",
+      "meaning": "The outbreak and fury of battle."
+    },
+    "8.2.1": {
+      "word": "يَفحَصنَ",
+      "head": "فَحَصَ",
+      "root": "ف ح ص",
+      "meaning": "Scrape or mark the ground in frantic running; the commentaries also transmit yamhusna, “run hard”."
+    },
+    "8.2.2": {
+      "word": "بِالمَعزاءِ",
+      "head": "مَعزاء",
+      "root": "م ع ز",
+      "meaning": "Hard, stony ground."
+    },
+    "9.1.2": {
+      "word": "لَميسُ",
+      "head": "لَميس",
+      "meaning": "The woman named in the scene of fear during the raid."
+    },
+    "11.1.2": {
+      "word": "كَبشَهُم",
+      "head": "كَبش",
+      "root": "ك ب ش",
+      "meaning": "Their troop's leader, metaphorically its ram."
+    },
+    "11.2.5": {
+      "word": "بُدّا",
+      "head": "بُدّ",
+      "root": "ب د د",
+      "meaning": "An escape or alternative; he sees no way to avoid the encounter."
+    },
+    "12.1.2": {
+      "word": "يَنذُرونَ",
+      "head": "نَذَرَ",
+      "root": "ن ذ ر",
+      "meaning": "Make a vow; al-Marzuqi explains that they vow to shed his blood."
+    },
+    "12.1.4": {
+      "word": "وَأَن",
+      "head": "نَذَرَ",
+      "root": "ن ذ ر",
+      "meaning": "The beginning of “and I vow”, completed in the next half."
+    },
+    "12.2.1": {
+      "word": "ذُرُ",
+      "head": "نَذَرَ",
+      "root": "ن ذ ر",
+      "meaning": "The completion of “I vow”; he answers their vow with his own."
+    },
+    "12.2.5": {
+      "word": "أَشُدّا",
+      "head": "شَدَّ",
+      "root": "ش د د",
+      "meaning": "Charge against them in battle."
+    },
+    "13.2.1": {
+      "word": "بَوَّأتُهُ",
+      "head": "بَوَّأَ",
+      "root": "ب و أ",
+      "meaning": "Lodged or settled him; the grave becomes his dwelling."
+    },
+    "13.2.3": {
+      "word": "لَحدا",
+      "head": "لَحد",
+      "root": "ل ح د",
+      "meaning": "A burial recess in the side of a grave."
+    },
+    "14.1.5": {
+      "word": "هَلِع",
+      "head": "هَلِعَ",
+      "root": "ه ل ع",
+      "meaning": "The beginning of “I despaired”, completed by t in the next half; lost patience in extreme distress."
+    },
+    "14.2.1": {
+      "word": "تُ",
+      "head": "هَلِعَ",
+      "root": "ه ل ع",
+      "meaning": "The first-person ending that completes “I despaired” in the preceding half."
+    },
+    "14.2.4": {
+      "word": "بُكايَ",
+      "head": "بُكاء",
+      "root": "ب ك ي",
+      "meaning": "My weeping; the normally long ending of buka' is shortened in verse."
+    },
+    "14.2.5": {
+      "word": "زَندا",
+      "head": "زَند",
+      "root": "ز ن د",
+      "meaning": "A firestick, used here for the smallest thing tears cannot restore; another reading gives the name Zayd."
+    },
+    "15.2.4": {
+      "word": "جَلدا",
+      "head": "جَلد",
+      "root": "ج ل د",
+      "meaning": "Strong and enduring under hardship."
+    },
+    "16.1.2": {
+      "word": "غَناءَ",
+      "head": "غَناء",
+      "root": "غ ن ي",
+      "meaning": "Service and sufficiency, not singing."
+    },
+    "16.1.3": {
+      "word": "الذّاهِبي",
+      "head": "ذاهِب",
+      "root": "ذ ه ب",
+      "meaning": "The beginning of “those departed”, completed by n in the next half: the companions who are gone."
+    },
+    "16.2.1": {
+      "word": "نَ",
+      "head": "ذاهِب",
+      "root": "ذ ه ب",
+      "meaning": "The end of “those departed” in the preceding half."
+    },
+    "16.2.2": {
+      "word": "أُعَدُّ",
+      "head": "عُدَّ",
+      "root": "ع د د",
+      "meaning": "Am counted against the enemy; the commentators explain that he stands for several fighters. Acoustic comparison does not securely distinguish uʿaddu from uʿiddu; the text retains the commentaries’ passive form, consistent with being counted."
+    }
+  }
+}
