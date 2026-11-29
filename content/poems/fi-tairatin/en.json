@@ -1,0 +1,352 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "In an Aircraft",
+  "intro": "The Dar al-Awda edition dates “In an Aircraft” to 1953 and introduces a Spanish girl met on a flight to Chile, speaking of her Arab forebears without knowing her companion’s nationality. Admiration for her beauty and conversation turns into her proud account of Andalusian glory. Her request that he name his own people ends in a silence shadowed by the present. Osama al-Waaedh recites all fifteen bayts and repeats the last.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "It leapt up, taking the stars as its near domain,",
+        "then glided, trailing its tail in pride."
+      ],
+      "sharh": "The aircraft rises towards the stars, then glides like a proud creature trailing its tail. Its upward motion prepares for the girl's later pride in her ancestry."
+    },
+    "2": {
+      "translation": [
+        "Opposite me, a graceful girl played",
+        "with her rippling hair, coy and charming."
+      ],
+      "sharh": "The view narrows from the aircraft to a fellow passenger playing with her hair. Her relaxed gestures begin what first appears to be a romantic encounter."
+    },
+    "3": {
+      "translation": [
+        "A fresh, radiant face, something dazzling;",
+        "beauty too great to be called beauty."
+      ],
+      "sharh": "Her freshness and radiance seem to exceed the ordinary word “beauty”. His failure to name what he sees conveys the force of his attraction."
+    },
+    "4": {
+      "translation": [
+        "I smiled at her, and she smiled back,",
+        "letting her languid glances wander over me."
+      ],
+      "sharh": "A returned smile turns silent admiration into an exchange. Her languid glances provide the invitation to speak."
+    },
+    "5": {
+      "translation": [
+        "We exchanged talk that never sank",
+        "in feeling or stooped in imagination."
+      ],
+      "sharh": "Their conversation retains both emotional refinement and imaginative range. Her attraction now includes what she says, preparing the turn towards ancestry."
+    },
+    "6": {
+      "translation": [
+        "Every letter slipping from her lips",
+        "scattered fragrance to right and left."
+      ],
+      "sharh": "Her speech seems to release perfume. The mingling of sound and scent makes the pleasure of conversation physically vivid."
+    },
+    "7": {
+      "translation": [
+        "I asked, “Beauty, who are you, and from",
+        "what great tree did this branch rise and grow?”"
+      ],
+      "sharh": "He asks about her family through the flattering image of a branch and its parent tree. This apparently casual question will eventually be turned back on him."
+    },
+    "8": {
+      "translation": [
+        "She gazed proudly; I thought her",
+        "rising above the ancestry of all mankind."
+      ],
+      "sharh": "Her proud gaze changes the encounter's tone. He anticipates a claim to ancestry so distinguished that it stands above all others."
+    },
+    "9": {
+      "translation": [
+        "She answered, “I come from Andalusia,",
+        "the world's paradise in plain and mountain."
+      ],
+      "sharh": "She identifies herself with Andalusia and praises the whole landscape. Her personal beauty opens onto an idealised homeland."
+    },
+    "10": {
+      "translation": [
+        "As for my forebears, I glimpse Time",
+        "folding its wings in awe at their mention."
+      ],
+      "sharh": "Time becomes a winged being that folds its wings in reverence. Her ancestors' memory appears to command even the power that ordinarily destroys human achievements."
+    },
+    "11": {
+      "translation": [
+        "Blessed be their desert, so rich",
+        "in noble deeds, in its winds and sands."
+      ],
+      "sharh": "Her praise reaches back from Andalusia to her ancestors' desert. Winds and sands seem saturated with the nobility from which their later achievements grew."
+    },
+    "12": {
+      "translation": [
+        "They bore the East in glory and light,",
+        "and crossed the West's arena in struggle."
+      ],
+      "sharh": "Her forebears carry both the East's prestige and its light. The West is imagined as an arena crossed through struggle, joining cultural achievement to martial energy."
+    },
+    "13": {
+      "translation": [
+        "Glory grew in their footsteps",
+        "and defied extinction after they were gone."
+      ],
+      "sharh": "Their glory outlives them. Repeating the idea of disappearance distinguishes mortal lives from achievements that resist oblivion."
+    },
+    "14": {
+      "translation": [
+        "These proud nobles are my people; name yours,",
+        "if you can find men nobler than mine.”"
+      ],
+      "sharh": "Her declaration reverses his earlier question. The invitation to name his own people becomes a challenge that the poem's speaker cannot readily answer."
+    },
+    "15": {
+      "translation": [
+        "My heart bowed, and my eyes clouded",
+        "with visions; I pretended not to hear the question."
+      ],
+      "sharh": "The bowed heart and clouded eyes replace the confident smile of the opening. His evasion suggests the painful distance between the remembered Arab past and the present he cannot proudly set beside it."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "وَثَبَت",
+      "head": "وَثَبَ",
+      "root": "و ث ب",
+      "meaning": "Leapt or sprang upward; the subject is the aircraft named in the title."
+    },
+    "1.1.2": {
+      "word": "تَستَقرِبُ",
+      "head": "اِستَقرَبَ",
+      "root": "ق ر ب",
+      "meaning": "Regards something as near, here taking the stars as a nearby domain."
+    },
+    "1.2.1": {
+      "word": "وَتَهادَت",
+      "head": "تَهادى",
+      "root": "ه د ي",
+      "meaning": "Moved gently and gracefully, glided."
+    },
+    "1.2.4": {
+      "word": "اِختِيالا",
+      "head": "اِختِيال",
+      "root": "خ ي ل",
+      "meaning": "Pride or swagger, personifying the aircraft's movement."
+    },
+    "2.1.1": {
+      "word": "وَحِيالي",
+      "head": "حِيال",
+      "root": "ح و ل",
+      "meaning": "Opposite me, facing me."
+    },
+    "2.1.2": {
+      "word": "غادَةٌ",
+      "head": "غادَة",
+      "root": "غ ي د",
+      "meaning": "A graceful, delicate young woman."
+    },
+    "2.2.2": {
+      "word": "المائِجِ",
+      "head": "مائِج",
+      "root": "م و ج",
+      "meaning": "Rippling or wavy, like moving water."
+    },
+    "2.2.3-4": {
+      "word": "غُنجاً وَدَلالا",
+      "meaning": "Coy charm in gesture and manner."
+    },
+    "3.1.2": {
+      "word": "رَيّا",
+      "head": "رَيّا",
+      "root": "ر و ي",
+      "meaning": "Fresh and luxuriant, like well-watered growth."
+    },
+    "3.2.2": {
+      "word": "جَلَّ",
+      "head": "جَلَّ",
+      "root": "ج ل ل",
+      "meaning": "Was too great or exalted for the description that follows."
+    },
+    "4.2.1": {
+      "word": "وَأَجالَت",
+      "head": "أَجالَ",
+      "root": "ج و ل",
+      "meaning": "Let her glances move or wander over him."
+    },
+    "4.2.3": {
+      "word": "أَلحاظاً",
+      "head": "أَلحاظ",
+      "root": "ل ح ظ",
+      "meaning": "Glances, especially looks cast from the corner of the eye."
+    },
+    "4.2.4": {
+      "word": "كَسالى",
+      "head": "كَسالى",
+      "root": "ك س ل",
+      "meaning": "Languid or unhurried, describing her glances."
+    },
+    "5.1.1": {
+      "word": "وَتَجاذَبنا",
+      "head": "تَجاذَبَ",
+      "root": "ج ذ ب",
+      "meaning": "Exchanged; literally drew the conversation back and forth."
+    },
+    "5.1.4": {
+      "word": "اِن",
+      "head": "اِنخَفَضَ",
+      "root": "خ ف ض",
+      "meaning": "The beginning of inkhafadat, completed in the next half; the metrical division follows the Syrian edition."
+    },
+    "5.2.1": {
+      "word": "خَفَضَت",
+      "head": "اِنخَفَضَ",
+      "root": "خ ف ض",
+      "meaning": "Completes inkhafadat from the preceding half: their conversation did not sink in quality."
+    },
+    "5.2.4": {
+      "word": "سَفَّت",
+      "head": "سَفَّ",
+      "root": "س ف ف",
+      "meaning": "Stooped or descended, here to a low or trivial imaginative level."
+    },
+    "6.1.3": {
+      "word": "زَلَّ",
+      "head": "زَلَّ",
+      "root": "ز ل ل",
+      "meaning": "Slipped or glided out, picturing the ease of her speech."
+    },
+    "6.1.4-5": {
+      "word": "مِن مِرشَفِها",
+      "head": "مِرشَف",
+      "root": "ر ش ف",
+      "meaning": "The lips, literally the place of sipping. Both editions have an, “from”, where the recording gives min with a similar sense."
+    },
+    "6.2.2": {
+      "word": "الطّيبَ",
+      "head": "طيب",
+      "root": "ط ي ب",
+      "meaning": "Perfume or sweet fragrance."
+    },
+    "7.2.2": {
+      "word": "دَوحٍ",
+      "head": "دَوح",
+      "root": "د و ح",
+      "meaning": "Great spreading trees, used as an image of ancestry."
+    },
+    "7.2.3": {
+      "word": "أَفرَعَ",
+      "head": "أَفرَعَ",
+      "root": "ف ر ع",
+      "meaning": "Rose high or grew tall in its branches."
+    },
+    "8.1.1": {
+      "word": "فَرَنَت",
+      "head": "رَنا",
+      "root": "ر ن و",
+      "meaning": "Gazed steadily."
+    },
+    "8.1.2": {
+      "word": "شامِخَةً",
+      "head": "شامِخ",
+      "root": "ش م خ",
+      "meaning": "Lofty or proud in bearing."
+    },
+    "8.2.3": {
+      "word": "البَرايا",
+      "head": "بَرايا",
+      "root": "ب ر ء",
+      "meaning": "Created beings; here, humankind."
+    },
+    "9.1.4": {
+      "word": "أَندَلُسٍ",
+      "head": "أَندَلُس",
+      "meaning": "Al-Andalus, the historical Muslim territories of the Iberian Peninsula; the Spanish girl claims their heritage."
+    },
+    "10.1.3": {
+      "word": "الدَّهرَ",
+      "head": "الدَّهر",
+      "root": "د ه ر",
+      "meaning": "Time across the ages, imagined as a winged being showing reverence."
+    },
+    "10.2.4": {
+      "word": "جَلالا",
+      "head": "جَلال",
+      "root": "ج ل ل",
+      "meaning": "In reverence or awe."
+    },
+    "11.1.4": {
+      "word": "زَخَرَت",
+      "head": "زَخَرَ",
+      "root": "ز خ ر",
+      "meaning": "Abounded or overflowed, as though noble qualities were a swelling flood."
+    },
+    "11.2.1": {
+      "word": "بِالمُروءاتِ",
+      "head": "مُروءَة",
+      "root": "م ر ء",
+      "meaning": "With honour, generosity and conduct worthy of respect."
+    },
+    "12.1.3-4": {
+      "word": "سَناءً وَسَنى",
+      "head": "سَناء وَسَنى",
+      "meaning": "Sana' is eminence or glory; sana is light. The paired near-homophones join prestige to illumination."
+    },
+    "12.2.2-3": {
+      "word": "مَلعَبَ الغَربِ",
+      "head": "مَلعَب الغَرب",
+      "meaning": "“The West's arena”: its fields of action and contest."
+    },
+    "12.2.4": {
+      "word": "نِضالا",
+      "head": "نِضال",
+      "root": "ن ض ل",
+      "meaning": "Through struggle or contest."
+    },
+    "14.1.2": {
+      "word": "الصّيدُ",
+      "head": "صيد",
+      "root": "ص ي د",
+      "meaning": "Proud nobles; the plural of asyad, one who holds his head high, not hunted game."
+    },
+    "14.1.4": {
+      "word": "فَانتَسِب",
+      "head": "اِنتَسِب",
+      "root": "ن س ب",
+      "meaning": "Name your ancestry and the people you belong to."
+    },
+    "15.1.1": {
+      "word": "أَطرَقَ",
+      "head": "أَطرَقَ",
+      "root": "ط ر ق",
+      "meaning": "Bowed the head in silence; attributing it to the heart conveys an inward collapse."
+    },
+    "15.1.3": {
+      "word": "وَغامَت",
+      "head": "غامَ",
+      "root": "غ ي م",
+      "meaning": "Clouded over, an image of emotion obscuring sight."
+    },
+    "15.2.1": {
+      "word": "بِرُؤاها",
+      "head": "رُؤى",
+      "root": "ر أ ي",
+      "meaning": "With visions or images seen and recalled; remembered glory mingles with the emotion of the moment."
+    },
+    "10.1.2": {
+      "word": "أَلمَحُ",
+      "head": "لَمَحَ",
+      "root": "ل م ح",
+      "meaning": "I glimpse or observe; the girl is speaking. The recorded final vowel sounds closer to a, but the present-tense u is retained as required by the sentence and printed in the Syrian edition."
+    },
+    "13.1.1": {
+      "word": "فَنَما",
+      "head": "نَما",
+      "root": "ن م و",
+      "meaning": "Grew or increased. The full transcripts turn it into fa-nama, “then slept”, while the short clip recovers “grew”. The printed reading fits sense and metre; the chant leaves vowel length difficult to judge."
+    }
+  }
+}
