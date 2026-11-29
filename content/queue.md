@@ -10,7 +10,7 @@ All 50 approved selections are edited below, using other reciters in place of Ta
 
 All final text/manifest signatures match their word alignments and release reports. The local audit compared **3,963 narrow clips and 1,597 widened clips** byte for byte with the masters. Every one of the **1,003 final flagged halves** has an individual documented decision, including retained uncertainties; earlier flags and edge checks are preserved in each dossier. Direct listening was unavailable: review used the recordings’ full and clipped transcriptions, independent phone traces, studio frames and scholarly witnesses.
 
-Audio publication is awaiting the project vault’s Cloudflare Access sign-in. The local recordings and final review evidence are complete; app audio keys will be committed after upload and public ranged-playback verification.
+All 50 mastered recordings are published to audio.shawared.com under content-hashed immutable keys. Public ranged playback, CORS, content type and immutable caching pass for all 261 recordings in the library; the content check also passes with the published keys.
 
 | Selection | Source | Edition and evidence | Poet | Reciter | Bayts | App audio |
 | --- | --- | --- | --- | --- | ---: | --- |
