@@ -1,0 +1,289 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Homeland",
+  "intro": "This fable appears as ‘The Homeland’ in the children's section of Shawqi's collected poems. A wind from Yemen offers two sparrows in the Hijaz a journey to richer, lovelier gardens, but one replies that no destination can replace home. The lesson emerges from a conversation between a traveller and a settled bird, without denying the beauty of other lands. Osama al-Waaedh reads all thirteen bayts; some Arabic words cross the metrical divisions, with their complete forms supplied in the notes.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Two sparrows in the Hijaz",
+        "had settled on a branch."
+      ],
+      "sharh": "Two sparrows perch in their familiar home. The story will contrast their attachment to it with a visitor's judgement of its worth."
+    },
+    "2": {
+      "translation": [
+        "In an obscure corner of the gardens,",
+        "neither fresh nor beautiful."
+      ],
+      "sharh": "Their garden is unremarkable and lacks freshness and beauty. Its poverty makes the later choice of home more telling."
+    },
+    "3": {
+      "translation": [
+        "While they were talking quietly together",
+        "on the branch before dawn,"
+      ],
+      "sharh": "Their quiet conversation gives the modest setting a sense of intimacy. The visiting wind interrupts this familiar moment."
+    },
+    "4": {
+      "translation": [
+        "a wind passed through their grove,",
+        "travelling from Yemen."
+      ],
+      "sharh": "The wind arrives as a traveller from Yemen. Personified as a speaker, it brings the promise of somewhere better."
+    },
+    "5": {
+      "translation": [
+        "It greeted them: “Two pearls",
+        "in a lowly vessel."
+      ],
+      "sharh": "The wind flatters the birds as pearls while disparaging their home as an unworthy container. The compliment prepares its invitation to leave."
+    },
+    "6": {
+      "translation": [
+        "“Around Sanaa I have seen,",
+        "and in the shade of Aden,"
+      ],
+      "sharh": "The wind names Sanaa and Aden as evidence of its travels. The object of “I have seen” follows in the next bayt."
+    },
+    "7": {
+      "translation": [
+        "“groves that seem",
+        "a remnant of Dhu Yazan's realm."
+      ],
+      "sharh": "Lush groves seem to preserve the splendour of ancient Yemeni royalty. The allusion adds historical grandeur to the promised landscape."
+    },
+    "8": {
+      "translation": [
+        "“The grain there is sugar;",
+        "the water, honey and milk."
+      ],
+      "sharh": "The wind offers abundance suited to the birds' needs. Grain and water become extravagant delicacies in its persuasive account."
+    },
+    "9": {
+      "translation": [
+        "“No bird has seen it",
+        "or heard of it without being captivated."
+      ],
+      "sharh": "Even hearing about the place supposedly captivates every bird. The wind presents admiration as universal, adding pressure to its invitation."
+    },
+    "10": {
+      "translation": [
+        "“Come, ride on me; we shall reach it",
+        "within an hour.”"
+      ],
+      "sharh": "The wind offers transport as well as a destination. By making the journey effortless, it removes the last practical obstacle to leaving."
+    },
+    "11": {
+      "translation": [
+        "One of them replied",
+        "—among birds, too, some are wise—"
+      ],
+      "sharh": "One bird answers, with the narrator crediting birds with discernment. The travelled visitor is about to learn something from the one who stays."
+    },
+    "12": {
+      "translation": [
+        "“Wind, you are a wayfarer;",
+        "you have never known what home means."
+      ],
+      "sharh": "The bird does not dispute Yemen's attractions. It questions the restless wind's ability to understand belonging and settled life."
+    },
+    "13": {
+      "translation": [
+        "“Suppose Yemen were paradise itself:",
+        "nothing equals one's homeland.”"
+      ],
+      "sharh": "Even granting the wind its highest possible claim, the bird refuses the exchange. The fable places belonging beyond a comparison of comfort and beauty."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "الحِجا",
+      "head": "الحِجاز",
+      "meaning": "The Hijaz: the western Arabian region containing Mecca and Medina. The name continues with z at the start of the next half."
+    },
+    "1.2.1": {
+      "word": "زِ",
+      "head": "الحِجاز",
+      "meaning": "The final letter of Hijaz, continuing the name from the preceding half."
+    },
+    "1.2.2": {
+      "word": "حَلَّتا",
+      "head": "حَلَّ",
+      "root": "ح ل ل",
+      "meaning": "Settled, took up residence."
+    },
+    "1.2.4": {
+      "word": "فَنَن",
+      "head": "فَنَن",
+      "root": "ف ن ن",
+      "meaning": "A branch of a tree."
+    },
+    "2.1.2": {
+      "word": "خامِلٍ",
+      "head": "خامِل",
+      "root": "خ م ل",
+      "meaning": "Obscure, unremarkable; describing their modest garden."
+    },
+    "2.1.4": {
+      "word": "الرِّيا",
+      "head": "الرِّياض",
+      "root": "ر و ض",
+      "meaning": "Gardens or meadows; the final d sound belongs to the following half."
+    },
+    "2.2.1": {
+      "word": "ضِ",
+      "head": "الرِّياض",
+      "root": "ر و ض",
+      "meaning": "The final consonant of riyad, “gardens”, continued from the preceding half."
+    },
+    "2.2.3": {
+      "word": "نَدٍ",
+      "head": "نَدٍ",
+      "root": "ن د ي",
+      "meaning": "Fresh with moisture; the garden lacks this freshness."
+    },
+    "3.1.3": {
+      "word": "تَنتَجِيا",
+      "head": "اِنتَجى",
+      "root": "ن ج و",
+      "meaning": "They converse privately; the verb's final n begins the next half."
+    },
+    "3.2.1": {
+      "word": "نِ",
+      "head": "اِنتَجى",
+      "root": "ن ج و",
+      "meaning": "The final n of the verb “they converse”, continued from the preceding half."
+    },
+    "3.2.2": {
+      "word": "سَحَراً",
+      "head": "سَحَر",
+      "root": "س ح ر",
+      "meaning": "In the last part of the night, before dawn."
+    },
+    "4.1.3": {
+      "word": "أَيكِهِما",
+      "head": "أَيك",
+      "root": "أ ي ك",
+      "meaning": "Their grove of densely growing trees."
+    },
+    "4.2.2": {
+      "word": "سَرى",
+      "head": "سَرى",
+      "root": "س ر ي",
+      "meaning": "Travelled by night, fitting the scene before dawn."
+    },
+    "4.2.4": {
+      "word": "اليَمَن",
+      "head": "اليَمَن",
+      "meaning": "Yemen, in southern Arabia; the wind praises its fertility to entice the birds away."
+    },
+    "5.1.3": {
+      "word": "دُرَّتا",
+      "head": "دُرَّتان",
+      "meaning": "Two pearls: an image for the sparrows. The word continues with n in the next half."
+    },
+    "5.2.1": {
+      "word": "نِ",
+      "head": "دُرَّتان",
+      "meaning": "The final n of “two pearls”, continued from the preceding half."
+    },
+    "5.2.4": {
+      "word": "مُمتَهَن",
+      "head": "مُمتَهَن",
+      "root": "م ه ن",
+      "meaning": "Treated as common or of little value; the wind disparages their home as a lowly vessel."
+    },
+    "6.1.4": {
+      "word": "صَن",
+      "head": "صَنعاء",
+      "meaning": "Sanaa, the historic Yemeni city; the name continues at the start of the following half."
+    },
+    "6.2.1": {
+      "word": "عاءَ",
+      "head": "صَنعاء",
+      "meaning": "The ending of Sanaa, continued from the preceding half."
+    },
+    "6.2.4": {
+      "word": "عَدَن",
+      "head": "عَدَن",
+      "meaning": "Aden, a coastal city in southern Yemen."
+    },
+    "7.1.1": {
+      "word": "خَمائِلاً",
+      "head": "خَمائِل",
+      "root": "خ م ل",
+      "meaning": "Groves or gardens with luxuriant growth."
+    },
+    "7.2.3-4": {
+      "word": "ذي يَزَن",
+      "head": "ذو يَزَن",
+      "meaning": "Dhu Yazan: a name evoking ancient Yemeni royalty; the groves seem remnants of its splendour."
+    },
+    "8.1.1": {
+      "word": "الحَبُّ",
+      "head": "الحَبّ",
+      "root": "ح ب ب",
+      "meaning": "Grain, the birds' food; not hubb, “love”."
+    },
+    "8.2.2": {
+      "word": "شَهدٌ",
+      "head": "شَهد",
+      "root": "ش ه د",
+      "meaning": "Honey, or honey in its comb. The a vowel follows the evidence of the performance; both printings use u, an alternative with the same meaning."
+    },
+    "9.2.4": {
+      "word": "اِفتَتَن",
+      "head": "اِفتَتَن",
+      "root": "ف ت ن",
+      "meaning": "Was captivated, became deeply enchanted."
+    },
+    "10.1.2": {
+      "word": "اِركَباني",
+      "head": "اِركَب",
+      "root": "ر ك ب",
+      "meaning": "“Ride on me”: the wind addresses both birds and offers to carry them."
+    },
+    "11.2.3": {
+      "word": "الفَطِن",
+      "head": "فَطِن",
+      "root": "ف ط ن",
+      "meaning": "Discerning, quick to understand what lies behind an argument."
+    },
+    "12.1.4-5": {
+      "word": "اِبنُ السَّبي",
+      "head": "اِبن السَّبيل",
+      "meaning": "“Son of the road”: a wayfarer, always travelling. The last letter begins the next half."
+    },
+    "12.2.1": {
+      "word": "لِ",
+      "head": "اِبن السَّبيل",
+      "meaning": "The final l of sabil, “road”, continued from the preceding half."
+    },
+    "12.2.5": {
+      "word": "السَّكَن",
+      "head": "السَّكَن",
+      "root": "س ك ن",
+      "meaning": "Settled life in a familiar home."
+    },
+    "13.1.1": {
+      "word": "هَب",
+      "head": "هَب",
+      "root": "و ه ب",
+      "meaning": "Suppose or grant for argument's sake, not “give”."
+    },
+    "13.1.2-3": {
+      "word": "جَنَّةَ الخُلدِ",
+      "head": "جَنَّة الخُلد",
+      "meaning": "Paradise of eternal bliss; the bird grants Yemen the highest imaginable beauty."
+    },
+    "13.2.3": {
+      "word": "يَعدِلُ",
+      "head": "عَدَلَ",
+      "root": "ع د ل",
+      "meaning": "Equals, matches in value."
+    }
+  }
+}
