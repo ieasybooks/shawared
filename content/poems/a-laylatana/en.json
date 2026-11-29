@@ -1,0 +1,229 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "O night of ours at Dhu Husum, grow bright",
+  "intro": "These verses join mourning for Kulayb with boasts of vengeance in the war between Bakr and Taghlib. The Asma'iyyat commentary explains al-Muhalhil's wish that his brother could return to see how a pleasure-seeker had become a fighter, before the recognition that the dead cannot come back. Slaughter and raiding lead to the image of both sides grinding against each other like millstones. Abd al-Rahman al-Saeed recites the nine-bayt text of Asma'iyyat selection 53; a longer version survives in the collected diwan.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "O night of ours at Dhu Husum, grow bright;",
+        "once you have passed, never return."
+      ],
+      "sharh": "He addresses a night made intolerable by grief, asking it to brighten and never return. Treating time as something he can plead with opens the lament for his brother."
+    },
+    "2": {
+      "translation": [
+        "If my night at al-Dhana'ib has grown long,",
+        "even a short night may bring tears."
+      ],
+      "sharh": "His grief makes the night long, yet someone happy may weep because a night ends too soon. The Asma'iyyat commentary reads this as a contrast between two different causes of tears."
+    },
+    "3": {
+      "translation": [
+        "If the graves were opened to bring Kulayb forth,",
+        "to learn at al-Dhana'ib what gallant I had become,"
+      ],
+      "sharh": "He wishes his brother could return and discover what the former companion of women has become. An old taunt is answered through his acts in war, and the conditional sentence continues into the next bayt."
+    },
+    "4": {
+      "translation": [
+        "he would rejoice at the day of al-Sha'thamayn;",
+        "but how can we meet those beneath the graves?"
+      ],
+      "sharh": "Victory would have delighted Kulayb, but death prevents that recognition. The sudden return to the graves exposes the grief beneath the boast."
+    },
+    "5": {
+      "translation": [
+        "At Waridat I left",
+        "Bujayr in blood like saffron perfume."
+      ],
+      "sharh": "He claims Bujayr as a victim of his vengeance at Waridat. Blood is compared to saffron-coloured perfume, bringing an unsettling image of fragrance into the killing field."
+    },
+    "6": {
+      "translation": [
+        "And Hammam ibn Murra we left",
+        "with great old vultures upon him."
+      ],
+      "sharh": "Hammam joins the catalogue of the slain, his body left to carrion birds. The vultures make the boast more severe than a bare statement of victory."
+    },
+    "7": {
+      "translation": [
+        "We brought al-Wukhum an evil morning,",
+        "their throats parrying the spearheads."
+      ],
+      "sharh": "The dawn attack leaves the enemy exposed. “Parrying” with throats is a cruel reversal: their bodies receive the blows that weapons or shields should turn aside."
+    },
+    "8": {
+      "translation": [
+        "That morning we and our father's sons",
+        "were two millstones turning in Unayza's hollow."
+      ],
+      "sharh": "The opposing kinsmen become the two stones of one mill, each grinding against the other. Unlike a simple victory boast, the image admits injury on both sides of a war within one lineage."
+    },
+    "9": {
+      "translation": [
+        "But for the wind, Hajr's people would hear",
+        "helmets clang beneath the hardened swords."
+      ],
+      "sharh": "He magnifies the battle's clang until it could reach distant Hajr, were it not for the wind. The commentators discuss the claim as extravagant poetic exaggeration, not a literal measure of sound."
+    }
+  },
+  "words": {
+    "1.1.2-3": {
+      "word": "بِذي حُسُمٍ",
+      "head": "ذو حُسُم",
+      "meaning": "Dhu Husum, a desert locality; the collected diwan places the valley in Najd."
+    },
+    "1.1.4": {
+      "word": "أَنيري",
+      "head": "أَنيري",
+      "root": "ن و ر",
+      "meaning": "Grow bright, reveal your dawn; an appeal to the night to end its darkness."
+    },
+    "1.2.5": {
+      "word": "تَحوري",
+      "head": "حارَ",
+      "root": "ح و ر",
+      "meaning": "Return or come back."
+    },
+    "2.1.2": {
+      "word": "يَكُ",
+      "head": "كانَ",
+      "root": "ك و ن",
+      "meaning": "Be; yak is a shortened jussive form of yakun."
+    },
+    "2.1.3": {
+      "word": "بِالذَّنائِبِ",
+      "head": "الذَّنائِب",
+      "meaning": "Al-Dhana'ib, a site in the war between Bakr and Taghlib; the Asma'iyyat note places Kulayb's grave there."
+    },
+    "3.1.2": {
+      "word": "نُبِشَ",
+      "head": "نَبَشَ",
+      "root": "ن ب ش",
+      "meaning": "Was dug open to bring out the dead; he imagines his brother being brought forth."
+    },
+    "3.1.5": {
+      "word": "كُلَيبٍ",
+      "head": "كُلَيب",
+      "meaning": "Kulayb, Wa'il ibn Rabi'a, the poet's brother and a leader of Taghlib; tradition connects his killing with the Basus war."
+    },
+    "3.2.4": {
+      "word": "زيرِ",
+      "head": "زير",
+      "meaning": "A frequent companion of women. The commentary says Kulayb used the name to taunt his brother for preferring their company to war."
+    },
+    "4.1.1-2": {
+      "word": "بِيَومِ الشَّعثَمَينِ",
+      "head": "يَوم الشَّعثَمَين",
+      "meaning": "The day of al-Sha'thamayn, a battle in the Bakr–Taghlib war. The Asma'iyyat commentary favours a name taken from two warrior brothers; another account treats it as a place-name."
+    },
+    "4.1.3-4": {
+      "word": "لَقَرَّ عَيناً",
+      "head": "قَرَّ عَيناً",
+      "meaning": "“His eye would be cooled”: he would rejoice and be comforted."
+    },
+    "5.1.4": {
+      "word": "بِوارِداتٍ",
+      "head": "وارِدات",
+      "meaning": "Waridat, the site and name of an encounter between Bakr and Taghlib in the Basus war."
+    },
+    "5.2.1": {
+      "word": "بُجَيراً",
+      "head": "بُجَير",
+      "meaning": "Bujayr ibn al-Harith ibn Abbad of Bakr; accounts of his death make it the cause of his father's entry into the war."
+    },
+    "5.2.5": {
+      "word": "العَبيرِ",
+      "head": "عَبير",
+      "root": "ع ب ر",
+      "meaning": "A perfume mixture containing saffron; the comparison concerns its colour."
+    },
+    "6.1.1-3": {
+      "word": "وَهَمّامَ بنَ مُرَّةَ",
+      "head": "هَمّام بن مُرَّة",
+      "meaning": "Hammam ibn Murra, of Shayban within Bakr, and brother of Jassas, Kulayb's killer."
+    },
+    "6.2.2": {
+      "word": "القَشعَمانِ",
+      "head": "قَشعَم",
+      "root": "ق ش ع م",
+      "meaning": "Two great old vultures; the commentary takes the dual as evoking a whole company of carrion birds."
+    },
+    "7.1.1": {
+      "word": "وَصَبَّحنا",
+      "head": "صَبَّحَ",
+      "root": "ص ب ح",
+      "meaning": "Attacked them in the morning."
+    },
+    "7.1.2": {
+      "word": "الوُخومَ",
+      "head": "الوُخوم",
+      "meaning": "Al-Wukhum, a name for Banu Amir ibn Dhuhl ibn Tha'laba, a branch of Bakr ibn Wa'il."
+    },
+    "7.2.2": {
+      "word": "الأَسِنَّةَ",
+      "head": "أَسِنَّة",
+      "root": "س ن ن",
+      "meaning": "Spearheads, the iron points of lances."
+    },
+    "7.2.3": {
+      "word": "بِالنُّحورِ",
+      "head": "نُحور",
+      "root": "ن ح ر",
+      "meaning": "With their throats or upper chests, where the spear-thrusts land."
+    },
+    "8.1.2": {
+      "word": "غُدوَةً",
+      "head": "غُدوَة",
+      "root": "غ د و",
+      "meaning": "The morning, the early part of the day."
+    },
+    "8.1.3-4": {
+      "word": "وَبَني أَبينا",
+      "head": "بَنو أَبينا",
+      "meaning": "“Our father's sons”: their kinsmen of Bakr, who share Wa'il as an ancestor with Taghlib."
+    },
+    "8.2.1-2": {
+      "word": "بِجَوفِ عُنَيزَةٍ",
+      "head": "جَوف عُنَيزَة",
+      "meaning": "The hollow of Unayza, the site of another encounter between Bakr and Taghlib."
+    },
+    "8.2.3-4": {
+      "word": "رَحَيا مُديرِ",
+      "head": "رَحَيا مُدير",
+      "meaning": "The two stones of a mill being turned, each pressing and grinding against the other."
+    },
+    "9.1.5": {
+      "word": "حَجرٍ",
+      "head": "حَجر",
+      "meaning": "Hajr, the old town of al-Yamama in the area of present-day Riyadh; the verse exaggerates the distance reached by the battle’s noise."
+    },
+    "9.2.1": {
+      "word": "صَليلُ",
+      "head": "صَليل",
+      "root": "ص ل ل",
+      "meaning": "The ringing clash of metal against metal."
+    },
+    "9.2.2": {
+      "word": "البَيضِ",
+      "head": "بَيض",
+      "root": "ب ي ض",
+      "meaning": "Iron helmets worn to protect the head."
+    },
+    "9.2.3": {
+      "word": "يُقدَعُ",
+      "head": "قَدَعَ",
+      "root": "ق د ع",
+      "meaning": "Is struck or beaten. The Asma'iyyat has d; other sources read yuqra', “is struck”, with r."
+    },
+    "9.2.4": {
+      "word": "بِالذُّكورِ",
+      "head": "ذُكور",
+      "root": "ذ ك ر",
+      "meaning": "By strong, hard-tempered swords."
+    }
+  }
+}
