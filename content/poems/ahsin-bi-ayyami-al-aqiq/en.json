@@ -1,0 +1,713 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "How fair and sweet were the days of al-Aqiq",
+  "intro": "Abu Tammam praises Umar ibn Tawq of Taghlib. Memories of al-Aqiq give way to the ruin of al-Zabba’s city on the Euphrates and the question of what survives a town’s buildings. The house of Tawq has built its reputation out of hospitality and the remembrance of its deeds. Its gifts include giving the poet someone he can praise to the full and still tell the truth.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "How fair and sweet were the days of al-Aqiq,",
+        "and how wonderful the life lived in their shade."
+      ],
+      "sharh": "The days are given shade as though a span of remembered time had once sheltered him like a grove. That shelter opens the way to a more particular recollection of al-Aqiq."
+    },
+    "2": {
+      "translation": [
+        "And their summer haunt, giving shade",
+        "to a herd of oryx, and their spring of pouring rain,"
+      ],
+      "sharh": "Summer offers shade for the white oryx, spring brings rain. The herd introduces a familiar comparison for the women who will soon appear in the same remembered country."
+    },
+    "3": {
+      "translation": [
+        "evenings like patterned Yemeni cloth fastened to a morning",
+        "fragrant and perfumed with sweet herbs from the gardens,"
+      ],
+      "sharh": "The evenings supply the colour of a patterned textile and the mornings its scent. Fastening the two together gives his recollection the unity of a single object."
+    },
+    "4": {
+      "translation": [
+        "and shadows shining with modest young women,",
+        "fair and full-breasted, the bones of their ankles barely seen,"
+      ],
+      "sharh": "Shade can shine here because the women themselves supply its light. The description of the ankles belongs to an older poetic ideal in which softly covered bones suggest comfort and beauty."
+    },
+    "5": {
+      "translation": [
+        "and a soft-voiced, dark-eyed gazelle, brought up by human hands,",
+        "exchanged there for a soft-voiced one no one had reared."
+      ],
+      "sharh": "The tame gazelle represents one of the human occupants. A wild gazelle can take the same patch of ground and resemble the beloved, but its presence marks the disappearance of human care."
+    },
+    "6": {
+      "translation": [
+        "God bless that night of ours, a night",
+        "held in store for us between al-Liwa and al-Shurbub."
+      ],
+      "sharh": "He singles out one night from the many days at al-Aqiq. Its remembered boundaries are so exact that two place-names can mark where a treasure seemed to have been kept for them."
+    },
+    "7": {
+      "translation": [
+        "When I put my hand in hers she said,",
+        "“You have leave.” Not everything allowed is so sweet."
+      ],
+      "sharh": "The permission belongs to her. His response distinguishes the mere fact of having leave from the particular pleasure this meeting gave him."
+    },
+    "8": {
+      "translation": [
+        "What delight I had in a sun who when veiled was still visible",
+        "by her own light, as though no veil had come between."
+      ],
+      "sharh": "It is the poet who enjoyed the encounter. Calling her the sun then allows him to imagine that light from her face can pass through the very screen meant to cover it."
+    },
+    "9": {
+      "translation": [
+        "When she looks steadily you would think gazelles had borne her",
+        "in their first spring births, and a herd of wild cows had suckled her."
+      ],
+      "sharh": "The gaze suggests a whole invented childhood. First-born spring young and a wild herd stand behind qualities the observer actually sees in an adult woman."
+    },
+    "10": {
+      "translation": [
+        "Human, if you trace her ancestry carefully,",
+        "a daughter of two jinn as long as you leave it untraced."
+      ],
+      "sharh": "Recognizing her family settles the matter of her humanity. Left to its first impression, the eye credits such unexpected beauty to parents from the unseen world."
+    },
+    "11": {
+      "translation": [
+        "I spoke to al-Zabba when she lay",
+        "at the sharp tip of time’s fang and claw,"
+      ],
+      "sharh": "The feminine name now belongs to a ruined city, which al-Tabrizi places by the Euphrates. Time has caught it between the tooth and claw of a predatory animal."
+    },
+    "12": {
+      "translation": [
+        "to a city without speech where decay by evening",
+        "had become a preacher speaking in the clearest tongue."
+      ],
+      "sharh": "The city has no voice. Its decay can nevertheless deliver a public address, and anyone able to see the damage can understand its language."
+    },
+    "13": {
+      "translation": [
+        "It was as if extinction had come to live in its courts",
+        "or time had charged through it in a rage."
+      ],
+      "sharh": "Extinction is made a resident in the very spaces where residents have vanished. The alternative picture, time on a furious charge, catches the violence of the damage."
+    },
+    "14": {
+      "translation": [
+        "But the sons of Tawq, and Tawq before them,",
+        "raised the heights of honour through praise that prevailed."
+      ],
+      "sharh": "The house of Tawq has built something the ruined city lacked. Their achievements are carried in what people continue to say about them, a different kind of architecture."
+    },
+    "15": {
+      "translation": [
+        "The world itself will fall in ruin, while honour’s buildings",
+        "and its domes stand fresh upon it, never falling."
+      ],
+      "sharh": "He carries the comparison past the end of the world that supports the buildings. Its material collapse only makes the imagined freshness of the family’s good name more striking."
+    },
+    "16": {
+      "translation": [
+        "Days of spear fighting raised them, and over them was laid",
+        "the shimmering golden colour of generosity."
+      ],
+      "sharh": "Courage constructs the buildings and generosity gives them a gilded finish. Two customary virtues now have distinct roles in a single piece of workmanship."
+    },
+    "17": {
+      "translation": [
+        "You who seek to attain what their striving has attained,",
+        "far beyond you is even the dust of that procession."
+      ],
+      "sharh": "Dust lingers behind a procession. A rival who cannot reach even that last visible trace has little prospect of catching the riders themselves."
+    },
+    "18": {
+      "translation": [
+        "You are the man tormented by lovely young women, seeking",
+        "the utmost of their love with a head gone grey."
+      ],
+      "sharh": "The grey-haired lover is a comparison for the frustrated rival. The ambition seems as poorly timed as the lover’s appeal to the conventions of youthful courtship."
+    },
+    "19": {
+      "translation": [
+        "Calamities were trodden down, their fury checked,",
+        "by Umar ibn Tawq, star of the people of the west."
+      ],
+      "sharh": "The difficulties appear before the man who masters them. The star attached to his name will soon become a practical guide for travellers trying to reach him in darkness."
+    },
+    "20": {
+      "translation": [
+        "His roots intertwine like a stand of spear-canes when he tells his lineage",
+        "on a day of boasting, and the soil of his stock is rich."
+      ],
+      "sharh": "Ancestry has living roots that cross and support one another like canes. The rich ground beneath them explains how a lineage might continue to grow."
+    },
+    "21": {
+      "translation": [
+        "In the mine of honour, from whose ornaments",
+        "were cast the virtues of Taghlib, daughter of Taghlib."
+      ],
+      "sharh": "The first Taghlib is the tribe, treated as feminine, the second its male ancestor. What they have between them is imagined as metal a craftsman can cast into virtues."
+    },
+    "22": {
+      "translation": [
+        "In the grey dark of night I told a company",
+        "seeking Abu Hafs as a place to kneel their mounts,"
+      ],
+      "sharh": "These riders are looking for a host, and the night makes finding him difficult. The darkness gives the star of the previous praise a job to do in their journey."
+    },
+    "23": {
+      "translation": [
+        "“The star of Jusham is right before your eyes.",
+        "Take your bearings from that star’s light.”"
+      ],
+      "sharh": "Naming the star’s clan identifies it as the man they want. His conspicuous hospitality does the work of a familiar star in determining their course."
+    },
+    "24": {
+      "translation": [
+        "Unbidden, he gives like a benefactor wet with bounty",
+        "and apologizes with the apology of a wrongdoer."
+      ],
+      "sharh": "His gift comes readily, yet he apologizes as if he had done the recipient an injury. The reversal makes his own standard of generosity higher than any visitor could demand."
+    },
+    "25": {
+      "translation": [
+        "He bids his visitors welcome, though his smile",
+        "spares you the spoken words of welcome in his house."
+      ],
+      "sharh": "The two conventional words of welcome are taken apart and held up for inspection. His face has already conveyed both before he speaks."
+    },
+    "26": {
+      "translation": [
+        "When the man who sets his hopes on him lays down within",
+        "his protection the saddle of one exhausted from the ride, he wakes"
+      ],
+      "sharh": "The weary visitor gets the saddle off his animal and settles in. Grammar holds over the effect of that arrival until the next verse, giving him time to rest first."
+    },
+    "27": {
+      "translation": [
+        "with his need easy to meet and his hopes easy at that gate,",
+        "his wishes close, his desire sheltered by spreading shade."
+      ],
+      "sharh": "The guest’s wishes have come near simply because the guest has reached this house. Shade, first associated with the pleasures of al-Aqiq, becomes the shelter extended to a petitioner."
+    },
+    "28": {
+      "translation": [
+        "Earnestness is his nature, yet his humour",
+        "comes easily. There is no earnestness in one who has never played."
+      ],
+      "sharh": "His humour sits easily beside his seriousness. The poet treats the capacity for play as evidence that a man’s gravity is an active choice."
+    },
+    "29": {
+      "translation": [
+        "He can be fierce, and a gentleness of temper follows.",
+        "No good comes of red wine until it is mixed."
+      ],
+      "sharh": "Strength and gentleness temper one another as wine and water do in the cup. The comparison depends on the custom of mixing a strong wine before drinking."
+    },
+    "30": {
+      "translation": [
+        "He stands firm when time bends out of shape. No one",
+        "can soften the hard spine of trouble unless he is hard himself."
+      ],
+      "sharh": "The recurring consonants for hardness give trouble a backbone of its own. The strength just praised is precisely what allows the patron to bend it."
+    },
+    "31": {
+      "translation": [
+        "His affection belongs to his kin, but his kindness",
+        "goes to those whose homelands lie farthest off before those closest."
+      ],
+      "sharh": "Affection and material assistance can travel in different directions. His relatives enjoy the first, while the outsider without a claim of kinship has a prior claim on practical help."
+    },
+    "32": {
+      "translation": [
+        "Such also are the people of Attab ibn Sa'd, who have become",
+        "the rein of our changeable time."
+      ],
+      "sharh": "The ancestor’s name stands for his descendants, hence the plural verb. The family holds the reins of an age otherwise apt to pull unpredictably away."
+    },
+    "33": {
+      "translation": [
+        "They are the clan of the man whose clan is far away,",
+        "brothers to the man who has no brothers of his own."
+      ],
+      "sharh": "Kinship is defined by what people do in another person’s need. They can act as a whole clan for a stranger and as a father’s other sons for someone with no brothers."
+    },
+    "34": {
+      "translation": [
+        "Anyone who rivals Umar ibn Tawq will get",
+        "nothing from his spite but pebbles and dust."
+      ],
+      "sharh": "The rival can fill his hand, but only with what lies on the ground. A fistful of grit measures the return on spite beside the benefits other people receive from Umar."
+    },
+    "35": {
+      "translation": [
+        "His qualities and his giving have laboured hard. No one",
+        "can rest secure in his honour who has never laboured."
+      ],
+      "sharh": "His generosity is personified as tired from use. The rest it earns goes to his reputation, which will be spared blame because he himself did not spare the effort."
+    },
+    "36": {
+      "translation": [
+        "Through turning pale in pursuit of honour his face has shone.",
+        "The deeds of one who has never paled give off no light."
+      ],
+      "sharh": "A body can turn pale from effort at the same moment that its owner’s standing grows more radiant. The second half transfers the light explicitly to the deeds."
+    },
+    "37": {
+      "translation": [
+        "He is a sea that sweeps over petitioners. Should the wind",
+        "of asking stir its waves, they gather into a mighty swell."
+      ],
+      "sharh": "Requests act on his generosity as wind acts on water. The pressure of asking produces a greater wave with which to meet the petitioners."
+    },
+    "38": {
+      "translation": [
+        "She-camels late in milk give a full flow when milked,",
+        "and their yield runs dry when they are left unmilked."
+      ],
+      "sharh": "He appeals to the observation that continued milking sustains a flow. The change of image from sea to camel makes the petitioner necessary to the gift’s continued expression."
+    },
+    "39": {
+      "translation": [
+        "Offspring of Tawq, what descendants of a clan",
+        "you are. Many a father left children yet left no heirs."
+      ],
+      "sharh": "A man may have descendants in the genealogical sense and leave no one who carries on his character. The sons of Tawq meet both senses of the repeated word."
+    },
+    "40": {
+      "translation": [
+        "I bound my aspirations to Umar ibn Tawq,",
+        "the resourceful, firm-hearted master of changing circumstances."
+      ],
+      "sharh": "Two words suggest a man able to turn a matter this way and that. Between them stands his steadfast heart, explaining how versatility can coexist with constancy."
+    },
+    "41": {
+      "translation": [
+        "Praise found a ready market at his gate, so I arrayed him",
+        "in a necklace of rubies never pierced."
+      ],
+      "sharh": "The poem becomes a necklace for its patron. Unpierced rubies can be strung in verse because words and rhythm provide an order without damaging the stones."
+    },
+    "42": {
+      "translation": [
+        "The praise that has most right to be refined",
+        "is praise made for a radiant man of refinement."
+      ],
+      "sharh": "The same adjective describes a carefully revised ode and a cultivated human being. The subject’s quality imposes a corresponding standard on the poet’s craft."
+    },
+    "43": {
+      "translation": [
+        "His qualities were rare and a poet found rare things to say",
+        "about him. One master of the uncommon did justice to another."
+      ],
+      "sharh": "The verse works one Arabic root through several forms. Uncommon conduct and unusual poetic invention become appropriate answers to one another."
+    },
+    "44": {
+      "translation": [
+        "Your nobility let me speak of you in words",
+        "of truth. I incurred no sin, no guilt."
+      ],
+      "sharh": "The patron’s character releases the poet from the moral cost of hyperbole. He can write at full strength and still take responsibility for the truth of the result."
+    },
+    "45": {
+      "translation": [
+        "Whenever I praise someone else, as soon as",
+        "what I can truthfully say of him runs short, I lie."
+      ],
+      "sharh": "His last compliment takes the form of a confession about other poems. With lesser subjects there comes a point where his art can continue only after the facts have run out."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "العَقيقِ",
+      "head": "العَقيق",
+      "meaning": "Al-Aqiq, the place whose remembered days open the poem."
+    },
+    "2.2.1": {
+      "word": "سِربُ",
+      "head": "سِرب",
+      "root": "س ر ب",
+      "meaning": "A herd or company."
+    },
+    "2.2.2": {
+      "word": "المَها",
+      "head": "مَها",
+      "root": "م ه و",
+      "meaning": "White oryx, often evoked in descriptions of beauty."
+    },
+    "2.2.4": {
+      "word": "الصَّيِّبِ",
+      "head": "صَيِّب",
+      "root": "ص و ب",
+      "meaning": "Steadily falling, abundant rain."
+    },
+    "3.1.1": {
+      "word": "أُصُلٌ",
+      "head": "أُصُل",
+      "root": "أ ص ل",
+      "meaning": "Evenings or the latter hours of the day."
+    },
+    "3.1.2-3": {
+      "word": "كَبُردِ العَصبِ",
+      "head": "بُردُ العَصب",
+      "meaning": "A patterned cloth from Yemen."
+    },
+    "4.1.3": {
+      "word": "بِخُرَّدٍ",
+      "head": "خُرَّد",
+      "root": "خ ر د",
+      "meaning": "Modest young women."
+    },
+    "4.2.3-4": {
+      "word": "غامِضاتِ الأَكعُبِ",
+      "head": "غامِضاتُ الأَكعُب",
+      "meaning": "Whose ankle bones are softly covered."
+    },
+    "5.1.1": {
+      "word": "وَأَغَنَّ",
+      "head": "أَغَنّ",
+      "root": "غ ن ن",
+      "meaning": "Having a soft, slightly nasal voice."
+    },
+    "5.1.5": {
+      "word": "مُرَبَّبٍ",
+      "head": "مُرَبَّب",
+      "root": "ر ب ب",
+      "meaning": "Reared and cared for by people."
+    },
+    "6.2.4": {
+      "word": "اللِّوى",
+      "meaning": "Al-Liwa, a place-name also evoking a turn in the dunes."
+    },
+    "6.2.5": {
+      "word": "فَالشُّربُبِ",
+      "head": "الشُّربُب",
+      "meaning": "Al-Shurbub, identified as a place-name and also explained as a plant."
+    },
+    "7.2.1": {
+      "word": "حِلّاً",
+      "head": "حِلّ",
+      "root": "ح ل ل",
+      "meaning": "Something lawful or permitted, here a word of leave."
+    },
+    "8.1.1": {
+      "word": "فَنَعِمتُ",
+      "head": "نَعِمَ",
+      "root": "ن ع م",
+      "meaning": "To enjoy delight or well-being."
+    },
+    "9.2.1": {
+      "word": "رِبعِيَّةً",
+      "head": "رِبعِيَّة",
+      "root": "ر ب ع",
+      "meaning": "Of the first young born in the season."
+    },
+    "9.2.4": {
+      "word": "الرَّبرَبِ",
+      "head": "رَبرَب",
+      "root": "ر ب ب",
+      "meaning": "A herd of wild cattle."
+    },
+    "10.2.1": {
+      "word": "جِنِّيَّةُ",
+      "head": "جِنِّيَّة",
+      "root": "ج ن ن",
+      "meaning": "Of the jinn, here suggesting unearthly beauty."
+    },
+    "11.1.3": {
+      "word": "لِلزَّبّاءِ",
+      "head": "الزَّبّاء",
+      "meaning": "Al-Zabba, the Euphrates city associated in tradition with the queen of that name."
+    },
+    "12.1.2": {
+      "word": "عَجماءَ",
+      "head": "عَجماء",
+      "root": "ع ج م",
+      "meaning": "Unable to speak for itself."
+    },
+    "12.2.4": {
+      "word": "المُعرِبِ",
+      "head": "مُعرِب",
+      "root": "ع ر ب",
+      "meaning": "Clear and articulate."
+    },
+    "13.1.4": {
+      "word": "عِراصَها",
+      "head": "عِراص",
+      "root": "ع ر ص",
+      "meaning": "Open spaces and courtyards among dwellings."
+    },
+    "14.1.2-3": {
+      "word": "بَنو طَوقٍ",
+      "head": "بَنو طَوق",
+      "meaning": "The family of Umar ibn Tawq of Taghlib."
+    },
+    "15.2.2": {
+      "word": "جُدُدٌ",
+      "head": "جُدُد",
+      "root": "ج د د",
+      "meaning": "Fresh or new, untouched by decay."
+    },
+    "16.2.1": {
+      "word": "رِقراقَ",
+      "head": "رِقراق",
+      "root": "ر ق ق",
+      "meaning": "A shifting, shimmering lustre."
+    },
+    "17.1.3": {
+      "word": "مَسعاتَهُم",
+      "head": "مَسعاة",
+      "root": "س ع ي",
+      "meaning": "An honour attained by striving."
+    },
+    "18.1.3": {
+      "word": "بِالغَواني",
+      "head": "الغَواني",
+      "root": "غ ن ي",
+      "meaning": "Beautiful young women, conventionally said to need no adornment."
+    },
+    "19.2.1-3": {
+      "word": "عُمَرُ بنُ طَوقٍ",
+      "head": "عُمَرُ بنُ طَوق",
+      "meaning": "Umar ibn Tawq of Taghlib, called Abu Hafs, the patron."
+    },
+    "19.1.5": {
+      "word": "غُلَوائِها",
+      "head": "غُلَواء",
+      "root": "غ ل و",
+      "meaning": "The height or first surge of violence."
+    },
+    "20.1.3": {
+      "word": "الوَشيجِ",
+      "head": "وَشيج",
+      "root": "و ش ج",
+      "meaning": "Cane used to make spear shafts."
+    },
+    "20.2.5": {
+      "word": "المَنصِبِ",
+      "head": "مَنصِب",
+      "root": "ن ص ب",
+      "meaning": "Ancestral stock or standing."
+    },
+    "21.2.3-5": {
+      "word": "تَغلِبَ اِبنَةِ تَغلِبِ",
+      "head": "تَغلِبُ اِبنَةُ تَغلِب",
+      "meaning": "The tribe of Taghlib figured as the daughter of its eponymous ancestor."
+    },
+    "22.1.4": {
+      "word": "غَلَسِ",
+      "head": "غَلَس",
+      "root": "غ ل س",
+      "meaning": "Dim darkness, especially towards daybreak."
+    },
+    "22.2.2-3": {
+      "word": "أَبا حَفصٍ",
+      "head": "أَبو حَفص",
+      "meaning": "Abu Hafs, Umar ibn Tawq’s familiar name."
+    },
+    "23.1.2": {
+      "word": "الجُشَمِيُّ",
+      "head": "الجُشَمِيّ",
+      "meaning": "Of Jusham, a branch of Taghlib."
+    },
+    "23.2.2": {
+      "word": "إيضاءَ",
+      "head": "إيضاء",
+      "root": "و ض أ",
+      "meaning": "Giving out light."
+    },
+    "24.1.4": {
+      "word": "الخَضِلِ",
+      "head": "خَضِل",
+      "root": "خ ض ل",
+      "meaning": "Moist or dripping, here with bounty."
+    },
+    "24.2.1": {
+      "word": "عَفواً",
+      "root": "ع ف و",
+      "meaning": "Freely and without constraint."
+    },
+    "25.1.3": {
+      "word": "وَبِشرُهُ",
+      "head": "بِشر",
+      "root": "ب ش ر",
+      "meaning": "A bright, welcoming expression."
+    },
+    "26.2.3": {
+      "word": "المُكِلِّ",
+      "head": "مُكِلّ",
+      "root": "ك ل ل",
+      "meaning": "A traveller whose mount has tired."
+    },
+    "26.2.4": {
+      "word": "المُلغِبِ",
+      "head": "مُلغِب",
+      "root": "ل غ ب",
+      "meaning": "One worn out by travel."
+    },
+    "27.1.2": {
+      "word": "اللُّبانَةِ",
+      "head": "لُبانَة",
+      "root": "ل ب ن",
+      "meaning": "A need one wishes to have met."
+    },
+    "27.2.1": {
+      "word": "كَثَبَ",
+      "head": "كَثَب",
+      "root": "ك ث ب",
+      "meaning": "Closeness or proximity."
+    },
+    "28.2.1": {
+      "word": "سُجُحٌ",
+      "head": "سُجُح",
+      "root": "س ج ح",
+      "meaning": "Easy, gentle and unforced."
+    },
+    "29.2.4": {
+      "word": "الصَّهباءِ",
+      "head": "صَهباء",
+      "root": "ص ه ب",
+      "meaning": "Reddish wine."
+    },
+    "29.2.7": {
+      "word": "تُقطَبِ",
+      "head": "قَطَبَ",
+      "root": "ق ط ب",
+      "meaning": "To mix or dilute a drink."
+    },
+    "30.2.2": {
+      "word": "صُلبَ",
+      "head": "صُلب",
+      "root": "ص ل ب",
+      "meaning": "The spine or central supporting structure."
+    },
+    "31.1.4": {
+      "word": "عُرفُهُ",
+      "head": "عُرف",
+      "root": "ع ر ف",
+      "meaning": "Good offices or practical kindness."
+    },
+    "32.1.2-4": {
+      "word": "عَتّابُ بنُ سَعدٍ",
+      "head": "عَتّابُ بنُ سَعد",
+      "meaning": "Attab ibn Sa'd, whose name here denotes his descendants."
+    },
+    "32.2.2": {
+      "word": "زِمامُ",
+      "head": "زِمام",
+      "root": "ز م م",
+      "meaning": "A rein used to control a mount."
+    },
+    "33.1.2": {
+      "word": "رَهطُ",
+      "head": "رَهط",
+      "root": "ر ه ط",
+      "meaning": "A close kin group that offers mutual support."
+    },
+    "34.2.2": {
+      "word": "ضِغنِهِ",
+      "head": "ضِغن",
+      "root": "ض غ ن",
+      "meaning": "A grudge or hidden resentment."
+    },
+    "34.2.5": {
+      "word": "وَالأَثلَبِ",
+      "head": "أَثلَب",
+      "root": "ث ل ب",
+      "meaning": "Earth or pebbles mixed with soil."
+    },
+    "35.1.3": {
+      "word": "وَالنَّوالِ",
+      "head": "نَوال",
+      "root": "ن و ل",
+      "meaning": "Giving or bounty."
+    },
+    "36.1.1": {
+      "word": "بِشُحوبِهِ",
+      "head": "شُحوب",
+      "root": "ش ح ب",
+      "meaning": "Pallor brought on by labour or exhaustion."
+    },
+    "37.1.2": {
+      "word": "يَطِمُّ",
+      "head": "طَمَّ",
+      "root": "ط م م",
+      "meaning": "To rise over or engulf."
+    },
+    "37.2.4": {
+      "word": "يَغلَولِبِ",
+      "head": "اِغلَولَبَ",
+      "root": "غ ل ب",
+      "meaning": "To mass and swell up."
+    },
+    "38.1.1": {
+      "word": "وَالشَّولُ",
+      "head": "شَول",
+      "root": "ش و ل",
+      "meaning": "She-camels some months past calving whose milk is declining."
+    },
+    "38.1.5": {
+      "word": "رِسلُها",
+      "head": "رِسل",
+      "root": "ر س ل",
+      "meaning": "Flowing milk."
+    },
+    "39.2.3": {
+      "word": "مُعقِبٍ",
+      "head": "مُعقِب",
+      "root": "ع ق ب",
+      "meaning": "A person who leaves descendants."
+    },
+    "40.2.1": {
+      "word": "بِالحُوَّلِ",
+      "head": "حُوَّل",
+      "root": "ح و ل",
+      "meaning": "Resourceful, able to turn to different expedients."
+    },
+    "40.2.4": {
+      "word": "القُلَّبِ",
+      "head": "قُلَّب",
+      "root": "ق ل ب",
+      "meaning": "Skilled at considering a matter from every side."
+    },
+    "41.1.1": {
+      "word": "نَفَقَ",
+      "root": "ن ف ق",
+      "meaning": "To enjoy a ready market."
+    },
+    "41.2.5": {
+      "word": "مُثَقَّبِ",
+      "head": "مُثَقَّب",
+      "root": "ث ق ب",
+      "meaning": "Drilled so that a string can pass through."
+    },
+    "42.1.5": {
+      "word": "مُهَذَّباً",
+      "head": "مُهَذَّب",
+      "root": "ه ذ ب",
+      "meaning": "Polished in composition, or refined in character."
+    },
+    "43.1.3": {
+      "word": "وَأَغرَبَ",
+      "head": "أَغرَبَ",
+      "root": "غ ر ب",
+      "meaning": "To produce something unusual or original."
+    },
+    "44.2.5": {
+      "word": "أَتَحَوَّبِ",
+      "head": "تَحَوَّبَ",
+      "root": "ح و ب",
+      "meaning": "To incur sin or guilt."
+    },
+    "45.2.3-4": {
+      "word": "صِدقُ المَقالَةِ",
+      "head": "صِدقُ المَقالَة",
+      "meaning": "What can truthfully be said about a person."
+    }
+  }
+}

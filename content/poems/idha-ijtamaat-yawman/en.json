@@ -1,0 +1,168 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "When Quraysh Gather to Lay Claim to Honour",
+  "intro": "Ibn Ishaq relates that Abu Talib called on the descendants of Hashim and al-Muttalib to protect his nephew Muhammad, and that all answered except Abu Lahab. The poem traces Muhammad’s place within Quraysh through successively smaller branches of the tribe, then asks what Quraysh itself owes his people. Al-Nahari ends where Ibn Hisham’s Sira ends, with a withered tree coming back to life in their shelter. Al-Tunji’s collected diwan continues for two more verses.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "When Quraysh gather one day to claim honour,",
+        "the house of Abd Manaf is their very heart and core."
+      ],
+      "sharh": "He pictures Quraysh meeting to compare claims to distinction. Abd Manaf stands for the descendants of that ancestor, the first branch he singles out within the tribe."
+    },
+    "2": {
+      "translation": [
+        "If the nobles of Abd Manaf are sifted out,",
+        "in Hashim lie their nobility and their ancient standing."
+      ],
+      "sharh": "He narrows the circle again. Within Abd Manaf, the house of Hashim has a claim founded on generations of honour."
+    },
+    "3": {
+      "translation": [
+        "And when the tribe takes pride in its own, Muhammad",
+        "is the chosen one from its heart, its noble son."
+      ],
+      "sharh": "The sequence ends in a name. Muhammad is the person the assembled tribe can point to when it speaks proudly of its origins."
+    },
+    "4": {
+      "translation": [
+        "All Quraysh called one another out against us, lean and fat alike.",
+        "They gained nothing, and their judgement went astray."
+      ],
+      "sharh": "Lean and fat make a pair drawn from meat. Together they take in everyone who rallied against his people, only to see the collective judgement fail."
+    },
+    "5": {
+      "translation": [
+        "We have never been a people to let a wrong stand.",
+        "When they turn their cheeks aside in pride, we set them straight."
+      ],
+      "sharh": "The tilted cheek makes arrogance visible. Setting it straight carries the answer to a grievance back into the same bodily image."
+    },
+    "6": {
+      "translation": [
+        "We guard their sanctuary on every day of battle",
+        "and beat back whoever makes for their strongholds."
+      ],
+      "sharh": "The possessives still belong to Quraysh. By defending its strongholds, the men now facing its hostility have kept the larger community safe."
+    },
+    "7": {
+      "translation": [
+        "Through us the withered branch revives.",
+        "In our shelter alone its roots take moisture and grow."
+      ],
+      "sharh": "A family line takes the shape of a tree. Its renewed growth gives a visible return for the protection the clan has provided."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "قُرَيشٌ",
+      "head": "قُرَيش",
+      "meaning": "Quraysh, the tribe of Mecca to which Muhammad belonged."
+    },
+    "1.1.5": {
+      "word": "لِمَفخَرٍ",
+      "head": "مَفخَر",
+      "root": "ف خ ر",
+      "meaning": "A distinction a person or clan can claim with pride."
+    },
+    "1.2.1-2": {
+      "word": "فَعَبدُ مَنافٍ",
+      "head": "عَبد مَناف",
+      "meaning": "Abd Manaf, Hashim’s father. Here his name stands for his descendants."
+    },
+    "1.2.3-4": {
+      "word": "سِرُّها وَصَميمُها",
+      "meaning": "“Its heart and core.” Both words place the clan in the innermost part of the tribe."
+    },
+    "2.1.2": {
+      "word": "حُصِّلَت",
+      "head": "حَصَّلَ",
+      "root": "ح ص ل",
+      "meaning": "To separate out or distinguish. Here the nobles are the ones being singled out."
+    },
+    "2.2.2": {
+      "word": "هاشِمٍ",
+      "head": "هاشِم",
+      "meaning": "Hashim, son of Abd Manaf. His name here includes his descendants."
+    },
+    "2.2.4": {
+      "word": "وَقَديمُها",
+      "head": "قَديم",
+      "root": "ق د م",
+      "meaning": "An inherited distinction reaching far back in time."
+    },
+    "3.2.2": {
+      "word": "المُصطَفى",
+      "head": "مُصطَفى",
+      "root": "ص ف و",
+      "meaning": "One chosen from among others."
+    },
+    "4.1.1": {
+      "word": "تَداعَت",
+      "head": "تَداعى",
+      "root": "د ع و",
+      "meaning": "To call one another out for a common purpose."
+    },
+    "4.1.3-4": {
+      "word": "غَثُّها وَسَمينُها",
+      "meaning": "“Its lean and its fat.” Opposite qualities of meat stand for all ranks of the tribe."
+    },
+    "4.2.5": {
+      "word": "حُلومُها",
+      "head": "حِلم",
+      "root": "ح ل م",
+      "meaning": "Sound judgement or considered counsel, here in the plural."
+    },
+    "5.1.4": {
+      "word": "نُقِرُّ",
+      "head": "أَقَرَّ",
+      "root": "ق ر ر",
+      "meaning": "To countenance something or let it stand."
+    },
+    "5.1.5": {
+      "word": "ظُلامَةً",
+      "head": "ظُلامَة",
+      "root": "ظ ل م",
+      "meaning": "An injury or wrong for which someone can claim redress."
+    },
+    "5.2.4-5": {
+      "word": "صُعرَ الخُدودِ",
+      "head": "صُعر الخُدود",
+      "root": "ص ع ر",
+      "meaning": "“Turned cheeks.” To tilt the face away from another person signals disdain."
+    },
+    "6.1.2": {
+      "word": "حِماها",
+      "head": "حِمى",
+      "root": "ح م ي",
+      "meaning": "Protected ground or a sanctuary."
+    },
+    "6.2.3": {
+      "word": "أَجحارِها",
+      "head": "أَجحار",
+      "root": "ج ح ر",
+      "meaning": "Strongholds, literally places to take cover. The Sira also records ahjar, understood as dwellings."
+    },
+    "7.1.4": {
+      "word": "الذَّواءُ",
+      "head": "الذَّواء",
+      "root": "ذ و ي",
+      "meaning": "Withered, drained of moisture."
+    },
+    "7.2.1": {
+      "word": "بِأَكنافِنا",
+      "head": "كَنَف",
+      "root": "ك ن ف",
+      "meaning": "A sheltering side or a place of protection."
+    },
+    "7.2.4": {
+      "word": "أُرومُها",
+      "head": "أُروم",
+      "root": "أ ر م",
+      "meaning": "Roots or stocks, also used for a family’s ancestry."
+    }
+  }
+}

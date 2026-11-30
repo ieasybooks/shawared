@@ -1,0 +1,874 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "We Would Ransom You, Deserted Camp",
+  "intro": "Al-Mutanabbi leaves a deserted camp whose traces rain has worn away and turns to the walls Sayf al-Dawla raised at Mar'ash on the Byzantine frontier. The occasion was the rebuilding of the city in 341 AH (952 CE). The same road seems short to the Byzantine commander on his advance and impossibly long on his retreat.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "We would ransom you, deserted camp, though you add to our grief.",
+        "You were the east for the sun and you were its west."
+      ],
+      "sharh": "The beloved used to appear from this dwelling and disappear into it. Her comings and goings gave the little camp the eastern and western horizons of a sun."
+    },
+    "2": {
+      "translation": [
+        "How did we recognise the traces of someone who left us",
+        "neither a heart to recognise traces with nor a mind?"
+      ],
+      "sharh": "He marvels at having identified the place. The person he remembers there carried off the very faculties he needed to recognise it."
+    },
+    "3": {
+      "translation": [
+        "We came down from our saddles and went on foot, out of respect",
+        "for the one who left it, too reverent to visit mounted."
+      ],
+      "sharh": "The riders dismount before the empty site as though its former occupant were there to receive them. Going on foot honours the absent beloved."
+    },
+    "4": {
+      "translation": [
+        "We blame the bright clouds for what they did to it",
+        "and turn from them in reproach each time they appear."
+      ],
+      "sharh": "Rain has rubbed away the marks by which he remembers. At the sight of a cloud he turns his face away as if meeting someone who has wronged him."
+    },
+    "5": {
+      "translation": [
+        "Anyone who keeps the world company long sees it change",
+        "before his eyes until he sees its truth as false."
+      ],
+      "sharh": "The remembered habitation was real, yet the ground now contradicts it. A long life can bring so many reversals that even yesterday’s truths come to look like falsehoods."
+    },
+    "6": {
+      "translation": [
+        "How can I take pleasure in the late afternoons and the mornings",
+        "unless that breeze which once blew comes again?"
+      ],
+      "sharh": "Even the mildest hours have lost their pleasure. What made their air delightful was being near the beloved."
+    },
+    "7": {
+      "translation": [
+        "Here I remembered a union I might never have won,",
+        "a life I seemed to cross in bounds."
+      ],
+      "sharh": "The time they had together has slipped away so fast that he can hardly credit having had it. In memory his feet scarcely touched the ground as he crossed it."
+    },
+    "8": {
+      "translation": [
+        "And I remembered a woman whose eyes bewitch and love of whom kills.",
+        "Let her fragrance breathe upon an old man and he grows young."
+      ],
+      "sharh": "He adds the woman herself to the things he recalled. Love of her can kill, yet her scent alone can restore youth to an old man."
+    },
+    "9": {
+      "translation": [
+        "Her skin has the lustre of the pearls she wears.",
+        "I had never seen a full moon before her wear the stars."
+      ],
+      "sharh": "Her skin and necklace match in lustre. Enlarged to the scale of the night sky, her face becomes a moon wearing its neighbouring stars."
+    },
+    "10": {
+      "translation": [
+        "O my longing, how you endure! Alas for me in separation!",
+        "O tears, how you flow! O heart, how young in love you are!"
+      ],
+      "sharh": "He gives longing, tears and heart each a separate cry. Time has affected them differently, leaving one persistent, one flowing and one still helplessly young."
+    },
+    "11": {
+      "translation": [
+        "Separation played its scattering game with her and me,",
+        "and gave me the lizard’s provisions for the road."
+      ],
+      "sharh": "He left without so much as a farewell to live on. A second ancient explanation gives him the proverbial bewilderment of a desert lizard that has lost the way to its hole."
+    },
+    "12": {
+      "translation": [
+        "A man whose ancestors were hunting lions",
+        "has daylight for his night and takes his food by force."
+      ],
+      "sharh": "The lion ancestry opens the boast. Darkness does not limit a hunter’s hours, and he depends on no one to provide his meal."
+    },
+    "13": {
+      "translation": [
+        "Once I have attained the heights, I care little",
+        "whether I inherited what I hold or earned it."
+      ],
+      "sharh": "Possession of distinction matters more to him than the means of acquiring it. That thought makes room for the self-taught youth in the next line."
+    },
+    "14": {
+      "translation": [
+        "Many a youth has taught his own soul glory,",
+        "as the Sword of the State taught the state to strike."
+      ],
+      "sharh": "The state occurs twice, first inside Sayf al-Dawla’s title and then as his pupil. Men learn the stroke by watching the man named its sword."
+    },
+    "15": {
+      "translation": [
+        "When the state calls on him to see it through a crisis,",
+        "he suffices, its sword and its hand and its heart."
+      ],
+      "sharh": "A sword needs a hand, and a hand needs the will to move. He supplies the state with all three at once."
+    },
+    "16": {
+      "translation": [
+        "Indian swords are feared even though they are pieces of iron.",
+        "How much more if the swords are Arabs of Nizar!"
+      ],
+      "sharh": "Indian steel is formidable in someone’s hand. The men of Nizar, led by the man called the Sword of the State, are swords able to wield themselves."
+    },
+    "17": {
+      "translation": [
+        "The lion’s fang is dreaded even when the lion is alone.",
+        "How much more when lions are his companions!"
+      ],
+      "sharh": "The praise expands from the single lion’s fang to a whole company of lions. The prince’s companions multiply what is fearsome in him alone."
+    },
+    "18": {
+      "translation": [
+        "The swell of the sea is feared even while the sea stays in its place.",
+        "What of him who sweeps over whole countries when he surges?"
+      ],
+      "sharh": "The sea remains bounded even at full swell. The prince’s host carries its surge over land and across frontiers."
+    },
+    "19": {
+      "translation": [
+        "He knows the secrets of religions and tongues.",
+        "Thoughts come to him that put men and books to shame."
+      ],
+      "sharh": "A thought that occurs to him in passing can go beyond the conclusions of scholars and the learning stored in books."
+    },
+    "20": {
+      "translation": [
+        "Blessings on you, rain that makes our very skins",
+        "sprout brocade and figured silks and striped Yemeni cloth,"
+      ],
+      "sharh": "A shower clothes the earth with growth. The robes he gives clothe men so abundantly that the costly fabrics seem to grow from their skin."
+    },
+    "21": {
+      "translation": [
+        "giver of ample gifts, rider crying “On!”,",
+        "ripper of armour, scatterer of entrails."
+      ],
+      "sharh": "The blessing follows the same man from a place of giving to a rider’s cry and then to the effects of a blow. The short repeated phrases give each act its own beat."
+    },
+    "22": {
+      "translation": [
+        "How fortunate the people of the frontier in your care for them,",
+        "and that you, God’s host, have become their host."
+      ],
+      "sharh": "The frontier people are those of Mar'ash. The host that the poet calls God’s host has become their own protector."
+    },
+    "23": {
+      "translation": [
+        "And fortunate that you put time and its reversals in fear there.",
+        "If it doubts you, let it bring catastrophe to their ground."
+      ],
+      "sharh": "Even time and its reversals enter the ranks of the intimidated. Fortune is invited to put the city’s immunity to the test."
+    },
+    "24": {
+      "translation": [
+        "One day with horses you drive the Byzantines away from them,",
+        "another day with generosity you drive off want and drought."
+      ],
+      "sharh": "The prince meets an invading force with cavalry and a season of hunger with gifts. The repeated verb gives the relief of poverty equal standing with defence."
+    },
+    "25": {
+      "translation": [
+        "Your detachments follow one another and the domestikos is running.",
+        "His men are dead and his wealth is spoil."
+      ],
+      "sharh": "The domestikos is the Byzantine commander. The detachments keep coming, while the list separates the departing commander from his men and property."
+    },
+    "26": {
+      "translation": [
+        "Coming towards Mar'ash he thought even the distant near.",
+        "He turned when you advanced and found the near far off."
+      ],
+      "sharh": "Expectation shortens the road on his advance. Fear makes the same road stretch as he retreats before Sayf al-Dawla."
+    },
+    "27": {
+      "translation": [
+        "Thus a man who shrinks from spears leaves his enemies,",
+        "and thus returns a man whose booty was terror."
+      ],
+      "sharh": "The commander went out expecting plunder. The poet gives his expedition a single acquisition to carry home, his fear."
+    },
+    "28": {
+      "translation": [
+        "Did standing fast at Luqan ward off from him",
+        "the points of the tall spears and the fine lean-waisted horses?"
+      ],
+      "sharh": "At Luqan on an earlier occasion he had stood his ground. The memory of what reached him there explains his conduct now."
+    },
+    "29": {
+      "translation": [
+        "He left after the two hosts of spears had interlaced a moment,",
+        "as lashes meet lashes in sleep."
+      ],
+      "sharh": "Each army contributes one set of spears. Their points mesh with the precision of upper and lower lashes when an eye closes."
+    },
+    "30": {
+      "translation": [
+        "He turned away while the thrusts were at their height.",
+        "Whenever he recalls their fury, he feels his side."
+      ],
+      "sharh": "The encounter continues in a bodily gesture after it is over. He touches his side as though memory alone could put a wound there."
+    },
+    "31": {
+      "translation": [
+        "He left the maidens, the Byzantine officers and the villages,",
+        "the monks with unkempt hair, the royal intimates and the crosses."
+      ],
+      "sharh": "The enumeration widens beyond the army to villages, religious men, the ruler’s inner circle and the visible signs of their faith."
+    },
+    "32": {
+      "translation": [
+        "I see that each of us pursues life by his own striving,",
+        "intent on it, infatuated with it, in love."
+      ],
+      "sharh": "The defeated man’s wish to live is recognisable in everyone. He gives ordinary attachment to life the threefold intensity of a lover’s devotion."
+    },
+    "33": {
+      "translation": [
+        "Love of his life brings the coward to take precautions,",
+        "and love of his life brings the brave man to war."
+      ],
+      "sharh": "Both men love their lives. One takes shelter to preserve his, while the other goes out to meet danger or give his name a longer life."
+    },
+    "34": {
+      "translation": [
+        "Their portions differ although the act is one,",
+        "until you see one man’s good deed as a sin to the other."
+      ],
+      "sharh": "Mu'jiz Ahmad gives praise to the brave man and blame to the coward although both sought life. Al-Wahidi illustrates different returns on one act with two merchants who take the same journey."
+    },
+    "35": {
+      "translation": [
+        "By morning it was as though the wall began on high",
+        "and ran down to earth, cleaving both stars and soil."
+      ],
+      "sharh": "The height of the new wall reverses the act of building. He imagines its foundations first laid among the stars and the work descending to earth."
+    },
+    "36": {
+      "translation": [
+        "The wild winds turn away from it in fear.",
+        "Birds shrink from it, afraid to peck a grain."
+      ],
+      "sharh": "The city inspires such awe that weather alters course. Even the small subtraction of one grain seems a trespass a bird might fear to make."
+    },
+    "37": {
+      "translation": [
+        "Sleek horses gallop over its mountains",
+        "where the bitter cold has carded cotton in their paths."
+      ],
+      "sharh": "The cotton is new snow, opened out by the cold as a carder separates fibres. Horses still patrol the mountain roads threaded through it."
+    },
+    "38": {
+      "translation": [
+        "The marvel is that people marvel at his building",
+        "Mar'ash. Ruin on their judgments, ruin!"
+      ],
+      "sharh": "He shifts the occasion for astonishment from the rebuilding to its spectators. Their surprise reveals how badly they have judged the builder."
+    },
+    "39": {
+      "translation": [
+        "What difference would there be between him and other men",
+        "if he feared what they fear and found the difficult hard?"
+      ],
+      "sharh": "If the same obstacles stopped this man and everyone else, there would be no basis for the distinction his title announces."
+    },
+    "40": {
+      "translation": [
+        "It was with good reason that the caliphate prepared him against its enemies",
+        "and named him above all the world its keen, cutting sword."
+      ],
+      "sharh": "He returns to the honour conveyed by Sayf al-Dawla’s title. The caliphate chose a sword as its name for the man on whom it counted for defence."
+    },
+    "41": {
+      "translation": [
+        "The spearheads did not part around him out of mercy.",
+        "The enemy did not leave Syria to him out of love."
+      ],
+      "sharh": "Two imaginary courtesies receive the same answer. Neither steel nor those who carried it willingly made way for the prince."
+    },
+    "42": {
+      "translation": [
+        "They were driven from it in disgrace by a man",
+        "of honourable repute who was never reviled nor ever reviled another,"
+      ],
+      "sharh": "Their humiliation is set beside the good name of the prince who expelled them. The repeated verb gives him an honour free of abuse from either direction."
+    },
+    "43": {
+      "translation": [
+        "and by an army that bends every mountain, as though",
+        "a great rushing wind had met a tender branch."
+      ],
+      "sharh": "Mountains provide a scale for the host’s strength. In its path they prove as pliant as a green branch before a gale."
+    },
+    "44": {
+      "translation": [
+        "The stars of night seem to fear a raid by it",
+        "and draw veils of its own dust across themselves."
+      ],
+      "sharh": "Dust reaches high enough to hide the stars. He lets the stars draw that veil themselves, taking cover against a raid from the host below."
+    },
+    "45": {
+      "translation": [
+        "If anyone’s rule gives satisfaction to baseness and unbelief,",
+        "here is the man who gives satisfaction to noble deeds and to the Lord."
+      ],
+      "sharh": "The closing judgement measures a ruler by what flourishes under him. For this poet the claims upon Sayf al-Dawla’s rule are those of honour and of God."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "رَبعٍ",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "A people’s dwelling, here the site that remains after departure."
+    },
+    "1.2.3": {
+      "word": "الشَّرقَ",
+      "head": "شَرق",
+      "root": "ش ر ق",
+      "meaning": "East, paired with west. The chanted syllable can suggest shuruq, “sunrise.” Al-Wahidi, Mu'jiz Ahmad and al-Barquqi all give sharq, “east,” which fits the metre."
+    },
+    "2.1.3": {
+      "word": "رَسمَ",
+      "head": "رَسم",
+      "root": "ر س م",
+      "meaning": "A surviving trace of a deserted dwelling."
+    },
+    "2.1.6": {
+      "word": "يَدَع",
+      "head": "وَدَعَ",
+      "root": "و د ع",
+      "meaning": "Leaves. The masculine follows the form of man, “who,” as in al-Barquqi. Al-Wahidi and Mu'jiz Ahmad use the feminine verb for the woman meant."
+    },
+    "2.2.5": {
+      "word": "لُبّا",
+      "head": "لُبّ",
+      "root": "ل ب ب",
+      "meaning": "The discerning mind."
+    },
+    "3.1.3": {
+      "word": "الأَكوارِ",
+      "head": "كور",
+      "root": "ك و ر",
+      "meaning": "A camel saddle."
+    },
+    "3.2.5": {
+      "word": "نُلِمَّ",
+      "head": "أَلَمَّ",
+      "root": "ل م م",
+      "meaning": "To call at a place, often for a brief visit."
+    },
+    "4.1.3": {
+      "word": "الغُرَّ",
+      "head": "أَغَرّ",
+      "root": "غ ر ر",
+      "meaning": "Bright or white, describing clouds."
+    },
+    "4.2.5": {
+      "word": "عَتبا",
+      "head": "عَتب",
+      "root": "ع ت ب",
+      "meaning": "Reproach of the kind directed at someone close."
+    },
+    "5.1.5": {
+      "word": "تَقَلَّبَت",
+      "head": "تَقَلَّبَ",
+      "root": "ق ل ب",
+      "meaning": "To change from one state to another."
+    },
+    "5.2.5": {
+      "word": "صِدقَها",
+      "head": "صِدق",
+      "root": "ص د ق",
+      "meaning": "What the world presented as settled and true."
+    },
+    "6.1.3": {
+      "word": "بِالأَصائِلِ",
+      "head": "أَصيل",
+      "root": "أ ص ل",
+      "meaning": "The later part of the afternoon."
+    },
+    "6.2.5": {
+      "word": "النَّسيمُ",
+      "head": "نَسيم",
+      "root": "ن س م",
+      "meaning": "A gentle breeze associated with the time of closeness."
+    },
+    "7.1.3": {
+      "word": "وَصلاً",
+      "head": "وَصل",
+      "root": "و ص ل",
+      "meaning": "The lovers’ union or time together."
+    },
+    "7.2.5": {
+      "word": "وَثبا",
+      "head": "وَثب",
+      "root": "و ث ب",
+      "meaning": "Bounding leaps, a measure of how quickly the time passed."
+    },
+    "8.1.1": {
+      "word": "وَفَتّانَةَ",
+      "head": "فَتّانَة",
+      "root": "ف ت ن",
+      "meaning": "One whose gaze bewitches."
+    },
+    "8.2.2": {
+      "word": "نَفَحَت",
+      "head": "نَفَحَ",
+      "root": "ن ف ح",
+      "meaning": "To reach someone in a waft of fragrance."
+    },
+    "9.1.2": {
+      "word": "بَشَرُ",
+      "head": "بَشَر",
+      "root": "ب ش ر",
+      "meaning": "The outer skin or surface, compared to the sheen of a pearl."
+    },
+    "9.2.6": {
+      "word": "الشُّهبا",
+      "head": "شِهاب",
+      "root": "ش ه ب",
+      "meaning": "Bright stars in the full moon’s imagined necklace."
+    },
+    "10.1.8": {
+      "word": "النَّوى",
+      "head": "نَوى",
+      "root": "ن و ي",
+      "meaning": "Separation through departure."
+    },
+    "10.2.8": {
+      "word": "أَصبى",
+      "root": "ص ب و",
+      "meaning": "How tenderly inclined to love the heart still is."
+    },
+    "11.1.4": {
+      "word": "المُشِتُّ",
+      "head": "مُشِتّ",
+      "root": "ش ت ت",
+      "meaning": "Scattering, splitting people apart."
+    },
+    "11.2.6": {
+      "word": "الضَّبّا",
+      "head": "ضَبّ",
+      "root": "ض ب ب",
+      "meaning": "The desert lizard of proverbs about little provision and losing the way to its burrow."
+    },
+    "12.1.4": {
+      "word": "الضَّواري",
+      "head": "ضارٍ",
+      "root": "ض ر و",
+      "meaning": "Accustomed to hunting and taking prey."
+    },
+    "12.2.5": {
+      "word": "غَصبا",
+      "head": "غَصب",
+      "root": "غ ص ب",
+      "meaning": "Taking possession by force."
+    },
+    "13.1.5": {
+      "word": "العُلا",
+      "head": "عُلا",
+      "root": "ع ل و",
+      "meaning": "High rank or distinction."
+    },
+    "13.2.2": {
+      "word": "تُراثاً",
+      "head": "تُراث",
+      "root": "و ر ث",
+      "meaning": "An inheritance, here inherited honour."
+    },
+    "14.1.4": {
+      "word": "المَجدَ",
+      "head": "مَجد",
+      "root": "م ج د",
+      "meaning": "Glory acquired by one’s deeds."
+    },
+    "14.2.2-3": {
+      "word": "سَيفِ الدَّولَةِ",
+      "head": "سَيف الدَّولَة",
+      "meaning": "Ali ibn Abd Allah al-Hamdani, ruler of Aleppo. His title means Sword of the State."
+    },
+    "14.2.4": {
+      "word": "الدَّولَةَ",
+      "head": "دَولَة",
+      "root": "د و ل",
+      "meaning": "The state and its men, the pupils of the man called its Sword."
+    },
+    "15.1.3": {
+      "word": "اِستَكفَت",
+      "head": "اِستَكفى",
+      "root": "ك ف ي",
+      "meaning": "Asked him to take care of a difficulty."
+    },
+    "15.1.6": {
+      "word": "مُلِمَّةٍ",
+      "head": "مُلِمَّة",
+      "root": "ل م م",
+      "meaning": "A crisis that descends upon a people."
+    },
+    "16.1.5": {
+      "word": "حَدائِدٌ",
+      "head": "حَديدَة",
+      "root": "ح د د",
+      "meaning": "Iron blades."
+    },
+    "16.2.4": {
+      "word": "نِزارِيَّةً",
+      "head": "نِزارِيَّة",
+      "meaning": "Of Nizar ibn Ma'add, imagining the Arab warriors as living swords."
+    },
+    "17.1.3": {
+      "word": "اللَّيثِ",
+      "head": "لَيث",
+      "root": "ل ي ث",
+      "meaning": "A lion, standing for the prince."
+    },
+    "17.2.6": {
+      "word": "صَحبا",
+      "head": "صَحب",
+      "root": "ص ح ب",
+      "meaning": "The company that rides and fights with him."
+    },
+    "18.1.2": {
+      "word": "عُبابُ",
+      "head": "عُباب",
+      "root": "ع ب ب",
+      "meaning": "The sea’s rising swell."
+    },
+    "18.2.6": {
+      "word": "عَبّا",
+      "head": "عَبَّ",
+      "root": "ع ب ب",
+      "meaning": "Surged and broke forth like the sea."
+    },
+    "19.1.4": {
+      "word": "وَاللُّغى",
+      "head": "لُغة",
+      "root": "ل غ و",
+      "meaning": "Languages or tongues."
+    },
+    "19.2.2": {
+      "word": "خَطَراتٌ",
+      "head": "خَطرة",
+      "root": "خ ط ر",
+      "meaning": "A thought that occurs to someone in passing."
+    },
+    "20.2.3": {
+      "word": "الدّيباجَ",
+      "head": "ديباج",
+      "meaning": "Rich silk brocade among the prince’s robes of honour."
+    },
+    "20.2.5": {
+      "word": "وَالعَصبا",
+      "head": "عَصب",
+      "root": "ع ص ب",
+      "meaning": "A kind of patterned Yemeni cloth."
+    },
+    "21.1.6": {
+      "word": "هَلاً",
+      "head": "هَلا",
+      "root": "ه ل ل",
+      "meaning": "A rider’s cry urging a horse onward."
+    },
+    "21.2.6": {
+      "word": "قُصبا",
+      "head": "قُصب",
+      "root": "ق ص ب",
+      "meaning": "The entrails, as both commentators explain the word."
+    },
+    "22.1.3": {
+      "word": "الثَّغرِ",
+      "head": "ثَغر",
+      "root": "ث غ ر",
+      "meaning": "A frontier post exposed to an enemy, here Mar'ash."
+    },
+    "22.2.2-3": {
+      "word": "حِزبَ اللَّهِ",
+      "head": "حِزب اللَّه",
+      "meaning": "God’s party or host, a form of address to the prince that recurs as the city’s help."
+    },
+    "23.1.2": {
+      "word": "رُعتَ",
+      "head": "راعَ",
+      "root": "ر و ع",
+      "meaning": "To frighten. Time itself is the object."
+    },
+    "23.2.5": {
+      "word": "خَطبا",
+      "head": "خَطب",
+      "root": "خ ط ب",
+      "meaning": "A calamity befalling the people of a place."
+    },
+    "24.1.4": {
+      "word": "الرّومَ",
+      "head": "الرّوم",
+      "meaning": "The Byzantines on the northern frontier."
+    },
+    "24.2.5": {
+      "word": "وَالجَدبا",
+      "head": "جَدب",
+      "root": "ج د ب",
+      "meaning": "Drought and the crop failure it brings."
+    },
+    "25.1.2": {
+      "word": "تَترى",
+      "root": "و ت ر",
+      "meaning": "One after another, in succession."
+    },
+    "25.1.3": {
+      "word": "وَالدُّمُستُقُ",
+      "head": "دُمُستُق",
+      "meaning": "Domestikos, a high Byzantine military title."
+    },
+    "25.2.4": {
+      "word": "نُهبى",
+      "root": "ن ه ب",
+      "meaning": "Property left exposed as spoil."
+    },
+    "26.1.2": {
+      "word": "مَرعَشاً",
+      "head": "مَرعَش",
+      "meaning": "Mar'ash, the frontier city rebuilt by Sayf al-Dawla."
+    },
+    "26.2.4": {
+      "word": "يَستَبعِدُ",
+      "head": "استبعَدَ",
+      "root": "ب ع د",
+      "meaning": "To find a distance long, even when it is short."
+    },
+    "27.1.6": {
+      "word": "القَنا",
+      "head": "قَناة",
+      "root": "ق ن و",
+      "meaning": "Spears, whose approach makes the retreating man afraid."
+    },
+    "27.2.1": {
+      "word": "وَيَقفُلُ",
+      "head": "قَفَلَ",
+      "root": "ق ف ل",
+      "meaning": "To return from an expedition."
+    },
+    "28.1.4": {
+      "word": "بِاللُّقانِ",
+      "head": "اللُّقان",
+      "meaning": "Luqan, the site of an earlier encounter with the Byzantine commander."
+    },
+    "28.2.3-4": {
+      "word": "وَالمُطَهَّمَةَ القُبّا",
+      "head": "مُطَهَّمَة قُبّ",
+      "meaning": "Well-formed horses with lean flanks."
+    },
+    "29.1.4": {
+      "word": "الرِّماحانِ",
+      "head": "الرِّماحان",
+      "root": "ر م ح",
+      "meaning": "Two sets of spears, one for each army."
+    },
+    "29.2.3": {
+      "word": "الهُدبُ",
+      "head": "هُدب",
+      "root": "ه د ب",
+      "meaning": "Eyelashes meeting those of the opposite lid."
+    },
+    "30.1.4": {
+      "word": "سَورَةٌ",
+      "head": "سَورَة",
+      "root": "س و ر",
+      "meaning": "A sudden pitch of violence or intensity."
+    },
+    "30.2.5": {
+      "word": "الجُنبا",
+      "head": "جَنب",
+      "root": "ج ن ب",
+      "meaning": "The side a frightened man feels for a wound."
+    },
+    "31.1.3": {
+      "word": "وَالبَطاريقَ",
+      "head": "بِطريق",
+      "meaning": "A high Byzantine official or officer."
+    },
+    "31.2.3": {
+      "word": "وَالقَرابينَ",
+      "head": "قُربان",
+      "root": "ق ر ب",
+      "meaning": "The ruler’s intimates, as both commentaries understand the plural here."
+    },
+    "32.2.3": {
+      "word": "مُستَهاماً",
+      "head": "مُستَهام",
+      "root": "ه ي م",
+      "meaning": "Infatuated, carried away by love."
+    },
+    "32.2.5": {
+      "word": "صَبّا",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A passionate lover."
+    },
+    "33.1.4": {
+      "word": "أَورَدَهُ",
+      "head": "أَورَدَ",
+      "root": "و ر د",
+      "meaning": "Brought him to a destination, originally to a watering place."
+    },
+    "33.1.5": {
+      "word": "التُّقى",
+      "head": "تُقى",
+      "root": "و ق ي",
+      "meaning": "Caution or self-preservation in the explanation of Mu'jiz Ahmad."
+    },
+    "34.1.2": {
+      "word": "الرِّزقانِ",
+      "head": "رِزق",
+      "root": "ر ز ق",
+      "meaning": "The resulting portion awarded to each, including praise or blame."
+    },
+    "34.2.4": {
+      "word": "إِحسانَ",
+      "head": "إِحسان",
+      "root": "ح س ن",
+      "meaning": "What someone counts as dealing well with himself."
+    },
+    "35.1.5": {
+      "word": "فَوقُ",
+      "root": "ف و ق",
+      "meaning": "On high, with the fixed ending of an adverb whose complement is understood."
+    },
+    "35.1.6": {
+      "word": "بَدؤُهُ",
+      "head": "بَدء",
+      "root": "ب د أ",
+      "meaning": "The starting point of construction, imagined among the stars."
+    },
+    "36.1.3": {
+      "word": "الهوجُ",
+      "head": "هَوجاء",
+      "root": "ه و ج",
+      "meaning": "Violent winds that veer in their course."
+    },
+    "36.2.2": {
+      "word": "عَنها",
+      "meaning": "Away from it. Al-Wahidi and Mu'jiz Ahmad place the frightened birds inside the city. Al-Barquqi has “from it.”"
+    },
+    "37.1.1": {
+      "word": "وَتَردي",
+      "head": "رَدى",
+      "root": "ر د ي",
+      "meaning": "To gallop or run with a horse’s bounding gait."
+    },
+    "37.2.3": {
+      "word": "الصِّنَّبرُ",
+      "head": "صِنَّبر",
+      "root": "ص ن ب ر",
+      "meaning": "Bitter cold associated with snowfall."
+    },
+    "37.2.6": {
+      "word": "العُطبا",
+      "head": "عُطب",
+      "root": "ع ط ب",
+      "meaning": "Cotton, here carded snow spread on the road."
+    },
+    "38.1.2": {
+      "word": "عَجَباً",
+      "head": "عَجَب",
+      "root": "ع ج ب",
+      "meaning": "Wonder directed back at the people surprised by the rebuilding."
+    },
+    "38.2.3": {
+      "word": "تَبّاً",
+      "head": "تَبّ",
+      "root": "ت ب ب",
+      "meaning": "Ruin or perdition, uttered as a curse."
+    },
+    "39.1.5": {
+      "word": "الأَنامِ",
+      "head": "أَنام",
+      "root": "أ ن م",
+      "meaning": "People collectively, humankind."
+    },
+    "39.2.4": {
+      "word": "وَاِستَصعَبَ",
+      "head": "اِستَصعَبَ",
+      "root": "ص ع ب",
+      "meaning": "To find a task difficult."
+    },
+    "40.2.4": {
+      "word": "الصّارِمَ",
+      "head": "صارِم",
+      "root": "ص ر م",
+      "meaning": "A keen sword."
+    },
+    "40.2.5": {
+      "word": "العَضبا",
+      "head": "عَضب",
+      "root": "ع ض ب",
+      "meaning": "Sharp-cutting, qualifying the sword."
+    },
+    "41.1.4": {
+      "word": "الأَسِنَّةُ",
+      "head": "سِنان",
+      "root": "س ن ن",
+      "meaning": "The metal point of a spear."
+    },
+    "41.2.4": {
+      "word": "الأَعادي",
+      "head": "عَدُوّ",
+      "root": "ع د و",
+      "meaning": "Enemies, here the hostile Byzantine forces."
+    },
+    "42.2.2": {
+      "word": "النَّثا",
+      "head": "نَثا",
+      "root": "ن ث و",
+      "meaning": "What is said about a person, hence reputation."
+    },
+    "42.2.4": {
+      "word": "سُبَّ",
+      "root": "س ب ب",
+      "meaning": "Was reviled. The same verb returns in the active voice at the end."
+    },
+    "43.1.4": {
+      "word": "طَودٍ",
+      "head": "طَود",
+      "root": "ط و د",
+      "meaning": "A great mountain."
+    },
+    "43.2.1": {
+      "word": "خَريقُ",
+      "head": "خَريق",
+      "root": "خ ر ق",
+      "meaning": "A violent, piercing wind."
+    },
+    "44.1.5": {
+      "word": "مُغارَهُ",
+      "head": "مُغار",
+      "root": "غ و ر",
+      "meaning": "A raid. The possessor is the advancing host."
+    },
+    "44.2.4": {
+      "word": "عَجاجَتِهِ",
+      "head": "عَجاجَة",
+      "root": "ع ج ج",
+      "meaning": "A dense cloud of dust raised by the troops."
+    },
+    "45.1.4": {
+      "word": "اللُّؤمَ",
+      "head": "لُؤم",
+      "root": "ل أ م",
+      "meaning": "Baseness or meanness of character."
+    },
+    "45.2.4": {
+      "word": "المَكارِمَ",
+      "head": "مَكرُمَة",
+      "root": "ك ر م",
+      "meaning": "Noble deeds and qualities for which a person is honoured."
+    }
+  }
+}

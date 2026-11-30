@@ -1,0 +1,274 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I know, as any discerning person knows",
+  "intro": "Al-Mutanabbi mourns Muhammad ibn Ishaq al-Tanukhi and follows his funeral through Latakia. He knew all along that people die, yet he never expected to see a mountain carried to its grave. By the end, the mourners can do something for the man they have lost. Speaking of him brings him back among them, as Jesus brought back Lazarus.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I know, as any discerning person knows,",
+        "that life deceives you, however tightly you cling to it."
+      ],
+      "sharh": "He already knows what a funeral might be expected to teach him. Nothing in that knowledge has prepared him for the particular death he is about to describe."
+    },
+    "2": {
+      "translation": [
+        "I have seen everyone put himself off",
+        "with one more hope, on his way to extinction."
+      ],
+      "sharh": "A little hope buys a person a little more time in his own eyes. The journey towards death continues through all those postponements."
+    },
+    "3": {
+      "translation": [
+        "You who dwell in the dark vault, held in its depths,",
+        "your face fills it with light and radiance."
+      ],
+      "sharh": "The darkness ought to hide his face. Instead the face supplies the underground chamber with its only light, even as the grave holds him fast."
+    },
+    "4": {
+      "translation": [
+        "Before they buried you in the earth I never imagined",
+        "that stars could sink into the dust."
+      ],
+      "sharh": "A star can set below the horizon. What he never thought possible was to see people put one under the earth."
+    },
+    "5": {
+      "translation": [
+        "Until I saw your bier I never expected",
+        "to see Radwa travel on men's hands."
+      ],
+      "sharh": "The mountain gives the dead man weight as well as stature. The bearers do something physically impossible in the mourner's eyes."
+    },
+    "6": {
+      "translation": [
+        "They carried him out. Every mourner behind him",
+        "swooned as Moses did when the mountain was crushed."
+      ],
+      "sharh": "The Qur'an describes Moses falling senseless when the mountain crumbles. The single overwhelming experience of Moses is renewed in each person walking behind the bier."
+    },
+    "7": {
+      "translation": [
+        "The sun was sick in the middle of the sky,",
+        "and the earth trembled, ready to heave."
+      ],
+      "sharh": "At its highest the sun ought to shine most strongly. Its feebleness and the unsteadiness of the ground lend the funeral the scale of a calamity felt everywhere."
+    },
+    "8": {
+      "translation": [
+        "Around him the rustle of angels' wings,",
+        "and the eyes of Latakia turned towards him."
+      ],
+      "sharh": "The angels are present to the ear, the townspeople through their eyes. Both attend the same body as it moves through Latakia."
+    },
+    "9": {
+      "translation": [
+        "At last they reached a grave whose hollow seemed",
+        "dug into the heart of every believer."
+      ],
+      "sharh": "The one excavation in the ground is reproduced in everyone who feels the loss. Each heart bears the mark of this particular grave."
+    },
+    "10": {
+      "translation": [
+        "They brought a man provisioned from his estate with a perishing shroud,",
+        "asleep, his eye-black now camphor."
+      ],
+      "sharh": "The burial outfit is his entire share of his estate. The white camphor of funeral preparation takes the place of the dark cosmetic one might wear in life."
+    },
+    "11": {
+      "translation": [
+        "Here lie eloquence, open-handedness and piety,",
+        "all valour, sound judgement and nobility."
+      ],
+      "sharh": "Al-Wahidi takes “in it” to mean the shroud just described, enclosing even valour in a fold of cloth. Mu'jiz Ahmad also allows the grave or the dead man himself as the bearer of these virtues."
+    },
+    "12": {
+      "translation": [
+        "Praise pledged to give him back his life.",
+        "Once folded away, he seems unfolded again."
+      ],
+      "sharh": "To spread something out again and to raise the dead share a verb in Arabic. Remembering him becomes the first hint of a resurrection."
+    },
+    "13": {
+      "translation": [
+        "It is as if his memory were Jesus son of Mary,",
+        "and his buried body Lazarus."
+      ],
+      "sharh": "In the story Jesus calls Lazarus back from his grave. Here it is the memory of Muhammad that does the calling, and Muhammad himself who answers it."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "وَاللَّبيبُ",
+      "head": "اللَّبيب",
+      "root": "ل ب ب",
+      "meaning": "A person of discernment and sound judgement."
+    },
+    "1.2.5": {
+      "word": "غُرورُ",
+      "head": "غُرور",
+      "root": "غ ر ر",
+      "meaning": "Deception, something that encourages a false hope."
+    },
+    "2.1.4": {
+      "word": "يُعَلِّلُ",
+      "head": "عَلَّلَ",
+      "root": "ع ل ل",
+      "meaning": "Keeps someone going with hopes or promises."
+    },
+    "2.2.1": {
+      "word": "بِتَعِلَّةٍ",
+      "head": "تَعِلَّة",
+      "root": "ع ل ل",
+      "meaning": "A temporary consolation, something to tide one over."
+    },
+    "3.1.2": {
+      "word": "الدّيماسِ",
+      "head": "الدّيماس",
+      "root": "د م س",
+      "meaning": "A dark underground chamber, here the grave."
+    },
+    "3.1.3-4": {
+      "word": "رَهنَ قَرارَةٍ",
+      "meaning": "“Held in pledge in the depths”: confined to the bottom of the grave."
+    },
+    "4.1.7": {
+      "word": "الثَّرى",
+      "root": "ث ر ي",
+      "meaning": "Moist earth, often the earth of burial."
+    },
+    "4.2.5": {
+      "word": "تَغورُ",
+      "head": "غارَ",
+      "root": "غ و ر",
+      "meaning": "Sinks out of sight."
+    },
+    "5.1.5": {
+      "word": "نَعشِكَ",
+      "head": "نَعش",
+      "root": "ن ع ش",
+      "meaning": "A bier, the frame on which a body is carried."
+    },
+    "5.2.1": {
+      "word": "رَضوى",
+      "meaning": "Radwa, a mountain near Yanbu in the Hijaz."
+    },
+    "6.2.1": {
+      "word": "صَعَقاتُ",
+      "head": "صَعَقات",
+      "root": "ص ع ق",
+      "meaning": "Swoons, losses of consciousness from shock."
+    },
+    "6.2.4-5": {
+      "word": "دُكَّ الطّورُ",
+      "meaning": "“The mountain was crushed”: the scene of Moses' collapse in Qur'an 7:143."
+    },
+    "7.1.3-4": {
+      "word": "كَبِدِ السَّماءِ",
+      "head": "كَبِد السَّماء",
+      "meaning": "“The liver of the sky”: its centre, where the sun stands highest."
+    },
+    "7.2.2": {
+      "word": "واجِفَةٌ",
+      "head": "واجِفَة",
+      "root": "و ج ف",
+      "meaning": "Quivering or trembling."
+    },
+    "7.2.4": {
+      "word": "تَمورُ",
+      "head": "مارَ",
+      "root": "م و ر",
+      "meaning": "Heaves or sways to and fro."
+    },
+    "8.1.1": {
+      "word": "وَحَفيفُ",
+      "head": "حَفيف",
+      "root": "ح ف ف",
+      "meaning": "A light rustling sound, here the beat of wings."
+    },
+    "8.2.3": {
+      "word": "اللّاذِقِيَّةِ",
+      "head": "اللّاذِقِيَّة",
+      "meaning": "Latakia, a city on the Syrian coast."
+    },
+    "8.2.4": {
+      "word": "صورُ",
+      "head": "صور",
+      "root": "ص و ر",
+      "meaning": "Turned or inclined in one direction, here towards the bier."
+    },
+    "9.1.3": {
+      "word": "جَدَثاً",
+      "head": "جَدَث",
+      "root": "ج د ث",
+      "meaning": "A grave."
+    },
+    "9.1.5": {
+      "word": "ضَريحَهُ",
+      "head": "ضَريح",
+      "root": "ض ر ح",
+      "meaning": "The recess in the earth where the dead person is laid."
+    },
+    "10.1.1": {
+      "word": "بِمُزَوَّدٍ",
+      "head": "مُزَوَّد",
+      "root": "ز و د",
+      "meaning": "Equipped for a journey. His sole provision here is his shroud."
+    },
+    "10.2.1": {
+      "word": "مُغفٍ",
+      "root": "غ ف و",
+      "meaning": "Dozing, with eyelids closed."
+    },
+    "10.2.2": {
+      "word": "وَإِثمِدُ",
+      "head": "إِثمِد",
+      "root": "ث م د",
+      "meaning": "Ithmid, a dark mineral ground to make kohl."
+    },
+    "10.2.4": {
+      "word": "الكافورُ",
+      "head": "الكافور",
+      "meaning": "Camphor, a white aromatic substance used in preparing the dead."
+    },
+    "11.1.2-3": {
+      "word": "الفَصاحَةُ وَالسَّماحَةُ",
+      "head": "الفَصاحَة وَالسَّماحَة",
+      "meaning": "Eloquence comes first in the performance and in al-Barquqi. Al-Wahidi and Mu'jiz Ahmad put generosity first."
+    },
+    "11.2.3": {
+      "word": "وَالحِجا",
+      "head": "الحِجا",
+      "root": "ح ج و",
+      "meaning": "Intelligence and good judgement."
+    },
+    "11.2.4": {
+      "word": "وَالخيرُ",
+      "head": "الخير",
+      "root": "خ ي ر",
+      "meaning": "Nobility or generosity of character."
+    },
+    "12.2.2": {
+      "word": "اِنطَوى",
+      "root": "ط و ي",
+      "meaning": "Was folded away, here a figure for dying."
+    },
+    "12.2.4": {
+      "word": "مَنشورُ",
+      "head": "مَنشور",
+      "root": "ن ش ر",
+      "meaning": "Spread open again, also raised to life."
+    },
+    "13.1.2-4": {
+      "word": "عيسى بنُ مَريَمَ",
+      "head": "عيسى بن مَريَم",
+      "meaning": "Jesus son of Mary, who calls Lazarus from his grave in the Gospel of John."
+    },
+    "13.2.2": {
+      "word": "عازَرَ",
+      "head": "عازَر",
+      "meaning": "Lazarus, the man restored to life in John 11."
+    }
+  }
+}
