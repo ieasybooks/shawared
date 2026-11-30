@@ -1,0 +1,1179 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "The diwan and al-Risala, collated with the recording"
+  },
+  "title": "I Rejoice at the Tyrant’s Fall",
+  "intro": "Badawi al-Jabal's diwan dates this poem to 1941; al-Risala published it in 1945 as ‘Companions of the Night’. It begins by calling for resistance, recalls Syria, and confronts occupied Paris with the suffering France had inflicted elsewhere. The final movement turns to the Arab Revolt and disappointed trust in allies, as the diwan's notes explain, before imagining a ship gathering the Arabs ahead of a flood. Abdullah al-Anazi recites all sixty-three bayts of the diwan version; the notes identify differences between his reading and the printed texts.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Companions of the night, does our grievance concern you?",
+        "Iron softened, yet they never softened towards our suffering."
+      ],
+      "sharh": "He appeals to the people gathered for evening conversation to recognise his people's suffering. Iron can soften, while the oppressors' hearts remain harder than metal."
+    },
+    "2": {
+      "translation": [
+        "Leave reproach as tears that achieve nothing;",
+        "reproach the oppressors with torn bodies and fire."
+      ],
+      "sharh": "He dismisses complaints that end in helpless weeping. Torn bodies and fire become the language of resistance, establishing the poem's deliberately furious voice."
+    },
+    "3": {
+      "translation": [
+        "I trust resentment to kindle our resolve;",
+        "may God banish pity and tenderness."
+      ],
+      "sharh": "Resentment is imagined as fuel for resistance, while tenderness towards the oppressor weakens it. This angry opening later gives way to the hope that suffering might teach the tyrant compassion."
+    },
+    "4": {
+      "translation": [
+        "Woe to peoples who have not watered, with their blood,",
+        "their bloody grievances into grudges and bitter hatreds."
+      ],
+      "sharh": "He condemns a people who let their bloodshed pass without lasting resolve. The grievances become plants watered by blood, producing the bitter harvest named in the second half."
+    },
+    "5": {
+      "translation": [
+        "The whip sways in its tormentor's right hand,",
+        "sated and drunk on the people's spilt blood."
+      ],
+      "sharh": "The whip itself reels like a drunkard, intoxicated by the blood it sheds. Personifying the instrument makes the torturer's excess visible without describing a particular victim."
+    },
+    "6": {
+      "translation": [
+        "They overlook humiliation, forgiving their oppressor;",
+        "humiliation dresses elegantly until it passes for forgiveness."
+      ],
+      "sharh": "He challenges the flattering name given to submission. Humiliation dresses itself up as forgiveness, concealing the continued power of the oppressor."
+    },
+    "7": {
+      "translation": [
+        "Ya'rub's unavenged wrongs lie thirsty in their graves;",
+        "the neighbourhood's water-bearers have passed them by in forgetfulness."
+      ],
+      "sharh": "Arab grievances are imagined as thirsty dead people whom the water-bearers neglect. The ordinary duty of giving water becomes an image of the duty to remember the victims."
+    },
+    "8": {
+      "translation": [
+        "Is there no blood surging in their pure wine?",
+        "Forgive me, vengeance: our wine's fierce strength has dried away."
+      ],
+      "sharh": "Blood and strong wine merge as images of collective ardour. He interrupts himself to apologise to vengeance: the energy he seeks has already dried up."
+    },
+    "9": {
+      "translation": [
+        "No Khalid of conquest marches victorious against the Byzantines;",
+        "no Muthanna stands above Shayban's banners."
+      ],
+      "sharh": "Two early commanders embody the initiative he finds missing in the present. Their names supply a historical contrast rather than a narrative of one particular campaign."
+    },
+    "10": {
+      "translation": [
+        "As for Syria, disasters have left within her",
+        "no solace dearer than well-being, and no sweet basil."
+      ],
+      "sharh": "He turns to Syria, deprived by calamity of relief and the sweetness of life. Rawh means comfort or release here; the following basil gives that lost ease a scent."
+    },
+    "11": {
+      "translation": [
+        "When night had let down its braids, there came",
+        "a phantom from Syria, greeting us and giving us life."
+      ],
+      "sharh": "Syria visits him as a remembered presence beneath the night's loosened hair. The Arabic links greeting with reviving, making memory briefly restorative."
+    },
+    "12": {
+      "translation": [
+        "It bent kindly over us, thirsty beside our watering places,",
+        "filled the cup with memory, and passed it to us."
+      ],
+      "sharh": "Their thirst survives even at the watering place because it is homesickness. The visiting image offers a cup of memory, restoring the lost intimacy of shared drinking."
+    },
+    "13": {
+      "translation": [
+        "Our tears give freshness to roses and basil;",
+        "our whispered talk pours out perfume and red wine."
+      ],
+      "sharh": "Tears nourish flowers instead of merely expressing loss. Private recollection becomes perfume and wine, blending grief with the pleasure of remembered company."
+    },
+    "14": {
+      "translation": [
+        "Time has passed over that sweet evening company,",
+        "scattering its gathering, its talkers and drinking companions."
+      ],
+      "sharh": "Time has dispersed the people who once shared the evening gathering. Naming both the talkers and the drinking companions makes the loss personal."
+    },
+    "15": {
+      "translation": [
+        "What I once prized in her old companionship has grown slight—",
+        "my friends' love in Baghdad; may that never grow slight."
+      ],
+      "sharh": "He laments affection diminished by time, then breaks into a wish that his Baghdad friendships should never lose their worth. The prayer checks the movement towards bitterness."
+    },
+    "16": {
+      "translation": [
+        "Whoever sees Marwan's daughter bowed down, exhausted",
+        "by chains, will pity Marwan's daughter."
+      ],
+      "sharh": "Damascus becomes the daughter of its Umayyad past, bent beneath chains. Repeating the name joins remembered dignity to present suffering."
+    },
+    "17": {
+      "translation": [
+        "I bend over her bleeding wound and touch it",
+        "with perfume that sweetens the world, and with faith."
+      ],
+      "sharh": "He tends the wounded city with tenderness. Perfume and faith replace ordinary dressings, linking the restoration of its beauty with renewed conviction."
+    },
+    "18": {
+      "translation": [
+        "Sweeter than perfume, basil or precious scent",
+        "is the blood shed by our dead and wounded."
+      ],
+      "sharh": "The victims' blood is placed above costly fragrance because it signifies sacrifice. Its remembered dignity transforms the sensory image without erasing the violence."
+    },
+    "19": {
+      "translation": [
+        "Is there a mother in Syria or Jerusalem",
+        "who does not lament bereavement with cries and wailing?"
+      ],
+      "sharh": "The wounded city expands into the mothers of Syria and Jerusalem. The question presents bereavement as a shared condition rather than an isolated tragedy."
+    },
+    "20": {
+      "translation": [
+        "Those graves—if I could visit them,",
+        "my eyes would pass over none but friends and brothers."
+      ],
+      "sharh": "A visit to the graves would reveal friends and brothers everywhere. The cemetery has become another form of the scattered circle of companions."
+    },
+    "21": {
+      "translation": [
+        "The martyr gives; by God, my eye has never seen",
+        "among the people a generosity like his."
+      ],
+      "sharh": "Giving one's life becomes the highest form of generosity. The oath prepares for the next bayt's image of blood offered to thirsty earth."
+    },
+    "22": {
+      "translation": [
+        "The height of generosity is watering earth with his blood",
+        "in struggle, then meeting God still thirsty."
+      ],
+      "sharh": "The earth drinks while the giver remains thirsty. This reversal makes sacrifice the extreme form of generosity: he keeps nothing back for himself."
+    },
+    "23": {
+      "translation": [
+        "Truth and the sword share one nature and lineage;",
+        "both meet calamity naked."
+      ],
+      "sharh": "Truth stands uncovered, and a drawn sword is bare of its sheath. The same word joins moral candour to readiness for danger."
+    },
+    "24": {
+      "translation": [
+        "Tell those who enslaved the world to their sword:",
+        "who divided people into the free and the enslaved?"
+      ],
+      "sharh": "He denies that military power can justify dividing humanity into masters and slaves. The question appeals to a freedom that precedes the conqueror's sword."
+    },
+    "25": {
+      "translation": [
+        "I rejoice at the tyrant when he is struck down",
+        "by another tyrant, burdened with oppression and tyranny."
+      ],
+      "sharh": "He rejoices when an oppressor experiences the violence he inflicted. Calling the conqueror another tyrant avoids turning the reversal into praise of the new victor."
+    },
+    "26": {
+      "translation": [
+        "Perhaps grief will awaken his mercy,",
+        "and the beast beneath his robes will become human."
+      ],
+      "sharh": "Suffering might awaken compassion in the defeated oppressor. The beast becoming human introduces a possibility beyond revenge."
+    },
+    "27": {
+      "translation": [
+        "Grief is a spring within the soul: no thirsty soul",
+        "passes it without returning refreshed."
+      ],
+      "sharh": "Grief becomes an inward spring that nourishes sympathy and understanding. This healing water contrasts with the thirsty grievances of the opening."
+    },
+    "28": {
+      "translation": [
+        "If you stripped goodness in the world to its essence,",
+        "you would find burning tears and sorrows."
+      ],
+      "sharh": "He locates goodness in the capacity to suffer with others. Tears and sorrow explain his hope that the oppressor's own pain might teach compassion."
+    },
+    "29": {
+      "translation": [
+        "I heard Paris complain of her conqueror's arrogance;",
+        "Paris, why did you not remember our grievance?"
+      ],
+      "sharh": "The diwan identifies the conquest as the German occupation of Paris. He asks the suffering capital to recognise the same grievance in the people France ruled."
+    },
+    "30": {
+      "translation": [
+        "And the horses roamed through the grieving mosque,",
+        "among worshippers, old men and youths."
+      ],
+      "sharh": "He recalls cavalry invading a place of worship. The mosque shares the grief of its congregation, joining violated sanctuary to human vulnerability."
+    },
+    "31": {
+      "translation": [
+        "And the unsuspecting people woke, their palaces aflame,",
+        "fire bringing them down, building after building."
+      ],
+      "sharh": "The residents wake from supposed safety to burning buildings. The grammatical continuation makes them part of the victims Paris is asked to remember."
+    },
+    "32": {
+      "translation": [
+        "The unjust tyrant hurled it down, thundering,",
+        "like a black cloud in roaring, pouring rain."
+      ],
+      "sharh": "Bombardment becomes a dark raincloud whose thunder brings destruction. The diwan identifies the commander as General Sarrail, anchoring the image in the French attack on Damascus."
+    },
+    "33": {
+      "translation": [
+        "I would ransom the sheltered beauty, startled from sleep",
+        "by a fate rushing towards her in haste."
+      ],
+      "sharh": "The ruined city is brought into focus through one woman awakened in her home. Rushing fate abruptly breaks the stillness of her sheltered sleep."
+    },
+    "34": {
+      "translation": [
+        "She hurries through the palace, weeping,",
+        "trailing perfume in her hems and sleeves."
+      ],
+      "sharh": "Her perfumed clothes still carry the traces of an undisturbed life. Their beauty makes the sudden panic more painful."
+    },
+    "35": {
+      "translation": [
+        "With sleep still a shadow in her eye sockets, she turns",
+        "a drowsy gaze that dreams are rocking."
+      ],
+      "sharh": "She searches the room before sleep has left her eyes. Dreams still cradle her gaze while the catastrophe demands immediate wakefulness."
+    },
+    "36": {
+      "translation": [
+        "She sees nothing but scattered ruins,",
+        "fallen as art, as history, as whole ages."
+      ],
+      "sharh": "The fallen buildings carry art and history down with them. The destruction reaches beyond stone to the city's accumulated memory."
+    },
+    "37": {
+      "translation": [
+        "You have called those outrages victory;",
+        "why were our swords not equal on the day of terror?"
+      ],
+      "sharh": "He denies the name of victory to an unequal assault. Equal swords would test courage; overwhelming force against the vulnerable does not."
+    },
+    "38": {
+      "translation": [
+        "We face oppression, its blades drunk and insolent,",
+        "with no weapon but our own character."
+      ],
+      "sharh": "Oppression is a swaggering combatant intoxicated by its weapons. His people's character preserves their dignity but also exposes their lack of comparable arms."
+    },
+    "39": {
+      "translation": [
+        "If aggression has made you burst into tears,",
+        "for so long you have subjected us to oppression and aggression."
+      ],
+      "sharh": "The feminine address returns to Paris. Repeating aggression on both sides of the bayt forces the capital to compare its own pain with what it inflicted."
+    },
+    "40": {
+      "translation": [
+        "For twenty years we drank the cup, filled to overflowing",
+        "with harm; now savour it undiluted."
+      ],
+      "sharh": "Long oppression becomes an overflowing cup passed back to the oppressor. The bitter invitation demands knowledge through experience rather than distant sympathy."
+    },
+    "41": {
+      "translation": [
+        "What has become of Paris's tyrants, transformed",
+        "on their couches into servants and helpers?"
+      ],
+      "sharh": "Former masters now serve another power. Their couches preserve the outward appearance of rank while concealing their loss of authority."
+    },
+    "42": {
+      "translation": [
+        "God is greater: this entire universe",
+        "belongs to God, not you, in governance and power."
+      ],
+      "sharh": "Divine sovereignty limits the conqueror's claim to absolute authority. The declaration closes the rebuke by placing every human power beneath something greater."
+    },
+    "43": {
+      "translation": [
+        "A grudge surges within our breasts;",
+        "how little need you had of it—or we."
+      ],
+      "sharh": "He acknowledges the resentment but presents it as the avoidable product of oppression. Neither side needed this inheritance of hostility."
+    },
+    "44": {
+      "translation": [
+        "The suns ransom, with one bright rising of theirs,",
+        "Sha’ban’s crescent, when it greeted us in Sha’ban."
+      ],
+      "sharh": "The suns give their light to ransom a single crescent because it announces a new beginning. The diwan identifies the passage with Sharif Hussein’s Arab Revolt."
+    },
+    "45": {
+      "translation": [
+        "The radiant cry rang out beneath it, and there stirred",
+        "Mecca's sands, their high ground and their dunes."
+      ],
+      "sharh": "The call seems to stir the landscape itself. Mecca's rising ground and dunes make the response to revolt larger than any individual crowd."
+    },
+    "46": {
+      "translation": [
+        "Her valley streamed with horses, resisting",
+        "the bit, demanding the horizon for their field."
+      ],
+      "sharh": "Horses flow through the valley like water, straining against restraint. Their desired field is the whole horizon, an image of ambition refusing confinement."
+    },
+    "47": {
+      "translation": [
+        "And with armoured troops of Fihr,",
+        "laughing back at the sun in Indian steel and spear-shafts."
+      ],
+      "sharh": "The valley also fills with armed troops. Shining swords and spears answer the sunlight like laughter, turning military movement into a brilliant spectacle."
+    },
+    "48": {
+      "translation": [
+        "The proud conquerors stirred and pressed forward",
+        "to their swords, in companies and one by one."
+      ],
+      "sharh": "The fighters move from restless waiting towards action. Companies and individuals together make the response appear comprehensive."
+    },
+    "49": {
+      "translation": [
+        "The steeds neigh into their bits;",
+        "the desert almost drinks their voices as melodies."
+      ],
+      "sharh": "The horses' neighing becomes music that the desert seems to drink. Sound now fills the space already bright with weapons and movement."
+    },
+    "50": {
+      "translation": [
+        "They race ahead before their reins are slackened,",
+        "carrying red deaths for their riders."
+      ],
+      "sharh": "The horses surge before being given their heads. Death rides them like a horseman, revealing the danger within the magnificent advance."
+    },
+    "51": {
+      "translation": [
+        "A volume of glory: time has gone on writing it,",
+        "never weary of proclaiming it and pursuing it."
+      ],
+      "sharh": "Time writes this glory without tiring of it. The recording has “grows weary”, where both printed witnesses have “withholds”; the book image prepares the next contrast between margin and heading."
+    },
+    "52": {
+      "translation": [
+        "I read proud kings there as a marginal note,",
+        "the Hashemites as its royal emblem and its heading."
+      ],
+      "sharh": "Other rulers are pushed into the margin, while the Hashemites occupy the emblem and heading. This is the poem's hierarchy of honour, not a neutral historical ranking."
+    },
+    "53": {
+      "translation": [
+        "Hussein charged against tyranny, breaking through;",
+        "God shook tyranny's edifice."
+      ],
+      "sharh": "Hussein is the Sharif leading the Arab Revolt in this passage. The diwan's note establishes that context; this is not a reference to the battle of Karbala."
+    },
+    "54": {
+      "translation": [
+        "The light of prophethood shines in his blessed brow;",
+        "the eyelids almost sip it as revelation."
+      ],
+      "sharh": "His descent from the Prophet becomes light upon his brow. Eyes seem to drink that light, while the reference to revelation gives the praise religious grandeur."
+    },
+    "55": {
+      "translation": [
+        "He wound his turban for the greatest trial; I see",
+        "no crowns in Islam but turbans."
+      ],
+      "sharh": "The turban becomes a crown worn for a grave undertaking. It supplies an alternative image of authority grounded in the poem's religious and historical loyalties."
+    },
+    "56": {
+      "translation": [
+        "Victor on the battlefield, how did",
+        "your victories in war become defeat at peace?"
+      ],
+      "sharh": "Military success gives way to political disappointment. The diwan explains the following passage through Britain's unfulfilled promises of freedom and unity to Sharif Hussein."
+    },
+    "57": {
+      "translation": [
+        "You see politics as a single colour; your ally",
+        "sees in it many shapes and colours."
+      ],
+      "sharh": "The leader's single colour suggests consistency and trust in a pledge. The ally's many colours suggest changing commitments shaped by advantage."
+    },
+    "58": {
+      "translation": [
+        "Do not ask those people for embellished oaths;",
+        "we have exhausted ourselves with their pledges and oaths."
+      ],
+      "sharh": "He rejects further fine-sounding oaths after repeated disappointment. More pledges cannot create fidelity; the edition reads the plural “oaths”, required by the feminine adjective that follows it."
+    },
+    "59": {
+      "translation": [
+        "I held myself too high for a reproach I contemplated;",
+        "if I wished, I could make it loud and plain."
+      ],
+      "sharh": "He withholds a reproach despite being able to state it openly. The recorded “myself” makes the restraint a matter of self-respect; both printed texts instead protect the addressee's glory."
+    },
+    "60": {
+      "translation": [
+        "Why has the ship not raised her anchors?",
+        "Have the fates not prepared a captain for her?"
+      ],
+      "sharh": "Hope returns through a ship ready to sail under a captain. The image gathers a divided community into one vessel with a shared course."
+    },
+    "61": {
+      "translation": [
+        "Sail on, cleaving storms and darkness;",
+        "in Arabia's name are our sailing and our anchorage."
+      ],
+      "sharh": "He urges the vessel through darkness under Arabia's name. The pairing of sailing and anchorage echoes Noah's ark, preparing for the flood in the next bayt."
+    },
+    "62": {
+      "translation": [
+        "Gather the Arabs, nomads and townspeople alike;",
+        "I glimpse a flood beyond the clouds."
+      ],
+      "sharh": "Nomads and townspeople must enter the same vessel before the approaching flood. Unity becomes a means of shared survival."
+    },
+    "63": {
+      "translation": [
+        "You who vaunt your battalions over us:",
+        "wait—our companies will rise upon the world."
+      ],
+      "sharh": "He ends by answering the conqueror's boast with the prospect of Arab forces of their own. The poem moves from grievance towards an anticipated collective response."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "سامِرَ",
+      "head": "سامِر",
+      "root": "س م ر",
+      "meaning": "Samir: a company gathered for conversation at night; singular in form, collective in sense."
+    },
+    "1.2.5": {
+      "word": "لِبَلوانا",
+      "head": "بَلوى",
+      "root": "ب ل و",
+      "meaning": "Affliction or a severe trial."
+    },
+    "2.1.5": {
+      "word": "غَناءَ",
+      "head": "غَناء",
+      "root": "غ ن ي",
+      "meaning": "Use or benefit; not ghina', singing."
+    },
+    "2.2.3": {
+      "word": "أَشلاءً",
+      "head": "شِلو",
+      "root": "ش ل و",
+      "meaning": "Severed parts of bodies, evoking the blood price of resistance."
+    },
+    "3.1.3": {
+      "word": "يُذكي",
+      "head": "أَذكى",
+      "root": "ذ ك و",
+      "meaning": "Kindles or intensifies. The diwan has yudhki; al-Risala prints yuzakki, strengthens or purifies."
+    },
+    "3.2.4": {
+      "word": "وَتَحنانا",
+      "head": "تَحنان",
+      "root": "ح ن ن",
+      "meaning": "Tenderness, pity or affectionate concern."
+    },
+    "4.2.1": {
+      "word": "ثاراتِها",
+      "head": "ثَأر",
+      "root": "ث أ ر",
+      "meaning": "Unavenged bloodshed or wrongs for which redress is sought."
+    },
+    "4.2.4": {
+      "word": "وَأَضغانا",
+      "head": "ضِغن",
+      "root": "ض غ ن",
+      "meaning": "Deeply held grudges or concealed resentments."
+    },
+    "5.1.2": {
+      "word": "السَّوطُ",
+      "head": "سَوط",
+      "root": "س و ط",
+      "meaning": "A leather whip, imagined here as drunk on blood."
+    },
+    "5.2.4": {
+      "word": "المَسفوحِ",
+      "head": "سَفَحَ",
+      "root": "س ف ح",
+      "meaning": "Poured out or spilt abundantly."
+    },
+    "6.1.1": {
+      "word": "تُغضي",
+      "head": "أَغضى",
+      "root": "غ ض و",
+      "meaning": "Overlooks or shuts its eyes to something. Both clip decoders write tughatti; the sound does not securely establish that consonant, so the printed reading is retained."
+    },
+    "6.2.1": {
+      "word": "تَأَنَّقَ",
+      "head": "تَأَنَّقَ",
+      "root": "أ ن ق",
+      "meaning": "Dressed itself elegantly; humiliation assumes the appearance of a virtue."
+    },
+    "7.1.2": {
+      "word": "يَعرُبَ",
+      "head": "يَعرُب",
+      "meaning": "Ya'rub: an ancestral figure in Arab genealogy, standing here for the Arabs collectively."
+    },
+    "7.1.5": {
+      "word": "مَراقِدِها",
+      "head": "مَرقَد",
+      "root": "ر ق د",
+      "meaning": "Resting places; here, the graves of personified grievances."
+    },
+    "7.2.2": {
+      "word": "سُقاةُ",
+      "head": "ساقٍ",
+      "root": "س ق ي",
+      "meaning": "Water-bearers, whose duty is to give drink."
+    },
+    "8.1.3": {
+      "word": "يَتَنَزّى",
+      "head": "تَنَزّى",
+      "root": "ن ز و",
+      "meaning": "Leaps, surges or pulses vigorously."
+    },
+    "8.1.5": {
+      "word": "سُلافَتِها",
+      "head": "سُلافَة",
+      "root": "س ل ف",
+      "meaning": "The purest, choicest wine, used for ardour. Al-Risala prints “from its wine” rather than “in its wine”."
+    },
+    "8.2.5": {
+      "word": "حُمَيّانا",
+      "head": "حُمَيّا",
+      "root": "ح م ي",
+      "meaning": "The strength or fierceness of wine; figuratively, the heat of ardour."
+    },
+    "9.1.2-3": {
+      "word": "خالِدُ الفَتحِ",
+      "head": "خالِد الفَتح",
+      "meaning": "Khalid of conquest: Khalid ibn al-Walid, an early Muslim commander associated with campaigns against the Byzantines."
+    },
+    "9.1.5": {
+      "word": "الرّومَ",
+      "head": "الرّوم",
+      "meaning": "Al-Rum: the Byzantines, in the context of the early Muslim conquests."
+    },
+    "9.2.2": {
+      "word": "المُثَنّى",
+      "head": "المُثَنّى",
+      "meaning": "Al-Muthanna ibn Haritha al-Shaybani, a commander in the early campaigns in Iraq."
+    },
+    "9.2.5": {
+      "word": "شَيبانا",
+      "head": "شَيبان",
+      "meaning": "Shayban: the tribe to which al-Muthanna belonged; the final alif extends the rhyme."
+    },
+    "10.1.5": {
+      "word": "الخُطوبُ",
+      "head": "خَطب",
+      "root": "خ ط ب",
+      "meaning": "Grave events or calamities."
+    },
+    "10.2.1": {
+      "word": "رَوحاً",
+      "head": "رَوح",
+      "root": "ر و ح",
+      "meaning": "Relief or comfort. The diwan vowels it rawh, distinct from ruh, the life-giving spirit."
+    },
+    "10.2.4": {
+      "word": "النُّعمى",
+      "head": "نُعمى",
+      "root": "ن ع م",
+      "meaning": "Well-being, ease or prosperity."
+    },
+    "11.1.1": {
+      "word": "أَلَمَّ",
+      "head": "أَلَمَّ",
+      "root": "ل م م",
+      "meaning": "Visited or came briefly."
+    },
+    "11.1.5": {
+      "word": "ذَوائِبَهُ",
+      "head": "ذُؤابَة",
+      "root": "ذ أ ب",
+      "meaning": "Hanging locks or braids of hair, here the spreading darkness."
+    },
+    "12.1.3": {
+      "word": "ظِماءً",
+      "head": "ظَمآن",
+      "root": "ظ م أ",
+      "meaning": "Thirsty; describing the people whom only memory of home can refresh."
+    },
+    "12.1.5": {
+      "word": "مَناهِلِنا",
+      "head": "مَنهَل",
+      "root": "ن ه ل",
+      "meaning": "Watering places or sources of drinking water."
+    },
+    "12.2.1": {
+      "word": "فَأَترَعَ",
+      "head": "أَترَعَ",
+      "root": "ت ر ع",
+      "meaning": "Filled to the brim."
+    },
+    "12.2.4": {
+      "word": "وَعاطانا",
+      "head": "عاطى",
+      "root": "ع ط و",
+      "meaning": "Passed us the cup and shared the drinking."
+    },
+    "13.1.1": {
+      "word": "تُنَضِّرُ",
+      "head": "نَضَّرَ",
+      "root": "ن ض ر",
+      "meaning": "Makes fresh or flourishing. Both clip decoders substitute ظ for ض, a distinction the phone trace does not securely establish; the printed word is retained."
+    },
+    "13.2.3": {
+      "word": "وَالصَّهباءَ",
+      "head": "صَهباء",
+      "root": "ص ه ب",
+      "meaning": "Red or reddish wine."
+    },
+    "13.2.4": {
+      "word": "نَجوانا",
+      "head": "نَجوى",
+      "root": "ن ج و",
+      "meaning": "Private conversation or intimate confidences."
+    },
+    "14.2.4": {
+      "word": "وَنَدمانا",
+      "head": "نَديم",
+      "root": "ن د م",
+      "meaning": "Companions who share drinking and conversation."
+    },
+    "15.2.5-6": {
+      "word": "لا هانا",
+      "root": "ه و ن",
+      "meaning": "A wish that the friends' love should never lose its worth; the final alif serves the rhyme."
+    },
+    "16.1.3-4": {
+      "word": "بِنتَ مَروانَ",
+      "head": "بِنت مَروان",
+      "meaning": "“Marwan's daughter”: Damascus, recalling its history as the Umayyad capital."
+    },
+    "16.1.5": {
+      "word": "اِنحَنَت",
+      "head": "اِنحَنى",
+      "root": "ح ن ي",
+      "meaning": "Bent or bowed. Both printed witnesses and both clip transcriptions support the initial n, omitted by one full transcript; the short acoustic window alone is inconclusive."
+    },
+    "18.1.5": {
+      "word": "وَغالِيَةً",
+      "head": "غالِيَة",
+      "root": "غ ل و",
+      "meaning": "Ghaliya: a costly compound perfume, traditionally including musk and amber."
+    },
+    "19.1.6": {
+      "word": "القُدسِ",
+      "head": "القُدس",
+      "meaning": "Jerusalem. Named in the diwan and recording; al-Risala instead inserts “may God protect you”."
+    },
+    "19.2.3": {
+      "word": "الثُّكلَ",
+      "head": "ثُكل",
+      "root": "ث ك ل",
+      "meaning": "Bereavement, especially the loss of a child."
+    },
+    "19.2.4-5": {
+      "word": "إِعوالاً وَإِرنانا",
+      "head": "إِعوال وإِرنان",
+      "meaning": "Loud lamentation and prolonged cries of mourning."
+    },
+    "20.2.1-2": {
+      "word": "لَم تَعدُ",
+      "head": "عَدا",
+      "root": "ع د و",
+      "meaning": "Did not pass beyond: he would see none but those he loved."
+    },
+    "22.1.5": {
+      "word": "الثَّرى",
+      "head": "ثَرى",
+      "root": "ث ر ي",
+      "meaning": "Earth or soil."
+    },
+    "23.2.4": {
+      "word": "عُريانا",
+      "head": "عُريان",
+      "root": "ع ر ي",
+      "meaning": "Bare: truth without disguise and a sword out of its sheath."
+    },
+    "24.1.2": {
+      "word": "لِلأُلى",
+      "head": "الأُلى",
+      "meaning": "Al-ula: an older relative pronoun meaning “those who”."
+    },
+    "24.2.5": {
+      "word": "وَعُبدانا",
+      "head": "عَبد",
+      "root": "ع ب د",
+      "meaning": "Enslaved people, contrasted with the free."
+    },
+    "25.1.2": {
+      "word": "لَأَشمَتُ",
+      "head": "شَمِتَ",
+      "root": "ش م ت",
+      "meaning": "Rejoice at an enemy's misfortune."
+    },
+    "25.2.1": {
+      "word": "طاغٍ",
+      "head": "طاغٍ",
+      "root": "ط غ ي",
+      "meaning": "A tyrant who exceeds all bounds. Al-Risala has baghin, an aggressor."
+    },
+    "25.2.2": {
+      "word": "وَيُرهِقُهُ",
+      "head": "أَرهَقَ",
+      "root": "ر ه ق",
+      "meaning": "Overwhelms or burdens him with oppression."
+    },
+    "26.2.4": {
+      "word": "بُردَيهِ",
+      "head": "بُرد",
+      "root": "ب ر د",
+      "meaning": "His two outer garments, standing for the person clothed in them."
+    },
+    "27.2.1": {
+      "word": "صادٍ",
+      "head": "صادٍ",
+      "root": "ص د ي",
+      "meaning": "Thirsty; a form of sadiya, to thirst, not of the verb for hunting."
+    },
+    "28.1.5": {
+      "word": "عَرَّيتَ",
+      "head": "عَرّى",
+      "root": "ع ر ي",
+      "meaning": "Stripped bare or uncovered."
+    },
+    "28.2.3": {
+      "word": "حَرّى",
+      "head": "حَرّى",
+      "root": "ح ر ر",
+      "meaning": "Burning or hot, describing the tears."
+    },
+    "29.1.2": {
+      "word": "باريسَ",
+      "head": "باريس",
+      "meaning": "Paris, the French capital. The diwan links the bayt to its fall to Germany in the Second World War."
+    },
+    "29.1.5": {
+      "word": "فاتِحِها",
+      "head": "فاتِح",
+      "root": "ف ت ح",
+      "meaning": "Its conqueror; the word carries no praise here."
+    },
+    "31.1.4": {
+      "word": "لَظىً",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "Blazing flame."
+    },
+    "32.1.3-4": {
+      "word": "الظّالِمُ الطّاغي",
+      "meaning": "The diwan identifies General Maurice Sarrail, under whose command Damascus was bombarded in 1925."
+    },
+    "32.1.5": {
+      "word": "مُجَلجِلَةً",
+      "head": "جَلجَلَ",
+      "root": "ج ل ج ل",
+      "meaning": "Thundering or resounding, describing the bombardment understood from the context."
+    },
+    "32.2.1-2": {
+      "word": "كَالعارِضِ الجَونِ",
+      "head": "عارِض جَون",
+      "meaning": "“Like the black cloud”: a dark bank of cloud across the horizon."
+    },
+    "32.2.3-4": {
+      "word": "تَهداراً وَتَهتانا",
+      "head": "تَهدار وتَهتان",
+      "meaning": "A roaring and a pouring down, from the verbs for resounding and falling steadily as rain."
+    },
+    "33.1.2": {
+      "word": "المُخَدَّرَةَ",
+      "head": "مُخَدَّرَة",
+      "root": "خ د ر",
+      "meaning": "A woman sheltered in her private quarters, not “anaesthetised” in the modern sense."
+    },
+    "33.2.2": {
+      "word": "الكَرى",
+      "head": "كَرى",
+      "root": "ك ر ي",
+      "meaning": "Sleep or drowsiness."
+    },
+    "33.2.4": {
+      "word": "يَشتَدُّ",
+      "head": "اِشتَدَّ",
+      "root": "ش د د",
+      "meaning": "Hurries or runs swiftly."
+    },
+    "34.2.4": {
+      "word": "وَأَردانا",
+      "head": "رُدن",
+      "root": "ر د ن",
+      "meaning": "Sleeves or the ends of garments."
+    },
+    "35.1.5": {
+      "word": "مَحاجِرِها",
+      "head": "مَحجِر",
+      "root": "ح ج ر",
+      "meaning": "The sockets and surrounding hollows of the eyes."
+    },
+    "35.2.1": {
+      "word": "طَرفاً",
+      "head": "طَرف",
+      "root": "ط ر ف",
+      "meaning": "A gaze, or the eye itself."
+    },
+    "35.2.4": {
+      "word": "وَسنانا",
+      "head": "وَسنان",
+      "root": "و س ن",
+      "meaning": "Drowsy or still heavy with sleep."
+    },
+    "36.2.1": {
+      "word": "هَوَينَ",
+      "head": "هَوى",
+      "root": "ه و ي",
+      "meaning": "Fell or collapsed, referring to the ruins. Al-Risala prints حوين, “contained”, instead of هوين, “fell”."
+    },
+    "37.2.4": {
+      "word": "الرَّوعِ",
+      "head": "رَوع",
+      "root": "ر و ع",
+      "meaning": "Terror or sudden fright, here the day of battle."
+    },
+    "38.1.4": {
+      "word": "الظُّبى",
+      "head": "ظُبَة",
+      "root": "ظ ب ي",
+      "meaning": "The edges or points of swords."
+    },
+    "38.1.5": {
+      "word": "أَشِراً",
+      "head": "أَشِر",
+      "root": "أ ش ر",
+      "meaning": "Insolent and intoxicated by power."
+    },
+    "38.2.5": {
+      "word": "سَجايانا",
+      "head": "سَجِيَّة",
+      "root": "س ج ي",
+      "meaning": "Our settled character and moral dispositions."
+    },
+    "39.2.2": {
+      "word": "سُمتِنا",
+      "head": "سامَ",
+      "root": "س و م",
+      "meaning": "Subjected us to or made us endure; addressed to Paris."
+    },
+    "40.1.5": {
+      "word": "مُترَعَةً",
+      "head": "أَترَعَ",
+      "root": "ت ر ع",
+      "meaning": "Filled to overflowing."
+    },
+    "40.2.4": {
+      "word": "صِرفَها",
+      "head": "صِرف",
+      "root": "ص ر ف",
+      "meaning": "Its undiluted contents; the harm is offered without relief."
+    },
+    "40.2.5": {
+      "word": "الآنا",
+      "head": "الآن",
+      "meaning": "Now; the added final alif sustains the rhyme."
+    },
+    "41.1.6": {
+      "word": "مُسِخوا",
+      "head": "مَسَخَ",
+      "root": "م س خ",
+      "meaning": "Were transformed into a degraded state."
+    },
+    "41.2.2": {
+      "word": "الأَرائِكِ",
+      "head": "أَريكَة",
+      "root": "أ ر ك",
+      "meaning": "Ornate couches or luxurious seats."
+    },
+    "43.1.1": {
+      "word": "ضَغينَةٌ",
+      "head": "ضَغينَة",
+      "root": "ض غ ن",
+      "meaning": "An enduring resentment held in the heart."
+    },
+    "43.1.4": {
+      "word": "جَوانِحِنا",
+      "head": "جانِحَة",
+      "root": "ج ن ح",
+      "meaning": "The ribs of the breast, standing for the inner self."
+    },
+    "44.1.3": {
+      "word": "بِضاحٍ",
+      "head": "ضاحٍ",
+      "root": "ض ح و",
+      "meaning": "Openly shining or brightly visible."
+    },
+    "44.2.1-2": {
+      "word": "هِلالَ شَعبانَ",
+      "head": "هِلال شَعبان",
+      "meaning": "Sha'ban's crescent: linked by the diwan to Sharif Hussein's revolt, and made an emblem of its new beginning."
+    },
+    "45.2.2": {
+      "word": "مَكَّةَ",
+      "head": "مَكَّة",
+      "meaning": "Mecca, the city from which Sharif Hussein's call issues in this passage."
+    },
+    "45.2.3": {
+      "word": "أَنجاداً",
+      "head": "نَجد",
+      "root": "ن ج د",
+      "meaning": "High or rising ground."
+    },
+    "46.1.2": {
+      "word": "أَبطَحُها",
+      "head": "أَبطَح",
+      "root": "ب ط ح",
+      "meaning": "Its broad gravelly valley or watercourse."
+    },
+    "46.1.4": {
+      "word": "آبِيَةً",
+      "head": "أَبى",
+      "root": "أ ب ي",
+      "meaning": "Refusing restraint, describing the horses."
+    },
+    "46.2.2": {
+      "word": "الشَّكيمِ",
+      "head": "شَكيم",
+      "root": "ش ك م",
+      "meaning": "The metal bit in a horse's mouth."
+    },
+    "47.1.3": {
+      "word": "فِهرٍ",
+      "head": "فِهر",
+      "meaning": "Fihr: an ancestor associated with Quraysh in Arab genealogy, standing for its people and warriors."
+    },
+    "47.1.4": {
+      "word": "مُقَنَّعَةً",
+      "head": "مُقَنَّعَة",
+      "root": "ق ن ع",
+      "meaning": "Equipped with protective headgear or helmets."
+    },
+    "47.2.3": {
+      "word": "هِندِيّاً",
+      "head": "هِندِيّ",
+      "meaning": "Indian steel, meaning swords. Both clip transcripts give himdiyyan and the phone trace suggests m; the edition restores the printed n because the alternative does not name these swords."
+    },
+    "47.2.4": {
+      "word": "وَمُرّانا",
+      "head": "مُرّان",
+      "root": "م ر ن",
+      "meaning": "Murran: wood used for spear-shafts, and by extension the spears."
+    },
+    "48.1.3": {
+      "word": "الصّيدُ",
+      "head": "أَصيَد",
+      "root": "ص ي د",
+      "meaning": "Proud, high-headed men, used of leaders."
+    },
+    "48.1.4": {
+      "word": "وَاِزدَلَفوا",
+      "head": "اِزدَلَفَ",
+      "root": "ز ل ف",
+      "meaning": "Drew near or pressed forward."
+    },
+    "48.2.3-4": {
+      "word": "زَرافاتٍ وَوُحدانا",
+      "meaning": "In groups and singly."
+    },
+    "49.1.4": {
+      "word": "شَكائِمِها",
+      "head": "شَكيمَة",
+      "root": "ش ك م",
+      "meaning": "Bits: the metal mouthpieces of the bridles."
+    },
+    "50.1.4": {
+      "word": "أَعِنَّتَها",
+      "head": "عِنان",
+      "root": "ع ن ن",
+      "meaning": "Reins by which the rider guides the horse."
+    },
+    "50.2.2-3": {
+      "word": "المَنايا الحُمرَ",
+      "head": "مَنايا حُمر",
+      "meaning": "“Red deaths”: violent death in battle, coloured by blood and imagined as horsemen."
+    },
+    "51.1.1": {
+      "word": "سِفرٌ",
+      "head": "سِفر",
+      "root": "س ف ر",
+      "meaning": "A book or volume, distinct from safar, travel."
+    },
+    "51.2.2": {
+      "word": "يَضيقُ",
+      "head": "ضاقَ",
+      "root": "ض ي ق",
+      "meaning": "Grows weary of. The recording has yadiqu; both printed texts have yadinnu, withholds. Both full and clip transcripts agree with the recorded form, supported by a q-like consonant in the phone trace."
+    },
+    "52.1.5": {
+      "word": "حاشِيَةً",
+      "head": "حاشِيَة",
+      "root": "ح ش و",
+      "meaning": "A marginal note in a book, expressing subordinate importance."
+    },
+    "52.2.1": {
+      "word": "وَالهاشِمِيّينَ",
+      "head": "هاشِمِيّ",
+      "meaning": "The Hashemites, descendants of Hashim ibn Abd Manaf; here associated with Sharif Hussein's leadership."
+    },
+    "52.2.2": {
+      "word": "طُغراءً",
+      "head": "طُغراء",
+      "meaning": "Tughra: an ornate sovereign's emblem or signature at the head of a document."
+    },
+    "53.1.2": {
+      "word": "الحُسَينُ",
+      "head": "الحُسَين",
+      "meaning": "Sharif Hussein ibn Ali, leader of the Arab Revolt, as established by the passage and the diwan's note."
+    },
+    "54.1.5": {
+      "word": "غُرَّتِهِ",
+      "head": "غُرَّة",
+      "root": "غ ر ر",
+      "meaning": "His brow or radiant forehead."
+    },
+    "54.2.4": {
+      "word": "فُرقانا",
+      "head": "فُرقان",
+      "root": "ف ر ق",
+      "meaning": "Furqan: that which distinguishes truth from falsehood, a name for the Qur'an; here an image for prophetic light."
+    },
+    "55.1.1": {
+      "word": "لاثَ",
+      "head": "لاثَ",
+      "root": "ل و ث",
+      "meaning": "Wound or wrapped, here a turban around the head."
+    },
+    "55.1.3": {
+      "word": "لِلجُلّى",
+      "head": "جُلّى",
+      "root": "ج ل ل",
+      "meaning": "For a momentous undertaking or grave trial."
+    },
+    "56.1.5": {
+      "word": "الهَيجاءِ",
+      "head": "هَيجاء",
+      "root": "ه ي ج",
+      "meaning": "Battle or warfare."
+    },
+    "57.2.2": {
+      "word": "حَليفُكَ",
+      "head": "حَليف",
+      "root": "ح ل ف",
+      "meaning": "The ally is Britain, according to the diwan's note on its promises to Sharif Hussein after the First World War."
+    },
+    "58.1.5": {
+      "word": "مُزَوَّقَةً",
+      "head": "مُزَوَّقَة",
+      "root": "ز و ق",
+      "meaning": "Embellished or dressed up attractively, describing the oaths."
+    },
+    "58.2.2": {
+      "word": "عَيينا",
+      "head": "عَيِيَ",
+      "root": "ع ي ي",
+      "meaning": "Grew weary or found ourselves unable to secure their fidelity."
+    },
+    "58.2.5": {
+      "word": "وَأَيمانا",
+      "head": "يَمين",
+      "root": "ي م ن",
+      "meaning": "Oaths or sworn pledges, plural of yamin."
+    },
+    "59.1.2": {
+      "word": "نَفسي",
+      "head": "نَفس",
+      "root": "ن ف س",
+      "meaning": "The recording has “myself”; both printed witnesses have “your glory”. The restraint protects the speaker's self-respect rather than the addressee's honour."
+    },
+    "59.2.5": {
+      "word": "وَتِبيانا",
+      "head": "تِبيان",
+      "root": "ب ي ن",
+      "meaning": "Plain exposition or an explicit declaration."
+    },
+    "60.1.5": {
+      "word": "مَراسيَها",
+      "head": "مِرساة",
+      "root": "ر س و",
+      "meaning": "Her anchors, the equipment that holds a ship in place."
+    },
+    "60.2.5": {
+      "word": "رُبّانا",
+      "head": "رُبّان",
+      "meaning": "The captain who directs a ship's course."
+    },
+    "61.2.2": {
+      "word": "الجَزيرَةِ",
+      "head": "الجَزيرَة",
+      "meaning": "Arabia, whose name becomes the banner of the vessel gathering the Arabs."
+    },
+    "61.2.3-4": {
+      "word": "مَجرانا وَمَرسانا",
+      "head": "مَجرى ومَرسى",
+      "meaning": "“Our sailing and anchorage”: the phrasing recalls Noah's ark in Qur'an 11:41."
+    },
+    "62.1.2": {
+      "word": "الأَعاريبَ",
+      "head": "أَعراب",
+      "root": "ع ر ب",
+      "meaning": "The Arabs, explicitly including both nomads and townspeople here."
+    },
+    "63.1.3": {
+      "word": "يُدِلُّ",
+      "head": "أَدَلَّ",
+      "root": "د ل ل",
+      "meaning": "Vaunts himself or assumes superiority on the strength of his power."
+    },
+    "63.2.1": {
+      "word": "نَظارِ",
+      "head": "نَظارِ",
+      "root": "ن ظ ر",
+      "meaning": "Nazar: a fixed imperative form meaning “wait”, ending in i."
+    },
+    "63.2.5": {
+      "word": "سَرايانا",
+      "head": "سَرِيَّة",
+      "root": "س ر ي",
+      "meaning": "Companies or detachments of troops."
+    },
+    "58.1.4": {
+      "word": "أَيماناً",
+      "head": "يَمين",
+      "root": "ي م ن",
+      "meaning": "Oaths. The plural agrees with the following feminine adjective and is also printed in Süleyman Can’s quotation (2025, p. 65). The diwan vowels the initial as i, as the recording seems to do; the scores are effectively tied."
+    },
+    "30.1.1": {
+      "word": "وَالخَيلُ",
+      "head": "خَيل",
+      "root": "خ ي ل",
+      "meaning": "Horses. Both clip transcripts give al-khayr, with an r-like phone; the printed al-khayl fits the feminine adjective and the cavalry scene, so it is retained."
+    },
+    "10.1.2": {
+      "word": "الشَّآمُ",
+      "head": "الشَّآم",
+      "meaning": "Al-Sha’am: the poetic form of Syria with an internal hamza, printed in the diwan and required by the metre here."
+    }
+  }
+}

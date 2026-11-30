@@ -1,0 +1,1200 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Orphan Ode",
+  "intro": "Known as the Orphan Ode, this poem has been attributed to Duqala al-Manbiji, Dhu al-Rumma, Abu al-Shis and others; al-Maymani quotes Ibn Khayr’s catalogue on its competing transmissions. Its catalogue credit here follows Osama al-Nahari’s recording and Abd Allah al-Juburi’s inclusion of it in Abu al-Shis’s diwan, without treating that authorship as settled. Deserted dwellings and the description of Da'd lead into rejected love, then a defence of chastity, generosity and independence, before the closing acknowledgement of death. The recording contains 55 of al-Juburi’s 66 verses, omitting one continuous descriptive passage; al-Munajjid’s 60-verse recension differs in both wording and order.",
+  "abyat": {
+    "1": {
+      "sharh": "He addresses the deserted campsite as though it could answer for the people who have left. The two questions expose the silence that separates him from them.",
+      "translation": [
+        "Have the ruins an answer for one who asks,",
+        "or have they ever known how to speak?"
+      ]
+    },
+    "2": {
+      "sharh": "Time wears away the once-fresh dwelling like an old garment. “The new” names ever-renewing time, while the second occurrence describes the freshness it destroys.",
+      "translation": [
+        "Time has worn away her dwelling’s freshness;",
+        "it is like a threadbare cloth."
+      ]
+    },
+    "3": {
+      "sharh": "Rain weeps over the empty courts while thunder laughs. These opposed human sounds animate the place, although its former inhabitants remain absent.",
+      "translation": [
+        "Long have the clouds wept over",
+        "its courts, while thunder laughs aloud."
+      ]
+    },
+    "4": {
+      "sharh": "Night rain and morning rain persist, while ill fortune is followed by good. The movement of weather becomes an image of time’s alternating hardships and blessings.",
+      "translation": [
+        "Night clouds and morning clouds linger,",
+        "and misfortune returns with good fortune behind it."
+      ]
+    },
+    "5": {
+      "sharh": "Winds from opposite directions meet and repeatedly stir the soil. Their movement continues the remaking of the deserted ground begun by the rain.",
+      "translation": [
+        "A northern wind meets a southern,",
+        "ceaselessly stirring the dust between them."
+      ]
+    },
+    "6": {
+      "sharh": "What lay beneath the ground rises to clothe its surface in flowers. The worn garment of the earlier verse becomes a fresh, patterned cloth.",
+      "translation": [
+        "The earth’s hidden depths clothe its surface",
+        "in flowers, their abundance a patterned cloak."
+      ]
+    },
+    "7": {
+      "sharh": "Rain weaves the new vegetation into cloth. The recorded “its slow movement” gives a less familiar weaving image than the loom-thread reading in another edition; the word note preserves that distinction.",
+      "translation": [
+        "At dawn flowing rain lays out its weave,",
+        "loose in its loops, its slow fall tying knots."
+      ]
+    },
+    "8": {
+      "sharh": "Wild cattle and ostriches occupy the place where people once lived. Their presence answers his question only by confirming the settlement’s abandonment.",
+      "translation": [
+        "I stand questioning it; none are there",
+        "except wild cattle and dusky ostriches."
+      ]
+    },
+    "9": {
+      "sharh": "The recording turns the tears into pearls before comparing them to a scattering necklace. The editions give a different vowel, describing the flow of tears rather than naming them pearls.",
+      "translation": [
+        "Pearls of tears hurry from their channels down",
+        "my cheek, like a necklace scattering its beads."
+      ]
+    },
+    "10": {
+      "sharh": "The tears also resemble water splashing from a waterskin as its carrier runs. The edited term restores the vessel required by the image; the note records the different word in the performance and al-Juburi’s text.",
+      "translation": [
+        "Or water splashing from a waterskin’s mouth,",
+        "as a hired man runs with its load."
+      ]
+    },
+    "11": {
+      "sharh": "A bite-scarred wild ass stands among its herd until the need for water sets them moving. The recorded verb may describe their protection of it, but its sense is less certain than the other recension’s explicit reference to living on moist herbage without drinking.",
+      "translation": [
+        "And a bite-scarred wild ass among its sheltering herd,",
+        "until the water-call rouses their race."
+      ]
+    },
+    "12": {
+      "sharh": "The lament over the campsite gives way to Da'd herself. He exaggerates his suffering by imagining that she was created solely to prolong it.",
+      "translation": [
+        "My grief for Da'd: she was created",
+        "only to prolong my suffering."
+      ]
+    },
+    "13": {
+      "sharh": "Beauty is a second skin, inseparable from her own. The Arabic word for splendour crosses the division between the two halves.",
+      "translation": [
+        "Fair, her skin has clothed itself",
+        "in beauty’s splendour, a second skin upon her skin."
+      ]
+    },
+    "14": {
+      "sharh": "When she uncovers her hair, long, dark curls frame her temples. Its fullness and colour prepare the contrast with her bright face in the following verse.",
+      "translation": [
+        "When she uncovers her temples, they are adorned",
+        "by long tresses, coal-black and curling."
+      ]
+    },
+    "15": {
+      "sharh": "Her face and hair bring daybreak and night together. Their proximity makes the contrast visible as a single image.",
+      "translation": [
+        "Her face is bright as breaking day,",
+        "her hair as black as night."
+      ]
+    },
+    "16": {
+      "sharh": "Each opposite makes the other more striking. The particular contrast of face and hair opens into a general observation about how difference reveals beauty.",
+      "translation": [
+        "Two opposites, made beautiful together:",
+        "each reveals the other’s beauty."
+      ]
+    },
+    "17": {
+      "sharh": "A clear, smooth forehead is set above a finely drawn, sweeping eyebrow. The contrast is now between an open surface and a delicate line.",
+      "translation": [
+        "Her forehead is clear; her eyebrow",
+        "finely drawn, long and sweeping."
+      ]
+    },
+    "18": {
+      "sharh": "Her languid look resembles drowsiness or the exhaustion of illness. This is a comparison of appearance, not a claim that she is unwell.",
+      "translation": [
+        "She looks as though half asleep,",
+        "or fever-worn, not yet recovered."
+      ]
+    },
+    "19": {
+      "sharh": "The suggestion of illness is immediately reversed: her eyes could cure sore eyes rather than suffer from them. Languor becomes a sign of beauty and imagined healing.",
+      "translation": [
+        "Her languid eyes know no soreness;",
+        "through them, sore eyes are healed."
+      ]
+    },
+    "20": {
+      "sharh": "The raised bridge of her nose and the rose colour of her cheek complete the portrait of her face. The verse moves from shape to colour.",
+      "translation": [
+        "She shows a nose made lovely",
+        "by its high bridge, and a rose-coloured cheek."
+      ]
+    },
+    "21": {
+      "sharh": "She cleans her even teeth with an arak twig. Honey describes the imagined sweetness of her saliva, extending the portrait beyond what can be seen.",
+      "translation": [
+        "She moves an arak tooth-stick over",
+        "even teeth, their moisture sweet as honey."
+      ]
+    },
+    "22": {
+      "sharh": "Her extended neck is compared with a browsing gazelle’s. The recording places it in cool dew; another recension makes the arak fruit the object of its reach.",
+      "translation": [
+        "Her neck is a gazelle’s neck,",
+        "reaching for leaves as cool dew touches her."
+      ]
+    },
+    "23": {
+      "sharh": "Her arms are reedlike in length, yet full-fleshed. Rounded elbows continue the line without a protruding joint.",
+      "translation": [
+        "Reedlike limbs extend from her upper arms,",
+        "full-fleshed, followed by smooth, rounded elbows."
+      ]
+    },
+    "24": {
+      "sharh": "Soft flesh conceals the wrist bones. The description extends the preceding verse’s preference for smooth, continuous contours.",
+      "translation": [
+        "Her wrists reveal no jutting bone,",
+        "so soft and tender are they."
+      ]
+    },
+    "25": {
+      "sharh": "He imagines her fingers so supple that a hand could tie them in a knot. The exaggeration conveys softness and flexibility.",
+      "translation": [
+        "Her fingers are so supple that, if you wished,",
+        "your hand could tie them in a knot."
+      ]
+    },
+    "26": {
+      "sharh": "Beauty becomes a liquid that gives her upper chest its freshness and glow. The image returns to the poem’s association between water and renewed beauty.",
+      "translation": [
+        "It is as though her collarbones",
+        "and throat were watered with beauty when she appears."
+      ]
+    },
+    "27": {
+      "sharh": "Neither excessive height nor shortness disturbs her proportions. This general judgement closes the recording’s detailed portrait of her body.",
+      "translation": [
+        "Neither height nor shortness mars her form;",
+        "her stature holds the proper measure."
+      ]
+    },
+    "28": {
+      "sharh": "He first asks for union, then lowers his request to a promise. Hope itself becomes a substitute for the relief he cannot obtain.",
+      "translation": [
+        "If you have no union to offer us",
+        "to heal this longing, let there be a promise."
+      ]
+    },
+    "29": {
+      "sharh": "Union once flourished, but now it withers while rejection grows leaves. The botanical imagery from the deserted campsite returns as a description of the relationship.",
+      "translation": [
+        "Your love once put forth leaves;",
+        "now union withers, and rejection grows green."
+      ]
+    },
+    "30": {
+      "sharh": "Distance draws the lovers apart and increases his longing. The plural address includes the beloved with the people who travel with her.",
+      "translation": [
+        "God knows my longing when our dwelling moves far,",
+        "and distance carries you away."
+      ]
+    },
+    "31": {
+      "sharh": "His homeland changes with her destination. Lowland and upland cease to be competing loyalties when love follows her to either.",
+      "translation": [
+        "If you go to Tihama, Tihama is my home;",
+        "if to Najd, love itself is Najd."
+      ]
+    },
+    "32": {
+      "sharh": "A love kept entirely within her brings him no relief. He presses her to turn the claimed feeling into something he can experience.",
+      "translation": [
+        "You claim to cherish love for us;",
+        "then let that love do some good."
+      ]
+    },
+    "33": {
+      "sharh": "He treats rejection after a lover’s complaint as deliberate killing. The exaggeration rests on the beloved’s knowledge of the suffering she continues to cause.",
+      "translation": [
+        "When a lover complains of rejection and receives",
+        "no kindness, his killing is deliberate."
+      ]
+    },
+    "34": {
+      "sharh": "Love singles her out even while her behaviour hurts him. The verse accepts the contradiction between affection and the treatment it receives.",
+      "translation": [
+        "You give her all your love, though she persists",
+        "in what you dislike: such is passion."
+      ]
+    },
+    "35": {
+      "translation": [
+        "See my two worn garments: between them",
+        "a man whose levity is overcome by earnestness."
+      ],
+      "sharh": "His shabby clothes conceal an earnest man, whose appearance does not reveal his worth. The recorded vowel permits the contrast between levity and seriousness; Ibn Musafir’s commentary instead understands bodily wasting, under a different vowel."
+    },
+    "36": {
+      "sharh": "A rusty sword may still cut, and its blade, not its scabbard, strikes. His shabby exterior should be judged by the same distinction between function and display.",
+      "translation": [
+        "A sword still cuts though rust is on it;",
+        "the blade strikes heads, not the sheath."
+      ]
+    },
+    "37": {
+      "sharh": "Ornament cannot compensate for a blunt edge. This reverses the preceding example: fine appearance is worthless without effective action.",
+      "translation": [
+        "Can a sword’s ornaments help it",
+        "in battle, if its edge fails?"
+      ]
+    },
+    "38": {
+      "sharh": "He names the deeds that justify his claim to worth. Morning and evening make the pursuit of good a continuing habit.",
+      "translation": [
+        "You know that I am a man",
+        "who goes out morning and evening doing good."
+      ]
+    },
+    "39": {
+      "sharh": "Gentleness towards those near him is paired with endurance in adversity. The contrasting qualities make kindness compatible with firmness.",
+      "translation": [
+        "Peace and mercy to those nearest me;",
+        "calm and steadfast before misfortune."
+      ]
+    },
+    "40": {
+      "sharh": "He remains chaste when supervision disappears and desire could be satisfied. Restraint has value because opportunity exists.",
+      "translation": [
+        "I wear chastity as a cloak, though",
+        "the watcher sleeps and the watering-place lies open."
+      ]
+    },
+    "41": {
+      "sharh": "The beloved’s willingness and favourable circumstances do not dissolve his restraint. This is virtue claimed in the presence of consent and opportunity.",
+      "translation": [
+        "I shun wrongdoing, though my beloved welcomes me",
+        "and good fortune lends its help."
+      ]
+    },
+    "42": {
+      "sharh": "He refuses to let greed hand him over to humiliation and likens himself to unyielding stone. The editions read “chip me,” making the pickaxe metaphor more direct; the recording’s verb is retained.",
+      "translation": [
+        "What keeps desires from betraying me is this:",
+        "I am hard rock beneath their pickaxe."
+      ]
+    },
+    "43": {
+      "sharh": "Freedom depends on resisting greed. A legally free person becomes a slave in the moral sense when desires command him.",
+      "translation": [
+        "So I remain free of their humiliation;",
+        "a free man who obeys them is a slave."
+      ]
+    },
+    "44": {
+      "sharh": "He vows never to sell lasting praise for a passing gift to someone he considers low-born. The Arabic omits the negative after the oath; the meaning is refusal, within the speaker’s hierarchy of lineage.",
+      "translation": [
+        "I swear never to praise a man of base descent;",
+        "the praise endures, the gift passes away."
+      ]
+    },
+    "45": {
+      "sharh": "His ancestors’ reputation restrains him after their deaths. Extinguished lives are contrasted with an undiminished name.",
+      "translation": [
+        "My forebears forbid me such a course:",
+        "their lives went out, their glory did not."
+      ]
+    },
+    "46": {
+      "sharh": "The recorded line claims a Kindite ancestry whose worth is renewed in its descendants. Other versions name different ancestors, so the line cannot securely identify the poet.",
+      "translation": [
+        "Kinda is the forefather; they are his sons:",
+        "the sons flourish, and the forefather bred well."
+      ]
+    },
+    "47": {
+      "sharh": "Inherited honour becomes an obligation rather than an exemption. He condemns himself in advance if his conduct disgraces his predecessors.",
+      "translation": [
+        "If I follow their fine deeds",
+        "with shameful deeds of mine, I am worthless."
+      ]
+    },
+    "48": {
+      "translation": [
+        "Be measured when you seek your livelihood:",
+        "effort will sustain you, not good fortune."
+      ],
+      "sharh": "The reciter’s vowels put effort before fortune, as does his displayed card. Both printed editions reverse the two vowels and therefore the claim, making fortune prevail over effort; the translation follows the performed version, whose advice is to work without losing dignity."
+    },
+    "49": {
+      "sharh": "Relief is the first duty to someone who asks. If material help is impossible, a gracious response still preserves that person’s dignity.",
+      "translation": [
+        "Let anyone who asks find relief with you;",
+        "if none is possible, let the answer be kind."
+      ]
+    },
+    "50": {
+      "sharh": "Hunger and cold drive a traveller to his door at night. By giving hardship the role of an escort, he makes the guest’s need unmistakable.",
+      "translation": [
+        "Many a night-wanderer, driven by hunger,",
+        "came late to me, with cold to lead him."
+      ]
+    },
+    "51": {
+      "sharh": "He offers both a cheerful welcome and food to the extent of his means. Hospitality is measured by the host’s effort, not by wealth alone.",
+      "translation": [
+        "I lavish what welcome and food I can;",
+        "a generous host owes his guest his utmost."
+      ]
+    },
+    "52": {
+      "sharh": "The guest remains through winter in comfort. The generosity is sustained over time, rather than exhausted in a brief display.",
+      "translation": [
+        "Winter passes, his lodging still spacious",
+        "with me, and his life at ease."
+      ]
+    },
+    "53": {
+      "sharh": "The guest leaves clothed in benefits, while the host is clothed in praise. Their different garments make generosity an exchange without reducing it to payment.",
+      "translation": [
+        "He leaves at dawn wearing the gifts",
+        "I left him; my cloak is gratitude and praise."
+      ]
+    },
+    "54": {
+      "sharh": "After recounting his qualities, he turns to the uncertainty of his own end. Every person who hopes must reach the grave, however differently each life unfolds.",
+      "translation": [
+        "Would that I knew what follows all this;",
+        "every hopeful life ends in a grave."
+      ]
+    },
+    "55": {
+      "sharh": "He does not know whether wounds or wasting illness will kill him, but death itself is certain. The final acceptance places a limit on the confidence of the preceding self-portrait.",
+      "translation": [
+        "Will I fall to wounds or wasting sickness?",
+        "I must perish; there is no escape from death."
+      ]
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "بِالطُّلولِ",
+      "meaning": "The visible remains of an abandoned dwelling or campsite.",
+      "head": "طَلَل",
+      "root": "ط ل ل"
+    },
+    "1.2.5": {
+      "word": "عَهدُ",
+      "meaning": "Previous acquaintance or experience: have the ruins ever known speech?",
+      "head": "عَهد",
+      "root": "ع ه د"
+    },
+    "2.1.1": {
+      "word": "دَرَسَ",
+      "meaning": "Wore away, effaced. Time is the subject, and the dwelling’s freshness its object.",
+      "root": "د ر س"
+    },
+    "2.1.2": {
+      "word": "الجَديدُ",
+      "meaning": "Ever-renewing time, whose passage wears the dwelling away.",
+      "head": "الجَديد",
+      "root": "ج د د"
+    },
+    "2.1.4": {
+      "word": "مَعهَدِها",
+      "meaning": "A familiar dwelling, remembered from earlier visits.",
+      "head": "مَعهَد",
+      "root": "ع ه د"
+    },
+    "2.2.3": {
+      "word": "رَيطَةٌ",
+      "meaning": "A cloth or wrap made in one piece, here compared with the remains of the dwelling.",
+      "head": "رَيطَة",
+      "root": "ر ي ط"
+    },
+    "2.2.4": {
+      "word": "جَردُ",
+      "meaning": "Worn smooth and threadbare through use.",
+      "head": "جَرد",
+      "root": "ج ر د"
+    },
+    "3.1.5": {
+      "word": "الغَمامُ",
+      "meaning": "Clouds; their weeping represents falling rain.",
+      "head": "غَمام",
+      "root": "غ م م"
+    },
+    "3.2.1": {
+      "word": "عَرَصاتِها",
+      "meaning": "An open court or space between dwellings.",
+      "head": "عَرصَة",
+      "root": "ع ر ص"
+    },
+    "4.1.1": {
+      "word": "وَتُلِثُّ",
+      "meaning": "Persisted or stayed: the rain repeatedly visits the site. Both editions have this verb; the clip transcribers confuse its consonants.",
+      "head": "أَلَثَّ",
+      "root": "ل ث ث"
+    },
+    "4.1.2": {
+      "word": "سارِيَةٌ",
+      "meaning": "A cloud that brings rain at night.",
+      "head": "سارِيَة",
+      "root": "س ر ي"
+    },
+    "4.1.3": {
+      "word": "وَغادِيَةٌ",
+      "meaning": "A cloud that brings rain in the morning.",
+      "head": "غادِيَة",
+      "root": "غ د و"
+    },
+    "4.2.1": {
+      "word": "وَيَكُرُّ",
+      "meaning": "Returned or followed in succession, as ill fortune and good alternate.",
+      "head": "كَرَّ",
+      "root": "ك ر ر"
+    },
+    "5.1.2": {
+      "word": "شَآمِيَةٌ",
+      "meaning": "A wind from the direction of Syria, opposed to the wind from Yemen.",
+      "head": "شَآمِيَّة"
+    },
+    "5.1.3": {
+      "word": "يَمانِيَةً",
+      "meaning": "A wind from the direction of Yemen.",
+      "head": "يَمانِيَّة"
+    },
+    "5.2.2": {
+      "word": "بِمَورِ",
+      "meaning": "The stirring and swirling of dust in the wind.",
+      "head": "مَور",
+      "root": "م و ر"
+    },
+    "5.2.4": {
+      "word": "سَردُ",
+      "meaning": "Continuity and succession: the winds keep stirring the soil.",
+      "head": "سَرد",
+      "root": "س ر د"
+    },
+    "6.2.1": {
+      "word": "نَوراً",
+      "meaning": "Blossoms or flowers; distinct from the Arabic word for light.",
+      "head": "نَور",
+      "root": "ن و ر"
+    },
+    "6.2.3": {
+      "word": "زَهاءَهُ",
+      "meaning": "The flowers’ bright appearance and abundance across the ground.",
+      "head": "زَهاء",
+      "root": "ز ه و"
+    },
+    "6.2.4": {
+      "word": "بُردُ",
+      "meaning": "A patterned or striped cloak, an image for the spread of flowers.",
+      "head": "بُرد",
+      "root": "ب ر د"
+    },
+    "7.1.2": {
+      "word": "فَيُسدي",
+      "meaning": "Laid out the warp, the lengthwise threads of cloth. Rain becomes a weaver of vegetation.",
+      "head": "أَسدى",
+      "root": "س د ي"
+    },
+    "7.1.4": {
+      "word": "حَدِبٌ",
+      "meaning": "Piled or overlapping; describes the rain or cloud that makes the imagined weave.",
+      "head": "حَدِب",
+      "root": "ح د ب"
+    },
+    "7.2.1-2": {
+      "word": "واهي العُرى",
+      "meaning": "“Loose in its loops”: the image continues the comparison with woven cloth."
+    },
+    "7.2.3": {
+      "word": "وَوَئيدُهُ",
+      "meaning": "Slow or heavy-moving. The recording and al-Juburi have this word; al-Munajjid has the loom-thread term nir. The exact force of the recorded weaving image remains uncertain.",
+      "head": "وَئيد",
+      "root": "و أ د"
+    },
+    "8.2.2": {
+      "word": "المَها",
+      "meaning": "Wild cattle or oryx, a conventional inhabitant of deserted camps in early poetry.",
+      "head": "مَها",
+      "root": "م ه و"
+    },
+    "8.2.3": {
+      "word": "وَنَقانِقٌ",
+      "meaning": "Male ostriches.",
+      "head": "نَقانِق",
+      "root": "ن ق ن ق"
+    },
+    "8.2.4": {
+      "word": "رُبدُ",
+      "meaning": "Dusky or grey-black in colour.",
+      "head": "أَربَد",
+      "root": "ر ب د"
+    },
+    "9.1.2": {
+      "word": "دُرَرُ",
+      "meaning": "A pearl. The performed vowel makes the tears pearls; both editions instead vowel the word as the flow of tears.",
+      "head": "دُرَّة",
+      "root": "د ر ر"
+    },
+    "9.1.3": {
+      "word": "الشُّؤونِ",
+      "meaning": "The channels of tears in the head, as described in classical anatomy.",
+      "head": "شَأن",
+      "root": "ش أ ن"
+    },
+    "10.1.2": {
+      "word": "نَضحُ",
+      "meaning": "Water splashing or spraying from a container.",
+      "head": "نَضح",
+      "root": "ن ض ح"
+    },
+    "10.1.3": {
+      "word": "عَزلاءِ",
+      "meaning": "The mouth or spout of a waterskin.",
+      "head": "عَزلاء",
+      "root": "ع ز ل"
+    },
+    "10.1.4": {
+      "word": "الشَّعيبِ",
+      "meaning": "A large waterskin made from two hides. The reciter says al-asib, also printed by al-Juburi. Al-Munajjid and Ibn Musafir’s commentary supply the vessel required by its mouth and water in the image.",
+      "head": "شَعيب",
+      "root": "ش ع ب"
+    },
+    "10.2.2": {
+      "word": "العَسيفُ",
+      "meaning": "A hired worker, here carrying the waterskin.",
+      "head": "عَسيف",
+      "root": "ع س ف"
+    },
+    "11.1.1": {
+      "word": "وَمُكَدَّمٌ",
+      "meaning": "A wild ass marked by bites received in fighting.",
+      "head": "مُكَدَّم",
+      "root": "ك د م"
+    },
+    "11.1.3": {
+      "word": "عانَةٍ",
+      "meaning": "A herd of wild asses.",
+      "head": "عانَة",
+      "root": "ع و ن"
+    },
+    "11.1.4": {
+      "word": "خَفَرَت",
+      "meaning": "Guarded or protected, perhaps describing the herd’s shelter. The recording agrees with al-Juburi. Al-Munajjid reads “subsisted on moist herbage without water”; the performed verb’s precise sense is less secure.",
+      "head": "خَفَرَ",
+      "root": "خ ف ر"
+    },
+    "11.2.3": {
+      "word": "شَأوَها",
+      "meaning": "A run, course or goal towards which an animal races.",
+      "head": "شَأو",
+      "root": "ش أ و"
+    },
+    "11.2.4": {
+      "word": "الوِردُ",
+      "meaning": "Going to water to drink.",
+      "head": "وِرد",
+      "root": "و ر د"
+    },
+    "12.1.1": {
+      "word": "لَهفي",
+      "meaning": "Intense regret or yearning for what is lost or distant.",
+      "head": "لَهف",
+      "root": "ل ه ف"
+    },
+    "12.1.3": {
+      "word": "دَعدٍ",
+      "meaning": "Da'd, the beloved named in the ode. The poem alone does not establish later stories about her identity.",
+      "head": "دَعد"
+    },
+    "12.2.3": {
+      "word": "بَلِيَّتي",
+      "meaning": "An affliction or trial, here the suffering of love.",
+      "head": "بَلِيَّة",
+      "root": "ب ل و"
+    },
+    "13.1.4": {
+      "word": "الأَديمُ",
+      "meaning": "The surface of the skin, imagined as clothed in beauty.",
+      "head": "أَديم",
+      "root": "أ د م"
+    },
+    "13.1.5": {
+      "word": "بَها",
+      "meaning": "The opening of baha', “splendour,” split across the two halves. It is not the separate phrase “in her.”",
+      "head": "بَهاء",
+      "root": "ب ه و"
+    },
+    "13.2.1": {
+      "word": "ءَ",
+      "meaning": "The completion of baha', “splendour,” from the preceding half; the object of “has clothed itself.”",
+      "head": "بَهاء",
+      "root": "ب ه و"
+    },
+    "14.1.2": {
+      "word": "فَودَيها",
+      "meaning": "One side of the head at the temple; the verse names both sides.",
+      "head": "فَود",
+      "root": "ف و د"
+    },
+    "14.1.4": {
+      "word": "حَسَرَت",
+      "meaning": "Uncovered or unveiled, here revealing her hair.",
+      "head": "حَسَرَ",
+      "root": "ح س ر"
+    },
+    "14.2.1": {
+      "word": "ضافي",
+      "meaning": "Long, ample and abundant, describing the hair.",
+      "head": "ضافٍ",
+      "root": "ض ف و"
+    },
+    "14.2.2": {
+      "word": "الغَدائِرِ",
+      "meaning": "A tress or braid of hair.",
+      "head": "غَديرَة",
+      "root": "غ د ر"
+    },
+    "14.2.3": {
+      "word": "فاحِمٌ",
+      "meaning": "Coal-black.",
+      "head": "فاحِم",
+      "root": "ف ح م"
+    },
+    "14.2.4": {
+      "word": "جَعدُ",
+      "meaning": "Curly, rather than straight or lank.",
+      "head": "جَعد",
+      "root": "ج ع د"
+    },
+    "15.1.4": {
+      "word": "مُنبَلِجٌ",
+      "meaning": "Bright and opening into light, like dawn.",
+      "head": "مُنبَلِج",
+      "root": "ب ل ج"
+    },
+    "17.1.2": {
+      "word": "صَلتٌ",
+      "meaning": "Clear, smooth and prominent, describing the forehead.",
+      "head": "صَلت",
+      "root": "ص ل ت"
+    },
+    "17.2.1-2": {
+      "word": "شَختُ المَخَطِّ",
+      "meaning": "“Finely drawn”: the eyebrow forms a slender line.",
+      "head": "شَخت المَخَطّ"
+    },
+    "17.2.3": {
+      "word": "أَزَجُّ",
+      "meaning": "Long, fine and curved, describing an eyebrow.",
+      "head": "أَزَجّ",
+      "root": "ز ج ج"
+    },
+    "18.1.2": {
+      "word": "وَسنى",
+      "meaning": "Drowsy or half asleep.",
+      "root": "و س ن"
+    },
+    "18.2.2": {
+      "word": "مُدنَفٌ",
+      "meaning": "Worn down by prolonged illness.",
+      "head": "مُدنَف",
+      "root": "د ن ف"
+    },
+    "18.2.3-4": {
+      "word": "لَمّا يُفِق",
+      "meaning": "“Not yet recovered”: the negative extends up to the present moment."
+    },
+    "19.1.1": {
+      "word": "بِفُتورِ",
+      "meaning": "Languor or softness of gaze, without implying illness.",
+      "head": "فُتور",
+      "root": "ف ت ر"
+    },
+    "19.1.5": {
+      "word": "رَمَدٌ",
+      "meaning": "Soreness or inflammation of the eye.",
+      "head": "رَمَد",
+      "root": "ر م د"
+    },
+    "20.1.2": {
+      "word": "عِرنيناً",
+      "meaning": "The nose, especially its upper bridge.",
+      "head": "عِرنين",
+      "root": "ع ر ن"
+    },
+    "20.2.1": {
+      "word": "شَمَمٌ",
+      "meaning": "A high, well-shaped bridge of the nose.",
+      "head": "شَمَم",
+      "root": "ش م م"
+    },
+    "21.1.1": {
+      "word": "وَتُجيلُ",
+      "meaning": "Moved or passed repeatedly, here a tooth-stick over the teeth.",
+      "head": "أَجالَ",
+      "root": "ج و ل"
+    },
+    "21.1.2-3": {
+      "word": "مِسواكَ الأَراكِ",
+      "meaning": "Miswak: a twig of the arak tree used to clean the teeth.",
+      "head": "مِسواك الأَراك"
+    },
+    "21.2.1": {
+      "word": "رَتَلٍ",
+      "meaning": "Even, neatly spaced teeth.",
+      "head": "رَتَل",
+      "root": "ر ت ل"
+    },
+    "21.2.3": {
+      "word": "رُضابَهُ",
+      "meaning": "Saliva or the moisture of the mouth, conventionally imagined as sweet in love poetry.",
+      "head": "رُضاب",
+      "root": "ر ض ب"
+    },
+    "21.2.4": {
+      "word": "الشَّهدُ",
+      "meaning": "Honey, originally honey still in its comb.",
+      "head": "شَهد",
+      "root": "ش ه د"
+    },
+    "22.1.1": {
+      "word": "وَالجيدُ",
+      "meaning": "The neck.",
+      "head": "جيد",
+      "root": "ج ي د"
+    },
+    "22.1.4": {
+      "word": "جازِئَةٍ",
+      "meaning": "A gazelle that obtains enough moisture from herbage to go without drinking.",
+      "head": "جازِئَة",
+      "root": "ج ز أ"
+    },
+    "22.2.1": {
+      "word": "تَعطو",
+      "meaning": "Stretched its neck to browse on leaves.",
+      "head": "عَطا",
+      "root": "ع ط و"
+    },
+    "22.2.4-5": {
+      "word": "طَلَّها البَردُ",
+      "meaning": "“Cool dew touches her,” following the recording and al-Juburi. Al-Munajjid instead names arak fruit within reach; the two readings give different details to the browsing image.",
+      "head": "طَلَّها البَرد"
+    },
+    "23.1.3": {
+      "word": "أَعضادِها",
+      "meaning": "The upper arm, between shoulder and elbow.",
+      "head": "عَضُد",
+      "root": "ع ض د"
+    },
+    "23.1.4": {
+      "word": "قَصَبٌ",
+      "meaning": "Long limb bones, compared in their shape to reeds.",
+      "head": "قَصَب",
+      "root": "ق ص ب"
+    },
+    "23.2.1": {
+      "word": "فَعمٌ",
+      "meaning": "Full-fleshed or rounded.",
+      "head": "فَعم",
+      "root": "ف ع م"
+    },
+    "23.2.4": {
+      "word": "دُردُ",
+      "meaning": "Smooth and without a jutting point, describing elbows rounded by the flesh around them.",
+      "head": "أَدرَد",
+      "root": "د ر د"
+    },
+    "24.1.1": {
+      "word": "وَالمِعصَمانِ",
+      "meaning": "The wrist, where the hand meets the forearm and a bracelet is worn.",
+      "head": "مِعصَم",
+      "root": "ع ص م"
+    },
+    "24.2.2": {
+      "word": "نَعمَةٍ",
+      "meaning": "Softness or tenderness, rather than a gift or blessing.",
+      "head": "نَعمَة",
+      "root": "ن ع م"
+    },
+    "24.2.3": {
+      "word": "وَبَضاضَةٍ",
+      "meaning": "Tenderness, fullness and smoothness of the skin.",
+      "head": "بَضاضَة",
+      "root": "ب ض ض"
+    },
+    "24.2.4": {
+      "word": "زَندُ",
+      "meaning": "A forearm bone, particularly its prominence at the wrist.",
+      "head": "زَند",
+      "root": "ز ن د"
+    },
+    "25.1.2": {
+      "word": "بَنانٌ",
+      "meaning": "Fingers or fingertips.",
+      "head": "بَنان",
+      "root": "ب ن ن"
+    },
+    "26.1.3": {
+      "word": "تَرائِبُها",
+      "meaning": "The upper chest and collarbone area where a necklace rests.",
+      "head": "تَريبَة",
+      "root": "ت ر ب"
+    },
+    "26.2.1": {
+      "word": "وَالنَّحرُ",
+      "meaning": "The upper chest at the base of the neck.",
+      "head": "نَحر",
+      "root": "ن ح ر"
+    },
+    "27.1.2": {
+      "word": "شانَها",
+      "meaning": "Marred or disfigured.",
+      "head": "شانَ",
+      "root": "ش ي ن"
+    },
+    "27.2.3": {
+      "word": "فَقَوامُها",
+      "meaning": "Stature or the balanced proportions of the body.",
+      "head": "قَوام",
+      "root": "ق و م"
+    },
+    "27.2.4": {
+      "word": "قَصدُ",
+      "meaning": "Moderate and well-proportioned, without excess.",
+      "head": "قَصد",
+      "root": "ق ص د"
+    },
+    "28.2.2": {
+      "word": "الصَّبابَةَ",
+      "meaning": "Tender, consuming longing.",
+      "head": "صَبابَة",
+      "root": "ص ب ب"
+    },
+    "29.1.3": {
+      "word": "أَورَقَ",
+      "meaning": "Put forth leaves: an image of affection flourishing.",
+      "root": "و ر ق"
+    },
+    "29.2.1": {
+      "word": "فَذَوى",
+      "meaning": "Withered after being fresh and flourishing.",
+      "head": "ذَوى",
+      "root": "ذ و ي"
+    },
+    "29.2.4": {
+      "word": "الصَّدُّ",
+      "meaning": "Rejection or withdrawal by the beloved.",
+      "head": "صَدّ",
+      "root": "ص د د"
+    },
+    "30.1.4": {
+      "word": "نَزَحَت",
+      "meaning": "Moved far away.",
+      "head": "نَزَحَ",
+      "root": "ن ز ح"
+    },
+    "31.1.2": {
+      "word": "تُتهِمي",
+      "meaning": "Went down to Tihama or travelled towards it.",
+      "head": "أَتهَمَ",
+      "root": "ت ه م"
+    },
+    "31.1.3": {
+      "word": "فَتِهامَةُ",
+      "meaning": "Tihama, the western lowlands of Arabia along the Red Sea.",
+      "head": "تِهامَة"
+    },
+    "31.2.2": {
+      "word": "تُنجِدي",
+      "meaning": "Travelled to Najd or went up to its highlands.",
+      "head": "أَنجَدَ",
+      "root": "ن ج د"
+    },
+    "31.2.5": {
+      "word": "نَجدُ",
+      "meaning": "Najd, the inland highlands of Arabia, contrasted with lowland Tihama.",
+      "head": "نَجد"
+    },
+    "32.1.3": {
+      "word": "تُضمِرينَ",
+      "meaning": "Held within the heart without outwardly showing it.",
+      "head": "أَضمَرَ",
+      "root": "ض م ر"
+    },
+    "34.2.5": {
+      "word": "الوَجدُ",
+      "meaning": "Intense passion accompanied by grief and yearning.",
+      "head": "وَجد",
+      "root": "و ج د"
+    },
+    "35.1.3": {
+      "word": "طِمرَيَّ",
+      "meaning": "A worn, shabby garment; the dual here means his two garments.",
+      "head": "طِمر",
+      "root": "ط م ر"
+    },
+    "35.2.3": {
+      "word": "بِهَزلِهِ",
+      "meaning": "Wasting or thinness in Ibn Musafir’s explanation, where the noun has u. The recording favours a; that vowel also allows the familiar contrast between jest and seriousness. The sound alone does not settle the interpretation.",
+      "head": "هَزل",
+      "root": "ه ز ل"
+    },
+    "36.2.1": {
+      "word": "وَالنَّصلُ",
+      "meaning": "The cutting blade of a sword, as distinct from its sheath and ornaments.",
+      "head": "نَصل",
+      "root": "ن ص ل"
+    },
+    "36.2.3": {
+      "word": "الهامَ",
+      "meaning": "A head; here the heads struck in battle.",
+      "head": "هامَة",
+      "root": "ه و م"
+    },
+    "36.2.5": {
+      "word": "الغِمدُ",
+      "meaning": "A sword’s sheath or scabbard.",
+      "head": "غِمد",
+      "root": "غ م د"
+    },
+    "37.2.2": {
+      "word": "الجِلادِ",
+      "meaning": "Combat with swords.",
+      "head": "جِلاد",
+      "root": "ج ل د"
+    },
+    "37.2.4": {
+      "word": "نَبا",
+      "meaning": "Failed to cut, or glanced away from the blow.",
+      "root": "ن ب و"
+    },
+    "38.2.3": {
+      "word": "أَروحُ",
+      "meaning": "Went out later in the day, contrasted with setting out in the morning.",
+      "head": "راحَ",
+      "root": "ر و ح"
+    },
+    "39.2.4": {
+      "word": "جَلدُ",
+      "meaning": "Resilient and patient under hardship.",
+      "head": "جَلد",
+      "root": "ج ل د"
+    },
+    "40.1.1": {
+      "word": "مُتَجَلبِبٌ",
+      "meaning": "Clothed in an outer garment; chastity is imagined as the cloak he wears.",
+      "head": "مُتَجَلبِب",
+      "root": "ج ل ب"
+    },
+    "40.2.4": {
+      "word": "الوِردُ",
+      "meaning": "A watering-place or access to water, a figure for the opportunity to reach the beloved.",
+      "head": "وِرد",
+      "root": "و ر د"
+    },
+    "42.1.2": {
+      "word": "المَطامِعَ",
+      "meaning": "An object of greedy desire that may draw a person into humiliation.",
+      "head": "مَطمَع",
+      "root": "ط م ع"
+    },
+    "42.1.4": {
+      "word": "تُسلِمَني",
+      "meaning": "Handed over or abandoned to harm, following the recording. Both editions have “chip or diminish me,” which more directly continues the rock-and-pickaxe image.",
+      "head": "أَسلَمَ",
+      "root": "س ل م"
+    },
+    "42.2.2": {
+      "word": "لِمِعوَلِها",
+      "meaning": "A pickaxe used to break rock or demolish a structure.",
+      "head": "مِعوَل",
+      "root": "ع و ل"
+    },
+    "42.2.3-4": {
+      "word": "صَفاً صَلدُ",
+      "meaning": "“Hard, smooth rock”: stone that resists the pickaxe.",
+      "head": "صَفاً صَلد"
+    },
+    "44.1.1-2": {
+      "word": "آلَيتُ أَمدَحُ",
+      "meaning": "“I swore never to praise”: the negative is omitted after the oath, as al-Juburi explicitly explains. It is a refusal, not a promise to praise."
+    },
+    "44.1.3": {
+      "word": "مُقرِفاً",
+      "meaning": "A disparaging lineage term, traditionally for a man of an Arab mother and a non-Arab father; Ibn Musafir explains it as having a slave father and a free mother. The judgement belongs to the speaker’s social hierarchy.",
+      "head": "مُقرِف",
+      "root": "ق ر ف"
+    },
+    "44.2.4": {
+      "word": "الرِّفدُ",
+      "meaning": "A gift or reward paid by the person being praised.",
+      "head": "رِفد",
+      "root": "ر ف د"
+    },
+    "45.1.5": {
+      "word": "سَلَفٌ",
+      "meaning": "Forebears or ancestors.",
+      "head": "سَلَف",
+      "root": "س ل ف"
+    },
+    "46.1.2": {
+      "word": "كِندَةُ",
+      "meaning": "Kinda, the ancestry claimed in the recording and al-Juburi’s text. Al-Munajjid reads Harith and other witnesses differ, so this line cannot settle the poem’s authorship.",
+      "head": "كِندَة"
+    },
+    "47.1.2": {
+      "word": "قَفَوتُ",
+      "meaning": "Followed in someone’s footsteps or came after their deeds.",
+      "head": "قَفا",
+      "root": "ق ف و"
+    },
+    "47.2.4": {
+      "word": "وَغدُ",
+      "meaning": "A base or ignoble person, lacking honourable conduct.",
+      "head": "وَغد",
+      "root": "و غ د"
+    },
+    "48.1.1": {
+      "word": "أَجمِل",
+      "meaning": "Seek with moderation and dignity, without degrading insistence.",
+      "root": "ج م ل"
+    },
+    "48.2.1": {
+      "word": "فَالجِدُّ",
+      "meaning": "Earnest effort, with i, as shown on the reciter’s card and supported by the sound. Al-Juburi and al-Munajjid have a here, meaning fortune, and reverse the recording’s two meanings.",
+      "head": "الجِدّ",
+      "root": "ج د د"
+    },
+    "48.2.5": {
+      "word": "الجَدُّ",
+      "meaning": "Fortune or good luck, with a, following the reciter. Both editions have i, meaning effort. The note distinguishes the performed claim from the printed one.",
+      "head": "الجَدّ",
+      "root": "ج د د"
+    },
+    "50.1.1-2": {
+      "word": "وَطَريدِ لَيلٍ",
+      "meaning": "“A fugitive of night”: a hungry traveller driven out into darkness in search of shelter.",
+      "head": "طَريد لَيل"
+    },
+    "50.1.4": {
+      "word": "سَغَبٌ",
+      "meaning": "Hunger.",
+      "head": "سَغَب",
+      "root": "س غ ب"
+    },
+    "50.2.1": {
+      "word": "وَهناً",
+      "meaning": "Late in the night, after some of it has passed.",
+      "head": "وَهن",
+      "root": "و ه ن"
+    },
+    "51.1.2": {
+      "word": "جُهدَ",
+      "meaning": "The utmost of one’s means or capacity.",
+      "head": "جُهد",
+      "root": "ج ه د"
+    },
+    "51.1.3": {
+      "word": "بَشاشَةٍ",
+      "meaning": "A cheerful face and a warm welcome.",
+      "head": "بَشاشَة",
+      "root": "ب ش ش"
+    },
+    "51.1.4": {
+      "word": "وَقِرىً",
+      "meaning": "Food and hospitality offered to a guest.",
+      "head": "قِرى",
+      "root": "ق ر ي"
+    },
+    "52.1.1": {
+      "word": "فَتَصَرَّمَ",
+      "meaning": "Passed away or came to an end.",
+      "head": "تَصَرَّمَ",
+      "root": "ص ر م"
+    },
+    "52.1.2": {
+      "word": "المَشتى",
+      "meaning": "The winter season or a winter stay.",
+      "head": "مَشتى",
+      "root": "ش ت و"
+    },
+    "52.2.4": {
+      "word": "رَغدُ",
+      "meaning": "Comfortable and plentiful, free from hardship.",
+      "head": "رَغد",
+      "root": "ر غ د"
+    },
+    "53.1.2": {
+      "word": "اِغتَدى",
+      "meaning": "Departed in the morning.",
+      "root": "غ د و"
+    },
+    "53.2.1": {
+      "word": "أَسأَرتُها",
+      "meaning": "Left remaining: the benefits accompany the departing guest. The recording agrees with al-Juburi; al-Munajjid has “I bestowed.”",
+      "head": "أَسأَرَ",
+      "root": "س أ ر"
+    },
+    "54.1.1-3": {
+      "word": "يا لَيتَ شِعري",
+      "meaning": "“Would that I knew”: shi'r here means knowledge, not poetry."
+    },
+    "54.2.4": {
+      "word": "لَحدُ",
+      "meaning": "The side niche of a grave, standing here for the grave itself.",
+      "head": "لَحد",
+      "root": "ل ح د"
+    },
+    "55.1.2": {
+      "word": "كَلمٍ",
+      "meaning": "A wound; distinct from the Arabic word for speech.",
+      "head": "كَلم",
+      "root": "ك ل م"
+    },
+    "55.1.5": {
+      "word": "ضَنىً",
+      "meaning": "A lingering illness that wastes the body.",
+      "head": "ضَنى",
+      "root": "ض ن ي"
+    },
+    "55.2.1": {
+      "word": "أودي",
+      "meaning": "Perished; the form here is first-person present, “I perish,” completing the preceding question about wounds or illness.",
+      "head": "أَودى",
+      "root": "و د ي"
+    },
+    "55.2.4": {
+      "word": "الرَّدى",
+      "meaning": "Death or destruction.",
+      "head": "رَدى",
+      "root": "ر د ي"
+    },
+    "55.2.5": {
+      "word": "بُدُّ",
+      "meaning": "An escape or alternative; the phrase says that death cannot be avoided.",
+      "head": "بُدّ",
+      "root": "ب د د"
+    }
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Abu al-Atahiya, Faisal and Al-Anwar al-zahiya, with Ibn Rajab's excerpt"
+  },
+  "title": "I will weep for myself, and rightly so",
+  "intro": "Abu al-Atahiya mourns himself in advance, beginning with lost youth and imagining the solitude of the grave and the struggle of dying. He then examines his wasted time and closes by seeking God's help and redefining wealth as what is sent ahead for the afterlife. Ibn Rajab quotes four bayts as a lament for oneself; that report does not establish a deathbed occasion. Abd al-Rahman al-Humayn performs all twenty-six bayts in Faisal's order, retaining the old pausal h after the first-person suffix in the rhyme.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I will weep for myself, and rightly so;",
+        "eye, do not withhold your tears from me."
+      ],
+      "sharh": "The speaker mourns himself in advance. Addressing his own eye as a giver or withholder of tears makes grief an act he must persuade himself to undertake."
+    },
+    "2": {
+      "translation": [
+        "I will weep for youth's loss, now that",
+        "grey hair has announced my departure from this world."
+      ],
+      "sharh": "Grey hair becomes a herald announcing a journey. Its message is not that life has already ended, but that youth's passing makes the eventual departure visible."
+    },
+    "3": {
+      "translation": [
+        "I will weep for myself, with the help",
+        "of a sleepless eye that weeps at my departure."
+      ],
+      "sharh": "The sleepless eye represents someone joining the lament. The Arabic verb means helping or accompanying a mourner, not making the speaker happy."
+    },
+    "4": {
+      "translation": [
+        "I will weep for myself, joined in mourning",
+        "by my family and the loved ones around me."
+      ],
+      "sharh": "The solitary lament becomes a family scene imagined in advance. Those around him will survive the separation he is trying to comprehend."
+    },
+    "5": {
+      "translation": [
+        "I will weep, and those I trust will weep for me",
+        "until death: my close friends and my brothers."
+      ],
+      "sharh": "The refrain gathers trusted companions into the anticipated mourning. Affection is acknowledged while its inability to prevent the separation remains in view."
+    },
+    "6": {
+      "translation": [
+        "I will weep: the journey has become urgent towards",
+        "the home of my separation from this world and solitude."
+      ],
+      "sharh": "The grave is a home defined by separation rather than company. Calling the journey urgent undermines the familiar postponement of preparation."
+    },
+    "7": {
+      "translation": [
+        "House, house of death, home of my severance;",
+        "house, house of death, home of my estrangement."
+      ],
+      "sharh": "The repeated address reverses the associations of home. A place normally linked with belonging becomes the dwelling of estrangement."
+    },
+    "8": {
+      "translation": [
+        "House, home of separation from every trusted friend;",
+        "house, house of death, home of my loneliness."
+      ],
+      "sharh": "The loneliness is measured through the absence of trusted people. The repeated “house of death” acquires a more personal meaning with each description."
+    },
+    "9": {
+      "translation": [
+        "How distant my refuge, how fearful my prospect;",
+        "how narrow my bed, how long my journey."
+      ],
+      "sharh": "A cramped resting place is set against a long and frightening passage. The exclamatory addresses make physical enclosure and uncertainty felt together."
+    },
+    "10": {
+      "translation": [
+        "Eye, how many clear lessons are before me,",
+        "if ever I am to profit from my lesson."
+      ],
+      "sharh": "The evidence is abundant and unambiguous. The unresolved question is whether seeing it will become a lesson personally applied."
+    },
+    "11": {
+      "translation": [
+        "Eye, pour down if you wish, or leave it;",
+        "time has already destroyed my freshness."
+      ],
+      "sharh": "The eye is no longer pressed to respond. Whether tears flow or not, time has already worn away the speaker's freshness."
+    },
+    "12": {
+      "translation": [
+        "My anguish on the day no neighbour shows kindness,",
+        "no protector relieves it, except God."
+      ],
+      "sharh": "The familiar network of neighbour and protector reaches its limit. The exception turns the meditation towards the divine help sought at the poem's close."
+    },
+    "13": {
+      "translation": [
+        "A day I turn my staring gaze about,",
+        "as my stupor rocks me in death's pools."
+      ],
+      "sharh": "The fixed, searching eyes contrast with the body's loss of steadiness. Death's stupor becomes water in which the speaker is rocked helplessly."
+    },
+    "14": {
+      "translation": [
+        "When the anguish of dying stands before me,",
+        "I turn my gaze, choking again and again."
+      ],
+      "sharh": "The dying struggle is pictured through the eyes and throat. The repeated choking adds a bodily detail to the preceding image of disorientation."
+    },
+    "15": {
+      "translation": [
+        "When a rising clot hastens my end and rattles",
+        "in my chest, my eyes turn with death's distress."
+      ],
+      "sharh": "The poem imagines thickened blood, a chest rattle and turning eyes. These are elements of an anticipated death scene, not evidence for diagnosing an actual illness of the poet."
+    },
+    "16": {
+      "translation": [
+        "I pass evening and morning in amusement and play;",
+        "how much I waste through my day and night."
+      ],
+      "sharh": "The poem turns abruptly from the imagined deathbed to ordinary habits. Evening and morning make wastefulness a recurring way of life."
+    },
+    "17": {
+      "translation": [
+        "I amuse myself while my days carry me onward,",
+        "until those days fill my pit with me."
+      ],
+      "sharh": "The days are active even when the speaker is distracted. Their final action is to fill the grave with the very person they have been carrying."
+    },
+    "18": {
+      "translation": [
+        "How I waste my glances and my breaths,",
+        "heedless that both are shortening my allotted time."
+      ],
+      "sharh": "A glance and a breath become measures of spent life. The shrinking scale makes loss continuous rather than confined to birthdays or major events."
+    },
+    "19": {
+      "translation": [
+        "I play, yet fear attends every event;",
+        "my fear is only a branch of my desire."
+      ],
+      "sharh": "Anxiety does not necessarily mean moral awareness. The speaker recognises that fear can grow from attachment to the possessions and pleasures one hopes to keep."
+    },
+    "20": {
+      "translation": [
+        "Right guidance would free me if I followed it;",
+        "error makes me a slave to my desire."
+      ],
+      "sharh": "The contrast reverses a common assumption: restraint can free a person, while following every impulse can be a form of servitude."
+    },
+    "21": {
+      "translation": [
+        "Soul, you wasted the days of youth; here",
+        "is grey hair, so take from it my warning."
+      ],
+      "sharh": "Grey hair is both a reminder of loss and evidence that some time remains. The address seeks a change in conduct, not regret alone."
+    },
+    "22": {
+      "translation": [
+        "Soul, take heed: this world does not endure;",
+        "set to work and turn my thought towards death."
+      ],
+      "sharh": "The imperatives move from awareness to effort. Thinking about death is meant to prompt preparation rather than immobilise the speaker."
+    },
+    "23": {
+      "translation": [
+        "If I lean on this world and its adornment,",
+        "I will leave this world carrying my regret."
+      ],
+      "sharh": "Reliance on outward attraction creates a costly departure. The regret comes both from losing what was loved and from neglecting what should have been prepared."
+    },
+    "24": {
+      "translation": [
+        "To God I complain of my waste and helplessness;",
+        "to God I complain of my shortcomings and hard heart."
+      ],
+      "sharh": "The repeated appeal acknowledges both failed action and an unresponsive heart. Complaint becomes a request for help rather than an excuse."
+    },
+    "25": {
+      "translation": [
+        "God, God is my Lord, the one whose help is sought;",
+        "God is my Lord; through Him are my power and strength."
+      ],
+      "sharh": "The emphatic repetition answers the earlier helplessness. It also returns to the exception in bayt 12, where every familiar source of relief failed except God."
+    },
+    "26": {
+      "translation": [
+        "Wealth is what lies ahead for my afterlife;",
+        "what I have not sent ahead is not truly mine."
+      ],
+      "sharh": "Possession is measured by what remains beneficial after death. The final reversal gives the meditation a practical conclusion: what is merely retained will eventually be left behind."
+    }
+  },
+  "words": {
+    "1.1.4-5": {
+      "word": "وَحُقَّ لِيَه",
+      "head": "حَقَّ",
+      "root": "ح ق ق",
+      "meaning": "And I am entitled to it; Faisal and the studio card print the passive; the acoustic vowel comparison is inconclusive. The final h in liyah is a pausal consonant, not a third-person pronoun."
+    },
+    "1.2.6": {
+      "word": "بِعَبرَتِيَه",
+      "head": "عَبرَة",
+      "root": "ع ب ر",
+      "meaning": "My tear; the final h is added after the first-person suffix in pausal pronunciation."
+    },
+    "2.2.2": {
+      "word": "المَشيبُ",
+      "head": "المَشيب",
+      "root": "ش ي ب",
+      "meaning": "Grey hair, announcing the passing of youth."
+    },
+    "2.2.5": {
+      "word": "بِرِحلَتِيَه",
+      "head": "رِحلَة",
+      "root": "ر ح ل",
+      "meaning": "My departure from this world, imagined as a journey announced by a herald."
+    },
+    "3.1.4": {
+      "word": "فَتُسعِدُني",
+      "head": "أَسعَد",
+      "root": "س ع د",
+      "meaning": "Will help me by joining my weeping; not “make me happy”."
+    },
+    "3.2.2": {
+      "word": "مُؤَرَّقَةٌ",
+      "head": "مُؤَرَّق",
+      "root": "أ ر ق",
+      "meaning": "Kept sleepless by worry or grief."
+    },
+    "4.1.4": {
+      "word": "فَيُسعِدُني",
+      "head": "أَسعَد",
+      "root": "س ع د",
+      "meaning": "My family and loved ones will join me in lamentation."
+    },
+    "5.1.3-4": {
+      "word": "ذَوو ثِقَتي",
+      "head": "ذو ثِقَة",
+      "meaning": "People whose affection and loyalty I trust."
+    },
+    "5.2.3": {
+      "word": "أَخِلّائي",
+      "head": "أَخِلّاء",
+      "root": "خ ل ل",
+      "meaning": "My intimate friends; plural of khalil."
+    },
+    "6.1.3": {
+      "word": "جَدَّ",
+      "head": "جَدَّ",
+      "root": "ج د د",
+      "meaning": "Became urgent or earnest, no longer remote."
+    },
+    "6.2.1-2": {
+      "word": "بَيتِ اِنقِطاعي",
+      "head": "بَيت الاِنقِطاع",
+      "meaning": "“The home of separation”: the grave, cutting its occupant off from worldly life."
+    },
+    "7.1.4": {
+      "word": "الرَّدى",
+      "head": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "7.1.7": {
+      "word": "مُنقَطَعي",
+      "head": "مُنقَطَع",
+      "root": "ق ط ع",
+      "meaning": "The place where one's life among the living ends and separation begins."
+    },
+    "8.1.4": {
+      "word": "النَّوى",
+      "head": "النَّوى",
+      "root": "ن و ي",
+      "meaning": "Distance and separation from family or companions."
+    },
+    "8.2.7": {
+      "word": "وَحشَتِيَه",
+      "head": "وَحشَة",
+      "root": "و ح ش",
+      "meaning": "Loneliness, with the loss of familiar company and the fear it brings."
+    },
+    "9.1.2": {
+      "word": "نَأيَ",
+      "head": "نَأي",
+      "root": "ن أ ي",
+      "meaning": "Distance or remoteness."
+    },
+    "9.1.3": {
+      "word": "مُنتَجَعي",
+      "head": "مُنتَجَع",
+      "root": "ن ج ع",
+      "meaning": "A place sought for sustenance or settlement; here, the destination after departure."
+    },
+    "9.1.6": {
+      "word": "مُطَّلَعي",
+      "head": "مُطَّلَع",
+      "root": "ط ل ع",
+      "meaning": "The prospect one comes upon or confronts, here in the life to come."
+    },
+    "9.2.3": {
+      "word": "مُضطَجَعي",
+      "head": "مُضطَجَع",
+      "root": "ض ج ع",
+      "meaning": "The place where one lies down, here the body's resting place in the grave."
+    },
+    "9.2.6": {
+      "word": "شُقَّتِيَه",
+      "head": "شُقَّة",
+      "root": "ش ق ق",
+      "meaning": "A long stretch of travel or a distant journey."
+    },
+    "10.1.4": {
+      "word": "عِبرَةٍ",
+      "head": "عِبرَة",
+      "root": "ع ب ر",
+      "meaning": "A lesson or warning, unlike abra with an a-vowel, meaning a tear."
+    },
+    "10.1.6-7": {
+      "word": "غَيرِ مُشكِلَةٍ",
+      "head": "غَير مُشكِلَة",
+      "meaning": "Clear, with no ambiguity about its significance."
+    },
+    "11.1.3": {
+      "word": "فَاِنهَمِلي",
+      "head": "اِنهَمِل",
+      "root": "ه م ل",
+      "meaning": "Pour down tears in a continuous flow."
+    },
+    "11.2.4": {
+      "word": "أَودى",
+      "head": "أَودى",
+      "root": "و د ي",
+      "meaning": "Destroyed or made something pass away."
+    },
+    "11.2.5": {
+      "word": "بِجِدَّتِيَه",
+      "head": "جِدَّة",
+      "root": "ج د د",
+      "meaning": "The freshness or newness of life before it is worn away."
+    },
+    "12.1.6": {
+      "word": "يَبَرُّ",
+      "head": "بَرَّ",
+      "root": "ب ر ر",
+      "meaning": "Shows kindness or provides beneficial help."
+    },
+    "12.2.1": {
+      "word": "مَولىً",
+      "head": "مَولى",
+      "root": "و ل ي",
+      "meaning": "A protector or close associate on whose loyalty and help one relies."
+    },
+    "12.2.2": {
+      "word": "يُنَفِّسُ",
+      "head": "نَفَّس",
+      "root": "ن ف س",
+      "meaning": "Relieves or eases distress."
+    },
+    "13.1.4": {
+      "word": "شاخِصاً",
+      "head": "شاخِص",
+      "root": "ش خ ص",
+      "meaning": "Staring, almost without blinking, under the force of fear."
+    },
+    "13.2.1": {
+      "word": "تَميدُ",
+      "head": "مادَ",
+      "root": "م ي د",
+      "meaning": "Sways or rocks, losing steadiness."
+    },
+    "13.2.4-5": {
+      "word": "حِياضِ المَوتِ",
+      "head": "حِياض المَوت",
+      "meaning": "“The pools of death”: places where death is encountered, imagined as water engulfing someone."
+    },
+    "13.2.6": {
+      "word": "سَكرَتِيَه",
+      "head": "سَكرَة",
+      "root": "س ك ر",
+      "meaning": "The stupor or overwhelming confusion of dying."
+    },
+    "14.1.4-5": {
+      "word": "كَربُ السِّياقِ",
+      "head": "كَرب السِّياق",
+      "meaning": "“The anguish of the final departure”: the distress of dying as the soul is drawn away."
+    },
+    "14.2.2": {
+      "word": "طَرفي",
+      "head": "طَرف",
+      "root": "ط ر ف",
+      "meaning": "My gaze or the movement of my eyes."
+    },
+    "14.2.5": {
+      "word": "غُصَّتِيَه",
+      "head": "غُصَّة",
+      "root": "غ ص ص",
+      "meaning": "A choking obstruction in the throat, making swallowing difficult."
+    },
+    "15.1.2-3": {
+      "word": "حَثَّ بي",
+      "head": "حَثَّ",
+      "root": "ح ث ث",
+      "meaning": "Hastened me towards the end."
+    },
+    "15.1.4": {
+      "word": "عَلَقٌ",
+      "head": "عَلَق",
+      "root": "ع ل ق",
+      "meaning": "Thickened or clotted blood in the imagined scene of dying."
+    },
+    "15.1.5": {
+      "word": "عالٍ",
+      "head": "عالٍ",
+      "root": "ع ل و",
+      "meaning": "Rising or situated high in the chest and throat."
+    },
+    "15.1.6": {
+      "word": "وَحَشرَجَ",
+      "head": "حَشرَج",
+      "root": "ح ش ر ج",
+      "meaning": "Made the rattling sound associated with obstructed breathing in the poem's death scene."
+    },
+    "15.2.5": {
+      "word": "مُقلَتِيَه",
+      "head": "مُقلَة",
+      "root": "م ق ل",
+      "meaning": "My eye, or its dark centre moving as the gaze turns."
+    },
+    "17.2.2-5": {
+      "word": "تَسُدَّ بِيَ الأَيّامُ حُفرَتِيَه",
+      "head": "سَدَّ",
+      "root": "س د د",
+      "meaning": "“The days fill my pit with me”: time is imagined as carrying the speaker to burial."
+    },
+    "18.1.4": {
+      "word": "طَرفي",
+      "head": "طَرف",
+      "root": "ط ر ف",
+      "meaning": "My glances or blinks, each marking time spent."
+    },
+    "18.1.6": {
+      "word": "نَفَسي",
+      "head": "نَفَس",
+      "root": "ن ف س",
+      "meaning": "My breath, with an a-vowel in nafas; not nafs, “self”."
+    },
+    "18.2.4-5": {
+      "word": "حَذفِ مُدَّتِيَه",
+      "head": "حَذف المُدَّة",
+      "meaning": "“Cutting down my span”: reducing the allotted lifetime moment by moment."
+    },
+    "19.1.3": {
+      "word": "رَهبَةٌ",
+      "head": "رَهبَة",
+      "root": "ر ه ب",
+      "meaning": "Fear of possible harm or loss."
+    },
+    "19.2.3-4": {
+      "word": "فَرعٌ لِرَغبَتِيَه",
+      "head": "فَرع لِلرَّغبَة",
+      "meaning": "“A branch of my desire”: fear grows from attachment to what one wants to keep."
+    },
+    "20.1.1": {
+      "word": "الرُّشدُ",
+      "head": "الرُّشد",
+      "root": "ر ش د",
+      "meaning": "Right guidance and sound judgement about conduct and its consequences."
+    },
+    "20.1.2": {
+      "word": "يُعتِقُني",
+      "head": "أَعتَق",
+      "root": "ع ت ق",
+      "meaning": "Sets me free from servitude to desire."
+    },
+    "20.2.1": {
+      "word": "وَالغَيُّ",
+      "head": "الغَيّ",
+      "root": "غ و ي",
+      "meaning": "Error or misguided conduct, opposed to sound guidance."
+    },
+    "21.2.3": {
+      "word": "فَاِعتَبِري",
+      "head": "اِعتَبِر",
+      "root": "ع ب ر",
+      "meaning": "Take the visible change of age as a lesson for action."
+    },
+    "22.1.3": {
+      "word": "وَيحَكِ",
+      "head": "وَيح",
+      "meaning": "An admonition carrying concern or pity; an appeal to take heed."
+    },
+    "22.2.1": {
+      "word": "فَشَمِّري",
+      "head": "شَمِّر",
+      "root": "ش م ر",
+      "meaning": "Set to work and prepare; literally, hitching up one's garment for effort."
+    },
+    "23.1.2": {
+      "word": "رَكَنتُ",
+      "head": "رَكَن",
+      "root": "ر ك ن",
+      "meaning": "Leaned on, relied upon or felt secure in something."
+    },
+    "23.2.4": {
+      "word": "بِحَسرَتِيَه",
+      "head": "حَسرَة",
+      "root": "ح س ر",
+      "meaning": "My regret for what was lost or whose opportunity was wasted."
+    },
+    "24.1.5": {
+      "word": "وَمَسكَنَتي",
+      "head": "مَسكَنَة",
+      "root": "س ك ن",
+      "meaning": "My helplessness and need for assistance."
+    },
+    "24.2.5": {
+      "word": "وَقَسوَتِيَه",
+      "head": "قَسوَة",
+      "root": "ق س و",
+      "meaning": "Hardness of heart, failing to respond to admonition."
+    },
+    "25.1.4-5": {
+      "word": "المُستَغاثُ بِهِ",
+      "head": "المُستَغاث بِه",
+      "root": "غ و ث",
+      "meaning": "The one to whom an appeal for rescue is made in distress."
+    },
+    "25.2.4": {
+      "word": "حَولي",
+      "head": "حَول",
+      "root": "ح و ل",
+      "meaning": "My power to act or change my condition."
+    },
+    "26.1.4": {
+      "word": "قُدّامي",
+      "head": "قُدّام",
+      "meaning": "Ahead of me: what I have sent forward through beneficial deeds and spending before death."
+    },
+    "26.2.3": {
+      "word": "أُقَدِّمهُ",
+      "head": "قَدَّم",
+      "root": "ق د م",
+      "meaning": "Send it ahead by spending it for good, rather than leaving it behind."
+    },
+    "11.1.7": {
+      "word": "فَدَعي",
+      "head": "دَع",
+      "root": "و د ع",
+      "meaning": "Then leave it, if you wish: the printed imperative. Its ayn is weak in the recording, and the short transcripts sometimes give fadi; its articulation remains uncertain."
+    },
+    "15.1.1": {
+      "word": "إِذ",
+      "meaning": "When; Faisal and the studio card have idh, whereas Beirut prints in, “if”. The continuous transcript supports idh, but the final consonant remains uncertain in the acoustic comparison."
+    }
+  }
+}

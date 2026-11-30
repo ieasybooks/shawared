@@ -1,0 +1,351 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Time has gnawed me bare, biting and cutting",
+  "intro": "Al-Khansa blames time for taking the men on whom she depended, then recalls her people’s strength, generosity and protection of others. Ibn al-Shajari introduces the poem as mourning members of her people while taking pride in them; its opening does not name a single dead man. Personal grief gives way to battle and then to hospitality, reputation and readiness for hardship. The recording follows Dar Sadir’s thirteen-verse sequence, repeating the opening half; Abu Suwaylim’s critical text differs in its selection and readings.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Time has gnawed me bare, biting and cutting,",
+        "and hurt me with blows and pinches."
+      ],
+      "sharh": "Time becomes an assailant stripping flesh from a bone. The repeated name joins large calamities to smaller torments, as Ibn al-Shajari explains the paired blows and pinches."
+    },
+    "2": {
+      "translation": [
+        "It destroyed my men, and they all passed away,",
+        "leaving my heart shaken by their loss."
+      ],
+      "sharh": "The men’s disappearance leaves the survivor unsettled. “All” gathers the losses together; it need not mean that every man died on the same day."
+    },
+    "3": {
+      "translation": [
+        "As though they had never been a guarded sanctuary,",
+        "when the strong prevailed and took what they wanted."
+      ],
+      "sharh": "Their strength once kept others from encroaching on them. The proverb about the victor taking the spoils makes their former standing vivid before the poem returns to their disappearance."
+    },
+    "4": {
+      "translation": [
+        "They were the leading men of Banu Malik,",
+        "their clan’s adornment in giving and in might."
+      ],
+      "sharh": "Generosity and strength together make the dead men a source of honour. The performance’s “giving” differs from the critical edition’s main reading “glory,” and is among its recorded variants."
+    },
+    "5": {
+      "translation": [
+        "From old, they healed the troubles of the destitute,",
+        "and stood as a refuge against fear."
+      ],
+      "sharh": "The poor are pictured as people needing a healer. The next half shifts to a shelter, joining relief of poverty to protection from danger."
+    },
+    "6": {
+      "translation": [
+        "They defended their neighbour, while the women",
+        "felt fear driving hard against their hearts."
+      ],
+      "sharh": "The women’s fear describes the danger surrounding that protection. They are the subject of a new clause, not a second object of “defended.” The Arabic word for women crosses the metrical division."
+    },
+    "7": {
+      "translation": [
+        "On the morning they met them with a gathered host,",
+        "a great mass, leaving a rumble in the earth."
+      ],
+      "sharh": "The host is dense with fighters. The low sound in the ground evokes its approach; the diwan commentary links the sound to the horses’ hooves."
+    },
+    "8": {
+      "translation": [
+        "With gleaming blades and brown-shafted spears:",
+        "blows with the bright steel, thrusts with the brown shafts."
+      ],
+      "sharh": "The colours stand for the weapons themselves. Ibn al-Shajari explains that a spear shaft browned by maturity suggests hard, strong wood; the blades cut while the spears pierce."
+    },
+    "9": {
+      "translation": [
+        "Horses press on with their armoured riders,",
+        "and bound beneath the cloud of dust."
+      ],
+      "sharh": "The horses carry the weight of armour but still surge forward. The commentary gives both a measured, burdened gait and the horses gathering and springing together as explanations of their movement."
+    },
+    "10": {
+      "translation": [
+        "We cut the forelocks of their horsemen,",
+        "who had thought those locks would never be cut."
+      ],
+      "sharh": "The diwan commentary describes cutting a captive’s forelock and then releasing him. It is a sign of defeat and humiliation, not an assertion that the prisoners were beheaded."
+    },
+    "11": {
+      "translation": [
+        "Whoever faces war and thinks",
+        "he cannot be hurt has judged foolishly."
+      ],
+      "sharh": "The warning answers the defeated horsemen’s confidence in the previous verse. It exposes unrealistic expectations rather than claiming that every soldier must be wounded."
+    },
+    "12": {
+      "translation": [
+        "We practise restraint and honour the guest’s due,",
+        "and store good repute as provision and treasure."
+      ],
+      "sharh": "Hospitality and restraint accompany military strength. The praise they earn becomes something to save for the future, a moral counterpart to accumulated wealth."
+    },
+    "13": {
+      "translation": [
+        "In war we wear the weave of iron;",
+        "in peace we trail fine cloth and silk."
+      ],
+      "sharh": "Mail is imagined as woven iron, answering the soft fabric of peaceful dress. The closing contrast claims both readiness for hardship and the means to live well."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "تَعَرَّقَني",
+      "meaning": "Gnawed the flesh from a bone; time strips away the people who sustained her.",
+      "head": "تَعَرَّقَ",
+      "root": "ع ر ق"
+    },
+    "1.1.3": {
+      "word": "نَهساً",
+      "meaning": "Biting and tugging at flesh with the teeth. The word here has s, not sh.",
+      "head": "نَهس",
+      "root": "ن ه س"
+    },
+    "1.1.4": {
+      "word": "وَحَزّا",
+      "meaning": "Cutting or slashing with an edge, sometimes without cutting right through.",
+      "head": "حَزّ",
+      "root": "ح ز ز"
+    },
+    "1.2.3": {
+      "word": "قَرعاً",
+      "meaning": "Striking or beating, as with a stick or sword.",
+      "head": "قَرع",
+      "root": "ق ر ع"
+    },
+    "1.2.4": {
+      "word": "وَغَمزا",
+      "meaning": "Pinching or squeezing by hand, another kind of inflicted hurt.",
+      "head": "غَمز",
+      "root": "غ م ز"
+    },
+    "2.1.3": {
+      "word": "فَبادوا",
+      "meaning": "Perished or passed out of existence.",
+      "head": "بادَ",
+      "root": "ب ي د"
+    },
+    "2.2.1": {
+      "word": "فَغودِرَ",
+      "meaning": "Left behind, in the passive: it is her heart that remains. The recording follows Dar Sadir; the critical main text instead says “became.”",
+      "head": "غادَرَ",
+      "root": "غ د ر"
+    },
+    "2.2.4": {
+      "word": "مُستَفَزّا",
+      "meaning": "Shaken, restless and unable to settle; not merely deliberately annoyed, a common modern sense.",
+      "head": "مُستَفَزّ",
+      "root": "ف ز ز"
+    },
+    "3.1.4-5": {
+      "word": "حِمىً يُتَّقى",
+      "meaning": "“A sanctuary others keep clear of”: protected ground that no one dares encroach on.",
+      "head": "حِمى يُتَّقى"
+    },
+    "3.2.5-7": {
+      "word": "مَن عَزَّ بَزّا",
+      "meaning": "“Whoever prevails takes the spoils”: an old proverb about victory and seizure of the defeated person’s goods.",
+      "head": "مَن عَزَّ بَزَّ"
+    },
+    "4.1.2": {
+      "word": "سَراةَ",
+      "meaning": "The leading or noble men, associated with generosity and honourable conduct.",
+      "head": "سَراة",
+      "root": "س ر و"
+    },
+    "4.1.3-4": {
+      "word": "بَني مالِكٍ",
+      "meaning": "Banu Malik: the kin-group whose leading men she praises here.",
+      "head": "بَنو مالِك"
+    },
+    "4.2.1": {
+      "word": "وَزَينَ",
+      "meaning": "An adornment or source of honour.",
+      "head": "زَين",
+      "root": "ز ي ن"
+    },
+    "4.2.3": {
+      "word": "بَذلاً",
+      "meaning": "Generous giving. The performance has this reading, printed by Dar Sadir and recorded among the critical variants; the main critical text has “glory.”",
+      "head": "بَذل",
+      "root": "ب ذ ل"
+    },
+    "5.1.4-5": {
+      "word": "أُساةُ العَديمِ",
+      "meaning": "“Healers of the destitute”: helpers who treat poverty like an illness. Abu Suwaylim quotes this verse in the apparatus rather than his numbered main sequence.",
+      "head": "أُساة العَديم"
+    },
+    "5.2.4": {
+      "word": "حِرزا",
+      "meaning": "A secure refuge or protection against harm.",
+      "head": "حِرز",
+      "root": "ح ر ز"
+    },
+    "6.1.3": {
+      "word": "جارَهُم",
+      "meaning": "Someone under the group’s protection, not only a person living next door.",
+      "head": "جار",
+      "root": "ج و ر"
+    },
+    "6.1.4": {
+      "word": "وَالنِّسا",
+      "meaning": "Women. The Arabic word crosses the metrical division: al-nisa / ’u. Its nominative ending begins a clause describing their fear while the neighbour is protected.",
+      "head": "النِّساء"
+    },
+    "6.2.2": {
+      "word": "يَحفِزُ",
+      "meaning": "Pushed, drove or spurred; it can also describe a spear-thrust. Fear presses from inside their bodies.",
+      "head": "حَفَزَ",
+      "root": "ح ف ز"
+    },
+    "6.2.3": {
+      "word": "أَحشاءَها",
+      "meaning": "The inward parts of the body, made the seat of fear and agitation.",
+      "head": "أَحشاء",
+      "root": "ح ش و"
+    },
+    "6.2.4": {
+      "word": "الخَوفُ",
+      "meaning": "Fear of danger. The recording agrees with Dar Sadir and an apparatus reading; the main critical text has “death.”",
+      "head": "الخَوف",
+      "root": "خ و ف"
+    },
+    "7.1.3": {
+      "word": "بِمَلمومَةٍ",
+      "meaning": "A closely gathered host or troop, dense with fighters.",
+      "head": "مَلمومَة",
+      "root": "ل م م"
+    },
+    "7.2.1": {
+      "word": "رَداحٍ",
+      "meaning": "Large and weighty, with many horsemen. The critical main text has “crushing,” while its apparatus records the performed reading.",
+      "head": "رَداح",
+      "root": "ر د ح"
+    },
+    "7.2.5": {
+      "word": "رِكزا",
+      "meaning": "A low sound; the diwan commentary connects it with the hooves. It differs from wakz, striking or pushing, found in the critical main reading.",
+      "head": "رِكز",
+      "root": "ر ك ز"
+    },
+    "8.1.1-2": {
+      "word": "بِبيضِ الصِّفاحِ",
+      "meaning": "“White blades”: broad, bright sword-blades, with white describing the gleam of the metal.",
+      "head": "بيض الصِّفاح"
+    },
+    "8.1.3-4": {
+      "word": "وَسُمرِ الرِّماحِ",
+      "meaning": "“Brown spears”: shafts whose darkened wood suggests maturity and strength, according to Ibn al-Shajari.",
+      "head": "سُمر الرِّماح"
+    },
+    "8.2.4": {
+      "word": "وَخزا",
+      "meaning": "Pricking or thrusting with a spear-point or a similar sharp tip.",
+      "head": "وَخز",
+      "root": "و خ ز"
+    },
+    "9.1.2": {
+      "word": "تَكَدَّسُ",
+      "meaning": "Moved in a gathered body, or walked under a burden. The diwan commentary also describes horses massing and springing together.",
+      "head": "تَكَدَّسَ",
+      "root": "ك د س"
+    },
+    "9.1.3": {
+      "word": "بِالدّارِعينَ",
+      "meaning": "An armoured warrior, wearing a coat of mail.",
+      "head": "دارِع",
+      "root": "د ر ع"
+    },
+    "9.2.2": {
+      "word": "العَجاجَةِ",
+      "meaning": "A thick cloud of dust raised in battle.",
+      "head": "العَجاجَة",
+      "root": "ع ج ج"
+    },
+    "9.2.3": {
+      "word": "يَجمِزنَ",
+      "meaning": "Moved swiftly or bounded along; the verb refers to the horses.",
+      "head": "جَمَزَ",
+      "root": "ج م ز"
+    },
+    "10.1.1-2": {
+      "word": "جَزَزنا نَواصِيَ",
+      "meaning": "“Cut the forelocks”: cropped the captives’ front hair as a sign of defeat, not beheaded them. The commentary describes cutting the lock before releasing the captive.",
+      "head": "جَزَّ النَّواصي"
+    },
+    "10.2.5": {
+      "word": "تُجَزّا",
+      "meaning": "Was cut or shorn. The passive refers to the forelocks; the closing long a belongs to the rhyme.",
+      "head": "جَزَّ",
+      "root": "ج ز ز"
+    },
+    "11.1.4": {
+      "word": "يُلاقي",
+      "meaning": "Faced or engaged in, here taking part in war.",
+      "head": "لاقى",
+      "root": "ل ق ي"
+    },
+    "11.2.6": {
+      "word": "عَجزا",
+      "meaning": "Weak judgement or a failure to understand likely consequences.",
+      "head": "عَجز",
+      "root": "ع ج ز"
+    },
+    "12.1.1": {
+      "word": "نَعِفُّ",
+      "meaning": "Practised restraint and kept from dishonourable conduct; the sense is not exclusively sexual.",
+      "head": "عَفَّ",
+      "root": "ع ف ف"
+    },
+    "12.1.3-4": {
+      "word": "حَقَّ القِرى",
+      "meaning": "The guest’s due: hospitality and food. Ibn al-Shajari’s version has the duty of protecting neighbours; the recording has hospitality.",
+      "head": "حَقّ القِرى"
+    },
+    "12.2.3": {
+      "word": "ذُخراً",
+      "meaning": "A reserve kept for future need; here the enduring value of a good name.",
+      "head": "ذُخر",
+      "root": "ذ خ ر"
+    },
+    "13.1.4-5": {
+      "word": "نَسجَ الحَديدِ",
+      "meaning": "“The weave of iron”: mail made from linked iron rings.",
+      "head": "نَسج الحَديد"
+    },
+    "13.2.1": {
+      "word": "وَنَسحَبُ",
+      "meaning": "Trailed a garment’s hem while walking, suggesting prosperity and fine dress. The recording follows Dar Sadir; the critical main text has “wear.”",
+      "head": "سَحَبَ",
+      "root": "س ح ب"
+    },
+    "13.2.3": {
+      "word": "السِّلمِ",
+      "meaning": "Peace, the absence of warfare.",
+      "head": "السِّلم",
+      "root": "س ل م"
+    },
+    "13.2.4": {
+      "word": "خَزّاً",
+      "meaning": "Khazz: fine cloth woven from wool and silk; the name can also be used for silk.",
+      "head": "خَزّ",
+      "root": "خ ز ز"
+    },
+    "13.2.5": {
+      "word": "وَقَزّا",
+      "meaning": "Qazz: silk, particularly its unworked material; here, silk clothing.",
+      "head": "قَزّ",
+      "root": "ق ز ز"
+    }
+  }
+}

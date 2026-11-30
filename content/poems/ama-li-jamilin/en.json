@@ -1,0 +1,936 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Have you no reward for kindness",
+  "intro": "Ibn Khalawayh places this poem in Abu Firas's captivity after news that his ransom had been delayed; al-Tha'alibi explicitly identifies Sayf al-Dawla as its recipient. An opening on love and dignity leads to the generosity and military service that imprisonment has interrupted, then to praise mingled with reproach for his kinsman. The famous closing wishes for lasting affection address the prince in this setting. Al-Nahari performs forty-seven verses; the written recensions differ at the ending, and Bencherifa identifies an additional, unperformed verse in another edition as al-Mutanabbi's.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Have you no reward for kindness,",
+        "no pardon for one who has wronged you?"
+      ],
+      "sharh": "The opening addresses women who neither repay kindness nor forgive injury. This imbalance in love prepares the later complaint against a kinsman and patron."
+    },
+    "2": {
+      "translation": [
+        "Lost is the man whose love a maiden holds;",
+        "humbled is the man a young woman rules."
+      ],
+      "sharh": "He presents surrender to a beloved as a loss of judgement and dignity. The two parallel clauses describe emotional dependence as captivity."
+    },
+    "3": {
+      "translation": [
+        "But I, thank God, am resolute:",
+        "I stand proud when necks bow before them."
+      ],
+      "sharh": "He claims the firmness to love without abasing himself. Bowed necks turn emotional submission into a physical image."
+    },
+    "4": {
+      "translation": [
+        "No beautiful woman owns my whole heart,",
+        "even when tenderness and youth enfold her."
+      ],
+      "sharh": "Beauty, tenderness and youth cannot claim his entire self. The qualification “whole” leaves room for affection while asserting independence."
+    },
+    "5": {
+      "translation": [
+        "I run, but give desire no slack in my reins;",
+        "I stumble, but never lose sight of what is right."
+      ],
+      "sharh": "Desire may accompany him, but it does not hold the reins. Admitting a lapse makes his claim one of self-command rather than perfect conduct."
+    },
+    "6": {
+      "translation": [
+        "If a friend leaves you merely out of boredom,",
+        "parting is the only reproach he deserves."
+      ],
+      "sharh": "A friend who simply tires of him deserves departure rather than pleading. Separation itself becomes the reproach."
+    },
+    "7": {
+      "translation": [
+        "If a town cannot give me what I seek,",
+        "I have resolve and mounts to reach another."
+      ],
+      "sharh": "He has both the will and the means to leave an unrewarding place. This freedom to travel will acquire a painful contrast when he describes his captivity."
+    },
+    "8": {
+      "translation": [
+        "I avoid parting as long as I can;",
+        "but once I part, there is no return."
+      ],
+      "sharh": "He delays a final breach, but does not reverse it once made. Patience and decisiveness are presented as complementary virtues."
+    },
+    "9": {
+      "translation": [
+        "Patient, though nothing of me should remain;",
+        "outspoken, though swords should be the answer."
+      ],
+      "sharh": "Endurance does not silence him. The answering swords make the risk of speaking concrete: he is prepared for violence in reply."
+    },
+    "10": {
+      "translation": [
+        "Steady, though the blows of time reach me,",
+        "and death comes and goes around me."
+      ],
+      "sharh": "Calm survives both repeated misfortune and the presence of death. Death moves about him like a visitor who may enter at any moment."
+    },
+    "11": {
+      "translation": [
+        "I watch the changing times with an eye",
+        "that sees truth as truth, and falsehood as falsehood."
+      ],
+      "sharh": "His endurance comes with discernment, not innocence. Repeating “truth” and “falsehood” insists that hardship has not confused his judgement."
+    },
+    "12": {
+      "translation": [
+        "Whom can a person trust when trouble strikes?",
+        "Where can a noble, free man find companions?"
+      ],
+      "sharh": "The boast of clear sight turns into isolation. The question concerns dependable companions in adversity, not a shortage of casual acquaintances."
+    },
+    "13": {
+      "translation": [
+        "These people, all but a few, have become",
+        "wolves with clothes upon their bodies."
+      ],
+      "sharh": "Human clothing conceals predatory conduct. The exception leaves a little room for loyalty within an otherwise bitter judgement."
+    },
+    "14": {
+      "translation": [
+        "I played the fool with my people; they thought me foolish.",
+        "Dust and stones upon the head of the greater fool."
+      ],
+      "sharh": "He deliberately overlooked their conduct, and they mistook restraint for stupidity. The curse challenges them to decide which side has truly failed to understand the other."
+    },
+    "15": {
+      "translation": [
+        "Had they known me as truly as I know them,",
+        "they would know I was present while they were absent."
+      ],
+      "sharh": "He claims experience and active service that his critics lack. Being present while they were absent carries both practical and moral superiority."
+    },
+    "16": {
+      "translation": [
+        "Not every deed is repaid in kind;",
+        "not every speaker gets an answer from me."
+      ],
+      "sharh": "He chooses which actions and words merit a response. Silence is presented as discrimination, continuing the defence of his deliberate restraint."
+    },
+    "17": {
+      "translation": [
+        "Many words have passed above my ears",
+        "like a fly buzzing in the midday heat."
+      ],
+      "sharh": "Hostile talk is reduced to a fly's passing buzz. The comparison dismisses both the speaker's importance and the words' power to hurt him."
+    },
+    "18": {
+      "translation": [
+        "To God I complain: we live in places",
+        "where dogs hold sway over lions."
+      ],
+      "sharh": "Dogs ruling lions express an intolerable reversal of rank and power. In the captivity setting, the image makes humiliation as painful as confinement."
+    },
+    "19": {
+      "translation": [
+        "Nights pass with no opening for useful deeds,",
+        "no refuge at my side for those seeking help."
+      ],
+      "sharh": "Captivity deprives others of his help as well as depriving him of freedom. His unused generosity becomes part of the appeal for release."
+    },
+    "20": {
+      "translation": [
+        "No saddle is strapped on a swift horse for me;",
+        "no tents are pitched for me in open ground."
+      ],
+      "sharh": "Saddle and tents recall a commander's mobile life. Their absence makes imprisonment visible through the preparations that no longer happen."
+    },
+    "21": {
+      "translation": [
+        "No keen swords flash for me in battle;",
+        "no lances gleam for me in war."
+      ],
+      "sharh": "The missing flash of weapons continues the account of enforced inactivity. His complaint implies that the community has lost a defender."
+    },
+    "22": {
+      "translation": [
+        "Numayr and Amir will remember my days,",
+        "as will Ka'b, despite its faults, and Kilab."
+      ],
+      "sharh": "The tribes are witnesses to his past service and power. The qualification about Ka'b keeps this appeal to memory from becoming indiscriminate praise."
+    },
+    "23": {
+      "translation": [
+        "I am the neighbour whose food reaches them promptly,",
+        "whose wealth has no gate against misfortune."
+      ],
+      "sharh": "His food arrives without delay, and need meets no closed gate. The second image presents wealth as a refuge that misfortune may freely enter."
+    },
+    "24": {
+      "translation": [
+        "I do not hunt their faults to strike at them,",
+        "nor can seekers find a shameful fault in me."
+      ],
+      "sharh": "He protects his neighbours' reputations and keeps his own beyond attack. The repeated language of vulnerability links restraint towards others with personal integrity."
+    },
+    "25": {
+      "translation": [
+        "I strike, yet their love remains firm in their hearts;",
+        "I forbear with their fools, yet still inspire awe."
+      ],
+      "sharh": "Severity does not destroy affection, and forbearance does not invite contempt. Both halves describe authority held without losing the people's attachment."
+    },
+    "26": {
+      "translation": [
+        "Cousins, what can a sword do in battle",
+        "when its striking edge and point are chipped?"
+      ],
+      "sharh": "His family cannot expect an effective sword while allowing its edge to fail. The captive presents himself as part of their own fighting strength."
+    },
+    "27": {
+      "translation": [
+        "Cousins, do not deny our bond of love:",
+        "we are strong and hard against all but humiliation."
+      ],
+      "sharh": "They can endure hardship, but not dishonour. The appeal for affection is therefore accompanied by a limit to what kinship can ask them to bear."
+    },
+    "28": {
+      "translation": [
+        "Cousins, we are the arms and the sword edges;",
+        "a day of fighting may soon come."
+      ],
+      "sharh": "Arms and blade edges stand for indispensable fighting power. The prospect of another battle makes neglecting that power a dangerous choice."
+    },
+    "29": {
+      "translation": [
+        "Men who distinguish their son from their sister’s son",
+        "deserve to have their claims honoured, and be feared."
+      ],
+      "sharh": "Muhsin al-Amin reads this as a call to protect the family's own son, whose paternal bond should give him the stronger claim. The next verse contrasts that neglected claim with the Byzantines' response on behalf of their ruler's nephew."
+    },
+    "30": {
+      "translation": [
+        "What excuse have you, when both sides were called,",
+        "and you refused, my cousins, while they answered?"
+      ],
+      "sharh": "Both sides had an opportunity to act, but only the other side responded. The direct address forces his kinsmen to confront the practical failure behind his complaint."
+    },
+    "31": {
+      "translation": [
+        "I claim nothing that God knows to be otherwise:",
+        "Ali's courtyards are spacious for those who seek his gifts."
+      ],
+      "sharh": "He acknowledges Sayf al-Dawla's generosity before distinguishing his own treatment. The Arabic repeats rihab, first “courtyards” and then “spacious”, linking the open household to open-handedness."
+    },
+    "32": {
+      "translation": [
+        "His deeds are generous towards those who seek him;",
+        "his wealth is freely taken by petitioners."
+      ],
+      "sharh": "The apparent plundering of his wealth is praise for unrestricted giving. His general generosity makes the neglect of this particular petitioner more painful."
+    },
+    "33": {
+      "translation": [
+        "Yet his sharp sword has failed in my hand;",
+        "his bright flame has darkened in my eyes."
+      ],
+      "sharh": "A weapon that will not strike and a light that will not shine describe support withheld. The complaint is personal: the patron's power remains, but it has failed the speaker."
+    },
+    "34": {
+      "translation": [
+        "He delays, while death comes swiftly;",
+        "death already shows its claw and fang."
+      ],
+      "sharh": "Rescue moves slowly while death closes in. The predator's claw and fang give urgency to an appeal that might otherwise sound like wounded pride."
+    },
+    "35": {
+      "translation": [
+        "Even if no old affection I knew remained,",
+        "and no close kinship bound these men,"
+      ],
+      "sharh": "He temporarily sets aside affection and blood relationship. The unfinished condition prepares a public argument for rescue in the next verse."
+    },
+    "36": {
+      "translation": [
+        "Islam's defence is better served by not abandoning me:",
+        "I protect it and serve there in his stead."
+      ],
+      "sharh": "His military service supplies a reason beyond family feeling. He argues that freeing him would restore a defender who acts on the ruler's behalf."
+    },
+    "37": {
+      "translation": [
+        "Yet I accept whatever state is mine,",
+        "so it may be known which prospect is a mirage."
+      ],
+      "sharh": "He submits to the outcome while waiting to discover which expectation proves unreal. The mirage image connects uncertain hope with the desert traveller's deceptive sight of water."
+    },
+    "38": {
+      "translation": [
+        "I have always accepted little from him out of love,",
+        "though no barrier stood before far greater gifts."
+      ],
+      "sharh": "Love has made him content with less than he might have sought. He distinguishes modest demands from a lack of access to greater favour."
+    },
+    "39": {
+      "translation": [
+        "I seek his land to preserve our bond,",
+        "though elsewhere my name is cherished and sought."
+      ],
+      "sharh": "Other places would welcome him, yet he chooses the patron's territory. Remaining there is offered as evidence of loyalty rather than dependence."
+    },
+    "40": {
+      "translation": [
+        "Such is pure affection: it seeks no reward,",
+        "and fears no punishment."
+      ],
+      "sharh": "True attachment is neither bought by reward nor enforced by fear. This claim preserves the dignity of his affection even while he asks for action."
+    },
+    "41": {
+      "translation": [
+        "I feared estrangement even when we were together,",
+        "meeting and speaking every day."
+      ],
+      "sharh": "Even daily contact did not remove his fear of losing the relationship. Remembered proximity sharpens the contrast with present separation."
+    },
+    "42": {
+      "translation": [
+        "How much more, with Caesar's realm between us,",
+        "and the sea around me surging and swelling?"
+      ],
+      "sharh": "Enemy territory and the surrounding sea turn emotional distance into physical obstacles. “Caesar” denotes the Byzantine ruler and his dominion."
+    },
+    "43": {
+      "translation": [
+        "After I risk my life for what you want,",
+        "am bitter reproaches all the reward I receive?"
+      ],
+      "sharh": "The promised logic of service and reward has been inverted: he receives blame after risking his life. Repeating the verb for recompense intensifies the grievance."
+    },
+    "44": {
+      "translation": [
+        "May you be sweet to me though life is bitter;",
+        "may you be pleased though all the world is angry."
+      ],
+      "sharh": "Sweetness opposes bitterness, and one person's approval outweighs universal anger. In this poem the addressee is Sayf al-Dawla, despite the couplet's wider use apart from its setting."
+    },
+    "45": {
+      "translation": [
+        "May what lies between us remain inhabited,",
+        "though between me and all the world lie ruins."
+      ],
+      "sharh": "A living relationship becomes an inhabited place; alienation becomes a ruin. The image adapts the deserted-camp language of poetry to an enduring personal bond."
+    },
+    "46": {
+      "translation": [
+        "If I win your love, all else is easy;",
+        "all that is above the dust is dust."
+      ],
+      "sharh": "Winning the bond matters more than possessions and worldly standing. The dust image recalls mortality while remaining part of an appeal to a human patron."
+    },
+    "47": {
+      "translation": [
+        "Would that my drink from your affection were clear,",
+        "even if my drink from the Euphrates were a mirage."
+      ],
+      "sharh": "Affection becomes the essential drink, worth more than the Euphrates itself. The closing mirage returns to the uncertainty of hope earlier in the poem."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "لِجَميلٍ",
+      "meaning": "Kindness or a good deed; not physical beauty here.",
+      "head": "جَميل",
+      "root": "ج م ل"
+    },
+    "1.2.4": {
+      "word": "مَتابُ",
+      "meaning": "Return from wrongdoing; here, the chance to repent and be forgiven.",
+      "head": "مَتاب",
+      "root": "ت و ب"
+    },
+    "2.1.6": {
+      "word": "خَريدَةٌ",
+      "meaning": "A sheltered maiden; a conventional description of a modest young beloved.",
+      "head": "خَريدَة",
+      "root": "خ ر د"
+    },
+    "2.2.6": {
+      "word": "كَعابُ",
+      "meaning": "A young woman whose breasts have developed; a traditional description of youthful maturity.",
+      "head": "كَعاب",
+      "root": "ك ع ب"
+    },
+    "3.1.4": {
+      "word": "حازِمٌ",
+      "meaning": "Resolute and sound in judgement; able to govern his own conduct.",
+      "head": "حازِم",
+      "root": "ح ز م"
+    },
+    "3.2.1": {
+      "word": "أَعِزُّ",
+      "meaning": "Remained proud and refused humiliation.",
+      "head": "عَزَّ",
+      "root": "ع ز ز"
+    },
+    "5.1.5-6": {
+      "word": "فَضلَ مِقوَدي",
+      "meaning": "“The slack of the rein”: room for desire to take control.",
+      "head": "فَضل المِقوَد",
+      "root": "ق و د"
+    },
+    "5.2.1": {
+      "word": "وَأَهفو",
+      "meaning": "Slipped or erred; a lapse that does not destroy his judgement.",
+      "head": "هَفا",
+      "root": "ه ف و"
+    },
+    "6.1.2": {
+      "word": "الخِلُّ",
+      "meaning": "A close, devoted friend.",
+      "head": "الخِلّ",
+      "root": "خ ل ل"
+    },
+    "6.1.6": {
+      "word": "مَلالَةً",
+      "meaning": "Weariness or boredom with continued companionship.",
+      "head": "مَلالَة",
+      "root": "م ل ل"
+    },
+    "7.2.3": {
+      "word": "عَزمَةٌ",
+      "meaning": "Firm resolve to act or depart.",
+      "head": "عَزمَة",
+      "root": "ع ز م"
+    },
+    "7.2.4": {
+      "word": "وَرِكابُ",
+      "meaning": "Riding camels, ready to carry a traveller elsewhere.",
+      "head": "رِكاب",
+      "root": "ر ك ب"
+    },
+    "8.2.5": {
+      "word": "إِيابُ",
+      "meaning": "Return after departure.",
+      "head": "إِياب",
+      "root": "أ و ب"
+    },
+    "9.2.1": {
+      "word": "قَؤولٌ",
+      "meaning": "Outspoken; ready to speak even under threat.",
+      "head": "قَؤول",
+      "root": "ق و ل"
+    },
+    "10.1.1": {
+      "word": "وَقورٌ",
+      "meaning": "Composed and dignified, not easily shaken by danger.",
+      "head": "وَقور",
+      "root": "و ق ر"
+    },
+    "10.1.4": {
+      "word": "تَنوشُني",
+      "meaning": "Reached or struck; the blows of time are reaching him.",
+      "head": "ناشَ",
+      "root": "ن و ش"
+    },
+    "10.2.3": {
+      "word": "جَيئَةٌ",
+      "meaning": "A coming or approach, paired with departure to describe death's movement around him.",
+      "head": "جَيئَة",
+      "root": "ج ي ء"
+    },
+    "11.1.4": {
+      "word": "بِمُقلَةٍ",
+      "meaning": "The eye; here, an instrument of clear judgement.",
+      "head": "مُقلَة",
+      "root": "م ق ل"
+    },
+    "11.2.4-5": {
+      "word": "وَالكِذابُ كِذابُ",
+      "meaning": "Falsehood. The noun denotes lying itself, not a habitual liar.",
+      "head": "الكِذاب",
+      "root": "ك ذ ب"
+    },
+    "12.1.5": {
+      "word": "يَنوبُهُ",
+      "meaning": "Befell or afflicted him, especially a misfortune.",
+      "head": "نابَ",
+      "root": "ن و ب"
+    },
+    "12.2.5": {
+      "word": "صِحابُ",
+      "meaning": "Companions or friends who can be relied on in adversity.",
+      "head": "صِحاب",
+      "root": "ص ح ب"
+    },
+    "14.1.1": {
+      "word": "تَغابَيتُ",
+      "meaning": "Pretended not to understand; deliberately overlooked what he knew.",
+      "head": "تَغابى",
+      "root": "غ ب ي"
+    },
+    "14.1.5": {
+      "word": "غَباوَةً",
+      "meaning": "Stupidity. The recording has no possessive “my”; Bencherifa's main text reads “my stupidity”.",
+      "head": "غَباوَة",
+      "root": "غ ب ي"
+    },
+    "14.2.1": {
+      "word": "بِمَفرِقِ",
+      "meaning": "The parting of the hair, and by extension the crown of the head.",
+      "head": "مَفرِق",
+      "root": "ف ر ق"
+    },
+    "14.2.2-4": {
+      "word": "أَغبانا حَصىً وَتُرابُ",
+      "meaning": "“Dust and stones upon the greater fool”: a curse of humiliation, aimed at those who mistake his restraint for stupidity."
+    },
+    "15.1.3": {
+      "word": "حَقَّ",
+      "meaning": "The full truth or measure of knowledge; the Tunisian recension instead reads “some of”.",
+      "head": "حَقّ",
+      "root": "ح ق ق"
+    },
+    "16.1.3": {
+      "word": "فَعّالٍ",
+      "meaning": "One who acts repeatedly or energetically, balanced by the habitual speaker in the next half.",
+      "head": "فَعّال",
+      "root": "ف ع ل"
+    },
+    "16.2.3": {
+      "word": "قَوّالٍ",
+      "meaning": "A frequent or insistent speaker, not necessarily one who merits a reply.",
+      "head": "قَوّال",
+      "root": "ق و ل"
+    },
+    "17.2.2": {
+      "word": "طَنَّ",
+      "meaning": "Buzzed or hummed, as a flying insect does.",
+      "head": "طَنَّ",
+      "root": "ط ن ن"
+    },
+    "17.2.4": {
+      "word": "لَوحِ",
+      "meaning": "The open air, as al-Duwayhi explains; not a writing board.",
+      "head": "لَوح",
+      "root": "ل و ح"
+    },
+    "17.2.5": {
+      "word": "الهَجيرِ",
+      "meaning": "The fierce heat of midday.",
+      "head": "الهَجير",
+      "root": "ه ج ر"
+    },
+    "18.2.1": {
+      "word": "تَحَكَّمُ",
+      "meaning": "Holds sway. The present-tense form shortens tatahakkamu by dropping one initial t.",
+      "head": "تَحَكَّمَ",
+      "root": "ح ك م"
+    },
+    "18.2.3": {
+      "word": "آسادِهِنَّ",
+      "meaning": "Lions; a metaphor for brave, high-ranking men subjected to captivity.",
+      "head": "آساد",
+      "root": "أ س د"
+    },
+    "19.2.3": {
+      "word": "لِلمُعتَفينَ",
+      "meaning": "A petitioner seeking a generous person's help or gifts.",
+      "head": "المُعتَفي",
+      "root": "ع ف و"
+    },
+    "19.2.4": {
+      "word": "جَنابُ",
+      "meaning": "A dwelling's precinct or shelter; Bencherifa's main text instead has hisab, “reckoning”.",
+      "head": "جَناب",
+      "root": "ج ن ب"
+    },
+    "20.1.4": {
+      "word": "سَرجٌ",
+      "meaning": "A saddle. Several transcriptions recover a d-like ending, but widened Audar gives sarj. Both editions print “saddle”; the precise consonant remains uncertain.",
+      "head": "سَرج",
+      "root": "س ر ج"
+    },
+    "20.1.7": {
+      "word": "سابِحٍ",
+      "meaning": "A swift horse, likened to a swimmer in motion; the Tunisian main text reads sabiq, “outstripping”.",
+      "head": "سابِح",
+      "root": "س ب ح"
+    },
+    "20.2.4": {
+      "word": "بِالعَراءِ",
+      "meaning": "Open, uncovered ground.",
+      "head": "العَراء",
+      "root": "ع ر ي"
+    },
+    "20.2.5": {
+      "word": "قِبابُ",
+      "meaning": "Raised tents or pavilions, pitched during travel and campaigning.",
+      "head": "قِباب",
+      "root": "ق ب ب"
+    },
+    "21.1.5": {
+      "word": "اللِّقاءِ",
+      "meaning": "The encounter with an enemy in battle.",
+      "head": "اللِّقاء",
+      "root": "ل ق ي"
+    },
+    "21.1.6": {
+      "word": "قَواطِعٌ",
+      "meaning": "Keen, cutting swords. The clip decoders disagree over q and t; one full transcript gives qawaqi'. Flashing swords fit the verse and both editions, but the consonant is not acoustically certain.",
+      "head": "قَواطِع",
+      "root": "ق ط ع"
+    },
+    "21.2.6": {
+      "word": "حِرابُ",
+      "meaning": "Short spears or lances used for thrusting.",
+      "head": "حِراب",
+      "root": "ح ر ب"
+    },
+    "22.1.2": {
+      "word": "أَيّامي",
+      "meaning": "His remembered deeds and battle-days, not merely calendar days.",
+      "head": "أَيّام",
+      "root": "ي و م"
+    },
+    "22.1.3": {
+      "word": "نُمَيرٌ",
+      "meaning": "Numayr: an Arab tribe belonging to Amir ibn Sa'sa'a.",
+      "head": "نُمَير"
+    },
+    "22.1.4": {
+      "word": "وَعامِرٌ",
+      "meaning": "Amir ibn Sa'sa'a: a major tribal group within Qays Aylan.",
+      "head": "عامِر"
+    },
+    "22.2.1": {
+      "word": "وَكَعبٌ",
+      "meaning": "Ka'b: a tribe within Amir ibn Sa'sa'a, not an individual in this verse.",
+      "head": "كَعب"
+    },
+    "22.2.2-3": {
+      "word": "عَلى عِلّاتِها",
+      "meaning": "“Despite its ailments”: despite its failings or the grounds for complaint against it.",
+      "head": "عَلى عِلّاتِها",
+      "root": "ع ل ل"
+    },
+    "22.2.4": {
+      "word": "وَكِلابُ",
+      "meaning": "Kilab ibn Rabi'a: a tribe within Amir ibn Sa'sa'a.",
+      "head": "كِلاب"
+    },
+    "23.1.2": {
+      "word": "الجارُ",
+      "meaning": "A neighbour or ally bound by the obligations of protection.",
+      "head": "الجار",
+      "root": "ج و ر"
+    },
+    "23.1.4": {
+      "word": "زادي",
+      "meaning": "Provisions, especially the food he supplies to guests and neighbours.",
+      "head": "زاد",
+      "root": "ز و د"
+    },
+    "23.2.4": {
+      "word": "لِلحَوادِثِ",
+      "meaning": "Misfortunes that drive people to seek assistance.",
+      "head": "الحَوادِث",
+      "root": "ح د ث"
+    },
+    "24.1.3": {
+      "word": "العَوراءَ",
+      "meaning": "A shameful fault or vulnerable point in someone's reputation.",
+      "head": "العَوراء",
+      "root": "ع و ر"
+    },
+    "24.2.2": {
+      "word": "عَورَتي",
+      "meaning": "An exposed weakness or disgrace that an opponent could exploit.",
+      "head": "عَورَة",
+      "root": "ع و ر"
+    },
+    "25.1.1": {
+      "word": "وَأَسطو",
+      "meaning": "Struck forcefully or exercised stern authority.",
+      "head": "سَطا",
+      "root": "س ط و"
+    },
+    "25.2.1": {
+      "word": "وَأَحلُمُ",
+      "meaning": "Showed forbearance and restrained anger.",
+      "head": "حَلُمَ",
+      "root": "ح ل م"
+    },
+    "25.2.4": {
+      "word": "وَأُهابُ",
+      "meaning": "“I am held in awe”: passive, rather than “I fear”.",
+      "head": "هابَ",
+      "root": "ه ي ب"
+    },
+    "26.1.1-2": {
+      "word": "بَني عَمِّنا",
+      "meaning": "“My cousins”: the Hamdanid kinsmen, with Sayf al-Dawla foremost among them."
+    },
+    "26.1.7": {
+      "word": "الوَغى",
+      "meaning": "Battle, originally the clamour of fighting.",
+      "head": "الوَغى",
+      "root": "و غ ي"
+    },
+    "26.2.2": {
+      "word": "فُلَّ",
+      "meaning": "Chipped or blunted a blade; used passively here.",
+      "head": "فَلَّ",
+      "root": "ف ل ل"
+    },
+    "26.2.4": {
+      "word": "مَضرِبٌ",
+      "meaning": "The striking part of a sword's blade.",
+      "head": "مَضرِب",
+      "root": "ض ر ب"
+    },
+    "26.2.5": {
+      "word": "وَذُبابُ",
+      "meaning": "A sword's edge or point; not the fly mentioned earlier.",
+      "head": "ذُباب",
+      "root": "ذ ب ب"
+    },
+    "27.2.4": {
+      "word": "الهَوانِ",
+      "meaning": "Humiliation and the loss of honour.",
+      "head": "الهَوان",
+      "root": "ه و ن"
+    },
+    "27.2.5": {
+      "word": "صِلابُ",
+      "meaning": "Hard and unyielding in resolve.",
+      "head": "صِلاب",
+      "root": "ص ل ب"
+    },
+    "28.1.4": {
+      "word": "السَّواعِدُ",
+      "meaning": "Forearms; here, the men whose strength makes action possible.",
+      "head": "السَّواعِد",
+      "root": "س ع د"
+    },
+    "28.1.5": {
+      "word": "وَالظُّبا",
+      "meaning": "Sword edges, plural of zuba.",
+      "head": "الظُّبا",
+      "root": "ظ ب ي"
+    },
+    "28.2.5": {
+      "word": "ضِرابُ",
+      "meaning": "Fighting in which blows are exchanged.",
+      "head": "ضِراب",
+      "root": "ض ر ب"
+    },
+    "29.1.4-6": {
+      "word": "اِبنُهُم كَاِبنِ أُختِهِم",
+      "meaning": "“Their son and their sister's son”: paternal kinship is set beside the maternal nephew's claim, in an appeal concerning ransom."
+    },
+    "29.2.1": {
+      "word": "حَرِيّونَ",
+      "meaning": "Deserving or entitled; used in the plural here.",
+      "head": "حَرِيّ",
+      "root": "ح ر ي"
+    },
+    "30.1.1-3": {
+      "word": "فَمِن أَيِّ عُذرٍ",
+      "meaning": "“On what grounds”: the performance has «فمن», while both printed recensions have «فعن»."
+    },
+    "30.2.1": {
+      "word": "أَبَيتُم",
+      "meaning": "Refused or declined to respond.",
+      "head": "أَبى",
+      "root": "أ ب ي"
+    },
+    "31.2.1": {
+      "word": "رِحابُ",
+      "meaning": "Courtyards, plural of rahba; the same written word returns at the end meaning “spacious”.",
+      "head": "رِحاب",
+      "root": "ر ح ب"
+    },
+    "31.2.2": {
+      "word": "عَلِيٍّ",
+      "meaning": "Ali ibn Abi al-Hayja Abd Allah ibn Hamdan: Sayf al-Dawla, ruler of Aleppo and Abu Firas's cousin.",
+      "head": "عَلِيّ"
+    },
+    "31.2.3": {
+      "word": "لِلعُفاةِ",
+      "meaning": "Petitioners seeking gifts or assistance.",
+      "head": "العُفاة",
+      "root": "ع ف و"
+    },
+    "31.2.4": {
+      "word": "رِحابُ",
+      "meaning": "Spacious; an adjective describing the courtyards named at the start of the half.",
+      "head": "رِحاب",
+      "root": "ر ح ب"
+    },
+    "32.2.3": {
+      "word": "نِهابُ",
+      "meaning": "Wealth freely taken like accessible spoils; praise for generosity rather than an accusation of theft.",
+      "head": "نِهاب",
+      "root": "ن ه ب"
+    },
+    "33.1.2": {
+      "word": "نَبا",
+      "meaning": "A sword failed to strike or cut effectively.",
+      "head": "نَبا",
+      "root": "ن ب و"
+    },
+    "33.1.5": {
+      "word": "صارِمٌ",
+      "meaning": "A sharp, cutting sword.",
+      "head": "صارِم",
+      "root": "ص ر م"
+    },
+    "33.2.5": {
+      "word": "شِهابُ",
+      "meaning": "A bright flame or blaze of light, used for the patron's sustaining power.",
+      "head": "شِهاب",
+      "root": "ش ه ب"
+    },
+    "34.1.3": {
+      "word": "وَالمَنايا",
+      "meaning": "Deaths or fatal destinies; plural of maniyya.",
+      "head": "المَنايا",
+      "root": "م ن ي"
+    },
+    "34.2.4": {
+      "word": "أَطَلَّ",
+      "meaning": "Loomed into view or drew near.",
+      "head": "أَطَلَّ",
+      "root": "ط ل ل"
+    },
+    "35.2.5": {
+      "word": "قُرابُ",
+      "meaning": "Close, describing the relationship between the two men.",
+      "head": "قُراب",
+      "root": "ق ر ب"
+    },
+    "36.1.1": {
+      "word": "فَأَحوَطُ",
+      "meaning": "More protective or better calculated to preserve a common interest.",
+      "head": "أَحوَط",
+      "root": "ح و ط"
+    },
+    "36.2.4": {
+      "word": "حَوطَةٌ",
+      "meaning": "Protection and care, referring to his military defence of the community.",
+      "head": "حَوطَة",
+      "root": "ح و ط"
+    },
+    "36.2.5": {
+      "word": "وَمَنابُ",
+      "meaning": "Service in another's place; he acts on the prince's behalf.",
+      "head": "مَناب",
+      "root": "ن و ب"
+    },
+    "37.2.3": {
+      "word": "الحالَتَينِ",
+      "meaning": "Preservation and abandonment, as al-Duwayhi explains the two possible outcomes.",
+      "head": "الحالَتان",
+      "root": "ح و ل"
+    },
+    "37.2.4": {
+      "word": "سَرابُ",
+      "meaning": "A mirage, water seen in the heat that is not there; an image of deceptive hope.",
+      "head": "سَراب",
+      "root": "س ر ب"
+    },
+    "39.1.2-4": {
+      "word": "إِبقاءً عَلى الوُدِّ",
+      "meaning": "“To preserve affection”: out of a wish to maintain the bond.",
+      "head": "إِبقاء عَلى الوُدّ",
+      "root": "ب ق ي"
+    },
+    "39.2.2": {
+      "word": "مُنىً",
+      "meaning": "Wishes or longings: people elsewhere desire his presence.",
+      "head": "مُنى",
+      "root": "م ن ي"
+    },
+    "39.2.5": {
+      "word": "وَطِلابُ",
+      "meaning": "Seeking or pursuit, here the wish to secure his presence and service.",
+      "head": "طِلاب",
+      "root": "ط ل ب"
+    },
+    "40.1.3": {
+      "word": "المَحضُ",
+      "meaning": "Pure and unmixed with calculation or fear.",
+      "head": "المَحض",
+      "root": "م ح ض"
+    },
+    "41.1.5-6": {
+      "word": "وَالشَّملُ جامِعٌ",
+      "meaning": "“The company gathered”: the time when the two were together rather than separated.",
+      "head": "الشَّمل جامِع",
+      "root": "ش م ل"
+    },
+    "41.2.4": {
+      "word": "لُقيَةٌ",
+      "meaning": "A meeting or encounter; Bencherifa's main text instead has lafta, “a turn or glance”.",
+      "head": "لُقيَة",
+      "root": "ل ق ي"
+    },
+    "42.1.5": {
+      "word": "قَيصَرٍ",
+      "meaning": "Caesar: the conventional Arabic title for the Byzantine emperor.",
+      "head": "قَيصَر"
+    },
+    "42.2.3": {
+      "word": "زَخرَةٌ",
+      "meaning": "The swelling tumult of a body of water.",
+      "head": "زَخرَة",
+      "root": "ز خ ر"
+    },
+    "42.2.4": {
+      "word": "وَعُبابُ",
+      "meaning": "High, surging waves and the mass of rising water.",
+      "head": "عُباب",
+      "root": "ع ب ب"
+    },
+    "43.2.1": {
+      "word": "أُثابُ",
+      "meaning": "Rewarded or recompensed; passive here, “I receive my reward”.",
+      "head": "أَثابَ",
+      "root": "ث و ب"
+    },
+    "43.2.3": {
+      "word": "العَتبِ",
+      "meaning": "Reproach addressed to a friend or loved one for failing an obligation.",
+      "head": "العَتب",
+      "root": "ع ت ب"
+    },
+    "44.2.3": {
+      "word": "وَالأَنامُ",
+      "meaning": "People or humankind.",
+      "head": "الأَنام",
+      "root": "أ ن م"
+    },
+    "45.1.5": {
+      "word": "عامِرٌ",
+      "meaning": "Inhabited and flourishing, used for a living, enduring relationship.",
+      "head": "عامِر",
+      "root": "ع م ر"
+    },
+    "46.2.3-5": {
+      "word": "فَوقَ التُّرابِ تُرابُ",
+      "meaning": "“Above the dust, dust”: earthly lives and possessions will return to dust."
+    },
+    "47.1.3": {
+      "word": "شُربي",
+      "meaning": "Drinking; here, taking sustenance from clear affection.",
+      "head": "شُرب",
+      "root": "ش ر ب"
+    },
+    "47.2.4": {
+      "word": "الفُراتِ",
+      "meaning": "The Euphrates: the river of Syria and Iraq, invoked for its abundant fresh water.",
+      "head": "الفُرات"
+    }
+  }
+}

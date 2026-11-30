@@ -1,0 +1,236 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "She who claimed your heart had tired of her",
+  "intro": "These verses move from mutual love to a search for an excuse when the beloved withholds her greeting. Abu al-Faraj al-Isfahani relates in al-Aghani that Abu al-Sa'ib al-Makhzumi admired the ending for its willingness to think well of her. Osama al-Nahari recites all nine verses in the order collected by Yahya al-Jabburi in Shi'r Urwa ibn Udhayna, with several phrases that follow alternative transmissions rather than the edition’s main text.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "She who claimed your heart had tired of her",
+        "was made your love, as you were made hers."
+      ],
+      "sharh": "He addresses himself: the woman who accuses his heart of tiring of her was made to be his beloved, just as he was made to be hers. The balanced phrasing answers the fear of fading affection with an assurance of mutual love."
+    },
+    "2": {
+      "translation": [
+        "You feel the longing she says she feels; and each of you",
+        "has shown the other all that yearning."
+      ],
+      "sharh": "He shares the longing she says she feels, and each has shown the other its full strength. He continues to address himself. The performance uses the past tense abda, “has shown”; al-Jabburi’s main text has yubdi, “shows”."
+    },
+    "3": {
+      "translation": [
+        "Within my ribs there dwells a love for her",
+        "that, placed beneath her bed, would make her tremble."
+      ],
+      "sharh": "He turns from self-address to a direct account of his own feeling. Love becomes an agitated force that would shake her if it lay beneath her bed. Al-Jabburi and the note in al-Aghani explain aqalla here as making someone tremble, though the verb can also mean lifting or carrying."
+    },
+    "4": {
+      "translation": [
+        "By her life, if your love were spread above her",
+        "one day when she stood in the sun, it would give her shade."
+      ],
+      "sharh": "Swearing by her life, he reverses the preceding image: the love that could shake her from below could also shelter her from the sun if placed above her. Its imagined size conveys the extent of his devotion."
+    },
+    "5": {
+      "translation": [
+        "Whenever thoughts of forgetting her come to you,",
+        "your mind pleads with your heart, which draws them out."
+      ],
+      "sharh": "He resumes addressing himself: thoughts of forgetting her meet resistance as the inner mind pleads with the heart. The performance gives wajadta, “you find”, supported by two acoustic comparisons and the independent phone sequence; al-Jabburi and the card have wajadtu, “I find”. The recorded order makes damir the intercessor and fuad the recipient, reversing the main lines of al-Jabburi and al-Aghani. What is removed is the thought of forgetting, not his love."
+    },
+    "6": {
+      "translation": [
+        "Fair-skinned, she knew ease from the first; it shaped her",
+        "with skill, making her slender here and full there."
+      ],
+      "sharh": "A life of ease becomes a craftsman shaping the beloved. The commentators explain the paired verbs through bodily proportion: a slender waist and appropriately full hips and limbs. “Made her full” therefore describes physical form, rather than greater rank or dignity."
+    },
+    "7": {
+      "translation": [
+        "When I approached with a greeting and a request,",
+        "I feared its difficulty and hoped it would be easy."
+      ],
+      "sharh": "He approaches with a greeting and a request, fearing that the request will prove difficult and hoping it will be easily granted. The pronouns refer to the request. This recorded wording differs from the hope for help and fear of humiliation in the main texts of al-Jabburi and al-Aghani."
+    },
+    "8": {
+      "translation": [
+        "She withheld her greeting; I said to my companion,",
+        "“How much it means to us, and how little we receive!”"
+      ],
+      "sharh": "She withholds her greeting, prompting a complaint to his companion. Following al-Jabburi’s explanation, the translation contrasts the greeting’s great value to him with its small quantity. Another traditional explanation contrasts plentiful greetings in the past with their present scarcity."
+    },
+    "9": {
+      "translation": [
+        "He came close and said, “Perhaps she has an excuse",
+        "in her fear of being watched.” I said, “Perhaps.”"
+      ],
+      "sharh": "The companion comes close and suggests that fear of watchful people may excuse her silence. The poet repeats “perhaps”, accepting a possible excuse without claiming to know her motive. His willingness to think well of her brings the poem to a quiet close."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "مَلَّها",
+      "meaning": "Grew weary of her. She accuses his heart of tiring of their love; the next half answers that fear.",
+      "head": "مَلَّ",
+      "root": "م ل ل"
+    },
+    "1.2.1": {
+      "word": "خُلِقَت",
+      "meaning": "Was created, made. She was made to be his beloved. Al-Aghani transmits ju'ilat, “was made”, in place of both occurrences of khuliqat here.",
+      "head": "خُلِقَ",
+      "root": "خ ل ق"
+    },
+    "1.2.2": {
+      "word": "هَواكَ",
+      "meaning": "Beloved: the person loved is named by the word for love itself.",
+      "head": "هَوى",
+      "root": "ه و ي"
+    },
+    "2.1.1": {
+      "word": "فَبِكَ",
+      "meaning": "“You too are affected”: you suffer the longing she feels. The recording has fa-bika; the main texts of al-Jabburi and al-Aghani have fika."
+    },
+    "2.2.1": {
+      "word": "أَبدى",
+      "meaning": "Has shown or revealed. The performance uses the past tense; al-Jabburi records it as a variant of his main reading yubdi, “shows”.",
+      "root": "ب د و"
+    },
+    "2.2.3": {
+      "word": "الصَّبابَةَ",
+      "meaning": "Tender, ardent longing for the beloved.",
+      "head": "الصَّبابَة",
+      "root": "ص ب ب"
+    },
+    "3.1.3": {
+      "word": "جَوانِحي",
+      "meaning": "A rib towards the front of the chest; the plural locates love deep within his breast.",
+      "head": "جانِحَة",
+      "root": "ج ن ح"
+    },
+    "3.2.5": {
+      "word": "لَأَقَلَّها",
+      "meaning": "Made her shake or tremble, as al-Jabburi and the note in al-Aghani explain it: love becomes a force beneath her bed. The verb can also mean lifting or carrying.",
+      "head": "أَقَلَّ",
+      "root": "ق ل ل"
+    },
+    "4.1.1": {
+      "word": "وَلَعَمرُها",
+      "meaning": "“By her life”: an oath invoking the beloved’s life.",
+      "head": "لَعَمر",
+      "root": "ع م ر"
+    },
+    "4.2.3": {
+      "word": "ضَحِيَت",
+      "meaning": "Was exposed to the sun. The edition supplies the i vowel; the close acoustic comparison does not independently settle that short vowel.",
+      "head": "ضَحِيَ",
+      "root": "ض ح و"
+    },
+    "4.2.5": {
+      "word": "لَأَظَلَّها",
+      "meaning": "Sheltered her with its shade, as though love were a cloud or roof overhead.",
+      "head": "أَظَلَّ",
+      "root": "ظ ل ل"
+    },
+    "5.1.2": {
+      "word": "وَجَدتَ",
+      "head": "وَجَدَ",
+      "root": "و ج د",
+      "meaning": "You found or felt: he addresses himself as in “your love” in the preceding verse. Two acoustic comparisons and the phone sequence support the second-person vowel; al-Jabburi and the studio card have wajadtu, “I found”."
+    },
+    "5.1.4-5": {
+      "word": "وَساوِسَ سَلوَةٍ",
+      "meaning": "“Whispers of consolation”: passing thoughts of forgetting her and finding relief from love."
+    },
+    "5.2.1": {
+      "word": "شَفَعَ",
+      "meaning": "Interceded, pleaded: his inner mind asks the heart to preserve the love.",
+      "root": "ش ف ع"
+    },
+    "5.2.2": {
+      "word": "الضَّميرُ",
+      "meaning": "The inner mind. In the performance it pleads with the heart; the main texts of al-Jabburi and al-Aghani reverse the two nouns.",
+      "head": "الضَّمير",
+      "root": "ض م ر"
+    },
+    "5.2.5": {
+      "word": "فَسَلَّها",
+      "meaning": "Drew out, removed: the thoughts of forgetting her, not the beloved or his love.",
+      "head": "سَلَّ",
+      "root": "س ل ل"
+    },
+    "6.1.1": {
+      "word": "بَيضاءُ",
+      "meaning": "Fair-skinned: a conventional description of beauty in classical love poetry.",
+      "root": "ب ي ض"
+    },
+    "6.1.2": {
+      "word": "باكَرَها",
+      "meaning": "Reached her early: she grew up in ease. Both editions and the studio card write the long-vowel form; the acoustic scorer does not distinguish it from bakkara.",
+      "head": "باكَرَ",
+      "root": "ب ك ر"
+    },
+    "6.1.4": {
+      "word": "فَصاغَها",
+      "meaning": "Shaped or fashioned her, as a craftsman shapes jewellery.",
+      "head": "صاغَ",
+      "root": "ص و غ"
+    },
+    "6.2.1": {
+      "word": "بِلَباقَةٍ",
+      "meaning": "Skill and deftness in crafting something well.",
+      "head": "لَباقَة",
+      "root": "ل ب ق"
+    },
+    "6.2.2-3": {
+      "word": "فَأَدَقَّها وَأَجَلَّها",
+      "meaning": "“Made her fine and full”: gave her the slender waist and fuller hips and limbs admired by the commentators. The contrast concerns physical proportion."
+    },
+    "7.1.2": {
+      "word": "عَرَضتُ",
+      "meaning": "Approached, presented himself. Some clip decodings give aradtu with d; the scorer does not distinguish d from the written emphatic consonant. The editions and card support aradtu with dad, while the precise performed consonant remains uncertain.",
+      "head": "عَرَضَ",
+      "root": "ع ر ض"
+    },
+    "7.2.2": {
+      "word": "صُعوبَتَها",
+      "meaning": "Difficulty in obtaining his request. Al-Jabburi records this alternative half, “I fear its difficulty and hope for its ease”.",
+      "head": "صُعوبَة",
+      "root": "ص ع ب"
+    },
+    "7.2.4": {
+      "word": "ذُلَّها",
+      "meaning": "Ease, tractability: the request being easy to grant, rather than the woman’s humiliation.",
+      "head": "ذُلّ",
+      "root": "ذ ل ل"
+    },
+    "8.1.2": {
+      "word": "تَحِيَّتَها",
+      "meaning": "A greeting: she did not return his salutation.",
+      "head": "تَحِيَّة",
+      "root": "ح ي ي"
+    },
+    "8.2.3-5": {
+      "word": "أَكثَرَها لَنا وَأَقَلَّها",
+      "meaning": "“How much, and how little”: great in value to him, though little in quantity. The phrase can also contrast former abundance with present scarcity."
+    },
+    "9.1.1": {
+      "word": "فَدَنا",
+      "meaning": "Drew near: the companion comes close to suggest an excuse for her silence.",
+      "head": "دَنا",
+      "root": "د ن و"
+    },
+    "9.2.3": {
+      "word": "رِقبَتِها",
+      "meaning": "Watchfulness or fear of being observed, rather than the neck. The performance says “in her apprehension”; the main edition has “because of her apprehension”.",
+      "head": "رِقبَة",
+      "root": "ر ق ب"
+    },
+    "9.2.5": {
+      "word": "لَعَلَّها",
+      "meaning": "“Perhaps”: he accepts the possible excuse without pretending to know her reason."
+    }
+  }
+}

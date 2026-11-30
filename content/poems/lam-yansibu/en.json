@@ -1,0 +1,373 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Mardam’s Diwan of Ali ibn al-Jahm, al-Aghani and al-Muntahal"
+  },
+  "title": "They did not raise up at Shadhiyakh that Monday",
+  "intro": "Abu al-Faraj al-Isfahani reports in al-Aghani that, after al-Mutawakkil exiled Ali ibn al-Jahm to Khurasan, Tahir ibn Abd Allah had him publicly suspended and stripped, then taken down; this was not his execution. The poet answers humiliation with images of a captive lion, a drawn sword and a moon undiminished by being seen. He distinguishes wealth that his persecutors can confiscate from qualities they cannot alter, and closes with a promise that the truth will emerge. Al-Nahari performs all eighteen bayts assembled by Khalil Mardam from al-Aghani and al-Muntahal, without omission or repetition.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "They did not raise up at Shadhiyakh that Monday",
+        "an obscure or unknown man."
+      ],
+      "sharh": "The man exposed to public humiliation already has a recognised standing. The next verse turns the spectators’ gaze into evidence of his dignity. The Arabic word for Monday runs across the two halves."
+    },
+    "2": {
+      "translation": [
+        "They raised, thank God, honour enough to fill their eyes,",
+        "and reverence enough to fill their hearts."
+      ],
+      "sharh": "The punishment meant to disgrace him instead displays his honour. Filling the spectators’ eyes and hearts joins a visible spectacle to the respect he claims it inspires."
+    },
+    "3": {
+      "translation": [
+        "His punishment only raised him higher;",
+        "his enemies shrank from him all the more."
+      ],
+      "sharh": "The same Arabic noun is turned in two directions: the punishment inflicted on him and his enemies’ retreat. Mardam’s commentary distinguishes these senses; the first does not mean that the poet himself fled."
+    },
+    "4": {
+      "translation": [
+        "He is only a lion that has left its thicket,",
+        "whom you see being carried on a litter."
+      ],
+      "sharh": "A captive lion remains a lion. Being carried rather than walking freely changes his circumstances, not his strength or worth."
+    },
+    "5": {
+      "translation": [
+        "His enemies cannot be safe from one of his charges,",
+        "a charge that tears their heads apart."
+      ],
+      "sharh": "The lion image becomes a threat. His present captivity gives his enemies no assurance that he cannot strike back."
+    },
+    "6": {
+      "translation": [
+        "Being stripped of his clothing does not disgrace him;",
+        "a sword looks most fearsome when drawn."
+      ],
+      "sharh": "His clothes become a sword’s sheath. Removing them exposes the power within rather than diminishing it, reversing the meaning of the public stripping."
+    },
+    "7": {
+      "translation": [
+        "If exposed to common view, the full moon is not diminished",
+        "by being offered to all on its fullest night."
+      ],
+      "sharh": "The moon loses none of its beauty because everyone can see it. The comparison answers the attempt to cheapen him through public exposure."
+    },
+    "8": {
+      "translation": [
+        "If they take his wealth, its loss will grieve",
+        "a visiting guest, a night-time caller, a lodger."
+      ],
+      "sharh": "The people harmed by confiscation are those whom he would have welcomed and supported. The three kinds of guest broaden the reach of his generosity."
+    },
+    "9": {
+      "translation": [
+        "If they imprison him, they cannot imprison a travelling verse",
+        "of his that leaves the mighty humbled."
+      ],
+      "sharh": "His poetry travels where his body cannot. The verse points especially to the power of satire to injure a powerful person’s reputation."
+    },
+    "10": {
+      "translation": [
+        "Afflictions, so long as they spare his faith,",
+        "are blessings, though they trouble him a little."
+      ],
+      "sharh": "He measures adversity by whether it damages his faith. Calling it a blessing does not erase its immediate pain; it places that pain beneath a greater concern."
+    },
+    "11": {
+      "translation": [
+        "God is not unmindful of his plight;",
+        "your Lord is enough as helper and guardian."
+      ],
+      "sharh": "Divine knowledge answers his apparent abandonment. The closing language echoes the Qur’anic assurance that God suffices as a guardian."
+    },
+    "12": {
+      "translation": [
+        "You cannot rob him—even if you take back everything",
+        "you granted him—of his grace and charm."
+      ],
+      "sharh": "The sentence holds back its objects, grace and charm, until the second half. His persecutors can reclaim material gifts but cannot confiscate qualities that belong to him."
+    },
+    "13": {
+      "translation": [
+        "Can you change his faith and certainty,",
+        "his heart and his eloquence?"
+      ],
+      "sharh": "His inner conviction, courage and command of speech remain beyond their reach. The question is a challenge to the limits of political power."
+    },
+    "14": {
+      "translation": [
+        "You have not diminished him, though you can wrong him;",
+        "his only deficiency would be to act ignorantly."
+      ],
+      "sharh": "The power to inflict harm is separated from the power to reduce a person’s worth. Moral and intellectual failure, rather than persecution, would be a real defect."
+    },
+    "15": {
+      "translation": [
+        "It would come near to being a calamity if you",
+        "could prove a grave offence against him:"
+      ],
+      "sharh": "The disaster would be demonstrated guilt, rather than the punishment itself. The thought continues into the next verse, which specifies the kind of failure he denies."
+    },
+    "16": {
+      "translation": [
+        "if he had stooped to baseness, or thought",
+        "what was ugly in affairs was beautiful."
+      ],
+      "sharh": "This completes the preceding sentence. Both acting basely and losing the ability to recognise baseness would justify shame; the poet denies that either explains his suffering."
+    },
+    "17": {
+      "translation": [
+        "If the days were just, they would not trip him,",
+        "for he has rescued others from their stumbles."
+      ],
+      "sharh": "He has helped people recover from reversals of fortune. Making the days themselves stumble turns his generosity into a claim upon the justice they have denied him."
+    },
+    "18": {
+      "translation": [
+        "You will surely know, when hearts are stripped",
+        "of their coverings, who has strayed furthest."
+      ],
+      "sharh": "The closing threat looks towards a disclosure that present power cannot prevent. Its language of covered hearts and the more misguided path recalls Qur’anic expressions without quoting a complete verse."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "يَنصِبوا",
+      "head": "نَصَبَ",
+      "root": "ن ص ب",
+      "meaning": "Raised and displayed a person in public. Here the punishment is suspension on a wooden frame, followed by his being taken down; it is not an account of his execution."
+    },
+    "1.1.3": {
+      "word": "بِالشّاذِياخِ",
+      "head": "الشّاذِياخ",
+      "meaning": "Shadhiyakh: a district of Nishapur, where Ali ibn al-Jahm was publicly punished after his exile to Khurasan."
+    },
+    "1.1.5": {
+      "word": "الاِ",
+      "head": "الاِثنَين",
+      "meaning": "Monday. The word runs across the Arabic caesura: this fragment is completed by ثنين at the start of the next half. The edition and video write a hamza here; the spelling uses the regular joining alif."
+    },
+    "1.2.1": {
+      "word": "ثنَينِ",
+      "head": "الاِثنَين",
+      "meaning": "The rest of Monday, begun in the preceding half. It is a fragment of one word, not a separately pronounced word."
+    },
+    "1.2.2": {
+      "word": "مَغموراً",
+      "head": "مَغمور",
+      "root": "غ م ر",
+      "meaning": "Obscure, little known. This is the recorded reading; al-Aghani and al-Muntahal instead give مسبوقاً, outstripped or surpassed."
+    },
+    "2.1.4-5": {
+      "word": "مِلءَ عُيونِهِم",
+      "head": "مِلء العَين",
+      "root": "م ل أ",
+      "meaning": "“Filling the eye”: commanding the beholder’s gaze through stature or splendour. Al-Aghani has “filling their hearts” at this point."
+    },
+    "2.2.4": {
+      "word": "تَبجيلا",
+      "head": "تَبجيل",
+      "root": "ب ج ل",
+      "meaning": "Reverence, honouring. The spectacle intended to shame him is recast as a source of respect."
+    },
+    "3.1.5": {
+      "word": "بِنُكولِهِ",
+      "head": "نُكول",
+      "root": "ن ك ل",
+      "meaning": "Punishment inflicted on him, as Mardam explains it here. This first occurrence does not describe his own retreat or cowardice."
+    },
+    "3.2.4": {
+      "word": "نُكولا",
+      "head": "نُكول",
+      "root": "ن ك ل",
+      "meaning": "Drawing back, shrinking from a confrontation. The sound repeats the earlier word for his punishment, but the meaning changes."
+    },
+    "4.1.4": {
+      "word": "اللَّيثَ",
+      "head": "اللَّيث",
+      "root": "ل ي ث",
+      "meaning": "A lion, the image of strength and awe that he retains even in captivity."
+    },
+    "4.1.6": {
+      "word": "غيلَهُ",
+      "head": "غيل",
+      "root": "غ ي ل",
+      "meaning": "A thicket or dense covert where a lion makes its lair."
+    },
+    "4.2.3": {
+      "word": "مَحمِلٍ",
+      "head": "مَحمِل",
+      "root": "ح م ل",
+      "meaning": "A litter or other carrier. He imagines the captive lion being carried away from its lair."
+    },
+    "5.1.5": {
+      "word": "شَدّاتِهِ",
+      "head": "شَدَّة",
+      "root": "ش د د",
+      "meaning": "A fierce charge or attack, rather than hardship in the modern everyday sense."
+    },
+    "5.2.3": {
+      "word": "هامَهُم",
+      "head": "هام",
+      "root": "ه و م",
+      "meaning": "Heads or crowns of heads; the plural of hama."
+    },
+    "6.1.4": {
+      "word": "بُزَّ",
+      "head": "بَزَّ",
+      "root": "ب ز ز",
+      "meaning": "Stripped or forcibly taken away. The passive form refers to his clothes being pulled from him."
+    },
+    "6.2.2": {
+      "word": "أَهوَلُ",
+      "head": "أَهوَل",
+      "root": "ه و ل",
+      "meaning": "More fearsome, more terrifying. Other witnesses read أهيب, more awe-inspiring."
+    },
+    "6.2.5": {
+      "word": "مَسلولا",
+      "head": "مَسلول",
+      "root": "س ل ل",
+      "meaning": "Drawn from its sheath. Removing his clothes is compared to drawing a sword."
+    },
+    "7.1.2": {
+      "word": "يُبتَذَل",
+      "head": "اِبتَذَلَ",
+      "root": "ب ذ ل",
+      "meaning": "Exposed to common use or humiliating display. The verb is passive here."
+    },
+    "7.1.5": {
+      "word": "يُزري",
+      "head": "أَزرى",
+      "root": "ز ر ي",
+      "meaning": "Diminished or disparaged. The public view of the moon does not lower its worth."
+    },
+    "7.2.4": {
+      "word": "تَمِّهِ",
+      "head": "تَمّ",
+      "root": "ت م م",
+      "meaning": "The moon’s fullness. Phonetic comparison favours tammi, using the noun tamm attested in Lisan al-Arab; the diwan and card have timmi. The meaning is unchanged. This is an acoustic inference, without direct listening."
+    },
+    "7.2.5": {
+      "word": "مَبذولا",
+      "head": "مَبذول",
+      "root": "ب ذ ل",
+      "meaning": "Freely available, exposed to everyone’s gaze."
+    },
+    "8.2.2": {
+      "word": "أَلَمَّ",
+      "root": "ل م م",
+      "meaning": "Called or stopped by, without implying a lengthy stay."
+    },
+    "8.2.3": {
+      "word": "وَطارِقاً",
+      "head": "طارِق",
+      "root": "ط ر ق",
+      "meaning": "A night-time caller, here a guest arriving in need of hospitality."
+    },
+    "8.2.4": {
+      "word": "وَنَزيلا",
+      "head": "نَزيل",
+      "root": "ن ز ل",
+      "meaning": "A guest or lodger who stays under another person’s protection."
+    },
+    "9.1.5": {
+      "word": "سائِرٌ",
+      "head": "سائِر",
+      "root": "س ي ر",
+      "meaning": "Travelling or widely circulated verse. Al-Muntahal has خالع instead; al-Durr al-farid has طالع."
+    },
+    "9.2.3": {
+      "word": "يَدَعُ",
+      "head": "وَدَعَ",
+      "root": "و د ع",
+      "meaning": "Leaves or renders. His poetry can leave a powerful opponent humiliated."
+    },
+    "10.1.3-5": {
+      "word": "ما تَعَدَّت دينَهُ",
+      "head": "تَعَدّى",
+      "root": "ع د و",
+      "meaning": "Passed beyond or spared. Here the phrase means so long as misfortunes spare his faith, whatever else they affect."
+    },
+    "11.2.4": {
+      "word": "وَوَكيلا",
+      "head": "وَكيل",
+      "root": "و ك ل",
+      "meaning": "A guardian or one entrusted with a person’s affairs. The wording recalls the Qur’anic expression “God is enough as guardian.”"
+    },
+    "12.2.1": {
+      "word": "خَوَّلتُموهُ",
+      "head": "خَوَّلَ",
+      "root": "خ و ل",
+      "meaning": "Granted or bestowed, referring to gifts that those in power can take back."
+    },
+    "12.2.2": {
+      "word": "وَسامَةً",
+      "head": "وَسامَة",
+      "root": "و س م",
+      "meaning": "Good looks, a handsome bearing; a quality that confiscation cannot remove."
+    },
+    "12.2.3": {
+      "word": "وَقَبولا",
+      "head": "قَبول",
+      "root": "ق ب ل",
+      "meaning": "Charm or an agreeable presence that wins people’s affection."
+    },
+    "13.2.1": {
+      "word": "وَجَنانِهِ",
+      "head": "جَنان",
+      "root": "ج ن ن",
+      "meaning": "The heart, especially its courage and firmness here."
+    },
+    "13.2.2": {
+      "word": "وَبَيانِهِ",
+      "head": "بَيان",
+      "root": "ب ي ن",
+      "meaning": "Eloquence, the ability to express a meaning clearly. Mardam corrects al-Muntahal’s بنانه, his fingers, to this reading, which the recording supports."
+    },
+    "14.2.6": {
+      "word": "جَهولا",
+      "head": "جَهول",
+      "root": "ج ه ل",
+      "meaning": "Ignorant or foolish, lacking sound judgement or restraint; the true defect he denies in himself."
+    },
+    "15.2.4": {
+      "word": "جَليلا",
+      "head": "جَليل",
+      "root": "ج ل ل",
+      "meaning": "Grave or weighty, describing an offence serious enough to justify blame."
+    },
+    "16.1.3": {
+      "word": "سَفَّ",
+      "root": "س ف ف",
+      "meaning": "Sank or stooped, here descending to base conduct."
+    },
+    "16.1.5": {
+      "word": "الدَّنيئَةِ",
+      "head": "دَنيئَة",
+      "root": "د ن أ",
+      "meaning": "A base or dishonourable act that lowers the person who commits it."
+    },
+    "17.1.5-6": {
+      "word": "تَعثُر بِهِ",
+      "head": "عَثَرَ",
+      "root": "ع ث ر",
+      "meaning": "Made him stumble. The days are personified as a power capable of treating him justly or tripping him up."
+    },
+    "17.2.5": {
+      "word": "مُقيلا",
+      "head": "مُقيل",
+      "root": "ق ي ل",
+      "meaning": "One who helps others recover from a fall or forgives their lapse; here a rescuer of people struck by misfortune."
+    },
+    "18.2.2": {
+      "word": "الأَكِنَّةُ",
+      "head": "أَكِنَّة",
+      "root": "ك ن ن",
+      "meaning": "Veils or coverings, plural of kinan. Here they conceal truth from the heart."
+    }
+  }
+}

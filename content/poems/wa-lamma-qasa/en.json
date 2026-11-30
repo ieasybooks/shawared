@@ -1,0 +1,266 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Al-Shafi'i, Bahjat's critical edition and Salim's commentary, with al-Dhahabi"
+  },
+  "title": "When my heart grew hard and my paths narrowed",
+  "intro": "Osama al-Nahari performs twelve bayts from a longer text attributed to al-Shafi'i, printed as twenty bayts in Bahjat's edition. Al-Dhahabi reports through al-Muzani that al-Shafi'i recited verses from the opening section during his final illness and judges the chain of the verses he quotes sound. Bahjat considers the later section, beginning here with the praise of the devout worshipper, weakly attributed because it appears only in late sources; the deathbed account is therefore not extended to the whole recording. The prayer moves from fear of sin towards hope of pardon, portrays a worshipper examining himself through the night, and returns to a plea for forgiveness.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "When my heart grew hard and my paths narrowed,",
+        "I made hope my ladder to your pardon."
+      ],
+      "sharh": "The constricted paths suggest a failure to find a way out of wrongdoing. Hope becomes a ladder, turning that sense of enclosure into movement towards pardon."
+    },
+    "2": {
+      "translation": [
+        "My sin seemed immense; when I set it beside",
+        "your pardon, my Lord, your pardon was greater."
+      ],
+      "sharh": "The comparison does not make the sin trivial. Repeating “pardon” shifts the measure from the speaker's guilt to the mercy he hopes will exceed it."
+    },
+    "3": {
+      "translation": [
+        "You have always forgiven sin, and never ceased",
+        "giving and pardoning through kindness and generosity."
+      ],
+      "sharh": "The sentence runs across the half-line break: “never ceased” governs the giving and forgiving that follow. Pardon is presented as generosity rather than something the speaker can demand as a debt."
+    },
+    "4": {
+      "translation": [
+        "Without you, no worshipper could withstand Iblis;",
+        "how could he, when Iblis misled your chosen Adam?"
+      ],
+      "sharh": "Adam's temptation illustrates human vulnerability even in one chosen by God. The allusion supports dependence on divine help, without treating wrongdoing as an excuse to abandon responsibility."
+    },
+    "5": {
+      "translation": [
+        "How admirable the noble one who knows God:",
+        "his eyelids overflow with blood from overwhelming feeling."
+      ],
+      "sharh": "The voice turns from direct prayer to a portrait of an exemplary worshipper. Tears becoming blood are an image of extreme remorse and spiritual feeling, not a clinical description."
+    },
+    "6": {
+      "translation": [
+        "When night spreads its darkness, he holds",
+        "a mourning gathering for himself out of intense fear."
+      ],
+      "sharh": "The mourner and the person mourned are the same living man. Night gives him room to confront his own mortality and conduct before an actual funeral makes that reckoning too late."
+    },
+    "7": {
+      "translation": [
+        "Eloquent when he speaks in remembrance of his Lord,",
+        "among people he is speechless on every other matter."
+      ],
+      "sharh": "Eloquence and speechlessness describe selective attention, not an inability to speak Arabic. His words flow in remembrance and fall away in ordinary company."
+    },
+    "8": {
+      "translation": [
+        "He remembers days that passed in his youth,",
+        "and the wrongs he committed then in ignorance."
+      ],
+      "sharh": "Youth returns as a record of wrongdoing rather than a lost pleasure to celebrate. Remembering gives the earlier acts a continuing place in his present examination of himself."
+    },
+    "9": {
+      "translation": [
+        "All day he becomes the companion of sorrow,",
+        "and at night of sleeplessness and intimate prayer."
+      ],
+      "sharh": "Daytime concern and nighttime prayer form a continuous pattern. “Companion” and “brother” turn these states into presences that remain beside him."
+    },
+    "10": {
+      "translation": [
+        "He says, “My beloved, you are my request and desire;",
+        "for those who hope, you suffice as desire and gain."
+      ],
+      "sharh": "“Beloved” addresses God. The desired gift and the one addressed are brought together, returning the portrait of the worshipper to the direct prayer of the opening."
+    },
+    "11": {
+      "translation": [
+        "Are you not the one who nourished and guided me,",
+        "ever generous and gracious towards me?”"
+      ],
+      "sharh": "The question affirms care already received. Nourishment and guidance join bodily sustenance with moral direction, giving the plea a remembered history of generosity."
+    },
+    "12": {
+      "translation": [
+        "May the Giver of goodness forgive my lapse",
+        "and veil my burdens and all that has gone before."
+      ],
+      "sharh": "The speaker returns fully to the first person. Sins become burdens, while pardon is joined to the image of a covering that conceals what has gone before."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "قَسا",
+      "head": "قَسا",
+      "root": "ق س و",
+      "meaning": "Grew hard or unresponsive to admonition."
+    },
+    "1.1.5": {
+      "word": "مَذاهِبي",
+      "head": "مَذهَب",
+      "root": "ذ ه ب",
+      "meaning": "My paths or possible ways out, not schools of jurisprudence here."
+    },
+    "1.2.2": {
+      "word": "الرَّجا",
+      "head": "رَجاء",
+      "root": "ر ج و",
+      "meaning": "Hope; the poetic raja shortens raja', as in both printed editions."
+    },
+    "1.2.5": {
+      "word": "سُلَّما",
+      "head": "سُلَّم",
+      "root": "س ل م",
+      "meaning": "A ladder, making hope the means of reaching pardon."
+    },
+    "2.1.1": {
+      "word": "تَعاظَمَني",
+      "head": "تَعاظَمَ",
+      "root": "ع ظ م",
+      "meaning": "Seemed immense or weighed heavily upon me."
+    },
+    "2.1.4": {
+      "word": "قَرَنتُهُ",
+      "head": "قَرَنَ",
+      "root": "ق ر ن",
+      "meaning": "Set it beside something else for comparison."
+    },
+    "3.2.3": {
+      "word": "مِنَّةً",
+      "head": "مِنَّة",
+      "root": "م ن ن",
+      "meaning": "As a kindness or gift, not a reproachful reminder of a favour."
+    },
+    "4.1.3": {
+      "word": "يَصمُد",
+      "head": "صَمَدَ",
+      "root": "ص م د",
+      "meaning": "Stands firm or resists; the performance and Salim have this verb, while Bahjat prints a different formulation with yaqwa."
+    },
+    "4.1.4": {
+      "word": "لِإِبليسَ",
+      "head": "إِبليس",
+      "meaning": "Iblis: the devil associated with Adam's temptation in the Quranic account."
+    },
+    "4.2.4": {
+      "word": "صَفِيَّكَ",
+      "head": "صَفِيّ",
+      "root": "ص ف و",
+      "meaning": "Your chosen one, referring here to Adam."
+    },
+    "4.2.5": {
+      "word": "آدَما",
+      "head": "آدَم",
+      "meaning": "Adam: the first human; the allusion concerns his temptation and repentance, as in Quran 2:35–37 and 20:120–122."
+    },
+    "5.1.1-2": {
+      "word": "فَلِلَّهِ دَرُّ",
+      "head": "لِلَّهِ دَرُّهُ",
+      "meaning": "“His excellence belongs to God”: an expression of admiration. This begins the later section whose attribution to al-Shafi'i Bahjat judges weak, distinguishing it from the earlier attested opening."
+    },
+    "5.1.3": {
+      "word": "العارِفِ",
+      "head": "عارِف",
+      "root": "ع ر ف",
+      "meaning": "One who knows God through devotion, not merely someone possessing information."
+    },
+    "5.1.4": {
+      "word": "النَّدبِ",
+      "head": "نَدب",
+      "root": "ن د ب",
+      "meaning": "Noble and ready to do good; Bahjat's main text has “the exceptional one”, with nadb in its apparatus."
+    },
+    "5.2.2-3": {
+      "word": "لِفَرطِ الوَجدِ",
+      "head": "فَرط الوَجد",
+      "meaning": "“From the excess of feeling”: overwhelming fear, love and remorse."
+    },
+    "6.2.6": {
+      "word": "مَأتَما",
+      "head": "مَأتَم",
+      "root": "أ ت م",
+      "meaning": "A gathering of mourning, imagined here for the worshipper himself before death."
+    },
+    "7.2.4": {
+      "word": "الوَرى",
+      "head": "الوَرى",
+      "root": "و ر ي",
+      "meaning": "Created beings or people."
+    },
+    "7.2.6": {
+      "word": "أَعجَما",
+      "head": "أَعجَم",
+      "root": "ع ج م",
+      "meaning": "Unable or unwilling to speak clearly; contrasted with eloquence, not an ethnic description."
+    },
+    "8.2.4": {
+      "word": "بِالجَهالَةِ",
+      "head": "جَهالَة",
+      "root": "ج ه ل",
+      "meaning": "Through folly or heedlessness of consequences, not necessarily ignorance that an act was wrong."
+    },
+    "9.1.2": {
+      "word": "قَرينَ",
+      "head": "قَرين",
+      "root": "ق ر ن",
+      "meaning": "A constant companion."
+    },
+    "9.2.2": {
+      "word": "السُّهدِ",
+      "head": "سُهد",
+      "root": "س ه د",
+      "meaning": "Sleeplessness; Salim prints s. Both transcribers give sh, and the independent phone trace has an ambiguous sh-to-s sequence, so the exact initial consonant remains uncertain."
+    },
+    "9.2.3": {
+      "word": "وَالنَّجوى",
+      "head": "نَجوى",
+      "root": "ن ج و",
+      "meaning": "Intimate, private speech; here, prayer to God in solitude."
+    },
+    "10.1.4": {
+      "word": "سُؤلي",
+      "head": "سُؤل",
+      "root": "س أ ل",
+      "meaning": "My request or the object of my longing."
+    },
+    "10.1.5": {
+      "word": "وَبُغيَتي",
+      "head": "بُغيَة",
+      "root": "ب غ ي",
+      "meaning": "My desire or sought-after goal."
+    },
+    "10.2.5": {
+      "word": "وَمَغنَما",
+      "head": "مَغنَم",
+      "root": "غ ن م",
+      "meaning": "A gain or prize, transferring the language of spoils to spiritual fulfilment."
+    },
+    "11.1.3": {
+      "word": "غَذَّيتَني",
+      "head": "غَذّى",
+      "root": "غ ذ و",
+      "meaning": "Nourished or brought me up; paired with “guided me” in the performance and Salim, and “cared for me” in Bahjat's main text."
+    },
+    "11.2.3": {
+      "word": "مَنّاناً",
+      "head": "مَنّان",
+      "root": "م ن ن",
+      "meaning": "Abundantly generous, from mann in the sense of giving freely."
+    },
+    "12.1.6": {
+      "word": "زَلَّتي",
+      "head": "زَلَّة",
+      "root": "ز ل ل",
+      "meaning": "My lapse or sin, pictured as a slipping foot."
+    },
+    "12.2.2": {
+      "word": "أَوزاري",
+      "head": "وِزر",
+      "root": "و ز ر",
+      "meaning": "My sins, literally heavy burdens carried by their bearer."
+    }
+  }
+}
