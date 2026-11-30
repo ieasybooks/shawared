@@ -1,0 +1,856 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Al-Buhturi's Diwan, al-Sayrafi and al-Barquqi editions"
+  },
+  "title": "A fragrance of Rayya, sweet in its scent",
+  "intro": "Al-Buhturi praises Sa'id ibn Makhlad (صاعد) and his son Abu Isa al-Ala' in a poem al-Sayrafi tentatively dates to 270 AH (883–884 CE). Rayya's dream-visit leads into chosen love and the lasting memory of happiness, then reflections on disappointment prepare the praise of the family's generosity and religious restraint. Osama al-Nahari performs all thirty-seven bayts in al-Sayrafi's order; the Cairo edition reverses the fourth and fifth. The notes record the variants, and the construction of bayt 31 remains insufficiently explained by the two inspected witnesses.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "A fragrance of Rayya, sweet in its scent;",
+        "may the dream that brought it never perish."
+      ],
+      "sharh": "Rayya's dream-image brings her scent to the lover. Her name echoes the word for fragrance at the half's end, giving the imagined visit a sensory presence."
+    },
+    "2": {
+      "translation": [
+        "A sleepless man: if sleep's people returned",
+        "to their dwelling in him, his sleep would return."
+      ],
+      "sharh": "Those he loves are imagined as the inhabitants of a dwelling within him. Their return and the return of sleep become the same event."
+    },
+    "3": {
+      "translation": [
+        "He loves you, though passion did not obey him",
+        "unbidden, nor did forgetting refuse him."
+      ],
+      "sharh": "He presents his love as a choice, rather than an involuntary passion or an inability to forget. The next bayt explains whom he has chosen."
+    },
+    "4": {
+      "translation": [
+        "Discerning, he found you his soul's chosen one",
+        "among those affection kept distant or brought near."
+      ],
+      "sharh": "He has chosen her from everyone he knows, whether affection kept them close or distant. Repeated words for choosing reinforce the claim that his devotion is deliberate."
+    },
+    "5": {
+      "translation": [
+        "His tears once resisted flowing; your eyes persisted",
+        "until his own eyes filled with tears."
+      ],
+      "sharh": "Her eyes overcome the restraint of his. The balanced wording makes the beloved's gaze the cause and the lover's tears its answer."
+    },
+    "6": {
+      "translation": [
+        "She demanded suffering from one besotted with her,",
+        "and delayed fulfilment when he came for her promise."
+      ],
+      "sharh": "She exacts suffering from her lover but postpones what she owes him. This unequal exchange leads directly to the image of a debt paid on one side only."
+    },
+    "7": {
+      "translation": [
+        "Look at the two judgements applied to me:",
+        "I pay the debt, but it is never paid to me."
+      ],
+      "sharh": "The lover fulfils his obligations but cannot collect what he is owed. The language of debts and judgements exposes the unfairness of the relationship."
+    },
+    "8": {
+      "translation": [
+        "A life we shared at al-Abraqayn: its days are deserted,",
+        "while its memory grows fresh again."
+      ],
+      "sharh": "The vanished days become an abandoned dwelling, while memory renews them. The contrast is between a life that has ended and the recollection that remains fresh."
+    },
+    "9": {
+      "translation": [
+        "Life is what you leave, then remember",
+        "with longing; what you forget is no life."
+      ],
+      "sharh": "The value of experience lies in the longing it leaves behind. The emphatic denial in the second half excludes forgettable days from what he calls a life."
+    },
+    "10": {
+      "translation": [
+        "If I gave experience its proper due,",
+        "its lessons would make me hope for what I fear."
+      ],
+      "sharh": "Experience ought to teach him that feared events may bring good. The thought turns the poem from remembered happiness towards patience with present disappointment."
+    },
+    "11": {
+      "translation": [
+        "What you are denied may, through its loss,",
+        "benefit you more than what you receive."
+      ],
+      "sharh": "A denied desire can serve a person better than a granted one. The passive wording concerns what is withheld from the addressee, not what the addressee withholds from others."
+    },
+    "12": {
+      "translation": [
+        "Ease your grief for what your pursuit could not reach;",
+        "not everyone who watches lightning receives its rain."
+      ],
+      "sharh": "Lightning promises rain without guaranteeing it. The image cautions against treating a hopeful sign as a claim upon the result."
+    },
+    "13": {
+      "translation": [
+        "I claim no virtue for Abu al-Ala'",
+        "until his enemies concede it to him."
+      ],
+      "sharh": "The praise claims the authority of hostile witnesses. A virtue conceded by enemies seems less open to the suspicion of a poet's partiality."
+    },
+    "14": {
+      "translation": [
+        "A man whose true nobility you hear reported",
+        "is not one whose nobility you test and see."
+      ],
+      "sharh": "Hearing of someone's nobility is different from experiencing it. The Arabic contrasts two closely sounding verbs: being told and finding out by trial."
+    },
+    "15": {
+      "translation": [
+        "His enemies' eyes rose, then were forced down",
+        "by honour God had built where he built it."
+      ],
+      "sharh": "The hostile gaze is raised in challenge, then lowered before his standing. Honour becomes an elevated structure whose height God has established."
+    },
+    "16": {
+      "translation": [
+        "How often a favour from his bounty silenced them,",
+        "leaving their faces shamed and disfigured."
+      ],
+      "sharh": "His generosity supplies the evidence that silences his critics. Their defeat appears as shame upon their faces rather than as an answer in words."
+    },
+    "17": {
+      "translation": [
+        "His noble deeds have made the base their enemies;",
+        "ignorant of a thing's clear merit is whoever hates it."
+      ],
+      "sharh": "Opposition to his noble deeds exposes the opponents' baseness. The second half generalises the point: hatred may reveal ignorance of the merit being opposed."
+    },
+    "18": {
+      "translation": [
+        "Backed by a battalion, he meets with it",
+        "the enemy's advance, while another battalion meets him."
+      ],
+      "sharh": "One battalion carries him against the enemy while another meets him. The doubled formation establishes the military setting for the dust and blood of the next bayt."
+    },
+    "19": {
+      "translation": [
+        "His banners are dyed with his land's dust;",
+        "his spears glow red with reddened blood."
+      ],
+      "sharh": "Dust colours the banners and blood colours the spears. The two similar-sounding words in the second half mean, respectively, becoming intensely red and his spears."
+    },
+    "20": {
+      "translation": [
+        "He swept through Nahr Abi al-Khasib;",
+        "no one else could lay it waste."
+      ],
+      "sharh": "The river's name stands for the district and its opposing forces. The verb describes overwhelming or destroying them, not bending the watercourse."
+    },
+    "21": {
+      "translation": [
+        "A lion: when his hands seize a prize",
+        "for glory, his two cubs attempt its like."
+      ],
+      "sharh": "The father wins glory as a lion takes prey, and his sons follow his example. The hunting image carries military praise into praise of the family."
+    },
+    "22": {
+      "translation": [
+        "If anyone asks the travelling companies about me,",
+        "I am Madhhij's neighbour, whose lodging they have honoured."
+      ],
+      "sharh": "An enquirer will learn that he has received honourable shelter among Madhhij. The poet supports his praise with his own position as a protected guest."
+    },
+    "23": {
+      "translation": [
+        "Enough for me, if my hand holds Sa'id's two sons",
+        "for noble gifts, and Sa'id and his brother."
+      ],
+      "sharh": "The outstretched hand attaches itself to a whole household of patrons. Naming its generations prepares the comparison between good roots and good fruit."
+    },
+    "24": {
+      "translation": [
+        "The one most willing to accept right, I visit most;",
+        "few whom you visit are people you approve."
+      ],
+      "sharh": "He visits most readily those most receptive to what is right. Mere acquaintance is common; finding people whose conduct one approves is rare."
+    },
+    "25": {
+      "translation": [
+        "A tree whose roots are good has no excuse",
+        "if its fruit is not good as well."
+      ],
+      "sharh": "Good ancestry creates an obligation to act well. The tree image praises the family's roots while making the fruit answerable for its quality."
+    },
+    "26": {
+      "translation": [
+        "They said, “Abu Isa undertakes to heal",
+        "what hardship did to you.” I said, “May he.”"
+      ],
+      "sharh": "Hardship has inflicted a wound that the patron promises to repair. The brief answer expresses hope, while the word for healing keeps the image concrete."
+    },
+    "27": {
+      "translation": [
+        "His family named him al-Ala', and their intent",
+        "was that his loftiness should be complete."
+      ],
+      "sharh": "Al-Ala' means loftiness, and the praise treats his name as a family aspiration. He is expected to make his conduct fulfil the name."
+    },
+    "28": {
+      "translation": [
+        "You can find everything men seek,",
+        "until you seek to see his equal."
+      ],
+      "sharh": "Everything sought can supposedly be found, with one exception: someone like him. The absolute claim heightens the praise of his uniqueness."
+    },
+    "29": {
+      "translation": [
+        "His first deed and the next are equal,",
+        "like the sea, whose far reach resembles its near."
+      ],
+      "sharh": "His generosity does not diminish after an opening display. The sea image makes consistency across successive deeds resemble abundance across space."
+    },
+    "30": {
+      "translation": [
+        "His modesty makes shameful acts forbidden ground,",
+        "lest God see him where he has forbidden him."
+      ],
+      "sharh": "Modesty sets a forbidden boundary around wrongdoing. The motive is awareness of God's sight, even where human judgement might be absent."
+    },
+    "31": {
+      "translation": [
+        "He rejects base deeds whose report would stir",
+        "the devout man, sighing in prayer."
+      ],
+      "sharh": "The bayt continues the praise of his aversion to wrongdoing. The translation gives the probable general sense of a report provoking a devout person's response; the precise construction around “mu'aththiran” remains unclear in the inspected sources."
+    },
+    "32": {
+      "translation": [
+        "I approve neither a nobleman's worldly life nor his faith",
+        "until his faith adorns his worldly life."
+      ],
+      "sharh": "Religious profession and worldly rank are insufficient on their own. Faith must improve visible conduct, joining moral restraint to the generosity already praised."
+    },
+    "33": {
+      "translation": [
+        "He has always stood without a peer; yet I see",
+        "men forever meeting someone like themselves."
+      ],
+      "sharh": "Others repeatedly encounter their equals, while he remains unmatched. The parallel expressions of continuity sharpen the contrast."
+    },
+    "34": {
+      "translation": [
+        "To stand alone in sovereignty, in their reckoning,",
+        "does not mean having equals and counterparts."
+      ],
+      "sharh": "The claim of unique leadership excludes the existence of equals. The apparently obvious definition serves to insist on the previous bayt's praise."
+    },
+    "35": {
+      "translation": [
+        "The glance you turn back covers no shorter span",
+        "than a noble deed his steps have reached."
+      ],
+      "sharh": "His response to an opportunity for generosity is as swift as a returning glance. The language of distance and footsteps makes a moral action into a goal quickly reached."
+    },
+    "36": {
+      "translation": [
+        "Through his nobility we gain good fortune: sometimes",
+        "generosity serves us, and sometimes influence."
+      ],
+      "sharh": "Those who rely on him benefit both from gifts and from his standing with others. The opening verb means “we gain,” not “towards me.”"
+    },
+    "37": {
+      "translation": [
+        "Like rain, whose clouds keep binding earth with moisture,",
+        "behind their main mass and ahead."
+      ],
+      "sharh": "The closing rain image suggests benefit extending before and behind the main cloud mass. Moisture binds loose earth, making generosity tangible as the renewal of the ground."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَرَجٌ",
+      "head": "أَرَج",
+      "root": "أ ر ج",
+      "meaning": "A sweet scent spreading through the air."
+    },
+    "1.1.2": {
+      "word": "لِرَيّا",
+      "head": "رَيّا",
+      "meaning": "Rayya: the beloved's name, echoed by the nearby word for fragrance."
+    },
+    "1.1.3": {
+      "word": "طَلَّةٌ",
+      "head": "طَلّ",
+      "root": "ط ل ل",
+      "meaning": "Sweet, pleasant. The feminine adjective describes the fragrance, rather than forming a genitive epithet of Rayya."
+    },
+    "1.1.4": {
+      "word": "رَيّاهُ",
+      "head": "رَيّا",
+      "root": "ر ي ي",
+      "meaning": "Its sweet fragrance."
+    },
+    "1.2.2": {
+      "word": "يَبعَدِ",
+      "head": "بَعِدَ",
+      "root": "ب ع د",
+      "meaning": "Perish. The phrase wishes the dream's continued existence; the printed vowel and independent sound evidence support this sense."
+    },
+    "1.2.3": {
+      "word": "الطَّيفُ",
+      "head": "طَيف",
+      "root": "ط ي ف",
+      "meaning": "The beloved's image visiting in a dream."
+    },
+    "2.1.1": {
+      "word": "وَمُسَهَّدٍ",
+      "head": "مُسَهَّد",
+      "root": "س ه د",
+      "meaning": "Kept awake; unable to sleep."
+    },
+    "2.1.4-5": {
+      "word": "أَهلُ كَرىً",
+      "head": "أَهل كَرى",
+      "meaning": "“Sleep's people”: the loved ones whose return would restore his sleep."
+    },
+    "2.2.1": {
+      "word": "مُحتَلِّهِم",
+      "head": "مُحتَلّ",
+      "root": "ح ل ل",
+      "meaning": "Their place of lodging, imagined here within the lover."
+    },
+    "2.2.4": {
+      "word": "كَراهُ",
+      "head": "كَرى",
+      "root": "ك ر ي",
+      "meaning": "His sleep."
+    },
+    "3.1.4": {
+      "word": "الغَرامَ",
+      "head": "غَرام",
+      "root": "غ ر م",
+      "meaning": "Clinging passion and the suffering it brings."
+    },
+    "3.2.1": {
+      "word": "عَفواً",
+      "head": "عَفو",
+      "root": "ع ف و",
+      "meaning": "Spontaneously, without effort. Cairo prints “unjustly”; the independent transcripts support the printed critical text here, despite an inconclusive short-window comparison."
+    },
+    "3.2.4": {
+      "word": "السُّلُوَّ",
+      "head": "سُلُوّ",
+      "root": "س ل و",
+      "meaning": "Forgetting the beloved or recovering from longing."
+    },
+    "4.1.2": {
+      "word": "أَلفاكِ",
+      "head": "أَلفى",
+      "root": "ل ف ي",
+      "meaning": "Found you to be."
+    },
+    "4.1.3-4": {
+      "word": "خِيَرَةَ نَفسِهِ",
+      "head": "خِيَرَة النَّفس",
+      "meaning": "“His soul's choice”: the person he has deliberately preferred."
+    },
+    "4.2.2": {
+      "word": "نَآهُ",
+      "head": "نَأى",
+      "root": "ن أ ي",
+      "meaning": "Kept at a distance; affection governs closeness and distance here."
+    },
+    "5.1.3-4": {
+      "word": "مُمتَنِعَ الدُّموعِ",
+      "head": "مُمتَنِع الدُّموع",
+      "meaning": "“Resistant in tears”: able to restrain weeping."
+    },
+    "5.2.3": {
+      "word": "اِستَعبَرَت",
+      "head": "اِستَعبَرَ",
+      "root": "ع ب ر",
+      "meaning": "Filled with tears; began to weep."
+    },
+    "6.1.3": {
+      "word": "الصَّبِّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A passionate, longing lover. Cairo has “the heart”; the recording supports “the lover.”"
+    },
+    "6.1.5": {
+      "word": "كَلِفٍ",
+      "head": "كَلِف",
+      "root": "ك ل ف",
+      "meaning": "Besotted, deeply attached. The vowel makes this a description of the lover, rather than the noun meaning infatuation."
+    },
+    "6.2.1": {
+      "word": "وَلَوَت",
+      "head": "لَوى",
+      "root": "ل و ي",
+      "meaning": "Put off, delayed fulfilment."
+    },
+    "6.2.2-3": {
+      "word": "بِنُجحِ الوَعدِ",
+      "head": "نُجح الوَعد",
+      "meaning": "“The success of the promise”: its fulfilment."
+    },
+    "7.2.2": {
+      "word": "الدَّينِ",
+      "head": "دَين",
+      "root": "د ي ن",
+      "meaning": "A debt or obligation, used here for what lovers owe each other."
+    },
+    "8.1.3": {
+      "word": "بِالأَبرَقَينِ",
+      "head": "الأَبرَقان",
+      "meaning": "Al-Abraqayn: two places named in al-Buhturi's love poetry. An abraq is mixed sandy and stony ground."
+    },
+    "8.1.4": {
+      "word": "تَأَبَّدَت",
+      "head": "تَأَبَّدَ",
+      "root": "أ ب د",
+      "meaning": "Became deserted and wild, like abandoned dwellings; not “became eternal.”"
+    },
+    "9.2.1": {
+      "word": "لَهفاً",
+      "head": "لَهَف",
+      "root": "ل ه ف",
+      "meaning": "With longing and grief for what has gone."
+    },
+    "10.1.3-5": {
+      "word": "أُعطي التَّجارِبَ حَقَّها",
+      "head": "أَعطى التَّجارِب حَقَّها",
+      "meaning": "“Give experience its due”: learn fully from it. Cairo uses a different verb with the same sense; both full transcripts support the performed wording."
+    },
+    "11.1.2": {
+      "word": "تُمنَعُهُ",
+      "head": "مَنَعَ",
+      "root": "م ن ع",
+      "meaning": "Are denied it. The passive makes the addressee the person deprived, rather than the person refusing something."
+    },
+    "11.2.1": {
+      "word": "أَجدى",
+      "head": "أَجدى",
+      "root": "ج د ي",
+      "meaning": "More beneficial, more useful."
+    },
+    "12.1.1-2": {
+      "word": "خَفِّض أَسىً",
+      "head": "خَفَّضَ الأَسى",
+      "meaning": "“Lower grief”: lessen it, take consolation."
+    },
+    "12.1.4-5": {
+      "word": "شَآكَ طِلابُهُ",
+      "head": "شَأى",
+      "root": "ش أ و",
+      "meaning": "Its pursuit outstripped you; you could not reach what you sought."
+    },
+    "12.2.3-4": {
+      "word": "شائِمِ بارِقٍ",
+      "head": "شائِم بارِق",
+      "meaning": "A watcher of lightning, judging where its rain will fall and hoping to receive it."
+    },
+    "13.1.3-4": {
+      "word": "لِأَبي العَلاءِ",
+      "head": "أَبو العَلاء",
+      "meaning": "Abu al-Ala': Sa'id ibn Makhlad (صاعد), the patron. His son al-Ala', called Abu Isa, becomes the particular subject of praise at bayt 26."
+    },
+    "13.2.4": {
+      "word": "عِداهُ",
+      "head": "عِدا",
+      "root": "ع د و",
+      "meaning": "His enemies."
+    },
+    "14.1.3": {
+      "word": "تُخبَرُ",
+      "head": "أَخبَرَ",
+      "root": "خ ب ر",
+      "meaning": "Are told about, in contrast with testing something for yourself in the next half."
+    },
+    "14.1.6": {
+      "word": "سَروِهِ",
+      "head": "سَرو",
+      "root": "س ر و",
+      "meaning": "His nobility of character, including honourable generosity."
+    },
+    "14.2.2": {
+      "word": "تَخبُرُ",
+      "head": "خَبَرَ",
+      "root": "خ ب ر",
+      "meaning": "Test and know through experience."
+    },
+    "15.1.3": {
+      "word": "الكاشِحينَ",
+      "head": "كاشِح",
+      "root": "ك ش ح",
+      "meaning": "Those concealing hostility. Cairo prints “the envious”; the transcripts and acoustic comparison support the critical reading retained here."
+    },
+    "15.1.4": {
+      "word": "فَغَضَّها",
+      "head": "غَضَّ",
+      "root": "غ ض ض",
+      "meaning": "Made their eyes lower; broke the force of their hostile gaze."
+    },
+    "16.1.2": {
+      "word": "بُكِّتوا",
+      "head": "بَكَّتَ",
+      "root": "ب ك ت",
+      "meaning": "Were silenced by proof and put to shame."
+    },
+    "16.1.3": {
+      "word": "بِصَنيعَةٍ",
+      "head": "صَنيعَة",
+      "root": "ص ن ع",
+      "meaning": "An act of generosity, a favour."
+    },
+    "16.1.5": {
+      "word": "طَولِهِ",
+      "head": "طَول",
+      "root": "ط و ل",
+      "meaning": "His bounty and ample means. The narrow transcript's r is not supported by the wider transcript or the editions; independent phone decoding recovers l."
+    },
+    "16.2.4": {
+      "word": "وَتُشاهُ",
+      "head": "شاهَ",
+      "root": "ش و ه",
+      "meaning": "Are disfigured or made ugly by shame."
+    },
+    "17.1.1": {
+      "word": "عادَت",
+      "head": "عادى",
+      "root": "ع د و",
+      "meaning": "Became the enemy of; the noble deeds are personified as opposing the base."
+    },
+    "17.1.3": {
+      "word": "اللِّئامَ",
+      "head": "لَئيم",
+      "root": "ل أ م",
+      "meaning": "People of base or mean character."
+    },
+    "18.1.1": {
+      "word": "مُستَظهِرٌ",
+      "head": "اِستَظهَرَ",
+      "root": "ظ ه ر",
+      "meaning": "Supported, strengthened by those backing him."
+    },
+    "18.1.2": {
+      "word": "بِكَتيبَةٍ",
+      "head": "كَتيبَة",
+      "root": "ك ت ب",
+      "meaning": "A body of troops, a battalion."
+    },
+    "18.2.1-2": {
+      "word": "زَحفَ العِدا",
+      "head": "زَحف العِدا",
+      "meaning": "“The enemies' advance”: their movement into battle."
+    },
+    "19.1.4": {
+      "word": "راياتُهُ",
+      "head": "رايَة",
+      "root": "ر أ ي",
+      "meaning": "His army's banners."
+    },
+    "19.2.1": {
+      "word": "وَقَنا",
+      "head": "قَنَأَ",
+      "root": "ق ن أ",
+      "meaning": "Became intensely red. The final hamza of qana'a is eased in this poetic form, as al-Sayrafi explains."
+    },
+    "19.2.4": {
+      "word": "قَناهُ",
+      "head": "قَنا",
+      "root": "ق ن و",
+      "meaning": "His spears, the plural of qanat."
+    },
+    "20.1.1": {
+      "word": "أَلوى",
+      "head": "أَلوى",
+      "root": "ل و ي",
+      "meaning": "Swept away, destroyed; here, overwhelmed the forces in the named district."
+    },
+    "20.1.2-4": {
+      "word": "بِنَهرِ أَبي الخَصيبِ",
+      "head": "نَهر أَبي الخَصيب",
+      "meaning": "Nahr Abi al-Khasib: a river and district at Basra. Al-Sayrafi identifies Abu al-Khasib as Marzuq, al-Mansur's client, for whom the river was dug and assigned."
+    },
+    "21.1.3": {
+      "word": "فَرَسَت",
+      "head": "فَرَسَ",
+      "root": "ف ر س",
+      "meaning": "Killed and seized prey. Cairo has a different consonant; the independent transcripts and phone decoding support s here."
+    },
+    "21.1.5": {
+      "word": "أَخيذَةً",
+      "head": "أَخيذَة",
+      "root": "أ خ ذ",
+      "meaning": "A captured prize, here an achievement won for glory."
+    },
+    "21.2.2": {
+      "word": "زاوَلَ",
+      "head": "زاوَلَ",
+      "root": "ز و ل",
+      "meaning": "Attempted, worked to accomplish."
+    },
+    "21.2.4": {
+      "word": "شِبلاهُ",
+      "head": "شِبل",
+      "root": "ش ب ل",
+      "meaning": "His two cubs: the sons of Sa'id, Abu Isa and Abu Salih, likened to young lions."
+    },
+    "22.1.4": {
+      "word": "بِالرِّفاقِ",
+      "head": "رِفاق",
+      "root": "ر ف ق",
+      "meaning": "Travelling companies from whom news might be sought."
+    },
+    "22.2.1": {
+      "word": "جارٌ",
+      "head": "جار",
+      "root": "ج و ر",
+      "meaning": "A neighbour under a group's protection. Cairo prints “guest”; the recording supports the critical text."
+    },
+    "22.2.2": {
+      "word": "لِمَذحِجَ",
+      "head": "مَذحِج",
+      "meaning": "Madhhij: a South Arabian tribal grouping to which al-Sayrafi relates the patrons."
+    },
+    "22.2.4": {
+      "word": "مَثواهُ",
+      "head": "مَثوى",
+      "root": "ث و ي",
+      "meaning": "His place of lodging."
+    },
+    "23.1.3-4": {
+      "word": "عَلِقَت يَدي",
+      "head": "عَلِقَ",
+      "root": "ع ل ق",
+      "meaning": "“My hand clung”: a figure for attaching oneself to patrons and relying on their help."
+    },
+    "23.1.5-6": {
+      "word": "اِبنَي صاعِدٍ",
+      "head": "اِبنا صاعِد",
+      "meaning": "Sa'id's two sons: Abu Isa al-Ala' and Abu Salih, identified in al-Sayrafi's note."
+    },
+    "23.2.3": {
+      "word": "وَأَخاهُ",
+      "head": "أَخ",
+      "root": "أ خ و",
+      "meaning": "His brother: Abdun ibn Makhlad, described as a monk in al-Sayrafi's note."
+    },
+    "24.1.3": {
+      "word": "أَغشاهُم",
+      "head": "غَشِيَ",
+      "root": "غ ش ي",
+      "meaning": "I visit or approach most often."
+    },
+    "24.1.4": {
+      "word": "بِهِ",
+      "meaning": "With what is right. Cairo has “for it”; the performed b is supported by the transcripts and the equal-window comparison."
+    },
+    "24.2.3": {
+      "word": "تَغشاهُ",
+      "head": "غَشِيَ",
+      "root": "غ ش ي",
+      "meaning": "You visit or associate with. Cairo has the third person; the independent comparisons support the second person here."
+    },
+    "25.2.1": {
+      "word": "أَعراقُهُ",
+      "head": "عِرق",
+      "root": "ع ر ق",
+      "meaning": "The tree's roots, standing for the family's ancestry."
+    },
+    "25.2.4": {
+      "word": "جَناهُ",
+      "head": "جَنى",
+      "root": "ج ن ي",
+      "meaning": "Its fruit, what is gathered from it."
+    },
+    "26.1.2-3": {
+      "word": "أَبو عيسى",
+      "head": "أَبو عيسى",
+      "meaning": "Abu Isa: al-Ala' ibn Sa'id ibn Makhlad, now singled out after the praise of his father and family."
+    },
+    "26.1.4": {
+      "word": "تَضَمَّنَ",
+      "head": "تَضَمَّنَ",
+      "root": "ض م ن",
+      "meaning": "Undertook, promised to perform."
+    },
+    "26.1.5": {
+      "word": "أَسوَ",
+      "head": "أَسو",
+      "root": "أ س و",
+      "meaning": "Healing, repairing harm or offering consolation; not aswa', “worse.”"
+    },
+    "26.2.2": {
+      "word": "الخُطوبُ",
+      "head": "خَطب",
+      "root": "خ ط ب",
+      "meaning": "Grave misfortunes and calamities."
+    },
+    "27.1.3": {
+      "word": "العَلاءَ",
+      "head": "العَلاء",
+      "meaning": "Al-Ala': Abu Isa's personal name, meaning loftiness or high standing."
+    },
+    "27.2.5": {
+      "word": "عُلاهُ",
+      "head": "عُلا",
+      "root": "ع ل و",
+      "meaning": "His eminence; the meaning of his name is applied to his character."
+    },
+    "28.2.2": {
+      "word": "تَبَغّى",
+      "head": "تَبَغّى",
+      "root": "ب غ ي",
+      "meaning": "Seek, with one of the two initial t sounds of tatabaghgha omitted. This is a different form from the verb in the first half."
+    },
+    "28.2.4": {
+      "word": "تَرى",
+      "head": "رَأى",
+      "root": "ر أ ي",
+      "meaning": "See or find. The printed page and studio card have the active vowel; a slight acoustic preference for the passive is inconclusive, so the performed vowel remains qualified."
+    },
+    "28.2.5": {
+      "word": "شَرواهُ",
+      "head": "شَروى",
+      "root": "ش ر و",
+      "meaning": "His equal, his counterpart."
+    },
+    "29.1.2-3": {
+      "word": "بادي فِعلِهِ",
+      "head": "بادي الفِعل",
+      "meaning": "“The beginning of his deed”: his first display of generosity."
+    },
+    "29.1.4": {
+      "word": "وَتَلِيُّهُ",
+      "head": "تَلِيّ",
+      "root": "ت ل و",
+      "meaning": "What follows; the later deed after the first."
+    },
+    "30.1.1": {
+      "word": "أَحمى",
+      "head": "أَحمى",
+      "root": "ح م ي",
+      "meaning": "Made forbidden ground, barring him from shameful actions."
+    },
+    "31.1.2": {
+      "word": "الدَّنِيَّةَ",
+      "head": "دَنِيَّة",
+      "root": "د ن و",
+      "meaning": "A base or dishonourable deed."
+    },
+    "31.1.5": {
+      "word": "مُؤَثِّراً",
+      "head": "مُؤَثِّر",
+      "root": "أ ث ر",
+      "meaning": "The photographed text has mu'aththir, with doubled th. Its construction here is unclear; the explanation follows the context of avoiding baseness, without treating either reporting or being affected as an established lexical gloss."
+    },
+    "31.2.1": {
+      "word": "بِسَماعِها",
+      "head": "سَماع",
+      "root": "س م ع",
+      "meaning": "On hearing of it. Cairo and the studio card use l; the transcripts and independent phone decoding support the performed b."
+    },
+    "31.2.3": {
+      "word": "الأَوّاهُ",
+      "head": "أَوّاه",
+      "root": "أ و ه",
+      "meaning": "One who sighs often from tenderness, concern or reverent fear."
+    },
+    "32.2.2": {
+      "word": "يُزَيِّنَ",
+      "head": "زَيَّنَ",
+      "root": "ز ي ن",
+      "meaning": "Adorns or improves. Cairo has “governs”; the recording supports the critical text's verb."
+    },
+    "33.1.3-4": {
+      "word": "مُنقَطِعَ القَرينِ",
+      "head": "مُنقَطِع القَرين",
+      "meaning": "“Cut off from a peer”: without an equal."
+    },
+    "33.2.4": {
+      "word": "مُشاكِلاً",
+      "head": "مُشاكِل",
+      "root": "ش ك ل",
+      "meaning": "A match or counterpart, someone comparable to another."
+    },
+    "34.1.2": {
+      "word": "التَّوَحُّدُ",
+      "head": "تَوَحُّد",
+      "root": "و ح د",
+      "meaning": "Standing alone without an equal. Cairo uses a synonym; the recording supports this word."
+    },
+    "34.2.3": {
+      "word": "الضُّرَباءُ",
+      "head": "ضَريب",
+      "root": "ض ر ب",
+      "meaning": "Equals, peers. The decoders alternate between d and z-like emphatic consonants; the editions and card support this word, while the precise articulation remains uncertain."
+    },
+    "35.1.2-3": {
+      "word": "الطَّرفُ تَرجِعُهُ",
+      "head": "الطَّرف",
+      "root": "ط ر ف",
+      "meaning": "“The glance you turn back”: a figure for a very brief interval."
+    },
+    "35.2.1": {
+      "word": "أُكرومَةٍ",
+      "head": "أُكرومَة",
+      "root": "ك ر م",
+      "meaning": "A noble act, a generous deed."
+    },
+    "36.1.1": {
+      "word": "نَحوي",
+      "head": "حَوى",
+      "root": "ح و ي",
+      "meaning": "We gather or gain; a first-person plural verb, not “towards me.”"
+    },
+    "36.1.2": {
+      "word": "بِسُؤدُدِهِ",
+      "head": "سُؤدُد",
+      "root": "س أ د",
+      "meaning": "His honour and leading standing among his people."
+    },
+    "36.2.2": {
+      "word": "يَطوعُ",
+      "head": "طاعَ",
+      "root": "ط و ع",
+      "meaning": "Comes readily, yields to their needs. The simple form is supported by the printed text and sound comparison."
+    },
+    "36.2.4": {
+      "word": "وَطَوراً",
+      "head": "طَور",
+      "root": "ط و ر",
+      "meaning": "And at another time. Cairo uses a different expression with the same sense."
+    },
+    "36.2.5": {
+      "word": "جاهُ",
+      "head": "جاه",
+      "root": "و ج ه",
+      "meaning": "Influence and social standing through which he can help others."
+    },
+    "37.1.4-5": {
+      "word": "يَعتَقِدُ الثَّرى",
+      "head": "اِعتَقَدَ",
+      "root": "ع ق د",
+      "meaning": "Binds the damp earth together with water; not belief or opinion."
+    },
+    "37.2.1": {
+      "word": "خَلفٌ",
+      "head": "خَلف",
+      "root": "خ ل ف",
+      "meaning": "The rear of the main cloud mass, set against the region before it."
+    },
+    "37.2.2-3": {
+      "word": "لِمُعظَمِ مُزنِهِ",
+      "head": "مُعظَم المُزن",
+      "meaning": "“The main mass of its rainclouds”: the greatest body of rain-bearing cloud."
+    },
+    "37.2.4": {
+      "word": "وَتُجاهُ",
+      "head": "تُجاه",
+      "root": "و ج ه",
+      "meaning": "The region facing it. Both initial vowels are established; u is retained from the independent phone evidence, with only a small acoustic scoring margin."
+    }
+  }
+}

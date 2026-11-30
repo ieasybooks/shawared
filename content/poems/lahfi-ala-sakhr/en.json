@@ -1,0 +1,337 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My grief for Sakhr, as I remember him",
+  "intro": "Al-Khansa mourns her brother Sakhr through the generosity and protection his family and people have lost. She moves from grief to his help for those in need, then joins his self-restraint to his courage in battle. The closing verse makes his death the measure that renders later losses easier to bear. The recording follows all twelve verses in Dar Sadir’s order; Abu Suwaylim’s critical edition prints eight in the main text and quotes the last four from other sources in its apparatus.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My grief for Sakhr, as I remember him:",
+        "so many gifts of his kindness now gone."
+      ],
+      "sharh": "Her grief begins with what others have lost through Sakhr’s death. His generosity gave her brother a public role, so his absence is felt beyond the family."
+    },
+    "2": {
+      "translation": [
+        "My grief for Sakhr: he was a safeguard",
+        "for his ally whenever his sandal slipped."
+      ],
+      "sharh": "The slipping sandal represents a misfortune or failure. Sakhr protected people bound to him by kinship or alliance when their own footing failed."
+    },
+    "3": {
+      "translation": [
+        "He comes back to his ally with compassion",
+        "when other allies abandon their brother."
+      ],
+      "sharh": "His loyalty is tested when others withdraw their help. Calling the abandoned man their brother makes their failure of solidarity sharper."
+    },
+    "4": {
+      "translation": [
+        "Whenever an empty hand came to you,",
+        "seeking a gift from your cloud, it was drenched."
+      ],
+      "sharh": "An outstretched hand stands for the person asking for help. The rain image gives material generosity a life-restoring force; the hand receives the water it seeks."
+    },
+    "5": {
+      "translation": [
+        "For many a choking man, Ibn Amr loosened the noose",
+        "and the grief veiling his face, until it cleared."
+      ],
+      "sharh": "Distress is both a tightening noose and a covering over the face. Sakhr relieves it; the verse need not describe a literal strangling or execution."
+    },
+    "6": {
+      "translation": [
+        "Many a woman in the camp, without his gift,",
+        "could not have left her family the next morning."
+      ],
+      "sharh": "His generosity makes another person’s departure possible. Cheikho and Abu Suwaylim understand this as assistance with marriage payments, enabling a bride to leave her family."
+    },
+    "7": {
+      "translation": [
+        "You were our livelihood and a cloud’s shade,",
+        "pouring bounty whenever we wished."
+      ],
+      "sharh": "The cloud gives shelter as well as rain. Both parts of the image describe dependable care, with “livelihood” following the recorded reading rather than the other edition’s “rain.”"
+    },
+    "8": {
+      "translation": [
+        "A young man of deep-rooted restraint and deliberation,",
+        "when a gust of rashness loosened the sitting-bands."
+      ],
+      "sharh": "Seated men could bind their knees to their bodies with a cloth. Undoing that band suggests jumping up in anger; his self-command holds when others lose theirs."
+    },
+    "9": {
+      "translation": [
+        "Whenever he charged, he was first to strike;",
+        "the horses never saw him without shuddering."
+      ],
+      "sharh": "His restraint does not mean reluctance in battle. The horses’ shuddering makes his fearsome presence visible, extending the warriors’ fear to their mounts."
+    },
+    "10": {
+      "translation": [
+        "He wins vengeance, and wealth does not pass him by;",
+        "a man like my brother brings joy to the eye."
+      ],
+      "sharh": "The successful fighter also gains material means. The second half turns from achievement to affection through the idiom of an eye cooled by happiness."
+    },
+    "11": {
+      "translation": [
+        "If they seek vengeance, he avenges their wrongs,",
+        "and stands firm to protect them when the horses flee."
+      ],
+      "sharh": "He serves his people both in pursuing their claims and in covering a retreat. Cheikho explains the difficult phrase about their blood-feuds as winning redress for them."
+    },
+    "12": {
+      "translation": [
+        "No loss befalls me after him",
+        "but remembering him brings relief and clears the grief."
+      ],
+      "sharh": "Remembering the greater loss makes later sorrows easier to bear. The consolation concerns those later troubles; it does not mean that she has forgotten or ceased mourning Sakhr."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "لَهفي",
+      "meaning": "Grief and anguished regret over what has been lost.",
+      "head": "لَهف",
+      "root": "ل ه ف"
+    },
+    "1.1.3": {
+      "word": "صَخرٍ",
+      "meaning": "Sakhr ibn Amr ibn al-Sharid, of Sulaym: al-Khansa’s brother, mourned in many of her poems.",
+      "head": "صَخر"
+    },
+    "1.2.1": {
+      "word": "نَوافِلَ",
+      "meaning": "An additional gift or freely given bounty; this is not the later familiar sense of an optional prayer.",
+      "head": "نافِلَة",
+      "root": "ن ف ل"
+    },
+    "1.2.3": {
+      "word": "مَعروفِهِ",
+      "meaning": "Kindness and benefaction, including material gifts and practical help.",
+      "head": "المَعروف",
+      "root": "ع ر ف"
+    },
+    "2.1.6": {
+      "word": "عِصمَةً",
+      "meaning": "Protection or a safeguard on which someone in danger can rely.",
+      "head": "عِصمَة",
+      "root": "ع ص م"
+    },
+    "2.2.1": {
+      "word": "لِمَولاهُ",
+      "meaning": "Mawla: a kinsman, ally or person joined by a bond of protection; it does not necessarily mean a master here.",
+      "head": "المَولى",
+      "root": "و ل ي"
+    },
+    "2.2.2-5": {
+      "word": "إِن نَعلٌ بِمَولاهُ زَلَّتِ",
+      "meaning": "“His sandal slipped”: an image of falling into trouble. The performance has conditional “if/whenever,” as in Dar Sadir; another transmission has “when.”",
+      "head": "زَلَّت بِهِ النَّعل",
+      "root": "ز ل ل"
+    },
+    "3.1.1": {
+      "word": "يَعودُ",
+      "meaning": "Returns to someone with kindness or help; the phrase describes giving aid, not merely visiting again.",
+      "head": "عادَ",
+      "root": "ع و د"
+    },
+    "3.1.5": {
+      "word": "بِرَأفَةٍ",
+      "meaning": "Tender compassion that moves someone to relieve another’s need.",
+      "head": "رَأفَة",
+      "root": "ر أ ف"
+    },
+    "4.1.5": {
+      "word": "عَديمَةٌ",
+      "meaning": "Poor or without means. The empty hand stands for the person seeking help. The text retains the nominative adjective; the recorded case ending is unclear, and an accusative describing the hand’s condition is also possible.",
+      "head": "عَديم",
+      "root": "ع د م"
+    },
+    "4.2.1": {
+      "word": "تُرَجّي",
+      "meaning": "Hopes or looks for a gift; the hope belongs to the person represented by the hand.",
+      "head": "رَجّى",
+      "root": "ر ج و"
+    },
+    "4.2.2": {
+      "word": "نَوالاً",
+      "meaning": "A gift, bounty or generous giving.",
+      "head": "نَوال",
+      "root": "ن و ل"
+    },
+    "4.2.4": {
+      "word": "سَحابِكَ",
+      "meaning": "“Your cloud”: an image of generosity pouring like rain. The performance and Dar Sadir have this image; the Ibn al-Sikkit recension instead repeats the noun for bounty.",
+      "head": "السَّحاب",
+      "root": "س ح ب"
+    },
+    "4.2.5": {
+      "word": "بُلَّتِ",
+      "meaning": "Was wetted or drenched: the passive refers to the hand, which receives his gift.",
+      "head": "بَلَّ",
+      "root": "ب ل ل"
+    },
+    "5.1.1": {
+      "word": "وَمُختَنِقٍ",
+      "meaning": "Someone choking; here, a person overwhelmed by distress. The construction introduces another of the many people he helped.",
+      "head": "مُختَنِق",
+      "root": "خ ن ق"
+    },
+    "5.1.2": {
+      "word": "راخى",
+      "meaning": "Loosened or slackened something taut, as one loosens a rope.",
+      "root": "ر خ و"
+    },
+    "5.1.3-4": {
+      "word": "اِبنُ عَمرٍو",
+      "meaning": "Ibn Amr: Sakhr, named through his father Amr, who was also al-Khansa’s father.",
+      "head": "اِبن عَمرو"
+    },
+    "5.1.5": {
+      "word": "خِناقَهُ",
+      "meaning": "A noose or something that tightens around the throat, used here for stifling distress.",
+      "head": "خِناق",
+      "root": "خ ن ق"
+    },
+    "5.2.1": {
+      "word": "وَغُمَّتَهُ",
+      "meaning": "Trouble and distress, imagined as a covering that obscures the face or clouds perception.",
+      "head": "غُمَّة",
+      "root": "غ م م"
+    },
+    "6.1.1": {
+      "word": "وَظاعِنَةٍ",
+      "meaning": "A departing woman. Cheikho and Abu Suwaylim understand her as a bride leaving her family, whose marriage Sakhr helped finance.",
+      "head": "ظاعِنَة",
+      "root": "ظ ع ن"
+    },
+    "6.1.3": {
+      "word": "الحَيِّ",
+      "meaning": "The tribal group or its encampment, rather than simply a modern town district.",
+      "head": "الحَيّ",
+      "root": "ح ي ي"
+    },
+    "6.2.1-2": {
+      "word": "غَداةَ غَدٍ",
+      "meaning": "“The next morning.” The recording and Dar Sadir have “tomorrow”; the Ibn al-Sikkit recension has “when she departed.” Cheikho regards the shorter wording as a copying error. The edition preserves the intelligible performed wording and states that objection.",
+      "head": "غَداة غَد"
+    },
+    "6.2.6": {
+      "word": "اِستَقَلَّتِ",
+      "meaning": "Set out or departed, rather than gaining political independence.",
+      "head": "اِستَقَلَّ",
+      "root": "ق ل ل"
+    },
+    "7.1.3": {
+      "word": "عَيشاً",
+      "meaning": "Livelihood and the means of living. The recording agrees with Dar Sadir; Ibn al-Sikkit and Cheikho have “rain,” extending the cloud image.",
+      "head": "عَيش",
+      "root": "ع ي ش"
+    },
+    "7.1.4-5": {
+      "word": "وَظِلَّ رَبابَةٍ",
+      "meaning": "“A cloud’s shade”: shelter as well as approaching rain. Rababa here is a cloud, not the stringed instrument of the same name.",
+      "head": "ظِلّ رَبابَة",
+      "root": "ر ب ب"
+    },
+    "7.2.5": {
+      "word": "اِستَهَلَّتِ",
+      "meaning": "Began pouring rain, an image of abundant giving.",
+      "head": "اِستَهَلَّ",
+      "root": "ه ل ل"
+    },
+    "8.1.4-5": {
+      "word": "حِلمٍ أَصيلٍ",
+      "meaning": "Deep-rooted self-command, opposed to rashness; hilm here is not a dream.",
+      "head": "حِلم أَصيل"
+    },
+    "8.1.6": {
+      "word": "وَتُؤَدَةٍ",
+      "meaning": "Deliberation and composure: acting without a rash rush.",
+      "head": "تُؤَدَة",
+      "root": "و أ د"
+    },
+    "8.2.3": {
+      "word": "الحُبى",
+      "meaning": "A cloth or turban bound around the back and knees to support a seated person. Undoing it suggests standing up. Both initial vowels of the plural are transmitted; the performance favours u.",
+      "head": "حُبوَة",
+      "root": "ح ب و"
+    },
+    "8.2.5-6": {
+      "word": "طائِفِ الجَهلِ",
+      "meaning": "“A gust of rashness”: a passing fit of anger or hot-headed pride, not a lack of information.",
+      "head": "طائِف الجَهل"
+    },
+    "9.1.2": {
+      "word": "كَرَّ",
+      "meaning": "Charged at the enemy or renewed an attack.",
+      "root": "ك ر ر"
+    },
+    "9.1.6": {
+      "word": "طاعِنٍ",
+      "meaning": "A fighter thrusting with a spear; being first expresses courage in attack.",
+      "head": "طاعِن",
+      "root": "ط ع ن"
+    },
+    "9.2.5": {
+      "word": "اِقشَعَرَّتِ",
+      "meaning": "Shuddered, with the skin contracting in fear. The horses themselves react to his presence.",
+      "head": "اِقشَعَرَّ",
+      "root": "ق ش ع ر"
+    },
+    "10.1.5": {
+      "word": "يُخطِهِ",
+      "meaning": "Passed someone by or missed him. The verb’s hamza is lightened here: wealth does not fail to reach him. The recording retains the pronoun h; it does not turn the following wealth into the object of “he errs.”",
+      "head": "أَخطَأَ",
+      "root": "خ ط أ"
+    },
+    "10.1.6": {
+      "word": "الغِنى",
+      "meaning": "Wealth or sufficient means to be free from want.",
+      "root": "غ ن ي"
+    },
+    "10.2.5-6": {
+      "word": "العَينُ قَرَّتِ",
+      "meaning": "“The eye grew cool with him”: an idiom for happiness and contentment in someone.",
+      "head": "قَرَّت بِهِ العَين",
+      "root": "ق ر ر"
+    },
+    "11.1.3": {
+      "word": "وِتراً",
+      "meaning": "A blood-debt or wrong for which vengeance is sought; both initial vowels are transmitted.",
+      "head": "وِتر",
+      "root": "و ت ر"
+    },
+    "11.1.4-5": {
+      "word": "بَدا بِتِراتِهِم",
+      "meaning": "“He answered their blood-feuds”: tirat is the plural of a wrong or blood-debt. Cheikho explains the phrase as winning redress for his people."
+    },
+    "12.1.2": {
+      "word": "أُرَزّا",
+      "meaning": "Was afflicted with losses. The passive verb has a doubled z and its final hamza is eased to a long a. The doubled consonant appears in Dar Sadir and the studio card; the eased form fits the metre.",
+      "head": "رَزَّأَ",
+      "root": "ر ز أ"
+    },
+    "12.1.4": {
+      "word": "بِرَزِيَّةٍ",
+      "meaning": "A grievous loss or calamity, especially bereavement.",
+      "head": "رَزِيَّة",
+      "root": "ر ز أ"
+    },
+    "12.2.1": {
+      "word": "فَأَذكُرَهُ",
+      "meaning": "Recalled or brought to mind. The recording favours a after r, a permissible construction following the negative statement; Dar Sadir prints u.",
+      "head": "ذَكَرَ",
+      "root": "ذ ك ر"
+    },
+    "12.2.3-4": {
+      "word": "سَلَت وَتَجَلَّتِ",
+      "meaning": "The self finds relief and the later sorrow clears. Remembering Sakhr makes subsequent losses seem smaller; it does not erase grief for him. The performance follows Dar Sadir’s “and cleared”; Cheikho instead has “so cleared.”",
+      "head": "سَلا وَتَجَلّى"
+    }
+  }
+}

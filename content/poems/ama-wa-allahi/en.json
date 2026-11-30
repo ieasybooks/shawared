@@ -1,0 +1,319 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Abu al-Atahiya, Faisal and Al-Anwar al-zahiya, with al-Dinawari's report"
+  },
+  "title": "By God, wrongdoing is a disgrace",
+  "intro": "Al-Dinawari reports that Abu al-Atahiya wrote the opening on his prison wall under al-Rashid; Faisal records other versions of the story. The poem appeals against injustice before turning its admonition upon someone who criticises others and overlooks his own faults. Sleep, deep water and a mauling beast expose the dangers concealed by heedlessness, and the ending links conduct with habit. Abd al-Rahman al-Humayn performs Faisal's sixteen bayts, without the three appended in the Beirut printing.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "By God, wrongdoing is a disgrace;",
+        "the wrongdoer is always the oppressor."
+      ],
+      "sharh": "The oath denies that power can turn a wrong into a right. The opening establishes responsibility before transferring the dispute to a court beyond worldly authority."
+    },
+    "2": {
+      "translation": [
+        "We go to the Judge of Judgement Day;",
+        "before God the adversaries will gather."
+      ],
+      "sharh": "Earthly opponents become parties before the same judge. The promise of a shared appearance answers the unequal power implied by the opening complaint."
+    },
+    "3": {
+      "translation": [
+        "For a purpose the nights have changed;",
+        "for a purpose the stars have been appointed."
+      ],
+      "sharh": "Changing nights and the ordered stars place the dispute within a larger account of time and purpose. The passive verb in the second half makes the stars subject to appointment, not independent governors."
+    },
+    "4": {
+      "translation": [
+        "At the reckoning, when we meet, you will learn",
+        "who is to blame before God tomorrow."
+      ],
+      "sharh": "“Tomorrow” brings the future reckoning close. The speaker appeals to a judgement both opponents must face, rather than simply declaring worldly victory."
+    },
+    "5": {
+      "translation": [
+        "Some will lose the respite",
+        "this world affords, and sorrows too will end."
+      ],
+      "sharh": "Death ends worldly respite as well as worldly troubles. The balance prepares the turn from accusing another person to examining one's own conduct."
+    },
+    "6": {
+      "translation": [
+        "You blame others for folly, while you yourself",
+        "are greater in folly than those you blame."
+      ],
+      "sharh": "The critic condemns in others a fault he displays more strongly himself. The contrast makes self-examination a condition of credible moral criticism."
+    },
+    "7": {
+      "translation": [
+        "You seek right conduct without forbearance,",
+        "yet those who act rightly possess sound judgement."
+      ],
+      "sharh": "Hilm joins restraint with reason; its plural hulum can mean sound minds or judgement. The repeated root links the wish to be righteous with the discipline needed to act so."
+    },
+    "8": {
+      "translation": [
+        "You sleep, but deaths have not slept over you;",
+        "wake to mortality, you heavy sleeper."
+      ],
+      "sharh": "Death is personified as a watcher who does not share the sleeper's rest. The call to wake concerns awareness and preparation, not a literal ban on sleep."
+    },
+    "9": {
+      "translation": [
+        "Tomorrow you die, with your eyes still content,",
+        "swimming in the deep waters of heedlessness."
+      ],
+      "sharh": "Contentment of the eyes is an idiom for being untroubled. Set beside deep water, that ease becomes precarious rather than reassuring."
+    },
+    "10": {
+      "translation": [
+        "You turn from extinction while you are passing away;",
+        "no living being endures in this world."
+      ],
+      "sharh": "Distraction cannot suspend the process it ignores. The second half widens a personal accusation into a condition shared by all living beings."
+    },
+    "11": {
+      "translation": [
+        "You seek eternity in the dwelling of deaths;",
+        "how many before you sought what you seek."
+      ],
+      "sharh": "The wish for permanence is placed inside a world defined by mortality. Repeating “seek” makes the present desire resemble the failed hopes of predecessors."
+    },
+    "12": {
+      "translation": [
+        "Ask the days about peoples who have passed;",
+        "the landmarks and the traces will tell you."
+      ],
+      "sharh": "Ruins become witnesses able to answer a question addressed to time. Their survival records the absence of the people who once occupied them."
+    },
+    "13": {
+      "translation": [
+        "You never escape a time that bites;",
+        "your heart bears wounds from its claws."
+      ],
+      "sharh": "Time becomes a mauling beast. Its claws leave wounds in the heart, giving emotional suffering the visible marks of a physical attack."
+    },
+    "14": {
+      "translation": [
+        "When you say, “I have driven a sorrow away,”",
+        "it passes, and fresh sorrows branch from it."
+      ],
+      "sharh": "One grief becomes the root of several others. The branching image challenges the expectation that removing a single trouble will provide lasting release."
+    },
+    "15": {
+      "translation": [
+        "Fair dealing brings no living person low;",
+        "oppression gives the oppressor no true honour."
+      ],
+      "sharh": "The poem returns to its opening accusation through a pair of reversals. Justice is not humiliation, and the power to oppress is not itself honour."
+    },
+    "16": {
+      "translation": [
+        "A habitual doer keeps to his accustomed course;",
+        "habits, my friend, are hard to leave."
+      ],
+      "sharh": "Habit gives conduct continuity. The close makes the preceding warnings practical: approving an admonition is insufficient if the familiar pattern remains unchanged."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "لومُ",
+      "head": "لُؤم",
+      "root": "ل أ م",
+      "meaning": "Baseness or disgrace; the printed and performed lum eases the hamza of lu'm. Other versions have shu'm, “ill omen”."
+    },
+    "1.2.5": {
+      "word": "الظَّلومُ",
+      "head": "الظَّلوم",
+      "root": "ظ ل م",
+      "meaning": "One given to oppression; an intensive form of “wrongdoer”."
+    },
+    "2.1.2": {
+      "word": "دَيّانِ",
+      "head": "دَيّان",
+      "root": "د ي ن",
+      "meaning": "The Judge who requites people for their deeds. The final consonant is unclear in this recording and decodes as l; the edition retains the attested divine title with n."
+    },
+    "2.2.4": {
+      "word": "الخُصومُ",
+      "head": "خُصوم",
+      "root": "خ ص م",
+      "meaning": "Adversaries or opposing parties in a dispute."
+    },
+    "3.1.3": {
+      "word": "تَصَرَّفَتِ",
+      "head": "تَصَرَّف",
+      "root": "ص ر ف",
+      "meaning": "Changed or passed through successive conditions."
+    },
+    "3.2.3": {
+      "word": "تُوُلِّيَتِ",
+      "head": "تُوُلِّيَ",
+      "root": "و ل ي",
+      "meaning": "Were placed under divine ordering; Faisal explicitly explains the passive vocalisation in his apparatus."
+    },
+    "4.2.5": {
+      "word": "المَلومُ",
+      "head": "مَلوم",
+      "root": "ل و م",
+      "meaning": "The person deserving blame or reproach."
+    },
+    "5.1.2": {
+      "word": "التَّرَوُّحُ",
+      "head": "تَرَوُّح",
+      "root": "ر و ح",
+      "meaning": "Seeking or finding respite, relief from the pressures of worldly life."
+    },
+    "6.1.3": {
+      "word": "السَّفاهِ",
+      "head": "سَفاه",
+      "root": "س ف ه",
+      "meaning": "Folly, rashness or irresponsible conduct."
+    },
+    "6.2.1-2": {
+      "word": "أَجَلُّ سَفاهَةً",
+      "head": "أَجَلّ سَفاهَة",
+      "meaning": "Greater in folly; the comparative means “greater”, without praise here."
+    },
+    "7.1.4": {
+      "word": "حِلمٍ",
+      "head": "حِلم",
+      "root": "ح ل م",
+      "meaning": "Forbearance, self-control and deliberation under provocation."
+    },
+    "7.2.4": {
+      "word": "حُلومُ",
+      "head": "حُلوم",
+      "root": "ح ل م",
+      "meaning": "Sound minds or judgement; the root also recalls forbearance in the first half."
+    },
+    "8.1.5": {
+      "word": "المَنايا",
+      "head": "مَنايا",
+      "root": "م ن ي",
+      "meaning": "Deaths, or the appointed causes of death; plural of maniyya."
+    },
+    "8.2.4": {
+      "word": "نَؤومُ",
+      "head": "نَؤوم",
+      "root": "ن و م",
+      "meaning": "A heavy or frequent sleeper, used here for someone heedless of mortality."
+    },
+    "9.1.4-5": {
+      "word": "قَريرُ عَينٍ",
+      "head": "قَرير عَين",
+      "meaning": "“Cool of eye”: content and untroubled, here through heedlessness."
+    },
+    "9.2.4": {
+      "word": "لُجَجٍ",
+      "head": "لُجَج",
+      "root": "ل ج ج",
+      "meaning": "Deep expanses of water, plural of lujja."
+    },
+    "9.2.5": {
+      "word": "تَعومُ",
+      "head": "عامَ",
+      "root": "ع و م",
+      "meaning": "Swim or float, an image of immersion in heedlessness."
+    },
+    "10.1.1": {
+      "word": "لَهَوتَ",
+      "head": "لَها",
+      "root": "ل ه و",
+      "meaning": "Were distracted or turned away from attending to consequences."
+    },
+    "11.1.1": {
+      "word": "تَرومُ",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Seek or aim to attain."
+    },
+    "11.1.2": {
+      "word": "الخُلدَ",
+      "head": "الخُلد",
+      "root": "خ ل د",
+      "meaning": "Unending life or permanence."
+    },
+    "12.1.5": {
+      "word": "تَقَضَّت",
+      "head": "تَقَضّى",
+      "root": "ق ض ي",
+      "meaning": "Passed away or came to an end."
+    },
+    "12.2.2-3": {
+      "word": "المَعالِمُ وَالرُّسومُ",
+      "head": "مَعالِم وَرُسوم",
+      "meaning": "Landmarks and remaining traces of former peoples and their dwellings."
+    },
+    "13.1.2": {
+      "word": "تَنفَكُّ",
+      "head": "اِنفَكَّ",
+      "root": "ف ك ك",
+      "meaning": "Break free or escape; with the negative, never be rid of."
+    },
+    "13.1.5": {
+      "word": "عَقورٍ",
+      "head": "عَقور",
+      "root": "ع ق ر",
+      "meaning": "Biting or mauling, like a dangerous beast."
+    },
+    "13.2.3": {
+      "word": "مَخالِبِهِ",
+      "head": "مَخالِب",
+      "root": "خ ل ب",
+      "meaning": "The claws of predatory beasts, transferred here to time."
+    },
+    "13.2.4": {
+      "word": "كُلومُ",
+      "head": "كُلوم",
+      "root": "ك ل م",
+      "meaning": "Wounds; the injuries left in the heart by grief."
+    },
+    "14.1.5": {
+      "word": "زَجَّيتُ",
+      "head": "زَجّى",
+      "root": "ز ج و",
+      "meaning": "Drove away or sent on, used of dismissing a sorrow."
+    },
+    "14.2.2": {
+      "word": "تَشَعَّبَت",
+      "head": "تَشَعَّب",
+      "root": "ش ع ب",
+      "meaning": "Branched out or multiplied, as limbs from a tree."
+    },
+    "15.1.3": {
+      "word": "بِالإِنصافِ",
+      "head": "إِنصاف",
+      "root": "ن ص ف",
+      "meaning": "Through fairness and giving each person their due."
+    },
+    "15.2.3": {
+      "word": "بِالغَشمِ",
+      "head": "غَشم",
+      "root": "غ ش م",
+      "meaning": "Through oppression or arbitrary abuse of power."
+    },
+    "15.2.4": {
+      "word": "الغَشومُ",
+      "head": "غَشوم",
+      "root": "غ ش م",
+      "meaning": "An oppressive or overbearing person."
+    },
+    "16.1.1": {
+      "word": "وَلِلمُعتادِ",
+      "head": "مُعتاد",
+      "root": "ع و د",
+      "meaning": "Someone habituated to an action, continuing along an accustomed course."
+    },
+    "16.2.4": {
+      "word": "لُزومُ",
+      "head": "لُزوم",
+      "root": "ل ز م",
+      "meaning": "Persistence or attachment that is difficult to break."
+    }
+  }
+}

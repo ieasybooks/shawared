@@ -1,0 +1,280 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "She spends the night reproaching me over Thadiq",
+  "intro": "Both the Mufaddaliyyat and the Asma’iyyat attribute these ten verses about the horse Thadiq to Hajib ibn Habib al-Asadi. The Mufaddaliyyat’s editors explain his companion’s insistence on selling through the household’s need and rising horse prices. His answer makes the horse’s courage, build, sure footing and lasting speed reasons to keep him. The recording contains all ten verses in the anthologies’ order; the edition follows their attribution while recording the competing reports.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "She spends the night reproaching me over Thadiq,",
+        "wanting him sold; my refusal has grown firm."
+      ],
+      "sharh": "She urges him to sell his horse. The possessive in “her disobedience” means his disobedience to her, as al-Jawhari explains, rather than her refusal to obey him."
+    },
+    "2": {
+      "translation": [
+        "Your whispered pleas about Thadiq",
+        "and your open ones are all the same to me."
+      ],
+      "sharh": "Neither private persuasion nor openly voiced reproach will win him over. His answer shifts the argument from how she asks to what makes the horse worth keeping."
+    },
+    "3": {
+      "translation": [
+        "She says, “Bring us relief through him;",
+        "I see that horses’ prices have risen.”"
+      ],
+      "sharh": "The editors of the Mufaddaliyyat understand a household pressed by poverty. Higher horse prices make selling attractive to her, while his reply will describe qualities that money cannot replace."
+    },
+    "4": {
+      "translation": [
+        "I say, “Do you not know that he",
+        "is noble in the charge, a well-built horse?”"
+      ],
+      "sharh": "The Mufaddaliyyat commentary explains the first quality through his charge against enemies and the second through his substantial build. The reply turns a saleable possession into a source of protection."
+    },
+    "5": {
+      "translation": [
+        "A bay, tightly wound upon a single breath,",
+        "long in the legs, with no flesh weighing them down."
+      ],
+      "sharh": "The commentary compares his compact body to a twisted rope, drawn in as though after an exhalation. Substantial muscle in the body and lean legs are complementary marks of fitness."
+    },
+    "6": {
+      "translation": [
+        "You see him bold among the horses",
+        "when the ropes that pair them snap."
+      ],
+      "sharh": "The ropes join horses in pairs. Their breaking turns the description from a still body to strength and courage displayed when the animals move freely."
+    },
+    "7": {
+      "translation": [
+        "They press forward like sandgrouse coming to drink",
+        "in Oman, though spears are levelled towards them."
+      ],
+      "sharh": "The rush towards battle becomes a flock’s eager approach to water. The Mufaddaliyyat explains the difficult passive verb as spears being directed or levelled; another transmitted reading pictures them filling the horizon."
+    },
+    "8": {
+      "translation": [
+        "Long of rein, seldom stumbling,",
+        "with a full, well-fleshed back."
+      ],
+      "sharh": "Long reins suggest a long, high neck. The Arabic word for stumbling crosses the division between the two halves; the translation keeps its sense together while the displayed text preserves that division."
+    },
+    "9": {
+      "translation": [
+        "I say, “Do you not know that he",
+        "is handsome to behold, splendid in appearance?”"
+      ],
+      "sharh": "The repeated question returns the description to their conversation. The final adjective intensifies his beauty; it does not name a person."
+    },
+    "10": {
+      "translation": [
+        "He gains speed under the leg after a long run,",
+        "surging on, with all the leg’s demands fulfilled."
+      ],
+      "sharh": "The Mufaddaliyyat commentary takes the prolonged effort as sustained running: pressure from the rider’s leg still brings fresh speed. The verb describes an increase in speed here, rather than a stop to rest."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "ثادِقٍ",
+      "meaning": "Thadiq, Hajib’s horse; the name belongs to a root associated with pouring rain.",
+      "head": "ثادِق"
+    },
+    "1.2.1": {
+      "word": "لِيُشرى",
+      "meaning": "Sold. The passive here means that the horse should be sold to raise money.",
+      "head": "شَرى",
+      "root": "ش ر ي"
+    },
+    "1.2.3": {
+      "word": "جَدَّ",
+      "meaning": "Became firm or earnest.",
+      "root": "ج د د"
+    },
+    "1.2.4": {
+      "word": "عِصيانُها",
+      "meaning": "Disobedience or refusal. Al-Jawhari explains the phrase as “my disobedience to her”; she is its object, not its agent.",
+      "head": "عِصيان",
+      "root": "ع ص ي"
+    },
+    "2.1.3": {
+      "word": "نَجواكِ",
+      "meaning": "Private speech or a whispered plea, contrasted with openly voicing it.",
+      "head": "نَجوى",
+      "root": "ن ج و"
+    },
+    "2.2.3": {
+      "word": "وَإِعلانُها",
+      "meaning": "Making something public or saying it aloud; here, openly pressing the same request.",
+      "head": "إِعلان",
+      "root": "ع ل ن"
+    },
+    "3.1.2": {
+      "word": "أَغِثنا",
+      "meaning": "Brought relief in hardship; she asks him to help the household through the sale. The Asma’iyyat reads “help me” instead of the recorded “help us.”",
+      "head": "أَغاثَ",
+      "root": "غ و ث"
+    },
+    "3.2.4": {
+      "word": "ثابَ",
+      "meaning": "Increased; here, horse prices have risen.",
+      "root": "ث و ب"
+    },
+    "4.2.2": {
+      "word": "المَكَبَّةِ",
+      "meaning": "A downward charge upon the enemy, in the Mufaddaliyyat editors’ explanation. The studio card instead glosses the word as the horse’s chest.",
+      "head": "مَكَبَّة",
+      "root": "ك ب ب"
+    },
+    "4.2.3": {
+      "word": "مِبدانُها",
+      "meaning": "Substantial and well-fleshed in body; the suffix refers to horses collectively.",
+      "head": "مِبدان",
+      "root": "ب د ن"
+    },
+    "5.1.1": {
+      "word": "كُمَيتٌ",
+      "meaning": "Kumayt: a bay horse, reddish-brown with dark colouring, a colour prized in classical descriptions.",
+      "head": "كُمَيت"
+    },
+    "5.1.2": {
+      "word": "أُمِرَّ",
+      "meaning": "Twisted firmly, as a rope is twisted. The passive describes a tightly formed, compact body.",
+      "head": "أَمَرَّ",
+      "root": "م ر ر"
+    },
+    "5.1.4": {
+      "word": "زَفرَةٍ",
+      "meaning": "An exhaled breath: the horse seems drawn in around a single breath. The recording and studio card support a; the Mufaddaliyyat prints u.",
+      "head": "زَفرَة",
+      "root": "ز ف ر"
+    },
+    "5.2.2": {
+      "word": "القَوائِمِ",
+      "meaning": "A leg of a four-footed animal.",
+      "head": "قائِمَة",
+      "root": "ق و م"
+    },
+    "5.2.3": {
+      "word": "عُريانُها",
+      "meaning": "Bare or lean in the legs, without loose flesh to impede running.",
+      "head": "عُريان",
+      "root": "ع ر ي"
+    },
+    "6.2.3": {
+      "word": "تَقَطَّعَ",
+      "meaning": "Broke apart or became separated.",
+      "root": "ق ط ع"
+    },
+    "6.2.4": {
+      "word": "أَقرانُها",
+      "meaning": "A rope joining two animals together; aqran is its plural, as the studio card explains.",
+      "head": "قَرَن",
+      "root": "ق ر ن"
+    },
+    "7.1.2": {
+      "word": "يَرِدنَ",
+      "meaning": "Came to water to drink; the approach to battle is compared with that movement.",
+      "head": "وَرَدَ",
+      "root": "و ر د"
+    },
+    "7.1.4": {
+      "word": "القَطا",
+      "meaning": "Sandgrouse, desert birds that travel to watering places in flocks.",
+      "head": "قَطا"
+    },
+    "7.2.1": {
+      "word": "عُمانَ",
+      "meaning": "Oman, in the south-east of the Arabian Peninsula; the flock comes to its water.",
+      "head": "عُمان"
+    },
+    "7.2.3": {
+      "word": "سُدَّ",
+      "meaning": "Directed or levelled, in the Mufaddaliyyat editors’ interpretation. The s is supported; the card and phone trace favour u, though acoustic scoring scarcely separates u from a. Other readings give shudda or sadda, the latter describing spears filling the horizon.",
+      "head": "سَدَّ",
+      "root": "س د د"
+    },
+    "7.2.4": {
+      "word": "مُرّانُها",
+      "meaning": "Murran: spears, named after the wood used for their shafts.",
+      "head": "مُرّان"
+    },
+    "8.1.1-2": {
+      "word": "طَويلُ العِنانِ",
+      "meaning": "“Long of rein”: suggesting a long, high neck that requires longer reins.",
+      "head": "طَويل العِنان"
+    },
+    "8.1.3-4": {
+      "word": "قَليلُ العِثا",
+      "meaning": "“Seldom stumbling.” The final r of the Arabic word begins the second half; the word crosses the metrical division.",
+      "head": "قَليل العِثار"
+    },
+    "8.2.1": {
+      "word": "رِ",
+      "meaning": "The final letter and vowel of the word for stumbling, which begins in the preceding half.",
+      "head": "العِثار",
+      "root": "ع ث ر"
+    },
+    "8.2.2": {
+      "word": "خاظي",
+      "meaning": "Well-fleshed and firm, describing the strength and fullness of the horse’s back.",
+      "root": "خ ظ ي"
+    },
+    "8.2.3": {
+      "word": "الطَّريقَةِ",
+      "meaning": "The line of the back and the flesh along it, not the path on which the horse travels.",
+      "head": "طَريقَة",
+      "root": "ط ر ق"
+    },
+    "8.2.4": {
+      "word": "رَيّانُها",
+      "meaning": "Full or plump, extending the ordinary sense of being satisfied with water.",
+      "head": "رَيّان",
+      "root": "ر و ي"
+    },
+    "9.2.2": {
+      "word": "الطُّلالَةِ",
+      "meaning": "Visible appearance or outline. The commentary allows a and u; the studio card and phone trace support u, while acoustic scores do not distinguish them.",
+      "head": "طُلالَة",
+      "root": "ط ل ل"
+    },
+    "9.2.3": {
+      "word": "حُسّانُها",
+      "meaning": "Exceptionally handsome; an intensified adjective, not a person’s name here.",
+      "head": "حُسّان",
+      "root": "ح س ن"
+    },
+    "10.1.1": {
+      "word": "يَجُمُّ",
+      "meaning": "Increased or accumulated, like water gathering. Here the horse’s speed increases under urging, rather than his stopping to rest.",
+      "head": "جَمَّ",
+      "root": "ج م م"
+    },
+    "10.1.3": {
+      "word": "السّاقِ",
+      "meaning": "The rider’s leg, used to urge the horse forward.",
+      "head": "ساق",
+      "root": "س و ق"
+    },
+    "10.1.5": {
+      "word": "المِتانِ",
+      "meaning": "Sustained or prolonged running, in the Mufaddaliyyat commentary. The studio card also mentions hard ground as an alternative sense.",
+      "head": "مِتان",
+      "root": "م ت ن"
+    },
+    "10.2.1": {
+      "word": "جُموماً",
+      "meaning": "An increase or fresh gathering of strength, reinforcing the renewed surge of speed.",
+      "head": "جُموم",
+      "root": "ج م م"
+    },
+    "10.2.2-3": {
+      "word": "وَيُبلَغُ إِمكانُها",
+      "meaning": "The rider’s leg obtains the running it calls for. The recorded passive agrees with both editions; the explanation follows the Mufaddaliyyat commentary.",
+      "head": "بَلَغَ إِمكانَها"
+    }
+  }
+}

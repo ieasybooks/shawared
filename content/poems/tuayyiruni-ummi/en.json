@@ -1,0 +1,438 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Men taunt me with my mother, yet you will never see",
+  "intro": "The diwan’s transmitted account says that al-Mutalammis grew up among his mother’s people, Banu Yashkur, and answered a remark about his lineage made by Harith ibn al-Taw’am before Amr ibn Hind. He affirms both his mother and his paternal kin, arguing that nobility must be earned through conduct. Satirising his relatives would wound him too, a dilemma pictured through a hand cutting its fellow and a snake unable to strike. The recording follows the Egyptian Asma’iyyat sequence of eighteen verses; the diwan and al-Turayfi’s edition include an additional verse, and the diwan arranges the poem differently.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Men taunt me with my mother, yet you will never see",
+        "a noble man who does not act nobly."
+      ],
+      "sharh": "The taunt concerns his mother’s ancestry. His reply makes nobility depend on conduct: inherited standing alone cannot make an honourable person, as Ibn al-Sid explains."
+    },
+    "2": {
+      "translation": [
+        "Whoever has honour but fails to preserve",
+        "the good name it deserves becomes a despised wretch."
+      ],
+      "sharh": "A good name needs to be maintained by deeds. The verse develops the opening claim that ancestry gives no exemption from the demands of honour."
+    },
+    "3": {
+      "translation": [
+        "Have I another mother, if I abandon her?",
+        "God wills nothing but that I remain her son."
+      ],
+      "sharh": "The question makes the proposed rejection impossible. The old expanded form of “son” at the rhyme has the same meaning as the ordinary word."
+    },
+    "4": {
+      "translation": [
+        "Harith, if our blood were stirred together,",
+        "it would separate, no drop touching another."
+      ],
+      "sharh": "Blood becomes a visible sign of lineage. The impossible separation is a polemical boast directed at Harith, not a claim about the physical properties of blood."
+    },
+    "5": {
+      "translation": [
+        "Did you think I had withdrawn from supporting Buhtha?",
+        "I am one of them, wherever I may be."
+      ],
+      "sharh": "Residence among his mother’s kin does not cancel his paternal affiliation. The question answers the suggestion that he shifts his lineage to suit the place where he lives."
+    },
+    "6": {
+      "translation": [
+        "I belong to them; their honour is my own,",
+        "like a man guarding his nose against being cut off."
+      ],
+      "sharh": "The bodily comparison makes defence of the clan an act of self-preservation. An injury to their reputation would disfigure his own."
+    },
+    "7": {
+      "translation": [
+        "For the discerning, a staff was tapped long before today;",
+        "a person is taught only so that he may learn."
+      ],
+      "sharh": "The proverb recalls a judge alerted by a tap of a staff, though accounts disagree on his identity. It tells Harith that a hint should suffice for someone capable of understanding."
+    },
+    "8": {
+      "translation": [
+        "If you ask my origin and standing,",
+        "my people keep the fine, ear-marked camels."
+      ],
+      "sharh": "The marked ears identify valued breeding stock in the diwan commentary. That commentary rejects an alternative explanation which takes the word here to mean an outsider attached to a tribe."
+    },
+    "9": {
+      "translation": [
+        "When a tyrant turned his cheek in pride,",
+        "we straightened his crookedness until he stood upright."
+      ],
+      "sharh": "The haughty turn of the head becomes a crooked line to be corrected. The boast suggests forceful resistance without naming a particular ruler or battle."
+    },
+    "10": {
+      "translation": [
+        "Had anyone but my mother’s kin sought to belittle me,",
+        "I would have branded them above their noses."
+      ],
+      "sharh": "Satire is imagined as a permanent mark on the face. The exception for his mother’s relatives explains why his anger has not become an unrestricted attack."
+    },
+    "11": {
+      "translation": [
+        "I would be like a man cutting off his hand",
+        "with his other hand, and ending maimed."
+      ],
+      "sharh": "The injury makes the cost of attacking relatives concrete. The next verse extends the image into attempted retaliation, rather than describing an actual mutilation."
+    },
+    "12": {
+      "translation": [
+        "Seeking hand-for-hand revenge, he found",
+        "no gain in severing both, and drew back."
+      ],
+      "sharh": "Retaliation would merely double his loss. The verb can mean seeking the right of retaliation, which makes sense of his stopping before the second injury."
+    },
+    "13": {
+      "translation": [
+        "He bowed his head like a snake; had it seen",
+        "room for its fangs, the snake would have struck fast."
+      ],
+      "sharh": "The snake’s stillness conceals readiness. Kinship blocks the poet’s attack, just as an obstructed passage keeps the snake from fastening its fangs on its target."
+    },
+    "14": {
+      "translation": [
+        "When decay wears through a people’s hide,",
+        "it splits, however you stitch it, and tears apart."
+      ],
+      "sharh": "The people’s bond is imagined as worn leather. Stitching cannot restore a material that has lost its strength; the following rope image develops the same warning."
+    },
+    "15": {
+      "translation": [
+        "If the paired companions’ rope keeps twisting,",
+        "its strands must one day break."
+      ],
+      "sharh": "The old commentary begins with two camels tethered together. Persistent mutual pulling threatens the bond itself, making a warning about conflict between associates."
+    },
+    "16": {
+      "translation": [
+        "I had hoped to be, for your descendants,",
+        "a leader; nothing has kept me from speaking."
+      ],
+      "sharh": "The recorded version speaks of hoped-for leadership among their descendants. The diwan’s main text instead calls him an attached outsider and uses an image of binding the tongue; its apparatus preserves the performed wording."
+    },
+    "17": {
+      "translation": [
+        "To leave a practice others may follow after me,",
+        "and clear the doubtful man’s confusion so he can understand."
+      ],
+      "sharh": "The purpose reaches beyond the immediate quarrel. He wants his conduct to establish a precedent and his explanation to remove uncertainty about his position."
+    },
+    "18": {
+      "translation": [
+        "I see Usam tirelessly supporting Buhtha,",
+        "yet you blame my support for Zayd: a wretched judgement."
+      ],
+      "sharh": "Usam is a named man, not a plural noun. The commentary reports that he too challenged al-Mutalammis’s lineage; the closing complaint exposes the unequal treatment of their tribal loyalties."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "تُعَيِّرُني",
+      "meaning": "Taunted or reproached someone with a supposed fault; here, with his mother’s ancestry.",
+      "head": "عَيَّرَ",
+      "root": "ع ي ر"
+    },
+    "1.2.1-2": {
+      "word": "أَخا كَرَمٍ",
+      "meaning": "“A possessor of nobility”: someone whose honour is realised in conduct, not a literal brother.",
+      "head": "أَخو كَرَم"
+    },
+    "2.1.4": {
+      "word": "عِرضٍ",
+      "meaning": "Personal and family honour, the reputation one must protect.",
+      "head": "عِرض",
+      "root": "ع ر ض"
+    },
+    "2.2.2": {
+      "word": "حَسَباً",
+      "meaning": "The deeds and standing that make up a good name, here requiring active preservation.",
+      "head": "حَسَب",
+      "root": "ح س ب"
+    },
+    "2.2.5": {
+      "word": "المُذَمَّما",
+      "meaning": "Much censured or deserving blame for dishonourable conduct.",
+      "head": "مُذَمَّم",
+      "root": "ذ م م"
+    },
+    "3.2.7": {
+      "word": "اِبنَما",
+      "meaning": "An old expanded form of ibn, “son,” with an added m and no change of basic meaning.",
+      "head": "اِبنَم"
+    },
+    "4.1.1": {
+      "word": "أَحارِثُ",
+      "meaning": "Harith ibn al-Taw’am of Yashkur, whom the transmitted occasion identifies as the speaker who questioned the poet’s lineage before Amr ibn Hind.",
+      "head": "الحارِث بن التَّوأَم"
+    },
+    "4.1.4": {
+      "word": "تُساطُ",
+      "meaning": "Stirred or mixed. The recording has s; al-Sayrafi’s main text prints sh and records s in its apparatus.",
+      "head": "ساطَ",
+      "root": "س و ط"
+    },
+    "4.2.1": {
+      "word": "تَزايَلنَ",
+      "meaning": "Separated or drew apart. The feminine plural refers to the blood; it is not a first-person plural “we.”",
+      "head": "تَزايَلَ",
+      "root": "ز ي ل"
+    },
+    "5.1.1": {
+      "word": "أَمُنتَفِلاً",
+      "meaning": "Withdrew or disowned an affiliation. Other recensions read “transferring” or “denying belonging.”",
+      "head": "اِنتَفَلَ",
+      "root": "ن ف ل"
+    },
+    "5.1.4": {
+      "word": "بُهثَةَ",
+      "meaning": "Buhtha ibn Harb, an ancestor giving his name to a branch of Dubay’a; the name stands for his descendants.",
+      "head": "بُهثَة"
+    },
+    "5.2.6": {
+      "word": "أَينَما",
+      "meaning": "Wherever he may be. Some automatic transcripts split the spelling into two words without changing the utterance."
+    },
+    "6.1.4-5": {
+      "word": "وَعِرضِيَ عِرضُهُم",
+      "meaning": "“My honour is theirs”: an injury to the group’s standing also injures his own.",
+      "head": "عِرضي عِرضُهُم"
+    },
+    "6.2.6": {
+      "word": "يُصَلَّما",
+      "meaning": "Cut off a nose or ear; here, the mutilation against which the man guards himself.",
+      "head": "صَلَّمَ",
+      "root": "ص ل م"
+    },
+    "7.1.2": {
+      "word": "الحِلمِ",
+      "meaning": "Discernment and composure, including the ability to understand a hint.",
+      "head": "الحِلم",
+      "root": "ح ل م"
+    },
+    "7.1.6-7": {
+      "word": "تُقرَعُ العَصا",
+      "meaning": "“Tapping the staff”: a signal alerting an elderly judge. The proverb’s transmitted stories disagree over his identity.",
+      "head": "قَرع العَصا"
+    },
+    "8.1.2": {
+      "word": "نِصابي",
+      "meaning": "Origin or stock, the ancestry to which a person belongs.",
+      "head": "نِصاب",
+      "root": "ن ص ب"
+    },
+    "8.1.5": {
+      "word": "وَمَنصِبي",
+      "meaning": "Ancestry and inherited standing, not an administrative post.",
+      "head": "مَنصِب",
+      "root": "ن ص ب"
+    },
+    "8.2.4": {
+      "word": "يَقتَنونَ",
+      "meaning": "Acquired and kept as a valued possession.",
+      "head": "اِقتَنى",
+      "root": "ق ن ي"
+    },
+    "8.2.5": {
+      "word": "المُزَنَّما",
+      "meaning": "Muzannam: a prized camel marked by a dangling cut in the ear. The diwan commentary distinguishes it from zanim, a person attached to a tribe from outside.",
+      "head": "مُزَنَّم",
+      "root": "ز ن م"
+    },
+    "9.1.3": {
+      "word": "الجَبّارُ",
+      "meaning": "An overbearing ruler or powerful man who acts arrogantly.",
+      "head": "جَبّار",
+      "root": "ج ب ر"
+    },
+    "9.1.4-5": {
+      "word": "صَعَّرَ خَدَّهُ",
+      "meaning": "“Turned his cheek”: tilted his face away in pride or contempt."
+    },
+    "10.1.5": {
+      "word": "نَقيصَتي",
+      "meaning": "Disparagement: an attempt to diminish someone’s standing.",
+      "head": "نَقيصَة",
+      "root": "ن ق ص"
+    },
+    "10.2.4": {
+      "word": "العَرانينِ",
+      "meaning": "The upper ridge of the nose; a brand there would remain publicly visible.",
+      "head": "عِرنين",
+      "root": "ع ر ن"
+    },
+    "10.2.5": {
+      "word": "ميسَما",
+      "meaning": "A branding iron; its lasting mark represents the effect of satire.",
+      "head": "ميسَم",
+      "root": "و س م"
+    },
+    "11.2.5": {
+      "word": "أَجذَما",
+      "meaning": "Maimed through the loss of a hand, not suffering from leprosy in this context.",
+      "head": "أَجذَم",
+      "root": "ج ذ م"
+    },
+    "12.1.2": {
+      "word": "اِستَقادَ",
+      "meaning": "Sought retaliation in kind, an injury answering the injury inflicted.",
+      "root": "ق و د"
+    },
+    "12.2.2": {
+      "word": "دَرَكاً",
+      "meaning": "Attainment or recovery; here, a gain that retaliation might secure.",
+      "head": "دَرَك",
+      "root": "د ر ك"
+    },
+    "12.2.5": {
+      "word": "تَبينا",
+      "meaning": "Became separated or severed. The dual subject is the two hands.",
+      "head": "بانَ",
+      "root": "ب ي ن"
+    },
+    "12.2.6": {
+      "word": "فَأَحجَما",
+      "meaning": "Drew back or refrained after contemplating an action.",
+      "head": "أَحجَمَ",
+      "root": "ح ج م"
+    },
+    "13.1.1": {
+      "word": "فَأَطرَقَ",
+      "meaning": "Lowered his gaze and held still, waiting for an opening that would not injure himself.",
+      "head": "أَطرَقَ",
+      "root": "ط ر ق"
+    },
+    "13.1.3": {
+      "word": "الشُّجاعِ",
+      "meaning": "A kind of snake, not the ordinary adjective “brave.”",
+      "head": "شُجاع",
+      "root": "ش ج ع"
+    },
+    "13.2.1": {
+      "word": "مَساغاً",
+      "meaning": "An opening or passage that would let its fangs reach the target.",
+      "head": "مَساغ",
+      "root": "س و غ"
+    },
+    "13.2.4": {
+      "word": "لَصَمَّما",
+      "meaning": "Struck and held fast with its fangs; also used of proceeding with determination.",
+      "head": "صَمَّمَ",
+      "root": "ص م م"
+    },
+    "14.1.3": {
+      "word": "أَديمُ",
+      "meaning": "Hide or leather, here a figure for the people’s condition or the bond holding them together.",
+      "head": "أَديم",
+      "root": "أ د م"
+    },
+    "14.1.5": {
+      "word": "أَنهَجَهُ",
+      "meaning": "Wore out or reduced to a fragile, threadbare state.",
+      "head": "أَنهَجَ",
+      "root": "ن ه ج"
+    },
+    "14.1.6": {
+      "word": "البِلى",
+      "meaning": "Decay or wear, not “the lands,” an automatic transcription error.",
+      "root": "ب ل ي"
+    },
+    "14.2.1": {
+      "word": "تَفَرّى",
+      "meaning": "Split or tore apart.",
+      "root": "ف ر ي"
+    },
+    "14.2.3": {
+      "word": "كَتَّبتَهُ",
+      "meaning": "Stitched leather and joined its pieces, not wrote letters. The studio card and phone trace support a doubled t; both printed editions vocalise the simpler form, with the same basic meaning.",
+      "head": "كَتَّبَ",
+      "root": "ك ت ب"
+    },
+    "14.2.4": {
+      "word": "وَتَخَرَّما",
+      "meaning": "Developed holes and tore through.",
+      "head": "تَخَرَّمَ",
+      "root": "خ ر م"
+    },
+    "15.1.5": {
+      "word": "القَرينَينِ",
+      "meaning": "A companion joined to another; the diwan’s explanation begins with two camels tied together.",
+      "head": "قَرين",
+      "root": "ق ر ن"
+    },
+    "15.2.4": {
+      "word": "لِلقُوى",
+      "meaning": "A strand of a twisted rope, rather than abstract strength.",
+      "head": "قُوَّة",
+      "root": "ق و ي"
+    },
+    "15.2.6": {
+      "word": "تَجَذَّما",
+      "meaning": "Cut or severed; the rope’s strands give way under continued twisting and pulling.",
+      "head": "جَذَمَ",
+      "root": "ج ذ م"
+    },
+    "16.1.1": {
+      "word": "وَقَد",
+      "meaning": "The diwan and studio card have wa-, supported by one transcription and a modest acoustic lead. The other transcription gives fa-. The brief connective remains less certain than the rest of the half."
+    },
+    "16.1.6": {
+      "word": "لِخَلفِكُم",
+      "meaning": "Descendants, the generation following their fathers.",
+      "head": "خَلف",
+      "root": "خ ل ف"
+    },
+    "16.2.1": {
+      "word": "زَعيماً",
+      "meaning": "A leader or one responsible for a community. The diwan’s main text has zanim, an attached outsider; its apparatus records the performed “leader.”",
+      "head": "زَعيم",
+      "root": "ز ع م"
+    },
+    "16.2.3": {
+      "word": "أُحرِزتُ",
+      "meaning": "Kept back or confined; here, prevented from speaking. The diwan’s alternative uses the image of binding the tongue.",
+      "head": "أَحرَزَ",
+      "root": "ح ر ز"
+    },
+    "17.1.3": {
+      "word": "سُنَّةً",
+      "meaning": "A practice or precedent for later people to follow, without the later specialised religious sense.",
+      "head": "سُنَّة",
+      "root": "س ن ن"
+    },
+    "17.2.3-4": {
+      "word": "ذي شُبهَةٍ",
+      "meaning": "Someone uncertain or confused about the matter.",
+      "head": "ذو شُبهَة"
+    },
+    "18.1.2": {
+      "word": "عُصَماً",
+      "meaning": "Usam, a man of Dubay’a. The commentary reports that he told al-Mutalammis he belonged to Yashkur and not to their own group.",
+      "head": "عُصَم"
+    },
+    "18.1.6": {
+      "word": "دائِباً",
+      "meaning": "Persevered or worked continually. The performance follows the Asma’iyyat; the diwan’s main text has “near.”",
+      "head": "دَأَبَ",
+      "root": "د أ ب"
+    },
+    "18.2.1": {
+      "word": "وَتَعذُلُني",
+      "meaning": "Blamed or reproached. The recorded verse addresses Harith; the diwan instead reports that Usam “pushes me away.”",
+      "head": "عَذَلَ",
+      "root": "ع ذ ل"
+    },
+    "18.2.4": {
+      "word": "زَيدٍ",
+      "meaning": "Zayd, an ancestor of a branch of Dubay’a; his name stands for the poet’s kinsmen.",
+      "head": "زَيد"
+    }
+  }
+}

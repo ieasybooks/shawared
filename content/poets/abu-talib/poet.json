@@ -1,0 +1,10 @@
+{
+  "id": "abu-talib",
+  "name": "أبو طالب",
+  "full_name": "عبد مناف بن عبد المطلب بن هاشم القرشي",
+  "era": "early-islamic",
+  "died": {
+    "hijri": -3,
+    "ce": 620
+  }
+}

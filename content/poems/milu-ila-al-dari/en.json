@@ -1,0 +1,899 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Al-Buhturi's Diwan, Hasan Kamil al-Sayrafi and Abd al-Rahman al-Barquqi editions"
+  },
+  "title": "Turn towards Layla's dwelling, and let us greet it",
+  "intro": "Al-Buhturi describes al-Mutawakkil's pool in his pleasure grounds near Samarra, joining the scene to praise of its patron. Layla's deserted dwelling and private pleasures lead into images of water, stars and fish, before the pool's outpouring becomes the caliph's generous hand. Ibn al-Athir cites this transition as an example of a skilful move into praise, while al-Sayrafi explains the architecture and textual variants. Osama al-Nahari recites thirty-nine of the forty printed bayts, omitting one about the caliphate whose absence affects the following pronoun.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Turn towards Layla's dwelling, and let us greet it;",
+        "yes, and ask it about some of its people."
+      ],
+      "sharh": "He asks his companions to turn aside to Layla's former home and question it about its people. This conventional opening at a deserted dwelling will give way to the inhabited splendour of the caliph's pool."
+    },
+    "2": {
+      "translation": [
+        "O ruined campsite, the wind wrestled away your beauty,",
+        "unfolding you by night, then folding you again."
+      ],
+      "sharh": "The wind strips the campsite's beauty, exposing and covering its traces in turn. Unfolding and folding make the ruined place resemble a cloth handled by the wind."
+    },
+    "3": {
+      "translation": [
+        "May you remain in ample robes of rain,",
+        "which lightning weaves across and lengthways, time after time."
+      ],
+      "sharh": "Rain dresses the ruins in ample robes, and lightning becomes their weaver. The two verbs describe working across the threads and laying them lengthways, not merely lighting the scene."
+    },
+    "4": {
+      "translation": [
+        "May evening clouds come with heavy rain close by",
+        "over your quarters, or morning clouds arrive at dawn."
+      ],
+      "sharh": "The blessing covers both ends of the day: evening and morning clouds bring rain to the deserted quarters. Nature supplies the care their former residents no longer give."
+    },
+    "5": {
+      "translation": [
+        "The miserly woman granted her petitioner nothing",
+        "on the dune that day, nor heeded his call."
+      ],
+      "sharh": "The beloved is called miserly because she withholds affection, not money. Her refusal explains why greeting her empty home cannot restore the intimacy he wants."
+    },
+    "6": {
+      "translation": [
+        "She passed, swaying, both near and far;",
+        "her rejection kept her distant, her dwelling brought her close."
+      ],
+      "sharh": "Her swaying movement belongs to someone physically close but emotionally inaccessible. The house brings her within reach, while rejection keeps her far away."
+    },
+    "7": {
+      "translation": [
+        "Were it not for dark sideburns keeping me",
+        "from sober sense, time's assaults would have wronged my soul."
+      ],
+      "sharh": "The remaining darkness of youth keeps him from the restraint associated with age. He treats youthful desire as a defence against time's injuries, preparing his claim that he still visits beautiful women."
+    },
+    "8": {
+      "translation": [
+        "I may visit the lovely, graceful woman at night,",
+        "still master of youth; she captivates me, and I her."
+      ],
+      "sharh": "He asserts that youth still lets him seek out the beloved by night. Each captivates the other, reversing the earlier image of a petitioner whose request goes unanswered."
+    },
+    "9": {
+      "translation": [
+        "On a night whose end the dawn cannot reach,",
+        "I cling to wine, receiving it and pouring it."
+      ],
+      "sharh": "Pleasure makes the night seem beyond dawn's reach. Receiving and pouring wine turn drinking into an exchange between companions."
+    },
+    "10": {
+      "translation": [
+        "I share it with a slender woman of tender limbs;",
+        "I drink wine from her hand and from her mouth."
+      ],
+      "sharh": "Her cup and her kiss become two sources of wine. The second is an image of intoxication through intimacy, not another literal vessel."
+    },
+    "11": {
+      "translation": [
+        "You who have seen the pool, lovely to behold,",
+        "and the women when their dwellings come in view,"
+      ],
+      "sharh": "He turns to a viewer of the pool and the women whose residences surround it. The shift carries the intimacy of the opening into a larger architectural scene."
+    },
+    "12": {
+      "translation": [
+        "it is enough, in proof of its high rank,",
+        "that it counts as first, and the sea as second."
+      ],
+      "sharh": "The pool outranks the sea in an imagined hierarchy. This is praise of its visual effect and craftsmanship, not a geographical measurement."
+    },
+    "13": {
+      "translation": [
+        "Why does the Tigris compete with it like a jealous woman,",
+        "now in beauty, now vaunting herself against it?"
+      ],
+      "sharh": "The river becomes a jealous rival competing for beauty. Making the Tigris envious gives the constructed pool precedence over a great natural waterway."
+    },
+    "14": {
+      "translation": [
+        "Has she not seen Islam's guardian protecting it",
+        "from fault, and the builder of glory building it?"
+      ],
+      "sharh": "The answer to the river's rivalry is the caliph's patronage. Religious guardianship and architectural achievement are joined in the poem's praise of its builder."
+    },
+    "15": {
+      "translation": [
+        "As though Solomon's jinn had undertaken",
+        "its creation, refining every detail of its design."
+      ],
+      "sharh": "Its craftsmanship seems worthy of the jinn placed at Solomon's service. The comparison praises extraordinary precision rather than claiming a supernatural construction history."
+    },
+    "16": {
+      "translation": [
+        "Were Bilqis to pass beside it,",
+        "she would call it the palace, by likeness and comparison."
+      ],
+      "sharh": "The allusion recalls the Queen of Sheba mistaking Solomon's glass floor for water. Here she would recognise the pool as its counterpart, a comparison the verse explicitly marks as imagined."
+    },
+    "17": {
+      "translation": [
+        "Delegations of water rush down into it,",
+        "like horses loosed from their handler's rope."
+      ],
+      "sharh": "The arriving streams first resemble delegations, then horses suddenly released. Orderly arrival and physical speed combine in the movement of the water."
+    },
+    "18": {
+      "translation": [
+        "As though white silver, flowing freely",
+        "from ingots, were coursing through its channels."
+      ],
+      "sharh": "Clear, shining water becomes molten silver running from ingots. The transformation from solid metal to liquid makes the channels seem filled with visible wealth."
+    },
+    "19": {
+      "translation": [
+        "When the east wind rises over it, it reveals ripples",
+        "like coats of mail, their borders polished."
+      ],
+      "sharh": "The breeze patterns the surface like linked armour, with light polishing its edges. Movement creates an ordered texture rather than spoiling the pool's clarity."
+    },
+    "20": {
+      "translation": [
+        "The sun's radiance sometimes shares its laughter,",
+        "and light rain sometimes shares its tears."
+      ],
+      "sharh": "Sunlight becomes shared laughter and rain shared tears. The paired images give the pool changing moods, while the Arabic also echoes the sounds of the words for radiance and light rain."
+    },
+    "21": {
+      "translation": [
+        "When stars appear along its sides at night,",
+        "you would think a sky had been set within it."
+      ],
+      "sharh": "The reflection is so clear that the sky seems installed inside the pool. Height and depth exchange places in the water."
+    },
+    "22": {
+      "translation": [
+        "The fish confined within it cannot reach its limit,",
+        "so far apart are its near and distant ends."
+      ],
+      "sharh": "The confined fish seem unable to reach the pool's far edge. Enclosure and immense space coexist, renewing the earlier comparison with the sea."
+    },
+    "23": {
+      "translation": [
+        "They swim with winged bodies,",
+        "like birds shaking their hidden feathers in the air."
+      ],
+      "sharh": "Fins become wings, and swimming becomes flight. After the reflected stars, the fish provide another way for the pool to contain a sky."
+    },
+    "24": {
+      "translation": [
+        "They have a spacious courtyard in its depths when they descend,",
+        "and a broad hall above."
+      ],
+      "sharh": "Depth and surface become the lower courtyard and upper hall of a residence. The fish inhabit an underwater counterpart to the architecture around the pool."
+    },
+    "25": {
+      "translation": [
+        "They incline towards the dolphin's likeness, reassured",
+        "by its narrowed eyes facing them."
+      ],
+      "sharh": "The fish seem reassured by a dolphin statue's facing, narrowed eyes. The poet gives an inert image the appearance of communication with living creatures."
+    },
+    "26": {
+      "translation": [
+        "Its farthest gardens, merely at the sight of it, dispense",
+        "with clouds whose waterskins' mouths hang open."
+      ],
+      "sharh": "The gardens seem so assured of water that merely seeing the pool makes rain unnecessary. Al-Sayrafi records an alternative proposal meaning “by its irrigation”, but the performed and printed wording retains the hyperbole of sight."
+    },
+    "27": {
+      "translation": [
+        "As though, when it persists in pouring forth,",
+        "it were the caliph's hand when its valley runs full."
+      ],
+      "sharh": "Flowing water becomes the caliph's generosity. The description turns into praise through the same image, a transition Ibn al-Athir singles out for its skill."
+    },
+    "28": {
+      "translation": [
+        "Its beauty gains another beauty:",
+        "his name, when spoken, is among its names."
+      ],
+      "sharh": "The pool's association with its patron adds another kind of distinction to its visual beauty. Its shared name makes the connection between monument and ruler explicit."
+    },
+    "29": {
+      "translation": [
+        "It is surrounded by gardens where you keep seeing",
+        "peacock plumage: they imitate it, and it them."
+      ],
+      "sharh": "The gardens and peacock feathers resemble one another so closely that neither seems merely a copy. Their colours form a reciprocal comparison."
+    },
+    "30": {
+      "translation": [
+        "And two raised platforms, like the two Shi'ra stars:",
+        "one stands opposite the other, matching its height."
+      ],
+      "sharh": "The two platforms face one another like a pair of bright stars. A celestial comparison now joins the surrounding architecture to the sky previously reflected in the pool."
+    },
+    "31": {
+      "translation": [
+        "When the Commander of the Faithful's achievements appear",
+        "before describers, no description can approach them."
+      ],
+      "sharh": "After describing one achievement at length, he claims that the caliph's deeds exceed description. The detailed pool scene becomes evidence for a wider praise."
+    },
+    "32": {
+      "translation": [
+        "He showed humility when he attained it, from piety;",
+        "it attained him, and walked proudly in its delight."
+      ],
+      "sharh": "He gains the caliphate humbly, while the personified caliphate takes pride in gaining him. Its antecedent is named in the printed verse omitted immediately before this one in the recording."
+    },
+    "33": {
+      "translation": [
+        "When the world displays its ornaments before him,",
+        "it sees its beauties as its own defects."
+      ],
+      "sharh": "The world judges its beauty as ugliness when it appears before him. Praise turns its display of ornaments into an admission that they cannot match his excellence."
+    },
+    "34": {
+      "translation": [
+        "Son of the valley plains, from a land whose plains",
+        "stand higher in glory than its hills."
+      ],
+      "sharh": "His ancestry is traced to Quraysh of Mecca's valley floor. Its low ground stands above hills in honour, reversing physical elevation through inherited prestige."
+    },
+    "35": {
+      "translation": [
+        "God has not abandoned, in desert or town,",
+        "a people whom you shepherd with kindness."
+      ],
+      "sharh": "The ruler becomes a shepherd whose care reaches both settled and nomadic subjects. His kindness is presented as a reason to hope that God will preserve them."
+    },
+    "36": {
+      "translation": [
+        "And a community angered by injustice's ugliness",
+        "for ages is now content with justice's beauty."
+      ],
+      "sharh": "The community moves from anger at oppression to satisfaction under justice. Beauty and ugliness become moral terms in the poem's account of good government."
+    },
+    "37": {
+      "translation": [
+        "You spread gifts among them, adding to the number of",
+        "noble deeds, and proclaiming generosity's name aloud."
+      ],
+      "sharh": "The gifts enlarge the record of noble deeds and make generosity publicly known. The Arabic word for those noble qualities is split across the two halves, which therefore remain syntactically linked."
+    },
+    "38": {
+      "translation": [
+        "You have always been a sea to those seeking gifts;",
+        "what now, facing us with the whole world yours?"
+      ],
+      "sharh": "He was already a sea of generosity before possessing such resources. The closing return to the sea links the appeal for gifts to the pool's earlier abundance."
+    },
+    "39": {
+      "translation": [
+        "God gave it to you, recognising your rightful claim;",
+        "you are worthy, and give it by God's rightful claim."
+      ],
+      "sharh": "The poem ends by pairing his right to receive power with the divine claim that he give in turn. Possession and obligation are joined in the final praise."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "ميلوا",
+      "head": "مالَ",
+      "root": "م ي ل",
+      "meaning": "Turn aside towards the dwelling; he addresses his travelling companions."
+    },
+    "1.1.5": {
+      "word": "لَيلى",
+      "head": "لَيلى",
+      "meaning": "Layla: the beloved named in the opening; the poem does not establish her historical identity."
+    },
+    "2.1.2": {
+      "word": "دِمنَةً",
+      "head": "دِمنَة",
+      "root": "د م ن",
+      "meaning": "The dark traces of an abandoned campsite, originally left by dung and ashes."
+    },
+    "2.1.3": {
+      "word": "جاذَبَتها",
+      "head": "جاذَبَ",
+      "root": "ج ذ ب",
+      "meaning": "Struggled with and pulled away from; the wind wrestles the dwelling's beauty from it."
+    },
+    "3.1.4": {
+      "word": "حُلَلٍ",
+      "head": "حُلَّة",
+      "root": "ح ل ل",
+      "meaning": "Complete sets of clothing; rain and the growth it brings dress the abandoned dwelling."
+    },
+    "3.1.6": {
+      "word": "ضافِيَةٍ",
+      "head": "ضافٍ",
+      "root": "ض ف و",
+      "meaning": "Ample, trailing, covering what lies beneath."
+    },
+    "3.2.1": {
+      "word": "يُنيرُها",
+      "head": "أَنارَ",
+      "root": "ن ي ر",
+      "meaning": "Weaves its cross-threads. The card and the independent vowel trace support yuniruha; al-Sayrafi gives both nara and anara for weaving, so this is more specific than “illuminates”."
+    },
+    "3.2.4": {
+      "word": "وَيُسديها",
+      "head": "أَسدى",
+      "root": "س د ي",
+      "meaning": "Lays the lengthways warp threads, answering the cross-thread weaving at the half's beginning."
+    },
+    "4.1.2": {
+      "word": "بِالوابِلِ",
+      "head": "وابِل",
+      "root": "و ب ل",
+      "meaning": "Heavy rain falling in large drops."
+    },
+    "4.1.4": {
+      "word": "رَوائِحُها",
+      "head": "رائِحَة",
+      "root": "ر و ح",
+      "meaning": "Clouds arriving towards evening; not “scents” here despite the familiar modern spelling."
+    },
+    "4.2.2": {
+      "word": "رُبوعِكِ",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "Your dwellings and former camping grounds."
+    },
+    "4.2.5": {
+      "word": "غَواديها",
+      "head": "غادِيَة",
+      "root": "غ د و",
+      "meaning": "Clouds coming in the morning, paired with the evening clouds."
+    },
+    "5.1.2": {
+      "word": "البَخيلَةَ",
+      "head": "بَخيلَة",
+      "root": "ب خ ل",
+      "meaning": "The woman who withholds affection. This agrees with the performance and al-Sayrafi; al-Barquqi prints “the slender woman”."
+    },
+    "5.1.4": {
+      "word": "تُنعِم",
+      "head": "أَنعَمَ",
+      "root": "ن ع م",
+      "meaning": "Grants a favour or fulfils a request; here, returns affection. The printed page, card and vowel trace support tun'im, not tan'am."
+    },
+    "5.2.2": {
+      "word": "الكَثيبِ",
+      "head": "كَثيب",
+      "root": "ك ث ب",
+      "meaning": "A sand dune, used here as the meeting place without a securely identified location."
+    },
+    "6.1.2": {
+      "word": "تَأَوَّدُ",
+      "head": "تَأَوَّدَ",
+      "root": "أ و د",
+      "meaning": "Sways and bends gracefully in walking."
+    },
+    "6.2.3-4": {
+      "word": "وَالدّارُ تُدنيها",
+      "head": "أَدنى",
+      "root": "د ن و",
+      "meaning": "Her dwelling brings her physically near, despite the emotional distance of rejection."
+    },
+    "7.1.3": {
+      "word": "عِذارٍ",
+      "head": "عِذار",
+      "root": "ع ذ ر",
+      "meaning": "The hair along the side of the face near the ear; its remaining darkness signifies youth."
+    },
+    "7.1.5": {
+      "word": "يُسلِمُني",
+      "head": "أَسلَمَ",
+      "root": "س ل م",
+      "meaning": "Surrenders or hands me over; lingering youth keeps him from yielding to restraint."
+    },
+    "7.2.2": {
+      "word": "النُّهى",
+      "head": "النُّهى",
+      "root": "ن ه ي",
+      "meaning": "Reason or sober restraint, especially the judgement that checks youthful impulses."
+    },
+    "7.2.3": {
+      "word": "لَعَدَت",
+      "head": "عَدا",
+      "root": "ع د و",
+      "meaning": "Would have wronged or assailed; the later “assaults” are the subject, and “my soul” the object."
+    },
+    "7.2.5": {
+      "word": "عَواديها",
+      "head": "عادِيَة",
+      "root": "ع د و",
+      "meaning": "Time's hostile turns and impediments that beset the soul."
+    },
+    "8.1.2": {
+      "word": "أَطرُقُ",
+      "head": "أَطرَقَ",
+      "root": "ط ر ق",
+      "meaning": "Come visiting by night."
+    },
+    "8.1.3": {
+      "word": "الغادَةَ",
+      "head": "غادَة",
+      "root": "غ ي د",
+      "meaning": "A graceful woman of soft, supple movement."
+    },
+    "8.2.3-4": {
+      "word": "فَتُصبيني وَأُصبيها",
+      "head": "أَصبى",
+      "root": "ص ب و",
+      "meaning": "She makes me fall in love, and I her: mutual captivation."
+    },
+    "9.2.1": {
+      "word": "عَلِقتُ",
+      "head": "عَلِقَ",
+      "root": "ع ل ق",
+      "meaning": "Clung to, became attached to; here, giving himself to wine."
+    },
+    "9.2.2": {
+      "word": "بِالرّاحِ",
+      "head": "راح",
+      "root": "ر و ح",
+      "meaning": "Wine, under a traditional poetic name."
+    },
+    "9.2.3": {
+      "word": "أُسقاها",
+      "head": "أَسقى",
+      "root": "س ق ي",
+      "meaning": "Am given it to drink; the passive balances his pouring wine in return."
+    },
+    "10.1.1": {
+      "word": "عاطَيتُها",
+      "head": "عاطى",
+      "root": "ع ط و",
+      "meaning": "Exchanged drinks with her, passing the cup between them."
+    },
+    "10.1.2-3": {
+      "word": "غَضَّةَ الأَطرافِ",
+      "head": "غَضّ",
+      "root": "غ ض ض",
+      "meaning": "Tender-limbed, with the freshness and softness of new growth."
+    },
+    "10.1.4": {
+      "word": "مُرهَفَةً",
+      "head": "مُرهَف",
+      "root": "ر ه ف",
+      "meaning": "Slender and delicately formed."
+    },
+    "10.2.6": {
+      "word": "فيها",
+      "head": "فَم",
+      "meaning": "Her mouth; an old inflected form of fam without its final m."
+    },
+    "11.1.4": {
+      "word": "البِركَةَ",
+      "head": "بِركَة",
+      "root": "ب ر ك",
+      "meaning": "The caliph al-Mutawakkil's pool in his pleasure grounds near Samarra, as al-Sayrafi identifies it."
+    },
+    "11.2.1": {
+      "word": "وَالآنِساتِ",
+      "head": "آنِسَة",
+      "root": "أ ن س",
+      "meaning": "The companionable women; Shawqi Dayf identifies them as the caliph's enslaved court women, whose residences surrounded the pool, not the buildings themselves."
+    },
+    "11.2.4": {
+      "word": "مَغانيها",
+      "head": "مَغنى",
+      "root": "غ ن ي",
+      "meaning": "Dwelling places, here the women's residences around the pool."
+    },
+    "12.1.1": {
+      "word": "بِحَسبِها",
+      "head": "حَسب",
+      "root": "ح س ب",
+      "meaning": "It is enough for it, as proof of its distinction."
+    },
+    "12.1.5": {
+      "word": "رُتبَتِها",
+      "head": "رُتبَة",
+      "root": "ر ت ب",
+      "meaning": "Its rank or standing among beautiful sights."
+    },
+    "13.1.3": {
+      "word": "دِجلَةَ",
+      "head": "دِجلَة",
+      "meaning": "The Tigris, flowing past Samarra and Baghdad; personified as the pool's jealous rival."
+    },
+    "13.1.4": {
+      "word": "كَالغَيرى",
+      "head": "غَيرى",
+      "root": "غ ي ر",
+      "meaning": "Like a jealous woman, the feminine of ghayran; some transcripts misdivide its ending and the following verb into a plural form."
+    },
+    "13.2.5": {
+      "word": "تُباهيها",
+      "head": "باهى",
+      "root": "ب ه ي",
+      "meaning": "Boasts against it, competing to display superior beauty."
+    },
+    "14.1.3-4": {
+      "word": "كالِئَ الإِسلامِ",
+      "head": "كالِئ",
+      "root": "ك ل أ",
+      "meaning": "“Islam's guardian”: the poem's praise of al-Mutawakkil, Ja'far ibn al-Mu'tasim, the Abbasid caliph killed in 247 AH (861 CE)."
+    },
+    "14.1.5": {
+      "word": "يَكلَؤُها",
+      "head": "كَلَأَ",
+      "root": "ك ل أ",
+      "meaning": "Guards and watches over it, protecting it from fault."
+    },
+    "15.1.2-3": {
+      "word": "جِنَّ سُلَيمانَ",
+      "head": "سُلَيمان",
+      "meaning": "Solomon's jinn, subjected to his service in building and other work; see Qur'an 34:12–13. Their craft supplies the comparison."
+    },
+    "15.2.2-4": {
+      "word": "فَأَدَقّوا في مَعانيها",
+      "head": "أَدَقَّ",
+      "root": "د ق ق",
+      "meaning": "Refined its details and the subtleties of its design."
+    },
+    "16.1.4": {
+      "word": "بِلقيسُ",
+      "head": "بِلقيس",
+      "meaning": "Bilqis: the traditional name of the Queen of Sheba. Qur'an 27:44 tells of the queen and the glass palace without naming her."
+    },
+    "16.1.5-6": {
+      "word": "عَن عُرُضٍ",
+      "head": "عُرُض",
+      "root": "ع ر ض",
+      "meaning": "From the side or in passing; both vowels are u in the printed vocalisation and the card."
+    },
+    "16.2.3": {
+      "word": "الصَّرحُ",
+      "head": "صَرح",
+      "root": "ص ر ح",
+      "meaning": "A lofty, conspicuous building; here Solomon's glass-floored palace, which the queen mistook for water."
+    },
+    "17.1.1": {
+      "word": "تَنحَطُّ",
+      "head": "اِنحَطَّ",
+      "root": "ح ط ط",
+      "meaning": "Descends from above; the performance agrees with al-Sayrafi, while al-Barquqi prints “pours down”."
+    },
+    "17.1.3-4": {
+      "word": "وُفودُ الماءِ",
+      "head": "وَفد",
+      "root": "و ف د",
+      "meaning": "“Delegations of water”: arriving streams imagined as groups of visitors."
+    },
+    "17.2.5": {
+      "word": "مُجريها",
+      "head": "مُجرٍ",
+      "root": "ج ر ي",
+      "meaning": "The handler who releases the horses and sets them running."
+    },
+    "18.1.4": {
+      "word": "سائِلَةً",
+      "head": "سالَ",
+      "root": "س ي ل",
+      "meaning": "Flowing or molten; an accusative description of the silver, whose main predicate is “courses”."
+    },
+    "18.2.1-2": {
+      "word": "مِنَ السَّبائِكِ",
+      "head": "سَبيكَة",
+      "root": "س ب ك",
+      "meaning": "From cast ingots of silver. The performed “from” agrees with al-Barquqi; al-Sayrafi has a different preposition."
+    },
+    "19.1.3": {
+      "word": "الصَّبا",
+      "head": "الصَّبا",
+      "root": "ص ب و",
+      "meaning": "The east wind."
+    },
+    "19.1.6": {
+      "word": "حُبُكاً",
+      "head": "حُبُك",
+      "root": "ح ب ك",
+      "meaning": "Interwoven tracks or patterned ripples."
+    },
+    "19.2.2": {
+      "word": "الجَواشِنِ",
+      "head": "جَوشَن",
+      "meaning": "Jawashin: coats of mail or armour covering the chest."
+    },
+    "20.1.1": {
+      "word": "فَرَونَقُ",
+      "head": "رَونَق",
+      "root": "ر و ن ق",
+      "meaning": "Radiance, brilliance and lustre."
+    },
+    "20.2.1-2": {
+      "word": "وَرَيقُ الغَيثِ",
+      "head": "رَيق",
+      "root": "ر ي ق",
+      "meaning": "The rain's light moisture, compared to saliva or a small flow; paired with the sun's radiance."
+    },
+    "21.2.4-5": {
+      "word": "رُكِّبَت فيها",
+      "head": "رَكَّبَ",
+      "root": "ر ك ب",
+      "meaning": "Was set or installed within it, as though the reflected sky existed inside the water."
+    },
+    "22.1.4": {
+      "word": "المَحصورُ",
+      "head": "مَحصور",
+      "root": "ح ص ر",
+      "meaning": "Confined within the pool's boundaries, however vast it appears."
+    },
+    "22.2.4-5": {
+      "word": "قاصيها وَدانيها",
+      "head": "قاصٍ",
+      "root": "ق ص و",
+      "meaning": "Its distant and near ends."
+    },
+    "23.1.1": {
+      "word": "يَعُمنَ",
+      "head": "عامَ",
+      "root": "ع و م",
+      "meaning": "Swim; the fish's fin movements are compared with flight."
+    },
+    "23.1.3-4": {
+      "word": "بِأَوساطٍ مُجَنَّحَةٍ",
+      "head": "مُجَنَّح",
+      "root": "ج ن ح",
+      "meaning": "With winged bodies: their fins are imagined as wings."
+    },
+    "23.2.2": {
+      "word": "تَنفُضُ",
+      "head": "نَفَضَ",
+      "root": "ن ف ض",
+      "meaning": "Shakes or flutters its feathers; the retained consonant is f, supported by print, card and the independent phone trace."
+    },
+    "23.2.5": {
+      "word": "خَوافيها",
+      "head": "خافِيَة",
+      "root": "خ ف ي",
+      "meaning": "The feathers concealed when a bird folds its wings, contrasted with the prominent outer flight feathers."
+    },
+    "24.1.2": {
+      "word": "صَحنٌ",
+      "head": "صَحن",
+      "root": "ص ح ن",
+      "meaning": "The open courtyard of a house, here the pool's lower space."
+    },
+    "24.1.3": {
+      "word": "رَحيبٌ",
+      "head": "رَحيب",
+      "root": "ر ح ب",
+      "meaning": "Wide and spacious."
+    },
+    "24.2.3": {
+      "word": "وَبَهوٌ",
+      "head": "بَهو",
+      "root": "ب ه و",
+      "meaning": "A broad hall or entrance space, here the upper water."
+    },
+    "25.1.1": {
+      "word": "صورٌ",
+      "head": "أَصوَر",
+      "root": "ص و ر",
+      "meaning": "Inclining, the plural of aswar, describing the fish; not “pictures”, despite the similar unvowelled spelling."
+    },
+    "25.1.3-4": {
+      "word": "صورَةِ الدُّلفينِ",
+      "head": "دُلفين",
+      "meaning": "The dolphin's likeness: a statue in the pool, expressly identified as such by al-Sayrafi, not a live dolphin."
+    },
+    "25.2.2": {
+      "word": "اِنزِواءٌ",
+      "head": "اِنزِواء",
+      "root": "ز و ي",
+      "meaning": "A narrowing or contraction, here the dolphin statue's eyes appearing to turn towards the fish."
+    },
+    "25.2.3": {
+      "word": "بِعَينَيهِ",
+      "head": "عَين",
+      "root": "ع ي ن",
+      "meaning": "With its two eyes. Both editions, the card and Cohere support the dual; Audar sometimes gives the singular, and the acoustic comparison does not decisively distinguish them."
+    },
+    "26.1.3": {
+      "word": "القُصوى",
+      "head": "قُصوى",
+      "root": "ق ص و",
+      "meaning": "Farthest away; even the most distant gardens benefit from the pool."
+    },
+    "26.1.4": {
+      "word": "بِرُؤيَتِها",
+      "head": "رُؤيَة",
+      "root": "ر أ ي",
+      "meaning": "At the sight of it, hyperbolically dispensing with rain. Al-Sayrafi records Muhammad Sabri's proposed “by its irrigation”, but the performance and printed text retain “sight”."
+    },
+    "26.2.4": {
+      "word": "عَزاليها",
+      "head": "عَزلاء",
+      "root": "ع ز ل",
+      "meaning": "The lower mouths of waterskins through which water pours; clouds become opened waterskins."
+    },
+    "27.1.3": {
+      "word": "لَجَّت",
+      "head": "لَجَّ",
+      "root": "ل ج ج",
+      "meaning": "Persisted or poured on without restraint. Print, card and full transcripts give j; the phone trace is z-like, so the consonant is not independently settled by sound alone."
+    },
+    "27.2.4-5": {
+      "word": "سالَ واديها",
+      "head": "سالَ",
+      "root": "س ي ل",
+      "meaning": "“Its valley ran”: the caliph's hand pours out gifts like a valley carrying a flood."
+    },
+    "28.2.2": {
+      "word": "اِسمَهُ",
+      "head": "اِسم",
+      "root": "س م و",
+      "meaning": "The caliph's name, also borne by the pool and linking it to its patron."
+    },
+    "29.1.1": {
+      "word": "مَحفوفَةٌ",
+      "head": "مَحفوف",
+      "root": "ح ف ف",
+      "meaning": "Surrounded on its sides."
+    },
+    "29.1.2": {
+      "word": "بِرِياضٍ",
+      "head": "رَوضَة",
+      "root": "ر و ض",
+      "meaning": "Gardens rich in greenery and flowers."
+    },
+    "29.2.1-2": {
+      "word": "ريشَ الطَّواويسِ",
+      "head": "طاووس",
+      "meaning": "Peacock plumage, whose brilliant colours are reciprocally compared with the gardens."
+    },
+    "30.1.1": {
+      "word": "وَدَكَّتَينِ",
+      "head": "دَكَّة",
+      "root": "د ك ك",
+      "meaning": "Two raised platforms or terraces beside the pool."
+    },
+    "30.1.3": {
+      "word": "الشِّعرَيَينِ",
+      "head": "الشِّعرى",
+      "root": "ش ع ر",
+      "meaning": "The two Shi'ra stars: Sirius and Procyon in traditional Arabic naming, not “two poems”."
+    },
+    "30.2.2": {
+      "word": "بِإِزاءِ",
+      "head": "إِزاء",
+      "root": "أ ز ي",
+      "meaning": "Opposite or facing, describing the two platforms' positions."
+    },
+    "30.2.4": {
+      "word": "تُساميها",
+      "head": "سامى",
+      "root": "س م و",
+      "meaning": "Matches or rivals it in height."
+    },
+    "31.1.2": {
+      "word": "مَساعي",
+      "head": "مَسعاة",
+      "root": "س ع ي",
+      "meaning": "His achievements and deeds of distinction."
+    },
+    "31.1.3-4": {
+      "word": "أَميرِ المُؤمِنينَ",
+      "meaning": "Commander of the Faithful: the title of al-Mutawakkil in this panegyric."
+    },
+    "31.2.4": {
+      "word": "يُدانيها",
+      "head": "دانى",
+      "root": "د ن و",
+      "meaning": "Approaches or comes near to matching them."
+    },
+    "32.1.4": {
+      "word": "نالَها",
+      "head": "نالَ",
+      "root": "ن ي ل",
+      "meaning": "Attained the caliphate; the antecedent is named in the immediately preceding printed verse, omitted in the recording."
+    },
+    "32.1.5": {
+      "word": "رِعَةً",
+      "head": "رِعَة",
+      "root": "و ر ع",
+      "meaning": "Piety or scrupulousness, from wara'a; the performance agrees with al-Sayrafi, while al-Barquqi prints “ease”."
+    },
+    "32.2.3": {
+      "word": "فَاختالَت",
+      "head": "اِختالَ",
+      "root": "خ ي ل",
+      "meaning": "Strutted proudly; the caliphate itself is personified as delighted with its holder."
+    },
+    "32.2.5": {
+      "word": "تيها",
+      "head": "تيه",
+      "root": "ت ي ه",
+      "meaning": "Pride and self-delight."
+    },
+    "33.1.5": {
+      "word": "بِحِليَتِها",
+      "head": "حِليَة",
+      "root": "ح ل ي",
+      "meaning": "With its ornaments and the attractions it displays."
+    },
+    "33.2.3": {
+      "word": "الدُّنيا",
+      "head": "دُنيا",
+      "root": "د ن و",
+      "meaning": "The world, repeated as the subject for emphasis; not the adjective “lesser” modifying its beauties."
+    },
+    "34.1.3": {
+      "word": "الأَباطِحِ",
+      "head": "أَبطَح",
+      "root": "ب ط ح",
+      "meaning": "Broad valley flats strewn with small stones; here Mecca's valley and the Qurashi ancestry associated with it."
+    },
+    "34.2.2": {
+      "word": "ذُروَةِ",
+      "head": "ذُروَة",
+      "root": "ذ ر و",
+      "meaning": "The summit or highest point."
+    },
+    "34.2.6": {
+      "word": "رَوابيها",
+      "head": "رابِيَة",
+      "root": "ر ب و",
+      "meaning": "Its hills and raised ground."
+    },
+    "35.2.1": {
+      "word": "رَعِيَّةً",
+      "head": "رَعِيَّة",
+      "root": "ر ع ي",
+      "meaning": "The ruler's subjects; paired with “shepherd”, the word frames government as care for a flock."
+    },
+    "36.1.4": {
+      "word": "الجَورِ",
+      "head": "جَور",
+      "root": "ج و ر",
+      "meaning": "Oppression and departure from justice."
+    },
+    "36.1.5": {
+      "word": "يُسخِطُها",
+      "head": "أَسخَطَ",
+      "root": "س خ ط",
+      "meaning": "Angers it and provokes discontent."
+    },
+    "37.1.1": {
+      "word": "بَثَثتَ",
+      "head": "بَثَّ",
+      "root": "ب ث ث",
+      "meaning": "Spread and distributed among the people."
+    },
+    "37.2.1": {
+      "word": "عُليا",
+      "head": "عُليا",
+      "root": "ع ل و",
+      "meaning": "Noble qualities or deeds; its definite article ends the first half, so the complete word crosses the bayt's division."
+    },
+    "37.2.2": {
+      "word": "وَنَوَّهتَ",
+      "head": "نَوَّهَ",
+      "root": "ن و ه",
+      "meaning": "Raised the reputation of and proclaimed publicly."
+    },
+    "38.1.4": {
+      "word": "لِعافينا",
+      "head": "عافٍ",
+      "root": "ع ف و",
+      "meaning": "For those among us who seek your gifts; an old sense of afi."
+    },
+    "39.2.3-4": {
+      "word": "بِحَقِّ اللَّهِ",
+      "head": "حَقّ",
+      "root": "ح ق ق",
+      "meaning": "In fulfilment of God's claim upon wealth and authority, balancing power received with an obligation to give."
+    }
+  }
+}

@@ -1,0 +1,984 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Al-Buhturi's Diwan, al-Sayrafi and al-Barquqi editions"
+  },
+  "title": "Tell me truly: does Zaynab's image never cease its night-journey",
+  "intro": "Al-Buhturi praises al-Fath ibn Khaqan and describes his encounter with a lion in a poem al-Sayrafi tentatively dates to 246 AH (860–861 CE). Zaynab's dream-visit and unfulfilled promises lead into the patron's generosity and resolve, followed by the lion's habitat and the successive movements of the fight. Al-Sayrafi places the encounter in al-Mutawakkil's animal enclosure; the poem ends in gratitude and a promise to spread praise across the lands. Osama al-Nahari performs forty-three of the forty-four printed bayts, omitting number nineteen in both editions; the notes explain the textual variants.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Tell me truly: does Zaynab's image never cease its night-journey,",
+        "returning whenever darkness returns?"
+      ],
+      "sharh": "Zaynab returns as a dream whenever night returns. The repeated arrival makes sleep a dependable meeting-place for someone absent from waking life."
+    },
+    "2": {
+      "translation": [
+        "Sleep brings it from the heights of Syria,",
+        "as the east wind brings the garden's gentle breeze."
+      ],
+      "sharh": "The dream travels with the ease and delicacy of a breeze. Sleep acts as its carrier, allowing distance to disappear without a physical journey."
+    },
+    "3": {
+      "translation": [
+        "Whenever it visits, I lose myself in longing for it,",
+        "and always say, “Welcome, welcome.”"
+      ],
+      "sharh": "The visitor both unsettles and delights him. His welcome shows that even an imperfect meeting is worth the renewed longing it brings."
+    },
+    "4": {
+      "translation": [
+        "That night at al-Jiz', it stayed, granting my wish,",
+        "showing me a slow-stepping woman, tender in youth."
+      ],
+      "sharh": "The image grants a view of the beloved's unhurried movement and youthful softness. A named place anchors the dream even while the woman herself remains an apparition."
+    },
+    "5": {
+      "translation": [
+        "She dimmed the full moon while it shone,",
+        "and took the moon's place when it disappeared."
+      ],
+      "sharh": "She surpasses the moon while it is present and replaces it when it is gone. The paired moments turn a familiar comparison into a claim of constant radiance."
+    },
+    "6": {
+      "translation": [
+        "Had what she brought been real, she would have quenched",
+        "a burning thirst and freed a tormented captive."
+      ],
+      "sharh": "The dream resembles relief without actually delivering it. The lover remains both thirsty and imprisoned, images for desires that a vision cannot satisfy."
+    },
+    "7": {
+      "translation": [
+        "I know you: when you promise, your promise is",
+        "a rainless cloud; when you flash, your lightning brings no rain."
+      ],
+      "sharh": "Promises are clouds and flashes that never yield rain. The repeated weather image exposes the gap between encouraging signs and any actual fulfilment."
+    },
+    "8": {
+      "translation": [
+        "I thought the rejection that passed was coyness;",
+        "it proved to be nothing but avoidance."
+      ],
+      "sharh": "He had read refusal as playful encouragement. Recognising it as genuine avoidance removes the interpretation that allowed him to keep hoping."
+    },
+    "9": {
+      "translation": [
+        "My grief: how long must I ask one who withholds,",
+        "trust a betrayer, and appease the one at fault?"
+      ],
+      "sharh": "The three actions reverse what each situation should require. The injured lover keeps doing the work of reconciliation while the person responsible remains unmoved."
+    },
+    "10": {
+      "translation": [
+        "I will turn my heart from you, or follow desire",
+        "to you, if my heart resists and refuses."
+      ],
+      "sharh": "His resolution contains its own escape clause. If the heart refuses to obey, he will follow it back to the very attachment he intends to abandon."
+    },
+    "11": {
+      "translation": [
+        "I tell travellers seeking bounty, who hastily put on",
+        "a dark piece of night as their armour:"
+      ],
+      "sharh": "Travellers seek the generosity denied in the love opening. Night becomes clothing or armour around their hurried journey, preparing the direction named next."
+    },
+    "12": {
+      "translation": [
+        "“Take us to al-Fath ibn Khaqan: his bounty",
+        "reaches most widely among you, and is nearest to obtain.”"
+      ],
+      "sharh": "He asks to be taken to the patron whose gifts are both extensive and accessible. The performed wording differs from the printed invitation to approach al-Fath's bounty, without changing the destination."
+    },
+    "13": {
+      "translation": [
+        "He is the pouring cloud; his rain makes all things wet,",
+        "and the edges of his lightning fly out in flame."
+      ],
+      "sharh": "The same cloud gives rain and sends out lightning. Generosity and destructive force are two expressions of one power, developed in the next verse."
+    },
+    "14": {
+      "translation": [
+        "When he blazes in battle, he strikes enemies down;",
+        "when he pours out kindness, he floods the hills."
+      ],
+      "sharh": "Lightning belongs to war, abundant rain to generosity. Even hills are flooded, exaggerating the reach of gifts that leave no high or distant place untouched."
+    },
+    "15": {
+      "translation": [
+        "Steady when other men's judgement grows light,",
+        "composed when a calamity raises its clamour."
+      ],
+      "sharh": "His steadiness is measured against other people's agitation. Clamour does not govern his judgement, so composure becomes a practical strength in crisis."
+    },
+    "16": {
+      "translation": [
+        "Your life is his meeting you gladly with generosity;",
+        "your death, his meeting you angrily with force."
+      ],
+      "sharh": "The encounter can sustain a petitioner or destroy an opponent. Life and death compress the preceding contrast between beneficent rain and lethal lightning."
+    },
+    "17": {
+      "translation": [
+        "Unyielding if you challenge him in a crisis,",
+        "he becomes tractable if you approach him humbly."
+      ],
+      "sharh": "An unmanageable animal becomes easy to lead when approached correctly. The image presents humility as effective where a contest of strength fails."
+    },
+    "18": {
+      "translation": [
+        "A young man who misses no occasion for resolve,",
+        "nor spends the night examining events only after they pass."
+      ],
+      "sharh": "He recognises the useful moment for action. Looking at events from behind is an image of belated reflection that cannot recover a lost opportunity."
+    },
+    "19": {
+      "translation": [
+        "The hearts' affections were lent to him;",
+        "his hands were granted victory that terrifies his enemies."
+      ],
+      "sharh": "Affection and victory arrive as gifts entrusted to him. The warmth of supporters' hearts balances the fear felt by those who oppose him."
+    },
+    "20": {
+      "translation": [
+        "We would shield you from time's blows with honoured lives,",
+        "sparing neither mother nor father for your sake."
+      ],
+      "sharh": "The pledge invokes lives normally held most sacred within the family. Its extravagant cost is a panegyric measure of devotion, not a report of an actual sacrifice."
+    },
+    "21": {
+      "translation": [
+        "May you never lack merit that gains what you seek,",
+        "or judgement that reveals what is hidden."
+      ],
+      "sharh": "The wish joins achievement to foresight. Merit reaches a goal, while sound judgement perceives the conditions and consequences that others overlook."
+    },
+    "22": {
+      "translation": [
+        "The envious found fault only with your sound judgement",
+        "and deeds of generous, refined spirit."
+      ],
+      "sharh": "The alleged faults are virtues. Turning envy into involuntary praise deprives the detractors of any independent charge against him."
+    },
+    "23": {
+      "translation": [
+        "Yesterday they tested in you a resolve",
+        "that proved superior to the tried and cutting sword,"
+      ],
+      "sharh": "The sword is proven, but the man's resolve surpasses it. This prepares the account of the lion encounter as a test of courage rather than merely of steel."
+    },
+    "24": {
+      "translation": [
+        "that morning you met the lion, hidden in its lair,",
+        "sharpening a fang and claw for the encounter."
+      ],
+      "sharh": "The lion appears to prepare its weapons deliberately. Fang and claw establish an adversary capable of answering the swordsman's attack."
+    },
+    "25": {
+      "translation": [
+        "A stronghold on the Nahr Nayzak guards it,",
+        "impregnable, its thicket high and densely tangled."
+      ],
+      "sharh": "The dense thicket is a natural fortress. The setting enlarges the animal's advantage before the two opponents confront one another."
+    },
+    "26": {
+      "translation": [
+        "It prowls a cave among the uplands, close by,",
+        "and occupies a grassy meadow in the low valleys."
+      ],
+      "sharh": "Cave and meadow give the lion shelter and abundance. Its range across high and low ground establishes the confidence of a creature at home in its domain."
+    },
+    "27": {
+      "translation": [
+        "There it plays with silvered daisies shining,",
+        "and golden buttercups beside the water."
+      ],
+      "sharh": "Silver and gold describe the flowers' colours. Their delicate beauty contrasts with the predator among them, giving its domain a calm that the coming encounter will break."
+    },
+    "28": {
+      "translation": [
+        "It raids a herd of wild asses at dawn, or attacks",
+        "the choicest herd-beasts, or hunts down wild cattle."
+      ],
+      "sharh": "The prey ranges across several kinds of game. Choice and repeated success make the lion a practiced hunter rather than an animal driven by one desperate attack."
+    },
+    "29": {
+      "translation": [
+        "At every sunrise it drags to its cubs",
+        "fresh flesh bloodied, or a carcass stained red."
+      ],
+      "sharh": "Provision for the cubs gives the predation a repeated domestic purpose. The bloody meat restores the violence momentarily softened by the flower-filled setting."
+    },
+    "30": {
+      "translation": [
+        "Whoever seeks injustice within your domain will depart",
+        "to destruction, or be turned back disgraced and defeated."
+      ],
+      "sharh": "The intruder either perishes or is driven back in disgrace. The passive verb makes defeat something imposed upon him, framing the lion's fate as an example of the patron's protected domain."
+    },
+    "31": {
+      "translation": [
+        "I testify: you dealt fairly with it when you advanced,",
+        "drawing a keen, cutting blade from among the bright swords."
+      ],
+      "sharh": "The claim of fairness treats the lion's strength as a match for the armed man. The praise presents courage against a formidable opponent, rather than an easy victory over a helpless animal."
+    },
+    "32": {
+      "translation": [
+        "I have seen no two lions truer than you in combat,",
+        "when the fearful weakling fails his boasts."
+      ],
+      "sharh": "Man and animal become two lions whose actions prove their courage. Ibn al-Athir finds the comparison with a coward too weak: praise would be stronger if they stood firm where a brave fighter failed."
+    },
+    "33": {
+      "translation": [
+        "A lion went seeking a lion; a mighty man",
+        "faced a grim-faced lion, mighty too."
+      ],
+      "sharh": "Repeated lion-names pass between the two opponents. The verbal interchange makes their strength comparable while the reference to a man keeps their identities distinct."
+    },
+    "34": {
+      "translation": [
+        "It swaggered in its fury, then a charge appalled it:",
+        "it found you firmer-hearted and fiercer in the fray."
+      ],
+      "sharh": "Confidence gives way to alarm as the animal encounters a stronger will. The reversal depends on the man's response rather than any prior weakness in the lion."
+    },
+    "35": {
+      "translation": [
+        "It held back when it found no hope in you,",
+        "and charged when it found no escape from you."
+      ],
+      "sharh": "Retreat and attack arise from the same trap. It cannot see a way to defeat the man or a way to get free of him."
+    },
+    "36": {
+      "translation": [
+        "Charging straight towards you did it no good;",
+        "swerving away from you did not save it."
+      ],
+      "sharh": "The alternatives described in the preceding verse both fail. Forward and sideways movement cannot change the outcome once the man controls the encounter."
+    },
+    "37": {
+      "translation": [
+        "You brought the sword upon it: your resolve did not bend,",
+        "your hand did not recoil, its edge did not fail."
+      ],
+      "sharh": "Resolve, hand and blade each perform without failure. Dividing the action into its three supports makes the successful stroke seem complete and controlled."
+    },
+    "38": {
+      "translation": [
+        "Whenever you gather your right hand for a stroke, you cleave",
+        "the target, or leave the sword no place to strike again."
+      ],
+      "sharh": "A full stroke destroys what it reaches. The Arabic carries the article of “the target” across the metrical midpoint; the edition preserves that division while the English follows the continuous sentence."
+    },
+    "39": {
+      "translation": [
+        "You softened my days after their harshness,",
+        "and reproached my cruel time until it made amends."
+      ],
+      "sharh": "Time becomes an offender whom the patron persuades to make amends. The transition from battle to gratitude turns mastery over danger into relief from personal hardship."
+    },
+    "40": {
+      "translation": [
+        "You clothed me in favours that changed my brother towards me,",
+        "until his affection grew distant, and he became a stranger."
+      ],
+      "sharh": "The gifts are so conspicuous that even a brother's affection changes. Material advancement brings an emotional loss, which the praise uses as evidence of the bounty's scale."
+    },
+    "41": {
+      "translation": [
+        "May I gain no rest from bitter nights",
+        "if I do not wake exhausted by thanking you."
+      ],
+      "sharh": "He pledges to repay comfort with the labour of gratitude. The self-imposed curse makes thanks an enduring obligation rather than a passing compliment."
+    },
+    "42": {
+      "translation": [
+        "Yet the fine-woven cloths of rhyme guarantee your thanks",
+        "for as long as night reveals a star:"
+      ],
+      "sharh": "The poems become finely woven fabric that can carry gratitude forward. Their endurance offers a lasting answer to the poet's fear of failing his benefactor."
+    },
+    "43": {
+      "translation": [
+        "praise that has searched the earth's highlands and lowlands,",
+        "carried by riders eastward and westward."
+      ],
+      "sharh": "The closing geography makes praise travel beyond the poet's presence. Riders carry the return for generosity into places the original gift never reached."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَجِدَّكَ",
+      "head": "أَجِدَّك",
+      "root": "ج د د",
+      "meaning": "“In earnest” or “truly”: a formula pressing a statement or question seriously."
+    },
+    "1.1.5": {
+      "word": "لِزَينَبا",
+      "head": "زَينَب",
+      "meaning": "Zaynab: the beloved whose dream visits him. The final a is a poetic extension."
+    },
+    "1.2.3": {
+      "word": "آبَ",
+      "head": "آبَ",
+      "root": "ء و ب",
+      "meaning": "Returned, echoed by the returning dream at the half's close."
+    },
+    "1.2.5": {
+      "word": "تَأَوَّبا",
+      "head": "تَأَوَّبَ",
+      "root": "ء و ب",
+      "meaning": "Returned repeatedly. The commentary distinguishes this sense from a related word for travelling by day."
+    },
+    "2.1.6": {
+      "word": "الكَرى",
+      "head": "الكَرى",
+      "root": "ك ر ي",
+      "meaning": "Sleep, bringing the dream-image."
+    },
+    "2.2.5": {
+      "word": "الصَّبا",
+      "head": "الصَّبا",
+      "root": "ص ب و",
+      "meaning": "Saba: the east wind, carrying the garden's breeze."
+    },
+    "3.1.4": {
+      "word": "وَلِهتُ",
+      "head": "وَلِهَ",
+      "root": "و ل ه",
+      "meaning": "Became bewildered by the force of love."
+    },
+    "3.1.5": {
+      "word": "صَبابَةً",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, ardent longing."
+    },
+    "4.1.2": {
+      "word": "بِالجِزعِ",
+      "head": "الجِزع",
+      "root": "ج ز ع",
+      "meaning": "Al-Jiz': a place-name here, originally a bend or crossing in a valley."
+    },
+    "4.1.4": {
+      "word": "مُساعِفاً",
+      "head": "مُساعِف",
+      "root": "س ع ف",
+      "meaning": "Accommodating or helping to fulfil a wish."
+    },
+    "4.2.2-3": {
+      "word": "أَناةَ الخَطوِ",
+      "head": "أَناة الخَطو",
+      "meaning": "A woman whose steps are slow and unhurried."
+    },
+    "4.2.5": {
+      "word": "الصِّبا",
+      "head": "الصِّبا",
+      "root": "ص ب و",
+      "meaning": "Youth, distinct from Saba, the east wind named in verse 2."
+    },
+    "6.2.1": {
+      "word": "غَليلاً",
+      "head": "غَليل",
+      "root": "غ ل ل",
+      "meaning": "Burning thirst, here an image for longing."
+    },
+    "6.2.2": {
+      "word": "وَلَاِفتَكَّت",
+      "head": "اِفتَكَّ",
+      "root": "ف ك ك",
+      "meaning": "Freed a captive. The preceding l marks the conditional result; it is not the negative la."
+    },
+    "7.2.1": {
+      "word": "جَهاماً",
+      "head": "جَهام",
+      "root": "ج ه م",
+      "meaning": "A cloud without rain; a promise that yields nothing."
+    },
+    "7.2.5": {
+      "word": "خُلَّبا",
+      "head": "خُلَّب",
+      "root": "خ ل ب",
+      "meaning": "Lightning that brings no rain, a figure for a misleading promise."
+    },
+    "8.2.1": {
+      "word": "دَلالٌ",
+      "head": "دَلال",
+      "root": "د ل ل",
+      "meaning": "Coyness that still leaves the possibility of union."
+    },
+    "9.1.3": {
+      "word": "حَتّامَ",
+      "head": "حَتّامَ",
+      "meaning": "“How long”: a contracted interrogative expression."
+    },
+    "9.2.2": {
+      "word": "خَوّاناً",
+      "head": "خَوّان",
+      "root": "خ و ن",
+      "meaning": "Habitually treacherous."
+    },
+    "9.2.3": {
+      "word": "وَأُعتِبُ",
+      "head": "أَعتَبَ",
+      "root": "ع ت ب",
+      "meaning": "Appease someone aggrieved, although the person here is himself at fault."
+    },
+    "10.1.1": {
+      "word": "سَأَثني",
+      "head": "ثَنى",
+      "root": "ث ن ي",
+      "meaning": "I shall turn aside or redirect."
+    },
+    "10.2.3": {
+      "word": "اِستَعصى",
+      "head": "اِستَعصى",
+      "root": "ع ص ي",
+      "meaning": "Refused to obey or yield."
+    },
+    "11.1.2": {
+      "word": "لِرَكبٍ",
+      "head": "رَكب",
+      "root": "ر ك ب",
+      "meaning": "A party of mounted travellers."
+    },
+    "11.1.3": {
+      "word": "مُعتَفينَ",
+      "head": "مُعتَفٍ",
+      "root": "ع ف و",
+      "meaning": "Seeking gifts or bounty."
+    },
+    "11.1.4": {
+      "word": "تَدَرَّعوا",
+      "head": "تَدَرَّعَ",
+      "root": "د ر ع",
+      "meaning": "Put on armour; the surrounding darkness is imagined as a garment."
+    },
+    "11.2.3": {
+      "word": "قِطعاً",
+      "head": "قِطع",
+      "root": "ق ط ع",
+      "meaning": "A portion or stretch of the night."
+    },
+    "11.2.6": {
+      "word": "غَيهَبا",
+      "head": "غَيهَب",
+      "root": "غ ه ب",
+      "meaning": "Deeply dark or black."
+    },
+    "12.1.1-3": {
+      "word": "رُدّونا إِلى الفَتحِ",
+      "head": "رُدّونا",
+      "root": "ر د د",
+      "meaning": "“Take us to al-Fath.” Both main texts print “approach al-Fath's bounty”; al-Sayrafi also records the performed wording in his apparatus."
+    },
+    "12.1.4-5": {
+      "word": "بنِ خاقانَ",
+      "head": "اِبن خاقان",
+      "meaning": "Ibn Khaqan: al-Fath ibn Khaqan, a man of letters and commander close to al-Mutawakkil, killed with him in 247 AH (861 CE). The edition tentatively dates this poem to 246 AH (860–861 CE)."
+    },
+    "12.2.2": {
+      "word": "نَدىً",
+      "head": "نَدى",
+      "root": "ن د ي",
+      "meaning": "Bounty or generosity."
+    },
+    "13.1.2": {
+      "word": "العارِضُ",
+      "head": "العارِض",
+      "root": "ع ر ض",
+      "meaning": "A cloud stretching across the horizon."
+    },
+    "13.1.3": {
+      "word": "الثَّجّاجُ",
+      "head": "ثَجّاج",
+      "root": "ث ج ج",
+      "meaning": "Pouring abundantly."
+    },
+    "13.1.4": {
+      "word": "أَخضَلَ",
+      "head": "أَخضَلَ",
+      "root": "خ ض ل",
+      "meaning": "Made wet or drenched."
+    },
+    "13.1.5": {
+      "word": "جَودُهُ",
+      "head": "جَود",
+      "root": "ج و د",
+      "meaning": "Abundant rain, as the edition explains. The recorded vowel approaches jud, generosity, but the acoustic comparison cannot settle the vowel distinction."
+    },
+    "13.2.2": {
+      "word": "حَواشي",
+      "head": "حاشِيَة",
+      "root": "ح ش و",
+      "meaning": "Edges or outer reaches."
+    },
+    "14.1.3": {
+      "word": "تَلَظّى",
+      "head": "تَلَظّى",
+      "root": "ل ظ ي",
+      "meaning": "Blazed or flared up."
+    },
+    "14.1.5": {
+      "word": "وَغىً",
+      "head": "وَغى",
+      "root": "و غ ي",
+      "meaning": "The clamour of battle, and hence battle itself."
+    },
+    "14.1.6": {
+      "word": "أَصعَقَ",
+      "head": "أَصعَقَ",
+      "root": "ص ع ق",
+      "meaning": "Struck down as with a thunderbolt, describing his destructive force."
+    },
+    "14.2.4": {
+      "word": "أُكرومَةٍ",
+      "head": "أُكرومَة",
+      "root": "ك ر م",
+      "meaning": "An act of generosity or honour."
+    },
+    "14.2.6": {
+      "word": "الرُّبى",
+      "head": "رَبوَة",
+      "root": "ر ب و",
+      "meaning": "Hills or raised ground."
+    },
+    "15.1.1": {
+      "word": "رَزينٌ",
+      "head": "رَزين",
+      "root": "ر ز ن",
+      "meaning": "Steady and judicious, not easily unsettled."
+    },
+    "15.1.6": {
+      "word": "حُلومُهُم",
+      "head": "حِلم",
+      "root": "ح ل م",
+      "meaning": "Their judgement and self-restraint."
+    },
+    "15.2.6": {
+      "word": "أَجلَبا",
+      "head": "أَجلَبَ",
+      "root": "ج ل ب",
+      "meaning": "Raised a clamour; the calamity is personified as a noisy intruder."
+    },
+    "17.1.1": {
+      "word": "حَرونٌ",
+      "head": "حَرون",
+      "root": "ح ر ن",
+      "meaning": "A balking animal, used of a man who will not be mastered by force."
+    },
+    "17.1.3": {
+      "word": "عازَزتَهُ",
+      "head": "عازَّ",
+      "root": "ع ز ز",
+      "meaning": "Contended with him in strength. Both editions and the card have this reading; the transcriptions favour awaztahu, for which no suitable lexical sense was established here. The source reading is retained with this discrepancy disclosed."
+    },
+    "17.1.5": {
+      "word": "مُلِمَّةٍ",
+      "head": "مُلِمَّة",
+      "root": "ل م م",
+      "meaning": "A serious predicament or calamity."
+    },
+    "17.2.6": {
+      "word": "أَصحَبا",
+      "head": "أَصحَبَ",
+      "root": "ص ح ب",
+      "meaning": "Became tractable after resistance, answering the balking-animal image."
+    },
+    "18.2.2-3": {
+      "word": "أَعجازَ الأُمورِ",
+      "head": "أَعجاز الأُمور",
+      "meaning": "The rear ends of events: what can be examined only after the useful moment has passed."
+    },
+    "19.1.1": {
+      "word": "أُعيرَ",
+      "head": "أُعيرَ",
+      "root": "ع و ر",
+      "meaning": "Was lent; people's affections are imagined as something entrusted to him."
+    },
+    "20.1.2-3": {
+      "word": "صَرفَ الدَّهرِ",
+      "head": "صَرف الدَّهر",
+      "meaning": "The changing blows and calamities of time."
+    },
+    "20.2.1": {
+      "word": "تُبَجَّلُ",
+      "head": "بَجَّلَ",
+      "root": "ب ج ل",
+      "meaning": "Are honoured or revered, describing the lives offered in devotion. Short transcriptions give tubaddalu; the acoustic scores do not settle d against j. Both editions, the card and the second full transcript support the retained word."
+    },
+    "20.2.2-3": {
+      "word": "لا نَألوكَ",
+      "head": "أَلا",
+      "root": "ء ل و",
+      "meaning": "We spare no effort or sacrifice on your behalf."
+    },
+    "21.2.1": {
+      "word": "تَرومُ",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Seek or aim at. The performance follows al-Sayrafi; Cairo has “love”."
+    },
+    "21.2.5": {
+      "word": "المُغَيَّبا",
+      "head": "مُغَيَّب",
+      "root": "غ ي ب",
+      "meaning": "What is hidden, including consequences not yet apparent."
+    },
+    "22.1.2": {
+      "word": "نَقَمَ",
+      "head": "نَقَمَ",
+      "root": "ن ق م",
+      "meaning": "Found fault with or resented."
+    },
+    "22.1.5": {
+      "word": "أَصالَةً",
+      "head": "أَصالَة",
+      "root": "ء ص ل",
+      "meaning": "Soundness and firmness of judgement."
+    },
+    "22.2.3": {
+      "word": "أَريَحِيّاً",
+      "head": "أَريَحِيّ",
+      "root": "ر و ح",
+      "meaning": "Open-hearted and readily moved to generosity."
+    },
+    "23.2.1": {
+      "word": "فَضَلتَ",
+      "head": "فَضَلَ",
+      "root": "ف ض ل",
+      "meaning": "Surpassed or proved superior to."
+    },
+    "23.2.4": {
+      "word": "الحُسامَ",
+      "head": "حُسام",
+      "root": "ح س م",
+      "meaning": "A cutting sword."
+    },
+    "24.1.5": {
+      "word": "مُخدِرٌ",
+      "head": "مُخدِر",
+      "root": "خ د ر",
+      "meaning": "Sheltered in its lair."
+    },
+    "25.1.3-4": {
+      "word": "نَهرِ نَيزَكَ",
+      "head": "نَهر نَيزَك",
+      "meaning": "Nahr Nayzak: a watercourse in the Samarra region that al-Sayrafi associates with al-Mutawakkil's animal enclosure and the lion encounter."
+    },
+    "25.1.5": {
+      "word": "مَعقِلٌ",
+      "head": "مَعقِل",
+      "root": "ع ق ل",
+      "meaning": "A fortified refuge or stronghold."
+    },
+    "25.2.3": {
+      "word": "غابُهُ",
+      "head": "غاب",
+      "root": "غ ي ب",
+      "meaning": "Its dense thicket. The recording follows al-Sayrafi; Cairo has “its meadow”."
+    },
+    "25.2.4": {
+      "word": "وَتَأَشَّبا",
+      "head": "تَأَشَّبَ",
+      "root": "ء ش ب",
+      "meaning": "Grew thick and tangled with trees."
+    },
+    "26.1.1": {
+      "word": "يَرودُ",
+      "head": "رادَ",
+      "root": "ر و د",
+      "meaning": "Ranges or moves about seeking what it needs."
+    },
+    "26.1.2": {
+      "word": "مَغاراً",
+      "head": "مَغار",
+      "root": "غ و ر",
+      "meaning": "A cave or recessed shelter."
+    },
+    "26.1.3": {
+      "word": "بِالظَّواهِرِ",
+      "head": "ظاهِرَة",
+      "root": "ظ ه ر",
+      "meaning": "The higher reaches of valleys and elevated ground."
+    },
+    "26.1.4": {
+      "word": "مُكثِباً",
+      "head": "مُكثِب",
+      "root": "ك ث ب",
+      "meaning": "Close by or within easy reach."
+    },
+    "26.2.3": {
+      "word": "بِالأَباطِحِ",
+      "head": "أَبطَح",
+      "root": "ب ط ح",
+      "meaning": "Broad, low gravelly valleys or streambeds."
+    },
+    "27.1.3": {
+      "word": "أُقحُواناً",
+      "head": "أُقحُوان",
+      "root": "ق ح و",
+      "meaning": "Uqhuwan: a white daisy-like flower, its colour compared to silver."
+    },
+    "27.1.4": {
+      "word": "مُفَضَّضاً",
+      "head": "مُفَضَّض",
+      "root": "ف ض ض",
+      "meaning": "Silvered, describing the flowers' whiteness."
+    },
+    "27.2.1": {
+      "word": "يَبِصُّ",
+      "head": "بَصَّ",
+      "root": "ب ص ص",
+      "meaning": "Shines or glitters."
+    },
+    "27.2.2": {
+      "word": "وَحَوذاناً",
+      "head": "حَوذان",
+      "root": "ح و ذ",
+      "meaning": "Hawdhan: a yellow buttercup-like flower, compared to gold."
+    },
+    "28.1.3": {
+      "word": "غادى",
+      "head": "غادى",
+      "root": "غ د و",
+      "meaning": "Visited or attacked at daybreak."
+    },
+    "28.1.4": {
+      "word": "عانَةً",
+      "head": "عانَة",
+      "root": "ع و ن",
+      "meaning": "A herd of wild asses."
+    },
+    "28.2.1-2": {
+      "word": "عَقائِلِ سِربٍ",
+      "head": "عَقائِل سِرب",
+      "meaning": "The finest or choicest animals in a herd."
+    },
+    "28.2.3-4": {
+      "word": "أَو تَقَنَّصَ",
+      "head": "تَقَنَّصَ",
+      "root": "ق ن ص",
+      "meaning": "Hunted. The recording follows al-Sayrafi's aw, “or”; Cairo has in, “if”."
+    },
+    "28.2.5": {
+      "word": "رَبرَبا",
+      "head": "رَبرَب",
+      "root": "ر ب ر ب",
+      "meaning": "A herd of wild cattle."
+    },
+    "29.1.3": {
+      "word": "أَشبالِهِ",
+      "head": "شِبل",
+      "root": "ش ب ل",
+      "meaning": "Lion cubs."
+    },
+    "29.1.4-5": {
+      "word": "كُلَّ شارِقٍ",
+      "head": "شارِق",
+      "root": "ش ر ق",
+      "meaning": "At every sunrise, each morning."
+    },
+    "29.2.1": {
+      "word": "عَبيطاً",
+      "head": "عَبيط",
+      "root": "ع ب ط",
+      "meaning": "Freshly killed flesh from a sound animal."
+    },
+    "29.2.4-5": {
+      "word": "رَميلاً مُخَضَّبا",
+      "head": "رَميل مُخَضَّب",
+      "meaning": "A carcass smeared and dyed with blood."
+    },
+    "30.1.5": {
+      "word": "حَريمِكَ",
+      "head": "حَريم",
+      "root": "ح ر م",
+      "meaning": "A protected domain whose inviolability must be defended."
+    },
+    "30.2.5": {
+      "word": "خَزيانَ",
+      "head": "خَزيان",
+      "root": "خ ز ي",
+      "meaning": "Disgraced or humiliated."
+    },
+    "30.2.6": {
+      "word": "أَخيَبا",
+      "head": "أَخيَب",
+      "root": "خ ي ب",
+      "meaning": "Utterly disappointed or defeated."
+    },
+    "31.2.2": {
+      "word": "مُصلِتاً",
+      "head": "مُصلِت",
+      "root": "ص ل ت",
+      "meaning": "Drawing or baring a sword."
+    },
+    "31.2.3": {
+      "word": "عَضباً",
+      "head": "عَضب",
+      "root": "ع ض ب",
+      "meaning": "A keen, cutting sword."
+    },
+    "31.2.6": {
+      "word": "مِقضَبا",
+      "head": "مِقضَب",
+      "root": "ق ض ب",
+      "meaning": "A cutting blade, from the root for severing."
+    },
+    "32.1.3": {
+      "word": "ضِرغامَينِ",
+      "head": "ضِرغام",
+      "root": "ض ر غ م",
+      "meaning": "Two lions: the man by metaphor and the actual animal."
+    },
+    "32.2.3": {
+      "word": "الهَيّابَةُ",
+      "head": "هَيّابَة",
+      "root": "ه ي ب",
+      "meaning": "Habitually fearful of confrontation."
+    },
+    "32.2.4": {
+      "word": "النِّكسُ",
+      "head": "النِّكس",
+      "root": "ن ك س",
+      "meaning": "A weak man who falls short in courage."
+    },
+    "33.1.1": {
+      "word": "هِزَبرٌ",
+      "head": "هِزَبر",
+      "root": "ه ز ب ر",
+      "meaning": "A lion; the repeated name passes between the man and the animal."
+    },
+    "33.1.5": {
+      "word": "وَأَغلَبٌ",
+      "head": "أَغلَب",
+      "root": "غ ل ب",
+      "meaning": "A thick-necked lion, used here of the powerful man and then of the animal."
+    },
+    "33.2.4-5": {
+      "word": "باسِلَ الوَجهِ",
+      "head": "باسِل الوَجه",
+      "meaning": "Grim-faced or fierce in appearance."
+    },
+    "34.1.1": {
+      "word": "أَدَلَّ",
+      "head": "أَدَلَّ",
+      "root": "د ل ل",
+      "meaning": "Acted boldly or confidently in its strength."
+    },
+    "34.1.2": {
+      "word": "بِشَغبٍ",
+      "head": "شَغب",
+      "root": "ش غ ب",
+      "meaning": "Clamour or aggressive disturbance."
+    },
+    "34.2.4": {
+      "word": "جَناناً",
+      "head": "جَنان",
+      "root": "ج ن ن",
+      "meaning": "Heart or inward resolve."
+    },
+    "35.1.1": {
+      "word": "فَأَحجَمَ",
+      "head": "أَحجَمَ",
+      "root": "ح ج م",
+      "meaning": "Held back from advancing."
+    },
+    "36.1.2": {
+      "word": "يُغنِهِ",
+      "head": "أَغنى",
+      "root": "غ ن ي",
+      "meaning": "Benefit it or ward off harm. The recording follows al-Sayrafi; Cairo prints yanthihi."
+    },
+    "36.1.4": {
+      "word": "كَرَّ",
+      "head": "كَرَّ",
+      "root": "ك ر ر",
+      "meaning": "Returned to the attack or charged."
+    },
+    "36.2.6": {
+      "word": "مُنَكِّبا",
+      "head": "مُنَكِّب",
+      "root": "ن ك ب",
+      "meaning": "Swerving or turning aside from the confrontation."
+    },
+    "37.2.6": {
+      "word": "نَبا",
+      "head": "نَبا",
+      "root": "ن ب و",
+      "meaning": "Failed to bite or penetrate; the verse denies such failure of the blade."
+    },
+    "38.2.1": {
+      "word": "ضَريبَةَ",
+      "head": "ضَريبَة",
+      "root": "ض ر ب",
+      "meaning": "The object struck by the sword. Its Arabic article ends the preceding half: the word crosses the metrical midpoint."
+    },
+    "38.2.6": {
+      "word": "مَضرِبا",
+      "head": "مَضرِب",
+      "root": "ض ر ب",
+      "meaning": "A place for another blow to land."
+    },
+    "39.2.5": {
+      "word": "فَأَعتَبا",
+      "head": "أَعتَبَ",
+      "root": "ع ت ب",
+      "meaning": "Made amends after reproach: time corrects its ill treatment. Some transcriptions hear fa-ataba, “then reproached”; both editions and the card retain the verb for making amends. The initial sound remains uncertain."
+    },
+    "40.1.2": {
+      "word": "النُّعمى",
+      "head": "النُّعمى",
+      "root": "ن ع م",
+      "meaning": "Bounty or abundant favour."
+    },
+    "40.2.3-4": {
+      "word": "نازِحَ الوُدِّ",
+      "head": "نازِح الوُدّ",
+      "meaning": "Distant in affection. The recording follows al-Sayrafi; Cairo has “became distant in dwelling”, with amsa instead of adha."
+    },
+    "40.2.5": {
+      "word": "أَجنَبا",
+      "head": "أَجنَب",
+      "root": "ج ن ب",
+      "meaning": "A stranger, emotionally remote despite being his brother."
+    },
+    "42.1.3-4": {
+      "word": "أَفوافَ القَوافي",
+      "head": "أَفواف القَوافي",
+      "meaning": "“The fine cloths of rhyme”: poems imagined as delicately woven garments."
+    },
+    "42.2.4": {
+      "word": "دُجى",
+      "head": "دُجى",
+      "root": "د ج و",
+      "meaning": "The darkness of night."
+    },
+    "43.1.2": {
+      "word": "تَقَصّى",
+      "head": "تَقَصّى",
+      "root": "ق ص ي",
+      "meaning": "Reached the farthest places or explored them thoroughly, following both printed main texts."
+    },
+    "43.1.4-5": {
+      "word": "نَجداً وَغائِراً",
+      "head": "نَجد وغائِر",
+      "meaning": "Highland and lowland, encompassing every kind of terrain."
+    },
+    "43.2.3": {
+      "word": "الرُّكبانُ",
+      "head": "راكِب",
+      "root": "ر ك ب",
+      "meaning": "Mounted travellers who carry news and poetry between regions."
+    },
+    "30.2.4": {
+      "word": "يُثنَ",
+      "head": "ثَنى",
+      "root": "ث ن ي",
+      "meaning": "Be turned or driven back, in the passive voice. This follows the printed main text and performance; the apparatus also records yanthani, “return”."
+    }
+  }
+}
