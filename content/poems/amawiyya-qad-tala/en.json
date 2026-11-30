@@ -1,0 +1,269 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Mawiyya, how long you have kept away",
+  "intro": "Al-Zajjaji tells of Mawiyya asking her suitors for verses and of Hatim answering with this poem. Hatim keeps returning to her name as he weighs what wealth can do in his lifetime and what will survive him. He imagines his friends brushing grave dirt off their hands, then turns to captives, kinsmen and a neighbour whose home has no screen.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Mawiyya, how long you have kept away and cut me off.",
+        "Those who excuse me have excused my pursuit of you."
+      ],
+      "sharh": "He calls Mawiyya by a shortened, intimate form of her name. People who know how long he has courted her now excuse him for pursuing her."
+    },
+    "2": {
+      "translation": [
+        "Mawiyya, wealth goes out in the morning and returns at evening.",
+        "What lasts of it is the stories and the name."
+      ],
+      "sharh": "Money keeps the hours of a traveller. The tales people tell about how a man used it can outlast his possession of it."
+    },
+    "3": {
+      "translation": [
+        "Mawiyya, I never say to someone who asks,",
+        "when he comes one day, “Our wealth has run low.”"
+      ],
+      "sharh": "He puts an actual excuse into words. He will not make a petitioner go away by pleading that the household is short of money."
+    },
+    "4": {
+      "translation": [
+        "Mawiyya, if I refuse, my refusal is plain.",
+        "If I give, no rebuke can hold the gift back."
+      ],
+      "sharh": "His refusal gives the petitioner a straight answer. Once he decides to give, the people who scold him for extravagance have no say."
+    },
+    "5": {
+      "translation": [
+        "Mawiyya, what can riches do for a man",
+        "when a soul rattles in a chest grown tight?"
+      ],
+      "sharh": "He brings wealth up against a failing breath. The physical test is whether all a man owns can make room in his chest for his departing life."
+    },
+    "6": {
+      "translation": [
+        "When those I love lower me down",
+        "into a grave with slippery, dust-coloured sides,"
+      ],
+      "sharh": "Now it is his own burial. Even the people he loves can go only as far as the edge of the dusty grave into which they lower him."
+    },
+    "7": {
+      "translation": [
+        "and hurry away, shaking off their hands,",
+        "saying, “The digging has bloodied our fingertips.”"
+      ],
+      "sharh": "The last thing we hear at his grave is the diggers talking about their sore fingers. Their hands return to the business of living."
+    },
+    "8": {
+      "translation": [
+        "Mawiyya, many a mother’s only son",
+        "I have sheltered, safe from death and capture."
+      ],
+      "sharh": "A mother would lose her only son if the fugitive were killed or carried off. Granting him protection is another kind of generosity."
+    },
+    "9": {
+      "translation": [
+        "The clans know that if Hatim",
+        "had wanted wealth, he could have had plenty."
+      ],
+      "sharh": "He speaks of himself in the third person, as if the clans were giving evidence. His open hand is a choice made by someone capable of accumulating a fortune."
+    },
+    "10": {
+      "translation": [
+        "I spare no wealth in doing a kindness.",
+        "It starts as provisions and ends as treasure laid by."
+      ],
+      "sharh": "What presently feeds someone becomes a lasting credit to the giver. He finds a form of saving in the expenditure itself."
+    },
+    "11": {
+      "translation": [
+        "With it a captive is freed and good food eaten.",
+        "Neither gambling arrows nor wine strip it bare."
+      ],
+      "sharh": "He is willing to spend on another person’s release or meal. The arrows used in gambling and the wine cup have no such claim on his purse."
+    },
+    "12": {
+      "translation": [
+        "I do not wrong my cousin when my brothers",
+        "stand by and time has carried his brothers off."
+      ],
+      "sharh": "His own brothers could back him in a dispute. His cousin has lost that same protection, precisely the circumstance in which Hatim refuses to take advantage."
+    },
+    "13": {
+      "translation": [
+        "We have known both destitution and plenty,",
+        "as the days of time hold hardship and ease."
+      ],
+      "sharh": "The voice broadens from one giver to his people. Their experience has included both extremes of the alternation everyone sees in the passing days."
+    },
+    "14": {
+      "translation": [
+        "Time’s turns have clothed us in softness and roughness.",
+        "Time has given us both to drink from their cups."
+      ],
+      "sharh": "Time first dresses them in the two conditions, then makes them drink each in turn. Touch gives way to taste as he recalls what both felt like."
+    },
+    "15": {
+      "translation": [
+        "Our wealth never made us overbear a kinsman,",
+        "and poverty never lowered our family honour."
+      ],
+      "sharh": "He tests family honour in two directions. Prosperity gives them no licence to mistreat kin, and poverty cannot undo the standing earned by their conduct."
+    },
+    "16": {
+      "translation": [
+        "Long ago I disobeyed the women who blamed me.",
+        "My ten fingers had command of my choicest wealth."
+      ],
+      "sharh": "Those who reproached him wanted some restraint on his giving. He imagines all ten fingers free to reach for the very best of his possessions."
+    },
+    "17": {
+      "translation": [
+        "Know, daughter of your people, no neighbour of mine suffers",
+        "for having no screen over his home."
+      ],
+      "sharh": "A screen protects a household from neighbouring eyes. Where his neighbour lacks one, Hatim’s own discretion does its work."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَماوِيَّ",
+      "head": "ماوِيَّة",
+      "meaning": "Mawiyya, addressed by a shortened form of her name."
+    },
+    "1.2.3": {
+      "word": "في",
+      "meaning": "In seeking you. Al-Zajjaji has “in seeking you”; the Dar Sadir diwan has “from seeking you”."
+    },
+    "1.2.5": {
+      "word": "العُذرُ",
+      "head": "العُذر",
+      "root": "ع ذ ر",
+      "meaning": "People willing to excuse someone or clear him of blame."
+    },
+    "2.1.4-5": {
+      "word": "غادٍ وَرائِحٌ",
+      "meaning": "“Going out in the morning and returning in the evening”, the daily movements of wealth."
+    },
+    "3.2.7": {
+      "word": "نَزرُ",
+      "head": "نَزر",
+      "root": "ن ز ر",
+      "meaning": "Scantiness, a meagre amount."
+    },
+    "4.2.4": {
+      "word": "يُنَهنِهُهُ",
+      "head": "نَهنَهَ",
+      "root": "ن ه ن ه",
+      "meaning": "Restrains or checks it."
+    },
+    "5.2.2": {
+      "word": "حَشرَجَت",
+      "head": "حَشرَجَ",
+      "root": "ح ش ر ج",
+      "meaning": "The breath catches and rattles in a dying throat."
+    },
+    "6.2.1": {
+      "word": "لِمَلحودَةٍ",
+      "head": "مَلحودَة",
+      "root": "ل ح د",
+      "meaning": "A grave with a recess for the body."
+    },
+    "6.2.2": {
+      "word": "زُلجٌ",
+      "head": "زُلج",
+      "root": "ز ل ج",
+      "meaning": "Smooth and slippery, of the grave walls."
+    },
+    "7.2.4": {
+      "word": "أَنامِلَنا",
+      "head": "أَنامِل",
+      "root": "ن م ل",
+      "meaning": "Fingertips."
+    },
+    "8.1.4-5": {
+      "word": "وَحيدِ أُمِّهِ",
+      "meaning": "“His mother’s only one”, her only son. The diwan has wahid in the form واحد with the same sense."
+    },
+    "8.2.1": {
+      "word": "أَجَرتُ",
+      "head": "أَجارَ",
+      "root": "ج و ر",
+      "meaning": "Granted refuge and undertook to protect him."
+    },
+    "9.2.6": {
+      "word": "وَفرُ",
+      "head": "وَفر",
+      "root": "و ف ر",
+      "meaning": "Abundance of property."
+    },
+    "10.1.2-3": {
+      "word": "لا آلو",
+      "meaning": "“I do not fall short”, I spare no effort."
+    },
+    "10.2.4": {
+      "word": "ذُخرُ",
+      "head": "ذُخر",
+      "root": "ذ خ ر",
+      "meaning": "A reserve set aside for later use."
+    },
+    "11.1.3": {
+      "word": "العاني",
+      "root": "ع ن و",
+      "meaning": "A captive in need of ransom."
+    },
+    "11.2.4": {
+      "word": "القِداحُ",
+      "head": "القِداح",
+      "root": "ق د ح",
+      "meaning": "Divining or gaming arrows, here those drawn in gambling."
+    },
+    "12.2.3": {
+      "word": "أَودى",
+      "root": "و د ي",
+      "meaning": "Carried them off, caused their deaths."
+    },
+    "13.1.1": {
+      "word": "عُنينا",
+      "head": "عُنيَ",
+      "root": "ع ن ي",
+      "meaning": "We were occupied with, or experienced. Another recension reads ghanina, “we lived”."
+    },
+    "13.1.3": {
+      "word": "بِالتَّصَعلُكِ",
+      "head": "التَّصَعلُك",
+      "root": "ص ع ل ك",
+      "meaning": "Living in destitution."
+    },
+    "14.1.1": {
+      "word": "كَسَتنا",
+      "head": "كَسا",
+      "root": "ك س و",
+      "meaning": "Clothed us. The diwan reads kasayna, “we clothed”, exchanging the roles of time and the speakers."
+    },
+    "15.1.3": {
+      "word": "بَغياً",
+      "head": "بَغي",
+      "root": "ب غ ي",
+      "meaning": "Overbearing conduct. The diwan reads ba’w, pride or boasting."
+    },
+    "15.2.4": {
+      "word": "بِأَحسابِنا",
+      "head": "أَحساب",
+      "root": "ح س ب",
+      "meaning": "The deeds on which families base their good name."
+    },
+    "16.2.2": {
+      "word": "مُصطَفى",
+      "root": "ص ف و",
+      "meaning": "The choicest part, what he values most."
+    },
+    "17.2.5": {
+      "word": "سِترُ",
+      "head": "سِتر",
+      "root": "س ت ر",
+      "meaning": "A curtain or screen giving a household privacy."
+    }
+  }
+}

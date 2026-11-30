@@ -1,0 +1,111 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "All graces were gathered for your splendour",
+  "intro": "Safi al-Din al-Hilli’s diwan heads the poem “On someone named Ali”. Ziad Ayman sings six of its eight bayts, starting with the beloved’s beauty and the sharp glance that recalls his namesake Ali ibn Abi Talib’s sword. The speaker then asks how the person responsible for their parting can complain about it. The singer repeats the last bayt, giving the beloved a second chance to hear the two equally unhappy possibilities.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "All graces were gathered for your splendour,",
+        "while beauty is shared out among everyone else."
+      ],
+      "sharh": "What the rest of humanity receives in separate shares has all been allotted to one person. The contrast between gathering and dividing builds the compliment."
+    },
+    "2": {
+      "translation": [
+        "You whose eyes resemble your namesake’s sword,",
+        "if only you followed his justice when he judged."
+      ],
+      "sharh": "The beloved and Ali ibn Abi Talib share a name. The speaker grants his gaze the famous swordsman’s force and asks for something in return, the judge’s fairness."
+    },
+    "3": {
+      "translation": [
+        "You complain of our parting though you brought it about.",
+        "One of the wonders is a wrongdoer lodging a complaint."
+      ],
+      "sharh": "The same person caused the separation and asks to be treated as the injured party. The Arabic words for doing wrong and bringing a grievance share a root."
+    },
+    "4": {
+      "translation": [
+        "You say, “You know my excuse for staying away.”",
+        "God knows that I do not know."
+      ],
+      "sharh": "Quoting the excuse lets the beloved speak for a moment. The answer sets God’s knowledge against the very real limit of the lover’s own."
+    },
+    "5": {
+      "translation": [
+        "I wonder if you know that loving you is destroying me,",
+        "though I hide my love for you and keep it secret."
+      ],
+      "sharh": "He asks whether the beloved knows a feeling he has deliberately concealed. Putting the question into words is itself a kind of disclosure."
+    },
+    "6": {
+      "translation": [
+        "If you do not know, that is a calamity.",
+        "If you do know, the calamity is greater."
+      ],
+      "sharh": "Ignorance means his suffering is still unheard. Knowledge is worse because the beloved can see the hurt and still keep away."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "لِبَهجَتِكَ",
+      "head": "بَهجَة",
+      "root": "ب ه ج",
+      "meaning": "A beauty or radiance that gives delight."
+    },
+    "1.2.4": {
+      "word": "الأَنامِ",
+      "head": "الأَنام",
+      "meaning": "Humankind, all other people in this comparison."
+    },
+    "2.1.3": {
+      "word": "حَكَت",
+      "head": "حَكى",
+      "root": "ح ك ي",
+      "meaning": "To resemble. The eyes are likened to a sword."
+    },
+    "2.1.6": {
+      "word": "سَمِيِّهِ",
+      "head": "سَميّ",
+      "root": "س م و",
+      "meaning": "A namesake. The beloved Ali shares his name with Ali ibn Abi Talib, renowned for his sword and his justice."
+    },
+    "2.2.2": {
+      "word": "اِقتَدَيتَ",
+      "head": "اِقتَدى",
+      "root": "ق د و",
+      "meaning": "To take someone’s conduct as a model."
+    },
+    "3.1.4": {
+      "word": "جَنَيتَهُ",
+      "head": "جَنى",
+      "root": "ج ن ي",
+      "meaning": "To bring about something harmful, here the separation."
+    },
+    "3.2.4": {
+      "word": "يَتَظَلَّمُ",
+      "head": "تَظَلَّمَ",
+      "root": "ظ ل م",
+      "meaning": "To complain of suffering an injustice. The same root also describes him as the wrongdoer."
+    },
+    "4.2.3": {
+      "word": "أَنَّني",
+      "meaning": "“That I”, with an additional n in the sung wording. Both diwan editions give the shorter أني with the same meaning."
+    },
+    "5.1.5": {
+      "word": "مُتلِفي",
+      "head": "مُتلِف",
+      "root": "ت ل ف",
+      "meaning": "Destroying or wasting me away."
+    },
+    "6.1.6": {
+      "word": "مُصيبَةٌ",
+      "head": "مُصيبَة",
+      "root": "ص و ب",
+      "meaning": "A calamity, here the beloved’s ignorance of the lover’s suffering."
+    }
+  }
+}

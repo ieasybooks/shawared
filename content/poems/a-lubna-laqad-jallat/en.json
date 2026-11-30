@@ -1,0 +1,158 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Lubna, how heavily my loss will fall on you",
+  "intro": "In the account in the Book of Songs, Qays ibn Dhurayh falls ill on the journey home from the pilgrimage and looks in vain for Lubna’s messenger. One visitor says he is dead, another that she left him dying. He imagines what Lubna’s tears will be worth once he is carried away. The diwan gives all ten bayts together. The Book of Songs names a separate transmitter for the last two.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Lubna, how heavily my loss will fall on you",
+        "tomorrow morning, when what I expect comes to pass."
+      ],
+      "sharh": "He imagines tomorrow morning so vividly that his loss already weighs on her. His certainty about her future grief is also a plea for some sign of feeling now."
+    },
+    "2": {
+      "translation": [
+        "You make me hope for a favour, then put me off.",
+        "Every day my soul tears itself apart with longing."
+      ],
+      "sharh": "Hope keeps him waiting for something she appears ready to grant. Each postponement repeats the injury instead of bringing the matter to an end."
+    },
+    "3": {
+      "translation": [
+        "Your heart never softens at what it sees.",
+        "O my liver, how long this pleading lasts."
+      ],
+      "sharh": "He sets her unyielding heart beside his own aching liver, another bodily seat of feeling in the poem’s idiom. His pleading has lasted long enough to become a pain in itself."
+    },
+    "4": {
+      "translation": [
+        "I blame you for my plight, and you deserve blame,",
+        "by my life, so cold and quick to cut a lover off."
+      ],
+      "sharh": "He puts his accusation directly to her and swears to it. Coldness becomes an action in the second half, a tie she can deliberately sever."
+    },
+    "5": {
+      "translation": [
+        "Were you told that grief for you was killing me,",
+        "yet neither eye shed one tear of longing?"
+      ],
+      "sharh": "He tests the report of his death by looking for a tear. One small bodily sign would tell him more about her feelings than the promises did."
+    },
+    "6": {
+      "translation": [
+        "Yet by my life I weep for you with all my strength,",
+        "although my illness comes entirely from you."
+      ],
+      "sharh": "His own tears come readily, even for the person he holds responsible for his suffering. Repeating that the illness comes wholly from her shuts out every other excuse."
+    },
+    "7": {
+      "translation": [
+        "That morning the women came to visit me in sickness,",
+        "and the visitors stayed lamenting over me."
+      ],
+      "sharh": "The bedside fills with other women. Their sympathy has already taken the sound of mourning, although the patient can still recount their visit."
+    },
+    "8": {
+      "translation": [
+        "One says, “We came to him when he was already dead.”",
+        "Another says, “No, we left him drawing his last breath.”"
+      ],
+      "sharh": "The visitors disagree only about whether death has happened yet. By giving their reports in direct speech he lets Lubna stand outside the room and hear them."
+    },
+    "9": {
+      "translation": [
+        "Yet no tear for that has clouded your eyes.",
+        "In my distress, remembering you makes mine run."
+      ],
+      "sharh": "News from a deathbed leaves her eyes clear. His own eye fills at the much smaller prompting of her name in memory."
+    },
+    "10": {
+      "translation": [
+        "If you do not weep over my body while it lies with you,",
+        "do not weep tomorrow when they carry me away."
+      ],
+      "sharh": "He gives her two moments of farewell, the body still nearby and the bier being lifted. The second will be too late for the tenderness he has been asking for."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَلُبنى",
+      "head": "لُبنى",
+      "meaning": "Lubna bint al-Hubab, addressed by the vocative a-."
+    },
+    "1.2.1": {
+      "word": "غَداةَ",
+      "head": "غَداة",
+      "root": "غ د و",
+      "meaning": "The early part of the morning."
+    },
+    "2.1.2": {
+      "word": "نَيلاً",
+      "head": "نَيل",
+      "root": "ن ي ل",
+      "meaning": "A favour or kindness obtained from another."
+    },
+    "2.1.3": {
+      "word": "وَتَلوينَني",
+      "head": "لَوى",
+      "root": "ل و ي",
+      "meaning": "Puts someone off, delays granting a promise."
+    },
+    "3.2.1": {
+      "word": "فَواكَبِدي",
+      "head": "واكَبِدي",
+      "meaning": "“O my liver”, a cry of heartfelt distress."
+    },
+    "4.1.5": {
+      "word": "مُليمَةٌ",
+      "head": "مُليمَة",
+      "root": "ل و م",
+      "meaning": "One whose conduct earns blame."
+    },
+    "5.2.6": {
+      "word": "مَدمَعُ",
+      "head": "مَدمَع",
+      "root": "د م ع",
+      "meaning": "A tear, literally also the place from which tears flow."
+    },
+    "6.1.5": {
+      "word": "جاهِداً",
+      "head": "جاهِد",
+      "root": "ج ه د",
+      "meaning": "Putting forth all one’s strength."
+    },
+    "7.1.3": {
+      "word": "العائِداتُ",
+      "head": "العائِدات",
+      "root": "ع و د",
+      "meaning": "Women making a sick call."
+    },
+    "7.2.4": {
+      "word": "تَفَجَّعُ",
+      "head": "تَفَجَّعَ",
+      "root": "ف ج ع",
+      "meaning": "Lamented aloud in distress."
+    },
+    "8.2.5": {
+      "word": "يَنزِعُ",
+      "head": "نَزَعَ",
+      "root": "ن ز ع",
+      "meaning": "Struggled for a final breath."
+    },
+    "9.1.6": {
+      "word": "عَبرَةٌ",
+      "head": "عَبرَة",
+      "root": "ع ب ر",
+      "meaning": "A tear."
+    },
+    "10.1.6": {
+      "word": "جِنازَةً",
+      "head": "جِنازَة",
+      "root": "ج ن ز",
+      "meaning": "A body laid out to be carried to burial."
+    }
+  }
+}

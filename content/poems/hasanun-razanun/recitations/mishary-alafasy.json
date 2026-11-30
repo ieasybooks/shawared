@@ -1,0 +1,16 @@
+{
+  "reciter": "mishary-alafasy",
+  "audio": "hasanun-razanun/mishary-alafasy.09f61488caa6.m4a",
+  "duration": 70.9,
+  "source": "https://www.youtube.com/watch?v=8uB4Y1JsF1s",
+  "timeline": [
+    ["1.1", 0.28, 8.20],
+    ["1.2", 9.26, 16.72],
+    ["1.1", 17.56, 26.00],
+    ["1.2", 27.06, 34.46],
+    ["1.1", 35.26, 43.86],
+    ["1.2", 44.82, 52.32],
+    ["2.1", 53.20, 60.10],
+    ["2.2", 60.98, 68.32]
+  ]
+}

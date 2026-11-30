@@ -1,0 +1,184 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Tearfully They Pray for You, Messenger of God",
+  "intro": "Salim al-Tamimi published these nine verses on his own channel. In Osama al-Nahari’s reading the prayer begins with a tearful salutation and a wish to see the Prophet’s face. As the mountains give way on the Day of Judgement, a second voice challenges that wish and the speaker answers with his hope of intercession.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "For you, Messenger of God, blessings rise in tears",
+        "from ribs worn out by the strain of calamities."
+      ],
+      "sharh": "The Arabic waits until the second half to name what prays. The ribs themselves are weeping worshippers, drawing the salutation from deep inside the body."
+    },
+    "2": {
+      "translation": [
+        "How many an eye has choked on tears and never",
+        "let its cheek know what it keeps in secret."
+      ],
+      "sharh": "The passage of a tear from eye to cheek would be a disclosure. He imagines the cheek as someone who might learn what has gone on in private."
+    },
+    "3": {
+      "translation": [
+        "It longed for your noble face. Where could its wish",
+        "be met save on the day the sun stands still?"
+      ],
+      "sharh": "The eye that has been holding back tears now declares what it wants to see. The sun’s arrest marks the longed-for meeting as belonging to a different order of time."
+    },
+    "4": {
+      "translation": [
+        "How welcome the day it sees Ahmad,",
+        "as a rite once brought people of every kind together."
+      ],
+      "sharh": "Ahmad is another name for Muhammad. A ritual that gathers people who arrive separately supplies a familiar image for the greater gathering."
+    },
+    "5": {
+      "translation": [
+        "Even if it is a day when a man chews his heart",
+        "and whoever took partners with God recoils from doing so."
+      ],
+      "sharh": "The startling bodily image gives fear something to bite into. Even someone formerly devoted to false gods recoils from that allegiance."
+    },
+    "6": {
+      "translation": [
+        "One nursed on unbelief says, “Is Muhammad truly",
+        "your wish, while the mountain pegs crumble?”"
+      ],
+      "sharh": "The interruption introduces another way of seeing the scene. The objector can see the mountains breaking apart but cannot grasp why the faithful still wish to see one man."
+    },
+    "7": {
+      "translation": [
+        "Yes indeed, son of wickedness. Why would he not be our hope?",
+        "He is the intercessor standing firm while people fall to their knees."
+      ],
+      "sharh": "The answer directs the objector to two postures. People sink down, while the Prophet remains on his feet to plead on their behalf."
+    },
+    "8": {
+      "translation": [
+        "Had your eyes seen Muhammad’s face,",
+        "you would have known that God is pleased and laughs."
+      ],
+      "sharh": "The voice that challenged the believers is invited to see for itself. The Prophet’s face becomes the speaker’s answer to a question about divine favour."
+    },
+    "9": {
+      "translation": [
+        "In a face recited as a verse from the Merciful,",
+        "its proofs are read out to one who told lies."
+      ],
+      "sharh": "Seeing a face and hearing scripture become a single experience. The poem ends by offering its signs to the very person who had doubted."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "بَواكِياً",
+      "head": "بَواكٍ",
+      "root": "ب ك ي",
+      "meaning": "Weeping. The word describes the ribs, named only in the next half."
+    },
+    "1.2.1": {
+      "word": "جَوانِحُ",
+      "head": "جَوانِح",
+      "root": "ج ن ح",
+      "meaning": "Ribs, here standing for the seat of feeling within the chest."
+    },
+    "1.2.4": {
+      "word": "النَّوائِبِ",
+      "head": "نائِبَة",
+      "root": "ن و ب",
+      "meaning": "Calamities that befall a person."
+    },
+    "2.1.2": {
+      "word": "مُقلَةٍ",
+      "head": "مُقلَة",
+      "root": "م ق ل",
+      "meaning": "An eye or eyeball."
+    },
+    "2.2.1": {
+      "word": "تَبُح",
+      "head": "باحَ",
+      "root": "ب و ح",
+      "meaning": "Divulge a secret. The eye holds its tears back before they can tell the cheek what the speaker feels."
+    },
+    "2.2.4": {
+      "word": "بِالسَّرائِرِ",
+      "head": "سَريرَة",
+      "root": "س ر ر",
+      "meaning": "Hidden thoughts or feelings."
+    },
+    "3.1.2": {
+      "word": "مُحَيّاكَ",
+      "head": "مُحَيّا",
+      "root": "ح ي ي",
+      "meaning": "Your face or countenance."
+    },
+    "3.2.6": {
+      "word": "تَأرِكُ",
+      "head": "أَرَكَ",
+      "root": "أ ر ك",
+      "meaning": "Stays put, from a verb for remaining in one place."
+    },
+    "4.1.6": {
+      "word": "أَحمَداً",
+      "head": "أَحمَد",
+      "meaning": "Ahmad, one of the names of the Prophet Muhammad."
+    },
+    "4.2.3": {
+      "word": "الشَّتّى",
+      "head": "شَتّى",
+      "root": "ش ت ت",
+      "meaning": "Those scattered or diverse."
+    },
+    "4.2.6": {
+      "word": "مَنسَكُ",
+      "head": "مَنسَك",
+      "root": "ن س ك",
+      "meaning": "A religious rite, particularly one associated with pilgrimage."
+    },
+    "5.1.4": {
+      "word": "يَعلُكُ",
+      "head": "عَلَكَ",
+      "root": "ع ل ك",
+      "meaning": "Chews, as one chews gum. Terror makes a person chew his own heart."
+    },
+    "5.2.2": {
+      "word": "وَيَعافُ",
+      "head": "عافَ",
+      "root": "ع ي ف",
+      "meaning": "Feels an aversion to, recoils from."
+    },
+    "6.1.2-3": {
+      "word": "رَضيعُ الكُفرِ",
+      "meaning": "“One nursed on unbelief.” A person brought up in it from infancy."
+    },
+    "6.2.2-3": {
+      "word": "وَأَوتادُ الجِبالِ",
+      "meaning": "“The mountain pegs.” The mountains are pictured as stakes driven into the earth."
+    },
+    "6.2.4": {
+      "word": "تَدَكدَكُ",
+      "head": "تَدَكدَكَ",
+      "root": "د ك د ك",
+      "meaning": "Crumble or are pounded down."
+    },
+    "7.2.3": {
+      "word": "القَوّامُ",
+      "head": "قَوّام",
+      "root": "ق و م",
+      "meaning": "One who stands steadfastly and attends to others."
+    },
+    "7.2.5": {
+      "word": "تَبرُكُ",
+      "head": "بَرَكَ",
+      "root": "ب ر ك",
+      "meaning": "Drop to their knees."
+    },
+    "9.2.5": {
+      "word": "يَأفِكُ",
+      "head": "أَفَكَ",
+      "root": "أ ف ك",
+      "meaning": "Tells lies or turns the truth upside down."
+    }
+  }
+}

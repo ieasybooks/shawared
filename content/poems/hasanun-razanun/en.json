@@ -1,0 +1,67 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Chaste and composed, above suspicion",
+  "intro": "Al-Bukhari relates that Aisha admitted Hassan ibn Thabit to her presence and heard him praise her for guarding other women’s good names. Mishary Alafasy sings that opening three times, then the bayt about her husband once. They are the first two of eight in Ibn Asakir’s account (p. 41). Al-Barquqi prints both in a poem of nine. Arafat’s no. 348 goes straight from the opening to her family and has seven in all.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Chaste and composed, above suspicion,",
+        "she wakes hungry, having spared unsuspecting women’s flesh."
+      ],
+      "sharh": "He praises both Aisha’s own good name and the way she treats other women’s reputations. Backbiting figures as eating their flesh behind their backs. She goes hungry because she leaves them in peace."
+    },
+    "2": {
+      "translation": [
+        "Wife of the best of men in faith and lineage,",
+        "the Prophet of guidance and surpassing deeds of honour."
+      ],
+      "sharh": "The wife is Aisha and the husband is Muhammad. The first half honours his faith and descent. The second names his prophetic guidance and the excellence of his deeds, closing the praise of his wife with praise of him."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "حَصانٌ",
+      "head": "حَصان",
+      "root": "ح ص ن",
+      "meaning": "Chaste, guarding her honour."
+    },
+    "1.1.2": {
+      "word": "رَزانٌ",
+      "head": "رَزان",
+      "root": "ر ز ن",
+      "meaning": "Composed and dignified."
+    },
+    "1.1.3-5": {
+      "word": "ما تُزَنُّ بِريبَةٍ",
+      "meaning": "“Above suspicion”, free of blame for conduct that would cast doubt on her chastity."
+    },
+    "1.2.2": {
+      "word": "غَرثى",
+      "root": "غ ر ث",
+      "meaning": "Hungry, here through refusing to speak ill of others."
+    },
+    "1.2.4-5": {
+      "word": "لُحومِ الغَوافِلِ",
+      "meaning": "“The flesh of unsuspecting women”, their good names exposed to backbiting."
+    },
+    "2.1.1": {
+      "word": "حَليلَةُ",
+      "head": "حَليلَة",
+      "root": "ح ل ل",
+      "meaning": "A wife, here Aisha bint Abi Bakr."
+    },
+    "2.1.5": {
+      "word": "وَمَنصِباً",
+      "head": "مَنصِب",
+      "root": "ن ص ب",
+      "meaning": "Family standing or lineage."
+    },
+    "2.2.3-4": {
+      "word": "وَالمَكرُماتِ الفَواضِلِ",
+      "meaning": "Surpassing deeds of honour."
+    }
+  }
+}

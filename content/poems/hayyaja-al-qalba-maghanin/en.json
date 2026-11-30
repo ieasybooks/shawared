@@ -1,0 +1,286 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Old dwellings and cattle pens stir my heart",
+  "intro": "Umar ibn Abi Rabi’a stands among abandoned dwellings and remembers the women who once walked near them. Just as they wish to see him, he rides into view. Ibrahim al-A’rabi’s Beirut edition (Maktabat Sadir, pp. 186–187) gives all sixteen bayts in the order sung here, with a speaking part for each of the three sisters. Fayiz Muhammad and Abd al-Hamid each print fifteen, with the women speaking together in one bayt. Ibn Asakir gives the eldest sister’s question in the words sung here, and Ibn Hijja also quotes the sisters’ dialogue.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Old dwellings and cattle pens stir my heart,",
+        "worn away, with trees grown over them."
+      ],
+      "sharh": "He recognises the settlement by its dwellings and animal pens. Trees now occupy ground that used to bear the signs of human and animal life."
+    },
+    "2": {
+      "translation": [
+        "Summer winds have worn them down,",
+        "weaving patterns in the dust, with the rain."
+      ],
+      "sharh": "Wind and rain leave designs of their own in the dusty ground. Weaving describes the intricate work by which the old human marks disappear."
+    },
+    "3": {
+      "translation": [
+        "I stood there one day on end,",
+        "asking the dwelling whether it had news"
+      ],
+      "sharh": "He spends the day at a place that cannot answer him. The sentence reaches across the verse break for the woman whose news he wants."
+    },
+    "4": {
+      "translation": [
+        "of the woman who said to her companions,",
+        "slow-stepping girls, companionable yet shy,"
+      ],
+      "sharh": "The woman he seeks once spoke to girls her own age. Their unhurried gait and their mixture of ease and reserve set the conditions for a confidence."
+    },
+    "5": {
+      "translation": [
+        "as they walked through a lovely hollow,",
+        "its bright growth covered over with blossom,"
+      ],
+      "sharh": "The empty camp gives way to the remembered walk. Blossom covers the bright plants much as trees now cover the ruins in the opening."
+    },
+    "6": {
+      "translation": [
+        "on soft and level ground made lovely",
+        "by a cloudy day untroubled by dust,"
+      ],
+      "sharh": "They have easy footing and shade from the sun. The cloud that makes walking pleasant is carefully distinguished from a dust haze."
+    },
+    "7": {
+      "translation": [
+        "“We are alone. Come, make your wishes with me.",
+        "Alone today, we can show what we hide.”"
+      ],
+      "sharh": "The invitation to wish together comes from the woman herself. Repeating that they are alone gives her companions leave to name a desire usually kept private."
+    },
+    "8": {
+      "translation": [
+        "They read the longing in her eye.",
+        "A glance betrays longing at its height."
+      ],
+      "sharh": "The friends have read her wish before she says it. He pauses the story to make her revealing look an observation about anyone deeply in love."
+    },
+    "9": {
+      "translation": [
+        "They said, to please her, “Our wish",
+        "is that Umar would come to us secretly today.”"
+      ],
+      "sharh": "Her friends call it their own wish that Umar should come. They can give the woman what she wants to hear without asking her to admit anything."
+    },
+    "10": {
+      "translation": [
+        "While they were speaking of me they saw me,",
+        "less than a mile off, on my galloping blaze-faced horse."
+      ],
+      "sharh": "The man just mentioned in the third person enters the story as “me”. Distance and the horse’s white blaze give the women something definite to see."
+    },
+    "11": {
+      "translation": [
+        "The eldest said, “Do you recognise the young man?”",
+        "The middle sister said, “Yes, this is Umar.”"
+      ],
+      "sharh": "The eldest asks for recognition. The middle sister promptly supplies his name, leaving their youngest companion to say how obvious it is."
+    },
+    "12": {
+      "translation": [
+        "The youngest, whose heart I had won, said,",
+        "“We know him. Can the moon go unseen?”"
+      ],
+      "sharh": "The youngest can dispense even with his name. Umar slips in his own claim to have captured her heart just before she makes his appearance as unmistakable as the moon."
+    },
+    "13": {
+      "translation": [
+        "“Here is a lover who made no stop short of us.",
+        "Fate and the appointed hour have brought him here.”"
+      ],
+      "sharh": "The rider never turned aside on the way. The speaker gives his timely arrival a second cause in fortune and the hour appointed for it."
+    },
+    "14": {
+      "translation": [
+        "“He reached us as it lowered its breast,",
+        "the camel of night, and stretched itself over him.”"
+      ],
+      "sharh": "The image begins with a great breast descending. Only after the verse turns does the listener discover whose it is, the night figured as a camel settling down."
+    },
+    "15": {
+      "translation": [
+        "“The musk distilled from his clothes",
+        "set water running over him and left him radiant.”"
+      ],
+      "sharh": "The fragrance in his clothes takes liquid form. The running water and the freshness it leaves let scent pass into an image of glistening skin."
+    },
+    "16": {
+      "translation": [
+        "“What we wished for has come to us,",
+        "and the misers and ill company are out of sight.”"
+      ],
+      "sharh": "The women pick up the word “wish” from the start of their conversation. Their pleasure also depends on the absence of people whose meanness or manners would spoil the gathering."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "مَغانٍ",
+      "root": "غ ن ي",
+      "meaning": "Dwellings once inhabited."
+    },
+    "1.1.4": {
+      "word": "وَصِيَر",
+      "head": "صِيَر",
+      "root": "ص ي ر",
+      "meaning": "Cattle enclosures."
+    },
+    "2.1.4": {
+      "word": "أَزرَت",
+      "head": "أَزرى",
+      "root": "ز ر ي",
+      "meaning": "Wore the place down, impaired it."
+    },
+    "2.2.3": {
+      "word": "فُنوناً",
+      "head": "فُنون",
+      "root": "ف ن ن",
+      "meaning": "Different patterns or forms."
+    },
+    "3.1.1": {
+      "word": "ظِلتُ",
+      "head": "ظَلَّ",
+      "root": "ظ ل ل",
+      "meaning": "Spent the day doing something."
+    },
+    "3.1.2": {
+      "word": "فيهِ",
+      "meaning": "There, in that place. Al-A’rabi prints the masculine pronoun heard here. Fayiz Muhammad and Abd al-Hamid have a feminine pronoun referring to the dwellings."
+    },
+    "4.1.3": {
+      "word": "لِأَترابٍ",
+      "head": "أَتراب",
+      "root": "ت ر ب",
+      "meaning": "Companions of the same age."
+    },
+    "4.2.1": {
+      "word": "قُطُفٍ",
+      "head": "قُطُف",
+      "root": "ق ط ف",
+      "meaning": "Women who walk slowly."
+    },
+    "4.2.4": {
+      "word": "وَخَفَر",
+      "head": "خَفَر",
+      "root": "خ ف ر",
+      "meaning": "Modesty or reserve."
+    },
+    "5.1.3": {
+      "word": "بِجَوٍّ",
+      "head": "جَوّ",
+      "root": "ج و و",
+      "meaning": "An open hollow in the land."
+    },
+    "5.1.4": {
+      "word": "مُؤنِقٍ",
+      "head": "مُؤنِق",
+      "root": "أ ن ق",
+      "meaning": "Delightful to look at."
+    },
+    "6.1.1": {
+      "word": "بِدِماثٍ",
+      "head": "دِماث",
+      "root": "د م ث",
+      "meaning": "Soft, sandy ground."
+    },
+    "6.2.5": {
+      "word": "قَتَر",
+      "root": "ق ت ر",
+      "meaning": "Dust suspended in the air."
+    },
+    "7.1.3": {
+      "word": "فَتَمَنَّينَ",
+      "head": "تَمَنَّينَ",
+      "root": "م ن ي",
+      "meaning": "An invitation to the women to voice their wishes."
+    },
+    "8.2.1-2": {
+      "word": "وَحَبابُ الشَّوقِ",
+      "meaning": "“The height of longing”, as Abd al-Hamid explains it. Al-A’rabi sees an image of ripples and bubbles coming to the surface of water."
+    },
+    "9.1.3": {
+      "word": "مُنيَتُنا",
+      "head": "مُنيَة",
+      "root": "م ن ي",
+      "meaning": "A cherished wish."
+    },
+    "10.1.1": {
+      "word": "بَينَما",
+      "meaning": "While they were speaking of him. Al-A’rabi has the shorter baynā, also meaning “while”."
+    },
+    "10.2.2-3": {
+      "word": "قيدِ المَيلِ",
+      "meaning": "“The measure of a mile”, here less than a mile away."
+    },
+    "10.2.6": {
+      "word": "الأَغَر",
+      "head": "الأَغَرّ",
+      "root": "غ ر ر",
+      "meaning": "A horse with a white blaze."
+    },
+    "11.1.2": {
+      "word": "الكُبرى",
+      "root": "ك ب ر",
+      "meaning": "The eldest of the sisters."
+    },
+    "12.1.4": {
+      "word": "تَيَّمتُها",
+      "head": "تَيَّمَ",
+      "root": "ت ي م",
+      "meaning": "Made her a captive of love."
+    },
+    "13.1.4": {
+      "word": "يُعَرِّج",
+      "head": "عَرَّجَ",
+      "root": "ع ر ج",
+      "meaning": "Turned aside or stopped along the way."
+    },
+    "13.2.2": {
+      "word": "الحَينُ",
+      "head": "الحَين",
+      "root": "ح ي ن",
+      "meaning": "Fate, as Fayiz Muhammad explains it. Al-A’rabi takes it to mean an ordeal."
+    },
+    "14.1.4": {
+      "word": "بَركَهُ",
+      "head": "بَرك",
+      "root": "ب ر ك",
+      "meaning": "A camel’s breast as it comes to rest on the ground."
+    },
+    "14.2.4": {
+      "word": "وَاسبَطَرَّ",
+      "head": "اِسبَطَرَّ",
+      "root": "س ب ط ر",
+      "meaning": "Stretched out at full length."
+    },
+    "15.1.1": {
+      "word": "وَرُضابُ",
+      "head": "رُضاب",
+      "root": "ر ض ب",
+      "meaning": "Distilled drops, here imagined as an essence of musk."
+    },
+    "15.2.1": {
+      "word": "مَرمَرَ",
+      "root": "م ر م ر",
+      "meaning": "Made the water flow over a surface."
+    },
+    "16.2.2": {
+      "word": "الأَبرامُ",
+      "head": "الأَبرام",
+      "root": "ب ر م",
+      "meaning": "Men who hold back their share of a communal stake, in Fayiz Muhammad and Abd al-Hamid. Al-A’rabi connects the word with weariness and vexation."
+    },
+    "16.2.4": {
+      "word": "وَالقَذَر",
+      "head": "القَذَر",
+      "root": "ق ذ ر",
+      "meaning": "Ill company in Fayiz Muhammad’s reading, followed in the translation. Al-A’rabi understands the word as a woman’s reluctance to be near men."
+    }
+  }
+}

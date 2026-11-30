@@ -1,0 +1,125 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "You whom my love exalts while it humbles me",
+  "intro": "In his history of Oman, Nur al-Din al-Salimi records ten verses attributed to the imam Sa'id ibn Ahmad al-Busa'idi. A lover addresses the beloved as a branch that once promised never to bend. The breeze puts that promise to the test. Ziad Ashraf sings seven verses and repeats the closing wish.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You whom my love exalts while it humbles me,",
+        "show me the way to reach you."
+      ],
+      "sharh": "Loving gives the beloved power over the lover. Asking the beloved for directions is the first sign of how complete that power is."
+    },
+    "2": {
+      "translation": [
+        "You promised me you would never turn away from love.",
+        "You swore to me, O branch, never to bend."
+      ],
+      "sharh": "Turning away can describe a change of heart or a physical movement. Calling the beloved a branch lets the second meaning grow out of the first."
+    },
+    "3": {
+      "translation": [
+        "The breeze rose, and your branch swayed with it.",
+        "Where is that time, and where is your promise to me?"
+      ],
+      "sharh": "The branch yields to the slightest wind. What looked like an image of grace has become evidence that the beloved’s constancy could not last."
+    },
+    "4": {
+      "translation": [
+        "Time was generous, and you gave me no meeting.",
+        "You miser with your company, you have killed me."
+      ],
+      "sharh": "Time itself could give, yet the one person whose presence matters withheld it. The lover values that gift as highly as life."
+    },
+    "5": {
+      "translation": [
+        "You kept me company until you held my last breath.",
+        "Then you turned back and left me after our union."
+      ],
+      "sharh": "The beloved was close long enough to gain possession of the speaker’s very life. The withdrawal wounds because it follows just such intimacy."
+    },
+    "6": {
+      "translation": [
+        "I shall sit down by the roadside and complain.",
+        "I shall say, “I have been wronged, and you wronged me.”"
+      ],
+      "sharh": "Sitting where passers-by can hear turns an intimate grievance into public testimony. The singer puts the charge itself into direct speech."
+    },
+    "7": {
+      "translation": [
+        "I shall pray against you in the dark of night.",
+        "May you suffer the trial you put me through."
+      ],
+      "sharh": "After appealing to those passing on the road, the lover speaks where nobody else can see. The desired punishment is exact reciprocity."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "أَعَزَّهُ",
+      "head": "أَعَزَّ",
+      "root": "ع ز ز",
+      "meaning": "Gave him standing and power, here through being loved."
+    },
+    "1.2.4": {
+      "word": "وِصالِكَ",
+      "head": "وِصال",
+      "root": "و ص ل",
+      "meaning": "Union or continuing companionship with the beloved."
+    },
+    "2.2.3-4": {
+      "word": "يا غُصنُ",
+      "head": "غُصن",
+      "root": "غ ص ن",
+      "meaning": "“O branch” addresses the beloved by an image for a lithe figure."
+    },
+    "2.2.6": {
+      "word": "تَنثَني",
+      "head": "اِنثَنى",
+      "root": "ث ن ي",
+      "meaning": "To bend, with the further sense of turning from a promise."
+    },
+    "3.1.4": {
+      "word": "غُصنُكَ",
+      "head": "غُصن",
+      "root": "غ ص ن",
+      "meaning": "The beloved’s branch-like figure. Al-Salimi prints “a branch like it” without the possessive heard in the singing."
+    },
+    "4.2.2-3": {
+      "word": "باخِلاً بِالوَصلِ",
+      "head": "باخِل بِالوَصل",
+      "meaning": "“Miserly with union” describes someone who withholds even a meeting."
+    },
+    "5.1.4": {
+      "word": "حُشاشَتي",
+      "head": "حُشاشَة",
+      "root": "ح ش ش",
+      "meaning": "The last remnant of life, the breath that still keeps someone alive."
+    },
+    "6.2.1-2": {
+      "word": "وَأَقولُ مَظلومٌ",
+      "head": "مَظلوم",
+      "root": "ظ ل م",
+      "meaning": "The singer voices his grievance. Al-Salimi's text has him appear “in the guise of a wronged man”."
+    },
+    "7.2.2": {
+      "word": "تُبلى",
+      "head": "بَلا",
+      "root": "ب ل و",
+      "meaning": "Be put to the test or afflicted in the way one has afflicted another."
+    },
+    "7.1.4-5": {
+      "word": "جُنحِ الدُّجى",
+      "head": "جُنح الدُّجى",
+      "meaning": "“A stretch of darkness” means a time when night has deepened."
+    },
+    "7.2.1": {
+      "word": "فَعَساكَ",
+      "head": "عَسى",
+      "root": "ع س ي",
+      "meaning": "Introduces the lover’s wish that the beloved suffer the same trial. Ashraf opens with «فعساك» (“so may you”) and repeats «عساك» (“may you”), dropping “so”."
+    }
+  }
+}

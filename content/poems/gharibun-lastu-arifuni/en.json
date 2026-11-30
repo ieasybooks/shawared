@@ -1,0 +1,188 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "A Stranger to Myself",
+  "intro": "Emad Eid wrote the words of this song, which Ziad Ayman set to music and sings. Its speaker is a man scattered by time, hiding a wound whose cries he can hear. Each of the three stanzas returns him to the same four-verse refrain, which ends with the thought that his Lord sees what is broken in him.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "The passing of time has scattered me.",
+        "The long silence has kept me awake."
+      ],
+      "sharh": "Time acts on him as if he were a handful of loose things. Silence has a different power over him, keeping him awake without a sound."
+    },
+    "2": {
+      "translation": [
+        "I have a wound I hide.",
+        "Its screaming inside me torments me."
+      ],
+      "sharh": "Concealment might keep other people from seeing the wound. It leaves him alone with the noise it makes."
+    },
+    "3": {
+      "translation": [
+        "I always lean towards solitude.",
+        "My strength has dried up within me."
+      ],
+      "sharh": "He describes the loss of strength as a drying up. Solitude accompanies that depletion, without a clear dividing line between choice and exhaustion."
+    },
+    "4": {
+      "translation": [
+        "I am the wave that keeps running.",
+        "No shore puts me at ease."
+      ],
+      "sharh": "A shore usually marks the end of a wave’s journey. He wants it to do something more personal, to reassure him."
+    },
+    "5": {
+      "translation": [
+        "I am a stranger. I no longer know myself.",
+        "Who but me is wearing me away?"
+      ],
+      "sharh": "The recurring title makes estrangement a matter of self-recognition. The agent and the sufferer in the next half turn out to be the same person."
+    },
+    "6": {
+      "translation": [
+        "My exhaustion binds my arms.",
+        "Even my mazes have lost their way with me."
+      ],
+      "sharh": "The verb for binding evokes arms pinned to the body. Then the mazes themselves become lost, depriving him even of a fixed place in which to wander."
+    },
+    "7": {
+      "translation": [
+        "Feeling has died in my heart,",
+        "and from one war I go to another."
+      ],
+      "sharh": "Emotional numbness sits beside relentless conflict. The second half can dispense with a verb, as though one struggle simply runs into the next."
+    },
+    "8": {
+      "translation": [
+        "It is enough that I have my Lord,",
+        "who sees what is broken in me."
+      ],
+      "sharh": "The refrain comes to rest on being seen. After all his efforts to hide the wound, he gains comfort from the one gaze that reaches it."
+    },
+    "9": {
+      "translation": [
+        "The winds scatter me, and",
+        "I see no one to gather me up."
+      ],
+      "sharh": "The opening image of being scattered returns with a visible force behind it. This time he looks around for someone who might reverse what the winds have done."
+    },
+    "10": {
+      "translation": [
+        "I long for the past to return.",
+        "Who will put me back in its hands?"
+      ],
+      "sharh": "The direction of the journey reverses halfway through the verse. First he wants the past to come to him, then he longs to be delivered into its hands."
+    },
+    "11": {
+      "translation": [
+        "My longing has a cruel sword.",
+        "With my tears it frightens me."
+      ],
+      "sharh": "The longing that drew him towards the past now seems armed against him. Even his own tears become part of its power to frighten."
+    },
+    "12": {
+      "translation": [
+        "And what I said I would forget",
+        "hurts me with the memory of the road."
+      ],
+      "sharh": "He leaves what he meant to forget unnamed. It still has the power to bring back the road he travelled. Ayman sings the whole verse twice."
+    },
+    "13": {
+      "translation": [
+        "My imagination is tired like me.",
+        "My days play games with me."
+      ],
+      "sharh": "Even the faculty that might let him escape shares his fatigue. He gives the energy he lacks to his days, which toy with him."
+    },
+    "14": {
+      "translation": [
+        "What sorrow I feel for myself.",
+        "To stay alive I have to fight myself."
+      ],
+      "sharh": "The repeated first-person endings put him on both sides of the struggle. Staying alive is its purpose even when his own self appears as its opponent."
+    },
+    "15": {
+      "translation": [
+        "What I have always loved",
+        "slaps me with its long absence."
+      ],
+      "sharh": "He gives absence a hand that can strike. The blow hurts precisely because it comes from whatever he has continued to love."
+    },
+    "16": {
+      "translation": [
+        "This grief seems to be my shadow.",
+        "Wherever I go, it follows me."
+      ],
+      "sharh": "He once looked for someone to gather him up. The companion he actually finds is inseparable from him, following his movements as faithfully as a shadow."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "بَعثَرَني",
+      "head": "بَعثَرَ",
+      "root": "ب ع ث ر",
+      "meaning": "Scattered or flung apart."
+    },
+    "1.2.3": {
+      "word": "أَرَّقَني",
+      "head": "أَرَّقَ",
+      "root": "أ ر ق",
+      "meaning": "Kept me awake."
+    },
+    "2.2.2": {
+      "word": "فِيَّ",
+      "meaning": "Inside me. The final y of fi joins the first-person suffix to make the doubled consonant."
+    },
+    "4.2.2": {
+      "word": "شَطٌّ",
+      "head": "شَطّ",
+      "root": "ش ط ط",
+      "meaning": "A shore or riverbank."
+    },
+    "5.2.2": {
+      "word": "إِلّايَ",
+      "meaning": "Other than myself. Poetry sometimes attaches the pronoun directly to illā, as in illāka, “except you”."
+    },
+    "6.1.2": {
+      "word": "يُكَتِّفُني",
+      "head": "كَتَّفَ",
+      "root": "ك ت ف",
+      "meaning": "Binds my arms, leaving me unable to act."
+    },
+    "6.2.3": {
+      "word": "مَتاهاتي",
+      "head": "مَتاهَة",
+      "root": "ت ي ه",
+      "meaning": "My mazes, places where one loses the way."
+    },
+    "9.1.1": {
+      "word": "تُذَرّيني",
+      "head": "ذَرّى",
+      "root": "ذ ر و",
+      "meaning": "Scatters me to the wind, like grain being winnowed."
+    },
+    "11.2.2": {
+      "word": "يُرَوِّعُني",
+      "head": "رَوَّعَ",
+      "root": "ر و ع",
+      "meaning": "Terrifies or unnerves me."
+    },
+    "14.1.1-2": {
+      "word": "فَوا أَسَفاً",
+      "meaning": "“Oh, my sorrow.” A cry of grief over his own condition."
+    },
+    "15.2.2": {
+      "word": "الهَجرِ",
+      "head": "هَجر",
+      "root": "ه ج ر",
+      "meaning": "Estrangement or a prolonged breaking-off of contact."
+    },
+    "16.2.1-2": {
+      "word": "وَأَينَ أَروحُ",
+      "meaning": "“Wherever I go.” The place makes no difference to what follows him."
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "If someone only makes a show of caring for you",
+  "intro": "These seven bayts circulate under al-Shafi'i’s name. Ahmad al-Hashimi includes them in the section on companionship in his literary anthology Jawahir al-adab. They begin with the everyday difficulty of caring for someone whose affection is all for show. By the close the test is what a friend does with old promises and private confidences once the warmth has gone.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "If someone only makes a show of caring for you,",
+        "let him go, and do not spend long regretting him."
+      ],
+      "sharh": "A friend goes through the motions of caring. The speaker advises the person on the receiving end to let him go and spare himself a long regret."
+    },
+    "2": {
+      "translation": [
+        "There are others among people, and relief in letting go.",
+        "The heart can bear with a loved one even when he grows cold."
+      ],
+      "sharh": "The first consolation comes from the world outside, where other friendships are possible. The second lies in the heart’s own capacity to bear a loved one’s coldness."
+    },
+    "3": {
+      "translation": [
+        "Not everyone you love loves you back.",
+        "Nor is everyone you have befriended sincere towards you."
+      ],
+      "sharh": "Love does not oblige the other person to feel it. The second half applies the same observation to sincerity between friends."
+    },
+    "4": {
+      "translation": [
+        "If pure affection does not come naturally,",
+        "there is no good in friendship kept up for show."
+      ],
+      "sharh": "The Arabic repeats the opening word for putting on a show. A friend can imitate the gestures of affection, yet the warmth that gives them their value has to come freely."
+    },
+    "5": {
+      "translation": [
+        "There is no good in an intimate who betrays his friend",
+        "and meets him coldly after their days of affection."
+      ],
+      "sharh": "The wrongdoing now concerns an established bond. Meeting again is the painful test, since an encounter that once expressed affection now displays coldness."
+    },
+    "6": {
+      "translation": [
+        "He disowns a life they shared long ago",
+        "and reveals a secret that only yesterday lay hidden."
+      ],
+      "sharh": "He is selective about the past in exactly the wrong way. Shared good times are denied while the part entrusted to secrecy is brought to light."
+    },
+    "7": {
+      "translation": [
+        "Farewell to the world, if it has no",
+        "true friend, faithful to a promise and fair."
+      ],
+      "sharh": "The farewell is conditional. The nearly repeated sounds of the words for friend, truthful and true to a promise bind the closing list of qualities together."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "يَرعاكَ",
+      "head": "رَعى",
+      "root": "ر ع ي",
+      "meaning": "To look after someone’s claims on one’s affection."
+    },
+    "1.1.6": {
+      "word": "تَكَلُّفاً",
+      "head": "تَكَلُّف",
+      "root": "ك ل ف",
+      "meaning": "Straining to display a feeling that does not come naturally."
+    },
+    "1.2.1": {
+      "word": "فَدَعهُ",
+      "head": "دَع",
+      "root": "و د ع",
+      "meaning": "Let him go. The pronoun refers to the reluctant friend."
+    },
+    "2.1.3": {
+      "word": "أَبدالٌ",
+      "head": "أَبدال",
+      "root": "ب د ل",
+      "meaning": "Others who can take someone’s place."
+    },
+    "2.2.6": {
+      "word": "جَفا",
+      "root": "ج ف و",
+      "meaning": "To grow distant or cold towards someone."
+    },
+    "3.2.4": {
+      "word": "صافَيتَهُ",
+      "head": "صافى",
+      "root": "ص ف و",
+      "meaning": "To be sincerely affectionate towards another."
+    },
+    "4.1.4-5": {
+      "word": "صَفوُ الوِدادِ",
+      "head": "صَفو الوِداد",
+      "meaning": "“Purity of affection” means love unmixed with pretence."
+    },
+    "5.1.4": {
+      "word": "خِلٍّ",
+      "head": "خِلّ",
+      "root": "خ ل ل",
+      "meaning": "An intimate or very dear friend."
+    },
+    "6.1.4-5": {
+      "word": "تَقادَمَ عَهدُهُ",
+      "meaning": "“Whose time has grown old” means the shared life lies far in the past."
+    },
+    "6.2.6": {
+      "word": "خَفا",
+      "root": "خ ف ي",
+      "meaning": "To remain hidden, here of a confidence."
+    },
+    "7.1.1-3": {
+      "word": "سَلامٌ عَلى الدُّنيا",
+      "meaning": "“Peace upon the world” serves as a farewell."
+    },
+    "7.2.2": {
+      "word": "صَدوقٌ",
+      "head": "صَدوق",
+      "root": "ص د ق",
+      "meaning": "Habitually truthful or thoroughly trustworthy."
+    },
+    "7.2.5": {
+      "word": "مُنصِفاً",
+      "head": "مُنصِف",
+      "root": "ن ص ف",
+      "meaning": "Fair-dealing, even at cost to oneself."
+    }
+  }
+}

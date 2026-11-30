@@ -1,0 +1,200 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "You who leave for Mina with my reins",
+  "intro": "The printed collection of Abd al-Rahim al-Bura'i gives fifteen verses. Left behind, the speaker accompanies a pilgrimage in imagination, from the camel driver’s song to the sacrifice at Mina. Abd Allah Kamel introduces the song with a story of the poet falling ill on his way to Mecca, an occasion the collection leaves unmentioned. He moves the fourth printed verse to the close of his eleven-verse selection.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You who leave for Mina with my reins in hand,",
+        "on the day you left you stirred my heart."
+      ],
+      "sharh": "The departing pilgrims have his reins. That small image gives them power over someone who cannot physically travel with them."
+    },
+    "2": {
+      "translation": [
+        "You went, and your guide went too. How alone I am.",
+        "Longing unsettles me, and so does the camel driver’s song."
+      ],
+      "sharh": "A camel driver’s chant keeps a caravan moving. Heard from behind, that same sound only makes the distance and the listener's restlessness grow."
+    },
+    "3": {
+      "translation": [
+        "By going away you have robbed my eye of sleep,",
+        "you who dwell at the bend and in the valley."
+      ],
+      "sharh": "The ache of absence becomes visible in a single sleepless eyelid. Naming a bend and a valley gives his distant listeners a landscape."
+    },
+    "4": {
+      "translation": [
+        "When you arrive safely, give",
+        "my greetings to the dear people of that valley."
+      ],
+      "sharh": "He asks the travellers to take his greetings to the valley’s people if they arrive safely. Kamel moves this verse to the close. In the printed collection it is fourth, and the greeting goes to the Prophet."
+    },
+    "5": {
+      "translation": [
+        "The space between Zamzam and Safa comes into view.",
+        "At the Station I heard someone calling."
+      ],
+      "sharh": "The voice draws him into a particular part of the sanctuary. The change from something glimpsed now to a sound already heard lets the imagined visit acquire the weight of memory."
+    },
+    "6": {
+      "translation": [
+        "He tells me, “Sleeper, the night march is under way.",
+        "Arafat brings every thirsty heart to clarity.”"
+      ],
+      "sharh": "The call wakes a traveller even though the thirsty organ is his heart. A pilgrimage station is made to answer an inward need."
+    },
+    "7": {
+      "translation": [
+        "Whoever gains a moment’s glimpse of Arafat",
+        "gains joy and everything desired."
+      ],
+      "sharh": "A moment of seeing is measured against a lifetime’s wishes. Repeating the verb for gaining something puts the small glimpse and the immense reward on the same scale."
+    },
+    "8": {
+      "translation": [
+        "By God, how sweet it is to spend the night at Mina,",
+        "on a night of Eid, most blessed of feasts."
+      ],
+      "sharh": "He imagines staying overnight as a joy in itself. The oath and the superlative suggest the intensity of the absent pilgrim’s wish."
+    },
+    "9": {
+      "translation": [
+        "They offered their sacrifices, and their blood flowed.",
+        "I, love’s captive, have slaughtered my own heart."
+      ],
+      "sharh": "He follows the pilgrims’ act as far as he can in imagination. His counterpart to their sacrificial animals is the one thing he has wholly at his disposal, his heart."
+    },
+    "10": {
+      "translation": [
+        "They wore white garments, signs of meeting.",
+        "I, tormented with longing, have put on my black."
+      ],
+      "sharh": "The two groups both dress for the occasion, one in the colour of pilgrimage and the other in mourning. The clothes make an inward contrast immediately visible."
+    },
+    "11": {
+      "translation": [
+        "Lord, you brought them near. Join me to them.",
+        "For their sake, Lord, loosen my tether."
+      ],
+      "sharh": "The reins from the opening return as a tether that could still be untied. What began as an appeal to the departing caravan now becomes a prayer."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "مِنىً",
+      "head": "مِنى",
+      "meaning": "Mina, a valley near Mecca where pilgrims stay during the Hajj."
+    },
+    "1.1.5": {
+      "word": "بِقِيادي",
+      "head": "قِياد",
+      "root": "ق و د",
+      "meaning": "Reins or a leading rope, here expressing how the travellers draw his heart after them."
+    },
+    "2.1.3": {
+      "word": "دَليلُكُم",
+      "head": "دَليل",
+      "root": "د ل ل",
+      "meaning": "A guide who knows the caravan’s route."
+    },
+    "2.2.4": {
+      "word": "الحادي",
+      "head": "حادٍ",
+      "root": "ح د و",
+      "meaning": "A camel driver who sings to urge the animals along."
+    },
+    "3.2.3": {
+      "word": "المُنحَنى",
+      "head": "مُنحَنى",
+      "root": "ح ن ي",
+      "meaning": "A bend in the ground or in the course of a valley."
+    },
+    "4.2.3": {
+      "word": "أُهَيلَ",
+      "head": "أُهَيل",
+      "root": "أ ه ل",
+      "meaning": "An affectionate diminutive of “people”. In the printed collection the greeting goes to the Prophet."
+    },
+    "5.1.5": {
+      "word": "زَمزَمَ",
+      "head": "زَمزَم",
+      "meaning": "Zamzam, the well in the sanctuary at Mecca."
+    },
+    "5.1.6": {
+      "word": "وَالصَّفا",
+      "head": "الصَّفا",
+      "meaning": "Safa, the rise at which the pilgrims’ walk between Safa and Marwa begins."
+    },
+    "5.2.2": {
+      "word": "المَقامِ",
+      "head": "المَقام",
+      "meaning": "The Station of Abraham beside the Kaaba in Mecca."
+    },
+    "6.1.6": {
+      "word": "السُّرى",
+      "head": "سُرىً",
+      "root": "س ر ي",
+      "meaning": "Travel at night."
+    },
+    "6.2.1": {
+      "word": "عَرَفاتُ",
+      "head": "عَرَفات",
+      "meaning": "Arafat, the plain outside Mecca where pilgrims gather on the ninth of Dhu al-Hijja."
+    },
+    "6.2.5": {
+      "word": "صادي",
+      "head": "صادٍ",
+      "root": "ص د ي",
+      "meaning": "Thirsty, here with a longing of the heart."
+    },
+    "7.1.5-6": {
+      "word": "نَظرَةَ ساعَةٍ",
+      "head": "نَظرَة ساعَة",
+      "meaning": "“A moment’s glimpse”, with no implication of a measured hour."
+    },
+    "8.1.4": {
+      "word": "المَبيتَ",
+      "head": "مَبيت",
+      "root": "ب ي ت",
+      "meaning": "Spending the night in a place."
+    },
+    "9.1.3": {
+      "word": "وَسالَت",
+      "head": "سالَ",
+      "root": "س ي ل",
+      "meaning": "Flowed. The singer gives the verb the feminine ending that can agree with the plural “blood”. The print uses the masculine singular here."
+    },
+    "9.2.2": {
+      "word": "المُتَيَّمُ",
+      "head": "مُتَيَّم",
+      "root": "ت ي م",
+      "meaning": "A captive of love, someone wholly possessed by it."
+    },
+    "9.2.4": {
+      "word": "نَحَرتُ",
+      "head": "نَحَرَ",
+      "root": "ن ح ر",
+      "meaning": "Slaughtered as a sacrificial animal, an image here for what longing does to him."
+    },
+    "10.1.4-5": {
+      "word": "شاراتِ اللِّقا",
+      "head": "شارات اللِّقا",
+      "meaning": "“Signs of meeting”. The printed collection has “signs of favour”."
+    },
+    "10.2.2": {
+      "word": "المُلوَّعُ",
+      "head": "مُلوَّع",
+      "root": "ل و ع",
+      "meaning": "Tormented or set afire by longing."
+    },
+    "11.2.4-5": {
+      "word": "فُكَّ قِيادي",
+      "meaning": "“Loosen my tether”, a plea to be freed to travel."
+    }
+  }
+}

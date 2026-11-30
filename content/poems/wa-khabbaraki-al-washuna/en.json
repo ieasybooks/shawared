@@ -1,0 +1,176 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The talebearers told you I would never love you",
+  "intro": "Al-Husri quotes these lines by Abu Hayya al-Numayri in the order heard here. The lover has been keeping his distance and learns that people have given his beloved a damaging account of why. He answers with an oath, then imagines the wounds that a smile or a word can inflict without drawing blood.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "The talebearers told you I would never love you.",
+        "I do, by God’s veils that guard what is sacred."
+      ],
+      "sharh": "His answer reverses the informers’ negative claim. The veils he swears by also suggest the privacy that has made him hide his feelings."
+    },
+    "2": {
+      "translation": [
+        "I turn away. The coldness you know in me",
+        "doesn’t mean I’ve got over you. I swallow bitter gourds."
+      ],
+      "sharh": "She sees a man turning away and might take that for recovery. He gives the same act an inward taste, that of something almost unbearably bitter."
+    },
+    "3": {
+      "translation": [
+        "It is shame and fear that gossip might spread",
+        "about us and you. Fie on the talebearers."
+      ],
+      "sharh": "He is trying to keep two households out of other people’s talk. The abrupt sound of disgust interrupts his careful explanation."
+    },
+    "4": {
+      "translation": [
+        "You have shed blood, if you only knew it,",
+        "among the clan. No one who sheds its like escapes unharmed."
+      ],
+      "sharh": "He breaks off to tell her she little knows what she has done to him. In his clan, anyone who spilled such blood would face retribution."
+    },
+    "5": {
+      "translation": [
+        "Had it been anyone but you,",
+        "the spears would have sped there with blood-dripping points."
+      ],
+      "sharh": "The avenger’s spears are already moving in his imagination. The exception he makes for her exposes the impossible premise of his threat."
+    },
+    "6": {
+      "translation": [
+        "Yet nothing, by God, sheds a Muslim’s blood unavenged",
+        "like gleaming front teeth and bright mouths."
+      ],
+      "sharh": "A smile can destroy the lover with impunity. The legal expression for blood shed without compensation makes the beauty of teeth and lips unexpectedly dangerous."
+    },
+    "7": {
+      "translation": [
+        "When they let words fall in turn for a young man,",
+        "like small pearls falling from a stringer’s hand,"
+      ],
+      "sharh": "Words come individually from the women yet make a sequence in the young man’s ear. The pearls fall one by one from the hand that would bring them together on a string."
+    },
+    "8": {
+      "translation": [
+        "they shoot and pierce hearts through, and you see",
+        "no flowing blood, only a hidden ache in the chest."
+      ],
+      "sharh": "The words that fell like pearls now pierce the lovers’ hearts. The blood he pictured her shedding in the fourth bayt has left no visible trail. All that remains is the ache inside the ribs."
+    }
+  },
+  "words": {
+    "1.1.3-4": {
+      "word": "أَن لَن",
+      "meaning": "The talebearers predict that he will never love her. The collected text also has the negative “that I do not love you”."
+    },
+    "1.1.2": {
+      "word": "الواشونَ",
+      "head": "الواشي",
+      "root": "و ش ي",
+      "meaning": "An informer who carries tales to divide lovers."
+    },
+    "1.2.2-5": {
+      "word": "وَسُتورِ اللَّهِ ذاتِ المَحارِمِ",
+      "meaning": "“By God’s veils”, an oath invoking the protection surrounding sacred things."
+    },
+    "2.2.1": {
+      "word": "عَزاءً",
+      "head": "عَزاء",
+      "root": "ع ز ي",
+      "meaning": "Consolation, recovering from loss."
+    },
+    "2.2.5": {
+      "word": "العَلاقِمِ",
+      "head": "العَلاقِم",
+      "root": "ع ل ق م",
+      "meaning": "Bitter gourds, a proverbial taste of distress."
+    },
+    "2.1.3": {
+      "word": "الصَّدُّ",
+      "head": "الصَّدّ",
+      "root": "ص د د",
+      "meaning": "Turning away. Al-Juburi prints “the estrangement you suppose”."
+    },
+    "3.1.2": {
+      "word": "وَتُقيا",
+      "head": "تُقيا",
+      "root": "و ق ي",
+      "meaning": "Caution, guarding oneself against harm."
+    },
+    "3.2.3": {
+      "word": "أُفٍّ",
+      "head": "أُفّ",
+      "meaning": "An interjection of disgust."
+    },
+    "4.2.2": {
+      "word": "الحَيِّ",
+      "head": "الحَيّ",
+      "root": "ح ي ي",
+      "meaning": "A clan or tribal community."
+    },
+    "4.1.5": {
+      "word": "جَنَيتِهِ",
+      "head": "جَنى",
+      "root": "ج ن ي",
+      "meaning": "Committed an offence and incurred liability for it."
+    },
+    "5.1.6": {
+      "word": "أَرقَلَت",
+      "head": "أَرقَلَ",
+      "root": "ر ق ل",
+      "meaning": "Sped along, originally of a camel’s rapid gait."
+    },
+    "5.2.3-4": {
+      "word": "بِالرّاعِفاتِ اللَّهاذِمِ",
+      "meaning": "“Bleeding spearheads”, broad sharp points wet as from a nosebleed."
+    },
+    "6.1.4": {
+      "word": "طَلَّ",
+      "root": "ط ل ل",
+      "meaning": "Shed blood for which nobody exacts retribution or compensation."
+    },
+    "6.2.3-4": {
+      "word": "واضِحاتِ المَلاغِمِ",
+      "meaning": "Bright around the mouth. The word originally names the area where foam appears on a camel."
+    },
+    "7.1.3": {
+      "word": "ساقَطنَ",
+      "head": "ساقَطَ",
+      "root": "س ق ط",
+      "meaning": "Let fall one after another, here of an exchange of words."
+    },
+    "7.2.1": {
+      "word": "سُقوطَ",
+      "head": "سُقوط",
+      "root": "س ق ط",
+      "meaning": "Falling from the hand. Al-Juburi prints the related verbal noun siqat where al-Husri has suqut."
+    },
+    "7.2.2-3": {
+      "word": "حَصى المَرجانِ",
+      "meaning": "Small pearls. Al-Sharif al-Murtada expressly gives this meaning when he quotes the verse."
+    },
+    "7.2.6": {
+      "word": "ناظِمِ",
+      "head": "ناظِم",
+      "root": "ن ظ م",
+      "meaning": "A stringer who threads pearls into a necklace."
+    },
+    "8.2.2": {
+      "word": "مائِراً",
+      "head": "مائِر",
+      "root": "م و ر",
+      "meaning": "Running or coursing, of blood."
+    },
+    "8.2.6": {
+      "word": "الحَيازِمِ",
+      "head": "الحَيازِم",
+      "root": "ح ز م",
+      "meaning": "The sides of the rib cage."
+    }
+  }
+}
