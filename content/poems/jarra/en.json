@@ -1,0 +1,199 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "And What Then?",
+  "intro": "Sultan al-Subhan published this poem on his blog in 2010 as “And What Then?” Hubaba released Ziad Ayman’s setting under the title “A Jar”. The speaker imagines the woman he loves going about her life when she can no longer hear him. The jars he broke in the opening return in the last verse, and Ayman closes by singing the opening line once more.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "In my longing I broke a thousand jars",
+        "and poured out my thoughts in a rush of joy."
+      ],
+      "sharh": "His longing has him smashing jars on a scale no room could hold. The image of spilled liquid gives his thoughts a way to pour out too."
+    },
+    "2": {
+      "translation": [
+        "I want to, and I do not. A fire crackles",
+        "in my thoughts. A cloud too, how it deceives."
+      ],
+      "sharh": "Contrary impulses take the shape of fire and cloud. The cloud seems to promise the very thing that would quiet the fire."
+    },
+    "3": {
+      "translation": [
+        "A longing that makes me bite my lips,",
+        "and a whispering dread. May God spare you its harm."
+      ],
+      "sharh": "His lips give away the longing he might otherwise conceal. The little prayer interrupts his account of himself to spare her the same distress."
+    },
+    "4": {
+      "translation": [
+        "I used to die so often inside",
+        "only to be born anew each time."
+      ],
+      "sharh": "These deaths take place within him. Rebirth after each one explains how he can have lived through so many."
+    },
+    "5": {
+      "translation": [
+        "I fight soldiers raised from my own self.",
+        "Whenever I miss you they catch me unawares."
+      ],
+      "sharh": "There is no army outside him. Longing leaves him exposed to forces his own mind has raised."
+    },
+    "6": {
+      "translation": [
+        "What then, when you miss my voice",
+        "and the life that goes on makes you forget?"
+      ],
+      "sharh": "He pictures a time when she notices the missing voice, then a later time when the press of living dulls even that awareness."
+    },
+    "7": {
+      "translation": [
+        "God’s wide sky reaches further than my singing.",
+        "By God, I am a speck on the horizon."
+      ],
+      "sharh": "He tests his voice against the reach of the sky. The change from hearing to sight makes its owner almost too small to pick out."
+    },
+    "8": {
+      "translation": [
+        "I am one of those who wept in verse,",
+        "a man who told only the roses his secret."
+      ],
+      "sharh": "A poem can be heard by many people while the confidence behind it stays private. The roses are his chosen confidants."
+    },
+    "9": {
+      "translation": [
+        "I grew used to grief. For years it was my brother,",
+        "a friend in hardship, and how loyal."
+      ],
+      "sharh": "Grief earns the praise ordinarily given to a friend who never deserts you. Its very faithfulness has cost him years."
+    },
+    "10": {
+      "translation": [
+        "You will like a life without the clamour,",
+        "and the coffee of the days will still be bitter."
+      ],
+      "sharh": "Her quieter days have a familiar ritual. Their coffee allows calm and bitterness to be present at the same breakfast."
+    },
+    "11": {
+      "translation": [
+        "Let me cross this life of rhymes",
+        "and disappear into the galaxy’s depths."
+      ],
+      "sharh": "The poet’s life has acquired the formal endings of his lines. Passing beyond them means vanishing so far away that the galaxy itself could hide him."
+    },
+    "12": {
+      "translation": [
+        "I wave back at your smile with a smile,",
+        "birds flying free in God’s wide sky."
+      ],
+      "sharh": "One smile answers the other without a spoken word. The line releases that exchange into the air as a flock of birds."
+    },
+    "13": {
+      "translation": [
+        "Every wound will cool. Rest easy,",
+        "as though we had never felt its heat yesterday."
+      ],
+      "sharh": "The wound has a temperature that time can lower. Yesterday’s burning is still close enough for his reassurance to cost him something."
+    },
+    "14": {
+      "translation": [
+        "Our poem will fade in the eyes",
+        "that once, when longing burned, saw it as a pearl."
+      ],
+      "sharh": "A pearl does not need to change for its admirers to lose interest. The verse asks how much of the poem’s lustre came from longing in the first place."
+    },
+    "15": {
+      "translation": [
+        "We will hang on, caught there. No words",
+        "will come, and no soul will be at rest."
+      ],
+      "sharh": "They have reached neither speech nor rest. The line itself holds back the verb for the words that never come."
+    },
+    "16": {
+      "translation": [
+        "Winds. Whenever we think they have died down,",
+        "we fill a thousand jars with the trouble they bring."
+      ],
+      "sharh": "Each time the winds seem spent, the two lovers fill another thousand jars with what they have suffered. The broken jars of his solitary opening return full, and now he speaks for them both."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "وَأَهرَقتُ",
+      "head": "أَهرَقَ",
+      "root": "ه ر ق",
+      "meaning": "Poured out or spilled, here said of thought."
+    },
+    "2.2.4": {
+      "word": "أَغَرَّه",
+      "head": "أَغَرَّ",
+      "root": "غ ر ر",
+      "meaning": "How deceptive it is, said of a cloud that holds out a promise of rain."
+    },
+    "3.1.2": {
+      "word": "أَقضِمُ",
+      "head": "قَضَمَ",
+      "root": "ق ض م",
+      "meaning": "Bites with the front teeth."
+    },
+    "5.2.5": {
+      "word": "بِغِرَّة",
+      "head": "غِرَّة",
+      "root": "غ ر ر",
+      "meaning": "An unguarded moment in which someone is taken by surprise."
+    },
+    "7.2.5": {
+      "word": "ذَرَّة",
+      "root": "ذ ر ر",
+      "meaning": "A speck, something almost imperceptibly small."
+    },
+    "9.1.3": {
+      "word": "آخاني",
+      "head": "آخى",
+      "root": "أ خ و",
+      "meaning": "Became a brother to him."
+    },
+    "9.2.5": {
+      "word": "أَبَرَّه",
+      "head": "أَبَرَّ",
+      "root": "ب ر ر",
+      "meaning": "How faithful or good to someone."
+    },
+    "11.1.4": {
+      "word": "المُقَفّى",
+      "root": "ق ف و",
+      "meaning": "Cast in rhyme, here the shape poetry has given a lifetime."
+    },
+    "11.2.3": {
+      "word": "غَياباتِ",
+      "head": "غَيابَة",
+      "root": "غ ي ب",
+      "meaning": "Hidden depths where something disappears from sight."
+    },
+    "13.2.5": {
+      "word": "حَرَّه",
+      "head": "حَرّ",
+      "root": "ح ر ر",
+      "meaning": "Heat, here the burning of a wound."
+    },
+    "14.2.5": {
+      "word": "دُرَّة",
+      "root": "د ر ر",
+      "meaning": "A fine pearl."
+    },
+    "16.2.1": {
+      "word": "مَلَأنا",
+      "head": "مَلَأَ",
+      "root": "م ل ء",
+      "meaning": "We filled. The two lovers fill the jars themselves when they think the winds have died down."
+    },
+    "16.2.3": {
+      "word": "عَناها",
+      "head": "عَناء",
+      "root": "ع ن ي",
+      "meaning": "Toil or trouble."
+    }
+  }
+}

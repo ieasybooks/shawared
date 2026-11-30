@@ -1,0 +1,146 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Took You for Armour and a Shield",
+  "intro": "Ibn al-Rumi’s diwan addresses these eight bayts to the family of Wahb. Abu Hilal al-Askari says the poet asked people for help and they helped his opponent. Al-Raghib attributes the opening bayt on its own to Ibrahim ibn al-Abbas al-Suli. The appeal for protection turns into a statement of the terms on which the speaker will accept life.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I took you for armour and a shield to turn",
+        "my enemies’ arrows aside. You were their arrowheads."
+      ],
+      "sharh": "Armour and a shield ought to stand between him and the arrows. The friends he counted on turn out to be the very points that pierce him."
+    },
+    "2": {
+      "translation": [
+        "I had hoped for the best of helpers in you",
+        "when the right hand was failing its left."
+      ],
+      "sharh": "He pictures the failure of the closest possible ally as one hand deserting the other. He had expected these people to come through precisely in such a crisis."
+    },
+    "3": {
+      "translation": [
+        "If you will honour no obligation to my friendship,",
+        "then be neither against it nor for it."
+      ],
+      "sharh": "Friendship had entitled him to their support. He reduces his demand to neutrality, the least they could grant."
+    },
+    "4": {
+      "translation": [
+        "Stand apart from me as one excused from duty.",
+        "Leave me my arrows, my enemies and their arrows."
+      ],
+      "sharh": "He offers them the respectable position of people excused from the fight. Once they stand aside, at least he will know whose arrows are whose."
+    },
+    "5": {
+      "translation": [
+        "How many enemies’ archers I have outshot,",
+        "how many men withdrew without my even noticing."
+      ],
+      "sharh": "He has beaten enemy archers at their own contest. The absence of would-be allies has sometimes made so little difference that he never even noticed them leave."
+    },
+    "6": {
+      "translation": [
+        "Solitude even in humiliation has never dismayed me",
+        "when war draws up its horses and men."
+      ],
+      "sharh": "He faces isolation and humiliation together. War itself becomes a commander drawing up horses and men in front of a solitary figure."
+    },
+    "7": {
+      "translation": [
+        "A soul must live in well-being,",
+        "or it gains by passing away."
+      ],
+      "sharh": "He weighs the quality of a life against its bare continuance. The word for gain can also mean spoils, carrying the language of the battlefield into his reckoning."
+    },
+    "8": {
+      "translation": [
+        "Oblivion take the very name of life when it withholds",
+        "everything from a man but its muddy water and dregs."
+      ],
+      "sharh": "Life has become a miserly water-giver. If it grants only clouded water and the residue left at the bottom, he would have even its name wiped away."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "وَتُرساً",
+      "head": "تُرس",
+      "root": "ت ر س",
+      "meaning": "A shield carried in the hand."
+    },
+    "1.2.5": {
+      "word": "نِصالَها",
+      "head": "نِصال",
+      "root": "ن ص ل",
+      "meaning": "Arrowheads, the sharp metal tips."
+    },
+    "2.2.3": {
+      "word": "خِذلانِ",
+      "head": "خِذلان",
+      "root": "خ ذ ل",
+      "meaning": "Desertion just when help is needed."
+    },
+    "3.2.1": {
+      "word": "ذِماماً",
+      "head": "ذِمام",
+      "root": "ذ م م",
+      "meaning": "An obligation one is bound to honour."
+    },
+    "4.1.5": {
+      "word": "بِمَعزِلٍ",
+      "head": "مَعزِل",
+      "root": "ع ز ل",
+      "meaning": "A place apart, here the position of a neutral observer."
+    },
+    "5.1.5": {
+      "word": "نَصَلتُ",
+      "head": "نَصَلَ",
+      "root": "ن ص ل",
+      "meaning": "To beat a rival in a contest of archery."
+    },
+    "5.2.5": {
+      "word": "اِستَبَنتُ",
+      "head": "اِستَبانَ",
+      "root": "ب ي ن",
+      "meaning": "To discern or make out."
+    },
+    "6.1.3": {
+      "word": "وَحدَةٌ",
+      "head": "وَحدَة",
+      "root": "و ح د",
+      "meaning": "Being alone without anyone to lend support."
+    },
+    "7.1.6": {
+      "word": "بِغِبطَةٍ",
+      "head": "غِبطَة",
+      "root": "غ ب ط",
+      "meaning": "A state of well-being one is glad to enjoy."
+    },
+    "7.2.2": {
+      "word": "فَغُنمٌ",
+      "head": "غُنم",
+      "root": "غ ن م",
+      "meaning": "A gain or prize."
+    },
+    "8.1.1": {
+      "word": "عَفاءٌ",
+      "head": "عَفاء",
+      "root": "ع ف و",
+      "meaning": "Obliteration, here invoked as a curse."
+    },
+    "8.2.4": {
+      "word": "رَنقَها",
+      "head": "رَنق",
+      "root": "ر ن ق",
+      "meaning": "The cloudiness or dirt in water."
+    },
+    "8.2.5": {
+      "word": "وَسِمالَها",
+      "head": "سِمال",
+      "root": "س م ل",
+      "meaning": "The scant water left at the bottom of a vessel or pool."
+    }
+  }
+}

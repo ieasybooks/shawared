@@ -1,0 +1,253 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Every living thing will die",
+  "intro": "Al-Barudi’s diwan introduces this poem as an exercise in detachment from worldly things. He addresses someone once given to speech and receives silence for an answer. The empty seat of a single speaker gives way to empty thrones, then to the provisions a human being can actually carry away. Anas Bouziga sings all fifteen verses.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Every living thing will die.",
+        "Nothing in this world stays put."
+      ],
+      "sharh": "Death is first stated as the fate of living things. The second half extends impermanence to the world in which they live."
+    },
+    "2": {
+      "translation": [
+        "Movements that will come to an end,",
+        "then a fading stillness follows them."
+      ],
+      "sharh": "He reduces the bustle of a life to movements that cease. The word for fading prepares the ear for the next verse about speech."
+    },
+    "3": {
+      "translation": [
+        "And speech after which nothing",
+        "sits so well as silence."
+      ],
+      "sharh": "Silence can be the fitting close of speech. In the following address it is also the last word of someone who can no longer reply."
+    },
+    "4": {
+      "translation": [
+        "You who drift on heedlessly, tell me,",
+        "where is that overbearing power now?"
+      ],
+      "sharh": "The command to answer sets a test the once mighty speaker cannot pass. His former power has left no voice behind."
+    },
+    "5": {
+      "translation": [
+        "You were born to speak.",
+        "What is this utter silence now?"
+      ],
+      "sharh": "The Arabic word for speech itself runs across the half-line break. For a moment the reader has to keep speaking precisely where the verse turns towards silence."
+    },
+    "6": {
+      "translation": [
+        "If only I knew whether what I see",
+        "is lifelessness or silent devotion."
+      ],
+      "sharh": "A worshipper in still devotion and a motionless body can look alike from a distance. The question is moving because the earlier lines have already given the answer."
+    },
+    "7": {
+      "translation": [
+        "Where are the kings who held",
+        "dominion on every horizon?"
+      ],
+      "sharh": "The scale expands from a single body to kingdoms. Power once visible in every direction cannot tell him where its former owners have gone."
+    },
+    "8": {
+      "translation": [
+        "Their crowns have fallen from them.",
+        "Those thrones stand empty."
+      ],
+      "sharh": "A crown needs a head and a throne needs an occupant. Each surviving object now marks the absence of its ruler."
+    },
+    "9": {
+      "translation": [
+        "After they are gone their homelands",
+        "have become stretches of empty ground."
+      ],
+      "sharh": "Their territories, once measured by dominion, are reduced to a feature of the ground. The near echo between the Arabic words for dominion and lowlands sharpens the loss."
+    },
+    "10": {
+      "translation": [
+        "No hearer there understands speech,",
+        "no living voice calls out."
+      ],
+      "sharh": "Listener and speaker disappear in turn. The question addressed to the heedless man can now find neither a voice nor an ear."
+    },
+    "11": {
+      "translation": [
+        "Graves filled with them,",
+        "and homes emptied of them."
+      ],
+      "sharh": "Graves acquire the inhabitants that houses lose. The two short halves make the change of address stark."
+    },
+    "12": {
+      "translation": [
+        "When the hour came, no good fortunes",
+        "warded off time’s ill stars for them."
+      ],
+      "sharh": "“Good fortunes” comes last in Arabic, long after the verb “ward off”. What once looked like luck proves powerless at the appointed time."
+    },
+    "13": {
+      "translation": [
+        "Those endeavours died down,",
+        "and those distinctions passed away."
+      ],
+      "sharh": "Their activity dies like a fire. The qualities and titles by which people once distinguished them go with it."
+    },
+    "14": {
+      "translation": [
+        "This world is only a passing vision,",
+        "an empty shape that will slip away."
+      ],
+      "sharh": "After the concrete inventory of houses, crowns and tombs he gives the world the substance of an image one cannot hold."
+    },
+    "15": {
+      "translation": [
+        "A human being has no provision in it",
+        "except reverence for God."
+      ],
+      "sharh": "Provision is something a traveller takes along. Reverence for God answers the opening assertion of universal mortality without promising the traveller any worldly permanence."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "ثُبوتُ",
+      "head": "ثُبوت",
+      "root": "ث ب ت",
+      "meaning": "Permanence or stability."
+    },
+    "2.2.3": {
+      "word": "خُفوتُ",
+      "head": "خُفوت",
+      "root": "خ ف ت",
+      "meaning": "A subsiding of movement or sound."
+    },
+    "4.1.2": {
+      "word": "السّادِرُ",
+      "head": "سادِر",
+      "root": "س د ر",
+      "meaning": "Someone who goes on heedlessly."
+    },
+    "4.2.3": {
+      "word": "الجَبَروتُ",
+      "head": "جَبَروت",
+      "root": "ج ب ر",
+      "meaning": "Overmastering might or arrogance."
+    },
+    "5.1.4": {
+      "word": "النُّط",
+      "head": "نُطق",
+      "root": "ن ط ق",
+      "meaning": "The beginning of nutq, speech. Its final consonant is sung with the next half."
+    },
+    "5.2.1": {
+      "word": "قِ",
+      "head": "نُطق",
+      "root": "ن ط ق",
+      "meaning": "The last consonant of the word for speech, carried over the metrical boundary."
+    },
+    "5.2.4": {
+      "word": "الصُّموتُ",
+      "head": "صُموت",
+      "root": "ص م ت",
+      "meaning": "Utter or prolonged silence."
+    },
+    "6.1.3": {
+      "word": "أَهُمودٌ",
+      "head": "هُمود",
+      "root": "ه م د",
+      "meaning": "The dying down of a fire, or the loss of movement and life."
+    },
+    "6.2.4": {
+      "word": "قُنوتُ",
+      "head": "قُنوت",
+      "root": "ق ن ت",
+      "meaning": "Quiet, sustained devotion in worship."
+    },
+    "7.1.2": {
+      "word": "أَملاكٌ",
+      "head": "أَملاك",
+      "root": "م ل ك",
+      "meaning": "Kings, a plural of malik. The verse is about human rulers."
+    },
+    "7.2.3": {
+      "word": "مَلَكوتُ",
+      "head": "مَلَكوت",
+      "root": "م ل ك",
+      "meaning": "Sovereignty or far-reaching dominion."
+    },
+    "8.2.3": {
+      "word": "التُّخوتُ",
+      "head": "تَخت",
+      "meaning": "Takht, a throne or royal seat."
+    },
+    "9.2.3": {
+      "word": "خُبوتُ",
+      "head": "خَبت",
+      "root": "خ ب ت",
+      "meaning": "An open stretch of low-lying ground."
+    },
+    "10.1.4": {
+      "word": "القَو",
+      "head": "قَول",
+      "root": "ق و ل",
+      "meaning": "The word for speech continues with the initial lam of the next half."
+    },
+    "10.2.4": {
+      "word": "يَصوتُ",
+      "head": "صاتَ",
+      "root": "ص و ت",
+      "meaning": "To call out or raise one’s voice."
+    },
+    "11.1.1": {
+      "word": "عَمَرَت",
+      "head": "عَمَرَ",
+      "root": "ع م ر",
+      "meaning": "To become inhabited or populous, here said of the graves."
+    },
+    "12.1.2": {
+      "word": "تَذُد",
+      "head": "ذادَ",
+      "root": "ذ و د",
+      "meaning": "To drive off or avert. The subject, “good fortunes”, is delayed."
+    },
+    "12.1.4": {
+      "word": "نُحوسَ",
+      "head": "نُحوس",
+      "root": "ن ح س",
+      "meaning": "Ill fortunes, answering the good fortunes at the end."
+    },
+    "12.2.1": {
+      "word": "دَهرِ",
+      "head": "دَهر",
+      "root": "د ه ر",
+      "meaning": "Completes “time”. The two parts of the doubled d straddle the metrical division."
+    },
+    "12.2.4": {
+      "word": "بُخوتُ",
+      "head": "بَخت",
+      "meaning": "Bakht, fortune or luck. Here the good fortunes fail their owners."
+    },
+    "13.2.3": {
+      "word": "النُّعوتُ",
+      "head": "نَعت",
+      "root": "ن ع ت",
+      "meaning": "A description or distinguishing quality."
+    },
+    "15.2.4": {
+      "word": "قوتُ",
+      "head": "قوت",
+      "root": "ق و ت",
+      "meaning": "Food that sustains life, figuratively the piety a person takes away."
+    },
+    "12.2.3": {
+      "word": "حانَت",
+      "head": "حانَ",
+      "root": "ح ي ن",
+      "meaning": "Came due, of the misfortunes. Both editions have the long vowel. The performance can sound like ḥannat and the isolated scores are tied."
+    }
+  }
+}

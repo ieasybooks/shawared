@@ -1,0 +1,154 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "I turned to you from every direction, calling",
+  "intro": "This radio recording preserves a supplication sung by Sayyid al-Naqshabandi. Its speaker asks to be given back to himself after feeling a stranger, then imagines divine light as something a drowning person can grasp. The announcer names the singer after the prayer. The surviving broadcast credit and lyric transcriptions leave the poet unidentified.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I turned to you from every direction, calling.",
+        "Shelter me from the shackle fastened round my wrist."
+      ],
+      "sharh": "Every possible direction leads the speaker to the same addressee. He gives the shackle a place on the body and leaves its cause unnamed."
+    },
+    "2": {
+      "translation": [
+        "Give me back to myself. How long I have wandered, bewildered.",
+        "I long for a light in your sky, my benefactor."
+      ],
+      "sharh": "“Give me back to myself” makes estrangement an inward experience. Light enters as the guide for the rest of the prayer."
+    },
+    "3": {
+      "translation": [
+        "When my silence lengthens, my heart sings praise in supplication,",
+        "and love’s prayer shines out as light upon my lips."
+      ],
+      "sharh": "A silent heart can still praise. The light on the lips makes an inward prayer perceptible before it even becomes speech."
+    },
+    "4": {
+      "translation": [
+        "Then my heart grows calm after fear and confusion,",
+        "and a fragrance from your gardens has melted into my blood."
+      ],
+      "sharh": "Light gives way to a fragrance that dissolves into his very blood. This moment of bodily calm answers the earlier fear of estrangement."
+    },
+    "5": {
+      "translation": [
+        "Mercy, my Lord. Half of me is on the earth,",
+        "and half of me is free, hovering in open space."
+      ],
+      "sharh": "The body seems to inhabit earth and air at once. The singer draws out the appeal for mercy before completing the image of the divided self."
+    },
+    "6": {
+      "translation": [
+        "I sought the courts of light in search of repentance.",
+        "You are the one who forgives us every sin."
+      ],
+      "sharh": "Light now has courts a suppliant can enter. The solitary “my repentance” widens into a plea for all of “us”."
+    },
+    "7": {
+      "translation": [
+        "I clung to that merciful light in the hope",
+        "it might draw my drowning soul out of its sea."
+      ],
+      "sharh": "The light has acquired the strength of a line thrown to a drowning person. The uncommon final description of the sea is uncertain in the lyric transcriptions."
+    },
+    "8": {
+      "translation": [
+        "Humbly, my Lord, I sought your protection from evil.",
+        "Who on earth takes shelter with anyone but the Merciful?"
+      ],
+      "sharh": "His humility belongs to the act of seeking God’s protection. The closing question extends his own request for shelter to anyone on earth who needs it."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "أَجِرني",
+      "head": "أَجِر",
+      "root": "ج و ر",
+      "meaning": "Grant me refuge or protection."
+    },
+    "1.2.6": {
+      "word": "مِعصَمي",
+      "head": "مِعصَم",
+      "root": "ع ص م",
+      "meaning": "The wrist, the place where a bracelet or a shackle sits."
+    },
+    "2.2.5": {
+      "word": "مُنعِمي",
+      "head": "مُنعِم",
+      "root": "ن ع م",
+      "meaning": "A benefactor. The lyric texts address God as “my benefactor”."
+    },
+    "3.1.6": {
+      "word": "ضارِعاً",
+      "head": "ضارِع",
+      "root": "ض ر ع",
+      "meaning": "Humbly imploring or beseeching."
+    },
+    "4.2.5": {
+      "word": "جِنانِكَ",
+      "head": "جِنان",
+      "root": "ج ن ن",
+      "meaning": "Gardens, here imagined as the source of a fragrance."
+    },
+    "5.1.1": {
+      "word": "حَنانَيكَ",
+      "head": "حَنانَيك",
+      "root": "ح ن ن",
+      "meaning": "“Mercy upon mercy”, a fixed dual form of entreaty."
+    },
+    "5.1.6": {
+      "word": "الثَّرى",
+      "head": "ثَرى",
+      "root": "ث ر ي",
+      "meaning": "The earth or soil, paired with the freedom of the air."
+    },
+    "5.2.5": {
+      "word": "مُحَوِّمِ",
+      "head": "مُحَوِّم",
+      "root": "ح و م",
+      "meaning": "Circling. The inflection pairs the participle with “space”, as though the expanse itself wheeled around his free half."
+    },
+    "6.1.2": {
+      "word": "رِحابَ",
+      "head": "رِحاب",
+      "root": "ر ح ب",
+      "meaning": "Wide courts or precincts, here belonging to light."
+    },
+    "6.2.6": {
+      "word": "مَأثَمِ",
+      "head": "مَأثَم",
+      "root": "أ ث م",
+      "meaning": "A sinful deed or transgression."
+    },
+    "7.1.1": {
+      "word": "تَشَبَّثتُ",
+      "head": "تَشَبَّثَ",
+      "root": "ش ب ث",
+      "meaning": "To cling tightly to something one is afraid of losing."
+    },
+    "7.2.6": {
+      "word": "الظَّمي",
+      "meaning": "The copies spell the final epithet this way. The sea is the soul’s own, and the precise sense of the epithet remains uncertain."
+    },
+    "8.1.6": {
+      "word": "خاضِعاً",
+      "head": "خاضِع",
+      "root": "خ ض ع",
+      "meaning": "Humbly submitting, of the speaker at prayer. The upload description instead gives “deceiving”."
+    },
+    "4.2.2": {
+      "word": "ذابَ",
+      "root": "ذ و ب",
+      "meaning": "Melted or dissolved. The lyric copies read “a fragrance increased”. The sung consonants are closer to “melted”, though the boundary before “fragrance” is indistinct."
+    },
+    "8.2.2": {
+      "word": "بِسِوى",
+      "head": "سِوى",
+      "meaning": "Other than. The singer asks who seeks refuge with anyone other than the Merciful. The lyric copies instead begin “Whom have I but the Merciful?”"
+    }
+  }
+}

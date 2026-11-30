@@ -1,0 +1,102 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "I love you, by the One who made love binding",
+  "intro": "Abu al-Samh al-Khawlani published these six verses under that name. A lover swears by the power that ordained love, then describes the curious fate of the heart he gave away. The beloved can torment it or cast it aside, and still the lover praises him. Anas Bouziga sings the six in the order of the poet’s text.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I love you, by the One who made love",
+        "a decree no servant can turn back."
+      ],
+      "sharh": "He swears by God. The inability to reverse a divine decree explains why the lover cannot take back his next gift."
+    },
+    "2": {
+      "translation": [
+        "I love having given you my heart,",
+        "and being powerless to reclaim it."
+      ],
+      "sharh": "Both parts depend on “I love”. Even giving up the right to reclaim his heart gives him pleasure."
+    },
+    "3": {
+      "translation": [
+        "I find love enough in every circumstance,",
+        "and accept it in ease and hardship."
+      ],
+      "sharh": "Love suffices on both terms. The second half prepares for an example of what hardship in love can mean."
+    },
+    "4": {
+      "translation": [
+        "Even if the one who holds my heart",
+        "torments it and will not keep it by him."
+      ],
+      "sharh": "He has entrusted his heart to someone who can hurt it. Even the shelter one might expect the tormentor to offer is withheld."
+    },
+    "5": {
+      "translation": [
+        "The one who withholds in private and in public,",
+        "the one whose praises I sing among people."
+      ],
+      "sharh": "The beloved gives little in any setting. The lover, by contrast, spends praise lavishly and does so where everyone can hear."
+    },
+    "6": {
+      "translation": [
+        "The one who, if he chose to part today,",
+        "would surely leave me dead after him."
+      ],
+      "sharh": "The beloved only has to will a separation. The oath about divine power at the opening ends with the power one person has over his life."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "المَوَدَّة",
+      "head": "مَوَدَّة",
+      "root": "و د د",
+      "meaning": "Affection or devoted love. The oath treats it as something ordained."
+    },
+    "1.2.1": {
+      "word": "قَضاءً",
+      "head": "قَضاء",
+      "root": "ق ض ي",
+      "meaning": "A settled decree, here one ordained by God."
+    },
+    "2.1.5": {
+      "word": "فُؤادي",
+      "head": "فُؤاد",
+      "root": "ف أ د",
+      "meaning": "The heart, imagined as a gift that passes out of the giver’s hands."
+    },
+    "2.2.4": {
+      "word": "أَستَرِدَّه",
+      "head": "اِستَرَدَّ",
+      "root": "ر د د",
+      "meaning": "To recover a possession, here the heart he has given away."
+    },
+    "3.2.3": {
+      "word": "لينٍ",
+      "head": "لين",
+      "root": "ل ي ن",
+      "meaning": "Gentleness or ease, paired with the hardship love can bring."
+    },
+    "4.1.4": {
+      "word": "بِيَدَيهِ",
+      "head": "يَد",
+      "root": "ي د ي",
+      "meaning": "“In his hands”. The expression gives the beloved power over the lover’s heart."
+    },
+    "5.1.3": {
+      "word": "باخِلٌ",
+      "head": "باخِل",
+      "root": "ب خ ل",
+      "meaning": "Someone who withholds. What the lover wants is affection or closeness."
+    },
+    "6.1.6": {
+      "word": "بَيناً",
+      "head": "بَين",
+      "root": "ب ي ن",
+      "meaning": "Separation or departure, here at the beloved’s will."
+    }
+  }
+}

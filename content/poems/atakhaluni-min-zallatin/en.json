@@ -1,0 +1,50 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Do You Think I Would Take Offence at a Slip?",
+  "intro": "Abu Ali al-Qali records hearing Niftawayh recite these two bayts as his own. Yaqut also records these two from al-Marzubani and questions the attribution of four further bayts that a friend recited after the opening. A lover answers someone who fears a reproach, first speaking of his tenderness and then placing his life in the other’s hands. Ahmad al-Waaedh repeats both bayts and sings “you are life” twice on its own before delivering the final half in full.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Do you think I would take offence at a slip?",
+        "My heart is more tender towards you than you think."
+      ],
+      "sharh": "The beloved seems to expect blame for a small fault. Both halves speak of what the other thinks, giving the lover a chance to correct that estimate of his tenderness."
+    },
+    "2": {
+      "translation": [
+        "My heart and soul are in your hands. Indeed,",
+        "you are life. Where could I escape from you?"
+      ],
+      "sharh": "To hold his heart and soul is to hold his whole person. Once the beloved is identified with life itself, escape would cost him the very life with which he might flee. In the reprise the two-word invocation stands alone at 81.98–84.50 and 86.20–90.32 seconds. He completes the line at 92.28–102.48."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَتَخالُني",
+      "head": "خالَ",
+      "root": "خ ي ل",
+      "meaning": "Do you imagine me to be so?"
+    },
+    "1.1.3": {
+      "word": "زَلَّةٍ",
+      "head": "زَلَّة",
+      "root": "ز ل ل",
+      "meaning": "A slip or lapse."
+    },
+    "1.1.4": {
+      "word": "أَتَعَتَّبُ",
+      "head": "تَعَتَّبَ",
+      "root": "ع ت ب",
+      "meaning": "To take offence and reproach someone."
+    },
+    "2.2.4-5": {
+      "word": "مِنكَ المَهرَبُ",
+      "head": "مِنكَ المَهرَب",
+      "root": "ه ر ب",
+      "meaning": "“An escape from you.” Al-Waaedh sings minka al-mahrab. Al-Qali has ‘anka al-madhhab, “where could I go away from you?” Yaqut gives minka al-madhhab on al-Marzubani’s authority."
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Try it, both of you, and see",
+  "intro": "Al-Khayr Abd al-Baqi challenges two friends to experience his love before they judge him for it. Each group has three short members that rhyme together and a fourth that returns to the r sound. The love complaint eventually becomes a poem about losing the very words to make that complaint. Anas Bouziga sings the final group twice.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Try it, both of you. Test his love and bear it patiently.",
+        "If he shuns you or leaves, reproach me then, and we shall see."
+      ],
+      "sharh": "Every command addresses two people. Before they can reproach the lover they must put themselves in his position, even when the beloved turns away."
+    },
+    "2": {
+      "translation": [
+        "A lovely eye between waking and sleep",
+        "offers no safety when it reveals itself and looks."
+      ],
+      "sharh": "A half-drowsing eye ought to look harmless. The danger comes the moment that eye opens enough to see and to be seen."
+    },
+    "3": {
+      "translation": [
+        "A smile and a gap between teeth turn distress into relief,",
+        "yet wound the heart whenever the lips part."
+      ],
+      "sharh": "The small space between the teeth becomes the opening through which relief enters. In the next breath the same opening cuts the lover."
+    },
+    "4": {
+      "translation": [
+        "All this is ruin, between nearness and departure,",
+        "longing and love, hidden from you both."
+      ],
+      "sharh": "The friends see neither the inner longing nor the damage done as distance gives way to nearness and back again."
+    },
+    "5": {
+      "translation": [
+        "Young gazelle, you left us, yet your memory drew near,",
+        "putting the one who lay awake for you to the test."
+      ],
+      "sharh": "The growing gazelle is the beloved. Physical departure brings the image closer to the person unable to sleep."
+    },
+    "6": {
+      "translation": [
+        "A stray breath has invaded a man’s kingdom,",
+        "a breath of passion whose touch did him the utmost harm."
+      ],
+      "sharh": "A kingdom should require an army to overrun it. A single escaped breath of longing can occupy this one."
+    },
+    "7": {
+      "translation": [
+        "How many a vision of you visited and failed to heal him,",
+        "clasping the lover close yet mending none of what was broken."
+      ],
+      "sharh": "The dream-visitor can imitate an embrace. Once it has gone, the waking lover is as badly hurt as before."
+    },
+    "8": {
+      "translation": [
+        "Maha, the messengers who stayed with you",
+        "left us news when they came home."
+      ],
+      "sharh": "He calls to Maha as if she were within earshot. In practice the people who stayed with her have to carry the news back."
+    },
+    "9": {
+      "translation": [
+        "They entrusted it to a thirsty man filled with longing,",
+        "remembering the one whose face is marked with freckles."
+      ],
+      "sharh": "He is both thirsty for tidings and full to the brim with longing. From a distant face he remembers one intimate detail, its freckles."
+    },
+    "10": {
+      "translation": [
+        "They said a longing, a consuming love, had faded,",
+        "once on your side. It perished instead of being kept."
+      ],
+      "sharh": "The content of the messengers’ news finally arrives. What used to exist on the beloved’s side has been lost when it might have been kept."
+    },
+    "11": {
+      "translation": [
+        "My longing went to waste, behind an ear and departing steps.",
+        "It fell from a height. I wish it had been buried."
+      ],
+      "sharh": "What once stood so high has been left behind by someone walking away. The wish for burial is a wish for the longing to stop troubling him."
+    },
+    "12": {
+      "translation": [
+        "The impulse to write poetry met its end and withdrew,",
+        "leaving me, in its place, plenty to keep me occupied."
+      ],
+      "sharh": "The death wished upon longing reaches the source of poetry instead. Numerous occupations remain to fill the time left behind."
+    },
+    "13": {
+      "translation": [
+        "The word left me and slipped away abashed.",
+        "After thought and bewilderment it left no trace."
+      ],
+      "sharh": "A word behaves like a shy visitor backing away. All the thought he gives to it fails even to mark where it has been."
+    },
+    "14": {
+      "translation": [
+        "Restless meanings have taken hold of the temper",
+        "of a young man who, if he spoke, could find no short way to say it."
+      ],
+      "sharh": "Meanings survive the loss of words and crowd the young man’s disposition. The singer repeats this group just as the poet admits he cannot be brief."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "وَاصطَبِرا",
+      "head": "اِصطَبِرا",
+      "root": "ص ب ر",
+      "meaning": "Endure, addressed to the same two friends throughout the challenge."
+    },
+    "1.2.5": {
+      "word": "فَاعذُلاني",
+      "head": "اُعذُلا",
+      "root": "ع ذ ل",
+      "meaning": "Reproach or blame someone, here only after sharing his experience."
+    },
+    "2.1.6": {
+      "word": "وَسِنَة",
+      "head": "سِنَة",
+      "root": "و س ن",
+      "meaning": "Light drowsiness before sleep."
+    },
+    "2.2.4": {
+      "word": "أَمَنَة",
+      "root": "أ م ن",
+      "meaning": "Safety or security, denied to anyone exposed to the look."
+    },
+    "3.1.2": {
+      "word": "وَفَلَج",
+      "head": "فَلَج",
+      "root": "ف ل ج",
+      "meaning": "A slight gap between the front teeth, traditionally admired."
+    },
+    "3.2.5": {
+      "word": "اِفتَرَّ",
+      "root": "ف ر ر",
+      "meaning": "To part the lips and show the teeth in a smile."
+    },
+    "3.2.6": {
+      "word": "فَرى",
+      "root": "ف ر ي",
+      "meaning": "To cut or cleave, here the effect of a smile."
+    },
+    "4.1.4": {
+      "word": "لِتَوى",
+      "head": "تَوى",
+      "root": "ت و ي",
+      "meaning": "Ruin or loss."
+    },
+    "4.1.7": {
+      "word": "وَنَوى",
+      "head": "نَوى",
+      "root": "ن و ي",
+      "meaning": "Distance or separation."
+    },
+    "5.1.3": {
+      "word": "شَدَنا",
+      "head": "شَدَنَ",
+      "root": "ش د ن",
+      "meaning": "To grow strong enough to leave its mother, of a young gazelle."
+    },
+    "6.2.2": {
+      "word": "جَوىً",
+      "head": "جَوى",
+      "root": "ج و ي",
+      "meaning": "A consuming inward ache of longing."
+    },
+    "6.2.4": {
+      "word": "عَرَتَه",
+      "head": "عَرا",
+      "root": "ع ر و",
+      "meaning": "To come upon or befall someone."
+    },
+    "7.2.2": {
+      "word": "الصَّبَّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A lover overcome by longing."
+    },
+    "8.1.2": {
+      "word": "مَها",
+      "meaning": "The name Maha or a call to the oryx themselves, whose eyes are a familiar comparison for a beloved’s."
+    },
+    "8.1.4": {
+      "word": "الأُلى",
+      "meaning": "Those who, a literary relative pronoun."
+    },
+    "8.2.3": {
+      "word": "قَفَلوا",
+      "head": "قَفَلَ",
+      "root": "ق ف ل",
+      "meaning": "To return from a journey."
+    },
+    "9.2.3": {
+      "word": "نَمَشٍ",
+      "head": "نَمَش",
+      "root": "ن م ش",
+      "meaning": "Freckles."
+    },
+    "10.1.3": {
+      "word": "وَكَلَف",
+      "head": "كَلَف",
+      "root": "ك ل ف",
+      "meaning": "Intense infatuation."
+    },
+    "10.2.4": {
+      "word": "أَوسَ",
+      "head": "أَوس",
+      "root": "أ و س",
+      "meaning": "A recompense or exchange, here “instead of”."
+    },
+    "11.1.3": {
+      "word": "فُرُطا",
+      "head": "فُرُط",
+      "root": "ف ر ط",
+      "meaning": "Something squandered or let go to waste."
+    },
+    "11.2.6": {
+      "word": "قُبِرا",
+      "head": "قُبِرَ",
+      "root": "ق ب ر",
+      "meaning": "To be buried. The lover wishes his longing laid to rest."
+    },
+    "12.1.3-4": {
+      "word": "قَضى نَحبَهُ",
+      "head": "قَضى نَحبَه",
+      "meaning": "“He fulfilled his term”, an idiom for dying, applied to the impulse to write."
+    },
+    "13.2.3": {
+      "word": "وَعَمَه",
+      "head": "عَمَه",
+      "root": "ع م ه",
+      "meaning": "Bewilderment or loss of direction."
+    },
+    "14.1.5": {
+      "word": "الخُلُقا",
+      "head": "خُلُق",
+      "root": "خ ل ق",
+      "meaning": "Disposition or temper, taken over here by restless thoughts."
+    },
+    "6.2.6": {
+      "word": "تَناهَت",
+      "head": "تَناهى",
+      "root": "ن ه ي",
+      "meaning": "To reach the utmost. The singer’s caption makes the “breath” its feminine subject. The final t is indistinct in the recording."
+    }
+  }
+}

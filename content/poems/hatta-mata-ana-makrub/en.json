@@ -1,0 +1,138 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "How Long Must Remembering You Distress Me?",
+  "intro": "Al-Abbas ibn al-Ahnaf opens the full poem by addressing Fawz’s house. Mustafa Abu Steit begins just after that address, with the lover asking how long the memory of his beloved will distress him. When someone calls Abbas by name and tells him to turn his heart away, he finds that forgetting is beyond his command. The singer delivers the final half of that reply twice.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "How long must remembering you distress me?",
+        "Night and morning find me lovesick, wandering, ill."
+      ],
+      "sharh": "Morning and evening mark a whole day. He moves from distress in the mind to a lover’s aimless wandering and the illness visible in his body."
+    },
+    "2": {
+      "translation": [
+        "I find no rest and never forget you.",
+        "I see no end to the anguish of this love."
+      ],
+      "sharh": "He can find neither a moment’s rest in the present nor any sign that his distress will lift in the future."
+    },
+    "3": {
+      "translation": [
+        "Since you left, no life I have tasted has pleased me.",
+        "I have found no equal and no substitute for you."
+      ],
+      "sharh": "He has tried the life left to him and found no pleasure in it. Nobody he has seen can match the absent ones or take their place."
+    },
+    "4": {
+      "translation": [
+        "I marvel at a heart that loves you",
+        "and has seen neither kindness nor gentleness from you."
+      ],
+      "sharh": "Speaking of his own heart as though he could stand apart from it, he wonders what sustains an attachment that has received so little in return."
+    },
+    "5": {
+      "translation": [
+        "Ever since you left I have rambled on about you,",
+        "as though the memory of you had been portrayed in my heart."
+      ],
+      "sharh": "Even in his rambling their names come to his lips. He imagines his heart carrying a portrait in words from which that involuntary speech can draw."
+    },
+    "6": {
+      "translation": [
+        "If only I knew, though “if only” brings no relief,",
+        "whether those days with you will ever return."
+      ],
+      "sharh": "He interrupts his wish to admit how little a wish can do. Knowing that it brings no relief does nothing to quiet his longing for the past."
+    },
+    "7": {
+      "translation": [
+        "“Turn your heart away, Abbas. Once you turn",
+        "from her, love’s anguish will turn away from you.”"
+      ],
+      "sharh": "A voice addresses Abbas by name. Repeating the same word for turning makes the proposed cure sound as simple as reversing the direction of his heart."
+    },
+    "8": {
+      "translation": [
+        "If my heart could forget them, I would forget them.",
+        "But my heart, by God, has grown used to them."
+      ],
+      "sharh": "His reply gives the power of decision to his heart. A long familiarity ties it to them, and his oath puts an end to the adviser’s easy remedy."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "مَكروبٌ",
+      "head": "مَكروب",
+      "root": "ك ر ب",
+      "meaning": "Oppressed by distress."
+    },
+    "1.2.3": {
+      "word": "صَبّاً",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "Deeply in love."
+    },
+    "1.2.5": {
+      "word": "دَنِفا",
+      "head": "دَنِف",
+      "root": "د ن ف",
+      "meaning": "Wasted by illness or love."
+    },
+    "2.2.3": {
+      "word": "كَربَ",
+      "head": "كَرب",
+      "root": "ك ر ب",
+      "meaning": "Anguish that weighs on a person."
+    },
+    "3.2.4": {
+      "word": "عِدلاً",
+      "head": "عِدل",
+      "root": "ع د ل",
+      "meaning": "An equal or counterpart."
+    },
+    "3.2.6": {
+      "word": "خَلَفا",
+      "head": "خَلَف",
+      "root": "خ ل ف",
+      "meaning": "Someone who might take the absent person’s place."
+    },
+    "4.2.4": {
+      "word": "بِرّاً",
+      "head": "بِرّ",
+      "root": "ب ر ر",
+      "meaning": "Loving kindness shown in conduct."
+    },
+    "5.1.4": {
+      "word": "أَهذي",
+      "head": "هَذى",
+      "root": "ه ذ ي",
+      "meaning": "To ramble or speak as in a fever."
+    },
+    "5.2.5": {
+      "word": "وُصِفا",
+      "head": "وَصَفَ",
+      "root": "و ص ف",
+      "meaning": "To portray. Al-Khazraji records this reading in her apparatus. Both transcriptions give it, and the sung onset has no clear r. Her main text and Dar Sadir have “was laid firmly in place”, like fitted stones."
+    },
+    "6.1.2-3": {
+      "word": "لَيتَ شِعري",
+      "root": "ش ع ر",
+      "meaning": "“If only I knew”, a wish to learn something uncertain."
+    },
+    "7.1.4": {
+      "word": "عَبّاسُ",
+      "head": "عَبّاس",
+      "meaning": "Abbas, the poet’s own name, here spoken by the advising voice."
+    },
+    "8.2.6": {
+      "word": "أَلِفا",
+      "head": "أَلِفَ",
+      "root": "أ ل ف",
+      "meaning": "To grow familiar with someone and attached to them."
+    }
+  }
+}

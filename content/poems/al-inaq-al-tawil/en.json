@@ -1,0 +1,142 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Long Embrace",
+  "intro": "Sabah al-Hakim signed “The Long Embrace” on 3 May 2008 and later posted it herself on Poetsgate. The absent beloved arrives in thought as a fleeting shape, then as a voice, a whisper and a scent. By the time he has to leave, she wants to hold him in her arms. Ziad Ayman sings all ten verses and repeats three of their closing lines.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You cross my mind like a beautiful apparition,",
+        "my heart laid out, sad and ill."
+      ],
+      "sharh": "He moves across her thoughts while her heart lies motionless. The word for that posture can describe a body laid out and covered."
+    },
+    "2": {
+      "translation": [
+        "Then the thought of meeting sweeps me into delight.",
+        "My roses come into bloom, and my branch sways."
+      ],
+      "sharh": "The mere prospect of meeting makes her flower like a plant. The swaying branch restores movement to the stillness of the opening."
+    },
+    "3": {
+      "translation": [
+        "Your eyes are a sea of wondrous tenderness,",
+        "your voice sweet as the mournful coo of doves."
+      ],
+      "sharh": "The eyes give tenderness an expanse, while the dove gives the voice its sound. A coo can be both sweet and plaintive."
+    },
+    "4": {
+      "translation": [
+        "Your whisper is a tune that stirs the stillness,",
+        "fragrant with every noble feeling."
+      ],
+      "sharh": "A whisper is enough to disturb the quiet. Sound then becomes fragrance, as though what she hears could spread through the room like perfume."
+    },
+    "5": {
+      "translation": [
+        "When night lets down its curtains,",
+        "I drink in your memory like water from a spring."
+      ],
+      "sharh": "Night draws its curtains around her. Memory is something she can drink in, with the sweetness of the water of Salsabil."
+    },
+    "6": {
+      "translation": [
+        "I am still on the paths of love,",
+        "walking towards you with a heavy load."
+      ],
+      "sharh": "Loving him means continuing a journey. The burden makes each step an effort, even as she keeps its direction."
+    },
+    "7": {
+      "translation": [
+        "Without you my day brings misery,",
+        "lightless as a grave blackened with kohl."
+      ],
+      "sharh": "Day can bring her no daylight in his absence. Kohl, ordinarily drawn around an eye, gives the grave an especially dark outline."
+    },
+    "8": {
+      "translation": [
+        "Pure dream that ran through my blood,",
+        "come, let me hold you before you go."
+      ],
+      "sharh": "He has been a dream coursing through her veins. The request to come closer turns that inward intimacy into a wish for physical contact."
+    },
+    "9": {
+      "translation": [
+        "Hold my heart with gentleness and care.",
+        "My heart loves a long embrace."
+      ],
+      "sharh": "It is her heart she places in his arms. First she tells him how gently to hold it, then how long she wants him to stay."
+    },
+    "10": {
+      "translation": [
+        "Come back, so life can come back to me.",
+        "My heart has withered, and my wounds are bleeding."
+      ],
+      "sharh": "His return and the return of life share a verb in Arabic. The heart wilts like the roses that flowered when she imagined meeting him."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "كَطَيفٍ",
+      "head": "طَيف",
+      "root": "ط ي ف",
+      "meaning": "A fleeting image, sometimes a visitor in a dream."
+    },
+    "1.2.2": {
+      "word": "مُسَجّىً",
+      "head": "مُسَجّى",
+      "root": "س ج و",
+      "meaning": "Laid out and covered, as a sick person or a dead body might be."
+    },
+    "2.1.2": {
+      "word": "نَشوَةٌ",
+      "head": "نَشوَة",
+      "root": "ن ش و",
+      "meaning": "An elation that sweeps a person away."
+    },
+    "3.2.3-4": {
+      "word": "كَشَجوِ الهَديل",
+      "head": "شَجو الهَديل",
+      "meaning": "“The sorrow of cooing”, the plaintive quality of a dove’s call."
+    },
+    "4.2.1": {
+      "word": "تَضَوَّعَ",
+      "root": "ض و ع",
+      "meaning": "Gave off fragrance or filled the air with it."
+    },
+    "5.1.3-4": {
+      "word": "أَسدَلَ أَستارَهُ",
+      "meaning": "“Let down its curtains”, night shutting the visible world from view."
+    },
+    "5.2.3": {
+      "word": "كَالسَّلسَبيل",
+      "head": "السَّلسَبيل",
+      "root": "س ل س ب ل",
+      "meaning": "Salsabil, sweet and easy-flowing water and the name of a spring in Paradise."
+    },
+    "7.1.3": {
+      "word": "يَزُفُّ",
+      "head": "زَفَّ",
+      "root": "ز ف ف",
+      "meaning": "Brings or ushers in, as one might bring the news."
+    },
+    "7.2.4": {
+      "word": "كَحيل",
+      "root": "ك ح ل",
+      "meaning": "Darkened as with kohl, the cosmetic used around the eyes."
+    },
+    "8.1.2": {
+      "word": "طُهرَ",
+      "head": "طُهر",
+      "root": "ط ه ر",
+      "meaning": "Purity, here addressed as if it were the beloved himself."
+    },
+    "10.2.2": {
+      "word": "ذَوى",
+      "root": "ذ و ي",
+      "meaning": "Withered, a word usually said of plants."
+    }
+  }
+}

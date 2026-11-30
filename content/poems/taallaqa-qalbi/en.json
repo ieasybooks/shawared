@@ -1,0 +1,243 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Love’s Curse",
+  "intro": "Hudhayfa al-Arji titled this poem “Love’s Curse” in his collection Mudaf ilayki. A man who wishes his heart had broken before it fell in love tells the woman he hoped to marry what became of their plans. His anger widens to include the families who refused them and comes back to the two lovers themselves. The recording sings nineteen of the twenty-one verses.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My heart grew attached. I wish it had torn apart",
+        "before it fastened on you, cruellest of women."
+      ],
+      "sharh": "The wish comes too late. The verb that binds his heart in the opening words catches it again at the end."
+    },
+    "2": {
+      "translation": [
+        "It is written fate. When it comes, we have",
+        "no power except to love and fall in love."
+      ],
+      "sharh": "For a moment he includes her in his defence. Both had to answer something that seemed to have been decided in advance."
+    },
+    "3": {
+      "translation": [
+        "I regretted declaring my love for you. I wish",
+        "I had stayed silent and never ventured into longing for you."
+      ],
+      "sharh": "He locates the moment at which he might have chosen differently. Declaring his love now feels like wading into something he could never cross."
+    },
+    "4": {
+      "translation": [
+        "What a wrong against us. Ours was a peaceable love.",
+        "It had no part in war to merit burning."
+      ],
+      "sharh": "Love itself stands before those who condemned it. Burning seems a punishment for a combatant, and this love had taken up no quarrel."
+    },
+    "5": {
+      "translation": [
+        "So we failed. We wagered against our own doubts",
+        "that we would last like wealth given in alms."
+      ],
+      "sharh": "Their wager was that love could outlast what threatened it. Alms leave the giver’s hand while the good the gift does can endure."
+    },
+    "6": {
+      "translation": [
+        "Yet like all lovers, my darling,",
+        "we went to our doom willingly, even eagerly."
+      ],
+      "sharh": "The tender address recalls what it was like before the ending. They approached their own ruin with the eagerness one would expect at a meeting."
+    },
+    "7": {
+      "translation": [
+        "I waited patiently for so long, trying",
+        "to make a dream we shared come true."
+      ],
+      "sharh": "Waiting still felt like something he could do. The dream had passed between them often enough to seem something they could bring about."
+    },
+    "8": {
+      "translation": [
+        "But all the clans refused our innocence.",
+        "Woe to whoever makes an enemy of purity."
+      ],
+      "sharh": "The clans stand for the wider families with a say in the match. In his account the wish to marry openly is the very innocence they have rejected."
+    },
+    "9": {
+      "translation": [
+        "A curse on those wretched customs. They opposed",
+        "an honourable marriage, public and duly recorded."
+      ],
+      "sharh": "He spells out the future at issue. There would have been public acknowledgement and a document for the marriage he wanted."
+    },
+    "10": {
+      "translation": [
+        "So we left. Nothing blessed our love,",
+        "and we had no wish to stay in suspense."
+      ],
+      "sharh": "Staying together without a recognised future was itself a painful prospect. Leaving breaks that suspension."
+    },
+    "11": {
+      "translation": [
+        "Nor did we fight to be together.",
+        "Nor did we help our love come into the light."
+      ],
+      "sharh": "He counts the things the lovers themselves failed to do. The repeated “nor did we” gives each of them a share in the failure."
+    },
+    "12": {
+      "translation": [
+        "Before we parted, I dreamed we would",
+        "last. We did not, and neither did our meetings."
+      ],
+      "sharh": "“Last” occurs first as a hope, then twice as something denied. Even the ordinary chance to meet has gone."
+    },
+    "13": {
+      "translation": [
+        "I used to boast to people that I was patient.",
+        "Anyone else in love, I thought, would burn."
+      ],
+      "sharh": "He used other lovers as a foil for his public confidence. Burning was supposed to be what happened to someone else."
+    },
+    "14": {
+      "translation": [
+        "Then I fell for you, and knew myself",
+        "weak before my feelings, and a fool."
+      ],
+      "sharh": "Falling in love gives him a less flattering knowledge of himself. His earlier boast now looks foolish as well as mistaken."
+    },
+    "15": {
+      "translation": [
+        "Gently. My love is no love off a shelf,",
+        "to be tossed away and another brought out and polished."
+      ],
+      "sharh": "A packaged article has a replacement ready. Polishing up the next one for display makes the imagined exchange especially humiliating."
+    },
+    "16": {
+      "translation": [
+        "If I were told I must be cast into the sea for her,",
+        "I would not mind dying, drowning there."
+      ],
+      "sharh": "He imagines an extreme test of what he would do for her. He now calls her “her”, as if making the declaration before witnesses."
+    },
+    "17": {
+      "translation": [
+        "Gently. You have left me only tears,",
+        "a bare pulse and a heart split open."
+      ],
+      "sharh": "Only a few bodily signs seem to survive. The “primitive” pulse is life reduced to its simplest beat."
+    },
+    "18": {
+      "translation": [
+        "Our love was bound to pass away.",
+        "I fell, though I knew it all in advance."
+      ],
+      "sharh": "Foreknowledge gave him no immunity. He could see the fall in advance and still be the one who fell."
+    },
+    "19": {
+      "translation": [
+        "No two shadows ever joined without dissolving,",
+        "no two people ever met without parting."
+      ],
+      "sharh": "Two shadows may touch for a moment before the light shifts. He gives that fleeting contact the force of a rule about every human meeting."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "تَعَلَّقَ",
+      "root": "ع ل ق",
+      "meaning": "Became attached to someone, with the sense of a heart caught fast."
+    },
+    "2.1.5": {
+      "word": "بِوُسعِنا",
+      "head": "وُسع",
+      "root": "و س ع",
+      "meaning": "Capacity or power to do something."
+    },
+    "3.2.3": {
+      "word": "خُضتُ",
+      "head": "خاضَ",
+      "root": "خ و ض",
+      "meaning": "Ventured into something, literally waded in."
+    },
+    "4.2.6": {
+      "word": "يُحَرَّقا",
+      "head": "حَرَّقَ",
+      "root": "ح ر ق",
+      "meaning": "Be burned up. The book and the lyrics double the middle consonant, supplying the syllable the metre needs."
+    },
+    "5.2.4-5": {
+      "word": "كَمالٍ تُصُدِّقا",
+      "head": "مال تُصُدِّقَ بِهِ",
+      "meaning": "“Money given in alms”, a gift whose good outlasts the act of giving."
+    },
+    "6.2.2": {
+      "word": "حَتفِنا",
+      "head": "حَتف",
+      "root": "ح ت ف",
+      "meaning": "Doom or death, here the ruin of their hopes."
+    },
+    "8.2.5": {
+      "word": "وَالنَّقا",
+      "head": "النَّقا",
+      "root": "ن ق و",
+      "meaning": "Purity, in a shortened poetic form."
+    },
+    "9.2.4": {
+      "word": "وَمُوَثَّقا",
+      "head": "مُوَثَّق",
+      "root": "و ث ق",
+      "meaning": "Recorded in a document that attests the marriage."
+    },
+    "10.2.5": {
+      "word": "مُعَلَّقا",
+      "head": "مُعَلَّق",
+      "root": "ع ل ق",
+      "meaning": "Left hanging, with no settled outcome."
+    },
+    "11.1.5": {
+      "word": "وِصالِنا",
+      "head": "وِصال",
+      "root": "و ص ل",
+      "meaning": "Union or continued closeness between lovers."
+    },
+    "12.2.6": {
+      "word": "اللِّقا",
+      "root": "ل ق ي",
+      "meaning": "Meeting, a shortened poetic form of liqa’."
+    },
+    "14.1.4": {
+      "word": "هِمتُ",
+      "head": "هامَ",
+      "root": "ه ي م",
+      "meaning": "Was carried away by love."
+    },
+    "15.1.1": {
+      "word": "حَنانَيكِ",
+      "root": "ح ن ن",
+      "meaning": "“Mercy upon mercy”, a plea for gentleness."
+    },
+    "15.2.4": {
+      "word": "وَيُؤَلَّقا",
+      "head": "أَلَّقَ",
+      "root": "أ ل ق",
+      "meaning": "Made to gleam or look newly attractive."
+    },
+    "16.1.6": {
+      "word": "أُلقى",
+      "head": "أَلقى",
+      "root": "ل ق ي",
+      "meaning": "Be cast or thrown in. The published line spells the verb with final ya. The performance favours the passive ending in a."
+    },
+    "17.2.2": {
+      "word": "بِدائِيّاً",
+      "head": "بِدائِيّ",
+      "root": "ب د أ",
+      "meaning": "In its simplest, most rudimentary state."
+    },
+    "18.1.5": {
+      "word": "مُحَتَّماً",
+      "head": "مُحَتَّم",
+      "root": "ح ت م",
+      "meaning": "Inevitable or irrevocably decided."
+    }
+  }
+}

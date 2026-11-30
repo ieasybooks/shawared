@@ -1,0 +1,298 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Saw Hind Beside al-Khayf",
+  "intro": "Umar ibn Abi Rabi'a catches sight of Hind by al-Khayf at Mina during the pilgrimage. The public gathering puts her within view, but her attendants draw a curtain and for a moment he can see only her hand and wrist. From that brief glimpse he turns to the longer history of what her presence and absence do to him.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I saw Hind beside al-Khayf and was taken",
+        "by her neck, a white gazelle’s amid the dunes."
+      ],
+      "sharh": "The singer begins with a glimpse at a place crowded with pilgrims. Sand ridges frame the gazelle he sees in Hind, so the landscape enters her portrait."
+    },
+    "2": {
+      "translation": [
+        "And a sweet mouth, its finely ridged teeth growing",
+        "like a fresh gathering of luxuriant camomile."
+      ],
+      "sharh": "He compares the small divisions of the front teeth to white flower heads. Calling them a growth makes teeth and blossoms seem to spring from the same ground."
+    },
+    "3": {
+      "translation": [
+        "I looked at her at al-Muhassab in Mina.",
+        "But for my scruples, mine would be an unruly gaze."
+      ],
+      "sharh": "He places the look precisely in the pilgrimage landscape. What reins it in is his own sense that it might overstep a limit."
+    },
+    "4": {
+      "translation": [
+        "I thought, “Is that the sun, or lamps in a church",
+        "shining through the curtain, or are you dreaming?”"
+      ],
+      "sharh": "The sudden brightness sends him searching for a source. His last possibility turns the gaze back on the observer who might have dreamed it all."
+    },
+    "5": {
+      "translation": [
+        "Slender and radiant, her sash hangs loose.",
+        "Under her wrap rises a soft, heaped dune."
+      ],
+      "sharh": "Two garments do the describing. Empty space under the sash gives the waist its shape, while the piled sand evokes the fullness of her hips."
+    },
+    "6": {
+      "translation": [
+        "From earring to shoulder, such a long drop. Her father",
+        "must be of Nawfal, or of Abd Shams and Hashim."
+      ],
+      "sharh": "He measures a neck by the space an earring would fall through. Her bearing leads him to guess at the great Qurashi families she might belong to."
+    },
+    "7": {
+      "translation": [
+        "The day I met her, the curtain was drawn over her",
+        "in haste by her followers and the servants."
+      ],
+      "sharh": "The curtain that framed the light is now being pulled shut. The line gives the action and its urgency before naming the people responsible."
+    },
+    "8": {
+      "translation": [
+        "I could not reach her. All that we could see",
+        "as she left that evening was her hand and wrists."
+      ],
+      "sharh": "A hand appears in the act of departure. He holds on to that brief detail by beginning the next bayt with the last word of this one."
+    },
+    "9": {
+      "translation": [
+        "Wrists that never swung a stick at lambs in daylight,",
+        "a face the scorching winds had never marked."
+      ],
+      "sharh": "The marks of outdoor labour are absent. Her sheltered upbringing is conveyed through a shepherd's stick and the hot winds she has escaped."
+    },
+    "10": {
+      "translation": [
+        "Fresh, with fine bright streaks of moisture showing,",
+        "a radiant face that gentle hands tend every morning."
+      ],
+      "sharh": "The fine lines of lustre recall the sheen of teeth or the trace of running water. The daily care of soft hands sustains that freshness."
+    },
+    "11": {
+      "translation": [
+        "When she calls her companions, they circle round her,",
+        "swaying, or swayed by the weight of their hips."
+      ],
+      "sharh": "The women briefly form a ring around Hind. He revises the movement as he describes it, shifting agency from the walkers to their own bodies."
+    },
+    "12": {
+      "translation": [
+        "They pursued young love until they had their fill,",
+        "then drew back, abandoning their lovers, doing them wrong."
+      ],
+      "sharh": "Their freedom to end the game is what makes it hurt. The two closing participles describe them from the abandoned lovers’ side."
+    },
+    "13": {
+      "translation": [
+        "I reminded her of an old sickness lodged within me,",
+        "one that tears my chest apart when those women mention it."
+      ],
+      "sharh": "Hind stands among the women of the preceding lines. In the sung wording it is their speaking of the hurt that opens it up again."
+    },
+    "14": {
+      "translation": [
+        "Your nearness brings me nothing, and your distance",
+        "lodges as a lasting ache in my heart, Hind."
+      ],
+      "sharh": "Her attendants have shown how little mere proximity can give him. Physical absence only changes the form of the deprivation."
+    },
+    "15": {
+      "translation": [
+        "If you go away, longing clouds my life.",
+        "Come close and my heart is lost, wandering in love."
+      ],
+      "sharh": "He tests the two possibilities again as actions Hind might take. The heart loses its bearings most completely when she is near."
+    },
+    "16": {
+      "translation": [
+        "Yet she says what she feels for me",
+        "abides forever in the dark core of her heart."
+      ],
+      "sharh": "Only now does he report her own account. She places him deep within her, an intimacy he has little way of reconciling with the curtain or the distance."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "الخَيفِ",
+      "head": "الخَيف",
+      "meaning": "Al-Khayf, a site at Mina near Mecca."
+    },
+    "1.2.3": {
+      "word": "رِئمٍ",
+      "head": "رِئم",
+      "root": "ر أ م",
+      "meaning": "A pale gazelle, admired here for its neck."
+    },
+    "1.2.5": {
+      "word": "الصَّرائِمُ",
+      "head": "صَريمَة",
+      "root": "ص ر م",
+      "meaning": "Separate stretches or ridges of sand."
+    },
+    "2.1.2": {
+      "word": "أُشُرٍ",
+      "head": "أُشُر",
+      "root": "أ ش ر",
+      "meaning": "Fine ridges or serrations along the teeth."
+    },
+    "2.2.2": {
+      "word": "أُقحُوانٍ",
+      "head": "أُقحُوان",
+      "meaning": "Camomile, a white-petalled flower used in comparisons with teeth."
+    },
+    "3.1.3": {
+      "word": "بِالمُحَصَّبِ",
+      "head": "المُحَصَّب",
+      "meaning": "Al-Muhassab, the gravelly ground on the pilgrims’ route between Mecca and Mina."
+    },
+    "3.2.5": {
+      "word": "عارِمُ",
+      "head": "عارِم",
+      "root": "ع ر م",
+      "meaning": "Headstrong, liable to overstep a limit."
+    },
+    "4.1.5": {
+      "word": "بيعَةٍ",
+      "head": "بيعَة",
+      "meaning": "A church, imagined here lit by many lamps."
+    },
+    "4.2.4": {
+      "word": "السِّجفِ",
+      "head": "السِّجف",
+      "root": "س ج ف",
+      "meaning": "A curtain hung to screen the people behind it."
+    },
+    "5.1.1": {
+      "word": "مُهَفهَفَةٌ",
+      "head": "مُهَفهَفَة",
+      "root": "ه ف ه ف",
+      "meaning": "Slender-waisted and delicately built."
+    },
+    "5.1.3-4": {
+      "word": "صِفرٌ وِشاحُها",
+      "head": "صِفر الوِشاح",
+      "root": "ص ف ر",
+      "meaning": "“Her sash is empty.” A loose sash suggests a narrow waist."
+    },
+    "5.2.2": {
+      "word": "المِرطِ",
+      "head": "المِرط",
+      "root": "م ر ط",
+      "meaning": "A wrap worn around the body."
+    },
+    "5.2.4": {
+      "word": "أَهيَلٌ",
+      "head": "أَهيَل",
+      "root": "ه ي ل",
+      "meaning": "Loose sand that forms a softly sloping mound."
+    },
+    "6.1.2-3": {
+      "word": "مَهوى القُرطِ",
+      "head": "مَهوى القُرط",
+      "root": "ه و ي",
+      "meaning": "“The earring’s drop.” The distance from earlobe to shoulder stands for the length of the neck."
+    },
+    "6.1.5": {
+      "word": "لِنَوفَلٍ",
+      "head": "نَوفَل",
+      "meaning": "Nawfal, a son of Abd Manaf and ancestor of a Qurashi clan."
+    },
+    "6.2.3-5": {
+      "word": "عَبدُ شَمسٍ وَهاشِمُ",
+      "head": "عَبد شَمس وَهاشِم",
+      "meaning": "Abd Shams and Hashim, sons of Abd Manaf who gave their names to two Qurashi clans."
+    },
+    "7.2.3": {
+      "word": "تُبّاعُها",
+      "head": "تُبّاع",
+      "root": "ت ب ع",
+      "meaning": "Attendants who accompany her."
+    },
+    "8.2.4": {
+      "word": "وَالمَعاصِمُ",
+      "head": "مِعصَم",
+      "root": "ع ص م",
+      "meaning": "Wrists, the places where bracelets sit."
+    },
+    "9.1.5": {
+      "word": "البَهمِ",
+      "head": "بَهم",
+      "root": "ب ه م",
+      "meaning": "Lambs and kids."
+    },
+    "9.2.4": {
+      "word": "تَلُحهُ",
+      "head": "لاحَ",
+      "root": "ل و ح",
+      "meaning": "To scorch or alter the colour of the skin."
+    },
+    "9.2.5": {
+      "word": "السَّمائِمُ",
+      "head": "سَموم",
+      "root": "س م م",
+      "meaning": "Scorching winds."
+    },
+    "10.1.4": {
+      "word": "أَساريعَ",
+      "head": "أَسروع",
+      "root": "س ر ع",
+      "meaning": "Fine streaks, including lines of lustre on teeth."
+    },
+    "11.1.5": {
+      "word": "فَاكتَنَفنَها",
+      "head": "اِكتَنَفَ",
+      "root": "ك ن ف",
+      "meaning": "To surround someone on all sides."
+    },
+    "11.2.5": {
+      "word": "المَآكِمُ",
+      "head": "مَأكَمَة",
+      "root": "أ ك م",
+      "meaning": "The rounded flesh of the hips and buttocks."
+    },
+    "12.2.3": {
+      "word": "المُسلِماتُ",
+      "head": "مُسلِمَة",
+      "root": "س ل م",
+      "meaning": "Those who abandon another to his fate."
+    },
+    "13.2.4": {
+      "word": "ذَكَرنَ",
+      "head": "ذَكَرَ",
+      "root": "ذ ك ر",
+      "meaning": "They mentioned it. The editions vowel the verb in the passive, “when the women are mentioned”."
+    },
+    "13.2.5": {
+      "word": "الحَيازِمُ",
+      "head": "حَيزوم",
+      "root": "ح ز م",
+      "meaning": "The front or middle of the chest."
+    },
+    "14.2.1": {
+      "word": "جَوىً",
+      "head": "جَوىً",
+      "root": "ج و ي",
+      "meaning": "An inward ache of love or grief."
+    },
+    "15.2.2": {
+      "word": "تَصقَبي",
+      "head": "صَقِبَ",
+      "root": "ص ق ب",
+      "meaning": "Draw near or live close by."
+    },
+    "16.2.4-5": {
+      "word": "أَسوَدِ القَلبِ",
+      "head": "أَسوَد القَلب",
+      "root": "س و د",
+      "meaning": "“The black of the heart.” Its inmost core, where private feelings abide."
+    }
+  }
+}
