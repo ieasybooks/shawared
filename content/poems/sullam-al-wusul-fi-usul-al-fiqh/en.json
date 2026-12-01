@@ -1,0 +1,908 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "A Ladder to the Principles of Islamic Law",
+  "intro": "Ibrahim ibn Abi al-Qasim ibn Mutayr, a Shafi'i scholar from Yemen’s Tihama, cast the principles of legal reasoning in ninety-nine bayts. He asks how commands and prohibitions work and what counts as evidence from scripture, the Prophetic tradition, consensus and analogy. He ends with the qualifications of a jurist and the possibility that an honest judgement may be mistaken.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Praise belongs to God who taught us",
+        "and inspired us to learn His law."
+      ],
+      "sharh": "Learning here takes both instruction and the desire to pursue it."
+    },
+    "2": {
+      "translation": [
+        "He taught us to derive cases and establish principles,",
+        "to recognise ruling, cause and proof."
+      ],
+      "sharh": "A ruling, the feature that accounts for it and the evidence for it answer three different questions."
+    },
+    "3": {
+      "translation": [
+        "May enduring blessings and peace rest",
+        "on him who drew us away from ruin,"
+      ],
+      "sharh": "The verb pictures Muhammad moving people bodily away from the edge of destruction."
+    },
+    "4": {
+      "translation": [
+        "Muhammad, his companions and his family,",
+        "stars in the darkness of the nights."
+      ],
+      "sharh": "The traveller takes bearings from stars. The family and companions guide later believers by example."
+    },
+    "5": {
+      "translation": [
+        "Legal principles are among the best things to learn.",
+        "Learning them can even be a duty."
+      ],
+      "sharh": "Someone charged with deriving rulings needs the method as part of that responsibility."
+    },
+    "6": {
+      "translation": [
+        "Here is a short poem",
+        "whose lines I have carefully set down on that science."
+      ],
+      "sharh": "Brevity serves the student learning the definitions by heart."
+    },
+    "7": {
+      "translation": [
+        "It guides readers towards its longer books",
+        "and admits those who know it to its company."
+      ],
+      "sharh": "The learner joins the company of legal theorists by acquiring the vocabulary of their longer discussions."
+    },
+    "8": {
+      "translation": [
+        "I call it a Ladder of Access",
+        "for everyone climbing towards legal principles."
+      ],
+      "sharh": "The title turns the learner’s progress into a climb, with each distinction a rung."
+    },
+    "9": {
+      "translation": [
+        "Its verses number as many as the Names.",
+        "Praise belongs to God for His gifts."
+      ],
+      "sharh": "The allusion to the divine names gives the reader the poem’s tally of ninety-nine."
+    },
+    "10": {
+      "translation": [
+        "I ask our Lord to make it useful",
+        "and each student who seeks it to pray for me."
+      ],
+      "sharh": "The pupil can repay the writer with a prayer."
+    },
+    "11": {
+      "translation": [
+        "Now I begin the subject itself,",
+        "that the help we hope for may come."
+      ],
+      "sharh": "The words mark the end of the preface and the beginning of the definitions."
+    },
+    "12": {
+      "translation": [
+        "Its principles are the general proofs,",
+        "the interpreter’s qualifications and the way they are used."
+      ],
+      "sharh": "A theory of evidence must say what counts, how to read it and who can apply it."
+    },
+    "13": {
+      "translation": [
+        "Jurisprudence is knowing rulings",
+        "of the revealed law through disciplined enquiry."
+      ],
+      "sharh": "Fiqh is knowledge of particular practical rulings reached through legal enquiry."
+    },
+    "14": {
+      "translation": [
+        "If omission incurs punishment, the act is required.",
+        "If doing it incurs punishment, it is forbidden."
+      ],
+      "sharh": "The test concerns liability to punishment. An obligation is breached by omission and a prohibition by action."
+    },
+    "15": {
+      "translation": [
+        "Call it recommended if its doer earns reward,",
+        "disliked if one earns reward by refraining in obedience."
+      ],
+      "sharh": "The person who forgoes a disliked act in response to the instruction earns reward. Someone can leave the same act undone simply through lack of opportunity."
+    },
+    "16": {
+      "translation": [
+        "Where neither applies, both choices are permitted.",
+        "A good intention may make the act obedience."
+      ],
+      "sharh": "Eating is ordinarily a free choice. The intention of gaining strength for a duty gives it a further purpose."
+    },
+    "17": {
+      "translation": [
+        "An act meeting its conditions takes effect and is valid.",
+        "Otherwise it fails."
+      ],
+      "sharh": "Validity asks whether an act has its intended legal effect, such as transferring ownership."
+    },
+    "18": {
+      "translation": [
+        "To conceive a thing as it is",
+        "is knowledge. Otherwise one is ignorant."
+      ],
+      "sharh": "The definition measures a belief against the thing known."
+    },
+    "19": {
+      "translation": [
+        "Knowledge that needs no reasoning",
+        "is immediate, as with hearing and sight."
+      ],
+      "sharh": "Hearing a sound illustrates knowledge that arrives before a chain of inference."
+    },
+    "20": {
+      "translation": [
+        "Other knowledge is acquired. Enquiry",
+        "is thinking through a question one seeks to settle,"
+      ],
+      "sharh": "The learner begins from a question and works towards a reasoned answer."
+    },
+    "21": {
+      "translation": [
+        "so that one may find the proof. It guides",
+        "to what is sought and can then be relied on."
+      ],
+      "sharh": "The proof guides the mind from something already recognised to the conclusion at issue."
+    },
+    "22": {
+      "translation": [
+        "What arises in the mind as it forms a conception",
+        "without certainty as a result of enquiry"
+      ],
+      "sharh": "The sentence carries into the next bayt, which distinguishes degrees of uncertainty."
+    },
+    "23": {
+      "translation": [
+        "is hesitation. The likelier of two views",
+        "is probability. Equal prospects are doubt."
+      ],
+      "sharh": "Probability favours one answer. Doubt here gives the two answers equal weight."
+    },
+    "24": {
+      "translation": [
+        "They count four principal proofs,",
+        "our Book and the exalted Sunna,"
+      ],
+      "sharh": "The first two sources are the Qur'an and the Prophet’s teaching and example."
+    },
+    "25": {
+      "translation": [
+        "likewise consensus and analogy.",
+        "Both have a foundation in our law."
+      ],
+      "sharh": "Consensus brings jurists together on a ruling. Analogy connects two cases."
+    },
+    "26": {
+      "translation": [
+        "After these, most scholars of our school",
+        "recognise the presumption that the original state continues."
+      ],
+      "sharh": "An established condition continues to count when enquiry yields no ground for changing it."
+    },
+    "27": {
+      "translation": [
+        "Speech includes command, prohibition, report,",
+        "invitation, wish and “Who is your father, Umar?”"
+      ],
+      "sharh": "The little exchange with Umar supplies the example of a question in the list of utterances."
+    },
+    "28": {
+      "translation": [
+        "Words divide into literal and figurative.",
+        "The latter moves away from the original sense."
+      ],
+      "sharh": "A figurative use relies on a connection that allows the listener to recognise the transferred sense."
+    },
+    "29": {
+      "translation": [
+        "A command indicates obligation when it stands alone,",
+        "without a counter-indication, as in “Avoid the paths of ruin.”"
+      ],
+      "sharh": "An unqualified directive is read as binding. Context can give it another force."
+    },
+    "30": {
+      "translation": [
+        "One performance in a lifetime suffices",
+        "unless there is evidence for more, as with the fast of the month."
+      ],
+      "sharh": "The return of Ramadan supplies a recurring occasion. Repetition is not built into the bare imperative."
+    },
+    "31": {
+      "translation": [
+        "A command calls for something from someone below you.",
+        "Below that rank it is a request or a prayer."
+      ],
+      "sharh": "The rank belongs to the speaker relative to the addressee. A peer makes a request and a subordinate petitions a superior."
+    },
+    "32": {
+      "translation": [
+        "A command, young man, bars its opposite,",
+        "as in “Do not sell to Zayd. Sell to his servant.”"
+      ],
+      "sharh": "The example turns attention to what would be incompatible with carrying out the particular instruction."
+    },
+    "33": {
+      "translation": [
+        "It also requires what the act cannot be done without.",
+        "A believer comes under its address,"
+      ],
+      "sharh": "An indispensable means can be required along with the end. The last words begin a second question about legal capacity."
+    },
+    "34": {
+      "translation": [
+        "excluding the forgetful, the child and the mentally incapable,",
+        "and the coerced. The addressee has understanding and discernment."
+      ],
+      "sharh": "The list concerns capacity to comply with a command. Questions of compensation have their own rules."
+    },
+    "35": {
+      "translation": [
+        "Unbelievers are addressed by the detailed duties",
+        "and by their prerequisite. A command need not always bind,"
+      ],
+      "sharh": "On this account the address includes particular duties and faith as a condition of worship. The last phrase resumes the discussion of commands."
+    },
+    "36": {
+      "translation": [
+        "as when it threatens or declares two choices alike,",
+        "recommends an act or permits either choice."
+      ],
+      "sharh": "“Go ahead” can threaten as readily as it can give permission. The context distinguishes the uses."
+    },
+    "37": {
+      "translation": [
+        "Prohibition is the counterpart of command in the preceding account.",
+        "“Do not stand” forbids when unqualified."
+      ],
+      "sharh": "The negative instruction concerns refraining. A different reading requires evidence from the context."
+    },
+    "38": {
+      "translation": [
+        "A report can be true or false.",
+        "Other speech performs an act. General wording covers"
+      ],
+      "sharh": "A report makes a claim that can be tested for truth. The unfinished last phrase introduces general wording."
+    },
+    "39": {
+      "translation": [
+        "more than one, through the article on a singular",
+        "or a plural, as in “The human being is the best servant.”"
+      ],
+      "sharh": "An Arabic noun in the singular with the article can speak of a whole kind."
+    },
+    "40": {
+      "translation": [
+        "“Whoever”, “whatever”, “where”, “whichever” and “whenever”,",
+        "and “no” when used with indefinite nouns,"
+      ],
+      "sharh": "The forms can range over people, things, places and times. A negated indefinite can likewise cover an entire class."
+    },
+    "41": {
+      "translation": [
+        "make the words general in scope.",
+        "Actions themselves carry no such general wording."
+      ],
+      "sharh": "A recorded action happened on one occasion. Extending it to every occasion requires an argument."
+    },
+    "42": {
+      "translation": [
+        "Specification sets apart some of a group,",
+        "by a condition even if it comes first,"
+      ],
+      "sharh": "A condition narrows the group even when the speaker states it before the general phrase."
+    },
+    "43": {
+      "translation": [
+        "or by a qualification. Read an unrestricted expression",
+        "in light of a compatible restriction. Also recognise"
+      ],
+      "sharh": "An adjective can narrow a class, and a related passage can supply a qualification."
+    },
+    "44": {
+      "translation": [
+        "an exception here, provided it takes less than the whole,",
+        "so that the ruling still holds for the rest."
+      ],
+      "sharh": "“All except two” leaves a group to which the original statement still applies."
+    },
+    "45": {
+      "translation": [
+        "It must attach to the utterance, even across kinds,",
+        "as in “I received gold dust, except a copper coin.”"
+      ],
+      "sharh": "Gold dust and a copper coin exemplify the disconnected exception, whose terms belong to different kinds."
+    },
+    "46": {
+      "translation": [
+        "Its definition is removing some of what would be understood",
+        "from a plurality by a recognised grammatical construction."
+      ],
+      "sharh": "In an ordinary exception, the words after “except” identify members who would otherwise be included."
+    },
+    "47": {
+      "translation": [
+        "The exception may come first, as in “I have,",
+        "except for five enslaved women, a thousand slaves”."
+      ],
+      "sharh": "Five describes the women in the exception. A thousand is the total, named after the exception because the example teaches that word order."
+    },
+    "48": {
+      "translation": [
+        "Specify the Book by the Book",
+        "and by the Sunna, and the Sunna likewise."
+      ],
+      "sharh": "Two passages can work together, one establishing the class and the other marking its limits."
+    },
+    "49": {
+      "translation": [
+        "Specify either by analogy,",
+        "and exercise discernment as a jurist among people."
+      ],
+      "sharh": "On the view taught here, a sound analogy can narrow the scope of either textual source."
+    },
+    "50": {
+      "translation": [
+        "Wording awaiting clarification is indeterminate.",
+        "Clarification makes its meanings plain."
+      ],
+      "sharh": "A direction to pray leaves details of performance to be supplied elsewhere."
+    },
+    "51": {
+      "translation": [
+        "Explicit wording admits no alternative construction.",
+        "Another definition says that its revelation explains it."
+      ],
+      "sharh": "Both definitions connect explicit wording with a meaning accessible directly in the text."
+    },
+    "52": {
+      "translation": [
+        "Apparent wording admits two senses,",
+        "of which one is clearer. Understand this distinction."
+      ],
+      "sharh": "One sense is the natural first reading, but the words can bear another."
+    },
+    "53": {
+      "translation": [
+        "When it is read in its less obvious sense",
+        "on supporting evidence, that is interpretation."
+      ],
+      "sharh": "The interpreter must show why the less immediate reading deserves preference."
+    },
+    "54": {
+      "translation": [
+        "Abrogation lifts a ruling by an address",
+        "that comes later, people of understanding."
+      ],
+      "sharh": "Chronology matters because the later ruling supersedes one previously in force."
+    },
+    "55": {
+      "translation": [
+        "It may leave no substitute, or supply one,",
+        "as when one direction of prayer replaces another."
+      ],
+      "sharh": "The worshipper continues to face a prescribed direction, but the direction changes."
+    },
+    "56": {
+      "translation": [
+        "The substitute may be more demanding, as with the choice",
+        "between fasting the month and making compensation,"
+      ],
+      "sharh": "The example begins with a choice between fasting and a compensatory payment."
+    },
+    "57": {
+      "translation": [
+        "replaced by fasting it. A lighter substitute",
+        "is illustrated by the verse on the waiting period."
+      ],
+      "sharh": "The next example concerns a widow’s waiting period. It illustrates the opposite direction of change."
+    },
+    "58": {
+      "translation": [
+        "The Sunna may be abrogated by the Book",
+        "or by the Sunna, as the Book by itself."
+      ],
+      "sharh": "The classification asks which later source can supersede a rule established by an earlier one."
+    },
+    "59": {
+      "translation": [
+        "The words of the master of humankind are proof,",
+        "for he makes the path clear."
+      ],
+      "sharh": "The Prophet’s words supply evidence because his role includes explaining revelation."
+    },
+    "60": {
+      "translation": [
+        "Treat a deed as particular to him",
+        "if it is devotional and evidence establishes that distinction."
+      ],
+      "sharh": "The personal exemption or distinction needs evidence beyond the devotional character of the deed."
+    },
+    "61": {
+      "translation": [
+        "If that evidence is absent, several views remain.",
+        "The third suspends judgement because of the difficulty."
+      ],
+      "sharh": "With no evidence that the devotional act was peculiar to the Prophet, jurists give three answers. Imitating him can be obligatory, recommended, or a matter on which to suspend judgement until there is further evidence."
+    },
+    "62": {
+      "translation": [
+        "If neither devotion nor special evidence appears,",
+        "the deed is taken as permissible."
+      ],
+      "sharh": "An ordinary human action can establish that such behaviour is permissible."
+    },
+    "63": {
+      "translation": [
+        "If there is evidence although the act is not devotional,",
+        "treat it as particular to him, as with his marriages."
+      ],
+      "sharh": "Marriage supplies examples of rules specific to the Prophet. The scope of the distinction follows its evidence."
+    },
+    "64": {
+      "translation": [
+        "His approval is evidence in general,",
+        "even through silence. Leave contention aside."
+      ],
+      "sharh": "Silence has the force of approval here because the act was known to him and he could have corrected it."
+    },
+    "65": {
+      "translation": [
+        "A report carried by a great number",
+        "yields knowledge that the report is true."
+      ],
+      "sharh": "The relevant multiplicity of witnesses makes a concerted fabrication ordinarily inconceivable."
+    },
+    "66": {
+      "translation": [
+        "A solitary report also requires action.",
+        "Set aside a Successor’s report sent without its link,"
+      ],
+      "sharh": "A report below the threshold of mass transmission can guide practice. A missing link raises a separate question."
+    },
+    "67": {
+      "translation": [
+        "apart from the disconnected reports of Sa'id,",
+        "which are counted with connected reports."
+      ],
+      "sharh": "Ibn Mutayr singles out reports of Sa’id ibn al-Musayyab in this account of Shafi’i evidence. He explains the exception by reference to the particular routes that scholars traced."
+    },
+    "68": {
+      "translation": [
+        "They were traced and found",
+        "with connected chains through his father-in-law, hence their acceptance."
+      ],
+      "sharh": "Ibn Mutayr says that the reports at issue were traced through Sa’id’s father-in-law, Abu Hurayra. His explanation depends on finding connected transmission for those reports."
+    },
+    "69": {
+      "translation": [
+        "Agreement among the jurists of one age",
+        "is authoritative in that matter beyond dispute."
+      ],
+      "sharh": "The relevant group consists of those qualified to exercise independent legal judgement in that generation."
+    },
+    "70": {
+      "translation": [
+        "It binds those who come after them too,",
+        "in whatever age it occurred. Heed this."
+      ],
+      "sharh": "A later generation inherits the authority of an agreement already established."
+    },
+    "71": {
+      "translation": [
+        "Their passing away is no condition.",
+        "Once agreed, they cannot undo it."
+      ],
+      "sharh": "The jurists need not all die before their agreement acquires authority on this view."
+    },
+    "72": {
+      "translation": [
+        "The word of one born during their lifetimes has no effect here,",
+        "even if he later acquires their qualifications."
+      ],
+      "sharh": "Timing is decisive. A new jurist’s later qualification does not reopen an agreement already made."
+    },
+    "73": {
+      "translation": [
+        "The statement of some in the presence of the rest suffices,",
+        "or an action, provided none dissents."
+      ],
+      "sharh": "A known ruling or practice and the others’ silence form the evidence for this tacit agreement."
+    },
+    "74": {
+      "translation": [
+        "An individual Companion’s opinion",
+        "is no binding proof according to most of our scholars."
+      ],
+      "sharh": "A single Companion’s judgement occupies a different evidentiary position from collective agreement."
+    },
+    "75": {
+      "translation": [
+        "Referring a new case to an established one in argument,",
+        "on a cause they share in the ruling,"
+      ],
+      "sharh": "The new case borrows a ruling from a known one through a relevant shared feature."
+    },
+    "76": {
+      "translation": [
+        "is analogy. If you find that the cause",
+        "entails the ruling, call it causal analogy."
+      ],
+      "sharh": "Here the feature shared by the two cases is itself the operative cause."
+    },
+    "77": {
+      "translation": [
+        "If it points to the cause, call it indicative analogy.",
+        "As with an adult, assess alms on a child’s property."
+      ],
+      "sharh": "The example compares a child’s taxable property with an adult’s. The comparison concerns the property."
+    },
+    "78": {
+      "translation": [
+        "When a new case resembles two established cases,",
+        "attach it to whichever it resembles more."
+      ],
+      "sharh": "Competing resemblances require a choice between two possible precedents."
+    },
+    "79": {
+      "translation": [
+        "Call it analogy by resemblance, as with a slave",
+        "whom someone kills, even unintentionally."
+      ],
+      "sharh": "Historical jurists used compensation for a slave’s death to illustrate competing comparisons with a free person and with property."
+    },
+    "80": {
+      "translation": [
+        "The new case must bear a relevant relation",
+        "to the original and to the cause that brings"
+      ],
+      "sharh": "A likeness counts only if it relates to the ground of the original ruling."
+    },
+    "81": {
+      "translation": [
+        "the ruling. The cause must operate consistently in its cases,",
+        "and the ruling must follow its proof."
+      ],
+      "sharh": "Consistency tests whether the proposed cause really accounts for the pattern of rulings."
+    },
+    "82": {
+      "translation": [
+        "They also count continuity of original conditions",
+        "as evidence when other proof is lacking."
+      ],
+      "sharh": "A person starts free of a debt unless evidence establishes one. Prior status supplies the starting point."
+    },
+    "83": {
+      "translation": [
+        "Benefits are presumed lawful,",
+        "harms the reverse, once the divine message has come."
+      ],
+      "sharh": "The default differs with benefit and harm. The poet locates both presumptions within revealed law."
+    },
+    "84": {
+      "translation": [
+        "If two indications appear to conflict",
+        "and can be reconciled, recognise no contradiction."
+      ],
+      "sharh": "Different circumstances may give both texts work to do."
+    },
+    "85": {
+      "translation": [
+        "Otherwise suspend judgement. If you know which came later,",
+        "it supersedes the earlier. Keep that in mind."
+      ],
+      "sharh": "Abrogation requires a known sequence. Without it, the interpreter may have to wait."
+    },
+    "86": {
+      "translation": [
+        "Where one is specific and the other",
+        "general, qualify the general without delay."
+      ],
+      "sharh": "The narrower text governs its own cases, leaving the wider rule operative elsewhere."
+    },
+    "87": {
+      "translation": [
+        "When both are general and specific in different respects,",
+        "qualify each and apply what follows from both."
+      ],
+      "sharh": "Two descriptions can overlap without either wholly containing the other. Their area of overlap deserves separate attention."
+    },
+    "88": {
+      "translation": [
+        "In weighing evidence, prefer the apparent sense",
+        "over a secondary interpretation, and what yields certainty"
+      ],
+      "sharh": "The first comparison concerns two readings of a text. The second concerns the degree of assurance evidence can give and continues into the next bayt."
+    },
+    "89": {
+      "translation": [
+        "over conjecture. Put the Sunna and the Book",
+        "before analogy. Understand the address."
+      ],
+      "sharh": "Read across the line break. Certain evidence outranks probability, and textual evidence takes precedence over analogy."
+    },
+    "90": {
+      "translation": [
+        "Within analogy, give the clear form precedence",
+        "over the subtle. Thank your teacher."
+      ],
+      "sharh": "Some analogies make the shared ground easier to see than others."
+    },
+    "91": {
+      "translation": [
+        "A jurist exercising independent judgement must know",
+        "the principles, the cases and the main disagreements,"
+      ],
+      "sharh": "Knowledge of established disagreements helps a jurist recognise which questions remain open."
+    },
+    "92": {
+      "translation": [
+        "the school’s teaching, and what bears",
+        "on a ruling in the verses and transmitted reports,"
+      ],
+      "sharh": "The qualifications include knowing where the relevant revealed texts are to be found."
+    },
+    "93": {
+      "translation": [
+        "the language and grammar, which is fundamental.",
+        "Count knowledge of transmitters’ standing as well."
+      ],
+      "sharh": "Language helps establish what a report means. Knowledge of its transmitters helps establish its weight."
+    },
+    "94": {
+      "translation": [
+        "Independent judgement means spending your full effort",
+        "to obtain the answer you seek."
+      ],
+      "sharh": "The definition sets a standard of effort for the qualified reasoner."
+    },
+    "95": {
+      "translation": [
+        "Everyone who perseveres in that enquiry",
+        "earns a reward if they spare no effort,"
+      ],
+      "sharh": "Reward attaches to conscientious enquiry by someone qualified to undertake it."
+    },
+    "96": {
+      "translation": [
+        "without thereby always being right. Following authority",
+        "means accepting a view without its supporting proofs."
+      ],
+      "sharh": "A reward for effort allows room for error. The next definition asks what it means to rely on another jurist."
+    },
+    "97": {
+      "translation": [
+        "We do not permit that for a qualified jurist.",
+        "Our Lord knows best what is right."
+      ],
+      "sharh": "The restriction concerns someone able to examine the evidence in the question at hand."
+    },
+    "98": {
+      "translation": [
+        "It is finished. Here my purpose ends.",
+        "Praise belongs to God for its completion,"
+      ],
+      "sharh": "The close returns to the praise with which the poet began."
+    },
+    "99": {
+      "translation": [
+        "with blessings on the guide, best of humankind,",
+        "and his radiant family, lamps and pearls."
+      ],
+      "sharh": "Lamps recall the guiding stars of the opening. Pearls add a different image of preciousness."
+    }
+  },
+  "words": {
+    "2.1.2": {
+      "word": "التَّفريعَ",
+      "head": "التَّفريع",
+      "root": "ف ر ع",
+      "meaning": "Tafri', deriving a particular ruling from an underlying principle."
+    },
+    "8.1.2-3": {
+      "word": "بِسُلَّمِ الوُصولِ",
+      "head": "سُلَّم الوُصول",
+      "meaning": "Sullam al-wusul, “a ladder of access”, the poet’s name for the work."
+    },
+    "12.1.3": {
+      "word": "الإِجمالِيَه",
+      "head": "إِجمالِيَّة",
+      "root": "ج م ل",
+      "meaning": "General, as when one asks what commands as a class signify."
+    },
+    "15.1.1": {
+      "word": "وَاندُب",
+      "head": "اُندُب",
+      "root": "ن د ب",
+      "meaning": "Mandub, recommended in law, with no penalty for omission."
+    },
+    "17.2.1": {
+      "word": "فَنافِذٌ",
+      "head": "نافِذ",
+      "root": "ن ف ذ",
+      "meaning": "Nafidh, taking legal effect."
+    },
+    "19.2.1": {
+      "word": "ضَرورِيٌّ",
+      "head": "ضَرورِيّ",
+      "root": "ض ر ر",
+      "meaning": "Daruri, immediate knowledge requiring no inference."
+    },
+    "21.1.3": {
+      "word": "وَهوَ",
+      "head": "هُو",
+      "meaning": "The reciter joins the definition with wa, “and”. The printed text has fa, “so”."
+    },
+    "22.1.4-5": {
+      "word": "فِي التَّصَوُّرِ",
+      "head": "في التَّصَوُّر",
+      "meaning": "“In forming a conception”. The reciter uses fi. The printed main text has bi-l-tasawwur, “through conception”."
+    },
+    "23.2.1": {
+      "word": "ظَنٌّ",
+      "head": "ظَنّ",
+      "root": "ظ ن ن",
+      "meaning": "Zann, the greater probability of one of two possibilities."
+    },
+    "26.1.3": {
+      "word": "بِالاِستِصحابِ",
+      "head": "الاِستِصحاب",
+      "root": "ص ح ب",
+      "meaning": "Istishab, presuming that an established condition continues."
+    },
+    "27.2.1": {
+      "word": "عَرضٌ",
+      "head": "عَرض",
+      "root": "ع ر ض",
+      "meaning": "Ard, a gentle invitation or suggestion."
+    },
+    "29.2.2": {
+      "word": "صارِفٍ",
+      "head": "صارِف",
+      "root": "ص ر ف",
+      "meaning": "Sarif, a contextual indication that turns a directive away from obligation."
+    },
+    "31.2.1": {
+      "word": "وَدونَهُ",
+      "head": "دون",
+      "root": "د و ن",
+      "meaning": "Below the rank of a superior’s command. Al-Hulayba sings wa-dunahu. The printed text has wa-ghayruhu, “otherwise”."
+    },
+    "31.2.2": {
+      "word": "اِلتِماسٌ",
+      "head": "اِلتِماس",
+      "root": "ل م س",
+      "meaning": "Iltimas, a request addressed to a peer."
+    },
+    "39.1.4-5": {
+      "word": "بِلامِ الفَردِ",
+      "head": "لام الفَرد",
+      "meaning": "The article attached to a singular noun used of a whole kind."
+    },
+    "44.1.3": {
+      "word": "الاِستِثنا",
+      "head": "الاِستِثناء",
+      "root": "ث ن ي",
+      "meaning": "Istithna', an exception that takes something out of a wider statement."
+    },
+    "45.2.3": {
+      "word": "التِّبرَ",
+      "head": "التِّبر",
+      "root": "ت ب ر",
+      "meaning": "Tibr, uncoined gold."
+    },
+    "45.2.5": {
+      "word": "فَلسِ",
+      "head": "فَلس",
+      "root": "ف ل س",
+      "meaning": "Fals, a small copper coin."
+    },
+    "47.2.2-3": {
+      "word": "إِماءً خَمساً",
+      "head": "إِماء خَمس",
+      "meaning": "Five enslaved women. The five qualify the group excepted in this historical legal example. A thousand is the total stated in the acknowledgement."
+    },
+    "50.1.1": {
+      "word": "وَمُجمَلٌ",
+      "head": "مُجمَل",
+      "root": "ج م ل",
+      "meaning": "Mujmal, wording whose intended sense needs clarification."
+    },
+    "51.1.1": {
+      "word": "النَّصُّ",
+      "head": "النَّصّ",
+      "root": "ن ص ص",
+      "meaning": "Nass, wording with a single possible interpretation. Al-Hulayba starts directly with al-nass. The printed line has wa-l-nass, but its footnote records the recited reading in Hidayat al-uqul."
+    },
+    "52.1.1": {
+      "word": "الظّاهِرُ",
+      "head": "الظّاهِر",
+      "root": "ظ ه ر",
+      "meaning": "Zahir, wording with a predominant but not exclusive meaning."
+    },
+    "54.1.1": {
+      "word": "النَّسخُ",
+      "head": "النَّسخ",
+      "root": "ن س خ",
+      "meaning": "Naskh, supersession of an earlier ruling by later revelation."
+    },
+    "63.2.5": {
+      "word": "العُزبَه",
+      "head": "عُزبَة",
+      "root": "ع ز ب",
+      "meaning": "Uzba, celibacy. The reciter appears to repeat qurba, “devotion”, from the first half. Both printed witnesses give celibacy, which makes sense of the example about marriage."
+    },
+    "64.1.2": {
+      "word": "تَقريرُهُ",
+      "head": "تَقرير",
+      "root": "ق ر ر",
+      "meaning": "Taqrir, the Prophet’s approval of an act known to him."
+    },
+    "66.1.2": {
+      "word": "الآحادُ",
+      "head": "الآحاد",
+      "root": "أ ح د",
+      "meaning": "Ahad, reports transmitted through fewer routes than mass transmission requires."
+    },
+    "67.1.4": {
+      "word": "سَعيدِ",
+      "head": "سَعيد",
+      "meaning": "Sa'id ibn al-Musayyab, a Medinese Successor and son-in-law of Abu Hurayra."
+    },
+    "71.1.4": {
+      "word": "انقِراضُهُم",
+      "head": "اِنقِراض",
+      "root": "ق ر ض",
+      "meaning": "Inqirad, the passing of all the jurists of the generation concerned."
+    },
+    "76.1.4": {
+      "word": "وَجَدتَ",
+      "head": "وَجَدَ",
+      "root": "و ج د",
+      "meaning": "You find or establish. The student is addressed and the operative cause is the object. The following verb says that this cause entails the ruling."
+    },
+    "76.2.1": {
+      "word": "توجِبُهُ",
+      "head": "أَوجَبَ",
+      "root": "و ج ب",
+      "meaning": "It entails the ruling. Al-Hulayba uses a finite verb, also printed in the commentary and cited from al-Durra al-mawsuma in the matn’s apparatus. Its main text has mujibatan, “entailing”."
+    },
+    "77.1.5": {
+      "word": "دَلالَه",
+      "head": "دَلالَة",
+      "root": "د ل ل",
+      "meaning": "Dalala, analogy made through an indication of the operative cause."
+    },
+    "79.1.2-3": {
+      "word": "قِياسُ شَبَهٍ",
+      "head": "قِياس شَبَه",
+      "meaning": "Qiyas shabah, analogical reasoning by strongest resemblance."
+    },
+    "90.1.3": {
+      "word": "فَالجَلِيُّ",
+      "head": "الجَلِيّ",
+      "root": "ج ل و",
+      "meaning": "Jali, an analogy whose common ground is evident."
+    },
+    "96.1.4": {
+      "word": "وَالتَّقليدُ",
+      "head": "التَّقليد",
+      "root": "ق ل د",
+      "meaning": "Taqlid, reliance on another’s judgement without examining its evidence oneself."
+    },
+    "99.2.3": {
+      "word": "المَصابيحِ",
+      "head": "مِصباح",
+      "root": "ص ب ح",
+      "meaning": "Lamps, an image of the Prophet’s family giving light and guidance. The transcripts shorten the middle vowel, which varies across the repeated half. Both printed texts give the ordinary plural with a long i."
+    }
+  }
+}

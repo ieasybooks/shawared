@@ -1,0 +1,2207 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared, with the author’s text and notes in the 2024 Kuwait edition"
+  },
+  "title": "The Robe of Honour",
+  "intro": "In Kuwait in 1446 AH (2024 CE), Muhammad ibn Falah al-Mutayri published two hundred lines selected from his longer poem about Muhammad’s community under the title The Robe of Honour. He follows the Quran from revelation and the earliest written collections through interpretation, the teaching of readings and the books that record them. Radio voices, Braille copies and pupils’ writing boards in the Maghreb give that history a present-day setting. He closes with the reported lifting of the Quran before the end of time and a prayer for its companions.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Muhammad al-Mutayri speaks,",
+        "from the state of Kuwait, land of goodness."
+      ],
+      "sharh": "The author introduces himself in the third person, as writers of teaching poems often did. Naming Kuwait fixes the setting of this modern work."
+    },
+    "2": {
+      "translation": [
+        "I begin in God’s name and with praise for him,",
+        "following Muhammad, his messenger."
+      ],
+      "sharh": "Beginning in God’s name and praising him locate the lesson within the practice the poet attributes to Muhammad."
+    },
+    "3": {
+      "translation": [
+        "May our Lord bless him and grant him peace.",
+        "Upon him he sent down the authoritative Quran."
+      ],
+      "sharh": "The blessing leads straight into the subject of the narrative. The pronoun in the second half returns to Muhammad as the recipient of revelation."
+    },
+    "4": {
+      "translation": [
+        "This is a poem I have called",
+        "The Robe of Honour. I selected it"
+      ],
+      "sharh": "The title pictures an honour bestowed by clothing someone in a robe. The sentence carries forward to name the larger work from which he drew it."
+    },
+    "5": {
+      "translation": [
+        "from my longer poem on the best of communities.",
+        "It concerns the Quran, whose light is complete,"
+      ],
+      "sharh": "His preface describes the longer work as a poem about Muhammad’s community. The image of light introduces the specific strand extracted for this booklet."
+    },
+    "6": {
+      "translation": [
+        "from its descent from the Tablet to",
+        "its being raised to the heights at the end of time."
+      ],
+      "sharh": "The opposed directions, descent and lifting, mark the limits of the story. Human transmission and study occupy the interval between them."
+    },
+    "7": {
+      "translation": [
+        "The Quran’s companion on the Day of Resurrection",
+        "is clothed by grace in the robe of honour."
+      ],
+      "sharh": "The title comes from a reported reward for a person who keeps company with the Quran. The robe is bestowed, making honour a visible gift."
+    },
+    "8": {
+      "translation": [
+        "The Most Merciful has given books as proofs,",
+        "revealing in them a law and a way."
+      ],
+      "sharh": "The two Arabic nouns evoke a prescribed way and a path to follow. Revelation supplies both evidence and directions for living."
+    },
+    "9": {
+      "translation": [
+        "The Most Merciful sent them down in truth",
+        "to the prophets. In them lies clear instruction."
+      ],
+      "sharh": "Many recipients are named collectively before the poem lists individuals. Their books share a divine source and an explanatory purpose."
+    },
+    "10": {
+      "translation": [
+        "They contain the foundations of faith and religion",
+        "and command what is right and good."
+      ],
+      "sharh": "The poet first identifies common ground, including moral duties. The particular books and their differences come next."
+    },
+    "11": {
+      "translation": [
+        "Take the scrolls of Abraham, mentioned",
+        "in al-Najm and at the close of al-A'la."
+      ],
+      "sharh": "The two sura titles point readers to Quranic references for Abraham’s scrolls. The close of al-A'la places him beside Moses."
+    },
+    "12": {
+      "translation": [
+        "Moses has the Torah with its light.",
+        "David’s book is the Psalms."
+      ],
+      "sharh": "The Quran calls Moses’ scripture the Tawrat and David’s the Zabur, rendered here as Torah and Psalms. “Light” describes guidance."
+    },
+    "13": {
+      "translation": [
+        "Jesus has the Gospel. As for Ahmad,",
+        "our prophet, his is the enduring Quran."
+      ],
+      "sharh": "Ahmad is another name for Muhammad. The adjective “enduring” prepares the argument about how long the Quran’s law applies."
+    },
+    "14": {
+      "translation": [
+        "Foremost among them is the Quran, recited in measured tones,",
+        "guidance and light bringing matters into detail."
+      ],
+      "sharh": "The line treats deliberate recitation as an identifying feature of this scripture. Its other qualities concern what it communicates."
+    },
+    "15": {
+      "translation": [
+        "The Quran supersedes them all.",
+        "Through it the Lord of the Throne has replaced them."
+      ],
+      "sharh": "In the poet’s account a new dispensation supersedes the legal authority of previous ones. The next lines give his reasons for distinguishing the Quran."
+    },
+    "16": {
+      "translation": [
+        "Alteration has indeed occurred",
+        "in them, with substitution and scribal corruption."
+      ],
+      "sharh": "He distinguishes substitutions from changes introduced through writing or misreading. This is his theological account of the earlier books."
+    },
+    "17": {
+      "translation": [
+        "Except the Quran. The All-Knowing singled it out",
+        "for preservation down to rawm and ishmam."
+      ],
+      "sharh": "Rawm lets a little of a vowel be heard, while ishmam can signal a vowel silently with the lips. His claim extends to details that require someone to demonstrate them."
+    },
+    "18": {
+      "translation": [
+        "It stands watch over all the scriptures",
+        "that came before it. Of this there is no doubt."
+      ],
+      "sharh": "The wording recalls the Quran’s description of itself as muhaymin over earlier scripture. The poet reads this as a position of witness and authority."
+    },
+    "19": {
+      "translation": [
+        "Each served a law for an appointed span.",
+        "The Quran’s law endures for ever."
+      ],
+      "sharh": "Two nearly identical Arabic words carry the conclusion. Amad is a bounded span, while abad is perpetuity."
+    },
+    "20": {
+      "translation": [
+        "With it God challenged all the Arabs,",
+        "the eloquent masters of public speech,"
+      ],
+      "sharh": "He chooses accomplished speakers as the sharpest possible test of an Arabic text. The sentence then widens its audience."
+    },
+    "21": {
+      "translation": [
+        "and jinn and humankind to produce speech like his.",
+        "They could not produce a sura like it."
+      ],
+      "sharh": "The Quran itself issues challenges involving humanity and jinn, in one place asking for a single comparable sura. The poet draws those passages together."
+    },
+    "22": {
+      "translation": [
+        "They could not produce a sura in one mode,",
+        "yet the Reminder came in seven modes."
+      ],
+      "sharh": "The contrast depends on harf, a term used in reports about the seven modes. Its disputed meaning becomes a topic later in the poem."
+    },
+    "23": {
+      "translation": [
+        "What he received was revelation",
+        "which God himself revealed to him."
+      ],
+      "sharh": "A prophetic report contrasts the signs given to earlier prophets with the revelation given to Muhammad. The repeated Arabic root presses home its source."
+    },
+    "24": {
+      "translation": [
+        "Even al-Walid praised its eloquence",
+        "when our prophet recited the Quran."
+      ],
+      "sharh": "The speaker about to be quoted is al-Walid ibn al-Mughira, a Meccan opponent. His praise figures as a reluctant witness to the language."
+    },
+    "25": {
+      "translation": [
+        "“What he says has sweetness.",
+        "It wears a sheen and loveliness."
+      ],
+      "sharh": "Al-Walid’s reported praise begins with taste and sight. Its Arabic rhyme makes sweetness answer the freshness of a beautiful surface."
+    },
+    "26": {
+      "translation": [
+        "Its high branches bear fruit,",
+        "its lower reaches overflow."
+      ],
+      "sharh": "The image moves from sweetness to a flourishing tree. There is abundance at the roots as well as fruit above."
+    },
+    "27": {
+      "translation": [
+        "It rises and cannot be overtopped.",
+        "It breaks what lies beneath it, higher than all.”"
+      ],
+      "sharh": "The reported speech closes with a contest in height. Repeated forms of the Arabic verb for rising turn superiority into a physical image."
+    },
+    "28": {
+      "translation": [
+        "Before the Quran was sent down it was",
+        "with the Lord of the Throne, exalted and high,"
+      ],
+      "sharh": "The story moves back from a Meccan listener to revelation’s origin. The grammar holds the statement open until the Tablet is named."
+    },
+    "29": {
+      "translation": [
+        "preserved and protected in the Tablet,",
+        "a book kept hidden in the heights."
+      ],
+      "sharh": "The descriptions recall the Preserved Tablet and the hidden book in Quranic wording. Both point to protection at the story’s beginning."
+    },
+    "30": {
+      "translation": [
+        "“None touches it” may state a fact,",
+        "“except the purified”, or convey a prohibition."
+      ],
+      "sharh": "A negative statement can also be read as an instruction. The two interpretations affect which book is meant and who the purified are."
+    },
+    "31": {
+      "translation": [
+        "He sent it down to the lowest heaven",
+        "as a whole in Ramadan, then as revelation,"
+      ],
+      "sharh": "He follows a report attributed to Ibn Abbas about a complete descent to the lowest heaven. The next line describes the subsequent delivery in stages."
+    },
+    "32": {
+      "translation": [
+        "where it was sent down upon the Messenger’s heart,",
+        "in portions, at intervals, distinctly recited."
+      ],
+      "sharh": "The recipient is now Muhammad. Munajjam describes revelation apportioned over time, a feature the following account of teaching and writing assumes."
+    },
+    "33": {
+      "translation": [
+        "The Most Merciful makes Gabriel hear it,",
+        "and Gabriel makes the Messenger hear it."
+      ],
+      "sharh": "The repeated verb shifts the roles. Gabriel first hears and then conveys what he has heard to Muhammad."
+    },
+    "34": {
+      "translation": [
+        "Whenever revelation came to the Prophet",
+        "and he had retained and grasped its verses,"
+      ],
+      "sharh": "The line pauses between receiving revelation and passing it on. Retention comes first, followed in the next line by reciting and writing."
+    },
+    "35": {
+      "translation": [
+        "he taught it to his companions by reciting to them,",
+        "and they wrote down its verses."
+      ],
+      "sharh": "The companions learn by ear and the scribes make a written record. These are the two forms of preservation traced throughout the poem."
+    },
+    "36": {
+      "translation": [
+        "He told them the place of every verse",
+        "when the Prophet gave the order to write."
+      ],
+      "sharh": "Placement is a separate task from taking down words. The poet attributes the direction about where a verse belonged to the Prophet himself."
+    },
+    "37": {
+      "translation": [
+        "They also heard him in prayer,",
+        "in his preaching and as he recalled the verses."
+      ],
+      "sharh": "Public worship and addresses offered occasions to hear passages again outside a scribe’s session. Repetition helped keep the spoken text present."
+    },
+    "38": {
+      "translation": [
+        "So it was gathered in the memory of the breast",
+        "in his time, and likewise in lines of writing,"
+      ],
+      "sharh": "The rhyme pairs sadr, the breast that holds memory, with satr, a written line. Here “gathered” covers both forms before a single codex existed."
+    },
+    "39": {
+      "translation": [
+        "on boards, pieces of writing material and shoulder blades,",
+        "palm stalks, saddle wood and flat stones."
+      ],
+      "sharh": "The list ranges from scraps and bone to palm ribs and slabs of stone. It gives physical meaning to the later undertaking of collecting a dispersed written record."
+    },
+    "40": {
+      "translation": [
+        "For ease the Quran was revealed",
+        "in seven modes, a report difficult to explain."
+      ],
+      "sharh": "The reported saying is familiar but its key word has many interpretations. These seven modes must be distinguished from the seven readers named much later."
+    },
+    "41": {
+      "translation": [
+        "Each suffices and brings relief. A reader recites",
+        "whichever comes most easily to the tongue."
+      ],
+      "sharh": "The ease lies in choosing among alternatives received through transmission. The imagery of healing and sufficiency echoes reports about the seven modes."
+    },
+    "42": {
+      "translation": [
+        "The best-known view, or the most persuasive,",
+        "is seven varieties of speech with differing forms."
+      ],
+      "sharh": "He favours the explanation in terms of varieties of Arabic speech. The qualification identifies a scholarly judgement where others have understood the report differently."
+    },
+    "43": {
+      "translation": [
+        "Once in every year,",
+        "and twice in the final year,"
+      ],
+      "sharh": "The numbers describe a meeting whose participants appear in the next line. A report of two reviews in the last year gives that year special weight."
+    },
+    "44": {
+      "translation": [
+        "he reviewed the Quran with Gabriel,",
+        "presenting the revelation in Ramadan,"
+      ],
+      "sharh": "The reciprocal verb describes a review shared by Muhammad and Gabriel. Ramadan provides the recurring point in the calendar."
+    },
+    "45": {
+      "translation": [
+        "until they completed the collection in Medina",
+        "in the final, firmly established review."
+      ],
+      "sharh": "The “final review” closes the account of the Prophet’s lifetime. The compilation on sheets under the caliphs is the next stage of the narrative."
+    },
+    "46": {
+      "translation": [
+        "When the killing of Quran readers grew fierce",
+        "in the battle at al-Yamama,"
+      ],
+      "sharh": "The battle of al-Yamama caused heavy losses among readers. The suspended sentence makes the reason for a collection follow from their deaths."
+    },
+    "47": {
+      "translation": [
+        "people feared the Quran might be lost",
+        "and gathered all they had written,"
+      ],
+      "sharh": "The danger is prospective. The response joins material previously written on separate supports."
+    },
+    "48": {
+      "translation": [
+        "although it was held completely in their memories.",
+        "They wished also to gather it in writing."
+      ],
+      "sharh": "The unusual maw'ub means held in full. The new undertaking adds a collected written text to a living body of reciters."
+    },
+    "49": {
+      "translation": [
+        "The Truthful One commissioned Zayd, who gathered",
+        "the Reminder from writing and memory. It came together"
+      ],
+      "sharh": "Al-Siddiq is Abu Bakr. Zayd ibn Thabit is the scribe entrusted with bringing written materials and knowledge by heart into a single collection."
+    },
+    "50": {
+      "translation": [
+        "in sheets that remained with Abu Bakr",
+        "and passed after him to Umar."
+      ],
+      "sharh": "The poet uses an honorific for each caliph. Physical custody of the collection provides the thread linking this line with the next."
+    },
+    "51": {
+      "translation": [
+        "Then to Hafsa. Later Uthman saw,",
+        "when soldiers and their fellows began to quarrel,"
+      ],
+      "sharh": "Hafsa, Umar’s daughter, kept the sheets. The new problem under Uthman concerned disputes arising when readers from different regions met."
+    },
+    "52": {
+      "translation": [
+        "that people should be united around a master copy,",
+        "his codex with its writing carefully established."
+      ],
+      "sharh": "Imam ordinarily names a leader. Here it is the exemplar from which written copies take their form."
+    },
+    "53": {
+      "translation": [
+        "Regional codices likewise",
+        "he sent out, each carefully prepared, with a reader."
+      ],
+      "sharh": "A codex alone cannot demonstrate a pronunciation. In the account the poet follows, a reader accompanies the written witness."
+    },
+    "54": {
+      "translation": [
+        "The modest one burned the other sheets,",
+        "bringing their written form to unity."
+      ],
+      "sharh": "“The modest one” is Uthman. The disposal of other written material belongs here to the account of establishing public exemplars."
+    },
+    "55": {
+      "translation": [
+        "The companions approved his deed by common consent,",
+        "the making of copies for the sake of concord."
+      ],
+      "sharh": "Naskh here means copying a text. It has a different sense from the earlier use of the same root for a law being superseded."
+    },
+    "56": {
+      "translation": [
+        "Abu Bakr’s gathering preserved the Reminder.",
+        "Uthman’s gathering settled the dispute."
+      ],
+      "sharh": "The poet recaps two different reasons for collecting. Fear of loss drives the first account and the need to resolve disagreement the second."
+    },
+    "57": {
+      "translation": [
+        "It was on boards, then in sheets.",
+        "Finally the collection settled in codices."
+      ],
+      "sharh": "Three physical forms divide the history into stages. Oral transmission runs through all three and now becomes the subject in its own right."
+    },
+    "58": {
+      "translation": [
+        "The companions received the Reminder by word of mouth,",
+        "face to face from the Messenger’s own lips."
+      ],
+      "sharh": "Fi is an old inflected form of the Arabic word for mouth. Hearing a living voice allows the pupil to observe how the mouth forms the words."
+    },
+    "59": {
+      "translation": [
+        "Then the Followers received it from them,",
+        "and in turn the next generation from the Followers."
+      ],
+      "sharh": "“Followers” names the generation directly after the companions. Repeated pronouns enact the handover to their own successors."
+    },
+    "60": {
+      "translation": [
+        "As time passed from one generation to another,",
+        "the Quran spread further afield."
+      ],
+      "sharh": "The narrative expands from named generations to an ever larger teaching community. Time extends the network of people who can transmit it."
+    },
+    "61": {
+      "translation": [
+        "Thousands take it from thousands,",
+        "learning it through known chains,"
+      ],
+      "sharh": "The doubling of “thousands” pictures breadth. Named teaching chains add a second dimension, continuity from one generation to the next."
+    },
+    "62": {
+      "translation": [
+        "through a complete reading presented to a teacher",
+        "who masters and attends closely to delivery."
+      ],
+      "sharh": "The pupil performs the whole text to a teacher. Correction during that performance establishes what the pupil can actually deliver."
+    },
+    "63": {
+      "translation": [
+        "Take the readings one at a time at first.",
+        "Then the pupil may combine them by repeating passages."
+      ],
+      "sharh": "A learner first studies each reading separately. Combining them is a review technique in which a passage is repeated with its several transmitted forms."
+    },
+    "64": {
+      "translation": [
+        "They fear God when granting authorisation,",
+        "stating precisely what the learner has attained."
+      ],
+      "sharh": "An ijaza records permission to transmit. Its wording matters because different pupils may have covered different readings or routes."
+    },
+    "65": {
+      "translation": [
+        "Out of regard for its rank they set down",
+        "the conduct of its bearers and the manners of recitation."
+      ],
+      "sharh": "The culture of teaching produced works about the reader’s conduct as well as the text itself. The duty follows from the status accorded to the book."
+    },
+    "66": {
+      "translation": [
+        "So the Quran has reached us from eminent teachers,",
+        "its chain unbroken through widespread transmission."
+      ],
+      "sharh": "Two claims meet in the line. Named teachers form links and a multitude of transmitters gives the tradition breadth."
+    },
+    "67": {
+      "translation": [
+        "It continues to be learnt by direct instruction",
+        "and by a connected chain held to give certainty."
+      ],
+      "sharh": "The present tense draws earlier chains into the poet’s world. Receiving correction from a teacher remains part of what transmission means to him."
+    },
+    "68": {
+      "translation": [
+        "A person’s memory holds it, and so does writing.",
+        "Both the non-Arab and the child memorise it."
+      ],
+      "sharh": "The unexpected pupils illustrate reach across both language and age. Memorisation and writing continue to support one another."
+    },
+    "69": {
+      "translation": [
+        "God has undertaken to preserve it",
+        "from any alteration in this wording."
+      ],
+      "sharh": "The human means just described become, in his account, means of fulfilling the divine promise. He stresses the preservation of wording."
+    },
+    "70": {
+      "translation": [
+        "God prepared for this community",
+        "teachers, scholars and leaders,"
+      ],
+      "sharh": "This new section introduces interpreters as a group before listing what they did. Their contribution includes distinct sorts of learning."
+    },
+    "71": {
+      "translation": [
+        "people who transmitted the Quran by report",
+        "and wrote its disciplines with understanding."
+      ],
+      "sharh": "The rhyme pairs riwaya, transmission, with diraya, informed understanding. Scholarly books draw on both."
+    },
+    "72": {
+      "translation": [
+        "They composed books of interpretation and works",
+        "on what was known to bear upon the Quran."
+      ],
+      "sharh": "Commentary opens into a catalogue of related disciplines. Some explain a word, others reconstruct an occasion or compare the readings."
+    },
+    "73": {
+      "translation": [
+        "They explained the Quran by the Quran",
+        "and by the practice of the Prophet of clear speech,"
+      ],
+      "sharh": "One passage can illuminate another. The Prophet’s reported explanations and practice supply the next source in the stated order."
+    },
+    "74": {
+      "translation": [
+        "then by sound reports from the companions,",
+        "then from the generation next in rank."
+      ],
+      "sharh": "The ranking follows proximity to the first audience. A report still has to be reliably attributed to the person whose interpretation it claims to preserve."
+    },
+    "75": {
+      "translation": [
+        "As for the accounts that came",
+        "from the Children of Israel and their scholars,"
+      ],
+      "sharh": "Reports of earlier scriptural history form a distinct category in Islamic commentary. His sentence prepares a threefold way of handling them."
+    },
+    "76": {
+      "translation": [
+        "what accords with our law is accepted,",
+        "and what contradicts our teaching is rejected."
+      ],
+      "sharh": "The first two cases use an external criterion. A report either agrees with an established Islamic teaching or conflicts with it."
+    },
+    "77": {
+      "translation": [
+        "Apart from those two, one may relate a report freely,",
+        "without affirming it or calling it false."
+      ],
+      "sharh": "The third case is undecided. Passing on an account and vouching for its truth are treated as different acts."
+    },
+    "78": {
+      "translation": [
+        "They identified superseding and superseded rulings,",
+        "the occasion of revelation and its date,"
+      ],
+      "sharh": "Chronology underlies the study of superseding rulings. Reports about the circumstances of a verse can therefore bear on a legal conclusion."
+    },
+    "79": {
+      "translation": [
+        "in Mecca and Yathrib, at home,",
+        "at what time, in what state of the Messenger, or on a journey."
+      ],
+      "sharh": "Yathrib is Medina’s earlier name. The line adds finer circumstances beyond the broad distinction between Meccan and Medinan revelation."
+    },
+    "80": {
+      "translation": [
+        "They used Arabic speech to make its meaning clear",
+        "and explained its unfamiliar vocabulary."
+      ],
+      "sharh": "Early Arabic usage can explain a term unfamiliar to later readers. Gharib is a category of vocabulary requiring this sort of assistance."
+    },
+    "81": {
+      "translation": [
+        "They identified words borrowed into Arabic.",
+        "Some considered those expressions Arabic."
+      ],
+      "sharh": "The question is whether words shared with other languages should be described by their origin or by their established Arabic use. The poet registers the disagreement."
+    },
+    "82": {
+      "translation": [
+        "They analysed the grammar of its verses in detail",
+        "to aid understanding and interpretation."
+      ],
+      "sharh": "Grammatical analysis determines how words depend on one another. A different construction can produce a different interpretation of the same sequence."
+    },
+    "83": {
+      "translation": [
+        "They explained the import of the readings",
+        "where a word has several transmitted forms."
+      ],
+      "sharh": "Variant vocalisations or word forms may alter a nuance. Tawjih shows how each transmitted reading works linguistically and semantically."
+    },
+    "84": {
+      "translation": [
+        "They enumerated recurring forms and their meanings",
+        "for a word in one verse or several."
+      ],
+      "sharh": "This is the discipline of wujuh and naza'ir. It follows a word through different passages and sorts its recurring or changing senses."
+    },
+    "85": {
+      "translation": [
+        "They drew out the rulings it contains",
+        "in law, between the permitted and the forbidden."
+      ],
+      "sharh": "A commentator attending to law asks what follows for conduct. Permission and prohibition supply the examples."
+    },
+    "86": {
+      "translation": [
+        "They distinguished passages resembling each other in wording",
+        "and those whose meaning eludes the understanding."
+      ],
+      "sharh": "Verbal resemblance can trouble a memoriser even where sense is clear. Interpretive ambiguity is a separate problem for the commentator."
+    },
+    "87": {
+      "translation": [
+        "They sought the Quran’s purposes",
+        "and observed the connections among its meanings."
+      ],
+      "sharh": "The scale changes from an individual word to the purposes of a passage or book. Connections between adjoining meanings become evidence."
+    },
+    "88": {
+      "translation": [
+        "They surveyed its regular usages",
+        "and catalogued its consistent general expressions."
+      ],
+      "sharh": "Surveying many instances reveals habits of expression. The resulting generalisations depend on looking across the text."
+    },
+    "89": {
+      "translation": [
+        "They worked to uncover unnamed references,",
+        "identifying the person by name when a text specifies them."
+      ],
+      "sharh": "An unnamed figure may be identified through another text or report. The line concerns evidence for attaching a particular name."
+    },
+    "90": {
+      "translation": [
+        "They brought out its inimitability in eloquence,",
+        "composition, style and strength of diction,"
+      ],
+      "sharh": "The list begins with features heard in language itself. Nazm directs attention to the arrangement and relations of the words."
+    },
+    "91": {
+      "translation": [
+        "in precise, inventive expression",
+        "and in the wisdom of its legal rulings,"
+      ],
+      "sharh": "The first half concerns exact expression. The second moves to what the laws are understood to accomplish."
+    },
+    "92": {
+      "translation": [
+        "and in its truth about earlier events",
+        "and the tidings it gives of days to come."
+      ],
+      "sharh": "The Arabic makes a near-pun between akhbar, accounts of events, and ikhbar, the act of announcing something."
+    },
+    "93": {
+      "translation": [
+        "Alongside these are subtle, fine observations",
+        "among the delights of commentary and learning."
+      ],
+      "sharh": "The scale narrows again. A small observation about a turn of phrase can give a reader the pleasure of understanding something previously missed."
+    },
+    "94": {
+      "translation": [
+        "They translated its meaning for speakers of other tongues",
+        "so as to bring the Quran to the whole world."
+      ],
+      "sharh": "The grammatical object of “translated” is its meaning. Translation thus joins the work of explaining the Arabic text to other audiences."
+    },
+    "95": {
+      "translation": [
+        "They explored the Quran by examining it",
+        "in learned gatherings and through discussion,"
+      ],
+      "sharh": "The verb suggests stirring up what lies beneath the surface. Study in company turns that image into questions and discussion."
+    },
+    "96": {
+      "translation": [
+        "seeking a sound understanding of the verses through interpretation",
+        "grounded in learning, beyond the interpreter’s private opinion."
+      ],
+      "sharh": "The same root supplies “interpretation” and “interpreter”. That verbal link takes the poem from legitimate interpretation into an argument about its limits."
+    },
+    "97": {
+      "translation": [
+        "For some arose among the Prophet’s community",
+        "who left the path he approved,"
+      ],
+      "sharh": "The poem changes from cataloguing scholarship to judging approaches. The next lines give the author’s particular theological assessment."
+    },
+    "98": {
+      "translation": [
+        "people who interpreted the Quran by their desires",
+        "and construed texts by their own opinions,"
+      ],
+      "sharh": "The paired endings make desire and private opinion sound alike. They are the poet’s terms for the approach he criticises."
+    },
+    "99": {
+      "translation": [
+        "and in the verses emptied of force the names and attributes",
+        "of God, Lord of the Throne,"
+      ],
+      "sharh": "The contested subject is how language about divine attributes is understood. “Emptying of force” renders the author’s charge of ta'til."
+    },
+    "100": {
+      "translation": [
+        "through philosophies, like the advocates of imaginative representation,",
+        "or by denying knowledge, like the advocates of ignorance,"
+      ],
+      "sharh": "He gives polemical names to two positions as he understands them. One treats descriptions as imaginative representations, the other withholds knowledge of their meanings."
+    },
+    "101": {
+      "translation": [
+        "or by turning words aside, like the advocates of reinterpretation,",
+        "and the others whom he calls deniers of attributes."
+      ],
+      "sharh": "“Turning aside” means giving an expression a sense other than its apparent one. The author groups further positions under his category of denial."
+    },
+    "102": {
+      "translation": [
+        "They were given learning and intelligence,",
+        "yet lacked understanding and purity of growth,"
+      ],
+      "sharh": "Dhaka’ is quickness of intellect and zaka’ is growth in goodness. The near-doublet gives the polemic its force."
+    },
+    "103": {
+      "translation": [
+        "those who translated doctrines of unbelief",
+        "and Indian and Greek logic."
+      ],
+      "sharh": "Indian and Greek learning enter the argument through the history of translation. The judgement on the doctrines is the poet’s own."
+    },
+    "104": {
+      "translation": [
+        "They were brought into religion and the sciences,",
+        "and they cast doubt on what was firmly known."
+      ],
+      "sharh": "The translators remain the agents of the second half. The poet accuses them of making others doubt matters he takes as established."
+    },
+    "105": {
+      "translation": [
+        "Yet the people of truth keep watch",
+        "against all whom they see as wayward or impious,"
+      ],
+      "sharh": "The watchman image introduces scholars who answer the positions just criticised. The labels of praise and blame belong to the author’s argument."
+    },
+    "106": {
+      "translation": [
+        "those who purged commentary of its impurities,",
+        "its ungrounded innovations and strange reports."
+      ],
+      "sharh": "The image is of separating an impurity from valuable material. It gives the author’s theological survey a closing action before a historical example."
+    },
+    "107": {
+      "translation": [
+        "Al-Ma'mun put those he calls the people of truth to the test",
+        "and required people to profess creation,"
+      ],
+      "sharh": "The reference is the Abbasid inquisition over whether the Quran was created. “Creation” is shorthand for the profession demanded by the caliph."
+    },
+    "108": {
+      "translation": [
+        "when they suffered under the power of the denier,",
+        "the Mu'tazili Ibn Abi Du'ad."
+      ],
+      "sharh": "Ahmad ibn Abi Du'ad was a judge with influence during the inquisition. The epithet in the first half conveys the poet’s opposition to his theology."
+    },
+    "109": {
+      "translation": [
+        "God made Imam Ahmad stand firm",
+        "in patience and certainty until it was extinguished,"
+      ],
+      "sharh": "Ahmad ibn Hanbal is the figure of resistance in this account. The passive “extinguished” prepares a change in caliphal policy."
+    },
+    "110": {
+      "translation": [
+        "through al-Mutawakkil, who lifted",
+        "from the Muslim community what had befallen it."
+      ],
+      "sharh": "The shift came under al-Mutawakkil. By carrying the sentence over the rhyme, the poet joins the end of the ordeal to the name of the ruler."
+    },
+    "111": {
+      "translation": [
+        "He ended enforcement of the doctrine by burying the ordeal.",
+        "The affliction passed and the Sunna prevailed."
+      ],
+      "sharh": "Burial gives the controversy a physical ending. The triumphal close expresses the traditionalist judgement adopted by the poet."
+    },
+    "112": {
+      "translation": [
+        "They required observance of the companions’ script",
+        "in a codex, beyond the usual spelling of books."
+      ],
+      "sharh": "Rasm concerns which letters are written and how. A Quranic codex follows conventions inherited from early exemplars even where other books use a different spelling."
+    },
+    "113": {
+      "translation": [
+        "They recorded the earliest forms of spelling",
+        "from the first writing, which remained unaltered."
+      ],
+      "sharh": "Rasm manuals preserve details such as whether an alif is visible on the page. These are features of the written skeleton."
+    },
+    "114": {
+      "translation": [
+        "They supplied vowel marks and distinguishing dots",
+        "to its letters for fear of mistakes."
+      ],
+      "sharh": "The same outline can represent different letters, and an unwritten vowel can permit different readings. Consonant dots and vowel signs address those two problems."
+    },
+    "115": {
+      "translation": [
+        "They added symbols of vocalisation",
+        "and stopping, beside the script for the reader,"
+      ],
+      "sharh": "The signs guide a reader looking at the page. A symbol can describe how a letter sounds or where a pause is suitable."
+    },
+    "116": {
+      "translation": [
+        "and divided the codex into portions",
+        "for regular recitation, a complete reading and night prayer."
+      ],
+      "sharh": "Divisions help someone plan daily reading, finish the whole book, or distribute passages across night prayers. The physical page becomes a practical schedule."
+    },
+    "117": {
+      "translation": [
+        "They counted the verses and words,",
+        "even the letters, with scrupulous care."
+      ],
+      "sharh": "A count can describe the text at several scales. The poet moves from a complete verse down to an individual letter."
+    },
+    "118": {
+      "translation": [
+        "They identified verse endings and dividing points,",
+        "what stood apart from what followed,"
+      ],
+      "sharh": "A verse boundary is a received feature of the text. Determining it is a distinct question from judging whether the sentence could continue."
+    },
+    "119": {
+      "translation": [
+        "and the copyists excelled in calligraphy,",
+        "its beauty within a carefully controlled script."
+      ],
+      "sharh": "A calligrapher’s design still has to transmit a controlled text. Craftsmanship and the scholarship of the preceding verses meet on the same page."
+    },
+    "120": {
+      "translation": [
+        "One may adorn the cover of a codex",
+        "without ostentation, with a measure of ornament."
+      ],
+      "sharh": "The subject has moved from writing to binding. He allows ornament on the cover while making the owner’s motive and its degree relevant."
+    },
+    "121": {
+      "translation": [
+        "Among masters of oral delivery it is a duty",
+        "to render the verses well in recitation."
+      ],
+      "sharh": "The new section turns the written page back into sound. The masters of ada’, oral delivery, judge what a reader actually produces."
+    },
+    "122": {
+      "translation": [
+        "They fixed the point of articulation of each letter",
+        "and distinguished those sharing a quality."
+      ],
+      "sharh": "Articulation answers where a sound is formed. A quality such as breath or emphasis helps distinguish sounds formed close together."
+    },
+    "123": {
+      "translation": [
+        "For every letter they explained its due",
+        "in inherent quality and what follows from it,"
+      ],
+      "sharh": "The Arabic pair haqq and mustahaqq distinguishes a letter’s constant qualities from what its pronunciation requires in context."
+    },
+    "124": {
+      "translation": [
+        "and the rules arising in combinations",
+        "within words, such as assimilation,"
+      ],
+      "sharh": "A sequence can call for treatment absent in isolation. Idgham is the merging of a consonant with the next one."
+    },
+    "125": {
+      "translation": [
+        "substitution, concealment and distinct articulation,",
+        "nasal resonance, lengthening and repeated contact,"
+      ],
+      "sharh": "The items range from the change in a nasal before b to the duration of a vowel and the tendency of r to tap. They describe phenomena a teacher can demonstrate."
+    },
+    "126": {
+      "translation": [
+        "and stopping, lightening and making sounds full.",
+        "They are received through prompting and instruction."
+      ],
+      "sharh": "Hearing an example matters particularly for a light or emphatic consonant. A definition on the page cannot supply its exact sound unaided."
+    },
+    "127": {
+      "translation": [
+        "The purpose of tajwid, beyond beauty,",
+        "is to guard the tongue against a subtle fault."
+      ],
+      "sharh": "A reader can pronounce recognisable words and still miss a fine transmitted feature. Such a lapse is the “hidden error” named here."
+    },
+    "128": {
+      "translation": [
+        "They set out the levels of reading",
+        "by the speed of recitation,"
+      ],
+      "sharh": "The next three technical terms are organised by pace. Each mode has to preserve the articulation introduced in the preceding lines."
+    },
+    "129": {
+      "translation": [
+        "so the Quran can be read in deliberate tahqiq",
+        "without excess or affected mouthing."
+      ],
+      "sharh": "Tahqiq is the deliberate mode favoured for close instruction. Slow delivery can itself become distorted if the reader exaggerates mouth movements."
+    },
+    "130": {
+      "translation": [
+        "It can likewise be read briskly without losing anything.",
+        "The middle pace, tadwir, is a fine measure."
+      ],
+      "sharh": "Hadr gives a brisk tempo. The poet warns against losing sounds in the rush. Tadwir lies between the brisk and deliberate modes."
+    },
+    "131": {
+      "translation": [
+        "With a fine voice and the melodies of Arabic speech,",
+        "free of the formal modes of song and entertainment."
+      ],
+      "sharh": "He values a pleasing voice and natural Arabic cadence. His objection is to musical patterns that dictate how the words are pronounced."
+    },
+    "132": {
+      "translation": [
+        "The teaching poem al-Muqaddima became well known",
+        "on what a reader of the Quran ought to know,"
+      ],
+      "sharh": "Al-Muqaddima is Ibn al-Jazari’s handbook in verse. The second half echoes its long title, making the title itself part of the mnemonic."
+    },
+    "133": {
+      "translation": [
+        "and al-Jamzuri’s Gift to Children.",
+        "Study begins with what is manageable."
+      ],
+      "sharh": "Tuhfat al-Atfal is another widely taught primer. “Children” in its title fits his advice to build from material a beginner can master."
+    },
+    "134": {
+      "translation": [
+        "The readings are forms that were received and accepted",
+        "by the masters of performance and adopted,"
+      ],
+      "sharh": "A reading is an attested way of sounding the Quran. The new section follows the teachers and books through which recognised readings were defined."
+    },
+    "135": {
+      "translation": [
+        "among the forms handed down by masters of selection",
+        "from their elders in the readings."
+      ],
+      "sharh": "Ikhtiyar describes a master’s selection from received forms. The authority invoked is the earlier teachers through whom those forms had come."
+    },
+    "136": {
+      "translation": [
+        "They chose readings whose forms",
+        "accorded with the written skeleton and the language."
+      ],
+      "sharh": "Agreement with written rasm and Arabic usage are two tests. Transmission, the subject of the previous lines, supplies another."
+    },
+    "137": {
+      "translation": [
+        "Differences multiplied and confusion increased.",
+        "The tear widened and exact control diminished."
+      ],
+      "sharh": "The tear in a garment supplies an image for a problem growing harder to repair. The account is preparing the entrance of a compiler."
+    },
+    "138": {
+      "translation": [
+        "The compiler of the seven readings wrote The Seven,",
+        "Ibn Mujahid, an excellent compiler."
+      ],
+      "sharh": "Ibn Mujahid’s Book of the Seven gave lasting prominence to a particular set of readers. Its title supplies the nickname in the first half."
+    },
+    "139": {
+      "translation": [
+        "He chose seven of the readers,",
+        "leaders in the teaching centres of the regions,"
+      ],
+      "sharh": "The seven were associated with five regional centres, including three from Kufa. Their regional authority helps explain the shape of the selection."
+    },
+    "140": {
+      "translation": [
+        "and enumerated their transmitters, the routes,",
+        "and the points on which the readers differed."
+      ],
+      "sharh": "A master, a principal transmitter and an individual route are different levels of attribution. The distinctions let scholars locate a variant more precisely."
+    },
+    "141": {
+      "translation": [
+        "Two transmitters from among those listed were chosen",
+        "for each reader, each treated separately."
+      ],
+      "sharh": "Two prominent transmitters per reader became a familiar arrangement in teaching texts. A pair on the page does not exhaust a teacher’s historical pupils."
+    },
+    "142": {
+      "translation": [
+        "Al-Daraqutni arranged the general rules in chapters",
+        "before individual words, giving the distinction a name."
+      ],
+      "sharh": "A recurrent rule can be taught once, while an isolated variant needs its location in a sura. This distinction shapes the organisation attributed to al-Daraqutni."
+    },
+    "143": {
+      "translation": [
+        "Abu Amr al-Dani followed his example",
+        "in al-Jami', where he set things out in detail"
+      ],
+      "sharh": "Al-Jami' means al-Dani’s Jami' al-Bayan. The inherited division into rules and particular words gave a larger collection an intelligible order."
+    },
+    "144": {
+      "translation": [
+        "on the seven. Then he wrote al-Taysir,",
+        "abridging his larger collection."
+      ],
+      "sharh": "Al-Taysir is the shorter presentation of the seven. The change in scale leads to another act of compression in the following lines."
+    },
+    "145": {
+      "translation": [
+        "Al-Shatibi abridged al-Taysir with additions,",
+        "using symbols for the masters,"
+      ],
+      "sharh": "Letters and other symbols stand for masters or transmitters in al-Shatibi’s verse. This notation allows a line to carry several readings."
+    },
+    "146": {
+      "translation": [
+        "in his poem Hirz al-Amani, widely known",
+        "as al-Shatibiyya, in full bloom."
+      ],
+      "sharh": "The formal title and the familiar name refer to one work. The floral image marks its finished form after the preceding account of its sources."
+    },
+    "147": {
+      "translation": [
+        "Then came Ibn al-Jazari, renewing",
+        "the discipline of the readings through his scholarship,"
+      ],
+      "sharh": "The narrative now moves beyond the seven. Ibn al-Jazari’s treatment of ten readings and their routes reshapes the scale of the curriculum."
+    },
+    "148": {
+      "translation": [
+        "a sun among masters of delivery, the Damascene,",
+        "a man of investigation, exact comparison and verification."
+      ],
+      "sharh": "“Sun” plays on his honorific Shams al-Din. The remaining terms are practical ones for examining evidence and pinning down a transmission."
+    },
+    "149": {
+      "translation": [
+        "Ibn al-Jazari wrote al-Nashr,",
+        "which encompassed the ten great readings."
+      ],
+      "sharh": "Al-Nashr is the substantial prose work. The teaching poem that follows in the narrative draws its material from it."
+    },
+    "150": {
+      "translation": [
+        "He put its contents into Tayyibat al-Nashr,",
+        "which held about a thousand established routes."
+      ],
+      "sharh": "A route is one chain or branch of transmission. The approximate thousand counts those routes, while the number of principal readers remains ten."
+    },
+    "151": {
+      "translation": [
+        "In his poem al-Durra al-Mudiyya he also set out",
+        "three more, completing the necklace of ten."
+      ],
+      "sharh": "The three are Abu Ja'far, Ya'qub and Khalaf. Calling ten a necklace continues the image in al-Durra, “the pearl”."
+    },
+    "152": {
+      "translation": [
+        "Al-Hirz and al-Durra give the smaller sets of routes.",
+        "Tayyibat al-Nashr has the larger sets."
+      ],
+      "sharh": "“Smaller” and “greater” distinguish the scope of transmission covered by the textbooks. Both classifications concern the same ten readers."
+    },
+    "153": {
+      "translation": [
+        "The guides to the readings thus came to lie",
+        "in al-Hirz, al-Durra and al-Tayyiba."
+      ],
+      "sharh": "The three short titles now function like a shelf list. A pupil can use them to remember the two curricula just distinguished."
+    },
+    "154": {
+      "translation": [
+        "Four well-known readings were added to these in study.",
+        "Their poem is al-Fawa'id al-Mu'tabara."
+      ],
+      "sharh": "The four additional readings are studied outside the canonical ten. Al-Mutawalli’s verse makes their variants available for comparison."
+    },
+    "155": {
+      "translation": [
+        "Two poems in particular are known in the Maghreb",
+        "on the routes that lead back to Nafi'."
+      ],
+      "sharh": "A regional teaching tradition can devote whole books to one reader. Here several pathways lead back to the Medinan master Nafi'."
+    },
+    "156": {
+      "translation": [
+        "One is Ibn Barri’s poem al-Durar al-Lawami'",
+        "on the basis of Imam Nafi's reading,"
+      ],
+      "sharh": "Most of Ibn Barri’s title is woven into the line. It gives the subject as Nafi'’s manner of reading and names the work “Shining Pearls”."
+    },
+    "157": {
+      "translation": [
+        "and for his ten routes, Tafsil Iqd al-Durar,",
+        "composed by Ibn Ghazi, a scholar of exact distinctions."
+      ],
+      "sharh": "These ten are routes of Nafi', a single reader. The necklace of pearls in Ibn Ghazi’s title echoes the previous book’s title."
+    },
+    "158": {
+      "translation": [
+        "They examined the alternatives in close detail,",
+        "guarding against combinations and patchwork,"
+      ],
+      "sharh": "The subject is which choices actually travel together. A sequence assembled from separate routes may never have been delivered by a teacher as a whole."
+    },
+    "159": {
+      "translation": [
+        "and distinguished differences within the transmissions",
+        "by ascribing routes to the people who carried them."
+      ],
+      "sharh": "Naming a route does more than credit a source. It determines whether a combination can be traced to that transmission."
+    },
+    "160": {
+      "translation": [
+        "Ibn al-Jazari established the details of what he related,",
+        "removing uncertainty by naming its sources."
+      ],
+      "sharh": "Al-Nashr often identifies the route behind a reading. A specific attribution can settle a question left open by a general statement that a reading exists."
+    },
+    "161": {
+      "translation": [
+        "Al-Mansuri devoted a work to these distinctions,",
+        "and al-Izmiri later differed with him."
+      ],
+      "sharh": "Later specialists set aside whole works for these questions. Disagreement could turn on how a source or teaching route was understood."
+    },
+    "162": {
+      "translation": [
+        "He allowed combinations in ordinary recitation",
+        "where variation is permitted, with a stricter rule for transmission."
+      ],
+      "sharh": "A personal recitation and a formal claim to transmit a named route impose different demands. The permission reported in the poem is limited to an otherwise admissible variation."
+    },
+    "163": {
+      "translation": [
+        "Service and care have continued",
+        "for the Reminder down to today, together with its protection."
+      ],
+      "sharh": "The chronology reaches the poet’s present. New media and institutions enter the narrative under the same heading of care for the text."
+    },
+    "164": {
+      "translation": [
+        "They kept up with the inventions of their age",
+        "and worked hard at printing and distribution."
+      ],
+      "sharh": "Printing creates copies and distribution brings them to readers. The poet treats the two as related forms of labour."
+    },
+    "165": {
+      "translation": [
+        "The codex was printed with care",
+        "by those versed in controlling its written form,"
+      ],
+      "sharh": "A printing process reproduces whatever its exemplar contains. Expertise in rasm remains necessary when preparing that exemplar."
+    },
+    "166": {
+      "translation": [
+        "like the carefully arranged Medina codex",
+        "in the hand of Uthman Taha of Aleppo."
+      ],
+      "sharh": "A modern printed Quran can carry a recognisable calligrapher’s hand. Uthman Taha supplied the script associated with the Medina edition."
+    },
+    "167": {
+      "translation": [
+        "Others adorned it with interpretation",
+        "or with readings and their precise attributions."
+      ],
+      "sharh": "Notes on meaning or variant performance can accompany the script. The verb pictures the added information as embroidery around it."
+    },
+    "168": {
+      "translation": [
+        "The state of Kuwait’s adorned codex",
+        "has encompassed the ten eminent readings,"
+      ],
+      "sharh": "The poet brings the survey back to his own country. Lines on this publication describe an edition supplied with information on the ten readings."
+    },
+    "169": {
+      "translation": [
+        "issued by its Quran authority",
+        "in an exceptionally fine, carefully prepared printing."
+      ],
+      "sharh": "The pronouns continue the account of the Kuwaiti codex. The emphasis shifts from what its pages contain to the institution responsible for issuing them."
+    },
+    "170": {
+      "translation": [
+        "The codex has been programmed for computers",
+        "and for devices of our age carried in pockets."
+      ],
+      "sharh": "A pocket is enough to evoke a phone. The pairing carries the codex from the printed page to desktop and handheld screens."
+    },
+    "171": {
+      "translation": [
+        "The codex has even been printed for blind readers,",
+        "who touch it with their fingertips."
+      ],
+      "sharh": "Raised dots let a reader follow the text by touch. The concrete image of fingertips gives accessibility a place in this history of media."
+    },
+    "172": {
+      "translation": [
+        "Its words have been indexed in detail,",
+        "and its subjects indexed through analysis."
+      ],
+      "sharh": "A concordance locates a word. A subject index groups passages about a theme even if their wording differs."
+    },
+    "173": {
+      "translation": [
+        "Manuscripts on its disciplines have been critically edited",
+        "into carefully established printed books."
+      ],
+      "sharh": "A critical edition compares manuscripts to establish a book’s text. The objects now being printed are scholarly works about the Quran."
+    },
+    "174": {
+      "translation": [
+        "Students are taught its flourishing disciplines",
+        "in the universities of our own day."
+      ],
+      "sharh": "The disciplines established in books are also taught through modern institutions. University study joins the earlier model of the reading teacher’s circle."
+    },
+    "175": {
+      "translation": [
+        "They founded research centres",
+        "to serve the two revelations and the scholarly heritage."
+      ],
+      "sharh": "The “two revelations” is the author’s term for the Quran and Prophetic Sunna. Research centres provide a setting for studying these and the books written about them."
+    },
+    "176": {
+      "translation": [
+        "They answered objections raised against the Quran",
+        "by western critics and those who followed their example."
+      ],
+      "sharh": "The work described is apologetic writing. Calling the objections shubah conveys how the poet evaluates them."
+    },
+    "177": {
+      "translation": [
+        "Memorisation centres have been established",
+        "for children and young people in hope of divine reward."
+      ],
+      "sharh": "The scale changes from scholarship to a child’s education. The final word gives the organisers’ devotional motive."
+    },
+    "178": {
+      "translation": [
+        "Competitions have been organised for its sake,",
+        "honouring the accomplished winner."
+      ],
+      "sharh": "Competitions give learners a public setting to demonstrate memorisation and delivery. Recognition is attached to a successful performance."
+    },
+    "179": {
+      "translation": [
+        "Recitations of the Quran have been recorded",
+        "in the voices of readers renowned for precision,"
+      ],
+      "sharh": "A recording preserves a particular voice as well as the words it pronounces. The next verses name familiar examples."
+    },
+    "180": {
+      "translation": [
+        "with distribution through recording tapes,",
+        "such as the renowned reader Abd al-Basit,"
+      ],
+      "sharh": "Audio tape could circulate a performance beyond radio airtime or a live gathering. Abd al-Basit Abd al-Samad opens the list of Egyptian readers."
+    },
+    "181": {
+      "translation": [
+        "Mustafa Isma'il, al-Minshawi,",
+        "al-Husari and al-Tablawi too."
+      ],
+      "sharh": "These names recall distinct recorded voices. Together they show what the preceding verse means by making a master’s delivery widely available."
+    },
+    "182": {
+      "translation": [
+        "The first reader on the radio",
+        "was Muhammad Rif'at of Cairo."
+      ],
+      "sharh": "The reference is to the opening of Egyptian national radio in 1934. Rif'at’s recitation gave the new medium a voice already known to Cairo listeners."
+    },
+    "183": {
+      "translation": [
+        "Egypt won renown among readers",
+        "for short chains in the teaching of recitation,"
+      ],
+      "sharh": "A “high” chain has fewer intervening teachers when compared with another chain. This is a different sort of distinction from fame as a broadcaster."
+    },
+    "184": {
+      "translation": [
+        "filling the small Quran schools and the reading circles",
+        "with people who know it by heart or recite it,"
+      ],
+      "sharh": "The kuttab evokes elementary instruction. A maqra’ is a gathering for recitation, placing beginners and accomplished readers in one educational landscape."
+    },
+    "185": {
+      "translation": [
+        "and at al-Azhar, home to many disciplines,",
+        "through earlier ages and centuries."
+      ],
+      "sharh": "Al-Azhar is both a mosque and a long-standing centre of learning. “Arts” here means the branches of scholarship represented there."
+    },
+    "186": {
+      "translation": [
+        "The Quran is still memorised with writing boards",
+        "in many countries and regions."
+      ],
+      "sharh": "A reusable board remains a teaching tool alongside the modern devices already mentioned. The learner can copy, check, memorise and erase a passage."
+    },
+    "187": {
+      "translation": [
+        "The pupil writes on them from memory,",
+        "and Morocco observes the received script upon them."
+      ],
+      "sharh": "Writing without looking at a copy exposes gaps in memory. In the Moroccan practice he describes, inherited spelling is checked alongside the words."
+    },
+    "188": {
+      "translation": [
+        "They devised mnemonic annotations for students,",
+        "listing parallel spellings for the copyists."
+      ],
+      "sharh": "The Maghrebi ansas are short teaching aides grouping comparable spellings. They help a pupil decide how a particular occurrence is written."
+    },
+    "189": {
+      "translation": [
+        "Shinqit flourished through its teaching encampments.",
+        "How many a scholar lectures there."
+      ],
+      "sharh": "Shinqit denotes the Mauritanian learned tradition. The Arabic sets the name of its schools beside a similar-sounding word for a teacher."
+    },
+    "190": {
+      "translation": [
+        "Their pupils remain committed there continually",
+        "and repeat their lessons countless times to learn them by heart."
+      ],
+      "sharh": "The booklet’s footnote explains an expression involving five as a call for very many repetitions. The verse connects it with staying the course at school."
+    },
+    "191": {
+      "translation": [
+        "Reduce the amount assigned to memory at once",
+        "and repeat it as much as strength allows."
+      ],
+      "sharh": "The practical unit to vary is the size of the assignment. A short passage leaves room for the repetitions the previous line commends."
+    },
+    "192": {
+      "translation": [
+        "Shinqit became known for memorisers",
+        "who command the instructional texts and their wording,"
+      ],
+      "sharh": "Mutun are concise core texts of a discipline. Remembering their exact wording makes them available for explanation in a lesson."
+    },
+    "193": {
+      "translation": [
+        "who set learning and discoveries to verse.",
+        "Knowledge still holds sway among them."
+      ],
+      "sharh": "Verse gives a learned observation a form that can be carried in memory. The description quietly includes the kind of work this poem performs."
+    },
+    "194": {
+      "translation": [
+        "Their homes are full of manuscripts.",
+        "How worthy of honour are Shinqit’s learned people."
+      ],
+      "sharh": "Manuscripts in private homes complement the earlier picture of memorised books. The idiom in the closing half expresses esteem for their custodians."
+    },
+    "195": {
+      "translation": [
+        "May God reward everyone who has contributed",
+        "to serving the Quran with lasting good."
+      ],
+      "sharh": "The prayer reaches back over the whole catalogue of occupations. It also marks the transition from historical activity to the poem’s final religious horizon."
+    },
+    "196": {
+      "translation": [
+        "At the end of time Jesus",
+        "will judge among people by the Quran,"
+      ],
+      "sharh": "The closing account draws on Muslim traditions about Jesus’ return. It recalls the earlier argument about the Quran’s continuing authority."
+    },
+    "197": {
+      "translation": [
+        "and before the Hour the Quran will be lifted,",
+        "taken away suddenly in a single night."
+      ],
+      "sharh": "The reports describe a future withdrawal before the last judgement. The upward movement answers the descent with which the historical narrative began."
+    },
+    "198": {
+      "translation": [
+        "Nothing of it will remain in people’s breasts,",
+        "and its written form will vanish from the lines."
+      ],
+      "sharh": "Breast and line were the two means of preservation in the earlier history. Their return here shows what removal from both memory and writing would entail."
+    },
+    "199": {
+      "translation": [
+        "Make the most of the Quran before the chance is lost,",
+        "through its being lifted or the coming of death."
+      ],
+      "sharh": "The remote end of time and an individual’s nearer death form two possible limits. The imperative puts the opportunity in the listener’s present."
+    },
+    "200": {
+      "translation": [
+        "Set us apart, O God, among your own people,",
+        "the people of the Quran. Whoever pleases you has succeeded."
+      ],
+      "sharh": "“God’s own people” recalls a hadith naming the people of the Quran in this way. The collective prayer returns to the honour represented by the title’s robe."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "المُطَيري",
+      "head": "المُطَيريّ",
+      "meaning": "Al-Mutayri is the Kuwaiti author Muhammad ibn Falah ibn Mish'an."
+    },
+    "4.2.1-2": {
+      "word": "بِحُلَّةِ الكَرامَةِ",
+      "head": "حُلَّة الكَرامَة",
+      "meaning": "“The robe of honour” is the garment promised to the Quran’s companion in a report about the Resurrection."
+    },
+    "5.1.5-6": {
+      "word": "خَيرِ الأُمَم",
+      "head": "خَير الأُمَم",
+      "meaning": "“The best of communities” describes the subject of the author’s longer poem about Muhammad’s community, from which he selected these verses."
+    },
+    "6.1.4": {
+      "word": "اللَّوحِ",
+      "head": "اللَّوح المَحفوظ",
+      "meaning": "Al-Lawh, the Preserved Tablet, figures in the Quranic account of divine keeping."
+    },
+    "8.2.3": {
+      "word": "شِرعَةً",
+      "head": "شِرعَة",
+      "root": "ش ر ع",
+      "meaning": "A prescribed way of life or body of religious law."
+    },
+    "11.1.2": {
+      "word": "إِبراهيمَ",
+      "head": "إِبراهيم",
+      "meaning": "Ibrahim is Abraham, whose scrolls the Quran mentions."
+    },
+    "11.2.2-3": {
+      "word": "النَّجمِ وَالأَعلى",
+      "head": "النَّجم وَالأَعلى",
+      "meaning": "Al-Najm and al-A'la are the two suras cited for Abraham’s scrolls."
+    },
+    "12.1.3": {
+      "word": "التَّوراةُ",
+      "head": "التَّوراة",
+      "meaning": "Al-Tawrat is the Torah associated with Moses."
+    },
+    "12.2.4": {
+      "word": "الزَّبورُ",
+      "head": "الزَّبور",
+      "meaning": "Al-Zabur is the scripture given to David, conventionally rendered as the Psalms."
+    },
+    "13.1.3": {
+      "word": "الإِنجيلُ",
+      "head": "الإِنجيل",
+      "meaning": "Al-Injil is the Gospel given to Jesus in Quranic usage."
+    },
+    "13.1.5": {
+      "word": "أَحمَدُ",
+      "head": "أَحمَد",
+      "meaning": "Ahmad is a name for Muhammad mentioned in Surat al-Saff."
+    },
+    "15.1.3": {
+      "word": "ناسِخٌ",
+      "head": "ناسِخ",
+      "root": "ن س خ",
+      "meaning": "Nasikh describes a ruling or dispensation superseding an earlier one."
+    },
+    "16.2.4": {
+      "word": "وَالتَّصحيفُ",
+      "head": "التَّصحيف",
+      "root": "ص ح ف",
+      "meaning": "Tashif is a change caused by misreading a written form, often through its dots."
+    },
+    "17.2.3": {
+      "word": "الرَّومُ",
+      "head": "الرَّوم",
+      "root": "ر و م",
+      "meaning": "Rawm is sounding a small, just audible part of the vowel when stopping."
+    },
+    "17.2.4": {
+      "word": "وَالإِشمامُ",
+      "head": "الإِشمام",
+      "root": "ش م م",
+      "meaning": "Ishmam here is silently indicating a u by rounding the lips."
+    },
+    "18.1.1": {
+      "word": "مُهَيمِناً",
+      "head": "مُهَيمِن",
+      "root": "ه ي م ن",
+      "meaning": "Muhaymin describes one standing as witness and guardian."
+    },
+    "22.2.4-6": {
+      "word": "سَبعَةٍ مِن أَحرُفِ",
+      "head": "سَبعَة أَحرُف",
+      "meaning": "The seven ahruf are the modes named in an early report. Their precise interpretation is disputed."
+    },
+    "24.1.2": {
+      "word": "الوَليدُ",
+      "head": "الوَليد بن المُغيرَة",
+      "meaning": "Al-Walid ibn al-Mughira was a Meccan notable to whom these words of praise are attributed."
+    },
+    "25.2.4": {
+      "word": "طَلاوَه",
+      "head": "طَلاوَة",
+      "root": "ط ل و",
+      "meaning": "Freshness, lustre or a quality that charms the hearer."
+    },
+    "26.2.1": {
+      "word": "وَمُغدِقٌ",
+      "head": "مُغدِق",
+      "root": "غ د ق",
+      "meaning": "Abundantly watered or yielding generously."
+    },
+    "30.2.2": {
+      "word": "المُطَهَّرونَ",
+      "head": "المُطَهَّرون",
+      "root": "ط ه ر",
+      "meaning": "Al-mutahharun, “the purified”, is a term interpreted in this passage by some commentators as the angels."
+    },
+    "32.2.1": {
+      "word": "مُنَجَّماً",
+      "head": "مُنَجَّم",
+      "root": "ن ج م",
+      "meaning": "Delivered by instalments over a span of time."
+    },
+    "33.1.3": {
+      "word": "جِبرائيلا",
+      "head": "جِبرائيل",
+      "meaning": "Jibra'il is Gabriel, the angel who conveys revelation."
+    },
+    "34.2.4": {
+      "word": "وَالوَعيُ",
+      "head": "الوَعي",
+      "root": "و ع ي",
+      "meaning": "Retention and comprehension of what one has heard."
+    },
+    "39.1.3": {
+      "word": "وَالرِّقاعِ",
+      "head": "الرِّقاع",
+      "root": "ر ق ع",
+      "meaning": "Pieces of hide, cloth or similar material used as writing surfaces."
+    },
+    "39.2.1": {
+      "word": "وَالعُسُبِ",
+      "head": "العُسُب",
+      "root": "ع س ب",
+      "meaning": "Palm-leaf ribs with the leaflets stripped away."
+    },
+    "39.2.2": {
+      "word": "وَالأَقتابِ",
+      "head": "الأَقتاب",
+      "root": "ق ت ب",
+      "meaning": "Wooden pieces of camel saddles that could serve as writing boards."
+    },
+    "39.2.3": {
+      "word": "وَاللِّخافِ",
+      "head": "اللِّخاف",
+      "root": "ل خ ف",
+      "meaning": "Broad, thin stones with surfaces suitable for writing."
+    },
+    "42.2.1-2": {
+      "word": "سَبعُ لُغاتٍ",
+      "head": "سَبع لُغات",
+      "meaning": "Seven varieties of Arabic speech, one interpretation offered for the seven ahruf."
+    },
+    "45.2.2-3": {
+      "word": "العَرضَةِ الأَخيرَةِ",
+      "head": "العَرضَة الأَخيرَة",
+      "meaning": "Al-arda al-akhira is the final review of the Quran by Muhammad and Gabriel in the traditional accounts."
+    },
+    "46.1.2": {
+      "word": "اِستَحَرَّ",
+      "head": "اِستَحَرَّ",
+      "root": "ح ر ر",
+      "meaning": "Grew fierce or intense, here of heavy losses in battle."
+    },
+    "46.2.3": {
+      "word": "اليَمامَةِ",
+      "head": "اليَمامَة",
+      "meaning": "Al-Yamama is the region of central Arabia where many reciters fell in battle."
+    },
+    "46.2.4": {
+      "word": "الهَيجاءِ",
+      "head": "الهَيجاء",
+      "root": "ه ي ج",
+      "meaning": "Fierce warfare or a battle."
+    },
+    "48.1.5": {
+      "word": "مَوعوبا",
+      "head": "مَوعوب",
+      "root": "و ع ب",
+      "meaning": "Taken in whole, fully retained in memory."
+    },
+    "49.1.3": {
+      "word": "الصِّدّيقُ",
+      "head": "الصِّدّيق",
+      "meaning": "Al-Siddiq is Abu Bakr, the first caliph."
+    },
+    "49.1.4": {
+      "word": "زَيداً",
+      "head": "زَيد بن ثابِت",
+      "meaning": "Zayd ibn Thabit was a scribe entrusted with collecting the written Quran."
+    },
+    "50.2.4": {
+      "word": "الفاروقِ",
+      "head": "الفاروق",
+      "meaning": "Al-Faruq is an honorific of Umar ibn al-Khattab."
+    },
+    "51.1.1": {
+      "word": "فَحَفصَةٍ",
+      "head": "حَفصَة",
+      "meaning": "Hafsa bint Umar was a wife of Muhammad and the custodian of the sheets after her father."
+    },
+    "51.1.4": {
+      "word": "عُثمانُ",
+      "head": "عُثمان بن عَفّان",
+      "meaning": "Uthman ibn Affan was the third caliph and sponsored the regional codices."
+    },
+    "51.2.2": {
+      "word": "تَلاحى",
+      "root": "ل ح ي",
+      "meaning": "Quarrelled or disputed sharply."
+    },
+    "52.1.5": {
+      "word": "الإِمامِ",
+      "head": "الإِمام",
+      "root": "أ م م",
+      "meaning": "Imam here means a master codex or exemplar."
+    },
+    "53.1.3": {
+      "word": "الأَمصارِ",
+      "head": "الأَمصار",
+      "root": "م ص ر",
+      "meaning": "Amsar are the principal regional centres."
+    },
+    "54.1.2": {
+      "word": "الحَيِيُّ",
+      "head": "الحَيِيّ",
+      "root": "ح ي ي",
+      "meaning": "“The modest one” refers to Uthman through a quality traditionally associated with him."
+    },
+    "58.1.4": {
+      "word": "بِالمُشافَهَه",
+      "head": "المُشافَهَة",
+      "root": "ش ف ه",
+      "meaning": "Mushafaha is face-to-face oral instruction."
+    },
+    "58.2.2": {
+      "word": "في",
+      "head": "فو",
+      "meaning": "Fi here is the genitive form of “mouth”, in the phrase “from the Messenger’s mouth”."
+    },
+    "59.1.3": {
+      "word": "التّابِعونَ",
+      "head": "التّابِعون",
+      "root": "ت ب ع",
+      "meaning": "The Followers are the generation taught by the Prophet’s companions."
+    },
+    "61.2.2": {
+      "word": "بِالسَّنَدِ",
+      "head": "السَّنَد",
+      "root": "س ن د",
+      "meaning": "Sanad is the chain of teachers through whom a performance is transmitted."
+    },
+    "62.1.2": {
+      "word": "عَرضاً",
+      "head": "العَرض",
+      "root": "ع ر ض",
+      "meaning": "Ard is presenting one’s recitation to a teacher for checking."
+    },
+    "63.1.3": {
+      "word": "فَبِالإِفرادِ",
+      "head": "الإِفراد",
+      "root": "ف ر د",
+      "meaning": "Ifrad is the study or presentation of one reading separately."
+    },
+    "63.2.3": {
+      "word": "الجَمعُ",
+      "head": "الجَمع",
+      "root": "ج م ع",
+      "meaning": "Jam' is presenting several readings by repeating passages before a teacher."
+    },
+    "64.1.4": {
+      "word": "الإِجازَه",
+      "head": "الإِجازَة",
+      "root": "ج و ز",
+      "meaning": "Ijaza is authorisation to transmit the material a teacher has examined."
+    },
+    "66.2.3": {
+      "word": "بِالتَّواتُرِ",
+      "head": "التَّواتُر",
+      "root": "و ت ر",
+      "meaning": "Tawatur is transmission by numerous people in successive generations."
+    },
+    "68.2.2": {
+      "word": "الأَعجَمُ",
+      "head": "الأَعجَم",
+      "root": "ع ج م",
+      "meaning": "A person whose first language is not Arabic or who does not speak it fluently."
+    },
+    "71.2.3": {
+      "word": "دِرايَه",
+      "head": "دِرايَة",
+      "root": "د ر ي",
+      "meaning": "Diraya is informed understanding and study of the material transmitted."
+    },
+    "75.2.4": {
+      "word": "وَالأَحبارِ",
+      "head": "الأَحبار",
+      "root": "ح ب ر",
+      "meaning": "Ahbar are Jewish learned authorities in the vocabulary of the commentaries."
+    },
+    "77.1.4": {
+      "word": "تَثريبِ",
+      "head": "تَثريب",
+      "root": "ث ر ب",
+      "meaning": "Reproach or blame."
+    },
+    "78.1.3": {
+      "word": "وَالمَنسوخا",
+      "head": "المَنسوخ",
+      "root": "ن س خ",
+      "meaning": "Mansukh is an earlier ruling whose application has been superseded."
+    },
+    "79.1.3": {
+      "word": "وَيَثرِبٍ",
+      "head": "يَثرِب",
+      "meaning": "Yathrib is the earlier name of Medina."
+    },
+    "80.2.2": {
+      "word": "وَالغَريبَ",
+      "head": "الغَريب",
+      "root": "غ ر ب",
+      "meaning": "Gharib is vocabulary unfamiliar enough to require explanation."
+    },
+    "81.1.5": {
+      "word": "مُعَرَّبِ",
+      "head": "مُعَرَّب",
+      "root": "ع ر ب",
+      "meaning": "An Arabicised word, adopted into Arabic from another language."
+    },
+    "82.1.1": {
+      "word": "وَأَعرَبوا",
+      "head": "أَعرَبَ",
+      "root": "ع ر ب",
+      "meaning": "Analysed the grammatical function of a word in its sentence."
+    },
+    "83.1.1": {
+      "word": "وَوَجَّهوا",
+      "head": "وَجَّهَ",
+      "root": "و ج ه",
+      "meaning": "Explained the linguistic or semantic basis of a transmitted reading."
+    },
+    "84.1.2-3": {
+      "word": "الوُجوهَ وَالنَّظائِرا",
+      "head": "الوُجوه وَالنَّظائِر",
+      "meaning": "Wujuh wa-naza'ir is the study of repeated Quranic words and their different or comparable senses."
+    },
+    "89.1.4": {
+      "word": "مُبهَماتِهِ",
+      "head": "المُبهَم",
+      "root": "ب ه م",
+      "meaning": "A reference in the text whose person or object is left unnamed."
+    },
+    "90.2.1": {
+      "word": "وَالنَّظمِ",
+      "head": "النَّظم",
+      "root": "ن ظ م",
+      "meaning": "Nazm is the arrangement of words and the relations that give them meaning."
+    },
+    "93.1.2": {
+      "word": "نُكَتِ",
+      "head": "نُكَت",
+      "root": "ن ك ت",
+      "meaning": "Fine points or subtle observations."
+    },
+    "95.1.1": {
+      "word": "فَثَوَّروا",
+      "head": "ثَوَّرَ",
+      "root": "ث و ر",
+      "meaning": "Stirred up or brought out meanings through questioning."
+    },
+    "99.1.1": {
+      "word": "وَعَطَّلوا",
+      "head": "عَطَّلَ",
+      "root": "ع ط ل",
+      "meaning": "Here the author’s term for denying or emptying divine attributes of their meaning."
+    },
+    "100.1.3": {
+      "word": "التَّخييلِ",
+      "head": "التَّخييل",
+      "root": "خ ي ل",
+      "meaning": "Imaginative representation, the author’s label for one theological approach."
+    },
+    "102.2.4": {
+      "word": "وَالزَّكاءَ",
+      "head": "الزَّكاء",
+      "root": "ز ك و",
+      "meaning": "Growth in goodness, paired in sound with the Arabic word for intelligence."
+    },
+    "107.1.2": {
+      "word": "المَأمونُ",
+      "head": "المَأمون",
+      "meaning": "Al-Ma'mun was the Abbasid caliph who instituted the inquisition over the created Quran."
+    },
+    "107.2.4": {
+      "word": "الخَلقِ",
+      "head": "الخَلق",
+      "root": "خ ل ق",
+      "meaning": "Khalq here refers to the contested claim that the Quran was created."
+    },
+    "108.2.1-3": {
+      "word": "اِبنِ أَبي دُؤادٍ",
+      "head": "اِبن أَبي دُؤاد",
+      "meaning": "Ibn Abi Du'ad was an Abbasid judge influential during the inquisition."
+    },
+    "108.2.4": {
+      "word": "المُعتَزِلي",
+      "head": "المُعتَزِليّ",
+      "meaning": "Mu'tazili denotes a follower of the Mu'tazila, an Islamic theological school."
+    },
+    "109.1.3-4": {
+      "word": "الإِمامَ أَحمَدا",
+      "head": "أَحمَد بن حَنبَل",
+      "meaning": "Ahmad ibn Hanbal was a Baghdadi scholar remembered for resisting the inquisition."
+    },
+    "110.1.1": {
+      "word": "بِالمُتَوَكِّلِ",
+      "head": "المُتَوَكِّل",
+      "meaning": "Al-Mutawakkil was the Abbasid caliph under whom the policy of inquisition ended."
+    },
+    "112.1.3-4": {
+      "word": "رَسمِ الصَّحبِ",
+      "head": "رَسم الصَّحب",
+      "meaning": "The spelling conventions inherited from the codices associated with Uthman."
+    },
+    "114.1.3": {
+      "word": "بِالشَّكلِ",
+      "head": "الشَّكل",
+      "root": "ش ك ل",
+      "meaning": "Shakl comprises written signs for short vowels and related features."
+    },
+    "114.1.4": {
+      "word": "وَالإِعجامِ",
+      "head": "الإِعجام",
+      "root": "ع ج م",
+      "meaning": "I'jam is the consonant dotting that distinguishes similar letter shapes."
+    },
+    "115.2.3": {
+      "word": "حِذاءَ",
+      "head": "حِذاء",
+      "root": "ح ذ و",
+      "meaning": "Alongside or level with something."
+    },
+    "116.2.1": {
+      "word": "لِلوِردِ",
+      "head": "الوِرد",
+      "root": "و ر د",
+      "meaning": "Wird is a regular portion of devotional reading."
+    },
+    "118.1.3": {
+      "word": "وَالفَواصِلا",
+      "head": "الفَواصِل",
+      "root": "ف ص ل",
+      "meaning": "Fawasil are the received verse endings."
+    },
+    "122.1.3": {
+      "word": "مَخرَجَ",
+      "head": "مَخرَج",
+      "root": "خ ر ج",
+      "meaning": "Makhraj is the place of articulation of a consonant."
+    },
+    "123.2.4": {
+      "word": "وَمُستَحَقَّهُ",
+      "head": "مُستَحَقّ",
+      "root": "ح ق ق",
+      "meaning": "Mustahaqq is what a letter requires in a given phonetic setting."
+    },
+    "124.2.4": {
+      "word": "كَالإِدغامِ",
+      "head": "الإِدغام",
+      "root": "د غ م",
+      "meaning": "Idgham is a merger between neighbouring consonants."
+    },
+    "125.1.1": {
+      "word": "وَالقَلبِ",
+      "head": "القَلب",
+      "root": "ق ل ب",
+      "meaning": "Qalb, reversal or substitution, includes the change of n before b to a concealed m."
+    },
+    "127.2.4-5": {
+      "word": "خَفِيِّ اللَّحنِ",
+      "head": "خَفِيّ اللَّحن",
+      "meaning": "A subtle lapse in recitation, more easily heard by a trained listener."
+    },
+    "129.1.3": {
+      "word": "بِالتَّحقيقِ",
+      "head": "التَّحقيق",
+      "root": "ح ق ق",
+      "meaning": "Tahqiq is slow, deliberate Quranic recitation."
+    },
+    "129.2.5": {
+      "word": "تَشديقِ",
+      "head": "تَشديق",
+      "root": "ش د ق",
+      "meaning": "An affected widening or working of the mouth in speech."
+    },
+    "130.1.2": {
+      "word": "بِالحَدرِ",
+      "head": "الحَدر",
+      "root": "ح د ر",
+      "meaning": "Hadr is a brisk reading that preserves distinct articulation."
+    },
+    "130.2.2": {
+      "word": "التَّدويرُ",
+      "head": "التَّدوير",
+      "root": "د و ر",
+      "meaning": "Tadwir denotes the intermediate reading pace."
+    },
+    "132.1.3": {
+      "word": "المُقَدِّمَه",
+      "head": "المُقَدِّمَة الجَزَرِيَّة",
+      "meaning": "Al-Muqaddima al-Jazariyya is Ibn al-Jazari’s teaching poem on recitation."
+    },
+    "133.1.1-2": {
+      "word": "وَتُحفَةُ الأَطفالِ",
+      "head": "تُحفَة الأَطفال",
+      "meaning": "Tuhfat al-Atfal, “The Gift to Children”, is a beginner’s primer in verse."
+    },
+    "133.1.3": {
+      "word": "لِلجَمزوري",
+      "head": "الجَمزوريّ",
+      "meaning": "Al-Jamzuri is Sulayman ibn Husayn, author of Tuhfat al-Atfal."
+    },
+    "135.1.4": {
+      "word": "الاِختِيارِ",
+      "head": "الاِختِيار",
+      "root": "خ ي ر",
+      "meaning": "Ikhtiyar is a master’s selection of forms among those received from teachers."
+    },
+    "137.2.2": {
+      "word": "الخَرقُ",
+      "head": "الخَرق",
+      "root": "خ ر ق",
+      "meaning": "A tear in cloth, an image for a growing difficulty."
+    },
+    "138.1.3": {
+      "word": "السَّبعَةَ",
+      "head": "السَّبعَة",
+      "meaning": "Al-Sab'a is Ibn Mujahid’s book giving the readings of seven regional masters."
+    },
+    "138.2.1-2": {
+      "word": "اِبنُ مُجاهِدٍ",
+      "head": "اِبن مُجاهِد",
+      "meaning": "Ibn Mujahid was the Baghdadi compiler who selected seven regional readers for his book."
+    },
+    "140.1.4": {
+      "word": "وَالطُّرُق",
+      "head": "الطُّرُق",
+      "root": "ط ر ق",
+      "meaning": "Turuq are individual routes descending from a transmitter of a reading."
+    },
+    "142.1.1": {
+      "word": "وَالدّارَقُطنِيُّ",
+      "head": "الدّارَقُطنيّ",
+      "meaning": "Al-Daraqutni was the Baghdadi hadith scholar and authority on Quranic readings Ali ibn Umar."
+    },
+    "142.1.2": {
+      "word": "الأُصولَ",
+      "head": "الأُصول",
+      "root": "أ ص ل",
+      "meaning": "Usul are recurring principles governing a reading across many passages."
+    },
+    "142.2.2": {
+      "word": "الفُروشِ",
+      "head": "الفُروش",
+      "root": "ف ر ش",
+      "meaning": "Farsh comprises individual word variants usually listed in the order of the suras."
+    },
+    "143.1.2-4": {
+      "word": "الدّاني أَبو عَمرٍو",
+      "head": "أَبو عَمرٍو الدّاني",
+      "meaning": "Abu Amr al-Dani was Uthman ibn Sa'id, an Andalusian scholar of readings and script."
+    },
+    "143.2.2": {
+      "word": "الجامِعَ",
+      "head": "جامِع البَيان",
+      "meaning": "Al-Jami' here is al-Dani’s detailed Jami' al-Bayan on the seven readings."
+    },
+    "144.1.5": {
+      "word": "التَّيسيرا",
+      "head": "التَّيسير",
+      "meaning": "Al-Taysir is al-Dani’s concise work on the seven readings."
+    },
+    "145.2.1": {
+      "word": "الشّاطِبِيُّ",
+      "head": "الشّاطِبيّ",
+      "meaning": "Al-Shatibi is al-Qasim ibn Firruh, author of Hirz al-Amani."
+    },
+    "146.1.3-4": {
+      "word": "حِرزِ الأَماني",
+      "head": "حِرز الأَماني",
+      "meaning": "Hirz al-Amani is the formal title of al-Shatibi’s poem on the seven readings."
+    },
+    "147.1.3-4": {
+      "word": "اِبنُ الجَزَري",
+      "head": "اِبن الجَزَريّ",
+      "meaning": "Ibn al-Jazari was the Damascene scholar whose works brought together the ten canonical readings."
+    },
+    "148.2.2": {
+      "word": "السَّبرِ",
+      "head": "السَّبر",
+      "root": "س ب ر",
+      "meaning": "Examining and testing the evidence of a question."
+    },
+    "149.1.5": {
+      "word": "النَّشرا",
+      "head": "النَّشر",
+      "meaning": "Al-Nashr is Ibn al-Jazari’s large prose collection of the ten readings and their routes."
+    },
+    "150.1.2-3": {
+      "word": "طَيِّبَةَ النَّشرِ",
+      "head": "طَيِّبَة النَّشر",
+      "meaning": "Tayyibat al-Nashr is Ibn al-Jazari’s verse treatment of the extended system of ten readings."
+    },
+    "150.2.2": {
+      "word": "زُها",
+      "root": "ز ه و",
+      "meaning": "About or approximately, a shortened form of zuha'."
+    },
+    "151.1.4-5": {
+      "word": "الدُّرَّةِ المُضِيَّةِ",
+      "head": "الدُّرَّة المُضِيَّة",
+      "meaning": "Al-Durra al-Mudiyya supplies the three readings added to the seven of al-Shatibiyya."
+    },
+    "154.2.2-3": {
+      "word": "الفَوائِدُ المُعتَبَرَه",
+      "head": "الفَوائِد المُعتَبَرَة",
+      "meaning": "Al-Fawa'id al-Mu'tabara is al-Mutawalli’s poem on four readings studied beyond the ten."
+    },
+    "155.2.3": {
+      "word": "نافِعٍ",
+      "head": "نافِع",
+      "meaning": "Nafi' ibn Abd al-Rahman was the Medinan reader whose transmission became prominent in the Maghreb."
+    },
+    "156.1.2-3": {
+      "word": "اِبنِ بَرّي",
+      "head": "اِبن بَرّي",
+      "meaning": "Ibn Barri was the Maghrebi scholar Ali ibn Muhammad of Taza."
+    },
+    "156.1.4-5": {
+      "word": "الدُّرَرُ اللَّوامِعُ",
+      "head": "الدُّرَر اللَّوامِع",
+      "meaning": "Al-Durar al-Lawami', “The Shining Pearls”, is Ibn Barri’s poem on Nafi'’s reading."
+    },
+    "157.2.2-3": {
+      "word": "اِبنِ غازي",
+      "head": "اِبن غازي",
+      "meaning": "Ibn Ghazi al-Miknasi was a Moroccan scholar of Quranic readings."
+    },
+    "158.2.4": {
+      "word": "وَالتَّلفيقِ",
+      "head": "التَّلفيق",
+      "root": "ل ف ق",
+      "meaning": "Talfiq means piecing together forms from different routes into an unattested combination."
+    },
+    "160.2.3": {
+      "word": "بِالعَزوِ",
+      "head": "العَزو",
+      "root": "ع ز و",
+      "meaning": "Attribution of a variant to a particular source or line of teaching."
+    },
+    "161.1.4": {
+      "word": "المَنصوري",
+      "head": "المَنصوريّ",
+      "meaning": "Al-Mansuri, Ali ibn Sulayman, wrote on which reading options may be combined."
+    },
+    "161.2.3": {
+      "word": "الإِزميري",
+      "head": "الإِزميريّ",
+      "meaning": "Al-Izmiri, Mustafa ibn Abd al-Rahman, examined the source routes behind the reading options."
+    },
+    "166.1.1-2": {
+      "word": "كَمُصحَفِ المَدينَةِ",
+      "head": "مُصحَف المَدينَة",
+      "meaning": "The Medina codex is the widely circulated edition written by Uthman Taha."
+    },
+    "166.2.2-4": {
+      "word": "عُثمانَ اِبنِ طَهَ",
+      "head": "عُثمان طَهَ",
+      "meaning": "Uthman Taha is a Syrian calligrapher from Aleppo known for the Medina codex."
+    },
+    "167.1.3": {
+      "word": "وَشّاهُ",
+      "head": "وَشّى",
+      "root": "و ش ي",
+      "meaning": "Adorned or embroidered, used of surrounding the script with interpretation."
+    },
+    "171.2.2": {
+      "word": "أَنامِلُ",
+      "head": "أَنامِل",
+      "root": "أ ن م ل",
+      "meaning": "Fingertips, here reading the raised dots of Braille."
+    },
+    "175.2.2": {
+      "word": "الوَحيَينِ",
+      "head": "الوَحيان",
+      "meaning": "“The two revelations” here means the Quran and the Prophetic Sunna."
+    },
+    "180.2.3-4": {
+      "word": "عَبدِ الباسِطِ",
+      "head": "عَبد الباسِط عَبد الصَّمَد",
+      "meaning": "Abd al-Basit Abd al-Samad was an Egyptian reciter whose recordings circulated internationally."
+    },
+    "181.1.1-2": {
+      "word": "وَمُصطَفى إِسماعيلَ",
+      "head": "مُصطَفى إِسماعيل",
+      "meaning": "Mustafa Isma'il was an Egyptian reciter well known for broadcasts and public recitation."
+    },
+    "181.1.3": {
+      "word": "وَالمِنشاوي",
+      "head": "المِنشاويّ",
+      "meaning": "Al-Minshawi is the Egyptian reciter Muhammad Siddiq al-Minshawi."
+    },
+    "181.2.1": {
+      "word": "وَالحُصَرِيِّ",
+      "head": "الحُصَريّ",
+      "meaning": "Al-Husari is Mahmud Khalil al-Husari, noted for his measured recordings of the Quran."
+    },
+    "181.2.3": {
+      "word": "الطَّبلاوي",
+      "head": "الطَّبلاويّ",
+      "meaning": "Al-Tablawi is Muhammad Mahmud al-Tablawi, a reciter heard on Egyptian radio."
+    },
+    "182.2.1-2": {
+      "word": "مُحَمَّدٌ رِفعَت",
+      "head": "مُحَمَّد رِفعَت",
+      "meaning": "Muhammad Rif'at was the Cairo reciter heard at the opening of Egyptian national radio in 1934."
+    },
+    "183.2.1-2": {
+      "word": "بِالسَّنَدِ العالي",
+      "head": "السَّنَد العالي",
+      "meaning": "A high sanad has fewer intervening teachers than another chain reaching the same source."
+    },
+    "184.1.2": {
+      "word": "الكَتاتيبِ",
+      "head": "الكَتاتيب",
+      "root": "ك ت ب",
+      "meaning": "Katatib are elementary schools for Quranic learning and literacy."
+    },
+    "184.1.4": {
+      "word": "المَقارِئِ",
+      "head": "المَقارِئ",
+      "root": "ق ر أ",
+      "meaning": "Maqari’ are organised gatherings or institutions for reciting and studying the Quran."
+    },
+    "185.1.1-2": {
+      "word": "وَالجامِعِ الأَزهَرِ",
+      "head": "الجامِع الأَزهَر",
+      "meaning": "Al-Azhar is Cairo’s historic mosque and centre of Islamic and Arabic learning."
+    },
+    "188.1.2": {
+      "word": "الأَنصاصَ",
+      "head": "الأَنصاص",
+      "root": "ن ص ص",
+      "meaning": "Ansas are Maghrebi mnemonic annotations distinguishing parallel spellings in the codex."
+    },
+    "189.1.2": {
+      "word": "شِنقيطُ",
+      "head": "شِنقيط",
+      "meaning": "Shinqit is a Mauritanian town whose name also denotes the wider region and its learned tradition."
+    },
+    "189.1.3": {
+      "word": "بِالمَحاضِرِ",
+      "head": "المَحاضِر",
+      "root": "ح ض ر",
+      "meaning": "Mahadir are traditional Mauritanian centres of learning."
+    },
+    "190.2.4": {
+      "word": "يُخَمِّسونا",
+      "head": "خَمَّسَ",
+      "root": "خ م س",
+      "meaning": "An expression for repeating memorised material very many times in the practice described."
+    },
+    "192.2.2": {
+      "word": "المُتونِ",
+      "head": "المُتون",
+      "root": "م ت ن",
+      "meaning": "Mutun are concise core texts in a discipline, often memorised before their commentaries."
+    },
+    "197.1.4": {
+      "word": "السّاعَةِ",
+      "head": "السّاعَة",
+      "meaning": "The Hour is the final judgement in Islamic teaching."
+    },
+    "200.2.1-2": {
+      "word": "أَهلِ القُرانِ",
+      "head": "أَهل القُرآن",
+      "meaning": "“The people of the Quran” echoes a hadith about those devoted to it being God’s own people."
+    }
+  }
+}

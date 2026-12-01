@@ -1,0 +1,806 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Al-Jamzuri’s Fath al-aqfal with al-Dabba’s notes, al-Zubi’s text and al-Ghamdi’s recording"
+  },
+  "title": "A Gift for Children in Quranic Recitation",
+  "intro": "Sulayman al-Jamzuri wrote this primer for beginners in Quranic recitation and named his teacher Ali al-Mihi in its opening. The learner moves from the sounds of nun, mim and the definite article to the ways consonants meet and vowels are held. Near the close, the values of the Arabic letters in two phrases give the verse count and the year of composition, 1198 AH (1783–84 CE). Saad al-Ghamdi recites all sixty-one verses, placing that puzzle before the final blessings.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Hoping for the Forgiving One’s mercy, I speak,",
+        "always hoping, I, Sulayman al-Jamzuri."
+      ],
+      "sharh": "Before giving his name, Sulayman tells the learner how he approaches God. “Always” describes his hope of forgiveness."
+    },
+    "2": {
+      "translation": [
+        "Praise belongs to God. I invoke blessings",
+        "on Muhammad, his family and those who follow."
+      ],
+      "sharh": "The opening prayer includes Muhammad’s family and those who follow him. The last verb means to follow someone."
+    },
+    "3": {
+      "translation": [
+        "Now, this verse is for the learner",
+        "of nun, nunation and vowel lengthening."
+      ],
+      "sharh": "A written nun and the n heard at the end of a nunated word raise the same question when another letter follows. Vowel length is the poem’s other major subject."
+    },
+    "4": {
+      "translation": [
+        "I have called it A Gift for Children,",
+        "drawn from our accomplished teacher al-Mihi."
+      ],
+      "sharh": "The title presents the teaching as a gift. Al-Jamzuri claims the verses as his own and names al-Mihi as his teacher in recitation."
+    },
+    "5": {
+      "translation": [
+        "I hope it will benefit students",
+        "and bring reward, acceptance and recompense."
+      ],
+      "sharh": "The benefit is for the learners. The poet also asks God to accept the work and reward him for it."
+    },
+    "6": {
+      "translation": [
+        "A vowelless nun and nunation",
+        "have four rules. Hear my explanation."
+      ],
+      "sharh": "When the reciter joins words, a written vowelless nun and the final n of nunation are treated alike. The following consonant determines which of four rules applies."
+    },
+    "7": {
+      "translation": [
+        "First, pronounce it clearly before letters",
+        "of the throat, six, set out in order for you."
+      ],
+      "sharh": "The first rule keeps the n distinct. The next verse names six consonants in pairs, moving from deep in the throat towards the mouth."
+    },
+    "8": {
+      "translation": [
+        "Hamza and ha (ه), then ayn and ha (ح),",
+        "the last pair undotted, then ghayn and kha."
+      ],
+      "sharh": "The sequence is ء ه, then ع ح, then غ خ. Calling the middle pair undotted helps the learner distinguish their written shapes from the final pair."
+    },
+    "9": {
+      "translation": [
+        "Second, merge it into six letters",
+        "found in the teachers’ word yarmulun."
+      ],
+      "sharh": "The six spell يرملون. When one begins the next word, it takes up the preceding n. The following two verses explain when a nasal sound survives."
+    },
+    "10": {
+      "translation": [
+        "But they form two groups. In one the sound merges",
+        "with a nasal resonance. Yanmu marks its letters."
+      ],
+      "sharh": "Four of the six letters spell ينمو. With these, the reciter hears nasal resonance as the n passes into the next consonant."
+    },
+    "11": {
+      "translation": [
+        "Unless the two are in one word. Then",
+        "keep them distinct, as in dunya and sinwan."
+      ],
+      "sharh": "The n remains audible before y in dunya, “this world”, and before w in sinwan, “palms sharing one root”. Each pair occurs inside a word."
+    },
+    "12": {
+      "translation": [
+        "In the second group it merges without nasality,",
+        "into lam and ra. Give ra its vibration."
+      ],
+      "sharh": "The last two letters take up the n completely. Al-Jamzuri’s own commentary explains the closing instruction as ra’s tendency to vibrate, which the reader controls when it is doubled."
+    },
+    "13": {
+      "translation": [
+        "Third, before ba change it",
+        "to a mim, concealed and sounded through the nose."
+      ],
+      "sharh": "Before b the n is heard as a lightly articulated m with nasal resonance. The rule describes the sound even where the written letter is nun."
+    },
+    "14": {
+      "translation": [
+        "Fourth, conceal it before the remaining",
+        "letters. Anyone seeking proficiency must do so."
+      ],
+      "sharh": "The remaining consonants call for a nasal sound between clear n and complete merger. One Arabic word does double duty, meaning first “remaining” and then “accomplished”."
+    },
+    "15": {
+      "translation": [
+        "They are five and ten. Their signs",
+        "are in the words of this next verse."
+      ],
+      "sharh": "The fifteen initials in the next line are the ones to remember. The rest of each word supplies a sentence the learner can recite."
+    },
+    "16": {
+      "translation": [
+        "Praise the worthy. How generous one who rises can be.",
+        "Stay good, grow in piety, put a wrongdoer low."
+      ],
+      "sharh": "The advice gives the mnemonic a sense of its own. Reading the first letter of each Arabic word gives ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ."
+    },
+    "17": {
+      "translation": [
+        "Give doubled mim and doubled nun their nasal sound.",
+        "Call each a letter of evident nasality."
+      ],
+      "sharh": "A doubled m or n carries audible nasal resonance. This rule applies to the letter itself, wherever it falls in a word."
+    },
+    "18": {
+      "translation": [
+        "A vowelless mim may precede the alphabet’s letters,",
+        "except the long alif, as the discerning know."
+      ],
+      "sharh": "A long a requires a preceding consonant bearing a short a. A vowelless mim therefore cannot come immediately before it."
+    },
+    "19": {
+      "translation": [
+        "Its rules are three, for those who learn them precisely,",
+        "concealment, merging and clear pronunciation alone."
+      ],
+      "sharh": "The poem now sorts vowelless mim into three cases. The following letter will again decide which sound the reciter makes."
+    },
+    "20": {
+      "translation": [
+        "First comes concealment before ba.",
+        "Reciters call it labial."
+      ],
+      "sharh": "A vowelless m before b is partly concealed. Both sounds are formed at the lips, which gives this rule its name."
+    },
+    "21": {
+      "translation": [
+        "Second, it merges with another of its kind.",
+        "Call this lesser merging, young learner."
+      ],
+      "sharh": "Two neighbouring m sounds are pronounced as one doubled m. “Lesser” describes the first letter’s lack of a vowel."
+    },
+    "22": {
+      "translation": [
+        "Third, pronounce it clearly before the remaining",
+        "letters. Call the rule labial."
+      ],
+      "sharh": "Apart from b and another m, the listener should hear the m distinctly. The term “labial” refers to where the m is formed."
+    },
+    "23": {
+      "translation": [
+        "Take care it stays audible before waw and fa,",
+        "because of proximity and a shared place of articulation."
+      ],
+      "sharh": "F is made close to m, and consonantal w also uses the lips. That resemblance can tempt the reader to lose the m in either sound."
+    },
+    "24": {
+      "translation": [
+        "The lam of al has two forms before other letters.",
+        "In the first you pronounce it clearly."
+      ],
+      "sharh": "The sound of the definite article al depends on the first consonant of the noun. The first group leaves its l audible."
+    },
+    "25": {
+      "translation": [
+        "Before four plus ten. Learn their signs",
+        "from “Seek your pilgrimage and fear it bearing no fruit.”"
+      ],
+      "sharh": "Reading the Arabic letters of ابغ حجك وخف عقيمه gives the fourteen letters that leave the l of al audible. This time the whole phrase supplies the letters."
+    },
+    "26": {
+      "translation": [
+        "In the second, lam merges before four",
+        "and ten as well. Learn their signs."
+      ],
+      "sharh": "Before the other fourteen, the l sound gives way to a doubled first consonant of the noun. The poet returns to a mnemonic made from word initials."
+    },
+    "27": {
+      "translation": [
+        "Be good, keep family ties and prosper. Be a benefactor’s guest.",
+        "Leave suspicion. Visit a noble person for their generosity."
+      ],
+      "sharh": "The advice on kinship and hospitality holds the fourteen initials ط ث ص ر ت ض ذ ن د س ظ ز ش ل. Each doubles after the article."
+    },
+    "28": {
+      "translation": [
+        "Call the first lam lunar,",
+        "and call the other solar."
+      ],
+      "sharh": "The Arabic for “the moon”, al-qamar, lets the l be heard. The Arabic for “the sun”, ash-shams, illustrates the other pronunciation."
+    },
+    "29": {
+      "translation": [
+        "Pronounce a verb’s lam clearly",
+        "in forms like qul na'am, qulna and iltaqa."
+      ],
+      "sharh": "“Say yes”, “we said” and “he met” all retain a distinct l. The examples take it from the end of a verb into a word. The commentary treats a following l or r separately."
+    },
+    "30": {
+      "translation": [
+        "If two letters agree in qualities and place of articulation,",
+        "“identical” is the name they properly take."
+      ],
+      "sharh": "The point where a consonant is formed and the manner of producing it provide two tests. A pair of b sounds passes both and counts as identical."
+    },
+    "31": {
+      "translation": [
+        "If their places of articulation are close",
+        "and their qualities differ, call them"
+      ],
+      "sharh": "The learner compares neighbouring places of articulation as well as the sounds’ qualities. The technical name arrives at the start of the next verse."
+    },
+    "32": {
+      "translation": [
+        "“close”. Or, if they agree",
+        "in place though their qualities differ, identify them"
+      ],
+      "sharh": "“Close” completes the preceding sentence. T and d, by contrast, illustrate the next pair, made in the same place with different qualities."
+    },
+    "33": {
+      "translation": [
+        "as “homorganic”. Then if the first",
+        "of any such pair is vowelless, call it lesser."
+      ],
+      "sharh": "“Homorganic” means formed in the same place. A second classification applies to all three pairs and depends on whether the first consonant carries a vowel."
+    },
+    "34": {
+      "translation": [
+        "If both letters in any pair are vowelled, say",
+        "each case is greater. Learn it through examples."
+      ],
+      "sharh": "When both consonants have vowels, any of the three relationships can be described as “greater”. The learner needs spoken examples to hear the difference."
+    },
+    "35": {
+      "translation": [
+        "Lengthening has a basic and a derivative form.",
+        "Call the first natural. It is"
+      ],
+      "sharh": "The natural length belongs to the vowel sound itself. The other category adds length under particular conditions."
+    },
+    "36": {
+      "translation": [
+        "what needs no further cause,",
+        "and without it the long vowels cannot be formed."
+      ],
+      "sharh": "A long vowel takes two vowel counts even when nothing triggers extra length. Shortening it to a single count would change the sound represented by the letter."
+    },
+    "37": {
+      "translation": [
+        "Whenever something other than hamza or a vowelless consonant",
+        "follows a long vowel, its length is natural."
+      ],
+      "sharh": "The next sound gives the learner a practical test. In connected reading, an ordinary following consonant with a vowel leaves the basic length in place."
+    },
+    "38": {
+      "translation": [
+        "The other, derivative length depends",
+        "on a cause such as hamza or the absence of a vowel."
+      ],
+      "sharh": "Extra length has a reason the reciter can identify. The later verses distinguish a hamza from a following vowelless sound and consider where they occur."
+    },
+    "39": {
+      "translation": [
+        "Its letters number three. Remember them",
+        "in way, and all three occur in nuhiha."
+      ],
+      "sharh": "The three letters are waw, alif and ya. In نُوحِيهَا, “we reveal it”, they actually sound as the long vowels u, i and a."
+    },
+    "40": {
+      "translation": [
+        "Before ya a kasra, before waw a damma",
+        "is required, and before alif a fatha must stand."
+      ],
+      "sharh": "A vowelless y extends i and a vowelless w extends u. A long alif extends the preceding a."
+    },
+    "41": {
+      "translation": [
+        "The soft letters are ya and waw, vowelless,",
+        "when each is preceded by an open a."
+      ],
+      "sharh": "After a short a, vowelless y and w produce the glides heard in bayt, “house”, and khawf, “fear”. The preceding vowel distinguishes these from long i and u."
+    },
+    "42": {
+      "translation": [
+        "There are three recognised rulings on length,",
+        "obligatory, permissible and necessary."
+      ],
+      "sharh": "These three labels express how a recitation tradition treats the extra length. The allowed choices and counts belong to a transmitted reading."
+    },
+    "43": {
+      "translation": [
+        "It is obligatory when hamza follows a long vowel",
+        "within one word. This is called joined."
+      ],
+      "sharh": "In جاء, “he came”, the long a and the following hamza belong to one word. This joined lengthening requires more than the basic two counts."
+    },
+    "44": {
+      "translation": [
+        "Long or short is permitted when the two are separated,",
+        "each in its own word. This is the separated type."
+      ],
+      "sharh": "Here the long vowel ends one word and the hamza starts the next. The short option still gives the vowel its natural length, and the reciter follows the option transmitted for the reading."
+    },
+    "45": {
+      "translation": [
+        "Similarly, when a consonant loses its vowel",
+        "at a stop, as in ta'lamun and nasta'in."
+      ],
+      "sharh": "The final n of “you know” and “we seek help” loses its vowel when the reader stops. That temporary change allows different lengths for the preceding vowel."
+    },
+    "46": {
+      "translation": [
+        "Or when hamza comes before the long vowel. This",
+        "is substitution, as in amanu and imanan."
+      ],
+      "sharh": "The opening sounds of “they believed” and “faith” show a hamza followed by a long vowel. The term recalls forms in which a second hamza was replaced by a vowel letter."
+    },
+    "47": {
+      "translation": [
+        "Length is necessary when absence of a vowel is original,",
+        "in joining and at a stop. Lengthen the vowel before it."
+      ],
+      "sharh": "The consonant was already vowelless before any stop. The long vowel preceding it is ordinarily held for six counts in this category."
+    },
+    "48": {
+      "translation": [
+        "The teachers give necessary length four divisions,",
+        "beginning with that in a word and that in a letter."
+      ],
+      "sharh": "A long vowel can occur inside an ordinary word or inside the spoken name of a letter at a sura opening. That gives the first division."
+    },
+    "49": {
+      "translation": [
+        "Each may be light or heavy,",
+        "which gives four distinct forms."
+      ],
+      "sharh": "Crossing the two locations with the light and heavy pronunciations gives four possibilities. The next verses explain what the labels sound like."
+    },
+    "50": {
+      "translation": [
+        "If within a word a vowelless consonant meets",
+        "a long vowel before it, the length occurs in a word."
+      ],
+      "sharh": "The two sounds belong to one Quranic word. In الضالّين, for example, the long a precedes the first, vowelless part of a doubled l."
+    },
+    "51": {
+      "translation": [
+        "If both occur in a letter name spelled with three letters,",
+        "the long vowel in its middle, the length occurs in a letter."
+      ],
+      "sharh": "The written sign م is pronounced mim at a sura opening. Its spoken name contains a long i followed by a final vowelless m."
+    },
+    "52": {
+      "translation": [
+        "Either kind is heavy if there is merging.",
+        "Each is light if there is none."
+      ],
+      "sharh": "After the long vowel, a consonant that merges into the next one creates the heavy type. A consonant kept distinct gives the light type."
+    },
+    "53": {
+      "translation": [
+        "Letter-based necessary length occurs at sura openings.",
+        "It is confined to eight letters."
+      ],
+      "sharh": "Certain suras open with letters recited by name. Eight names enter this discussion, with a special rule for ayn in the next verse."
+    },
+    "54": {
+      "translation": [
+        "The letters of kam asal naqas gather them.",
+        "Ayn has two lengths, with the longer preferred."
+      ],
+      "sharh": "The eight are ك م ع س ل ن ق ص. The middle of the name ayn contains the glide ay. It may take four or six counts, and the poet prefers six."
+    },
+    "55": {
+      "translation": [
+        "Other than the three-letter names, except alif,",
+        "their familiar length is the natural one."
+      ],
+      "sharh": "The name alif itself has no long vowel to extend. The remaining short letter names at these openings take the usual two counts."
+    },
+    "56": {
+      "translation": [
+        "These too occur at sura openings",
+        "and are confined to the letters of hayy tahir."
+      ],
+      "sharh": "The five letter names are ha (ح), ya (ي), ta (ط), ha (ه) and ra (ر), each pronounced here with a long final a. The alif within the written mnemonic does not add a sixth name."
+    },
+    "57": {
+      "translation": [
+        "All fourteen opening letters occur in",
+        "“At dawn, reach out to one who cut you off,” a familiar saying."
+      ],
+      "sharh": "The Arabic advice supplies every one of the fourteen distinct letters used at sura openings. Repeated letters in the phrase count once."
+    },
+    "58": {
+      "translation": [
+        "The poem is complete, with praise to God",
+        "for its completion, praise without end."
+      ],
+      "sharh": "Finishing the lesson prompts a final act of thanks. The text reaches its end while the praise is meant to continue."
+    },
+    "59": {
+      "translation": [
+        "Its verses are “perfume made manifest” to those of sense.",
+        "Its date is “good news for whoever masters them”."
+      ],
+      "sharh": "The two phrases are letter-number puzzles. ند بدا adds up to 61, the verse count. بشرى لمن يتقنها adds up to 1198, the Hijri year of composition."
+    },
+    "60": {
+      "translation": [
+        "Then lasting blessings and peace",
+        "upon Ahmad, the seal of the prophets,"
+      ],
+      "sharh": "Ahmad is a name of Muhammad. The prayer begun here carries over into the last verse."
+    },
+    "61": {
+      "translation": [
+        "and upon his family, companions and every follower,",
+        "every reader and every listener."
+      ],
+      "sharh": "The prayer widens from the Prophet’s family and companions to readers and listeners. Both people in an oral lesson find a place in its last words."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "الجَمزوري",
+      "meaning": "Al-Jamzuri, Sulayman’s name from Jamzur, his family’s village in Egypt."
+    },
+    "2.2.4": {
+      "word": "تَلا",
+      "root": "ت ل و",
+      "meaning": "Followed. Here it describes people who follow the Prophet and his family."
+    },
+    "3.1.4": {
+      "word": "لِلمُريدِ",
+      "head": "مُريد",
+      "root": "ر و د",
+      "meaning": "A learner who sets out to acquire the rules of recitation."
+    },
+    "3.2.3": {
+      "word": "وَالتَّنوينِ",
+      "head": "تَنوين",
+      "root": "ن و ن",
+      "meaning": "Tanwin, or nunation. An extra final n heard in connected speech and marked by a doubled vowel sign."
+    },
+    "3.2.4": {
+      "word": "وَالمُدودِ",
+      "head": "مَدّ",
+      "root": "م د د",
+      "meaning": "Madd, lengthening the voice on a long vowel."
+    },
+    "4.2.3": {
+      "word": "الميهِيِّ",
+      "head": "الميهي",
+      "meaning": "Al-Mihi, Nur al-Din Ali, al-Jamzuri’s teacher of Quranic recitation in Tanta."
+    },
+    "6.1.3": {
+      "word": "تَسكُن",
+      "head": "سَكَنَ",
+      "root": "س ك ن",
+      "meaning": "To carry no short vowel. The n passes directly into the following consonant."
+    },
+    "7.1.2": {
+      "word": "الإِظهارُ",
+      "head": "إِظهار",
+      "root": "ظ ه ر",
+      "meaning": "Izhar, giving a consonant its own distinct articulation, here the n before a throat letter."
+    },
+    "8.2.1": {
+      "word": "مُهمَلَتانِ",
+      "head": "مُهمَل",
+      "root": "ه م ل",
+      "meaning": "Undotted. The word applies to both ayn and ha in the preceding half."
+    },
+    "9.1.2": {
+      "word": "إِدغامٌ",
+      "head": "إِدغام",
+      "root": "د غ م",
+      "meaning": "Idgham, merging adjacent consonants so that they sound like a single doubled consonant."
+    },
+    "9.2.2": {
+      "word": "يَرمُلونَ",
+      "head": "يَرمُلون",
+      "root": "ر م ل",
+      "meaning": "Yarmulun. Reading off its six letters gives the full set for this rule."
+    },
+    "10.2.2": {
+      "word": "بِغُنَّةٍ",
+      "head": "غُنَّة",
+      "root": "غ ن ن",
+      "meaning": "Ghunna, the nasal resonance heard with nun and mim."
+    },
+    "10.2.3": {
+      "word": "بِيَنمو",
+      "head": "يَنمو",
+      "root": "ن م و",
+      "meaning": "Yanmu. Its letters y, n, m and w mark the nasal group."
+    },
+    "11.2.4": {
+      "word": "صِنوانٍ",
+      "head": "صِنوان",
+      "root": "ص ن و",
+      "meaning": "Palms growing from one root. The word itself demonstrates a clearly audible n before w."
+    },
+    "12.2.5": {
+      "word": "كَرِّرَنَّه",
+      "head": "كَرِّر",
+      "root": "ك ر ر",
+      "meaning": "Acknowledge the ra’s vibration. In his commentary the poet cautions against making a doubled ra sound like several separate r sounds."
+    },
+    "13.1.2": {
+      "word": "الإِقلابُ",
+      "head": "إِقلاب",
+      "root": "ق ل ب",
+      "meaning": "Iqlab, changing the sound of n to a concealed nasal m immediately before b."
+    },
+    "14.1.2": {
+      "word": "الإِخفاءُ",
+      "head": "إِخفاء",
+      "root": "خ ف ي",
+      "meaning": "Ikhfa, a partly concealed n, with nasal resonance and no doubling of the following consonant."
+    },
+    "14.1.4": {
+      "word": "الفاضِلِ",
+      "head": "فاضِل",
+      "root": "ف ض ل",
+      "meaning": "Remaining, left after the letters already accounted for."
+    },
+    "14.2.4": {
+      "word": "لِلفاضِلِ",
+      "head": "فاضِل",
+      "root": "ف ض ل",
+      "meaning": "An accomplished person. The earlier occurrence of the same word means “remaining”."
+    },
+    "15.2.2": {
+      "word": "كِلمِ",
+      "head": "كَلِم",
+      "root": "ك ل م",
+      "meaning": "Words taken together. Here their initials supply a list of consonants."
+    },
+    "16.1.2-3": {
+      "word": "ذا ثَنا",
+      "head": "ذو ثَناء",
+      "meaning": "“One worthy of praise.” The final hamza of thana’ is dropped in the verse."
+    },
+    "17.2.3-4": {
+      "word": "حَرفَ غُنَّةٍ",
+      "head": "حَرف غُنَّة",
+      "meaning": "“Letter of nasal resonance”, the term used here for doubled m and n."
+    },
+    "18.1.6": {
+      "word": "الهِجا",
+      "head": "هِجاء",
+      "root": "ه ج و",
+      "meaning": "The letters of the Arabic alphabet."
+    },
+    "18.2.5": {
+      "word": "الحِجا",
+      "head": "حِجا",
+      "root": "ح ج و",
+      "meaning": "Discernment or understanding. The learner is invited to see why alif is excepted."
+    },
+    "20.2.2": {
+      "word": "الشَّفَوِيَّ",
+      "head": "شَفَوِيّ",
+      "root": "ش ف ه",
+      "meaning": "Labial, meaning formed at the lips."
+    },
+    "21.2.2-3": {
+      "word": "إِدغاماً صَغيراً",
+      "head": "إِدغام صَغير",
+      "meaning": "“Lesser merging.” The first consonant already lacks a vowel and the second has one."
+    },
+    "23.2.2": {
+      "word": "والاتِّحادِ",
+      "head": "اِتِّحاد",
+      "root": "و ح د",
+      "meaning": "Sharing a place of articulation, here the lips used by both consonantal w and m."
+    },
+    "24.1.1-2": {
+      "word": "لِلامِ أَل",
+      "head": "لام أَل",
+      "meaning": "“The lam of al”, the l in the Arabic definite article."
+    },
+    "25.2.2-5": {
+      "word": "اِبغِ حَجَّكَ وَخَف عَقيمَهُ",
+      "head": "اِبغِ حَجَّكَ وَخَف عَقيمَه",
+      "meaning": "“Seek your pilgrimage and fear it bearing no fruit.” The fourteen Arabic letters in the phrase form the moon-letter group."
+    },
+    "26.2.4": {
+      "word": "فَعِ",
+      "head": "عِ",
+      "root": "و ع ي",
+      "meaning": "Take it in and remember. Only one letter of the verb remains in this short imperative."
+    },
+    "27.1.6": {
+      "word": "ضِف",
+      "root": "ض ي ف",
+      "meaning": "Be someone’s guest, here the guest of a person of means."
+    },
+    "28.1.4": {
+      "word": "قَمَرِيَّه",
+      "head": "قَمَرِيَّة",
+      "root": "ق م ر",
+      "meaning": "Lunar, from al-qamar, “the moon”, whose article keeps its l sound."
+    },
+    "28.2.4": {
+      "word": "شَمسِيَّه",
+      "head": "شَمسِيَّة",
+      "root": "ش م س",
+      "meaning": "Solar, from ash-shams, “the sun”, which illustrates the merger."
+    },
+    "29.1.2-3": {
+      "word": "لامَ فِعلٍ",
+      "head": "لام فِعل",
+      "meaning": "“A verb’s lam.” The l belongs to the verb itself in the examples that follow."
+    },
+    "30.1.4": {
+      "word": "وَالمَخارِجِ",
+      "head": "مَخرَج",
+      "root": "خ ر ج",
+      "meaning": "Makhraj, the place where a consonant is articulated."
+    },
+    "30.2.2": {
+      "word": "فَالمِثلانِ",
+      "head": "مِثلان",
+      "root": "م ث ل",
+      "meaning": "Two identical consonants, sharing both articulation and qualities."
+    },
+    "32.1.1": {
+      "word": "مُتَقارِبَينِ",
+      "head": "مُتَقارِبان",
+      "root": "ق ر ب",
+      "meaning": "Mutaqariban, two consonants made at nearby points. The word completes the preceding verse."
+    },
+    "33.1.1": {
+      "word": "بِالمُتَجانِسَينِ",
+      "head": "مُتَجانِسان",
+      "root": "ج ن س",
+      "meaning": "Mutajanisan, two consonants formed at the same point with different qualities."
+    },
+    "34.2.4": {
+      "word": "بِالمُثُل",
+      "head": "مَثَل",
+      "root": "م ث ل",
+      "meaning": "Examples showing how the rules apply to actual letter pairs."
+    },
+    "35.2.3": {
+      "word": "طَبيعِيّاً",
+      "head": "طَبيعيّ",
+      "root": "ط ب ع",
+      "meaning": "Natural length, the ordinary two vowel counts of a long vowel."
+    },
+    "37.1.7": {
+      "word": "سُكون",
+      "root": "س ك ن",
+      "meaning": "Sukun, absence of a short vowel on a consonant."
+    },
+    "38.2.5": {
+      "word": "مُسجَلا",
+      "head": "مُسجَل",
+      "root": "س ج ل",
+      "meaning": "Without qualification, here covering either triggering condition."
+    },
+    "39.2.6": {
+      "word": "نوحيها",
+      "root": "و ح ي",
+      "meaning": "“We reveal it.” This single Quranic word contains all three long vowels."
+    },
+    "41.1.1": {
+      "word": "وَاللّينُ",
+      "head": "لين",
+      "root": "ل ي ن",
+      "meaning": "Lin, the glide on w or y after a short a."
+    },
+    "43.2.4": {
+      "word": "بِمُتَّصِلٍ",
+      "head": "مُتَّصِل",
+      "root": "و ص ل",
+      "meaning": "Muttasil, joined lengthening, with the long vowel and following hamza in the same word."
+    },
+    "44.1.3": {
+      "word": "وَقَصرٌ",
+      "head": "قَصر",
+      "root": "ق ص ر",
+      "meaning": "Qasr, keeping a long vowel to its natural two counts."
+    },
+    "44.2.4": {
+      "word": "المُنفَصِل",
+      "head": "مُنفَصِل",
+      "root": "ف ص ل",
+      "meaning": "Munfasil, separated lengthening across a word boundary."
+    },
+    "45.1.4-5": {
+      "word": "عَرَضَ السُّكونُ",
+      "head": "عَرَضَ السُّكون",
+      "meaning": "“Vowellessness intervened.” A final consonant loses its vowel because the reciter stops there."
+    },
+    "46.2.1": {
+      "word": "بَدَل",
+      "root": "ب د ل",
+      "meaning": "Badal, substitutional lengthening following a hamza."
+    },
+    "47.1.4": {
+      "word": "أُصِّلا",
+      "head": "أَصَّلَ",
+      "root": "أ ص ل",
+      "meaning": "Established as inherent. The consonant is vowelless however the reader continues."
+    },
+    "48.2.2": {
+      "word": "كِلمِيٌّ",
+      "head": "كِلميّ",
+      "root": "ك ل م",
+      "meaning": "Kilmi, word-based, describing a necessary length within one word."
+    },
+    "48.2.3": {
+      "word": "وَحَرفِيٌّ",
+      "head": "حَرفيّ",
+      "root": "ح ر ف",
+      "meaning": "Harfi, letter-based, referring to the spoken name of an isolated opening letter."
+    },
+    "49.1.2": {
+      "word": "مُخَفَّفٌ",
+      "head": "مُخَفَّف",
+      "root": "خ ف ف",
+      "meaning": "Light, a necessary length followed by a consonant that remains unmerged."
+    },
+    "49.1.3": {
+      "word": "مُثَقَّلُ",
+      "head": "مُثَقَّل",
+      "root": "ث ق ل",
+      "meaning": "Heavy, a necessary length followed by a merged, doubled consonant."
+    },
+    "51.1.3-4": {
+      "word": "ثُلاثِيِّ الحُروفِ",
+      "head": "ثُلاثِيّ الحُروف",
+      "meaning": "“Three letters long”, describing the spoken letter name, such as mim."
+    },
+    "54.1.3-5": {
+      "word": "كَم عَسَل نَقَص",
+      "meaning": "Kam asal naqas. Its eight Arabic letters are the eight letter names discussed here."
+    },
+    "54.2.2-3": {
+      "word": "ذو وَجهَينِ",
+      "head": "ذو وَجهَين",
+      "meaning": "“Admitting two ways.” The two lengths for ayn are four and six vowel counts."
+    },
+    "56.2.3-4": {
+      "word": "حَيٍّ طاهِرٍ",
+      "head": "حَيّ طاهِر",
+      "meaning": "Hayy tahir, the mnemonic for the five opening letters whose names take two counts."
+    },
+    "57.2.2": {
+      "word": "سُحَيراً",
+      "head": "سُحَير",
+      "root": "س ح ر",
+      "meaning": "Just before dawn. The diminutive points to a short while in that part of the night."
+    },
+    "59.1.2-3": {
+      "word": "نَدٌّ بَدا",
+      "head": "نَدّ بَدا",
+      "meaning": "“Perfume made manifest.” Read numerically, the five written letters add up to 61."
+    },
+    "59.1.5": {
+      "word": "النُّهى",
+      "head": "نُهى",
+      "root": "ن ه ي",
+      "meaning": "Minds or powers of discernment."
+    },
+    "59.2.2-4": {
+      "word": "بُشرى لِمَن يُتقِنُها",
+      "meaning": "“Good news for whoever masters them.” The numerical values of the Arabic letters give 1198 AH."
+    },
+    "60.2.2": {
+      "word": "خِتامِ",
+      "head": "خِتام",
+      "root": "خ ت م",
+      "meaning": "The seal or last of the prophets, a title applied here to Muhammad."
+    },
+    "29.2.6": {
+      "word": "وَالتَقى",
+      "head": "اِلتَقى",
+      "root": "ل ق ي",
+      "meaning": "To meet. The l belongs to the verb and remains audible before t. The word is the poem’s example of that pronunciation."
+    },
+    "59.2.1": {
+      "word": "تاريخُهُ",
+      "head": "تاريخ",
+      "root": "أ ر خ",
+      "meaning": "Its date, referring back to the poem. Al-Zubi’s text and the Sabih printing of the poet’s commentary give the masculine pronoun. Other texts refer back to the verses with a feminine pronoun."
+    }
+  }
+}

@@ -1,0 +1,768 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared, with Jamal al-Qurra’ and commentaries on al-Sakhawi’s Nuniyya"
+  },
+  "title": "Al-Sakhawi’s Nuniyya on Quranic Recitation",
+  "intro": "Alam al-Din al-Sakhawi, a pupil of al-Shatibi who taught in Damascus, included this poem in his Jamal al-Qurra’. He begins with sounds a listener can recognise, from an overlong vowel to a strained hamza, before working through Quranic words whose neighbouring consonants are easily confused. A ten-letter mnemonic and a warning about tunes conclude the lesson. He then presents the poem as a necklace and names the earlier teacher al-Khaqani as his literary rival.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You who aspire to recite the Quran",
+        "and seek to reach the masters’ mark,"
+      ],
+      "sharh": "The learner aims at the distance already covered by accomplished readers. The address sets up the tests of skill that follow."
+    },
+    "2": {
+      "translation": [
+        "do not mistake recitation for excessive lengthening,",
+        "or stretch a sound that has no length through sluggishness,"
+      ],
+      "sharh": "A reader can extend an existing long vowel too far or create a new one by lingering on a short sound. The ear must learn both errors."
+    },
+    "3": {
+      "translation": [
+        "or double a hamza after a long vowel,",
+        "or chew a letter like a drunkard,"
+      ],
+      "sharh": "An emphatic catch after a sustained vowel can sound like two hamzas. The second image evokes a tongue moving a word around without forming it cleanly."
+    },
+    "4": {
+      "translation": [
+        "or voice a hamza as though you were retching,",
+        "so that a queasy listener turns away."
+      ],
+      "sharh": "The hamza needs a clean glottal closure. His deliberately unpleasant image lets the listener recognise a strained, throaty imitation."
+    },
+    "5": {
+      "translation": [
+        "A letter has its measure. Do not exceed it",
+        "or give short weight on the scale."
+      ],
+      "sharh": "The balance evokes the Quranic injunction to give full measure. A letter can be distorted by too much force or too little time."
+    },
+    "6": {
+      "translation": [
+        "When you pronounce hamza, bring it out gently,",
+        "without breathlessness and without delay."
+      ],
+      "sharh": "A clean closure requires neither a gasp of effort nor a hesitation. The first practical exercise answers the opening description of the strained hamza."
+    },
+    "7": {
+      "translation": [
+        "Lengthen the long vowels before a still consonant",
+        "or a hamza, with fitting care, friend."
+      ],
+      "sharh": "A long vowel has a basic length. A following unvowelled consonant or hamza can call for more under the reading being taught."
+    },
+    "8": {
+      "translation": [
+        "The lengthening before a still consonant falls below",
+        "that given before a hamza, on this account."
+      ],
+      "sharh": "He ranks two kinds of extra length as they were taught in his account. The relative durations in early manuals have to be read with the particular transmission in mind."
+    },
+    "9": {
+      "translation": [
+        "Ha can fade. Bring it out distinctly",
+        "in “min hadin” and in “buhtan”."
+      ],
+      "sharh": "The ordinary h is easily lost. The examples place it first at the start of a word and then between two consonants."
+    },
+    "10": {
+      "translation": [
+        "Make it clear in “jibahuhum” and “wujuhahum”, without",
+        "a ponderous effort that goes beyond clarity."
+      ],
+      "sharh": "In the words for “their foreheads” and “their faces”, an h in the noun meets another h belonging to “their”. Both must survive the transition."
+    },
+    "11": {
+      "translation": [
+        "Ayn and ha are made distinct, and so are ghayn",
+        "and kha wherever two consonants approach each other."
+      ],
+      "sharh": "Four distinct throat consonants are at issue. Their proximity makes one particularly liable to take on its neighbour’s sound."
+    },
+    "12": {
+      "translation": [
+        "As in “al-ihn”, “afrigh”, “la tuzigh”, “yakhtim”, “wa-la",
+        "takhsha”, “sabbihhu” and “al-ihsan”."
+      ],
+      "sharh": "These are fragments to pronounce aloud. In sabbihhu, for example, a constricted h meets an ordinary h. The list tests whether the listener hears each."
+    },
+    "13": {
+      "translation": [
+        "Bring out qaf’s voicing and its raised position,",
+        "and give kaf its own clear sound."
+      ],
+      "sharh": "Qaf and kaf are made towards the back of the tongue. The traditional description distinguishes them by tongue raising and by the behaviour of the breath."
+    },
+    "14": {
+      "translation": [
+        "If you fail to realise the one’s voicing and the other’s breath,",
+        "their closeness will make them run together."
+      ],
+      "sharh": "A distinction in how air escapes keeps qaf and kaf apart even though their points of contact are close. The ear checks what the tongue is doing."
+    },
+    "15": {
+      "translation": [
+        "A weakened jim comes out mixed",
+        "with shin, like the jim in “al-marjan”."
+      ],
+      "sharh": "Jim can acquire the spreading hiss of shin if its closure weakens. Al-marjan, “coral”, provides a word in which to hear the difference."
+    },
+    "16": {
+      "translation": [
+        "In “al-ijl”, “ijtanibu” and “akhraja shat'ahu”,",
+        "“al-rijz”, like “al-rijs”, keep it distinct."
+      ],
+      "sharh": "The neighbouring sound changes in each example. The near pair rijz and rijs makes an especially close test of whether jim stays recognisable."
+    },
+    "17": {
+      "translation": [
+        "In “al-fajr” and “la tajhar” likewise, and as in “ishtara”,",
+        "let its spreading sound emerge when still."
+      ],
+      "sharh": "The list changes consonant halfway through. Fajr and tajhar test jim, while ishtara tests the spread of air that belongs to unvowelled shin."
+    },
+    "18": {
+      "translation": [
+        "The doubled form too, as in “mubashshiran”,",
+        "and the other form, as in “fi shan”."
+      ],
+      "sharh": "The two examples give a doubled sh and a single sh. Both need the same characteristic spread, with different durations."
+    },
+    "19": {
+      "translation": [
+        "Give ya and its two sisters no excess",
+        "in length, as in “al-mufuna” and “al-mizan”."
+      ],
+      "sharh": "Ya, waw and alif are the three long-vowel letters. The examples train the ear on the ordinary long vowel where nothing calls for an extension."
+    },
+    "20": {
+      "translation": [
+        "Make it clear when vowelled, as in “li-sa'yiha”,",
+        "in “baghyukum”, and the ya in “al-isyan”."
+      ],
+      "sharh": "Here y is a consonant in its own right. The surrounding throat or emphatic sounds can make it harder to bring out."
+    },
+    "21": {
+      "translation": [
+        "Likewise in “ahyayna” and “yastahyi”, and as in",
+        "“al-ghayyi yattakhidhuhu” in the Criterion."
+      ],
+      "sharh": "The examples gather several y sounds close together. “The Criterion” here names the Quran as a whole. The last phrase comes from Surat al-A'raf."
+    },
+    "22": {
+      "translation": [
+        "Do not give it a trace of jim when doubling it,",
+        "or you will be reckoned among the faulty readers."
+      ],
+      "sharh": "Overtightening a doubled y can introduce the closure of jim. The length of the consonant changes when doubled, while its identity should remain audible."
+    },
+    "23": {
+      "translation": [
+        "In “fi yawmin” and “qalu wa-hum” and the like,",
+        "do not merge, my brothers."
+      ],
+      "sharh": "A long i meets consonantal y, or long u meets w. The listener should hear both the long vowel and the consonant beginning the next word."
+    },
+    "24": {
+      "translation": [
+        "But the waw in “hatta afaw” and the like",
+        "must be merged by the reader."
+      ],
+      "sharh": "The full phrase continues with wa-qalu. Afaw ends in a glide after a, so its final w does merge into the following w."
+    },
+    "25": {
+      "translation": [
+        "Dad is raised, extended, enclosed",
+        "and voiced. Every tongue wearies over it,"
+      ],
+      "sharh": "The traditional terms describe the tongue rising, the sound extending along its side, the tongue closing towards the palate and the breath being checked."
+    },
+    "26": {
+      "translation": [
+        "except a tongue that commands eloquence,",
+        "agile and aided in the rules of the letters."
+      ],
+      "sharh": "The sentence makes an exception to “every tongue” in the preceding line. Fluent speech and trained articulation qualify the reader for a difficult sound."
+    },
+    "27": {
+      "translation": [
+        "Many have sought it and produced only",
+        "a heavy lam through lack of understanding."
+      ],
+      "sharh": "An emphatic l may sound weighty enough to suggest dad to a learner. Its contact and the path of the sound are nevertheless different."
+    },
+    "28": {
+      "translation": [
+        "Distinguish it plainly from za. In",
+        "“adlalna” or “ghida” the two can sound alike."
+      ],
+      "sharh": "Dad and the emphatic interdental za share several qualities. These words test the articulation that distinguishes the side of the tongue from its tip."
+    },
+    "29": {
+      "translation": [
+        "So too “muhtadar”, “nadiratun ila”",
+        "and “wa-la yahuddu”. Take this to heart."
+      ],
+      "sharh": "In al-Qiyama, radiant faces are nadira with dad, then they are nazira, looking, with za. The nearby words make the distinction matter to meaning."
+    },
+    "30": {
+      "translation": [
+        "Bring it out before ta in “afadtum”,",
+        "and before emphatic ta in “udturra”, without shrinking."
+      ],
+      "sharh": "These words put dad before t and emphatic t. Preparing the next stop too soon can erase the preceding consonant."
+    },
+    "31": {
+      "translation": [
+        "Before jim likewise in “ikhfid janahaka”,",
+        "and before nun in “yahidna”, guard it with care."
+      ],
+      "sharh": "In “lower your wing” dad meets jim across a word boundary. In the verb for menstruation it meets n within the word."
+    },
+    "32": {
+      "translation": [
+        "Before ra in “wal-yadribna”, or lam as in “the bounty",
+        "of God”, make it clear where the two meet."
+      ],
+      "sharh": "Ra and lam both require the tongue to move away from the dad contact. The word fadl, “bounty”, is itself divided by the metrical break."
+    },
+    "33": {
+      "translation": [
+        "Know the articulation in “some of their sins”, “lower” and “weighed",
+        "down your back”, and you will gain standing."
+      ],
+      "sharh": "The following consonant changes from dh to another dad to emphatic za. The split across “weighed down” belongs to the poem’s metre."
+    },
+    "34": {
+      "translation": [
+        "Give sad its clarity, as in “harastum”,",
+        "and za in “awa'azta”, for attentive ears."
+      ],
+      "sharh": "These t sounds come after an emphatic s or an emphatic interdental. The lighter t must not erase the preceding emphatic sound."
+    },
+    "35": {
+      "translation": [
+        "They kept that clear and merged in “farrattu”, so follow",
+        "the masters of the ages in the Quran."
+      ],
+      "sharh": "The emphatic t in farrattu merges with the following ordinary t while retaining its emphasis. A similar-looking pair may therefore require a different treatment."
+    },
+    "36": {
+      "translation": [
+        "Merge lam fully when it meets ra,",
+        "in a pure merger, for the two are close."
+      ],
+      "sharh": "The first consonant loses its separate articulation and the listener hears a doubled r. Both sounds are formed near the tip of the tongue."
+    },
+    "37": {
+      "translation": [
+        "As in “qul rabbi”. Of what was reported from Nafi'",
+        "and Asim here, the two accounts have faded."
+      ],
+      "sharh": "In “Say, my Lord”, the words are read together with a doubled r. The poet mentions earlier reports associated with Nafi' and Asim while giving his preferred practice."
+    },
+    "38": {
+      "translation": [
+        "In a word like “faddalna”, give the lam clarity",
+        "gently, as befits an alert and able reader."
+      ],
+      "sharh": "The l in faddalna must survive before n. In trying to mark it, a reader can go too far and introduce an unwanted vowel."
+    },
+    "39": {
+      "translation": [
+        "In “qul ta'alaw”, “qul salam”, “qul na'am”,",
+        "and phrases like “qul sadaqa”, excel in clarity."
+      ],
+      "sharh": "The same command, qul or “say”, is repeated with four different neighbours. Each exercise asks the ear to find the final l."
+    },
+    "40": {
+      "translation": [
+        "Unvowelled nun together with tanwin",
+        "have been explained in many a volume."
+      ],
+      "sharh": "Tanwin is the n at the end of an indefinite noun when read on. That shared sound explains why manuals teach the two subjects together."
+    },
+    "41": {
+      "translation": [
+        "I have explained this elsewhere,",
+        "so I can dispense with repeating it here."
+      ],
+      "sharh": "He speaks in his own voice and explains how he chose the poem’s scope. He expects a fuller treatment of these rules to be available elsewhere."
+    },
+    "42": {
+      "translation": [
+        "Guard a doubled ra against sounding",
+        "over-repeated, like the ra in “al-Rahman”."
+      ],
+      "sharh": "The tongue tip can make several taps in succession. A doubled r needs controlled contact so that a string of extra r sounds does not emerge."
+    },
+    "43": {
+      "translation": [
+        "Merge an unvowelled dal, as the dal in “hasadtum”,",
+        "without strain or delay."
+      ],
+      "sharh": "The Arabic for “you harvested” puts d against t. The writing records each consonant while the pronunciation brings them together."
+    },
+    "44": {
+      "translation": [
+        "Keep “wa-laqad laqina” distinct, and “wa-laqad ra'a”,",
+        "and make “al-mudhadin” clear wherever it comes."
+      ],
+      "sharh": "The d at the end of laqad is tested before l and r. A third example places it before the throat consonant in the word for those who lost the drawing of lots."
+    },
+    "45": {
+      "translation": [
+        "Do the same in “al-wadq”, “idfa'”, “yadkhuluna”, “qad nara”.",
+        "Merge ta where “ta'ifatani” follows."
+      ],
+      "sharh": "The first list tests the clarity of d. The last example changes the task to the t in hammat before the emphatic t beginning “two parties”."
+    },
+    "46": {
+      "translation": [
+        "Likewise in “ujibat”. In “istata'tu” make it distinct.",
+        "Say a word like “atqana” without hiding it."
+      ],
+      "sharh": "Ujibat is followed by a d in the Quranic phrase, so it continues the merger lesson. The next examples require clarity, especially the t before q in atqana."
+    },
+    "47": {
+      "translation": [
+        "Make za clear beside fa and nun",
+        "in “yahfazna” and “azfarakum”. Remember them."
+      ],
+      "sharh": "The examples reverse the order of the first half. In yahfazna the emphatic consonant meets n, and in azfarakum it meets f."
+    },
+    "48": {
+      "translation": [
+        "The dhal in “idh zalamu” and “zalamtum” has, in the",
+        "Quran, just these two such places. Both merge."
+      ],
+      "sharh": "The introductory idh is understood before both words. Its dh meets an emphatic interdental in each, and the sounds merge."
+    },
+    "49": {
+      "translation": [
+        "When it meets ra, make it clear, as",
+        "in “dhar” and “nadhartu lil-Rahman”."
+      ],
+      "sharh": "The dh of dhar, “leave”, must keep its own sound before r. Mary’s words about making a vow supply a second example."
+    },
+    "50": {
+      "translation": [
+        "Do likewise in “mudh'inin”, “akhadhna” and “udhkuru”.",
+        "As for tha by kha in “ithkhan”,"
+      ],
+      "sharh": "The neighbours after dh are now a throat sound, n and k. The poet begins a new instruction on th and leaves its verb for the following line."
+    },
+    "51": {
+      "translation": [
+        "make it clear, also in “a'tharna”, “labithna”, “tathqafan",
+        "nahumu” and “ayyuha al-thaqalan”."
+      ],
+      "sharh": "The command completes the previous line. The examples test th before new consonants and when doubled in the word for the two communities, human and jinn."
+    },
+    "52": {
+      "translation": [
+        "Mind the whistle of the letters that have it,",
+        "as in “al-qist”, “al-salsal” and “al-mizan”."
+      ],
+      "sharh": "The words for fair measure, sounding clay and the balance each exhibit one of the three sibilant consonants. Their whistle must remain recognisable."
+    },
+    "53": {
+      "translation": [
+        "Make fa clear before mim in “talqafu ma”,",
+        "and waw beside fa in “safwan”."
+      ],
+      "sharh": "The first transition crosses a word boundary. In safwan, “smooth rock”, f and w meet within one word, exercising the lips in quick succession."
+    },
+    "54": {
+      "translation": [
+        "Mim is clear beside waw and fa,",
+        "as in “hum fi”, and before the waw of “wildan”."
+      ],
+      "sharh": "An m before f or w should still be heard. Wildan, “youths”, supplies the following w where it comes after the ending -him."
+    },
+    "55": {
+      "translation": [
+        "But before ba the choice between showing it clearly",
+        "and concealing it has two different accounts."
+      ],
+      "sharh": "With b as the neighbour, early authorities described the treatment differently. The lips and the nasal part of m are central to the distinction."
+    },
+    "56": {
+      "translation": [
+        "Make a doubled consonant clearly distinct",
+        "from what follows when two like consonants meet."
+      ],
+      "sharh": "A doubled consonant can abut another of the same kind. The next line gives places where careless reading would lose one."
+    },
+    "57": {
+      "translation": [
+        "As in “al-yammi ma”, “al-haqqu qul” and the example “zal-",
+        "lalna”, so the two brothers both appear."
+      ],
+      "sharh": "The “brothers” are matching consonants. Two examples cross a word boundary. The third word crosses the poem’s own metrical break."
+    },
+    "58": {
+      "translation": [
+        "When a breathed consonant meets a voiced one, or",
+        "the reverse, make it clear so the two part company."
+      ],
+      "sharh": "Air behaves differently in the two traditional classes. Making the transition carefully lets the listener hear each class where its consonant belongs."
+    },
+    "59": {
+      "translation": [
+        "The ten with breath make up “fa-shakhsun haththahu",
+        "sakt”. The voicing of the rest is manifest."
+      ],
+      "sharh": "The mnemonic collects f, sh, kh, s emphatic, h of the throat, th, ordinary h, s, k and t, each once. The remaining letters belong to the other traditional class."
+    },
+    "60": {
+      "translation": [
+        "Recite deliberately, avoid excess, attend to your craft and shun",
+        "the distortion brought in by singers of elaborate tunes."
+      ],
+      "sharh": "His objection concerns tunes that force a word out of shape. The closing directions bring the student back to the opening image of a letter’s proper measure."
+    },
+    "61": {
+      "translation": [
+        "Turn to your Lord for his help in making it easy,",
+        "seeking good, for every aided person has his help."
+      ],
+      "sharh": "Control of the voice has required sustained effort throughout the poem. The teacher closes that lesson by putting the outcome in God’s hands."
+    },
+    "62": {
+      "translation": [
+        "I have brought her out, a beauty whose necklaces",
+        "are strung pearls, their rows spaced with silver beads."
+      ],
+      "sharh": "The feminine figure is the poem. Nazm names both composing verse and threading beads, so the jewellery describes the work of composition."
+    },
+    "63": {
+      "translation": [
+        "Look at her with affection and thought.",
+        "The beauty of her meanings has set her above others."
+      ],
+      "sharh": "He asks for an affectionate but attentive reading. The jewel-like surface is meant to direct the eye towards what the verses teach."
+    },
+    "64": {
+      "translation": [
+        "Know that you wrong her in your judgement",
+        "if you measure her against al-Khaqani’s poem."
+      ],
+      "sharh": "He finally names his poetic rival, the earlier Baghdadi teacher al-Khaqani. The playful claim assumes that his audience already knows that foundational work."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "وَيَرودُ",
+      "head": "رادَ",
+      "root": "ر و د",
+      "meaning": "Seeks something and sets out in search of it."
+    },
+    "1.2.2": {
+      "word": "شَأوَ",
+      "head": "شَأو",
+      "root": "ش أ و",
+      "meaning": "The distance reached by a runner, hence another person’s level of attainment."
+    },
+    "2.2.7": {
+      "word": "لِوانِ",
+      "head": "وانٍ",
+      "root": "و ن ي",
+      "meaning": "A sluggish reader who lets a sound linger."
+    },
+    "3.2.3": {
+      "word": "تَلوكَ",
+      "head": "لاكَ",
+      "root": "ل و ك",
+      "meaning": "Chewed or rolled something about in the mouth."
+    },
+    "4.1.5": {
+      "word": "مُتَهَوِّعاً",
+      "head": "مُتَهَوِّع",
+      "root": "ه و ع",
+      "meaning": "Retching or making the effort to vomit."
+    },
+    "5.2.4": {
+      "word": "مُخسِرَ",
+      "head": "مُخسِر",
+      "root": "خ س ر",
+      "meaning": "Someone who gives short measure on a scale."
+    },
+    "6.2.4": {
+      "word": "بُهرٍ",
+      "head": "بُهر",
+      "root": "ب ه ر",
+      "meaning": "Shortness of breath brought on by effort."
+    },
+    "7.1.5": {
+      "word": "مُسَكَّنٍ",
+      "head": "مُسَكَّن",
+      "root": "س ك ن",
+      "meaning": "A consonant that carries no vowel of its own."
+    },
+    "9.1.3": {
+      "word": "فَاجلُ",
+      "head": "اُجلُ",
+      "root": "ج ل و",
+      "meaning": "Bring into the open, make clear to the ear."
+    },
+    "11.1.2": {
+      "word": "وَالحا",
+      "head": "الحا",
+      "meaning": "Ha names the constricted throat consonant. Its Arabic name is shortened for the metre."
+    },
+    "12.1.1": {
+      "word": "كَالعِهنِ",
+      "head": "العِهن",
+      "root": "ع ه ن",
+      "meaning": "Dyed wool. The word puts ayn immediately before h."
+    },
+    "12.1.5": {
+      "word": "يَختِم",
+      "head": "خَتَمَ",
+      "root": "خ ت م",
+      "meaning": "To seal. The singer uses yakhtim, as in Quran 42:24. The editions give nakhtim, as in 36:65. Both examples bring kh and t together."
+    },
+    "13.1.3": {
+      "word": "جَهرَها",
+      "head": "الجَهر",
+      "root": "ج ه ر",
+      "meaning": "Jahr is the traditional consonant class contrasted with breathy hams."
+    },
+    "13.1.4": {
+      "word": "وَعُلُوَّها",
+      "head": "العُلُوّ",
+      "root": "ع ل و",
+      "meaning": "Raising the back of the tongue for qaf."
+    },
+    "16.1.4": {
+      "word": "شَطأَهُ",
+      "head": "شَطء",
+      "root": "ش ط ء",
+      "meaning": "New shoots springing up around a plant."
+    },
+    "16.2.1": {
+      "word": "وَالرِّجزُ",
+      "head": "الرِّجز",
+      "root": "ر ج ز",
+      "meaning": "Rijz can mean punishment or defilement. Here jim precedes z."
+    },
+    "17.2.2": {
+      "word": "تَفَشِّيَهِ",
+      "head": "التَّفَشّي",
+      "root": "ف ش و",
+      "meaning": "Tafashshi is the spread of air through the mouth in producing sh."
+    },
+    "19.1.2": {
+      "word": "وَأُختاها",
+      "head": "أُختا الياء",
+      "meaning": "The “two sisters” of ya are alif and waw."
+    },
+    "21.2.5": {
+      "word": "الفُرقانِ",
+      "head": "الفُرقان",
+      "root": "ف ر ق",
+      "meaning": "Al-Furqan, “the Criterion”, is a name for the Quran."
+    },
+    "22.1.2": {
+      "word": "تُشرِبَنها",
+      "head": "أَشرَبَ",
+      "root": "ش ر ب",
+      "meaning": "To colour one sound with an element of another."
+    },
+    "22.2.4": {
+      "word": "اللُّحّانِ",
+      "head": "اللُّحّان",
+      "root": "ل ح ن",
+      "meaning": "People who make errors in pronunciation."
+    },
+    "24.2.1": {
+      "word": "إِدغامُهُ",
+      "head": "إِدغام",
+      "root": "د غ م",
+      "meaning": "Idgham is the merging of a consonant into its successor."
+    },
+    "25.1.3": {
+      "word": "مُستَطيلٌ",
+      "head": "مُستَطيل",
+      "root": "ط و ل",
+      "meaning": "Mustatil describes the extension of dad along the tongue’s side."
+    },
+    "25.1.4": {
+      "word": "مُطبَقٌ",
+      "head": "مُطبَق",
+      "root": "ط ب ق",
+      "meaning": "Mutbaq describes the enclosure of the sound as the tongue rises to the palate."
+    },
+    "26.2.1": {
+      "word": "ذَرِبٍ",
+      "head": "ذَرِب",
+      "root": "ذ ر ب",
+      "meaning": "Agile and fluent in speech."
+    },
+    "28.2.4": {
+      "word": "غيضَ",
+      "root": "غ ي ض",
+      "meaning": "Subsided or was made to recede, as the floodwater in Surat Hud."
+    },
+    "29.1.3": {
+      "word": "وَناضِرَةٌ",
+      "head": "ناضِر",
+      "root": "ن ض ر",
+      "meaning": "Radiant or fresh-faced. Its dad distinguishes it from a similar word for looking."
+    },
+    "30.1.5": {
+      "word": "أَفَضتُمُ",
+      "head": "أَفاضَ",
+      "root": "ف ي ض",
+      "meaning": "Moved on, as pilgrims do. The word tests dad immediately before t."
+    },
+    "31.2.3": {
+      "word": "يَحِضنَ",
+      "head": "حاضَ",
+      "root": "ح ي ض",
+      "meaning": "Menstruated. In this form dad is immediately followed by n."
+    },
+    "31.2.4": {
+      "word": "صُنهُ",
+      "head": "صُن",
+      "root": "ص و ن",
+      "meaning": "Guard the articulation of dad in yahidna. The written texts have qishu, “apply the same analogy to it”."
+    },
+    "34.2.3": {
+      "word": "أَوَعَظتَ",
+      "root": "و ع ظ",
+      "meaning": "“Did you admonish?” The emphatic interdental is followed by t."
+    },
+    "35.1.4": {
+      "word": "فَرَّطتُ",
+      "head": "فَرَّطَ",
+      "root": "ف ر ط",
+      "meaning": "Farrattu means “I fell short”. The emphatic t meets the first-person ending."
+    },
+    "36.2.1": {
+      "word": "مَحضاً",
+      "head": "مَحض",
+      "root": "م ح ض",
+      "meaning": "Pure or complete, here a merger in which a separate l disappears."
+    },
+    "37.1.7": {
+      "word": "نافِعٍ",
+      "head": "نافِع",
+      "meaning": "Nafi' ibn Abd al-Rahman was the Medinan master of the readings."
+    },
+    "37.2.2": {
+      "word": "وَعاصِمٍ",
+      "head": "عاصِم",
+      "meaning": "Asim ibn Abi al-Najud was a Kufan master of the readings."
+    },
+    "40.1.4": {
+      "word": "التَّنوينِ",
+      "head": "التَّنوين",
+      "root": "ن و ن",
+      "meaning": "Tanwin is the final n in an indefinite ending when a reader continues."
+    },
+    "41.2.5": {
+      "word": "غانِ",
+      "head": "غانٍ",
+      "root": "غ ن ي",
+      "meaning": "Able to dispense with something because enough has already been given."
+    },
+    "44.2.1": {
+      "word": "وَالمُدحَضينَ",
+      "head": "المُدحَضون",
+      "root": "د ح ض",
+      "meaning": "The losers of a drawing of lots, as in the account of Jonah."
+    },
+    "45.1.1": {
+      "word": "وَالوَدقَ",
+      "head": "الوَدق",
+      "root": "و د ق",
+      "meaning": "Rain, with an unvowelled d before q."
+    },
+    "46.2.3": {
+      "word": "فُه",
+      "root": "ف و ه",
+      "meaning": "Speak or give voice to the word."
+    },
+    "49.1.4": {
+      "word": "بَيِّنهُ",
+      "head": "بَيِّن",
+      "root": "ب ي ن",
+      "meaning": "Pronounce the dhal distinctly. The singer attaches an object pronoun. Ibn Hayman’s printed wording asks the reader to make both sounds distinct."
+    },
+    "49.2.2": {
+      "word": "نَحوِ",
+      "head": "نَحو",
+      "root": "ن ح و",
+      "meaning": "An example. The sung expression introduces dhar and similar words. The printed shorter editions use the synonymous mithl."
+    },
+    "50.2.5": {
+      "word": "الإِثخانِ",
+      "head": "الإِثخان",
+      "root": "ث خ ن",
+      "meaning": "Overcoming decisively. Its th is immediately followed by kh."
+    },
+    "51.2.4": {
+      "word": "الثَّقَلانِ",
+      "head": "الثَّقَلان",
+      "root": "ث ق ل",
+      "meaning": "Al-thaqalan, the two communities, means humankind and jinn."
+    },
+    "52.1.1": {
+      "word": "وَصَفيرُ",
+      "head": "الصَّفير",
+      "root": "ص ف ر",
+      "meaning": "Safir is the whistle or hiss of the three Arabic sibilants."
+    },
+    "53.2.5": {
+      "word": "صَفوانِ",
+      "head": "صَفوان",
+      "root": "ص ف و",
+      "meaning": "A smooth rock. The word brings f and w together."
+    },
+    "55.2.1": {
+      "word": "إِخفائِها",
+      "head": "إِخفاء",
+      "root": "خ ف ي",
+      "meaning": "Ikhfa here is a concealed m with nasal resonance before b."
+    },
+    "56.2.5": {
+      "word": "المِثلانِ",
+      "head": "المِثلان",
+      "root": "م ث ل",
+      "meaning": "Two instances of the same consonant."
+    },
+    "57.1.1": {
+      "word": "كَاليَمِّ",
+      "head": "اليَمّ",
+      "root": "ي م م",
+      "meaning": "A great body of water. Its final m is doubled."
+    },
+    "59.1.4-5": {
+      "word": "فَشَخصٌ حَثَّهُ",
+      "head": "فَشَخصٌ حَثَّهُ",
+      "meaning": "The opening of a mnemonic containing each of the ten breathed consonants once."
+    },
+    "62.2.4": {
+      "word": "بِجُمانِ",
+      "head": "جُمان",
+      "root": "ج م ن",
+      "meaning": "Small silver beads resembling pearls, also used of small pearls."
+    },
+    "63.1.3": {
+      "word": "وامِقاً",
+      "head": "وامِق",
+      "root": "و م ق",
+      "meaning": "Deeply fond or affectionate."
+    },
+    "64.2.4": {
+      "word": "الخاقاني",
+      "meaning": "Al-Khaqani was the earlier Baghdadi author of a poem on good recitation."
+    }
+  }
+}

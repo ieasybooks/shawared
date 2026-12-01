@@ -1,0 +1,1631 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Al-Rahbi’s Poem on Inheritance",
+  "intro": "Muhammad ibn Ali al-Rahbi set out the rules of inheritance according to the approach of Zayd ibn Thabit followed by al-Shafi'i. He moves from the six prescribed fractions to worked problems, including what happens when shares exceed the estate or another heir dies before distribution. Badr al-Turki recites al-Rahbi’s 176 bayts and an eleven-bayt supplement by Abd Allah ibn Salih al-Khulayfi on returning a surplus and inheriting through more distant kin.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "The first words with which we open our discourse",
+        "are praise of our Lord Most High."
+      ],
+      "sharh": "The first thing shared in the poem is praise, before the discussion turns to sharing an estate."
+    },
+    "2": {
+      "translation": [
+        "Praise belongs to God for what He bestows,",
+        "praise with which He clears blindness from the heart."
+      ],
+      "sharh": "Blindness belongs to the heart in this image. Clearing it prepares the reader to understand."
+    },
+    "3": {
+      "translation": [
+        "Then blessings and peace",
+        "upon a prophet whose religion is Islam,"
+      ],
+      "sharh": "The name of the Prophet comes after the line break."
+    },
+    "4": {
+      "translation": [
+        "Muhammad, the last of his Lord’s messengers,",
+        "and after him upon his family and companions."
+      ],
+      "sharh": "The blessing includes the companions, one of whom will furnish the poem’s model of inheritance scholarship."
+    },
+    "5": {
+      "translation": [
+        "We ask God to help us",
+        "in the explanation we have undertaken,"
+      ],
+      "sharh": "The object of the promised explanation follows in the next bayt."
+    },
+    "6": {
+      "translation": [
+        "of the teaching of Zayd, master of inheritance shares,",
+        "since that is among our chief aims."
+      ],
+      "sharh": "The reference is to Zayd ibn Thabit. Naming him matters where jurists calculate a case differently."
+    },
+    "7": {
+      "translation": [
+        "knowing that knowledge is the best thing to strive",
+        "for, and the worthiest calling a servant receives,"
+      ],
+      "sharh": "The relative expression means “that to which a person is called”. Seeking knowledge gives the subject a larger purpose."
+    },
+    "8": {
+      "translation": [
+        "and that this particular science has a distinction",
+        "widely known among the scholars,"
+      ],
+      "sharh": "The next line explains what sets this subject apart in the report the poet has in mind."
+    },
+    "9": {
+      "translation": [
+        "that it will be the first learning lost",
+        "on earth, until it can scarcely be found,"
+      ],
+      "sharh": "Al-Rahbi alludes to the report in Ibn Majah 2719 about inheritance learning disappearing first. Its chain is graded weak."
+    },
+    "10": {
+      "translation": [
+        "and that Zayd received a particular distinction",
+        "as a gift from the seal of the messengers,"
+      ],
+      "sharh": "A separate report concerns Zayd’s standing among the companions."
+    },
+    "11": {
+      "translation": [
+        "from his words drawing attention to Zayd’s merit,",
+        "“Zayd knows the shares best among you.” That is praise enough."
+      ],
+      "sharh": "The poet paraphrases the commendation. Al-Tirmidhi 3791 names Zayd ibn Thabit as the most knowledgeable of them in inheritance and grades the report hasan sahih."
+    },
+    "12": {
+      "translation": [
+        "He therefore has the strongest claim on a follower’s allegiance,",
+        "especially since al-Shafi'i followed his course."
+      ],
+      "sharh": "The choice anticipates such questions as how a grandfather shares with siblings."
+    },
+    "13": {
+      "translation": [
+        "Here then is a concise account,",
+        "free of the blemish of riddles."
+      ],
+      "sharh": "Brevity is a promise about wording. The fractions still have to be worked through."
+    },
+    "14": {
+      "translation": [
+        "People inherit on three grounds.",
+        "Each gives its holder a title to inherit,"
+      ],
+      "sharh": "A ground for inheritance establishes a relationship from which a share may follow."
+    },
+    "15": {
+      "translation": [
+        "marriage, the bond of manumission and blood kinship.",
+        "Beyond them there is no other ground in this scheme."
+      ],
+      "sharh": "Marriage, kinship and the legal tie arising from freeing an enslaved person are the three relationships listed."
+    },
+    "16": {
+      "translation": [
+        "A person may be barred from inheritance",
+        "by any one of three impediments,"
+      ],
+      "sharh": "Being related in a qualifying way does not by itself settle a claim."
+    },
+    "17": {
+      "translation": [
+        "enslavement, killing or difference of religion.",
+        "Grasp this. Doubt is not certainty."
+      ],
+      "sharh": "The killing referred to is the prospective heir’s killing of the deceased. Enslavement belongs to the historical legal setting."
+    },
+    "18": {
+      "translation": [
+        "The male heirs fall into ten classes.",
+        "Their names are well known,"
+      ],
+      "sharh": "Ten is a count of grouped classes, not the number of men who can inherit simultaneously."
+    },
+    "19": {
+      "translation": [
+        "the son and the son’s son, however far down,",
+        "the father and the paternal grandfather, however far up,"
+      ],
+      "sharh": "Descent through sons and ascent through fathers can continue for several generations."
+    },
+    "20": {
+      "translation": [
+        "the brother by whichever parental tie,",
+        "for God sent down verses concerning him,"
+      ],
+      "sharh": "A brother can share both parents, only the father or only the mother."
+    },
+    "21": {
+      "translation": [
+        "the son of a brother linked through the father.",
+        "Hear a statement you can rely on,"
+      ],
+      "sharh": "The brother whose son inherits in this category is a full or paternal brother."
+    },
+    "22": {
+      "translation": [
+        "the paternal uncle and his son in the male line.",
+        "Give thanks for this brief explanation,"
+      ],
+      "sharh": "The uncle is the deceased’s father’s full brother or paternal half-brother. The son of either also belongs to this class of heirs."
+    },
+    "23": {
+      "translation": [
+        "the husband and the man who freed the deceased.",
+        "These complete the male classes."
+      ],
+      "sharh": "The final two entries bring marriage and manumission back into the list."
+    },
+    "24": {
+      "translation": [
+        "Female heirs fall into seven classes.",
+        "The law assigns no other woman a share in this list,"
+      ],
+      "sharh": "The list concerns the ordinary share-bearing and residuary heirs in al-Rahbi’s system."
+    },
+    "25": {
+      "translation": [
+        "daughter, son’s daughter and loving mother,",
+        "wife, grandmother and woman who freed the deceased,"
+      ],
+      "sharh": "The six named here reach the estate by three different kinds of relationship."
+    },
+    "26": {
+      "translation": [
+        "and sister, whatever the parental tie.",
+        "Their full tally is now clear."
+      ],
+      "sharh": "The seventh category includes three kinds of sister with different rules."
+    },
+    "27": {
+      "translation": [
+        "Inheritance takes two forms,",
+        "a prescribed share and taking the residue."
+      ],
+      "sharh": "A prescribed fraction is assigned first. A residuary heir can take what remains or, when alone, the whole estate."
+    },
+    "28": {
+      "translation": [
+        "The Book specifies six shares.",
+        "There is no seventh prescribed fraction in inheritance,"
+      ],
+      "sharh": "The count concerns the six starting fractions. Adjusting an entire division can change the fraction actually received."
+    },
+    "29": {
+      "translation": [
+        "one-half, one-quarter, then half a quarter,",
+        "one-third and one-sixth, as the law lays down,"
+      ],
+      "sharh": "“Half a quarter” is an eighth. The wording lets the student generate the fraction."
+    },
+    "30": {
+      "translation": [
+        "and two-thirds to complete the list.",
+        "Commit it to memory. One who remembers can lead."
+      ],
+      "sharh": "Remembering the fractions prepares the learner to recognise which denominator a case needs."
+    },
+    "31": {
+      "translation": [
+        "One-half is assigned to five single heirs,",
+        "the husband and a female child,"
+      ],
+      "sharh": "The husband needs absence of an inheriting descendant. A sole daughter takes half when there is no son."
+    },
+    "32": {
+      "translation": [
+        "the son’s daughter where the daughter is absent,",
+        "and the full sister, by the jurists’ ruling,"
+      ],
+      "sharh": "A lone son’s daughter can take half in the appropriate absence of nearer descendants. The full sister has her own conditions."
+    },
+    "33": {
+      "translation": [
+        "then the paternal half-sister,",
+        "when these women stand apart from a male residuary counterpart."
+      ],
+      "sharh": "A qualifying brother can change a sister’s mode of inheritance from a fixed share to the residue."
+    },
+    "34": {
+      "translation": [
+        "One-quarter is the husband’s share when there is",
+        "a child of the wife who bars him from the larger share."
+      ],
+      "sharh": "The child reduces the husband’s half to a quarter. It need not be his own child."
+    },
+    "35": {
+      "translation": [
+        "It belongs to a wife, or to wives together,",
+        "in the absence of the deceased’s children."
+      ],
+      "sharh": "Several widows share the single quarter allocated to the spouse category."
+    },
+    "36": {
+      "translation": [
+        "Count descendants through sons",
+        "wherever our discussion here counts a child."
+      ],
+      "sharh": "A qualifying descendant through a son also reduces the surviving spouse’s fraction."
+    },
+    "37": {
+      "translation": [
+        "One-eighth belongs to the wife or wives",
+        "where there are sons or daughters,"
+      ],
+      "sharh": "The deceased’s daughter reduces a widow’s share just as a son does."
+    },
+    "38": {
+      "translation": [
+        "or descendants through sons. Mark this,",
+        "and do not suppose the plural is a condition."
+      ],
+      "sharh": "One qualifying descendant suffices. The plural in the preceding line does not set a minimum of two."
+    },
+    "39": {
+      "translation": [
+        "Two-thirds belongs to daughters together,",
+        "anything above one. Attend to this,"
+      ],
+      "sharh": "Two eligible daughters share two-thirds between them. Increasing their number does not increase the collective fraction."
+    },
+    "40": {
+      "translation": [
+        "and likewise to sons’ daughters.",
+        "Understand what I say with a clear mind."
+      ],
+      "sharh": "The collective fraction can pass to eligible granddaughters in the male line."
+    },
+    "41": {
+      "translation": [
+        "It belongs to two or more sisters.",
+        "Free and enslaved alike have upheld this ruling,"
+      ],
+      "sharh": "The kind of sister matters and is supplied in the next line."
+    },
+    "42": {
+      "translation": [
+        "provided they share both parents with the deceased",
+        "or share the father. Apply it accurately."
+      ],
+      "sharh": "This two-thirds category covers full or paternal sisters. Maternal siblings have a different collective share."
+    },
+    "43": {
+      "translation": [
+        "One-third is the mother’s share when there is no child",
+        "and no group of siblings in sufficient number,"
+      ],
+      "sharh": "Two possible reductions are introduced here, one through descendants and the other through siblings."
+    },
+    "44": {
+      "translation": [
+        "such as two brothers, two sisters or three.",
+        "Males and females count alike here."
+      ],
+      "sharh": "For reducing the mother’s share, two female siblings count just as two male siblings do."
+    },
+    "45": {
+      "translation": [
+        "and no son’s son or son’s daughter with her.",
+        "Her share is then the third I described."
+      ],
+      "sharh": "A qualifying grandchild in the son’s line also prevents the mother taking her ordinary third."
+    },
+    "46": {
+      "translation": [
+        "Where there are a husband, mother and father,",
+        "one-third of the remainder is assigned to her."
+      ],
+      "sharh": "Of six units the husband takes three, the mother one and the father two. The mother’s third is applied after the spouse."
+    },
+    "47": {
+      "translation": [
+        "The same holds with a wife or more than one.",
+        "Do not sit back from learning."
+      ],
+      "sharh": "Of four units the widow takes one, the mother one and the father two. Several widows divide the first unit."
+    },
+    "48": {
+      "translation": [
+        "The third also goes to two brothers or two sisters",
+        "who share only the deceased’s mother, beyond doubt,"
+      ],
+      "sharh": "Two eligible maternal half-siblings share the third equally. A brother and a sister qualify together on the same terms as two brothers or two sisters."
+    },
+    "49": {
+      "translation": [
+        "and so if their number grows larger.",
+        "They gain nothing beyond that share."
+      ],
+      "sharh": "Adding a third maternal sibling divides the same collective third into more parts."
+    },
+    "50": {
+      "translation": [
+        "Females and males share it equally,",
+        "as the written rule makes clear."
+      ],
+      "sharh": "This is a case of equal division between men and women. It differs from division among sons and daughters as residuaries."
+    },
+    "51": {
+      "translation": [
+        "One-sixth is assigned to seven classes,",
+        "father, mother, son’s daughter and paternal grandfather,"
+      ],
+      "sharh": "This is a list of possible recipients. The conditions for each follow."
+    },
+    "52": {
+      "translation": [
+        "a sister through the father, then the grandmother,",
+        "and a maternal sibling completes the list."
+      ],
+      "sharh": "The paternal half-sister is the father’s daughter. A “child of the mother” here means a sibling sharing the mother."
+    },
+    "53": {
+      "translation": [
+        "The father receives it where there is a child,",
+        "and likewise the mother, by revelation from the Eternal."
+      ],
+      "sharh": "Each parent has a sixth with an inheriting descendant. In some cases the father can also receive a residue."
+    },
+    "54": {
+      "translation": [
+        "Likewise with the child of a son",
+        "who follows the son’s tracks and takes his place."
+      ],
+      "sharh": "The image of following footsteps expresses succession down the male line."
+    },
+    "55": {
+      "translation": [
+        "The mother has it too with a pair",
+        "of the deceased’s siblings. Extend the example accordingly."
+      ],
+      "sharh": "Two or more siblings can reduce the deceased’s mother’s share to a sixth, even when the deceased’s father excludes those siblings from inheriting."
+    },
+    "56": {
+      "translation": [
+        "The paternal grandfather stands like the father in his absence",
+        "in receiving what comes to him and its extent,"
+      ],
+      "sharh": "The grandfather here is in the direct paternal line. The following exceptions qualify the comparison."
+    },
+    "57": {
+      "translation": [
+        "except where there are siblings,",
+        "for he and they are alike in proximity,"
+      ],
+      "sharh": "Under Zayd’s scheme, siblings can share with the grandfather even though the father would have excluded them."
+    },
+    "58": {
+      "translation": [
+        "or in the case of parents and a surviving husband.",
+        "With a grandfather the mother inherits one-third,"
+      ],
+      "sharh": "Replacing the father with his father changes which amount serves as the base for the mother’s third."
+    },
+    "59": {
+      "translation": [
+        "and he likewise differs from the father",
+        "in the case of a deceased man’s wife, mother and father."
+      ],
+      "sharh": "The other spouse configuration makes the same point about substituting a grandfather."
+    },
+    "60": {
+      "translation": [
+        "His rule and the siblings’ rule will come",
+        "with all the situations clearly set out."
+      ],
+      "sharh": "The detailed comparison between the grandfather’s alternatives has its own later section."
+    },
+    "61": {
+      "translation": [
+        "A son’s daughter takes a sixth when",
+        "she is with a daughter. Follow this example."
+      ],
+      "sharh": "One-half plus one-sixth makes two-thirds. The granddaughter can complete that total."
+    },
+    "62": {
+      "translation": [
+        "So does a sister with the sister who,",
+        "dear brother, is related through both parents."
+      ],
+      "sharh": "The full sister’s half and the eligible paternal half-sister’s sixth mirror the daughters’ arrangement."
+    },
+    "63": {
+      "translation": [
+        "A grandmother by blood has one-sixth,",
+        "alone, whether on the mother’s or father’s side,"
+      ],
+      "sharh": "An eligible grandmother can claim the sixth from either side. The share is collective if there is more than one."
+    },
+    "64": {
+      "translation": [
+        "and a maternal sibling receives a sixth.",
+        "Remember that this requires a single sibling."
+      ],
+      "sharh": "The count changes the fraction. A single eligible maternal sibling has a sixth."
+    },
+    "65": {
+      "translation": [
+        "If grandmothers are equally related in degree",
+        "and all belong to inheriting lines,"
+      ],
+      "sharh": "Equal degree concerns the number of links. Eligibility of the line must also be established."
+    },
+    "66": {
+      "translation": [
+        "the sixth is divided equally between them",
+        "in the division prescribed by law."
+      ],
+      "sharh": "Two eligible grandmothers of equal degree receive a twelfth each."
+    },
+    "67": {
+      "translation": [
+        "If the nearer is on the mother’s side she bars",
+        "the more remote paternal grandmother from the sixth."
+      ],
+      "sharh": "A nearer maternal grandmother excludes a remoter paternal grandmother in this arrangement."
+    },
+    "68": {
+      "translation": [
+        "If their positions are reversed, two views",
+        "are set out in scholarly books."
+      ],
+      "sharh": "Here the nearer grandmother is paternal and the more remote one is maternal. Sibt al-Mardini gives two positions stated by al-Shafi'i on whether the nearer excludes the other. He also records their classification as two views of the school’s jurists."
+    },
+    "69": {
+      "translation": [
+        "The more remote one is not excluded on the sounder view.",
+        "Most have affirmed that assessment."
+      ],
+      "sharh": "Al-Rahbi prefers the view that the more remote maternal grandmother still shares the sixth with the nearer paternal one."
+    },
+    "70": {
+      "translation": [
+        "Any grandmother linked through an ineligible relative",
+        "has no share in this scheme."
+      ],
+      "sharh": "The mother of the maternal grandfather is an example. The link through that grandfather prevents an ordinary grandmother’s claim."
+    },
+    "71": {
+      "translation": [
+        "A nearer grandmother bars a remoter one",
+        "on the preferred view. Say that this suffices."
+      ],
+      "sharh": "This is the same-side rule. It leaves intact the preceding exception concerning a remoter grandmother on the maternal side."
+    },
+    "72": {
+      "translation": [
+        "The exposition of prescribed shares is complete",
+        "without obscurity or doubt."
+      ],
+      "sharh": "The prescribed fractions are in place. The poem can now ask who receives the residue."
+    },
+    "73": {
+      "translation": [
+        "It is time to begin the law of residue,",
+        "in concise and accurate terms."
+      ],
+      "sharh": "Residuary inheritance has its own order of priority, and sometimes coexists with a fixed share."
+    },
+    "74": {
+      "translation": [
+        "Anyone entitled to take the whole estate",
+        "among the relatives or patrons of manumission,"
+      ],
+      "sharh": "The definition first imagines the residuary heir having no one ahead of him."
+    },
+    "75": {
+      "translation": [
+        "or to take what remains after a fixed share,",
+        "is a person with this privileged residuary claim."
+      ],
+      "sharh": "A residue can be large, small or zero, depending on the other heirs."
+    },
+    "76": {
+      "translation": [
+        "Examples are the father, grandfather and grandfather’s grandfather,",
+        "and the son, near or far down the line,"
+      ],
+      "sharh": "These are direct-line male relatives whose residuary title arises from their own relationship."
+    },
+    "77": {
+      "translation": [
+        "the brother, brother’s son and paternal uncles,",
+        "and the patron who bestowed freedom,"
+      ],
+      "sharh": "Collateral relatives join the list. The final example derives from manumission in the historical system."
+    },
+    "78": {
+      "translation": [
+        "and likewise their sons along the eligible lines.",
+        "Hear what I tell you,"
+      ],
+      "sharh": "A son in an eligible male line may inherit, but the order of relationship still matters."
+    },
+    "79": {
+      "translation": [
+        "the more distant, alongside the nearer,",
+        "has no portion of inheritance in that rank."
+      ],
+      "sharh": "Compare relatives within the relevant order. A brother comes before a brother’s son."
+    },
+    "80": {
+      "translation": [
+        "A brother or paternal uncle linked through both parents",
+        "comes before one linked through half that kinship."
+      ],
+      "sharh": "Once class and degree match, the stronger full-blood link has priority over the paternal half-blood link."
+    },
+    "81": {
+      "translation": [
+        "A son and a brother with the corresponding women",
+        "make them residuary co-heirs."
+      ],
+      "sharh": "A daughter with a son or an eligible sister with her brother can move from a fixed share to a share of the residue."
+    },
+    "82": {
+      "translation": [
+        "When there are daughters, sisters",
+        "can become residuaries alongside them."
+      ],
+      "sharh": "The daughters retain their fractions. An eligible sister then takes residue in their presence."
+    },
+    "83": {
+      "translation": [
+        "No woman at all is a residuary in her own right",
+        "except one who gave another person freedom."
+      ],
+      "sharh": "The statement concerns a residuary claim in one’s own right. The two preceding verses describe claims gained through others."
+    },
+    "84": {
+      "translation": [
+        "The grandfather is barred from inheritance",
+        "by the father in all three situations."
+      ],
+      "sharh": "A paternal grandfather does not inherit alongside the deceased’s father, whatever form his claim otherwise would have taken."
+    },
+    "85": {
+      "translation": [
+        "Grandmothers on every side are excluded",
+        "by the mother. Grasp this and reason by analogy,"
+      ],
+      "sharh": "The deceased’s own mother stands ahead of all eligible grandmothers."
+    },
+    "86": {
+      "translation": [
+        "and likewise a son’s son by the son.",
+        "Seek no departure from the sound rule."
+      ],
+      "sharh": "The nearer descendant excludes the more distant one in this male line."
+    },
+    "87": {
+      "translation": [
+        "Siblings are excluded by sons",
+        "and by the immediate father, as transmitted,"
+      ],
+      "sharh": "A son or the deceased’s father bars siblings across all three sibling categories."
+    },
+    "88": {
+      "translation": [
+        "or by sons’ sons, however far they descend.",
+        "One and many are alike in this."
+      ],
+      "sharh": "The plural form “sons’ sons” includes a single qualifying descendant."
+    },
+    "89": {
+      "translation": [
+        "A maternal brother is additionally excluded",
+        "by the grandfather. Understand the distinction carefully,"
+      ],
+      "sharh": "The paternal grandfather bars a maternal sibling. Full and paternal siblings face a different rule."
+    },
+    "90": {
+      "translation": [
+        "and by daughters and sons’ daughters,",
+        "whether many or one. Say “teach me more”."
+      ],
+      "sharh": "Even one daughter or eligible son’s daughter excludes a maternal sibling."
+    },
+    "91": {
+      "translation": [
+        "Then sons’ daughters are excluded once",
+        "daughters have taken the two-thirds, young man,"
+      ],
+      "sharh": "When two or more daughters exhaust the collective two-thirds, no fixed complement remains for a son’s daughter."
+    },
+    "92": {
+      "translation": [
+        "unless a male descendant of a son",
+        "makes them residuaries as the scholars describe."
+      ],
+      "sharh": "An eligible male-line grandson can bring the otherwise excluded granddaughters into the residue."
+    },
+    "93": {
+      "translation": [
+        "Similar to them are sisters who",
+        "claim through the closer parental connection,"
+      ],
+      "sharh": "The comparison turns on full sisters exhausting the fixed share available to sisters."
+    },
+    "94": {
+      "translation": [
+        "once they take their full fixed share",
+        "they exclude the grieving paternal half-sisters,"
+      ],
+      "sharh": "The paternal half-sisters’ grief marks the loss of a fixed share. It has no effect on entitlement."
+    },
+    "95": {
+      "translation": [
+        "but should their brother be present",
+        "he makes them residuaries in full effect."
+      ],
+      "sharh": "A paternal half-brother changes his own sisters’ position. They can join him in the residue."
+    },
+    "96": {
+      "translation": [
+        "A brother’s son does not make a woman a residuary",
+        "who is of his generation or closer in kinship."
+      ],
+      "sharh": "A nephew does not give his sister or his aunt a residuary share simply by being present."
+    },
+    "97": {
+      "translation": [
+        "Suppose a husband and mother inherit",
+        "and maternal siblings have secured one-third,"
+      ],
+      "sharh": "Half, a sixth and a third add to the whole estate before the full siblings enter the calculation."
+    },
+    "98": {
+      "translation": [
+        "with full siblings also present,",
+        "and the prescribed shares exhaust the estate,"
+      ],
+      "sharh": "The full siblings include a male who would ordinarily take residue. Here there is no residue left."
+    },
+    "99": {
+      "translation": [
+        "count all these siblings as maternal siblings,",
+        "and treat the father the full siblings share with the deceased as a stone in the sea."
+      ],
+      "sharh": "The full siblings ask the judge to disregard their additional link to the deceased through his father. The maternal link then gives them a share of the third alongside the uterine siblings."
+    },
+    "100": {
+      "translation": [
+        "Divide one-third of the estate among the siblings.",
+        "This is the shared case."
+      ],
+      "sharh": "The shared third is divided head by head, including the full siblings, without doubling a male’s portion."
+    },
+    "101": {
+      "translation": [
+        "Now we begin what we intended",
+        "on the grandfather and siblings, as promised."
+      ],
+      "sharh": "This resumes the question deferred in the list of fixed shares."
+    },
+    "102": {
+      "translation": [
+        "Lend your ear to what I say",
+        "and gather every detail of the wording."
+      ],
+      "sharh": "The grandfather’s options change when other share-holders are present. A single condition can change the arithmetic."
+    },
+    "103": {
+      "translation": [
+        "Know that the grandfather has several situations.",
+        "I shall set them out in turn,"
+      ],
+      "sharh": "The chapter assumes that the deceased’s father is absent. The competing siblings are full or paternal."
+    },
+    "104": {
+      "translation": [
+        "in which he shares with siblings",
+        "when division does not work to his disadvantage."
+      ],
+      "sharh": "Treat the grandfather as one brother, then compare that outcome with his protected alternative."
+    },
+    "105": {
+      "translation": [
+        "Sometimes he takes a full third,",
+        "when sharing would bring him below it,"
+      ],
+      "sharh": "With three brothers, sharing as a fourth brother would give the grandfather a quarter. A third is better."
+    },
+    "106": {
+      "translation": [
+        "provided there is no holder of a fixed share.",
+        "Let that explanation settle the question,"
+      ],
+      "sharh": "The third in the preceding example is a third of the entire estate."
+    },
+    "107": {
+      "translation": [
+        "and sometimes he takes a third of the remainder",
+        "after the recipients of prescribed portions,"
+      ],
+      "sharh": "Once someone else takes a fraction, a third of the residue becomes one of the grandfather’s options."
+    },
+    "108": {
+      "translation": [
+        "when sharing with the others",
+        "would bring him below that amount,"
+      ],
+      "sharh": "As sibling numbers increase, treating the grandfather as one brother can give him progressively less."
+    },
+    "109": {
+      "translation": [
+        "and sometimes he takes a sixth of the estate.",
+        "He never goes below that as his starting entitlement."
+      ],
+      "sharh": "One-sixth of the whole estate is compared with the two other options. General proportional adjustments can still affect actual receipts."
+    },
+    "110": {
+      "translation": [
+        "When he shares with female siblings,",
+        "he counts as one brother in portion and treatment,"
+      ],
+      "sharh": "For purposes of the comparison, the grandfather counts as two female units."
+    },
+    "111": {
+      "translation": [
+        "except regarding the mother, whom he does not reduce.",
+        "Her third of the estate stays with her,"
+      ],
+      "sharh": "The grandfather counts as a brother for sharing, but cannot be counted as a second sibling merely to reduce the mother’s third."
+    },
+    "112": {
+      "translation": [
+        "Count paternal half-siblings when making the numbers,",
+        "and leave maternal siblings out with grandfathers,"
+      ],
+      "sharh": "Counting paternal half-siblings can affect the grandfather’s comparison even if they later receive nothing."
+    },
+    "113": {
+      "translation": [
+        "and after counting, apply to the siblings",
+        "the rules they would face without the grandfather."
+      ],
+      "sharh": "Counting someone for the grandfather’s calculation does not settle who ultimately keeps the siblings’ balance."
+    },
+    "114": {
+      "translation": [
+        "Exclude brothers’ sons in the presence of grandfathers,",
+        "a just ruling with clear guidance."
+      ],
+      "sharh": "A nephew cannot take his father’s place in this special sharing arrangement."
+    },
+    "115": {
+      "translation": [
+        "A sister receives no fixed share alongside the grandfather,",
+        "except in one case completed by"
+      ],
+      "sharh": "Normally the sister does not receive her ordinary fixed fraction alongside this grandfather. The exception follows."
+    },
+    "116": {
+      "translation": [
+        "a husband and a mother, completing its parties.",
+        "Mark it. The learned are their community’s best,"
+      ],
+      "sharh": "The four survivors are a husband, a mother, a paternal grandfather and a qualifying sister."
+    },
+    "117": {
+      "translation": [
+        "it is known, friend, as the Akdariyya,",
+        "and deserves to be well known,"
+      ],
+      "sharh": "In the Akdariyya the initial shares exceed the estate. After adjusting them, the grandfather’s and sister’s portions are pooled and divided between them two to one."
+    },
+    "118": {
+      "translation": [
+        "assign her half and the grandfather one-sixth,",
+        "until the case rises with all its fixed shares,"
+      ],
+      "sharh": "The initial claims are three, two, three and one units against a base of six. Their sum raises the base to nine."
+    },
+    "119": {
+      "translation": [
+        "then bring the two back to sharing",
+        "as before. Remember it and thank the one who versified it."
+      ],
+      "sharh": "The grandfather and sister pool their four ninths in a two-to-one division. Out of 27 the husband gets 9, mother 6, grandfather 8 and sister 4."
+    },
+    "120": {
+      "translation": [
+        "If you wish to know the arithmetic",
+        "that will guide you to a correct result,"
+      ],
+      "sharh": "The problem now is how to express the legal fractions in whole units."
+    },
+    "121": {
+      "translation": [
+        "and know division in detail,",
+        "learning to correct the numbers and establish a base,"
+      ],
+      "sharh": "First choose a common base for the fractions. Enlarge it if the heirs cannot divide their group’s units evenly."
+    },
+    "122": {
+      "translation": [
+        "derive the bases for the cases,",
+        "and keep them firmly in memory."
+      ],
+      "sharh": "A learner must recognise which denominator a given collection of fractions requires."
+    },
+    "123": {
+      "translation": [
+        "There are seven original bases.",
+        "Three of them may be raised,"
+      ],
+      "sharh": "The list concerns starting denominators. Only three can face claims that together exceed the base."
+    },
+    "124": {
+      "translation": [
+        "and four further bases complete the count.",
+        "No proportional reduction or breach comes upon them."
+      ],
+      "sharh": "The four smaller-pattern bases are 2, 3, 4 and 8. Their prescribed shares do not overrun the whole."
+    },
+    "125": {
+      "translation": [
+        "A sixth is one unit out of six,",
+        "and a third and a quarter can both be reckoned in twelfths."
+      ],
+      "sharh": "Twelve gives four units for a third and three for a quarter."
+    },
+    "126": {
+      "translation": [
+        "When an eighth is combined with a sixth,",
+        "the true base you are looking for is"
+      ],
+      "sharh": "The number sought is divisible by both eight and six."
+    },
+    "127": {
+      "translation": [
+        "four followed by twenty.",
+        "All who calculate know it."
+      ],
+      "sharh": "Twenty-four supplies three units for one-eighth and four for one-sixth."
+    },
+    "128": {
+      "translation": [
+        "These three bases",
+        "rise when the prescribed shares together exceed the estate."
+      ],
+      "sharh": "The three bases are 6, 12 and 24. If a woman leaves a husband and two full sisters, his half takes three units out of six and their two-thirds takes four. The base rises to seven."
+    },
+    "129": {
+      "translation": [
+        "Six may reach the full ten",
+        "in a well-known case,"
+      ],
+      "sharh": "Ten is the upper endpoint for a base of six. Intermediate values occur in other cases."
+    },
+    "130": {
+      "translation": [
+        "and the next base follows it",
+        "rising to odd totals up to seventeen."
+      ],
+      "sharh": "The possible raised bases here are 13, 15 and 17."
+    },
+    "131": {
+      "translation": [
+        "and the third number can rise",
+        "by one-eighth of itself. Act on what I say."
+      ],
+      "sharh": "Twenty-four increases by three. Twenty-seven becomes the adjusted denominator."
+    },
+    "132": {
+      "translation": [
+        "A half with the residue, or two halves,",
+        "has two as its base in their calculation."
+      ],
+      "sharh": "A share of one-half is one unit of two. The other unit can be a second half or the residue."
+    },
+    "133": {
+      "translation": [
+        "A third can be taken from three,",
+        "and a quarter is conventionally taken from four,"
+      ],
+      "sharh": "There is no reason to enlarge a denominator when the fractions already fit."
+    },
+    "134": {
+      "translation": [
+        "and an eighth comes from eight.",
+        "These are the second group of bases,"
+      ],
+      "sharh": "Eight completes the group introduced as unaffected by proportional reduction."
+    },
+    "135": {
+      "translation": [
+        "which are never raised for excess claims. Know this,",
+        "then correct where necessary and divide,"
+      ],
+      "sharh": "A base can need multiplication for equal division among people even where total claims do not exceed the estate."
+    },
+    "136": {
+      "translation": [
+        "and if the original base divides correctly,",
+        "sparing yourself a longer calculation is a gain."
+      ],
+      "sharh": "When each group already divides its units evenly there is no second multiplication."
+    },
+    "137": {
+      "translation": [
+        "Give everyone their units from the base,",
+        "whether the shares fit or the base has risen,"
+      ],
+      "sharh": "A numerically unchanged share can represent a smaller fraction after the base is raised."
+    },
+    "138": {
+      "translation": [
+        "and if you see that the units do not divide",
+        "among the heirs, follow the procedure laid down,"
+      ],
+      "sharh": "A collective share of two units, for example, cannot be divided evenly among three people using whole units."
+    },
+    "139": {
+      "translation": [
+        "seek the shorter calculation",
+        "using the reduced factor and multiplication to avoid error,"
+      ],
+      "sharh": "Divide the number of heirs in the group by its greatest common divisor with their allotted units. The quotient is the smallest multiplier that gives each heir a whole number of units."
+    },
+    "140": {
+      "translation": [
+        "reduce the matching number to its quotient,",
+        "and multiply that into the base. Then you have the skill,"
+      ],
+      "sharh": "With six people sharing four units, the common factor is two. Multiplying the base by three makes their shares integral."
+    },
+    "141": {
+      "translation": [
+        "whether there is one group or more,",
+        "follow the sound method and leave wrangling aside."
+      ],
+      "sharh": "With several groups, their individual correction factors must also be combined."
+    },
+    "142": {
+      "translation": [
+        "When fractions arise in several classes,",
+        "the calculators treat their relations as"
+      ],
+      "sharh": "The comparison is now between the numbers required by the different groups."
+    },
+    "143": {
+      "translation": [
+        "falling into four categories",
+        "familiar to the practised calculator,"
+      ],
+      "sharh": "The four relations are different routes to a common multiple."
+    },
+    "144": {
+      "translation": [
+        "equal numbers, then unequal numbers where one divides the other,",
+        "then numbers sharing a common factor,"
+      ],
+      "sharh": "Two and four illustrate containment. Four and six share two while neither contains the other."
+    },
+    "145": {
+      "translation": [
+        "and fourth, the relatively prime and distinct.",
+        "An expert can explain them in detail,"
+      ],
+      "sharh": "Three and four illustrate this last case. Their common multiple must include both in full."
+    },
+    "146": {
+      "translation": [
+        "take one of two equal numbers",
+        "and take the larger of two where one contains the other,"
+      ],
+      "sharh": "Two fours require four. Two and eight require eight."
+    },
+    "147": {
+      "translation": [
+        "multiply the reduced part of one by the other when they share a factor.",
+        "Follow this straight course,"
+      ],
+      "sharh": "For four and six, divide six by their common factor two, then multiply three by four."
+    },
+    "148": {
+      "translation": [
+        "and take the whole of one relatively prime number",
+        "and multiply by the other, without cutting corners,"
+      ],
+      "sharh": "Coprime group sizes require their full product."
+    },
+    "149": {
+      "translation": [
+        "that gives the multiplier of the shares. Remember it,",
+        "and take care not to stray from it,"
+      ],
+      "sharh": "The multiplier applies to every old unit, so the relative entitlements stay the same."
+    },
+    "150": {
+      "translation": [
+        "multiply it by the original base",
+        "and count up all that combines and results,"
+      ],
+      "sharh": "Multiplying the base gives the corrected total. The individual allocations should add back to it."
+    },
+    "151": {
+      "translation": [
+        "then divide it. The division now works exactly,",
+        "as anyone, foreign or eloquent, can see."
+      ],
+      "sharh": "Whole-number arithmetic makes the result checkable irrespective of the calculator’s command of Arabic."
+    },
+    "152": {
+      "translation": [
+        "These are general rules of arithmetic",
+        "on whose pattern particular cases are worked,"
+      ],
+      "sharh": "A fresh estate has different people and numbers, while the calculation follows the same relations."
+    },
+    "153": {
+      "translation": [
+        "without needless length or a forced path.",
+        "Take the explanation as sufficient,"
+      ],
+      "sharh": "The next problem links two distributions."
+    },
+    "154": {
+      "translation": [
+        "and if another heir dies before division,",
+        "correct the first calculation and find that person’s share,"
+      ],
+      "sharh": "The second deceased person survived the first and inherited, even though the estate had not yet been distributed."
+    },
+    "155": {
+      "translation": [
+        "set up another calculation for that person",
+        "as the earlier explanation showed,"
+      ],
+      "sharh": "The second estate has its own set of heirs and starting denominator."
+    },
+    "156": {
+      "translation": [
+        "and if that share does not divide by the second base,",
+        "return to the common-factor method as prescribed,"
+      ],
+      "sharh": "Compare the units the second person inherited with the base needed to share them among that person’s heirs."
+    },
+    "157": {
+      "translation": [
+        "if you find the base shares a factor with those units,",
+        "take its reduced part in full,"
+      ],
+      "sharh": "Divide the base of the second estate by its greatest common divisor with the units the second deceased inherited from the first. The quotient is the smallest multiplier needed for the first base."
+    },
+    "158": {
+      "translation": [
+        "multiply that into the first base, or multiply the whole second base",
+        "if there is no common factor,"
+      ],
+      "sharh": "The first base is enlarged just enough to accommodate the second distribution."
+    },
+    "159": {
+      "translation": [
+        "Multiply each original share by the entire second base",
+        "or by its reduced part, as appropriate,"
+      ],
+      "sharh": "Surviving heirs from the first estate must have their units scaled by the same multiplier as its base."
+    },
+    "160": {
+      "translation": [
+        "and multiply the second heirs’ units by those inherited units",
+        "or their reduced part. That completes it,"
+      ],
+      "sharh": "The multiplier for the second heirs comes from the first estate’s allocation to their predecessor."
+    },
+    "161": {
+      "translation": [
+        "this is the method of successive estates.",
+        "Climb by it to a high rung of skill."
+      ],
+      "sharh": "The same process can be repeated when further heirs survive and die in succession."
+    },
+    "162": {
+      "translation": [
+        "If among those entitled to property",
+        "is an intersex heir whose classification remains uncertain,"
+      ],
+      "sharh": "The historical legal category concerns a case where the person’s share would differ under the two classifications used in the calculation."
+    },
+    "163": {
+      "translation": [
+        "give each heir the smaller share that is certain,",
+        "and the right division will be clear to you."
+      ],
+      "sharh": "Work out the shares under both classifications. Each heir receives the smaller amount, which is due to them in either case. Hold the balance until the uncertainty is resolved."
+    },
+    "164": {
+      "translation": [
+        "Apply the same rule to a missing heir,",
+        "whether male or female."
+      ],
+      "sharh": "Calculate the other heirs’ shares twice, once assuming the missing heir is alive and once assuming the heir has died. Pay each the lesser amount and hold the rest until the missing person’s fate is known."
+    },
+    "165": {
+      "translation": [
+        "Likewise when a woman is carrying a possible heir,",
+        "Build on certainty and the smaller amount."
+      ],
+      "sharh": "Distribute only the amount certain to be due and reserve the balance until the birth. The widow of a son who died before his father may be carrying that father’s grandchild, although she herself has no share in his estate."
+    },
+    "166": {
+      "translation": [
+        "If people die in a collapse or a drowning,",
+        "or an event overtakes them all, such as a fire,"
+      ],
+      "sharh": "A common disaster creates a different problem from two deaths known to have occurred in sequence."
+    },
+    "167": {
+      "translation": [
+        "and no one knows who died first,",
+        "do not have one dead person inherit from another,"
+      ],
+      "sharh": "No survivor among the victims can be established. Their shares must not be transferred back and forth on a guess."
+    },
+    "168": {
+      "translation": [
+        "treat them, in this respect, like strangers.",
+        "That is the sound and proper ruling,"
+      ],
+      "sharh": "Their kinship still exists. For this distribution, each estate passes to its own known survivors."
+    },
+    "169": {
+      "translation": [
+        "We have now spoken on what we intended",
+        "of dividing inheritance, as we have explained,"
+      ],
+      "sharh": "Al-Rahbi returns to the task set out in the opening after reaching the limits of calculation under uncertainty."
+    },
+    "170": {
+      "translation": [
+        "by hints and indications,",
+        "condensed in the briefest terms."
+      ],
+      "sharh": "The condensed line is designed for retention. Working an actual case brings out its implicit conditions."
+    },
+    "171": {
+      "translation": [
+        "Praise belongs to God for completion,",
+        "abundant praise enduring always."
+      ],
+      "sharh": "The work has an end, while the praise is meant to continue."
+    },
+    "172": {
+      "translation": [
+        "I ask Him to pardon shortcomings",
+        "and grant the best that we hope for in our final return,"
+      ],
+      "sharh": "The reciter’s “I ask” broadens to “we hope”. The petition looks beyond the work’s completion."
+    },
+    "173": {
+      "translation": [
+        "to forgive the sins that have been",
+        "and cover the faults that brought disgrace,"
+      ],
+      "sharh": "Kana, “has been”, and shana, “brought disgrace”, make a close pair in sound with different meanings."
+    },
+    "174": {
+      "translation": [
+        "and the finest blessings and salutations",
+        "upon the chosen and generous Prophet,"
+      ],
+      "sharh": "The closing blessing follows the poet’s petition for pardon."
+    },
+    "175": {
+      "translation": [
+        "Muhammad, best of humankind, the last to follow,",
+        "and his radiant family, possessors of noble qualities,"
+      ],
+      "sharh": "Al-Aqib evokes the Prophet coming at the end of the prophetic succession."
+    },
+    "176": {
+      "translation": [
+        "and his distinguished, upright companions,",
+        "the elect, the great, the good."
+      ],
+      "sharh": "This is al-Rahbi’s ending. After a spoken introduction the recording turns to a supplement by Abd Allah ibn Salih al-Khulayfi."
+    },
+    "177": {
+      "translation": [
+        "If the assigned fractions leave part of the estate",
+        "and there is no residuary entitled to it,"
+      ],
+      "sharh": "Al-Khulayfi begins with an estate in which collective fixed claims leave a surplus and there is no residuary heir."
+    },
+    "178": {
+      "translation": [
+        "return it to claimants other than the two spouses,",
+        "to all eligible holders of a fixed share, without doubt,"
+      ],
+      "sharh": "The surplus goes back proportionately to eligible kin with fixed fractions. A spouse keeps the prescribed marital portion."
+    },
+    "179": {
+      "translation": [
+        "give them the number of their units",
+        "from a base of six throughout,"
+      ],
+      "sharh": "Halves, thirds and sixths can be expressed on a common base of six. The units actually claimed supply the reduced total."
+    },
+    "180": {
+      "translation": [
+        "if they belong to different classes. Otherwise",
+        "their base is seen from the number of heads,"
+      ],
+      "sharh": "Equal claimants of one class divide head by head. With different classes, preserve the proportions of their fixed shares."
+    },
+    "181": {
+      "translation": [
+        "If one spouse is with them, establish",
+        "a separate base for each side, two bases,"
+      ],
+      "sharh": "Calculate the spouse’s entitlement first, then determine how to divide what remains among the relatives."
+    },
+    "182": {
+      "translation": [
+        "and use multiplication and correction",
+        "as needed, following familiar methods,"
+      ],
+      "sharh": "A common multiplier can combine the spouse’s units and the relatives’ adjusted units into one calculation."
+    },
+    "183": {
+      "translation": [
+        "If there is no blood heir with a fixed share and no residuary,",
+        "assign the inheritance to the distant kindred, as these jurists prescribe."
+      ],
+      "sharh": "Distant kindred include a daughter’s children. Under the rule taught here, when there is no qualifying blood heir with a fixed share and no residuary, the surviving spouse takes the fixed spousal share and the distant kindred take the balance."
+    },
+    "184": {
+      "translation": [
+        "put them in the place of those through whom they connect,",
+        "in inheritance and exclusion. Thus these jurists rule."
+      ],
+      "sharh": "The appendix follows the jurists who use representation. Each relative stands in the place of the person through whom they are related. If a spouse survives with distant kindred alone, the spouse receives the fixed share and the kindred divide the rest by representation. Al-Rawi also describes the school that gives priority according to degree of kinship."
+    },
+    "185": {
+      "translation": [
+        "as a daughter’s daughter excludes a maternal brother’s daughter,",
+        "and a paternal aunt excludes a paternal uncle’s daughter,"
+      ],
+      "sharh": "The recording explicitly gives the maternal brother’s daughter, who represents her father and is excluded by the represented daughter. In the second example, the aunt represents the deceased’s father."
+    },
+    "186": {
+      "translation": [
+        "but males in this inheritance",
+        "are like females when the class of connection is the same,"
+      ],
+      "sharh": "The supplement specifies equal treatment within the same class of connection under this rule for more distant kin."
+    },
+    "187": {
+      "translation": [
+        "accept this verse from me, and may you be guided.",
+        "Memorise it and say, “My Lord, increase me in knowledge.”"
+      ],
+      "sharh": "Al-Khulayfi closes his own supplement with the prayer for increased knowledge from Qur'an 20:114."
+    }
+  },
+  "words": {
+    "6.1.4": {
+      "word": "زَيدِ",
+      "head": "زَيد",
+      "meaning": "Zayd ibn Thabit, a Companion known for his knowledge of inheritance and for writing down revelation."
+    },
+    "11.2.1": {
+      "word": "أَفرَضُكُم",
+      "head": "أَفرَض",
+      "root": "ف ر ض",
+      "meaning": "Most knowledgeable about prescribed inheritance shares. The poet says “among you”, whereas al-Tirmidhi’s report says “among them”."
+    },
+    "15.1.3": {
+      "word": "وَولاءٌ",
+      "head": "وَلاء",
+      "root": "و ل ي",
+      "meaning": "Wala', the historical tie of inheritance arising when a person freed another from slavery."
+    },
+    "17.1.1": {
+      "word": "رِقٌّ",
+      "head": "رِقّ",
+      "root": "ر ق ق",
+      "meaning": "Riqq, the historical legal status of enslavement listed here among impediments to inheritance."
+    },
+    "21.1.3": {
+      "word": "المُدلي",
+      "head": "مُدلٍ",
+      "root": "د ل و",
+      "meaning": "Connected through an intervening relative. Here the nephew’s father is a full or paternal brother."
+    },
+    "22.1.1": {
+      "word": "وَالعَمُّ",
+      "head": "العَمّ",
+      "root": "ع م م",
+      "meaning": "Paternal uncle here means the deceased’s father’s full brother or paternal half-brother."
+    },
+    "27.2.1": {
+      "word": "فَرضٌ",
+      "head": "فَرض",
+      "root": "ف ر ض",
+      "meaning": "Fard, a prescribed fractional share of an estate."
+    },
+    "27.2.2": {
+      "word": "وَتَعصيبٌ",
+      "head": "تَعصيب",
+      "root": "ع ص ب",
+      "meaning": "Ta'sib, inheriting the residue after fixed shares or the whole estate in the absence of prior claimants."
+    },
+    "33.2.4": {
+      "word": "مُعَصِّبِ",
+      "head": "مُعَصِّب",
+      "root": "ع ص ب",
+      "meaning": "Mu'assib, a relative whose presence changes another heir’s fixed claim into a claim on residue."
+    },
+    "42.2.3": {
+      "word": "فَاعمَل",
+      "head": "اِعمَل",
+      "root": "ع م ل",
+      "meaning": "Apply this rule when dividing the estate. The reciter says فاعمل. The combined text on p. 12 and al-Rawi on p. 116 give فاحكم, “give judgment by this rule”."
+    },
+    "46.2.2": {
+      "word": "الباقي",
+      "root": "ب ق ي",
+      "meaning": "The remainder after the spouse’s share. This is the base for the mother’s third in the two Umariyya cases."
+    },
+    "48.1.2": {
+      "word": "لِلاثنَينِ",
+      "head": "اِثنان",
+      "meaning": "For the two maternal half-brothers. The reciter includes the definite article, as does al-Rawi on p. 116. The combined text on p. 14 has لاثنين, “for two”."
+    },
+    "48.2.2-3": {
+      "word": "وَلَدِ الأُمِّ",
+      "head": "وَلَد الأُمّ",
+      "meaning": "Walad al-umm, maternal half-siblings who share only the deceased’s mother."
+    },
+    "50.2.5": {
+      "word": "المَسطورُ",
+      "head": "مَسطور",
+      "root": "س ط ر",
+      "meaning": "Written or recorded. Here the reference is to the rule set down in scripture. Both continuous transcripts spell it mastur, “hidden”. The short acoustic comparison ties the two readings, and the reader follows the print."
+    },
+    "52.1.2-3": {
+      "word": "بِنتُ الأَبِ",
+      "head": "بِنت الأَب",
+      "meaning": "The father’s daughter here means the deceased’s paternal half-sister."
+    },
+    "67.1.3-4": {
+      "word": "قُربى لِأُمٍّ",
+      "head": "قُربى لِأُمّ",
+      "meaning": "The nearer maternal grandmother, for example the mother’s mother. In this example she excludes the more remote father’s father’s mother."
+    },
+    "68.2.5": {
+      "word": "مَنصوصانِ",
+      "head": "مَنصوص",
+      "root": "ن ص ص",
+      "meaning": "Explicitly recorded. The commentary reports two positions attributed to al-Shafi'i, with an alternative classification as two views within his school."
+    },
+    "69.1.1-2": {
+      "word": "لا تَسقُطُ",
+      "head": "لا تَسقُط",
+      "meaning": "“Is not excluded.” Both prints retain the negative. At speed its vowel is hard to distinguish, but a command to exclude would reverse this ruling."
+    },
+    "71.1.3-4": {
+      "word": "بِذاتِ القُربِ",
+      "head": "ذات القُرب",
+      "meaning": "The nearer grandmother. Here the comparison is between two grandmothers on the same side of the family."
+    },
+    "77.2.3-4": {
+      "word": "ذي الإِنعامِ",
+      "head": "ذو الإِنعام",
+      "meaning": "“The benefactor”, an epithet of the person who granted freedom. Dhi is the genitive form of dhu, agreeing with the preceding description."
+    },
+    "82.2.3": {
+      "word": "مُعَصَّباتُ",
+      "head": "مُعَصَّبات",
+      "root": "ع ص ب",
+      "meaning": "Residuaries alongside others, here sisters taking residue in the presence of eligible daughters."
+    },
+    "99.2.3-5": {
+      "word": "حَجَراً في اليَمِّ",
+      "head": "حَجَراً في اليَمّ",
+      "meaning": "“A stone in the sea”, an image for setting aside the full siblings’ extra paternal link to the deceased."
+    },
+    "100.2.3": {
+      "word": "المُشتَرَكَه",
+      "head": "المُشتَرَكَة",
+      "root": "ش ر ك",
+      "meaning": "The shared case, in which the uterine siblings and full siblings divide one third together. Al-Turki pronounces the t. Al-Rawi prints al-mushtaraka with a fatha on the r (p. 119). The combined edition prints al-musharraka with a doubled r (p. 23)."
+    },
+    "104.1.1": {
+      "word": "يُقاسِمُ",
+      "head": "قاسَمَ",
+      "root": "ق س م",
+      "meaning": "Shares with them. In this calculation the paternal grandfather counts as a brother when his portion alongside the siblings is worked out."
+    },
+    "112.1.4-5": {
+      "word": "لَدى الأَعدادِ",
+      "head": "لَدى الأَعداد",
+      "meaning": "When counting siblings to determine the grandfather’s share, paternal half-siblings are included."
+    },
+    "117.1.4": {
+      "word": "بِالأَكدَرِيَّه",
+      "head": "الأَكدَرِيَّة",
+      "meaning": "Akdariyya, the case of a husband, mother, paternal grandfather and sister, ultimately divided into 27 units."
+    },
+    "118.2.2": {
+      "word": "تَعولَ",
+      "head": "عالَ",
+      "root": "ع و ل",
+      "meaning": "Rises by awl, increasing the denominator when the prescribed claims exceed the estate."
+    },
+    "119.1.4": {
+      "word": "المُقاسَمَه",
+      "head": "المُقاسَمَة",
+      "root": "ق س م",
+      "meaning": "Muqasama, sharing a pool. Here the grandfather’s and sister’s adjusted portions are pooled and redistributed two to one."
+    },
+    "121.2.2": {
+      "word": "التَّصحيحَ",
+      "head": "التَّصحيح",
+      "root": "ص ح ح",
+      "meaning": "Tashih, scaling up the base until each group’s units divide evenly among its members."
+    },
+    "121.2.3": {
+      "word": "وَالتَّأصيلا",
+      "head": "التَّأصيل",
+      "root": "أ ص ل",
+      "meaning": "Ta'sil, establishing a common base for the prescribed fractions."
+    },
+    "128.2.3": {
+      "word": "فُروضُها",
+      "head": "فُروض",
+      "root": "ف ر ض",
+      "meaning": "Furud, the heirs’ prescribed shares. The reciter says فروعها, “its branches”. Both the combined text on p. 28 and al-Rawi on p. 121 give فروضها. The base rises when the units due for those shares exceed it."
+    },
+    "130.2.3": {
+      "word": "أَفراداً",
+      "head": "فَرد",
+      "root": "ف ر د",
+      "meaning": "Odd numbers. An original base of twelve can rise to thirteen, fifteen or seventeen."
+    },
+    "139.2.1": {
+      "word": "بِالوِفقِ",
+      "head": "وِفق",
+      "root": "و ف ق",
+      "meaning": "Wifq, the number of heirs divided by its greatest common divisor with the group’s units. With six heirs and four units, it is three."
+    },
+    "144.1.4": {
+      "word": "مُناسِبُ",
+      "head": "مُناسِب",
+      "root": "ن س ب",
+      "meaning": "Here one of two unequal numbers divides the other exactly, as three divides nine."
+    },
+    "144.2.2": {
+      "word": "مُوافِقٌ",
+      "head": "مُوافِق",
+      "root": "و ف ق",
+      "meaning": "Here two numbers have a common factor greater than one and neither divides the other, as with four and six."
+    },
+    "145.1.2": {
+      "word": "المُبايِنُ",
+      "head": "المُبايِن",
+      "root": "ب ي ن",
+      "meaning": "Mubayin, relatively prime to the other number."
+    },
+    "149.1.2-3": {
+      "word": "جُزءُ السَّهمِ",
+      "head": "جُزء السَّهم",
+      "meaning": "Juz' al-sahm, the multiplier by which each original unit is scaled."
+    },
+    "157.2.3": {
+      "word": "وَفقَها",
+      "head": "وَفق",
+      "root": "و ف ق",
+      "meaning": "The second estate’s base divided by its greatest common divisor with the units inherited by the second deceased in the first estate."
+    },
+    "161.1.3": {
+      "word": "المُناسَخَه",
+      "head": "المُناسَخَة",
+      "root": "ن س خ",
+      "meaning": "Munasakha, successive inheritance where one heir dies before the first estate is distributed."
+    },
+    "162.2.1": {
+      "word": "خُنثى",
+      "root": "خ ن ث",
+      "meaning": "Khuntha, a historical legal classification for an intersex person whose applicable inheritance share is uncertain."
+    },
+    "163.2.4": {
+      "word": "المُبينِ",
+      "head": "مُبين",
+      "root": "ب ي ن",
+      "meaning": "Clear or evident. The adjective describes the entitlement in this division, the amount due to each heir under either assumption. The reciter and both editions give المبين (combined text, p. 35, and al-Rawi, p. 123)."
+    },
+    "164.1.3": {
+      "word": "المَفقودِ",
+      "head": "المَفقود",
+      "root": "ف ق د",
+      "meaning": "Mafqud, a missing person whose survival or death has not been established."
+    },
+    "164.2.1-5": {
+      "word": "إِن ذَكَراً يَكونُ أَو أُنثى",
+      "meaning": "Whether the missing heir is male or female. The reciter says يكون and goes directly from أو to أنثى. The combined text on p. 35 and al-Rawi on p. 123 read إن ذكراً كان أو هو أنثى, with the past tense and an explicit pronoun."
+    },
+    "167.2.3": {
+      "word": "زاهِقاً",
+      "head": "زاهِق",
+      "root": "ز ه ق",
+      "meaning": "Someone who has died, here one of several victims of the same disaster."
+    },
+    "168.1.3": {
+      "word": "أَجانِبُ",
+      "head": "أَجنَبِيّ",
+      "root": "ج ن ب",
+      "meaning": "Unrelated people. When the order of deaths is unknown, the victims do not inherit from one another. Each can still leave an estate to surviving relatives."
+    },
+    "172.1.1": {
+      "word": "أَسأَلُهُ",
+      "head": "سَأَلَ",
+      "root": "س أ ل",
+      "meaning": "“I ask Him.” Al-Turki uses the singular, while both printed witnesses have “we ask Him”."
+    },
+    "173.2.3": {
+      "word": "شانَ",
+      "root": "ش ي ن",
+      "meaning": "Disgraced or marred, forming a sound-pair with kana, “has been”, in the first half."
+    },
+    "176.1.2": {
+      "word": "الأَماجِدِ",
+      "head": "الأَماجِد",
+      "root": "م ج د",
+      "meaning": "The distinguished or noble. The reciter and combined matn agree. Al-Rawi prints “the excellent” here."
+    },
+    "176.2.1-3": {
+      "word": "الصَّفوةِ الأَكابِرِ الأَخيارِ",
+      "head": "الصَّفوَة الأَكابِر الأَخيار",
+      "meaning": "“The elect, the great, the good.” Al-Rawi’s appendix instead gives “the elect, the distinguished, the upright”."
+    },
+    "177.2.3": {
+      "word": "عاصِبٌ",
+      "head": "عاصِب",
+      "root": "ع ص ب",
+      "meaning": "Asib, a residuary heir. The reciter uses the masculine form. The combined print on p. 38 has asiba."
+    },
+    "178.1.1": {
+      "word": "فَرُدَّهُ",
+      "head": "رُدَّ",
+      "root": "ر د د",
+      "meaning": "Return the surplus proportionately to eligible fixed-share relatives when there is no residuary heir."
+    },
+    "183.2.2-3": {
+      "word": "ذَوي الأَرحامِ",
+      "head": "ذَوو الأَرحام",
+      "meaning": "Dhawi al-arham, blood relatives outside the usual fixed-share and residuary classes."
+    },
+    "184.1.1": {
+      "word": "نَزِّلهُمُ",
+      "head": "نَزِّل",
+      "root": "ن ز ل",
+      "meaning": "Treat each relative as standing in the place of the person through whom they connect to the deceased."
+    },
+    "185.1.4-6": {
+      "word": "بِنتَ اِبنِ أُمٍّ",
+      "head": "بِنت اِبن أُمّ",
+      "meaning": "The daughter of a maternal half-brother. In the sung reading she represents her father. The combined print omits the second “daughter” and names the maternal brother himself as the excluded party."
+    },
+    "185.2.1": {
+      "word": "وَعَمَّةٍ",
+      "head": "عَمَّة",
+      "root": "ع م م",
+      "meaning": "A paternal aunt. Under representation she stands for the father. The paternal uncle’s daughter stands for that uncle, whom the father excludes."
+    }
+  }
+}

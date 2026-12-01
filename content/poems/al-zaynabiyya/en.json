@@ -1,0 +1,589 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Zaynabiyya",
+  "intro": "Mishary Alafasy begins after the opening about Zaynab, with youth already past. His selection of forty-seven bayts moves from the reckoning of one life to the choice of friends, the danger of loose talk and the search for a livelihood. The release credits the words to Salih ibn Abd al-Quddus, whose collected poetry includes the work. Another recension circulated under Ali ibn Abi Talib’s name.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Leave youthful folly. Its time has passed you by.",
+        "Practise restraint. The sweetest part of life is gone."
+      ],
+      "sharh": "The recording begins after the encounter with Zaynab that gives the poem its name. Youth is already in the past when the speaker addresses his listener."
+    },
+    "2": {
+      "translation": [
+        "Youth is gone and will never return.",
+        "Grey hair has come. Where can you escape it?"
+      ],
+      "sharh": "The departure of youth and the arrival of grey hair seem like two people crossing at a door. Only the newcomer can now be seen."
+    },
+    "3": {
+      "translation": [
+        "Leave what happened in your youthful days.",
+        "Remember your sins and weep for them, sinner."
+      ],
+      "sharh": "He asks his listener to make two different uses of the past, giving up its old habits and recalling what needs repentance."
+    },
+    "4": {
+      "translation": [
+        "Remember the close examination of your account.",
+        "What you have earned must be counted and written down."
+      ],
+      "sharh": "The reckoning is imagined as an audit close enough to reach each individual action. Nothing earned drops out of the total."
+    },
+    "5": {
+      "translation": [
+        "The two angels remembered what you forgot.",
+        "They recorded it while you were busy playing."
+      ],
+      "sharh": "The two recording angels continue their work even as the person they observe loses himself in play."
+    },
+    "6": {
+      "translation": [
+        "The spirit within you is a trust you were given.",
+        "You will return it unwillingly and be dispossessed."
+      ],
+      "sharh": "A deposit belongs to its owner even while another person holds it. Death becomes the moment the trust falls due."
+    },
+    "7": {
+      "translation": [
+        "This deceptive world for which you strive",
+        "is a house whose contents pass away."
+      ],
+      "sharh": "A house promises a settled place. Examining what it contains reveals only goods that slip away."
+    },
+    "8": {
+      "translation": [
+        "Know that night and day alike",
+        "are where our breaths are counted and reckoned."
+      ],
+      "sharh": "Time is measured at the scale of each breath. The repeated counting verbs recall the earlier reckoning of actions."
+    },
+    "9": {
+      "translation": [
+        "All you have amassed and left behind",
+        "will surely be plundered after your death."
+      ],
+      "sharh": "Accumulation takes a lifetime, while possession ends at a stroke. Plunder describes the loss from the dead owner’s point of view."
+    },
+    "10": {
+      "translation": [
+        "Perish the house whose ease cannot last,",
+        "whose lofty buildings will soon fall to ruin."
+      ],
+      "sharh": "The warning moves outside the house. Even the imposing structure that once contained those comforts is due to collapse."
+    },
+    "11": {
+      "translation": [
+        "Listen, and may you be guided, to advice offered",
+        "by a good man, tried and sincerely concerned for others."
+      ],
+      "sharh": "A brief blessing softens the imperative. Experience and concern for other people are the credentials the adviser offers."
+    },
+    "12": {
+      "translation": [
+        "He kept company with time and its people, eyes open,",
+        "and saw affairs through to their consequences."
+      ],
+      "sharh": "Time itself becomes a companion. The adviser watches long enough to learn where apparently promising actions end."
+    },
+    "13": {
+      "translation": [
+        "Hold fast to the fear of God and you will prosper.",
+        "The God-fearing man carries true splendour and awe."
+      ],
+      "sharh": "The poet follows an inward discipline to its outward effect. Genuine dignity belongs to the person who lives with reverence for God."
+    },
+    "14": {
+      "translation": [
+        "Obey Him and win His good pleasure.",
+        "One who obeys Him is brought close to Him."
+      ],
+      "sharh": "Obedience begins on the worshipper’s side. The answering gift is proximity to God."
+    },
+    "15": {
+      "translation": [
+        "Be content. Even a measure of contentment brings rest.",
+        "Give up longing for what is gone. That is worth seeking."
+      ],
+      "sharh": "Even partial contentment can bring relief. The one desire he commends is freedom from chasing what has gone."
+    },
+    "16": {
+      "translation": [
+        "When you covet, you are dressed in humiliation.",
+        "Ash'ab once wore that very garment."
+      ],
+      "sharh": "Ash'ab, proverbial for greed, turns an abstract vice into a recognisable figure. Humiliation is the garment greed makes him wear."
+    },
+    "17": {
+      "translation": [
+        "Be the first to greet your enemy, yet remain",
+        "on your guard against him all your days."
+      ],
+      "sharh": "Civility determines how the encounter opens. The continuing hostility still determines how carefully one proceeds."
+    },
+    "18": {
+      "translation": [
+        "Beware even when he meets you smiling.",
+        "A lion’s fang shows when it is angry."
+      ],
+      "sharh": "Bared teeth make the smile ambiguous. The lion provides a second explanation for the expression on the enemy’s face."
+    },
+    "19": {
+      "translation": [
+        "However long ago the quarrel began,",
+        "spite can remain concealed inside the breast."
+      ],
+      "sharh": "Age can make an enmity less visible. The speaker warns against taking that invisibility as proof that resentment has ended."
+    },
+    "20": {
+      "translation": [
+        "When a friend comes to you fawning,",
+        "he is the enemy. He deserves to be avoided."
+      ],
+      "sharh": "The danger now appears under the name of friendship. Excessive flattery is the sign by which the speaker recognises it."
+    },
+    "21": {
+      "translation": [
+        "There is no good in a flatterer’s friendship,",
+        "sweet on his tongue while his heart burns."
+      ],
+      "sharh": "Sweetness reaches the hearer, while the heat remains concealed in the speaker. The two sensations expose the divided friendship."
+    },
+    "22": {
+      "translation": [
+        "He meets you swearing he trusts you.",
+        "Once out of sight, he is a scorpion."
+      ],
+      "sharh": "The oath belongs to the face-to-face encounter. The scorpion appears as soon as the person to whom it was sworn has turned away."
+    },
+    "23": {
+      "translation": [
+        "From the tip of his tongue he offers sweetness",
+        "and slips away from you like a fox."
+      ],
+      "sharh": "The sweet words go no deeper than the tip of the tongue. The fox’s evasive movement shows how easily he escapes their obligations."
+    },
+    "24": {
+      "translation": [
+        "Keep ties with the generous even when they treat you coldly.",
+        "It is wiser to overlook their offence and forgive."
+      ],
+      "sharh": "Here coldness comes from someone whose character is already known. Preserving the relationship gives forgiveness its purpose."
+    },
+    "25": {
+      "translation": [
+        "Choose your companion and cultivate his friendship with pride.",
+        "A person is judged by the company he keeps."
+      ],
+      "sharh": "The related Arabic words for companion and associate draw the two together. Choosing a friend helps determine how others identify you."
+    },
+    "26": {
+      "translation": [
+        "A wealthy man is treated with honour.",
+        "People hope for what he owns and hold him in awe."
+      ],
+      "sharh": "The praise given to wealth has mixed motives. Hopes of gain accompany fear of what a rich man can do."
+    },
+    "27": {
+      "translation": [
+        "He is met with smiles of welcome when he arrives.",
+        "People stand to greet him and draw him near."
+      ],
+      "sharh": "The signs of deference become visible in a room. Smiles, rising guests and a place close by turn wealth into a public ceremony."
+    },
+    "28": {
+      "translation": [
+        "Poverty is counted a blemish in men.",
+        "Even a man of noble ancestry loses standing through it."
+      ],
+      "sharh": "The speaker describes the other side of the same social custom. Poverty can cancel even the respect ordinarily accorded to lineage."
+    },
+    "29": {
+      "translation": [
+        "Lower your wing to all your relatives in humility.",
+        "Forgive them when they do wrong."
+      ],
+      "sharh": "The lowered wing makes humility visible. Its practical test comes when a relative has given genuine offence."
+    },
+    "30": {
+      "translation": [
+        "Leave the liar. Do not take him for a friend.",
+        "A liar disgraces any honourable man he accompanies."
+      ],
+      "sharh": "A companion’s reputation returns as a consequence of choice. Even an honourable person can be discredited by constant association with a liar."
+    },
+    "31": {
+      "translation": [
+        "Weigh your words when you speak.",
+        "Avoid standing up to chatter in every gathering."
+      ],
+      "sharh": "Weighing speech takes time. Someone eager to address every gathering is unlikely to give each word that consideration."
+    },
+    "32": {
+      "translation": [
+        "Guard your tongue and watch what it utters.",
+        "Through the tongue a person escapes or comes to grief."
+      ],
+      "sharh": "The same organ can secure safety or bring ruin. The paired verbs sharpen the consequences of what first seemed a small utterance."
+    },
+    "33": {
+      "translation": [
+        "Keep a secret hidden. Do not speak it.",
+        "Broken glass cannot be pieced together."
+      ],
+      "sharh": "Glass supplies a measure of irreversibility. Once words have left the mouth, the speaker cannot put the secret back together."
+    },
+    "34": {
+      "translation": [
+        "So it is with a person’s secret if he does not fold it away.",
+        "Tongues spread it, adding stories and telling lies."
+      ],
+      "sharh": "The secret starts folded away. Once opened out for circulation, it grows and changes with each tongue that tells it."
+    },
+    "35": {
+      "translation": [
+        "Do not be grasping. Greed adds nothing",
+        "to provision. It only makes the greedy toil in misery."
+      ],
+      "sharh": "The anxious labour of grasping is certain. The speaker denies that it can increase the share of livelihood allotted to someone."
+    },
+    "36": {
+      "translation": [
+        "He remains distraught, casting about for schemes.",
+        "Provision cannot be obtained by a trick."
+      ],
+      "sharh": "Restlessness persists after the scheming begins. Repeating the word for a device makes the remedy sound as futile as the effort."
+    },
+    "37": {
+      "translation": [
+        "How many a helpless person receives a generous living,",
+        "while a clever man goes deprived and disappointed."
+      ],
+      "sharh": "The unequal fortunes of two men give the previous argument an example. Intelligence alone cannot guarantee abundance."
+    },
+    "38": {
+      "translation": [
+        "Honour your trust and shun betrayal.",
+        "Act justly, do no wrong, and your earnings will be good."
+      ],
+      "sharh": "The amount of one’s income gave rise to anxiety in the previous lines. Here the speaker turns to what a person can govern, the fairness of earning it."
+    },
+    "39": {
+      "translation": [
+        "When a calamity strikes you, bear it patiently.",
+        "Whom have you seen spared every misfortune?"
+      ],
+      "sharh": "The hearer is asked to look among people he actually knows. Their shared vulnerability supplies a reason for patience."
+    },
+    "40": {
+      "translation": [
+        "If time strikes you with something alarming",
+        "or a grievous, difficult matter falls to you,"
+      ],
+      "sharh": "Time hurls trouble like a missile. The conditional sentence leaves the hearer waiting until the next bayt for a response."
+    },
+    "41": {
+      "translation": [
+        "implore your Lord. To anyone who calls on Him",
+        "He is nearer than the jugular vein."
+      ],
+      "sharh": "The jugular vein is the Quranic image of nearness. The answer to the previous line’s distress is a petition within reach."
+    },
+    "42": {
+      "translation": [
+        "Keep apart from people as far as you can.",
+        "Much of humankind makes poor company."
+      ],
+      "sharh": "The qualification “as far as you can” matters alongside the earlier calls to maintain ties. The warning grows out of the choice of companions."
+    },
+    "43": {
+      "translation": [
+        "Beware the mean man’s company. His vice can spread",
+        "as a mangy animal infects a healthy one."
+      ],
+      "sharh": "The healthy creature is the one at risk in the comparison. A companion’s vice can work through repeated contact."
+    },
+    "44": {
+      "translation": [
+        "Beware the wronged person’s unerring arrow.",
+        "Know that no barrier stops his prayer."
+      ],
+      "sharh": "The second half identifies the weapon already in flight as the victim’s prayer. Justice is now seen from the injured person’s side."
+    },
+    "45": {
+      "translation": [
+        "If livelihood becomes scarce in one town",
+        "and you fear the ways forward are closing,"
+      ],
+      "sharh": "A livelihood may fail in a particular place. The unfinished condition opens the possibility of seeking it elsewhere."
+    },
+    "46": {
+      "translation": [
+        "then travel. God’s earth has space to spare,",
+        "length and breadth, east and west."
+      ],
+      "sharh": "The command answers the preceding condition. Naming both dimensions and both directions widens the horizon for someone who felt hemmed in."
+    },
+    "47": {
+      "translation": [
+        "I have given you counsel, should you choose to accept it.",
+        "Good counsel is the dearest thing sold or given."
+      ],
+      "sharh": "The listener retains the decision. The language of sale and gift sets a value on words the speaker has offered freely."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "الصِّبا",
+      "root": "ص ب و",
+      "meaning": "Youth and its heedless pleasures."
+    },
+    "1.1.4": {
+      "word": "عَداكَ",
+      "head": "عَدا",
+      "root": "ع د و",
+      "meaning": "Has passed you by."
+    },
+    "2.2.2": {
+      "word": "المَشيبُ",
+      "head": "المَشيب",
+      "root": "ش ي ب",
+      "meaning": "Greying hair, a visible sign of advancing age."
+    },
+    "4.1.2-3": {
+      "word": "مُناقَشَةَ الحِسابِ",
+      "head": "مُناقَشَةُ الحِساب",
+      "meaning": "A close reckoning that examines even small acts."
+    },
+    "5.1.3": {
+      "word": "المَلَكانِ",
+      "head": "المَلَكان",
+      "meaning": "The two angels charged with recording a person’s deeds."
+    },
+    "5.2.2": {
+      "word": "أَثبَتاهُ",
+      "head": "أَثبَتَ",
+      "root": "ث ب ت",
+      "meaning": "To set something down in a record."
+    },
+    "6.1.3": {
+      "word": "وَديعَةٌ",
+      "head": "وَديعَة",
+      "root": "و د ع",
+      "meaning": "Property entrusted to someone until its owner reclaims it."
+    },
+    "7.2.3": {
+      "word": "مَتاعٌ",
+      "head": "مَتاع",
+      "root": "م ت ع",
+      "meaning": "Goods enjoyed for a time."
+    },
+    "9.2.5": {
+      "word": "يُنهَبُ",
+      "head": "نَهَبَ",
+      "root": "ن ه ب",
+      "meaning": "Is plundered, seized when the owner loses control."
+    },
+    "10.2.1": {
+      "word": "وَمَشيدُها",
+      "head": "مَشيد",
+      "root": "ش ي د",
+      "meaning": "Its lofty, solidly constructed buildings."
+    },
+    "11.1.2": {
+      "word": "هُديتَ",
+      "root": "ه د ي",
+      "meaning": "“May you be guided”, a blessing interrupting the imperative."
+    },
+    "11.1.4": {
+      "word": "أَولاكَها",
+      "head": "أَولى",
+      "root": "و ل ي",
+      "meaning": "Gave it to you. The pronoun refers to the advice."
+    },
+    "12.2.4": {
+      "word": "تَؤوبُ",
+      "head": "آبَ",
+      "root": "أ و ب",
+      "meaning": "Come back, here reach a final outcome."
+    },
+    "13.2.5": {
+      "word": "الأَهيَبُ",
+      "head": "الأَهيَب",
+      "root": "ه ي ب",
+      "meaning": "The one who commands the greatest respect."
+    },
+    "16.2.5": {
+      "word": "أَشعَبُ",
+      "head": "أَشعَب",
+      "meaning": "Ash'ab, proverbial for greed in classical Arabic anecdotes."
+    },
+    "17.2.4": {
+      "word": "تَتَرَقَّبُ",
+      "head": "تَرَقَّبَ",
+      "root": "ر ق ب",
+      "meaning": "Keep watch, expecting something to happen."
+    },
+    "18.2.1": {
+      "word": "فَاللَّيثُ",
+      "head": "لَيث",
+      "root": "ل ي ث",
+      "meaning": "A lion."
+    },
+    "19.2.5": {
+      "word": "مُغَيَّبُ",
+      "head": "مُغَيَّب",
+      "root": "غ ي ب",
+      "meaning": "Hidden from view, here said of resentment."
+    },
+    "20.1.4": {
+      "word": "مُتَمَلِّقاً",
+      "head": "مُتَمَلِّق",
+      "root": "م ل ق",
+      "meaning": "Fawning, lavish in displays of friendship to secure favour."
+    },
+    "23.2.1": {
+      "word": "وَيَروغُ",
+      "head": "راغَ",
+      "root": "ر و غ",
+      "meaning": "To turn aside and slip away by a ruse."
+    },
+    "24.1.5": {
+      "word": "بِجَفوَةٍ",
+      "head": "جَفوَة",
+      "root": "ج ف و",
+      "meaning": "Coldness or a rebuff from someone close."
+    },
+    "25.1.3": {
+      "word": "وَاصطَنِعهُ",
+      "head": "اِصطَنِع",
+      "root": "ص ن ع",
+      "meaning": "Choose him for yourself and cultivate his friendship. Al-Khatib prints “keep him company”, and Khafaji has “choose him above others”."
+    },
+    "25.2.4": {
+      "word": "المُقارِنِ",
+      "head": "المُقارِن",
+      "root": "ق ر ن",
+      "meaning": "The person whose regular company someone keeps."
+    },
+    "27.1.1": {
+      "word": "وَيُبَشُّ",
+      "head": "بَشَّ",
+      "root": "ب ش ش",
+      "meaning": "Is received with smiles and a welcoming face."
+    },
+    "28.1.2": {
+      "word": "شَينٌ",
+      "head": "شَين",
+      "root": "ش ي ن",
+      "meaning": "A blemish in other people’s estimation."
+    },
+    "28.2.5": {
+      "word": "الأَنسَبُ",
+      "head": "الأَنسَب",
+      "root": "ن س ب",
+      "meaning": "Of the most distinguished ancestry."
+    },
+    "29.1.1-2": {
+      "word": "وَاخفِض جَناحَكَ",
+      "head": "اِخفِض جَناحَك",
+      "meaning": "“Lower your wing.” Treat others gently and humbly."
+    },
+    "30.2.3": {
+      "word": "يَشينُ",
+      "head": "شانَ",
+      "root": "ش ي ن",
+      "meaning": "Brings disgrace upon someone."
+    },
+    "31.2.1": {
+      "word": "ثَرثارَةً",
+      "head": "ثَرثارَة",
+      "root": "ث ر ث ر",
+      "meaning": "An incessant talker. The ending intensifies the description."
+    },
+    "31.2.4": {
+      "word": "نادٍ",
+      "root": "ن د و",
+      "meaning": "A place where people gather and hold conversation."
+    },
+    "32.2.4": {
+      "word": "وَيَعطَبُ",
+      "head": "عَطِبَ",
+      "root": "ع ط ب",
+      "meaning": "Perishes or comes to grief."
+    },
+    "33.2.5": {
+      "word": "يُشعَبُ",
+      "head": "شَعَبَ",
+      "root": "ش ع ب",
+      "meaning": "Be mended or joined again, said of a break."
+    },
+    "34.1.6": {
+      "word": "يَطوِهِ",
+      "head": "طَوى",
+      "root": "ط و ي",
+      "meaning": "Folds it away, hence conceals it."
+    },
+    "36.1.3": {
+      "word": "يَرومُ",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Seeks or tries to obtain."
+    },
+    "37.2.3": {
+      "word": "كَيِّسٌ",
+      "head": "كَيِّس",
+      "root": "ك ي س",
+      "meaning": "A shrewd, resourceful person."
+    },
+    "39.2.6": {
+      "word": "يُنكَبُ",
+      "head": "نَكَبَ",
+      "root": "ن ك ب",
+      "meaning": "To be struck by misfortune."
+    },
+    "40.1.5": {
+      "word": "بِريبَةٍ",
+      "head": "ريبَة",
+      "root": "ر ي ب",
+      "meaning": "A troubling turn that stirs fear or uncertainty."
+    },
+    "41.1.1": {
+      "word": "فَاضرَع",
+      "head": "اِضرَع",
+      "root": "ض ر ع",
+      "meaning": "Implore humbly, showing need."
+    },
+    "41.2.3-4": {
+      "word": "حَبلِ الوَريدِ",
+      "head": "حَبل الوَريد",
+      "meaning": "The jugular vein, recalling Quran 50:16."
+    },
+    "42.2.4": {
+      "word": "الوَرى",
+      "root": "و ر ي",
+      "meaning": "Created beings, here humankind."
+    },
+    "43.2.5": {
+      "word": "الأَجرَبُ",
+      "head": "الأَجرَب",
+      "root": "ج ر ب",
+      "meaning": "A mangy animal, whose condition can spread to another."
+    },
+    "44.1.4-5": {
+      "word": "سَهماً صائِباً",
+      "head": "سَهم صائِب",
+      "meaning": "“An arrow that hits its mark.” The wronged person’s prayer."
+    },
+    "45.2.5": {
+      "word": "المَذهَبُ",
+      "head": "المَذهَب",
+      "root": "ذ ه ب",
+      "meaning": "An available way forward in seeking a living."
+    }
+  }
+}
