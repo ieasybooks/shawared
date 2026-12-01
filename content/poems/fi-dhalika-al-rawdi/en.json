@@ -1,0 +1,128 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Death of Two Lovers",
+  "intro": "In his first collection, A Remembrance of the Past, Elia Abu Madi tells of a young man waiting in a grove for a woman named Asma. Ziad Ayman sings the opening six bayts, before she appears or the story reaches the deaths announced by its printed title. At first we see the youth through a stranger’s eyes. By the end we see the stars through his.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "A youth appeared in that thickly wooded garden,",
+        "perhaps twenty years old, a young man of sense."
+      ],
+      "sharh": "The narrator ventures an age and a judgement about the stranger. The detail that he has good sense matters once love begins to govern his every movement."
+    },
+    "2": {
+      "translation": [
+        "Like the full moon, though he keeps his secret,",
+        "like a branch, though a withered one."
+      ],
+      "sharh": "A full moon and a supple branch are familiar comparisons for beauty. Each comparison lasts only a moment before the youth’s reserve or his wasted body complicates it."
+    },
+    "3": {
+      "translation": [
+        "Wasting sickness has written on his face, “Here is the one",
+        "whom love has almost brought to his end.”"
+      ],
+      "sharh": "The youth has kept his own counsel, but illness has put his story in writing. A passer-by could read it on his face."
+    },
+    "4": {
+      "translation": [
+        "Lovesick, he starts when the branches bend",
+        "for joy, and the passing breeze disturbs him."
+      ],
+      "sharh": "The branches seem to dance for pleasure. Movements so slight that they might soothe someone else make the waiting youth start."
+    },
+    "5": {
+      "translation": [
+        "Bewildered, he sits or rises at love’s bidding,",
+        "like a flag the wind plays with."
+      ],
+      "sharh": "Love tips him from one posture into another as easily as air stirs a flag. The Arabic words for desire and for air sound almost identical."
+    },
+    "6": {
+      "translation": [
+        "When he gazes at the horizon, he takes its stars",
+        "for her necklace. To seek her is to seek the sky."
+      ],
+      "sharh": "His gaze turns a constellation into something she might wear against her skin. The necklace brings her near in imagination even as the sky sets her beyond his reach."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "الرَّوضِ",
+      "head": "الرَّوض",
+      "root": "ر و ض",
+      "meaning": "A garden or meadow rich in growth."
+    },
+    "1.1.4": {
+      "word": "الأَغَنِّ",
+      "head": "الأَغَنّ",
+      "root": "غ ن ن",
+      "meaning": "Thick with growth that rustles as the wind passes through it."
+    },
+    "1.2.5-6": {
+      "word": "ذو نُهى",
+      "root": "ن ه ي",
+      "meaning": "“Possessed of judgement”, able to think for himself."
+    },
+    "2.1.4": {
+      "word": "مُتَكَتِّمٌ",
+      "head": "مُتَكَتِّم",
+      "root": "ك ت م",
+      "meaning": "Keeps his feelings closely to himself."
+    },
+    "2.2.5": {
+      "word": "ذَوى",
+      "root": "ذ و ي",
+      "meaning": "Wilted or shrivelled."
+    },
+    "3.1.2": {
+      "word": "الضَّنى",
+      "root": "ض ن ي",
+      "meaning": "A wasting illness that leaves its mark on the body."
+    },
+    "4.1.1": {
+      "word": "دَنِفٌ",
+      "head": "دَنِف",
+      "root": "د ن ف",
+      "meaning": "Worn down by illness, here by love."
+    },
+    "4.1.2": {
+      "word": "تُرَوِّعُهُ",
+      "head": "رَوَّعَ",
+      "root": "ر و ع",
+      "meaning": "Makes him start in alarm."
+    },
+    "5.2.2": {
+      "word": "عَلَمٌ",
+      "head": "عَلَم",
+      "root": "ع ل م",
+      "meaning": "A flag or standard."
+    },
+    "5.2.4": {
+      "word": "الهَوا",
+      "head": "الهَواء",
+      "root": "ه و ي",
+      "meaning": "The moving air. Its shortened form here echoes the word for desire in the first half."
+    },
+    "6.1.2": {
+      "word": "رَنا",
+      "root": "ر ن و",
+      "meaning": "Gazed steadily."
+    },
+    "6.2.1": {
+      "word": "عِقدَ",
+      "head": "عِقد",
+      "root": "ع ق د",
+      "meaning": "A necklace. He takes the stars for his beloved’s necklace. The Arabic verb ظنّ puts both nouns in the accusative. The singer’s caption gives عَقدُ, and the acoustic evidence leaves the sung vowels uncertain."
+    },
+    "6.2.4": {
+      "word": "رامَها",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Sought her or aspired to win her."
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "You, Loveliest of Women in My Eyes",
+  "intro": "Hudhayfa al-Arji addresses a woman he can barely put into words. He calls two celebrated poets to witness before admitting that all his own nights spent writing have left him speechless in her presence. Ziad Ayman composed the tune and sings the thirteen verses, including the final scene in which the lover puts on a happy face.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You, loveliest of women in my eyes",
+        "and in the eyes of the world, loving you is dangerous."
+      ],
+      "sharh": "What begins as one man’s judgement fills the world with eyes that see her as he does. He feels the danger of that attraction himself."
+    },
+    "2": {
+      "translation": [
+        "Even Layla’s Qays cannot, with his poetry,",
+        "encompass you, and Jarir cannot either."
+      ],
+      "sharh": "Qays is proverbial for loving Layla. To put him and Jarir at the limits of their art gives the speaker distinguished company in his own failure."
+    },
+    "3": {
+      "translation": [
+        "You fell for me. What shall I write, I wonder,",
+        "when even the letters stir my jealousy over you?"
+      ],
+      "sharh": "Her answering love makes the act of writing more intimate. The very letters that could bring her to the page become rivals for her company."
+    },
+    "4": {
+      "translation": [
+        "Let silence be my way of loving you.",
+        "However high it rises, verse about you falls short."
+      ],
+      "sharh": "Silence becomes a deliberate choice. The Arabic pictures even an accomplished poem as something cut short when measured against its subject."
+    },
+    "5": {
+      "translation": [
+        "My heart loves you, all its women in one.",
+        "It sees, but is blind to everything beyond you."
+      ],
+      "sharh": "He gives his heart eyes and then limits what they can see. All its other possible loves have collapsed into this single person."
+    },
+    "6": {
+      "translation": [
+        "For love to be complete, do not grow cold.",
+        "Love at its cruellest is love gone tepid."
+      ],
+      "sharh": "The temperature of a relationship matters as much to him as its survival. He fears the chill of a love that keeps its name."
+    },
+    "7": {
+      "translation": [
+        "I am a flame in love, and you are its sparks,",
+        "and I fall short and find it sweet to do so."
+      ],
+      "sharh": "His heat comes from her. He accepts the strange pleasure of knowing that even at full blaze he cannot give her all she deserves."
+    },
+    "8": {
+      "translation": [
+        "I have little patience in anything I seek,",
+        "yet with you, as you have seen, I am patient."
+      ],
+      "sharh": "She has seen him wait in a way he scarcely can for any other purpose. The aside briefly gives her the authority to confirm his account."
+    },
+    "9": {
+      "translation": [
+        "I spend my nights among a thousand poems.",
+        "When we meet, words fail me."
+      ],
+      "sharh": "Alone, he has more verse than he can count. In her presence, expression itself behaves like a friend who lets him down."
+    },
+    "10": {
+      "translation": [
+        "I am alone here. Night chokes on my solitude.",
+        "I rise and walk towards nothing."
+      ],
+      "sharh": "His loneliness crowds what ought to be empty space. Getting to his feet gives him movement without giving him anywhere to go."
+    },
+    "11": {
+      "translation": [
+        "Inside my burning ribs lies a cold longing,",
+        "and my polar ocean holds a blaze."
+      ],
+      "sharh": "The cold thing sits inside heat, then the hot thing inside ice. The reversal lets two incompatible feelings occupy the same body."
+    },
+    "12": {
+      "translation": [
+        "I am the knight of dreams. My own dream is lost.",
+        "I am captive in a world made of tears."
+      ],
+      "sharh": "The Arabic expression for an ideal suitor literally makes him a knight. His lost dream and his captivity undo the promise of rescue in that title."
+    },
+    "13": {
+      "translation": [
+        "Nothing around me gives a hint of happiness,",
+        "yet I act as though I am glad."
+      ],
+      "sharh": "His smile is the one piece of evidence an observer might have for happiness. The last line tells us how deliberately he produces it."
+    }
+  },
+  "words": {
+    "2.1.2-3": {
+      "word": "قَيسُ لَيلى",
+      "meaning": "Qays of Layla, the lover traditionally identified as Qays ibn al-Mulawwah and called Majnun Layla."
+    },
+    "2.2.5": {
+      "word": "جَريرُ",
+      "head": "جَرير",
+      "meaning": "Jarir ibn Atiyya, an Umayyad poet who wrote love poetry as well as praise and satirical exchanges."
+    },
+    "3.1.1": {
+      "word": "وَفُتِنتِ",
+      "head": "فُتِنَ",
+      "root": "ف ت ن",
+      "meaning": "You were captivated. The beloved is the one who falls in love here."
+    },
+    "4.2.5": {
+      "word": "مَبتورُ",
+      "head": "مَبتور",
+      "root": "ب ت ر",
+      "meaning": "Cut short, incomplete."
+    },
+    "5.2.5": {
+      "word": "ضَريرُ",
+      "head": "ضَرير",
+      "root": "ض ر ر",
+      "meaning": "Blind. He transfers a condition of the eyes to his heart."
+    },
+    "6.2.6": {
+      "word": "فُتورُ",
+      "head": "فُتور",
+      "root": "ف ت ر",
+      "meaning": "A slackening of ardour."
+    },
+    "8.1.5": {
+      "word": "مَآرِبي",
+      "head": "مَآرِب",
+      "root": "أ ر ب",
+      "meaning": "My aims or needs."
+    },
+    "9.2.3-4": {
+      "word": "خانَني التَّعبيرُ",
+      "root": "خ و ن",
+      "meaning": "“Expression betrayed me.” The words he needs desert him."
+    },
+    "10.1.4": {
+      "word": "غَصَّ",
+      "root": "غ ص ص",
+      "meaning": "Choked on something lodged in the throat."
+    },
+    "11.1.3": {
+      "word": "الحَرّى",
+      "head": "حَرّى",
+      "root": "ح ر ر",
+      "meaning": "Burning hot, here from longing."
+    },
+    "11.2.4": {
+      "word": "سَعيرُ",
+      "head": "سَعير",
+      "root": "س ع ر",
+      "meaning": "A fiercely burning fire."
+    },
+    "12.1.2-3": {
+      "word": "فارِسُ الأَحلامِ",
+      "meaning": "“Knight of dreams.” An ideal suitor, imagined as a knight."
+    },
+    "13.1.5": {
+      "word": "يَشي",
+      "head": "وَشى",
+      "root": "و ش ي",
+      "meaning": "Hints at or betrays something otherwise hidden."
+    }
+  }
+}

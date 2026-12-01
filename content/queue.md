@@ -4,6 +4,58 @@ The original queue was added on 16 November 2026. Intake notes come from each vi
 
 Status: **transcribed** (`scripts/intake.ts` done), then **drafted** (all files written), **reviewed** (second reader done), **published**.
 
+## Selected recitations, 30 November 2026
+
+The numbers below follow the original shortlist. Each source dossier identifies the recording, the extent of the sung and printed versions, and the readings that needed a decision.
+
+These 34 editions contain 547 verse entries, 1,094 English half-translations and 876 paired word notes. In #9, the six entries are the opening and five strophes of Ibn Zuhr’s muwashshah. The performances have 1,155 half-line occurrences. The editors compared 1,155 narrow clips and 356 widened clips against the mastered audio and documented 265 final flagged halves.
+
+| Proposal | Poem and source dossier | Poet | Recording | Verse entries | Timed halves | Paired notes |
+|---:|---|---|---|---:|---:|---:|
+| 1 | [فَخرُ الرِّجالِ سَلاسِلٌ وَقُيودُ](poems/fakhr-al-rijali/sources.md) | عَنتَرَة بن شَدّاد | [أسامة النهاري](https://www.youtube.com/watch?v=S3PvmMZXJCE) | 13 | 26 | 31 |
+| 3 | [أَماوِيَّ قَد طالَ التَّجَنُّبُ وَالهَجرُ](poems/amawiyya-qad-tala/sources.md) | حاتِم الطّائِيّ | [معاذ الشلال](https://www.youtube.com/watch?v=t4Q_sza24t0) | 17 | 34 | 25 |
+| 4 | [خَلِّ اِدِّكارَ الأَربُعِ](poems/khalli-iddikara-al-arbui/sources.md) | الحَريري | [مشاري العفاسي](https://www.youtube.com/watch?v=E2hn2I_q40U) | 44 | 89 | 63 |
+| 5 | [هَيَّجَ القَلبَ مَغانٍ وَصِيَر](poems/hayyaja-al-qalba-maghanin/sources.md) | عُمَر بن أَبي رَبيعة | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=pK7_J_yZiCI) | 16 | 32 | 29 |
+| 9 | [أَيُّها السّاقي إِلَيكَ المُشتَكى](poems/ayyuha-al-saqi/sources.md) | اِبن زُهر الحَفيد | [إبراهيم الجاكي](https://www.youtube.com/watch?v=qYduH9Vcf2k) | 6 | 12 | 21 |
+| 11 | [وَخَبَّرَكِ الواشونَ أَن لَن أُحِبَّكُم](poems/wa-khabbaraki-al-washuna/sources.md) | أَبو حَيَّة النُّمَيريّ | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=hMX1AnHyTbY) | 8 | 16 | 20 |
+| 12 | [أَلُبنى لَقَد جَلَّت عَلَيكِ مُصيبَتي](poems/a-lubna-laqad-jallat/sources.md) | قَيس بن ذَريح | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=RBoe7Btty0U) | 10 | 20 | 13 |
+| 13 | [لَيتَ هِنداً أَنجَزَتنا ما تَعِد](poems/layta-hindan-anjazatna/sources.md) | عُمَر بن أَبي رَبيعة | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=zPckpepRPh0) | 18 | 36 | 31 |
+| 14 | [مِن رُسومٍ بالِياتٍ وَدِمَن](poems/min-rusumin-baliyatin/sources.md) | عُمَر بن أَبي رَبيعة | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=TpRIv3XQMVQ) | 10 | 20 | 17 |
+| 15 | [تَذَكَّرَ بَعدَما شَطَّت نَجودا](poems/tadhakkara-badama-shattat/sources.md) | عَبد اللَّه بن رَواحَة | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=Qa6cVkb6z4g) | 26 | 52 | 42 |
+| 16 | [ما بالُ عَينِكَ لا تَنامُ كَأَنَّما](poems/ma-balu-aynika/sources.md) | حَسّان بن ثابِت | [زياد أيمن](https://www.youtube.com/watch?v=tLozJQfrE7M) | 18 | 36 | 33 |
+| 17 | [حَصانٌ رَزانٌ ما تُزَنُّ بِريبَةٍ](poems/hasanun-razanun/sources.md) | حَسّان بن ثابِت | [مشاري العفاسي](https://www.youtube.com/watch?v=8uB4Y1JsF1s) | 2 | 8 | 8 |
+| 18 | [أُحِبُّكَ حُبَّينِ](poems/uhibbuka-hubbayni/sources.md) | رابِعَة العَدَوِيَّة | [محمد عباس](https://www.youtube.com/watch?v=8nQkKanMn20) | 5 | 22 | 8 |
+| 19 | [طَيفَ الخَيالِ حَمِدنا مِنكَ إِلماماً](poems/tayfa-al-khayali-hamidna/sources.md) | مُسلِم بن الوَليد | [أسامة النهاري](https://www.youtube.com/watch?v=25hQeumSKaU) | 37 | 74 | 59 |
+| 20 | [أَأَيّامَنا ما كُنتِ إِلّا مَواهِبا](poems/a-ayyamana-ma-kunti/sources.md) | أَبو تَمّام | [أسامة النهاري](https://www.youtube.com/watch?v=5_y_gqBVZ7k) | 27 | 54 | 39 |
+| 21 | [طَيفٌ لِعَلوَةَ ما يَنفَكُّ يَأتيني](poems/tayfun-li-alwata/sources.md) | البُحتُري | [أسامة النهاري](https://www.youtube.com/watch?v=C9zUC9rK5Bc) | 26 | 52 | 35 |
+| 22 | [جُعِلتُ فِداكَ الدَّهرُ لَيسَ بِمُنفَكِّ](poems/juilt-fidaka-al-dahru/sources.md) | البُحتُري | [أسامة النهاري](https://www.youtube.com/watch?v=UqEzaz2GBuY) | 7 | 14 | 17 |
+| 23 | [شَوقٌ إِلَيكِ تَفيضُ مِنهُ الأَدمُعُ](poems/shawqun-ilayka/sources.md) | البُحتُري | [أسامة النهاري](https://www.youtube.com/watch?v=C4QTY702PNg) | 25 | 50 | 35 |
+| 24 | [يا أَخي أَينَ عَهدُ ذاكَ الإِخاءِ](poems/ya-akhi-ayna-ahdu/sources.md) | اِبنُ الرّومي | [معاذ الشلال](https://www.youtube.com/watch?v=vjze7qiavkU) | 9 | 18 | 18 |
+| 25 | [إِذا المَرءُ لا يَرعاكَ إِلّا تَكَلُّفاً](poems/idha-al-maru-la-yaraaka/sources.md) | تُنسب إلى الشافعي | [خالد الشرفي](https://www.youtube.com/watch?v=JgiE4_n99S0) | 7 | 14 | 13 |
+| 28 | [المُنفَرِجَة](poems/al-munfarija/sources.md) | اِبن النَّحوِيّ | [وهيب الشيخ](https://www.youtube.com/watch?v=GtJkXRHlDxg) | 38 | 76 | 69 |
+| 29 | [يا راحِلينَ إِلى مِنىً بِقِيادي](poems/ya-rahilina-ila-mina/sources.md) | عَبد الرَّحيم البُرَعي | [عبد الله كامل](https://www.youtube.com/watch?v=HuLZmHgnBrs) | 11 | 31 | 20 |
+| 30 | [أُخفي الهَوى وَمَدامِعي تُبديهِ](poems/ukhfi-al-hawa/sources.md) | اِبن الفارِض | [مصطفى عاطف](https://www.youtube.com/watch?v=knW6LF0VzHI) | 6 | 20 | 11 |
+| 31 | [جُمِعَت لِبَهجَتِكَ المَحاسِنُ كُلُّها](poems/jumiat-li-bahjatika/sources.md) | صَفِيّ الدّين الحِلّي | [زياد أيمن](https://www.youtube.com/watch?v=1a5oBvYgp3I) | 6 | 14 | 10 |
+| 32 | [يا مَن هَواهُ أَعَزَّهُ وَأَذَلَّني](poems/ya-man-hawahu/sources.md) | سَعيد بن أَحمَد البوسَعيدي | [زياد أشرف](https://www.youtube.com/watch?v=rHpd2Isq8XU) | 7 | 15 | 11 |
+| 38 | [مَصرَعُ حَبيبَينِ](poems/fi-dhalika-al-rawdi/sources.md) | إيليا أَبو ماضي | [زياد أيمن](https://www.youtube.com/watch?v=21UgVSaACXI) | 6 | 12 | 13 |
+| 39 | [الغِبطَةُ فِكرَةٌ](poems/al-ghibtatu-fikratun/sources.md) | إيليا أَبو ماضي | [معاذ الشلال](https://www.youtube.com/watch?v=EAbWjEbjf4A) | 20 | 42 | 24 |
+| 43 | [لي في الطَّفيلَةِ صَبوَةٌ وَتَمايُلُ](poems/li-fi-al-tafilati/sources.md) | إِيهاب الشَّباطات | [خالد الشرفي](https://www.youtube.com/watch?v=l24Zv6NF1N8) | 25 | 50 | 41 |
+| 44 | [عِشقَة](poems/ishqa/sources.md) | تَميم البَرغوثي | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=jOICRHpbucY) | 24 | 48 | 27 |
+| 45 | [هَواكِ مَكينٌ ما لِسُلطانِهِ قَهرُ](poems/hawaki-makinun/sources.md) | بَدر الدريع | [إنشاد الشعر العربي](https://www.youtube.com/watch?v=DUIThQMkU90) | 29 | 58 | 43 |
+| 46 | [وَرَجَوتُ عَيني](poems/wa-katamtu-alama-al-hanini/sources.md) | مُحَمَّد المُقرِن | [زياد أيمن](https://www.youtube.com/watch?v=MTWwoKAGHmE) | 6 | 14 | 6 |
+| 47 | [يا أَنتِ يا أَحلى النِّساءِ بِأَعيُني](poems/ya-anti-ya-ahla/sources.md) | حُذَيفَة العرجي | [زياد أيمن](https://www.youtube.com/watch?v=S9LZh2yiS54) | 13 | 26 | 13 |
+| 49 | [غَريبٌ لَستُ أَعرِفُني](poems/gharibun-lastu-arifuni/sources.md) | عِماد عيد | [زياد أيمن](https://www.youtube.com/watch?v=C7Ala1mOY5g) | 16 | 52 | 12 |
+| 50 | [عَلَيكَ رَسولَ اللَّهِ صَلَّت بَواكِياً](poems/alayka-rasula-allahi/sources.md) | سالِم التَّميمي | [أسامة النهاري](https://www.youtube.com/watch?v=HPX9hmqEB6I) | 9 | 18 | 19 |
+
+Four further approved selections have bilingual editorial drafts and source references. Their full Arabic verse files are pending.
+
+| Proposal | Poem | Recording | Printed witness |
+|---:|---|---|---|
+| 2 | الأطلال · إبراهيم ناجي | [زياد أيمن](https://www.youtube.com/watch?v=5JONEgIab1k) | [ليالي القاهرة، ص ٤٠–٥٥](https://mc.dlib.nyu.edu/files/books/princeton_aco000387/princeton_aco000387_lo.pdf#page=58) |
+| 33 | مضناك جفاه مرقده · أحمد شوقي | [عبد الرحمن آغا](https://www.youtube.com/watch?v=7F25YRPNFKU) | [الشوقيات، ج ٢، ص ١٥٢–١٥٣](https://mc.dlib.nyu.edu/files/books/nyu_aco001865/nyu_aco001865_lo.pdf#page=158) |
+| 34 | الهمزية النبوية · أحمد شوقي | [رشيد غلام وفرقة الأنيس](https://www.youtube.com/watch?v=r2lYXwMdFFI) | [الشوقيات، ص ٤٣–٥٠](https://downloads.hindawi.org/books/70706142.pdf#page=43) |
+| 37 | الغاب من المواكب · جبران خليل جبران | [غفار معراوي](https://www.youtube.com/watch?v=RiyKwpaDNCo) | [المواكب، ص ١٤](https://mc.dlib.nyu.edu/files/books/aub_aco001619/aub_aco001619_lo.pdf#page=30) · [ص ٢٩](https://mc.dlib.nyu.edu/files/books/aub_aco001619/aub_aco001619_lo.pdf#page=57) |
+
 ## Fifty approved recordings, 29 November 2026
 
 All 50 approved selections are edited below, using other reciters in place of Tarnim as requested. This batch contains **1,975 distinct bayts, 3,950 individual English half-translations, 3,963 timed half occurrences, 5,259 paired bilingual word notes and 16 new bilingual poet profiles**. Every bayt has Arabic and English commentary. The mastered tracks total **4 h 50 min 12 s**.

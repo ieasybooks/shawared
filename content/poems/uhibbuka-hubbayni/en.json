@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "I love you with two loves",
+  "intro": "Abu Talib al-Makki ascribes four verses about two loves to Rabi'a. Al-Kalabadhi records them without naming the poet. Muhammad Abbas sings three of the four, introducing them with two verses from the modern song associated with Tahir Abu Fasha. A heart closes at the beginning and a veil lifts just before the opening returns.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I first knew love when I came to love you.",
+        "I closed my heart to everyone besides you."
+      ],
+      "sharh": "She dates her discovery of love to the time when she first loved God. The heart has a door, and she can decide whom it admits."
+    },
+    "2": {
+      "translation": [
+        "I rose to speak privately to you, who see",
+        "what hearts conceal, though we cannot see you."
+      ],
+      "sharh": "The intimacy of speaking alone holds an asymmetry. God already sees the speaker's innermost thoughts, while the change to “we” makes the limits of human sight everyone's."
+    },
+    "3": {
+      "translation": [
+        "I love you with two loves, the love of desire",
+        "and a love you are worthy of."
+      ],
+      "sharh": "Both loves have the same object. What distinguishes them is whether the speaker starts from her own desire or from the worth of the one she loves."
+    },
+    "4": {
+      "translation": [
+        "As for the love that comes of desire,",
+        "remembering you absorbs me to the exclusion of all others."
+      ],
+      "sharh": "The first love is recognisable by what happens to her attention. Remembering the beloved leaves no room for anyone else."
+    },
+    "5": {
+      "translation": [
+        "As for the love you are worthy of,",
+        "you draw back the veils until I see you."
+      ],
+      "sharh": "In the first love she does the remembering. Here the beloved acts, removing what stands in the way of sight and answering the earlier admission that humans cannot see him."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "الهَوى",
+      "root": "ه و ي",
+      "meaning": "Desire or love felt as an inclination of the heart."
+    },
+    "1.1.3": {
+      "word": "مُذ",
+      "meaning": "Ever since, marking when love first became known."
+    },
+    "1.2.4-5": {
+      "word": "مَن عَداكَ",
+      "meaning": "Everyone other than you."
+    },
+    "2.1.2": {
+      "word": "أُناجيكَ",
+      "head": "ناجى",
+      "root": "ن ج و",
+      "meaning": "To speak to someone intimately. Here it is a private prayer."
+    },
+    "2.2.1": {
+      "word": "خَفايا",
+      "root": "خ ف ي",
+      "meaning": "Hidden things, here the thoughts a person never speaks."
+    },
+    "3.1.3-4": {
+      "word": "حُبَّ الهَوى",
+      "head": "حُبّ الهَوى",
+      "meaning": "“The love of desire” names love as the lover feels it."
+    },
+    "4.2.2": {
+      "word": "بِذِكرِكَ",
+      "head": "ذِكر",
+      "root": "ذ ك ر",
+      "meaning": "Remembrance of God, inwardly or aloud."
+    },
+    "5.2.2": {
+      "word": "لِلحُجُبِ",
+      "head": "حُجُب",
+      "root": "ح ج ب",
+      "meaning": "Veils. In this prayer they are whatever stands between the worshipper and a vision of God."
+    }
+  }
+}

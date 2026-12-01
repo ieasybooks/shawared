@@ -392,6 +392,10 @@
       "ar": "يتأمّل احتمال الشدائد أو يوصي بالثبات عند وقوعها.",
       "en": "The poet reflects on endurance or urges steadfastness in the face of hardship."
     },
+    "example": {
+      "poem": "al-munfarija",
+      "bayt": 1
+    },
     "references": [
       "https://www.aldiwan.net/Poems-Topics-%D8%B5%D8%A8%D8%B1.html"
     ]

@@ -1,0 +1,176 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "From worn traces and old campsites",
+  "intro": "Old campsites bring Umar’s lovesickness back, and he asks a friend to arrange a meeting. Ibrahim al-A’rabi’s Beirut edition (Maktabat Sadir, p. 438) prints all ten bayts in sung order, including the glance that leaves his heart in pledge and the scent and embrace that follow. It names Abu al-Harith and asks for a meeting “with him”, picking up the image of the gazelle. The 1903 diwan and the editions by Abd al-Hamid and Fayiz Muhammad give eight bayts, with Abu al-Khattab and “with her”. The Book of Songs also names Abu al-Harith and uses the feminine pronoun.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "From worn traces and old campsites",
+        "my trouble returns, and I return to love’s play."
+      ],
+      "sharh": "The old settlement revives a familiar trouble. The two uses of “return” make the movement reciprocal, his trouble coming to him as he goes back to love."
+    },
+    "2": {
+      "translation": [
+        "Abu al-Harith, my heart is lost.",
+        "Give me the counsel of a trusted, sensible man."
+      ],
+      "sharh": "Unable to find his own way in love, Umar appeals to Abu al-Harith for the judgement of someone he trusts. The eight-bayt version gives the confidant Umar’s own familiar name, Abu al-Khattab."
+    },
+    "3": {
+      "translation": [
+        "My eye took one look at her.",
+        "It left my heart in pledge with her."
+      ],
+      "sharh": "A single glance can end in a moment. Its security stays behind with the woman, as if the lover had left his heart in her keeping against a debt."
+    },
+    "4": {
+      "translation": [
+        "My heart was taken with a young gazelle.",
+        "My people, what a gazelle, newly grown."
+      ],
+      "sharh": "The young gazelle has grown strong enough to leave its mother. Calling on his people to witness its effect, he repeats the same Arabic root for the creature and its coming of age."
+    },
+    "5": {
+      "translation": [
+        "Lovely of face, clear of complexion,",
+        "sweet of scent, delightful to embrace."
+      ],
+      "sharh": "The portrait closes the distance in stages. Sight gives way to scent, then to the feel of the imagined embrace."
+    },
+    "6": {
+      "translation": [
+        "Seek a meeting with him for me, my friend.",
+        "The best affection comes with no reminder of a favour."
+      ],
+      "sharh": "He sends a friend to speak for him. “Him” follows the grammatical gender of the gazelle. The meeting would lose its sweetness if he were always reminded what he owed for it."
+    },
+    "7": {
+      "translation": [
+        "My love for Layla’s people is killing me.",
+        "It shows upon my body and lies hidden in it."
+      ],
+      "sharh": "Layla is named through her people. His body can give away the outward effects of loving her while concealing the inward experience."
+    },
+    "8": {
+      "translation": [
+        "No love can go beyond the love I bear,",
+        "unless I kill myself or lose my mind."
+      ],
+      "sharh": "He searches for a degree beyond the love he knows. The only possibilities he names would cost the lover his life or his reason, taking him beyond the reach of ordinary speech."
+    },
+    "9": {
+      "translation": [
+        "She has made love of her, within my heart,",
+        "a grief greater than every grief."
+      ],
+      "sharh": "He imagines her acting directly inside his heart. Making the same word for grief serve both sides of the comparison measures this pain against all his others."
+    },
+    "10": {
+      "translation": [
+        "When she goes far away it pines for her.",
+        "When she comes back home it rests."
+      ],
+      "sharh": "Her movements decide the state of his heart. The poem began at a deserted dwelling and ends with the relief of imagining its inhabitant home."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "وَدِمَن",
+      "head": "دِمَن",
+      "root": "د م ن",
+      "meaning": "Marks on the ground left by a former settlement."
+    },
+    "1.2.5": {
+      "word": "دَدَن",
+      "root": "د د ن",
+      "meaning": "Play or diversion, here a return to the play of love."
+    },
+    "2.1.2-3": {
+      "word": "أَبا الحارِثِ",
+      "head": "أَبو الحارِث",
+      "meaning": "Abu al-Harith, the friend addressed here. Al-A’rabi and the Book of Songs give this name. The eight-bayt version addresses Abu al-Khattab, Umar’s own familiar name."
+    },
+    "2.2.1": {
+      "word": "فَأتَمِر",
+      "head": "اِئتَمِر",
+      "root": "أ م ر",
+      "meaning": "Consider the matter and give advice."
+    },
+    "3.2.4": {
+      "word": "مُرتَهَن",
+      "root": "ر ه ن",
+      "meaning": "Held as a pledge or security."
+    },
+    "4.1.4": {
+      "word": "شادِناً",
+      "head": "شادِن",
+      "root": "ش د ن",
+      "meaning": "A young gazelle grown independent of its mother."
+    },
+    "4.2.3-4": {
+      "word": "مِن غَزالٍ",
+      "meaning": "“At such a gazelle”, an exclamation. Al-A’rabi prints min as the singer gives it. The eight-bayt version uses li-."
+    },
+    "5.2.2": {
+      "word": "النَّشرِ",
+      "head": "النَّشر",
+      "root": "ن ش ر",
+      "meaning": "A fragrance that diffuses from the body."
+    },
+    "5.2.4": {
+      "word": "المُحتَضَن",
+      "head": "مُحتَضَن",
+      "root": "ح ض ن",
+      "meaning": "What is held close in an embrace."
+    },
+    "6.1.3": {
+      "word": "صاحِ",
+      "root": "ص ح ب",
+      "meaning": "“Friend”, a shortened form of address."
+    },
+    "6.1.5": {
+      "word": "عِندَهُ",
+      "head": "عِند",
+      "root": "ع ن د",
+      "meaning": "With him, referring to the gazelle. Al-A’rabi uses this masculine pronoun. The eight-bayt version and the Book of Songs give “with her”."
+    },
+    "6.2.6": {
+      "word": "يُمَنُّ",
+      "head": "مَنَّ",
+      "root": "م ن ن",
+      "meaning": "Held a favour over its recipient. Another sense is “cut off”."
+    },
+    "7.1.3-4": {
+      "word": "آلَ لَيلى",
+      "meaning": "“Layla’s people”, her family and kin."
+    },
+    "8.2.6": {
+      "word": "أُجَنَّ",
+      "head": "جُنَّ",
+      "root": "ج ن ن",
+      "meaning": "Lose one’s reason."
+    },
+    "9.2.1": {
+      "word": "شَجَناً",
+      "head": "شَجَن",
+      "root": "ش ج ن",
+      "meaning": "An abiding sorrow."
+    },
+    "10.1.3": {
+      "word": "شَحَطَت",
+      "head": "شَحَطَ",
+      "root": "ش ح ط",
+      "meaning": "Went far away."
+    },
+    "10.2.2": {
+      "word": "راعَت",
+      "head": "راعَ",
+      "root": "ر و ع",
+      "meaning": "Returned home."
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "Cupbearer, to you I bring my complaint",
+  "intro": "Ibn Dihya records this muwashshah among the works of his teacher Abu Bakr ibn Zuhr. Another tradition credits Ibn al-Mu'tazz. Ibrahim al-Jaki sings an appeal to the cupbearer followed by five strophes, each with three phrases on a local rhyme and two on the pattern of the opening. His active verb for complaining in the fourth strophe changes the first of those returning sounds.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Cupbearer, to you I bring my complaint.",
+        "We have called you, even if you did not hear."
+      ],
+      "sharh": "A complaint ordinarily seeks someone willing to listen. Addressing it to the cupbearer sets the scene in a drinking party where the call may already have gone unanswered."
+    },
+    "2": {
+      "translation": [
+        "I loved a companion’s bright face, drank wine from his palm. Whenever he woke,",
+        "he drew the wineskin close, reclined and poured me four in four."
+      ],
+      "sharh": "Wine and the palm that offers it nearly share a name in Arabic. Each time the drowsy companion wakes, the pulling, reclining and pouring begin afresh."
+    },
+    "3": {
+      "translation": [
+        "A straight-grown moringa branch bends. Its lover spends the night in anguish, heart racing, strength spent.",
+        "He weeps at the thought of parting. Poor man, mourning what has yet to happen."
+      ],
+      "sharh": "The beloved’s graceful sway costs the onlooker a night’s rest. Pity enters when we learn that the separation he mourns is still only a possibility."
+    },
+    "4": {
+      "translation": [
+        "Why has my sight dimmed? Since you left, even the moonlight seems strange. Hear my story if you will.",
+        "Both my eyes have dimmed from long weeping. Part of me weeps with me over the rest."
+      ],
+      "sharh": "His dim sight is first a puzzle and then the consequence of his own tears. In the final image the body supplies its own company of mourners."
+    },
+    "5": {
+      "translation": [
+        "I have no patience or endurance. How hard my people scold me for saying what I suffer.",
+        "A plight like mine has cause to complain of the grief of despair and the humiliation of hope."
+      ],
+      "sharh": "The reproachers want him to bear his condition quietly. He answers that both possible futures hurt, whether he abandons hope or continues to ask for love."
+    },
+    "6": {
+      "translation": [
+        "My liver burns and my tears drip. He knows his fault but will not admit it. You who turn away from my account,",
+        "my love for you has grown and flourished. Do not call my love a pretence."
+      ],
+      "sharh": "The strophe begins by speaking of someone who knows but will not admit his fault. The lover then addresses him directly, defending a love whose growth and bodily marks the listener has just witnessed."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "المُشتَكى",
+      "head": "مُشتَكى",
+      "root": "ش ك و",
+      "meaning": "The complaint itself, carried here to the cupbearer."
+    },
+    "2.1.1": {
+      "word": "وَنَديمٍ",
+      "head": "نَديم",
+      "root": "ن د م",
+      "meaning": "A drinking companion who keeps another company at the gathering."
+    },
+    "2.1.4": {
+      "word": "غُرَّتِهِ",
+      "head": "غُرَّة",
+      "root": "غ ر ر",
+      "meaning": "The bright brow or face. The word also names a white marking on a horse's forehead."
+    },
+    "2.1.6": {
+      "word": "الرّاحَ",
+      "head": "راح",
+      "root": "ر و ح",
+      "meaning": "Wine. Its name echoes the word for the palm of the hand."
+    },
+    "2.1.12": {
+      "word": "غَفَواتِهِ",
+      "head": "غَفَوات",
+      "root": "غ ف و",
+      "meaning": "Brief dozes. Ibn Dihya has him wake from a drunken stupor."
+    },
+    "2.2.2": {
+      "word": "الزِّقَّ",
+      "head": "زِقّ",
+      "root": "ز ق ق",
+      "meaning": "A leather wineskin."
+    },
+    "2.2.6-8": {
+      "word": "أَربَعاً في أَربَعِ",
+      "head": "أَربَعاً في أَربَع",
+      "meaning": "“Four in four” counts the pouring. The line leaves the measures and their contents unstated."
+    },
+    "3.1.1-2": {
+      "word": "غُصنُ بانٍ",
+      "head": "غُصن بان",
+      "meaning": "“A moringa branch”, a conventional image for a tall, supple figure."
+    },
+    "3.1.12": {
+      "word": "الجَوى",
+      "head": "جَوى",
+      "root": "ج و ي",
+      "meaning": "Consuming passion, felt as an inward ache."
+    },
+    "3.2.4": {
+      "word": "البَينِ",
+      "head": "بَين",
+      "root": "ب ي ن",
+      "meaning": "Parting or separation."
+    },
+    "3.2.6": {
+      "word": "وَيحَهُ",
+      "head": "وَيح",
+      "meaning": "An exclamation of pity. Ibn Dihya has “what makes him weep?”"
+    },
+    "4.1.3": {
+      "word": "عَشِيَت",
+      "head": "عَشِيَ",
+      "root": "ع ش و",
+      "meaning": "Her sight grew dim. Ibn Dihya has “became enamoured”. Al-Umari gives the dimming of sight heard here."
+    },
+    "4.2.5": {
+      "word": "البُكا",
+      "head": "بُكا",
+      "root": "ب ك ي",
+      "meaning": "Weeping. The word has the shortened ending used by the returning rhyme."
+    },
+    "5.1.6": {
+      "word": "جَلَدُ",
+      "head": "جَلَد",
+      "root": "ج ل د",
+      "meaning": "Stamina or the power to stand suffering."
+    },
+    "5.1.9": {
+      "word": "عَذَلوا",
+      "head": "عَذَلَ",
+      "root": "ع ذ ل",
+      "meaning": "Reproached him, as lovers' critics do in Arabic love poetry."
+    },
+    "5.2.5": {
+      "word": "تَشتَكي",
+      "head": "اِشتَكى",
+      "root": "ش ك و",
+      "meaning": "His plight itself “complains of” the grief and humiliation that follow. Ibn al-Khatib gives a passive verb ending in the long ā heard in the opening rhyme."
+    },
+    "5.2.6": {
+      "word": "كَمَدَ",
+      "head": "كَمَد",
+      "root": "ك م د",
+      "meaning": "Grief that a person carries inwardly."
+    },
+    "6.1.1-2": {
+      "word": "كَبِدي حَرّى",
+      "head": "كَبِد حَرّى",
+      "meaning": "“A burning liver” locates fierce emotion in the body."
+    },
+    "6.1.4": {
+      "word": "يَكِفُ",
+      "head": "وَكَفَ",
+      "root": "و ك ف",
+      "meaning": "Drips steadily, as water falls from a roof."
+    },
+    "6.2.11": {
+      "word": "مُدَّعِ",
+      "head": "مُدَّعٍ",
+      "root": "د ع و",
+      "meaning": "A pretender, here someone passing a false claim to love."
+    },
+    "6.2.4": {
+      "word": "عِندي",
+      "head": "عِند",
+      "meaning": "Within me. Ibn Sa'id gives the sung wording. Ibn al-Khatib gives “in my heart”."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Begged My Eye",
+  "intro": "Muhammad al-Muqrin posted these six verses under the title “I Begged My Eye”. They also appear together in his collection Uhaddithu al-Layl. The speaker tries to hold back his tears and dreams of parting from people who are still beside him. Ziad Ayman sings the last verse twice, lingering on the difference between seeing off a visitor and losing someone he carries within him.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I hid the pangs of longing, but my eye spoke plainly.",
+        "My heart gave it speech through my tears."
+      ],
+      "sharh": "He keeps his silence and still betrays himself. The heart finds another organ to speak through, and the tears make its language visible."
+    },
+    "2": {
+      "translation": [
+        "Everyone hears our longing at parting,",
+        "but the truest of it goes unheard."
+      ],
+      "sharh": "The public farewell has a sound everyone recognises. The feeling that matters most escapes the ear, though the eye has already made it plain."
+    },
+    "3": {
+      "translation": [
+        "I begged my eye to hold back its tears.",
+        "On the day of parting I pleaded, “Do not weep.”"
+      ],
+      "sharh": "The eye becomes someone he can reason with. The second half lets us hear the very words of his appeal."
+    },
+    "4": {
+      "translation": [
+        "I closed it to stop it overflowing, and it rained.",
+        "I knew then I had no power over my tears."
+      ],
+      "sharh": "Closing a lid ought to keep water in. His attempt turns an eye on the verge of spilling into a whole sky giving rain."
+    },
+    "5": {
+      "translation": [
+        "I dreamed that I had said goodbye to them.",
+        "I wept with longing while they were still with me."
+      ],
+      "sharh": "The pain arrives before the separation. Only at the end of the verse do we learn that the people he misses are still there."
+    },
+    "6": {
+      "translation": [
+        "Even saying goodbye to a visitor is bitter for me.",
+        "What of those I carry inside my ribs?"
+      ],
+      "sharh": "A visitor can walk out of a room. The people dearest to him seem lodged inside his chest, making their departure harder even to picture."
+    }
+  },
+  "words": {
+    "1.2.2": {
+      "word": "وَأَنطَقَها",
+      "head": "أَنطَقَ",
+      "root": "ن ط ق",
+      "meaning": "Gave it speech. The eye expresses what its owner conceals."
+    },
+    "1.2.4": {
+      "word": "بِأَدمُعي",
+      "head": "أَدمُع",
+      "root": "د م ع",
+      "meaning": "Tears, here the means by which the heart speaks."
+    },
+    "2.2.4-5": {
+      "word": "لَم يُسمَعِ",
+      "root": "س م ع",
+      "meaning": "Went unheard. The sung rhyme gives the verb a final i sound."
+    },
+    "3.2.3": {
+      "word": "نَشَدتُها",
+      "head": "نَشَدَ",
+      "root": "ن ش د",
+      "meaning": "Implored it, appealing to the eye as one might to a person."
+    },
+    "4.2.5": {
+      "word": "مَدمَعي",
+      "head": "مَدمَع",
+      "root": "د م ع",
+      "meaning": "The place in the eye from which tears flow."
+    },
+    "6.2.5": {
+      "word": "أَضلُعي",
+      "head": "أَضلُع",
+      "root": "ض ل ع",
+      "meaning": "Ribs. To carry people within them is to hold them close to the heart."
+    }
+  }
+}

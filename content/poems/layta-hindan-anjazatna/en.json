@@ -1,0 +1,310 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "If only Hind would keep her promise",
+  "intro": "Umar wishes Hind would keep her promise, then passes on a conversation in which she asks her neighbours about the way he describes her. When he recalls meeting her himself, she offers a riddle before she tells him her name. By the end he knows who she is and still cannot get a date from her.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "If only Hind would keep her promise to us",
+        "and heal our souls of what they feel."
+      ],
+      "sharh": "He imagines a kept appointment as a cure. For the moment he speaks as “we”, before the remembered encounter singles him out as the sufferer."
+    },
+    "2": {
+      "translation": [
+        "If only she would decide for herself just once.",
+        "Only the powerless cannot act on their own."
+      ],
+      "sharh": "He wants her to take the decision into her own hands just once. Making dependence sound like a mark of weakness is one more way of urging her to meet him."
+    },
+    "3": {
+      "translation": [
+        "They say she asked her neighbours,",
+        "having undressed one day to cool herself,"
+      ],
+      "sharh": "The opening “they say” places this scene beyond his own sight. Hind chooses women who can compare his portrait with the person standing before them."
+    },
+    "4": {
+      "translation": [
+        "“Do you see me as he describes me?",
+        "I ask you by God, does he go too far?”"
+      ],
+      "sharh": "She calls on her neighbours to speak under oath. The question is whether a lover’s language has exceeded what their eyes can confirm."
+    },
+    "5": {
+      "translation": [
+        "They laughed together and said to her,",
+        "“Everyone looks lovely to the eye that loves them.”"
+      ],
+      "sharh": "The friends give an answer that would fit any lover. It leaves Hind no closer to knowing what they themselves think of her looks."
+    },
+    "6": {
+      "translation": [
+        "Such was the envy they bore on her account.",
+        "Envy has been among people long enough."
+      ],
+      "sharh": "Umar supplies his own explanation for their evasiveness. By invoking the antiquity of envy, he can dismiss an answer that might have called his own judgement into question."
+    },
+    "7": {
+      "translation": [
+        "A graceful woman, she parts her lips on bright teeth.",
+        "When she shows them, daisies or hailstones."
+      ],
+      "sharh": "The smile is a momentary unveiling. White daisy petals give one likeness for her teeth, and the small lustrous pieces of hail give another."
+    },
+    "8": {
+      "translation": [
+        "Her two eyes, when she looks,",
+        "show dark against white, and her neck bends gracefully."
+      ],
+      "sharh": "The portrait moves from colour to movement. Strong contrast makes the eyes vivid, and the slight inclination gives the neck its grace."
+    },
+    "9": {
+      "translation": [
+        "Soft to the touch, cool in the summer heat",
+        "when the full blaze of summer catches fire,"
+      ],
+      "sharh": "The heat of the season gives the imagined coolness of her touch its force. The suspended sentence still has winter to account for."
+    },
+    "10": {
+      "translation": [
+        "warm in winter, a young man’s cover",
+        "under night when the bitter cold closes in."
+      ],
+      "sharh": "The change of season reverses the sensation. She becomes the warmth of a cover drawn over a young man on a piercingly cold night."
+    },
+    "11": {
+      "translation": [
+        "I remember speaking to her",
+        "with tears coursing down my cheek."
+      ],
+      "sharh": "He now claims the authority of memory. The tear tracks introduce the speaker in this scene as clearly as a name would."
+    },
+    "12": {
+      "translation": [
+        "I said, “Who are you?” She said, “I am someone",
+        "worn thin by longing and worn out by sorrow.”"
+      ],
+      "sharh": "She answers a request for a name with an account of lovesickness. Her reply claims for her some of the distress that he has been describing as his own."
+    },
+    "13": {
+      "translation": [
+        "“We live at al-Khayf among the people of Mina.",
+        "No blood is exacted for anyone we kill.”"
+      ],
+      "sharh": "Place narrows the mystery. She borrows the language of blood vengeance to claim that her people can kill with love and never face a demand for a life in return."
+    },
+    "14": {
+      "translation": [
+        "I said, “Welcome. You are the people we seek.",
+        "Tell me your name.” She said, “I am Hind.”"
+      ],
+      "sharh": "He accepts the hint about her people and presses for the individual name. After the riddle, the two-word reply falls neatly at the end of the line."
+    },
+    "15": {
+      "translation": [
+        "My heart has lost its wits and pines away",
+        "for a straight spear shaft moving in fine cloth."
+      ],
+      "sharh": "The spear shaft stands for a naturally straight, slender figure. Clothing it in fine fabric turns a rigid object into the woman he sees walking."
+    },
+    "16": {
+      "translation": [
+        "“Your people are neighbours of ours.",
+        "We and they are one.”"
+      ],
+      "sharh": "He turns a fact about where the families live into a claim that they belong together. It conveniently leaves Hind with one fewer reason to keep him waiting."
+    },
+    "17": {
+      "translation": [
+        "They tell me she has blown for me",
+        "on knots. How dear those knots are."
+      ],
+      "sharh": "Blowing on knotted thread was associated with a binding spell. The purported victim welcomes the knots that keep him attached to her."
+    },
+    "18": {
+      "translation": [
+        "Whenever I ask, “When do we meet?”",
+        "Hind laughs and says, “The day after tomorrow.”"
+      ],
+      "sharh": "Her answer sounds precise until he tells us she gives it every time. Each repetition puts the promised meeting another day beyond tomorrow."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "أَنجَزَتنا",
+      "head": "أَنجَزَ",
+      "root": "ن ج ز",
+      "meaning": "Carried out a promise."
+    },
+    "1.2.4": {
+      "word": "تَجِد",
+      "head": "وَجَدَ",
+      "root": "و ج د",
+      "meaning": "Feels inwardly, here the pain of longing."
+    },
+    "2.1.1": {
+      "word": "وَاستَبَدَّت",
+      "head": "اِستَبَدَّ",
+      "root": "ب د د",
+      "meaning": "Took sole charge of a decision."
+    },
+    "3.2.4": {
+      "word": "تَبتَرِد",
+      "head": "اِبتَرَدَ",
+      "root": "ب ر د",
+      "meaning": "Sought relief from heat."
+    },
+    "4.2.1-2": {
+      "word": "عَمرَكُنَّ اللَّهَ",
+      "meaning": "“By your devotion to God”, an appeal to women to speak truly."
+    },
+    "4.2.5": {
+      "word": "يَقتَصِد",
+      "head": "اِقتَصَدَ",
+      "root": "ق ص د",
+      "meaning": "Kept within reasonable bounds."
+    },
+    "5.2.5-6": {
+      "word": "مَن تَوَدُّ",
+      "meaning": "“The one the eye loves”, the beloved as the observer sees them."
+    },
+    "6.1.2": {
+      "word": "حُمِّلنَهُ",
+      "head": "حَمَّلَ",
+      "root": "ح م ل",
+      "meaning": "Were made to bear it, here harbouring envy."
+    },
+    "6.1.3-4": {
+      "word": "مِن شَأنِها",
+      "meaning": "On Hind’s account. Fayiz Muhammad and Abd al-Hamid print the words sung here. Al-A’rabi and the channel’s written version have min ajlihā, “because of her”."
+    },
+    "7.1.2": {
+      "word": "تَفتَرُّ",
+      "head": "اِفتَرَّ",
+      "root": "ف ر ر",
+      "meaning": "She parts her lips in a smile. Fayiz Muhammad and Abd al-Hamid give the feminine verb heard here. Al-A’rabi prints the verb with a masculine prefix."
+    },
+    "7.1.4": {
+      "word": "أَشنَبِها",
+      "head": "أَشنَب",
+      "root": "ش ن ب",
+      "meaning": "A fresh mouth with delicate, gleaming teeth."
+    },
+    "7.2.3": {
+      "word": "أَقاحٍ",
+      "root": "ق ح و",
+      "meaning": "Daisies with white outer petals."
+    },
+    "8.2.1": {
+      "word": "حَوَرٌ",
+      "head": "حَوَر",
+      "root": "ح و ر",
+      "meaning": "A vivid contrast between the whites and dark centres of the eyes."
+    },
+    "8.2.5": {
+      "word": "غَيَد",
+      "root": "غ ي د",
+      "meaning": "A supple tilt of the neck."
+    },
+    "9.1.1": {
+      "word": "طَفلَةٌ",
+      "head": "طَفلَة",
+      "root": "ط ف ل",
+      "meaning": "Soft and delicate to the touch."
+    },
+    "9.2.1": {
+      "word": "مَعمَعانُ",
+      "head": "مَعمَعان",
+      "root": "م ع ع",
+      "meaning": "The height of the heat."
+    },
+    "10.2.5": {
+      "word": "الصَّرَد",
+      "head": "صَرَد",
+      "root": "ص ر د",
+      "meaning": "Piercing cold."
+    },
+    "11.2.4": {
+      "word": "تَطَّرِد",
+      "head": "اِطَّرَدَ",
+      "root": "ط ر د",
+      "meaning": "Flowed in an unbroken succession."
+    },
+    "11.1.4": {
+      "word": "قُلتُ",
+      "head": "قالَ",
+      "root": "ق و ل",
+      "meaning": "“I said.” Al-A’rabi prints Umar’s first-person verb. Fayiz Muhammad and Abd al-Hamid give “she was asked”, leaving the speaker unnamed."
+    },
+    "12.2.1": {
+      "word": "شَفَّهُ",
+      "head": "شَفَّ",
+      "root": "ش ف ف",
+      "meaning": "Wore someone thin."
+    },
+    "13.1.3": {
+      "word": "الخَيفِ",
+      "head": "الخَيف",
+      "meaning": "Al-Khayf, a place at the foot of the mountain in Mina near Mecca."
+    },
+    "13.2.4": {
+      "word": "قَوَد",
+      "root": "ق و د",
+      "meaning": "Retaliation by taking the killer’s life."
+    },
+    "14.1.4": {
+      "word": "بُغيَتُنا",
+      "head": "بُغيَة",
+      "root": "ب غ ي",
+      "meaning": "The very object of a person’s search."
+    },
+    "15.1.2": {
+      "word": "خُبِّلَ",
+      "head": "خَبَّلَ",
+      "root": "خ ب ل",
+      "meaning": "Was driven out of its wits. Al-A’rabi gives the same verb for what happened to Umar’s heart. Fayiz Muhammad and Abd al-Hamid use a verb meaning “to lead astray”."
+    },
+    "15.1.4": {
+      "word": "فَاجتَوى",
+      "head": "اِجتَوى",
+      "root": "ج و ي",
+      "meaning": "His heart pined away with love. Fayiz Muhammad and Abd al-Hamid print the jīm heard here. Al-A’rabi uses a verb meaning “to contain”."
+    },
+    "15.2.1": {
+      "word": "صَعدَةً",
+      "head": "صَعدَة",
+      "root": "ص ع د",
+      "meaning": "A spear shaft that grew straight without being shaped."
+    },
+    "15.2.3": {
+      "word": "سابِرِيٍّ",
+      "head": "سابِرِيّ",
+      "meaning": "Sabiri, a fine, thin fabric."
+    },
+    "16.2.5": {
+      "word": "أَحَد",
+      "root": "أ ح د",
+      "meaning": "One, here asserting the families’ close connection."
+    },
+    "17.1.1": {
+      "word": "حَدَّثوني",
+      "head": "حَدَّثَ",
+      "root": "ح د ث",
+      "meaning": "“They told me.” Al-A’rabi gives the singular object heard here. Fayiz Muhammad and Abd al-Hamid print “they told us”."
+    },
+    "17.1.4": {
+      "word": "نَفَثَت",
+      "head": "نَفَثَ",
+      "root": "ن ف ث",
+      "meaning": "Blew gently, here over knots in a spell."
+    },
+    "18.2.4-5": {
+      "word": "بَعدَ غَد",
+      "meaning": "“After tomorrow”, a date that keeps moving whenever she repeats it."
+    }
+  }
+}

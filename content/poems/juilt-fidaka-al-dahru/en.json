@@ -1,0 +1,156 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "May I be your ransom. Time is never free",
+  "intro": "Al-Sayrafi identifies the prisoner as Abu Sa'id Muhammad ibn Yusuf al-Thaghri. Al-Tanukhi relates that money was demanded of him and that he was handed over to a collector who tortured him. Al-Buhturi pictures adversity refining his friend as a furnace refines gold. He offers Joseph as his friend’s example, a prisoner who endured injustice and lived to rule.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "May I be your ransom. Time is never free",
+        "of a calamity complained of or a blow that provokes complaint."
+      ],
+      "sharh": "The affectionate opening lets the listener hear concern before the general reflection. The two words for affliction return in passive and active forms, one already complained of, another making someone complain."
+    },
+    "2": {
+      "translation": [
+        "These days are only places where we stay,",
+        "some a spacious lodging, some a narrow one."
+      ],
+      "sharh": "A prison is the most constricted of lodgings, but a lodging is also a place one leaves. That unstated possibility gives the comparison its consolation."
+    },
+    "3": {
+      "translation": [
+        "Misfortunes have refined you, just as",
+        "pure gold before your time was refined in the furnace."
+      ],
+      "sharh": "Molten gold loses what is mixed with it. The ordeal is painful, yet the comparison asks the prisoner to recognise something in himself that can outlast it."
+    },
+    "4": {
+      "translation": [
+        "You are no man whose heart is shaken by harm,",
+        "nor one whose two layers of skin split under rubbing."
+      ],
+      "sharh": "First the poet imagines the heart remaining steady, then skin holding together under friction. The outer body gives an image to inward endurance."
+    },
+    "5": {
+      "translation": [
+        "Yet right guidance itself has suffered wrong in your confinement,",
+        "and through you Islam lies in the grip of unbelief."
+      ],
+      "sharh": "Al-Buhturi sees the imprisonment of his patron as an injury to faith itself. In the account transmitted by al-Tanukhi, a demand for money led to Abu Sa'id’s confinement and ill-treatment."
+    },
+    "6": {
+      "translation": [
+        "Is there not in God’s prophet Joseph an example",
+        "for one like you, imprisoned through injustice and slander?"
+      ],
+      "sharh": "Joseph’s wrongful imprisonment gives the poet an example of endurance. Applying the words “injustice and slander” to Abu Sa’id is the poet’s defence of his patron."
+    },
+    "7": {
+      "translation": [
+        "He practised gracious patience in prison for a time,",
+        "and gracious patience brought him to power."
+      ],
+      "sharh": "The order of “gracious” and “patience” reverses across the line. What stays the same in Joseph carries him from confinement into authority."
+    }
+  },
+  "words": {
+    "1.1.1-2": {
+      "word": "جُعِلتُ فِداكَ",
+      "meaning": "“May I be your ransom” expresses readiness to give oneself for the addressee."
+    },
+    "1.1.5": {
+      "word": "بِمُنفَكِّ",
+      "head": "اِنفَكَّ",
+      "root": "ف ك ك",
+      "meaning": "To be free or quit of something. With a negative it conveys constancy."
+    },
+    "1.2.3": {
+      "word": "المَشكُوِّ",
+      "head": "المَشكوّ",
+      "root": "ش ك و",
+      "meaning": "Complained of, the passive member of the wordplay."
+    },
+    "1.2.5": {
+      "word": "المُشكي",
+      "root": "ش ك و",
+      "meaning": "Causing someone to complain, the active member of the wordplay."
+    },
+    "2.2.6": {
+      "word": "ضَنكِ",
+      "head": "ضَنك",
+      "root": "ض ن ك",
+      "meaning": "Cramped and oppressive."
+    },
+    "3.1.3": {
+      "word": "النّائِباتُ",
+      "head": "النّائِبات",
+      "root": "ن و ب",
+      "meaning": "Befalling misfortunes. Al-Barquqi’s text and al-Sayrafi’s apparatus also give الحادثات, adverse events."
+    },
+    "3.2.3": {
+      "word": "الإِبريزُ",
+      "head": "الإِبريز",
+      "meaning": "Ibriz, gold refined to purity."
+    },
+    "3.2.5": {
+      "word": "بِالسَّبكِ",
+      "head": "سَبك",
+      "root": "س ب ك",
+      "meaning": "Melting and casting metal, here the process of purifying gold."
+    },
+    "4.1.4": {
+      "word": "جَأشاً",
+      "head": "جَأش",
+      "root": "ج أ ش",
+      "meaning": "The heart or spirit under pressure."
+    },
+    "4.2.2-3": {
+      "word": "المُتَفَرّي الجِلدَتَينِ",
+      "head": "المُتَفَرّي الجِلدَتَين",
+      "meaning": "“Whose two skins split” pictures layers separating when strength gives way."
+    },
+    "4.2.5": {
+      "word": "الدَّعكِ",
+      "head": "الدَّعك",
+      "root": "د ع ك",
+      "meaning": "Hard rubbing or chafing."
+    },
+    "5.1.4": {
+      "word": "ضيمَ",
+      "root": "ض ي م",
+      "meaning": "Was wronged or denied its due."
+    },
+    "6.1.5": {
+      "word": "يوسُفَ",
+      "head": "يوسُف",
+      "meaning": "Joseph, son of Jacob. The Qur’anic account takes him from prison to authority in Egypt."
+    },
+    "6.1.6": {
+      "word": "أُسوَةٌ",
+      "head": "أُسوَة",
+      "root": "أ س و",
+      "meaning": "An example to follow, here in adversity."
+    },
+    "6.2.5": {
+      "word": "وَالإِفكِ",
+      "head": "الإِفك",
+      "root": "أ ف ك",
+      "meaning": "Slander or a false accusation."
+    },
+    "7.1.6": {
+      "word": "بُرهَةً",
+      "head": "بُرهَة",
+      "root": "ب ر ه",
+      "meaning": "A span of time."
+    },
+    "7.2.6": {
+      "word": "المُلكِ",
+      "head": "المُلك",
+      "root": "م ل ك",
+      "meaning": "Sovereign power or authority over the land."
+    }
+  }
+}
