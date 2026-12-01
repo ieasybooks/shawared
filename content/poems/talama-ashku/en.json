@@ -1,0 +1,136 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Long Have I Lamented My Longing",
+  "intro": "This praise song, traditionally attributed to Mahmud Abu al-Shamat, gives longing a destination in Medina and names one of the mosque’s gates. Titles of honour alternate with the intimate language of a lover. Abu Steit repeats short phrases and ends with a blessing upon the Prophet.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Long have I lamented my longing,",
+        "O light of existence."
+      ],
+      "sharh": "Calling the Prophet a light establishes whom the singer longs to visit before he names the destination."
+    },
+    "2": {
+      "translation": [
+        "And I call out, O man of Tihama,",
+        "O source of generosity."
+      ],
+      "sharh": "Tihama locates the address in the Prophet’s homeland. The word for “source” also means a mine from which something precious is drawn."
+    },
+    "3": {
+      "translation": [
+        "My wish, my utmost aim,",
+        "is to be granted the sight."
+      ],
+      "sharh": "The wish is for presence and sight. Repetition makes its single object sound like the sum of all his aims."
+    },
+    "4": {
+      "translation": [
+        "And to see the Gate of Peace,",
+        "you of noble ancestry."
+      ],
+      "sharh": "The longing acquires an architectural destination, Bab al-Salam at the Prophet’s Mosque in Medina."
+    },
+    "5": {
+      "translation": [
+        "Adornment of the universe, I am",
+        "a lover bewildered by love."
+      ],
+      "sharh": "Tiraz originally suggests a decorated band on a garment. The singer enlarges the garment to the size of the universe."
+    },
+    "6": {
+      "translation": [
+        "I am in love, and praise is my art,",
+        "O moon at the full."
+      ],
+      "sharh": "The singer names his craft within the song. A fully illuminated moon supplies the image of perfection it celebrates."
+    },
+    "7": {
+      "translation": [
+        "Lamp of the prophets,",
+        "you of exalted station."
+      ],
+      "sharh": "The opening light is now a lamp among the prophets. Height of rank accompanies the image of illumination."
+    },
+    "8": {
+      "translation": [
+        "Leader of the God-fearing,",
+        "my heart has melted."
+      ],
+      "sharh": "The address moves directly from public spiritual authority to its effect upon one singer’s heart."
+    },
+    "9": {
+      "translation": [
+        "Enough, O light of the crescents.",
+        "My separation has been long."
+      ],
+      "sharh": "Successive crescents suggest passing months. The language of light now also measures the length of the wait."
+    },
+    "10": {
+      "translation": [
+        "My master, my lifetime is ebbing.",
+        "Grant a meeting. Be generous."
+      ],
+      "sharh": "With time running short, the singer asks for generosity twice. The gift he wants is a meeting."
+    },
+    "11": {
+      "translation": [
+        "Prophet who is truly adorned",
+        "with beauty,"
+      ],
+      "sharh": "The address remains open at the cadence and leads directly into the blessing that follows."
+    },
+    "12": {
+      "translation": [
+        "upon you may God send blessings,",
+        "my Lord, the possessor of majesty."
+      ],
+      "sharh": "The final blessing distinguishes the Prophet who receives it from the Lord to whom the singer looks for its fulfilment."
+    }
+  },
+  "words": {
+    "2.1.3": {
+      "word": "تِهامي",
+      "head": "تِهاميّ",
+      "meaning": "Tihami, belonging to Tihama, the western Arabian region that includes Mecca."
+    },
+    "3.1.1": {
+      "word": "مُنيَتي",
+      "head": "مُنيَة",
+      "root": "م ن ي",
+      "meaning": "My wish, here the longed-for visit."
+    },
+    "3.1.3": {
+      "word": "مَرامي",
+      "head": "مَرام",
+      "root": "ر و م",
+      "meaning": "An objective or aspiration."
+    },
+    "4.1.2-3": {
+      "word": "بابَ السَّلامِ",
+      "head": "بابُ السَّلام",
+      "meaning": "Bab al-Salam, the Gate of Peace at the Prophet’s Mosque in Medina."
+    },
+    "5.2.2": {
+      "word": "مُستَهامُ",
+      "head": "مُستَهام",
+      "root": "ه ي م",
+      "meaning": "Distracted or bewildered by love."
+    },
+    "7.2.3": {
+      "word": "الجَنابِ",
+      "head": "جَناب",
+      "root": "ج ن ب",
+      "meaning": "A person's precinct. Calling it lofty is a way of honouring the person."
+    },
+    "9.2.2": {
+      "word": "هَجري",
+      "head": "هَجر",
+      "root": "ه ج ر",
+      "meaning": "Estrangement, a breaking of companionship."
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Lover Writes a Letter to the Beloved",
+  "intro": "Al-Abbas ibn al-Ahnaf begins by describing someone writing a letter. Before long we are reading over the writer’s shoulder and hearing his own voice. He can invoke the great lovers of the past, but only a reply from the particular person to whom he writes will help him.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "The lover wrote a letter to the beloved,",
+        "his eyes never drying from tears."
+      ],
+      "sharh": "The writer first appears from outside. His wet eyes give the letter a physical setting before we hear what it says."
+    },
+    "2": {
+      "translation": [
+        "His body has suffered the ravages of wasting,",
+        "his heart obeys no one who tells it to stop."
+      ],
+      "sharh": "The body yields to wasting. The heart alone refuses to yield to anyone’s advice."
+    },
+    "3": {
+      "translation": [
+        "Remembering you has made him like a thread.",
+        "His ears no longer hear anyone calling."
+      ],
+      "sharh": "The figure is almost too thin to see and too absorbed to hear. “You” brings the recipient into the picture."
+    },
+    "4": {
+      "translation": [
+        "Here is a letter I have sent your way.",
+        "Listener and reader alike will weep."
+      ],
+      "sharh": "The lover now speaks in his own person. Letters can be heard as well as read, and he predicts tears in either audience."
+    },
+    "5": {
+      "translation": [
+        "It holds marvels from a truthful lover.",
+        "Your love, beloved, put him out, and out he went."
+      ],
+      "sharh": "The lover becomes a light extinguished by the very love that sustained it. The second verb follows the first like an unavoidable consequence."
+    },
+    "6": {
+      "translation": [
+        "I endured until all my patience gave out.",
+        "I loved you, my soul’s beloved, to my sorrow."
+      ],
+      "sharh": "His patience has a finite store, while his attachment shows no sign of coming to an end."
+    },
+    "7": {
+      "translation": [
+        "I concealed my love for you. Know it for certain.",
+        "Love lets no one else keep that secret, my dearest."
+      ],
+      "sharh": "Declaring how well he kept the secret is one way of giving it away to its intended reader."
+    },
+    "8": {
+      "translation": [
+        "Does this devotion have no claim to respect?",
+        "Is there no reward for it, you for whom I would give my life?"
+      ],
+      "sharh": "He asks that the conduct he has described should count for something, before naming the small return he hopes to receive."
+    },
+    "9": {
+      "translation": [
+        "Even Jamil did not fall in love as I did, know that,",
+        "nor did Urwa, the lover who was killed."
+      ],
+      "sharh": "Jamil and Urwa are benchmarks from earlier love poetry. Claiming to exceed even a lover who died raises the stakes of the comparison."
+    },
+    "10": {
+      "translation": [
+        "No, not even al-Muraqqish when he loved",
+        "Asma, to his appointed death and doom."
+      ],
+      "sharh": "The story of al-Muraqqish and Asma supplies another fatal precedent. The repeated refusal at the start dismisses even this rival claim."
+    },
+    "11": {
+      "translation": [
+        "Give me your hands and make peace with me once.",
+        "Let us curse whoever first began this breach, my soul."
+      ],
+      "sharh": "Offering both hands makes reconciliation tangible. Leaving the culprit unnamed lets the accusation coexist with the invitation."
+    },
+    "12": {
+      "translation": [
+        "Send a reply to my letter. Know for certain",
+        "that a letter from you would be my cure."
+      ],
+      "sharh": "The letter names its own desired outcome. A written reply would treat the symptoms described before the letter began."
+    },
+    "13": {
+      "translation": [
+        "I send you my greeting, my heart’s desire,",
+        "as many times as there are stars and birds in heaven."
+      ],
+      "sharh": "A conventional sign-off expands into an impossible count. The paper may be finite, but the greeting it carries is not."
+    }
+  },
+  "words": {
+    "2.1.6": {
+      "word": "البِلى",
+      "head": "بِلى",
+      "root": "ب ل ي",
+      "meaning": "Decay and wearing away with time."
+    },
+    "4.2.6": {
+      "word": "قَرا",
+      "head": "قَرَأَ",
+      "root": "ق ر أ",
+      "meaning": "To read, with the final glottal stop eased in the verse."
+    },
+    "6.1.3": {
+      "word": "عيلَ",
+      "root": "ع و ل",
+      "meaning": "Was exhausted. His capacity for patience has run out."
+    },
+    "7.2.4": {
+      "word": "فَدَيتُكِ",
+      "head": "فَدى",
+      "root": "ف د ي",
+      "meaning": "“I would give my life for you.” An endearment addressed to the woman in the middle of the sentence."
+    },
+    "9.1.5": {
+      "word": "جَميلٌ",
+      "head": "جَميل",
+      "meaning": "Jamil ibn Ma'mar, remembered for his poems of love for Buthayna."
+    },
+    "9.2.4": {
+      "word": "عُروَةُ",
+      "head": "عُروَة",
+      "meaning": "Urwa ibn Hizam, Afra’s lover, remembered for dying of love."
+    },
+    "10.1.5": {
+      "word": "المُرَقِّشُ",
+      "head": "المُرَقِّش",
+      "meaning": "Al-Muraqqish the Elder, whose love for Asma is recalled alongside that of Jamil and Urwa."
+    },
+    "10.2.2": {
+      "word": "لِلحَينِ",
+      "head": "الحَين",
+      "root": "ح ي ن",
+      "meaning": "Hayn: doom, death."
+    }
+  }
+}

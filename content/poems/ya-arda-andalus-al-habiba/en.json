@@ -1,0 +1,140 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Promised Paradise",
+  "intro": "Abd Allah ibn Muhammad al-Shahri dated The Promised Paradise to Ramadan 1411 AH (1991 CE) in the copy he gave Abd al-Rahman al-Shahri. He addresses al-Andalus as a living witness, then sends a visitor to greet its people. Muhammad al-Yafi'i begins on the second page and later returns to the opening. The sung refrain calls the land a lost paradise.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Beloved land of al-Andalus, speak.",
+        "Know that I have wept at losing you."
+      ],
+      "sharh": "He takes over from the traveller and addresses the land as a woman. The demand that she speak follows his admission that the ruins are silent."
+    },
+    "2": {
+      "translation": [
+        "The days have not erased your voice when",
+        "you called, and I stayed silent."
+      ],
+      "sharh": "What he cannot forget is his opportunity to answer. This recollection turns the reproach back upon the speaker."
+    },
+    "3": {
+      "translation": [
+        "I stayed behind while a land was destroyed, hills",
+        "that flourished for centuries in Muslim shelter."
+      ],
+      "sharh": "He imagines himself a witness who held back. In the elegy, centuries of past prosperity make that failure more acute."
+    },
+    "4": {
+      "translation": [
+        "Alas for the worshippers of the cross. In their rancour",
+        "they tore down a beacon of civilisation and learning."
+      ],
+      "sharh": "In the speaker’s polemical account, conquerors are named by the cross and a civilisation by a beacon. These images convey his view of the conquest."
+    },
+    "5": {
+      "translation": [
+        "Burnt cities did not slake their anger,",
+        "nor desecrated mosques nor rivers of blood."
+      ],
+      "sharh": "The catalogue widens from cities to places of prayer to human lives. Even this devastation fails to satisfy the anger he attributes to the conquerors."
+    },
+    "6": {
+      "translation": [
+        "They went in among the women behind their curtains,",
+        "to dishonour what had never been violated."
+      ],
+      "sharh": "After the city’s public buildings come the private rooms. Crossing the curtains marks the women’s loss of safety and autonomy."
+    },
+    "7": {
+      "translation": [
+        "I weep for those young women, alas for them,",
+        "driven into the arms of a base criminal."
+      ],
+      "sharh": "The passive “driven” denies the women any choice about their destination. The lament now rests on what captivity means for a particular person."
+    },
+    "8": {
+      "translation": [
+        "Yesterday they were free women beyond all reach,",
+        "as distant as the stars."
+      ],
+      "sharh": "The stars return from the opening praise. Here their distance measures how safe the women once seemed from anyone who would lay hands on them."
+    },
+    "9": {
+      "translation": [
+        "Today they have tasted captivity and its humiliation.",
+        "They weep tears crimson as dragon’s blood."
+      ],
+      "sharh": "“Dragon’s blood” is a substance used as a red dye. Its colour makes the earlier rivers of blood return in an individual tear."
+    },
+    "10": {
+      "translation": [
+        "If ever you visit those dwellings, I beg you,",
+        "turn aside to my people and give them my greeting."
+      ],
+      "sharh": "The imagined traveller can deliver a greeting where the speaker cannot. “My people” makes the inhabitants of a lost polity into his own kin."
+    },
+    "11": {
+      "translation": [
+        "They were kings over their time. They kept company",
+        "with Orion and chose the stars for neighbours."
+      ],
+      "sharh": "Orion gives the boast a particular place in the sky. Their supposed neighbours measure the height of past power."
+    },
+    "12": {
+      "translation": [
+        "If you ask and their ruins do not answer,",
+        "choke on your tears or on bitter colocynth."
+      ],
+      "sharh": "The unanswered greeting has a physical consequence. A choking throat and a bitter fruit give grief a texture and taste."
+    }
+  },
+  "words": {
+    "10.1.4": {
+      "word": "المَغاني",
+      "head": "مَغنى",
+      "root": "غ ن ي",
+      "meaning": "Dwellings once inhabited, now visited for the memory of their people."
+    },
+    "10.2.1": {
+      "word": "عَرِّج",
+      "root": "ع ر ج",
+      "meaning": "Turn aside from the road to pay a visit."
+    },
+    "11.2.1": {
+      "word": "الجَوزاءَ",
+      "head": "الجَوزاء",
+      "meaning": "Al-Jawza', the celestial figure commonly identified with Orion. The stars are imagined as neighbours."
+    },
+    "3.1.6": {
+      "word": "رُبىً",
+      "head": "رَبوَة",
+      "root": "ر ب و",
+      "meaning": "Hills or raised ground."
+    },
+    "4.2.2": {
+      "word": "مَنارَ",
+      "head": "مَنار",
+      "root": "ن و ر",
+      "meaning": "Beacons or guiding lights."
+    },
+    "6.2.2": {
+      "word": "العِرضَ",
+      "head": "عِرض",
+      "root": "ع ر ض",
+      "meaning": "The personal honour a person guards."
+    },
+    "9.2.3": {
+      "word": "قانِياً",
+      "head": "قانٍ",
+      "root": "ق ن و",
+      "meaning": "Deep crimson, the colour imagined for the tears."
+    },
+    "9.2.4": {
+      "word": "كَالعَندَمِ",
+      "meaning": "Andam: dragon's blood, a deep-red dye."
+    }
+  }
+}

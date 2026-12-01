@@ -1,0 +1,163 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Between the Battle of Eyes and Souls",
+  "intro": "Ibn al-Farid makes a battlefield out of the space between a glance and the soul it reaches. Mustafa Mahmud sings three passages that move from sleeplessness to consent to suffering, then to a journey in the beloved’s company. The last bayt draws together a full moon and the people of Badr.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "On the battlefield of eyes and souls",
+        "I am the slain one. There is no sin or blame."
+      ],
+      "sharh": "The victim names the weapon as a glance and immediately releases its owner from blame. The legal language gives desire the force of consent."
+    },
+    "2": {
+      "translation": [
+        "Before love began I bade my soul goodbye",
+        "at the beauty of what my eyes beheld."
+      ],
+      "sharh": "The first sight was enough to disclose the outcome. He knew he was lost before he could give the experience a name."
+    },
+    "3": {
+      "translation": [
+        "What sleepless eyelids I keep for you in longing,",
+        "what a heart wounded with love."
+      ],
+      "sharh": "Sleeplessness shows on the eyelids. The wounded heart names the unseen cause to which the visible sign bears witness."
+    },
+    "4": {
+      "translation": [
+        "Morning finds me grieving as evening did.",
+        "I have never cried, “Distress, release me.”"
+      ],
+      "sharh": "He makes no claim to happiness. Constancy consists in refusing to ask that a suffering associated with the beloved should cease."
+    },
+    "5": {
+      "translation": [
+        "I turn to every heart busy with desire",
+        "and every tongue that speaks continually of love."
+      ],
+      "sharh": "He recognises companions by what occupies them and what they cannot stop talking about. Love has given him a new test of kinship."
+    },
+    "6": {
+      "translation": [
+        "To every ear deaf to the man who blames,",
+        "and every eye that never turned towards sleep."
+      ],
+      "sharh": "A lover’s ear can be selectively deaf, and an eye can refuse sleep. These complete the portrait begun with heart and tongue."
+    },
+    "7": {
+      "translation": [
+        "Away with a passion that leaves the eyes dry,",
+        "or a love that never rouses longing."
+      ],
+      "sharh": "He judges feeling by the changes it produces. Dry eyes and an undisturbed heart would call the name of love into question."
+    },
+    "8": {
+      "translation": [
+        "Torment me as you please, except by keeping away.",
+        "You will find your truest lover glad of what pleases you."
+      ],
+      "sharh": "The exception defines the offer. He can welcome almost any suffering so long as it still connects him to the beloved."
+    },
+    "9": {
+      "translation": [
+        "Take whatever breath you have left me.",
+        "What good is love if it spares souls?"
+      ],
+      "sharh": "The offer of his last breath completes the image of the slain lover. Total surrender is the measure he applies to himself."
+    },
+    "10": {
+      "translation": [
+        "I never knew the exile of leaving home with him beside me.",
+        "Wherever we were, my mind was at peace."
+      ],
+      "sharh": "Home depends on company. A change of country need cause no inward displacement while the beloved is present."
+    },
+    "11": {
+      "translation": [
+        "The dwelling is mine while my love is there. Wherever",
+        "he appears, the bend in the sandy valley is my bend."
+      ],
+      "sharh": "A familiar landmark of love poetry becomes his own address wherever the beloved appears. Presence can rename a place."
+    },
+    "12": {
+      "translation": [
+        "Happy the riders who travelled by night with you among them,",
+        "journeying in a morning that breaks from you."
+      ],
+      "sharh": "Night travel ordinarily relies on stars or lamps. These travellers carry their own dawn in the person riding among them."
+    },
+    "13": {
+      "translation": [
+        "Let the riders do what they will with themselves.",
+        "They are people of Badr and need fear no blame."
+      ],
+      "sharh": "Badr means a full moon and names the battle whose veterans were accorded special honour. The play on both senses leads back to the opening release from blame."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "مُعتَرَكِ",
+      "head": "مُعتَرَك",
+      "root": "ع ر ك",
+      "meaning": "A battlefield, where opposing forces meet and press together."
+    },
+    "1.1.4": {
+      "word": "الأَحداقِ",
+      "head": "حَدَقَة",
+      "root": "ح د ق",
+      "meaning": "The pupils of the eyes, one side in the imaginary battle."
+    },
+    "1.1.5": {
+      "word": "وَالمُهَجِ",
+      "head": "مُهَج",
+      "root": "م ه ج",
+      "meaning": "Souls or life-blood, what sustains a living being."
+    },
+    "3.1.2": {
+      "word": "أَجفانُ",
+      "head": "جَفن",
+      "root": "ج ف ن",
+      "meaning": "An eyelid; ajfān is the plural."
+    },
+    "3.2.4": {
+      "word": "بِالغَرامِ",
+      "head": "الغَرام",
+      "root": "غ ر م",
+      "meaning": "A love that takes hold and will not let go."
+    },
+    "7.1.3": {
+      "word": "وَجدٌ",
+      "head": "وَجد",
+      "root": "و ج د",
+      "meaning": "Love felt as longing and grief."
+    },
+    "7.1.5": {
+      "word": "الآماقُ",
+      "head": "آماق",
+      "root": "م أ ق",
+      "meaning": "The inner corners of the eyes where tears collect."
+    },
+    "9.1.6": {
+      "word": "رَمَقٍ",
+      "head": "رَمَق",
+      "root": "ر م ق",
+      "meaning": "The last remnant of life."
+    },
+    "12.1.2": {
+      "word": "رَكبٌ",
+      "head": "رَكب",
+      "root": "ر ك ب",
+      "meaning": "A company of mounted travellers."
+    },
+    "12.2.5": {
+      "word": "مُنبَلِجِ",
+      "head": "مُنبَلِج",
+      "root": "ب ل ج",
+      "meaning": "Bright and opening into light, like dawn."
+    }
+  }
+}

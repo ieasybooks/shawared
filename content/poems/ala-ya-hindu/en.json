@@ -1,0 +1,68 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Hind, You Have Provisioned My Heart",
+  "intro": "Umar ibn Abi Rabi'a addresses Hind as someone who has given him provisions for a journey. The gift is grief, and the distance changes the length of the days themselves. His five bayts end with a plea for release. Hind’s answer lies outside the poem.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Hind, you have provisioned my heart",
+        "with a burning sadness concealed within."
+      ],
+      "sharh": "A traveller is normally supplied with food for the road. Hind has furnished the departing lover with an invisible burden that travels inside him."
+    },
+    "2": {
+      "translation": [
+        "When you disappear, my heart nearly",
+        "flies to you in longing. May my life ransom yours."
+      ],
+      "sharh": "He nearly loses his heart in the literal sense of its taking wing. An affectionate offer of ransom interrupts the sentence before the delayed verb “flies”."
+    },
+    "3": {
+      "translation": [
+        "A day in which I do not see you stretches on.",
+        "My day is short when I see you."
+      ],
+      "sharh": "The length of a day depends entirely on who is present. The repeated word “day” makes the two experiences measurable against each other."
+    },
+    "4": {
+      "translation": [
+        "You have made a sore on my heart by deserting me.",
+        "Understand, forsaking me is a grave affair."
+      ],
+      "sharh": "Desertion has left a bodily wound. The sung “forsaking me” addresses Hind’s act directly, as though she might underestimate the damage she has done."
+    },
+    "5": {
+      "translation": [
+        "I would ransom you. Loose my tether and be generous.",
+        "God is forgiving, ever ready to pardon."
+      ],
+      "sharh": "The tether brings back the journey concealed in the opening gift of provisions. He makes his last appeal to her generosity through the example of divine forgiveness."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "زَوَّدتِ",
+      "head": "زَوَّدَ",
+      "root": "ز و د",
+      "meaning": "Provided for a journey. What Hind gives his heart to carry is grief."
+    },
+    "1.2.1": {
+      "word": "جَوى",
+      "root": "ج و ي",
+      "meaning": "A consuming inward ache of longing."
+    },
+    "4.2.1": {
+      "word": "وَهَجري",
+      "head": "هَجر",
+      "root": "ه ج ر",
+      "meaning": "Forsaking me. The singer uses a first-person ending where the printed commentary has “your estrangement”."
+    },
+    "5.1.2-3": {
+      "word": "أَطلِقي حَبلي",
+      "meaning": "“Loose my tether.” He asks her for release as if he were tied by a rope."
+    }
+  }
+}

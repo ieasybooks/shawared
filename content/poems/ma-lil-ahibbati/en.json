@@ -1,0 +1,132 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Why Have My Loved Ones Judged Me So Unjustly?",
+  "intro": "Ibn al-Khatib says that Ibn Mushtamil recited these lines to him and that the last bayt was borrowed. The deserted house and the camel drivers give separation a physical shape. Muhammad Adil sings seven of the eight bayts preserved in al-Katiba al-kamina and uses the manuscript reading in which separation itself has won.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Why have my loved ones judged me so unfairly?",
+        "They have all gone far away. I have neither friend nor neighbour."
+      ],
+      "sharh": "The opening sounds like a complaint before a judge. The Arabic brings “acted unjustly” up against “neighbour” in the rhyme, so that the sound of the complaint returns as a measure of his solitude."
+    },
+    "2": {
+      "translation": [
+        "How can life go on when their tents have vanished",
+        "and the house, alas, stands empty of them?"
+      ],
+      "sharh": "He reads the departure first in what has vanished from view. His cry breaks into the description of the dwelling as if he cannot finish naming what is gone."
+    },
+    "3": {
+      "translation": [
+        "The drivers of their camels have carried off my heart.",
+        "If only they had taken my body when they went."
+      ],
+      "sharh": "The camel drivers have unwittingly taken part of their load from him. His body, the one thing they might literally have transported, is what has been left behind."
+    },
+    "4": {
+      "translation": [
+        "Time has wronged us in parting us",
+        "before the lover’s wishes could be fulfilled."
+      ],
+      "sharh": "Time takes over the role of the unjust judge from the opening. Separation comes as an interruption while the lover still has things to say and do."
+    },
+    "5": {
+      "translation": [
+        "They left, and longings pitched camp in their place.",
+        "Against them I have only the corners of my eyes."
+      ],
+      "sharh": "The campsite is occupied again, this time by longing. The supposed allies he summons against it are the very eyes that betray his grief."
+    },
+    "6": {
+      "translation": [
+        "Old campsite, do you hope for their return?",
+        "If only fate would help to bring it about."
+      ],
+      "sharh": "He asks the campsite what it expects, as if a place might remember those who lived there. The question also makes audible the absence of anyone else to ask."
+    },
+    "7": {
+      "translation": [
+        "I entrust to God those whom separation has won.",
+        "They left me with tears pouring from my eyes."
+      ],
+      "sharh": "The prayer entrusts to God the people whom he cannot keep. With the sung reading, separation has actually won them, and the defeated speaker is left with his tears."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "جاروا",
+      "head": "جارَ",
+      "root": "ج و ر",
+      "meaning": "To act unjustly or commit aggression."
+    },
+    "1.2.1": {
+      "word": "نَأَوا",
+      "head": "نَأى",
+      "root": "ن أ ي",
+      "meaning": "To move far away."
+    },
+    "1.2.4": {
+      "word": "خِلٌّ",
+      "head": "خِلّ",
+      "root": "خ ل ل",
+      "meaning": "An intimate friend."
+    },
+    "2.2.5": {
+      "word": "لَهفِيَ",
+      "head": "لَهف",
+      "root": "ل ه ف",
+      "meaning": "Grief and anguished regret over what has been lost."
+    },
+    "3.1.1": {
+      "word": "حُداةُ",
+      "head": "الحُداة",
+      "root": "ح د و",
+      "meaning": "Camel-drivers who encourage their animals by chanting."
+    },
+    "3.1.2": {
+      "word": "عيسِهِمُ",
+      "head": "عيس",
+      "root": "ع ي س",
+      "meaning": "Pale camels, white with a reddish tinge."
+    },
+    "4.2.5": {
+      "word": "لِلصَّبِّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A lover overwhelmed by longing."
+    },
+    "4.2.6": {
+      "word": "أَوطارُ",
+      "head": "وَطَر",
+      "root": "و ط ر",
+      "meaning": "Wants and desires to which one’s heart is attached."
+    },
+    "5.2.5": {
+      "word": "الآماقِ",
+      "head": "آماق",
+      "root": "م أ ق",
+      "meaning": "The inner corners of the eyes where tears collect."
+    },
+    "6.1.3": {
+      "word": "رَبعَهُم",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "The site of a dwelling. He addresses the place where they once lived."
+    },
+    "7.1.4": {
+      "word": "فازَ",
+      "root": "ف و ز",
+      "meaning": "Won or carried off. The sung word agrees with al-Ihata and a manuscript reading in al-Katiba."
+    },
+    "7.2.4": {
+      "word": "مِدرارُ",
+      "head": "مِدرار",
+      "root": "د ر ر",
+      "meaning": "Streaming freely. A word for abundant rain describes the flow of his tears."
+    }
+  }
+}

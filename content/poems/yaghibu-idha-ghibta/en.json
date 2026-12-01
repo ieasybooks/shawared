@@ -1,0 +1,57 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "When You Are Away, My Joy Is Gone",
+  "intro": "Baha al-Din Zuhayr measures an absence by what happens to a room when one person leaves it. He pictures the extraordinary journey he would make if a road to that friend could be found. In four short bayts the greeting itself travels where the speaker cannot.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "When you are away, my joy is gone.",
+        "May your company never fail my gathering."
+      ],
+      "sharh": "Joy keeps the same visiting hours as the friend. The second half turns that observation into a wish for the gathering itself."
+    },
+    "2": {
+      "translation": [
+        "What a pleasure you offer those who look at you,",
+        "what ease you bring their souls."
+      ],
+      "sharh": "His friend offers both a pleasure for the eye and relief for the mind. Speaking of everyone in the room enlarges the personal loss of the opening."
+    },
+    "3": {
+      "translation": [
+        "Absent friend, if we could find a way to you,",
+        "we would go there walking on our heads."
+      ],
+      "sharh": "Walking on their heads is a deliberately extravagant offer. The obstacle lies in finding the road. Once it exists, the visitors will endure any indignity to take it."
+    },
+    "4": {
+      "translation": [
+        "To that face I send my greeting.",
+        "May God never leave me lonely for my companion."
+      ],
+      "sharh": "The greeting reaches the face that gave such pleasure to look at. The Arabic for “my companion” echoes the intimacy of the gathering at the beginning."
+    }
+  },
+  "words": {
+    "1.2.3": {
+      "word": "أُنسُكَ",
+      "head": "أُنس",
+      "root": "أ ن س",
+      "meaning": "The ease and pleasure the speaker finds in his companion’s presence."
+    },
+    "3.2.3-4": {
+      "word": "عَلى الأَرؤُسِ",
+      "head": "عَلى الأَرؤُس",
+      "meaning": "“On our heads.” He turns walking upside down to say how eagerly he would make the journey."
+    },
+    "4.2.5": {
+      "word": "مُؤنِسي",
+      "head": "مُؤنِس",
+      "root": "أ ن س",
+      "meaning": "The companion whose presence dispels loneliness."
+    }
+  }
+}

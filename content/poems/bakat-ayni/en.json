@@ -1,0 +1,303 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Eye Weeps and Its Soreness Returns",
+  "intro": "Al-Khansa remembers her brother Sakhr through the people and animals whose lives changed when he died. Her own sleepless eye gives way to the claims of a guest, a stranger or a rider beside him. The last image belongs to his mare, relieved of hard service by the very loss the poet would undo.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My eye has wept and its soreness has returned.",
+        "Afflicted, it cannot finish its sleep."
+      ],
+      "sharh": "Sakhr is not named until the next line. First his death registers as a painful eye that cannot rest."
+    },
+    "2": {
+      "translation": [
+        "For Sakhr. What young man compares with Sakhr",
+        "when the old she-camel will not tend her calf?"
+      ],
+      "sharh": "A mother camel failing to care for her young signals extreme distress. That is the moment in which Sakhr’s worth becomes visible."
+    },
+    "3": {
+      "translation": [
+        "First among young men, whose reach none has attained.",
+        "He never fails when they reach their stony limit."
+      ],
+      "sharh": "Hitting an impenetrable rock is the underlying image for exhausting one’s resources. Sakhr keeps giving beyond that point."
+    },
+    "4": {
+      "translation": [
+        "I swear by the Lord of tawny, hard-driven camels",
+        "whose journey ends at the Sacred House,"
+      ],
+      "sharh": "The camels’ destination identifies a pilgrimage. Its sacred associations give the coming declaration the weight of an oath."
+    },
+    "5": {
+      "translation": [
+        "if the sons of Amr grieve for him,",
+        "the sons of Amr have indeed lost their champion."
+      ],
+      "sharh": "Repeating the tribal name makes grief an affair of the whole community. She supplies the reason its distress is proportionate."
+    },
+    "6": {
+      "translation": [
+        "He had one hand that struck and one",
+        "that milked forth gifts whose damp earth never dried."
+      ],
+      "sharh": "One hand meets a foe and the other sustains dependants. Generosity has become moisture that stays in the ground."
+    },
+    "7": {
+      "translation": [
+        "See the proud chiefs of Sulaym,",
+        "their beards wet with the dew of their tears,"
+      ],
+      "sharh": "The moisture of his generosity reappears as tears on the beards of the tribe’s leading men."
+    },
+    "8": {
+      "translation": [
+        "for a man of noble disposition, now",
+        "at the bottom of a pit loud with its own echo."
+      ],
+      "sharh": "The known character of a sociable man is set against the hollow sound of his grave."
+    },
+    "9": {
+      "translation": [
+        "Let the good men of Ma'add weep for Sakhr,",
+        "its men of judgement and understanding."
+      ],
+      "sharh": "She calls upon people beyond his immediate tribe. Sound judgement is presented as a reason to weep."
+    },
+    "10": {
+      "translation": [
+        "How many horsemen you brought up against horsemen,",
+        "until the mill turned between their two champions."
+      ],
+      "sharh": "The battle is a mill and its two leaders are the rams of their respective flocks. Turning to direct address brings Sakhr back into view."
+    },
+    "11": {
+      "translation": [
+        "You lift the skirt of a long, smooth coat of mail",
+        "on a light-footed mare whose flanks beat fast."
+      ],
+      "sharh": "A concrete gesture makes the armour part of the action. Heavy mail and the mare’s quick breathing pull the image in opposite directions."
+    },
+    "12": {
+      "translation": [
+        "When the spearheads interlace you carry",
+        "the cup of death into the heat of battle."
+      ],
+      "sharh": "The interlocking spears suggest branches. “Serving a cup” then turns an act of hospitality into a figure for mortal danger."
+    },
+    "13": {
+      "translation": [
+        "In defence and protection, whenever",
+        "the blaze drives the others back in fear."
+      ],
+      "sharh": "She gives his steadfastness a purpose. Remaining when others recoil protects those who depend on him."
+    },
+    "14": {
+      "translation": [
+        "You leave it blazing with lance wounds",
+        "taken when its flanks twist apart."
+      ],
+      "sharh": "The battlefield’s fire becomes the pain of the wounded mount. Twisting flanks register the blow."
+    },
+    "15": {
+      "translation": [
+        "Who will see to the guest when the north wind blows",
+        "in fitful blasts answered by the east wind,"
+      ],
+      "sharh": "A traveller facing winds from more than one direction needs a host as much as a warrior needs an ally."
+    },
+    "16": {
+      "translation": [
+        "and the cold drives the milkless camels, hunching,",
+        "against the enclosures, their flanks laid bare?"
+      ],
+      "sharh": "The camels themselves need shelter. Feeding a visitor now would cost a household much more than it would in a good season."
+    },
+    "17": {
+      "translation": [
+        "Then, if you came to Sakhr’s household,",
+        "he would feed his guests fat from their humps."
+      ],
+      "sharh": "The answer to her question about visitors is a remembered meal. He would give even the camel’s prized hump fat."
+    },
+    "18": {
+      "translation": [
+        "The morning news of Sakhr’s death arrived, I could not hold",
+        "the first tears that drew out their hoarded flow."
+      ],
+      "sharh": "Only now does she describe receiving the news. The tears in the opening acquire a particular morning and cause."
+    },
+    "19": {
+      "translation": [
+        "Have you left the man who fed you and gave you mounts",
+        "in grey earth whose edge has fallen in?"
+      ],
+      "sharh": "Food and transport were once his gifts to the mourners. Their last act of service, burial, feels to her like abandonment."
+    },
+    "20": {
+      "translation": [
+        "Let your people weep for you for every high endeavour",
+        "and for battle, for you were its champion."
+      ],
+      "sharh": "The early claim that he was the foremost young man now rests on a sequence of remembered acts."
+    },
+    "21": {
+      "translation": [
+        "Talqa has lost you and found rest.",
+        "If only the horse could see her rider."
+      ],
+      "sharh": "The mare receives a name and an ambiguous reprieve. Relief from hard riding comes at the cost of the rider she will never see again."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "قَذاها",
+      "head": "قَذى",
+      "root": "ق ذ ي",
+      "meaning": "A speck in the eye that makes it smart and water."
+    },
+    "1.2.1": {
+      "word": "بِعُوّارٍ",
+      "head": "عُوّار",
+      "root": "ع و ر",
+      "meaning": "Painful inflammation of the eye."
+    },
+    "2.1.2": {
+      "word": "صَخرٍ",
+      "head": "صَخر",
+      "meaning": "Sakhr ibn Amr of Sulaym, al-Khansa’s brother and the subject of the elegy."
+    },
+    "2.2.3": {
+      "word": "النّابُ",
+      "head": "ناب",
+      "root": "ن ي ب",
+      "meaning": "An old she-camel, named for her long canine tooth."
+    },
+    "2.2.5": {
+      "word": "تَرأَم",
+      "head": "رَئِمَ",
+      "root": "ر أ م",
+      "meaning": "To show instinctive tenderness and attachment to one's young."
+    },
+    "5.2.2": {
+      "word": "رُزِئَت",
+      "head": "رُزِئَ",
+      "root": "ر ز أ",
+      "meaning": "Suffered bereavement."
+    },
+    "6.2.4": {
+      "word": "ثَرى",
+      "head": "ثَرىً",
+      "root": "ث ر ي",
+      "meaning": "Earth or fine soil."
+    },
+    "7.2.2": {
+      "word": "نَدى",
+      "root": "ن د و",
+      "meaning": "Moisture. The mourners’ beards are wet with tears."
+    },
+    "7.2.3": {
+      "word": "مَدامِعِها",
+      "head": "مَدامِع",
+      "root": "د م ع",
+      "meaning": "The outlets of tears, or the tears themselves."
+    },
+    "8.1.4": {
+      "word": "الخيمِ",
+      "head": "الخيم",
+      "root": "خ ي م",
+      "meaning": "Native disposition."
+    },
+    "9.2.2": {
+      "word": "أَحلامِها",
+      "head": "أَحلام",
+      "root": "ح ل م",
+      "meaning": "Their judgement and understanding, not dreams during sleep."
+    },
+    "11.1.3": {
+      "word": "سابِغَةٍ",
+      "head": "السّابِغَة",
+      "root": "س ب غ",
+      "meaning": "A full coat of mail."
+    },
+    "11.1.4": {
+      "word": "دِلاصٍ",
+      "head": "الدِّلاص",
+      "root": "د ل ص",
+      "meaning": "Bright, smooth-linked mail."
+    },
+    "12.1.4": {
+      "word": "العَوالي",
+      "root": "ع ل و",
+      "meaning": "Lances, or their upper parts near the spearheads."
+    },
+    "13.1.1": {
+      "word": "مُحافَظَةً",
+      "head": "مُحافَظَة",
+      "root": "ح ف ظ",
+      "meaning": "Guardianship of honour, obligations and things one must defend."
+    },
+    "13.2.5": {
+      "word": "لَظاها",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "Its flame and fierce heat."
+    },
+    "15.1.5": {
+      "word": "شَمالٌ",
+      "head": "شَمال",
+      "root": "ش م ل",
+      "meaning": "The cold north wind."
+    },
+    "17.1.4": {
+      "word": "بِآلِ",
+      "head": "آل",
+      "meaning": "A man’s household and kin, here Sakhr’s family."
+    },
+    "17.2.1": {
+      "word": "قِرى",
+      "root": "ق ر ي",
+      "meaning": "Food set out for a guest."
+    },
+    "18.1.3": {
+      "word": "غَداةَ",
+      "head": "غَداة",
+      "root": "غ د و",
+      "meaning": "The early part of the morning."
+    },
+    "18.1.4": {
+      "word": "نَعِيِّ",
+      "head": "النَّعِيّ",
+      "root": "ن ع ي",
+      "meaning": "The announcement of a death or the person bringing it."
+    },
+    "18.2.2": {
+      "word": "عَبرَةٍ",
+      "head": "عَبرَة",
+      "root": "ع ب ر",
+      "meaning": "A tear shed in grief."
+    },
+    "20.2.1": {
+      "word": "وَلِلهَيجاءِ",
+      "head": "هَيجاء",
+      "root": "ه ي ج",
+      "meaning": "War and its tumult."
+    },
+    "21.1.3": {
+      "word": "طَلقَةُ",
+      "head": "طَلقَة",
+      "meaning": "Talqa, Sakhr’s mare. She has lost the rider whose demands she once bore."
+    },
+    "10.1.1": {
+      "word": "وَخَيلٍ",
+      "head": "خَيل",
+      "root": "خ ي ل",
+      "meaning": "Horses and, by extension, their riders. The final consonant can sound like r in the chant. The diwan repeats “horses” for the two opposing forces."
+    }
+  }
+}
