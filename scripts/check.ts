@@ -58,6 +58,17 @@ function audioDuration(file: string): number | null {
   return r.status === 0 && Number.isFinite(d) ? d : null;
 }
 
+function longestUnlabelledGap(from: number, to: number, interludes: readonly { start: number; end: number }[]): number {
+  let lastEnd = from;
+  let longest = 0;
+  for (const part of interludes) {
+    if (part.start < from || part.end > to) continue;
+    longest = Math.max(longest, part.start - lastEnd);
+    lastEnd = part.end;
+  }
+  return Math.max(longest, to - lastEnd);
+}
+
 function checkPeople(kind: "poets" | "reciters", mainName: string, schema: typeof Poet | typeof Reciter) {
   const ids = new Set<string>();
   for (const id of directories(join(CONTENT, kind))) {
@@ -250,6 +261,13 @@ function checkPoem(id: string, poets: Set<string>, reciters: Set<string>): Cover
       }
     }
 
+    const interludes = r.interludes ?? [];
+    interludes.forEach(({ start, end }, i) => {
+      if (end <= start || end > r.duration + 0.01)
+        error(file, "interlude falls outside the recording or has no duration", `interludes.${i}`);
+      if (i && start < interludes[i - 1]!.end) error(file, "interludes must be in order without overlap", `interludes.${i}`);
+      if (r.timeline.some(([, s, e]) => start < e && s < end)) error(file, "interlude overlaps a verse", `interludes.${i}`);
+    });
     const heard = new Map<string, number>();
     r.timeline.forEach(([addr, start, end], i) => {
       const at = `timeline.${i}`;
@@ -260,7 +278,10 @@ function checkPoem(id: string, poets: Set<string>, reciters: Set<string>): Cover
       const prev = r.timeline[i - 1];
       if (prev && start < prev[2] - 0.001)
         error(file, `starts at ${start}, before ${prev[0]} ends (${prev[2]}); entries must follow the audio and not overlap`, at);
-      if (prev && start - prev[2] > 6) warn(file, `${(start - prev[2]).toFixed(1)} s gap after ${prev[0]}; is a line missing?`, at);
+      if (prev && start - prev[2] > 6) {
+        const gap = longestUnlabelledGap(prev[2], start, interludes);
+        if (gap > 6) warn(file, `${gap.toFixed(1)} s gap after ${prev[0]}; is a line missing?`, at);
+      }
       const len = end - start;
       if (len < 0.6) warn(file, `${addr} lasts only ${len.toFixed(2)} s`, at);
       if (len > 30) warn(file, `${addr} lasts ${len.toFixed(1)} s`, at);

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   buildTrack,
   clampTime,
+  interludeAt,
   lineAt,
   nextTarget,
   previousTarget,
@@ -46,6 +47,17 @@ describe("lineAt", () => {
     expect(segmentAt(track, startOfBayt(track, 2)!)).toBe(1);
     expect(lineAt(track, 9 - PRE_ROLL - 0.05)).toBe(1);
   });
+});
+
+it("shows only the refrain at the playback time, including adjacent closing prayers", () => {
+  const first = { start: 3, end: 5 };
+  const closing = { start: 5, end: 7 };
+  const parts = [first, closing];
+  expect(interludeAt(undefined, 3)).toBeUndefined();
+  expect(interludeAt(parts, 2.99)).toBeUndefined();
+  expect(interludeAt(parts, 3)).toBe(first);
+  expect(interludeAt(parts, 5)).toBe(closing);
+  expect(interludeAt(parts, 7)).toBeUndefined();
 });
 
 describe("navigation", () => {

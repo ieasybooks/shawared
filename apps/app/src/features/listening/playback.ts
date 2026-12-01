@@ -1,5 +1,6 @@
-import { buildTrack, clampTime, lineAt, segmentAt, type Track } from "@shawared/listening";
-import { useEffect, useMemo } from "react";
+import type { PublishedRecitation } from "@shawared/contracts";
+import { buildTrack, clampTime, interludeAt, lineAt, segmentAt, type Track } from "@shawared/listening";
+import { useCallback, useEffect, useMemo } from "react";
 import { createStore, useStore, type Store } from "../../lib/store";
 import { idleClock, player, type Clock } from "../player/player";
 import { itemKey, sameItem, type NowItem } from "../player/item";
@@ -71,3 +72,8 @@ export function useCurrentSegment(p: Playback) {
 
 const selectPlaying = (s: Clock) => s.playing;
 export const usePlaying = (p: Playback) => useStore(p.clock, selectPlaying);
+
+export function useInterlude(p: Playback, recitation: PublishedRecitation) {
+  const select = useCallback((s: Clock) => interludeAt(recitation.interludes, s.time), [recitation.interludes]);
+  return useStore(p.clock, select);
+}

@@ -56,6 +56,11 @@ class RecordingTest(unittest.TestCase):
             "source": "https://example.com/new", "timeline": [["1.1", 0.13, 1.88]],
         })
 
+    def test_realigning_preserves_the_recorded_refrains(self):
+        parts = [{"start": 0.01, "end": 0.10, "text": {"ar": "لازمة", "en": "Refrain"}}]
+        self.recitation.write_text(json.dumps({**self.old, "interludes": parts}))
+        self.assertEqual(self.write_timeline()["interludes"], parts)
+
     def test_changed_source_does_not_silently_replace_the_published_key(self):
         self.recitation.write_text(json.dumps(self.old))
         self.audio.write_bytes(b"a different recording")

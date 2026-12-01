@@ -6,6 +6,7 @@ import {
   Platform,
   ScrollView,
   StyleSheet,
+  Text,
   View,
   type HostInstance,
   type NativeScrollEvent,
@@ -15,9 +16,10 @@ import {
 import { Dir } from "../../components/ui/Dir";
 import { useSettings } from "../../lib/settings";
 import { responsive, useLayout } from "../../lib/responsive";
+import { useType } from "../../lib/type";
 import { useHydrated } from "../../lib/viewport";
 import { BaytRow } from "./BaytRow";
-import { useCurrentLine, usePlaying } from "./playback";
+import { useCurrentLine, useInterlude, usePlaying } from "./playback";
 import { useCurrentBayt, useListening } from "./state";
 
 /** The fades over the list's top and bottom edges. */
@@ -53,14 +55,16 @@ function useShownRows(count: number, upTo: number): number {
  * stops doing so for FOLLOW_RESUME_MS after the reader scrolls (the Faqieh rule).
  */
 export function Verses() {
-  const { abyat, playback, pinned, followRef } = useListening();
+  const { abyat, playback, recitation, pinned, followRef } = useListening();
   const { palette } = useSettings();
   const layout = useLayout();
   const current = useCurrentBayt();
   const line = useCurrentLine(playback);
   const lineInfo = playback.track.lines[line];
   const currentHalf = lineInfo ? lineInfo.half : null;
-  const started = line >= 0;
+  const interlude = useInterlude(playback, recitation);
+  const type = useType();
+  const started = line >= 0 && !interlude;
   const playing = usePlaying(playback);
   const shown = useShownRows(
     abyat.length,
@@ -255,8 +259,13 @@ export function Verses() {
         </Dir>
       </ScrollView>
       {edges.top && <LinearGradient pointerEvents="none" colors={[palette.bg, `${palette.bg}00`]} style={[styles.fade, styles.fadeTop]} />}
-      {edges.bottom && (
+      {edges.bottom && !interlude && (
         <LinearGradient pointerEvents="none" colors={[`${palette.bg}00`, palette.bg]} style={[styles.fade, styles.fadeBottom]} />
+      )}
+      {interlude && (
+        <View style={[styles.interlude, { backgroundColor: palette.bg, borderColor: palette.line }]}>
+          <Text style={[type.caption, { color: palette.fg, textAlign: "center" }]}>{interlude.text}</Text>
+        </View>
       )}
     </View>
   );
@@ -270,6 +279,7 @@ const listPadding = responsive(
 const styles = StyleSheet.create({
   wrap: { flex: 1, minHeight: 0 },
   scroll: { flex: 1 },
+  interlude: { paddingHorizontal: space.m, paddingVertical: space.s, borderTopWidth: StyleSheet.hairlineWidth },
   fade: { position: "absolute", left: 0, right: 0 },
   fadeTop: { top: 0, height: FADE_TOP },
   fadeBottom: { bottom: 0, height: FADE_BOTTOM },

@@ -10,7 +10,7 @@ import { Only, useLayout } from "../../lib/responsive";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { useReveal } from "./PanelScroll";
-import { useCurrentLine } from "./playback";
+import { useCurrentLine, useInterlude } from "./playback";
 import { useCurrentBayt, useListening, usePanel } from "./state";
 
 /**
@@ -18,7 +18,7 @@ import { useCurrentBayt, useListening, usePanel } from "./state";
  * introduction, or one bayt explained. `onCollapse` puts the sheet away (phones only).
  */
 export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
-  const { abyat, sources, source, setSourceId, words, pinned, follow, playback, bundle, intro, focus } = useListening();
+  const { abyat, sources, source, setSourceId, words, pinned, follow, playback, recitation, bundle, intro, focus } = useListening();
   const { palette, lang, start } = useSettings();
   const type = useType();
   const layout = useLayout();
@@ -30,7 +30,8 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
   const bayt = abyat.find((b) => b.n === n)!;
   const sharh = source?.abyat[n]?.sharh;
   const notes = notesOfBayt(words, n);
-  const live = view === n && n === current && line >= 0;
+  const interlude = useInterlude(playback, recitation);
+  const live = view === n && n === current && line >= 0 && !interlude;
   const liveHalf = live ? (playback.track.lines[line]?.half ?? null) : null;
   const focused = focus ? words.get(focus)?.address : undefined;
 

@@ -70,6 +70,20 @@ export function segmentAt(track: Track, t: number): number {
   return i < 0 ? -1 : track.lines[i]!.segment;
 }
 
+/** Intervals are sorted and half-open so a verse can resume at exactly the end of a refrain. */
+export function interludeAt<T extends { start: number; end: number }>(intervals: readonly T[] | undefined, time: number): T | undefined {
+  if (!intervals) return undefined;
+  let lo = 0;
+  let hi = intervals.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (intervals[mid]!.end <= time) lo = mid + 1;
+    else hi = mid;
+  }
+  const candidate = intervals[lo];
+  return candidate && candidate.start <= time ? candidate : undefined;
+}
+
 const seekPoint = (s: number) => Math.max(0, s - PRE_ROLL);
 
 /** Where "play from bayt n" goes: its first recitation. */

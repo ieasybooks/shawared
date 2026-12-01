@@ -144,7 +144,14 @@ for (const id of directories(join(CONTENT, "poems"))) {
   const recDir = join(dir, "recitations");
   const recitations = jsonFiles(recDir).map((f) => {
     const r = source.Recitation.parse(read(join(recDir, f)));
-    return { id: f.replace(/\.json$/, ""), reciter: r.reciter, audio: r.audio, duration: r.duration, timeline: r.timeline };
+    return {
+      id: f.replace(/\.json$/, ""),
+      reciter: r.reciter,
+      audio: r.audio,
+      duration: r.duration,
+      timeline: r.timeline,
+      interludes: r.interludes,
+    };
   });
 
   for (const r of remoteAudio ? [] : recitations) {
@@ -192,7 +199,12 @@ for (const id of directories(join(CONTENT, "poems"))) {
         kashida: layout.kashida,
       },
       sources: byLang.get(lang) ?? [],
-      recitations,
+      recitations: recitations.map(({ interludes, ...r }) => ({
+        ...r,
+        ...(interludes?.length && (lang === "ar" || lang === "en")
+          ? { interludes: interludes.map(({ start, end, text }) => ({ start, end, text: text[lang] })) }
+          : {}),
+      })),
       poet: { id: poet.main.id, name: nameIn(poet, lang), ...(poet.langs[lang]?.bio ? { bio: poet.langs[lang]!.bio } : {}) },
       reciters: Object.fromEntries(
         recitations.map((r) => {

@@ -27,6 +27,8 @@ def write_recitation(path, poem_id, source, timeline):
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     rec = {"reciter": old.get("reciter", rec_id), "audio": old.get("audio", source_key(poem_id, rec_id)),
            "duration": round(float(out.stdout), 2)}
+    if old.get("interludes"):
+        rec["interludes"] = old["interludes"]
     if source or old.get("source"):
         rec["source"] = source or old["source"]
     lines = ",\n".join(f'    [{json.dumps(h)}, {s:.2f}, {e:.2f}]' for h, s, e, _ in timeline)
