@@ -1,0 +1,654 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared, with Ghanim Qadduri al-Hamad’s studies of tajwid"
+  },
+  "title": "Al-Khaqani’s Poem on the Readers and Good Recitation",
+  "intro": "Abu Muzahim al-Khaqani taught Quranic reading in Baghdad in the early fourth century AH. His fifty-one lines name the seven regional readers, then move from a pupil’s habits to vowel length, consonants in contact and where to stop for sense. Ibn al-Jazari calls the poem the earliest treatise on recitation known to him, and Abu Amr al-Dani wrote a commentary on it. The teacher closes by asking his pupil for a prayer at dawn.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I offer words to delight those who understand.",
+        "I claim no glory. Boasting leads to pride."
+      ],
+      "sharh": "He wants discerning listeners to welcome the lesson. Their approval can easily become the speaker’s vanity, so he guards against it at the outset."
+    },
+    "2": {
+      "translation": [
+        "In verse I teach recitation, seeking refuge",
+        "with my Lord from showing off and boasting."
+      ],
+      "sharh": "The same skill that equips him to teach can tempt him to display himself. His appeal for protection concerns the teacher’s motives."
+    },
+    "3": {
+      "translation": [
+        "I ask his help in what I intend",
+        "and his protection for my faith to my life’s end."
+      ],
+      "sharh": "He asks first for help with the task he is beginning, then for steadiness throughout a lifetime."
+    },
+    "4": {
+      "translation": [
+        "I ask him to overlook my faults tomorrow.",
+        "He has always been generous in pardon and forgiveness."
+      ],
+      "sharh": "“Tomorrow” brings the day of judgement close. The hope rests on a mercy the speaker has already known."
+    },
+    "5": {
+      "translation": [
+        "Reader of the Quran, recite it well.",
+        "God will multiply your abundant reward."
+      ],
+      "sharh": "The address turns outwards. Correct delivery is introduced as a devotional act for which the reader hopes for reward."
+    },
+    "6": {
+      "translation": [
+        "Not everyone who recites the Book renders it correctly,",
+        "nor is everyone teaching others a master reader."
+      ],
+      "sharh": "Reading a text and teaching it are activities anyone may undertake. The title of master reader requires a command of what is being passed on."
+    },
+    "7": {
+      "translation": [
+        "We have an established practice of receiving the reading",
+        "from the early masters, men of unassuming virtue."
+      ],
+      "sharh": "One teacher receives the reading from another. The description of the earlier masters commends their quiet integrity as well as their technical authority."
+    },
+    "8": {
+      "translation": [
+        "The seven readers have a claim on humankind",
+        "for teaching the Quran of their one Lord."
+      ],
+      "sharh": "The seven are teachers whose readings became known by their names. Those who inherit their work owe them recognition."
+    },
+    "9": {
+      "translation": [
+        "Ibn Kathir and Nafi' are in the two sanctuaries,",
+        "and Abu Amr, son of al-Ala, is in Basra."
+      ],
+      "sharh": "The two sanctuaries are Mecca and Medina. The names follow the order of the cities, mapping readings onto centres of teaching."
+    },
+    "10": {
+      "translation": [
+        "Abd Allah, the son of Amir, is in Syria,",
+        "and Asim of Kufa is known as Abu Bakr."
+      ],
+      "sharh": "Ibn Amir represents the Syrian school. Asim opens the list of three Kufan masters, with Abu Bakr supplied as his personal designation."
+    },
+    "11": {
+      "translation": [
+        "Hamza too, and al-Kisa'i after him,",
+        "skilled in the Quran, grammar and poetry."
+      ],
+      "sharh": "Hamza and al-Kisa'i complete the Kufan group. The last name prompts a reminder that a master reader might also be an authority on language and verse."
+    },
+    "12": {
+      "translation": [
+        "The skilled reader gives the letters their due,",
+        "whether he recites deliberately or at speed."
+      ],
+      "sharh": "A reader may vary the pace. Each consonant still needs enough time and articulation to retain its identity."
+    },
+    "13": {
+      "translation": [
+        "Deliberate recitation is better, given the command",
+        "that we dwell on the Quran and reflect."
+      ],
+      "sharh": "A measured pace gives the mind time to attend to meaning. The preference concerns what the reader can do with that time."
+    },
+    "14": {
+      "translation": [
+        "If we read our lesson quickly, we are permitted to do so,",
+        "for the religion given to people is one of ease."
+      ],
+      "sharh": "A familiar passage can be reviewed more rapidly. This concession accommodates repeated study while the preceding rule still governs clarity."
+    },
+    "15": {
+      "translation": [
+        "Remember the account I have condensed for you,",
+        "so that whoever lacks this knowledge may learn it."
+      ],
+      "sharh": "The compression serves a learner who cannot yet command the whole subject. Memorising the poem is a way to carry the instruction."
+    },
+    "16": {
+      "translation": [
+        "If my knowledge could fill a cup, I would give you drink.",
+        "I would keep none of it stored away from you."
+      ],
+      "sharh": "He imagines instruction as drink passed from hand to hand. If knowledge could be transferred that simply, he would withhold nothing."
+    },
+    "17": {
+      "translation": [
+        "I have composed a poem on good delivery,",
+        "hoping my God will lift my burden through it."
+      ],
+      "sharh": "The burden is his own wrongdoing. The poem becomes both a lesson for others and a plea on its author’s behalf."
+    },
+    "18": {
+      "translation": [
+        "Its verses number fifty and one,",
+        "set in order, verse following verse."
+      ],
+      "sharh": "The stated total lets a pupil check that a copy or performance is complete. This recording reaches all fifty-one."
+    },
+    "19": {
+      "translation": [
+        "God grants me success, and I look to him for reward",
+        "as we keep the bright verses’ inflections true."
+      ],
+      "sharh": "Inflection includes the endings heard when words are joined. Keeping them sound is one of the concrete tasks behind his prayer."
+    },
+    "20": {
+      "translation": [
+        "Whoever sets the Quran straight as an arrowshaft",
+        "should obey God in secret and in public."
+      ],
+      "sharh": "A shaft must be straight before it can fly true. The image leads from an exact recitation to a demand on the reader’s conduct."
+    },
+    "21": {
+      "translation": [
+        "Know, brother, that eloquence has adorned",
+        "the reading of one who studies the Reminder continually."
+      ],
+      "sharh": "Fluency is heard in the voice. He traces it to habitual work with the Quran, called “the Reminder”."
+    },
+    "22": {
+      "translation": [
+        "When the reader recites, he makes his tongue supple",
+        "and through constant practice clears distress from his breast."
+      ],
+      "sharh": "The practice changes both the instrument of speech and the person speaking. The breast is the seat of inward distress."
+    },
+    "23": {
+      "translation": [
+        "The beginning of Quranic study is secure memorisation",
+        "and knowing an error when it slips into the reading."
+      ],
+      "sharh": "Knowing the passage and hearing a fault in its delivery are distinct skills. The learner needs them together."
+    },
+    "24": {
+      "translation": [
+        "Learn to recognise a fault so you can remove it.",
+        "Ignorance of error leaves the reader no excuse."
+      ],
+      "sharh": "He makes diagnosis part of training. A reader who cannot hear the deviation has no way to correct it."
+    },
+    "25": {
+      "translation": [
+        "If you recite with the utmost deliberation, beware",
+        "of adding anything. Seek help from the Lord of might."
+      ],
+      "sharh": "The slowest mode can tempt a reader to overdo a sound. The very word for excess crosses the metrical break."
+    },
+    "26": {
+      "translation": [
+        "Weigh each letter. Keep it within its measure.",
+        "Weighing the letters of the Reminder is a great good."
+      ],
+      "sharh": "A balance supplies the image. Duration and articulation each have a proper measure, and the reader is responsible for both."
+    },
+    "27": {
+      "translation": [
+        "When you supervise someone’s deliberate recitation,",
+        "your rule is to stop at ten."
+      ],
+      "sharh": "Ten refers to verses in one teaching portion. A short assignment leaves time for close correction by the listening teacher."
+    },
+    "28": {
+      "translation": [
+        "Make clear what needs to be made clear.",
+        "Merge or conceal the consonant without strain."
+      ],
+      "sharh": "The three actions correspond to distinct consonants, a merger, and an intermediate concealment. The reader must be able to move between them comfortably."
+    },
+    "29": {
+      "translation": [
+        "What you conceal has not merged.",
+        "There is a difference. Distinguish them with ease."
+      ],
+      "sharh": "Concealment leaves an audible trace of the consonant. A merger carries it into the next sound. This distinction matters most where a listener might confuse the two."
+    },
+    "30": {
+      "translation": [
+        "A consonant is made still for the jussive.",
+        "Its movement marks raising, setting or lowering."
+      ],
+      "sharh": "The old grammatical names picture a vowel as raised, set down or lowered. They direct attention to the endings that sound in connected speech."
+    },
+    "31": {
+      "translation": [
+        "Give a vowel or still it. Break off at times and join.",
+        "Give sounds their duration, distinguishing long from short."
+      ],
+      "sharh": "The paired commands form a practice sequence. Choosing when to stop matters alongside the duration given to an individual sound."
+    },
+    "32": {
+      "translation": [
+        "Lengthening belongs only to three letters,",
+        "the letters of softness spoken of in my account."
+      ],
+      "sharh": "“Letters of softness” is an early label for the group that carries long vowels. Its use here is broader than the narrower term in some later manuals."
+    },
+    "33": {
+      "translation": [
+        "Alif is known always to be still.",
+        "Ya and waw may both be still. Know this."
+      ],
+      "sharh": "Alif always carries a long vowel. Ya and waw can also be consonants, and their role depends on the preceding vowel and whether they carry a vowel of their own."
+    },
+    "34": {
+      "translation": [
+        "Make light or heavy, and set the jaw deliberately.",
+        "Keep from opening or lowering a letter too far."
+      ],
+      "sharh": "Jaw position helps produce an a or an i. The point is controlled movement without exaggerating the shape of the vowel."
+    },
+    "35": {
+      "translation": [
+        "Where there is a hamza, pronounce it,",
+        "never force one in where the glottal stroke would be wrong."
+      ],
+      "sharh": "A hamza is a closure of the glottis. Over-emphasis can put that closure in a place where the transmitted word has none."
+    },
+    "36": {
+      "translation": [
+        "If ya or waw has a short a before it",
+        "and hamza follows, give the hamza its due measure."
+      ],
+      "sharh": "A glide after a short a can lead into hamza, as in shay’, “a thing”. He asks the reader to give the closure the weight it needs."
+    },
+    "37": {
+      "translation": [
+        "Make ra and lam clear with a light touch. Your tongue",
+        "will grow fluent until you string words like pearls."
+      ],
+      "sharh": "A supple tongue can string one sound neatly after another, like pearls threaded in order. The image also recalls the threading of verses into a poem."
+    },
+    "38": {
+      "translation": [
+        "Give ayn and ha their full clarity whenever",
+        "you practise, and keep your work in balance."
+      ],
+      "sharh": "These two throat consonants can be hard to hear. The balance consists in securing their identity without squeezing them out."
+    },
+    "39": {
+      "translation": [
+        "Stop where the sense is complete, in keeping",
+        "with our written Quran read on land and sea."
+      ],
+      "sharh": "A stop can determine how a listener groups the words. “Land and sea” evokes the wide community reading from the same written text."
+    },
+    "40": {
+      "translation": [
+        "Do not merge mim when it is followed",
+        "by a different letter. Receive the lesson gratefully."
+      ],
+      "sharh": "The instruction guards the lip consonant m from disappearing into a different consonant. The finer question of how it sounds before b receives other names in later teaching."
+    },
+    "41": {
+      "translation": [
+        "Give a full u before waw,",
+        "as readers do in passing from “iyyaka na'budu”."
+      ],
+      "sharh": "In the Fatiha, na'budu is followed by wa when read on. The task is to give the u its full shape before the lips form w."
+    },
+    "42": {
+      "translation": [
+        "If a long vowel precedes a merged consonant,",
+        "as at the end of al-Hamd, prolong it and seek protection."
+      ],
+      "sharh": "Al-Hamd is the Fatiha. In al-dallin at its end, a long a leads into the first, unvowelled part of a doubled l."
+    },
+    "43": {
+      "translation": [
+        "You lengthen because two still sounds meet",
+        "and so have the effect of movement, the expert says."
+      ],
+      "sharh": "Lengthening gives the voice room to pass between the two still elements. “Like movement” describes that effect in the terminology of an early teacher."
+    },
+    "44": {
+      "translation": [
+        "I name six letters for you to single out",
+        "by always sounding a preceding nun distinctly."
+      ],
+      "sharh": "The rule concerns an n without a following vowel of its own. Before these six consonants its point of articulation stays clear."
+    },
+    "45": {
+      "translation": [
+        "Ha and kha, then ha and hamza,",
+        "ayn and ghayn. My words are nothing strange."
+      ],
+      "sharh": "The first ha is the lower, constricted sound in Arabic, distinct from the later ordinary h. The list runs across the three throat regions."
+    },
+    "46": {
+      "translation": [
+        "These throat letters can be hard to make distinct.",
+        "Take them and pronounce them clearly. Heed my command."
+      ],
+      "sharh": "Memorising six names is only the beginning. The listener must actually be able to hear them in the flow of recitation."
+    },
+    "47": {
+      "translation": [
+        "Do not double the nun they sound distinctly,",
+        "as when you say “min khaylin” in Surat al-Hashr."
+      ],
+      "sharh": "The phrase means “any horses” in al-Hashr. Its n is clear before kh, but it remains a single consonant."
+    },
+    "48": {
+      "translation": [
+        "Treat the audible n of tanwin on the same analogy.",
+        "Apply it and may you win the young maiden."
+      ],
+      "sharh": "Tanwin is the final n sound in indefinite endings. He extends the preceding rule to it and closes with a traditional image of heavenly reward."
+    },
+    "49": {
+      "translation": [
+        "Other fine points still remain.",
+        "A seeker of learning is taught them through patience."
+      ],
+      "sharh": "The poem reaches the limits of a written outline. More delicate distinctions require patient instruction from another voice."
+    },
+    "50": {
+      "translation": [
+        "Musa son of Ubayd Allah asks of the one",
+        "he teaches good a prayer at break of day."
+      ],
+      "sharh": "The teacher names himself and asks for a pupil’s prayer at dawn. The request returns the lesson to the devotional setting of its opening."
+    },
+    "51": {
+      "translation": [
+        "May our Lord answer you in this prayer, and us,",
+        "brother, for you, with forgiveness and help from him."
+      ],
+      "sharh": "The final prayer goes in both directions. Teacher and pupil each become the person asking on the other’s behalf."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "الحِجرِ",
+      "head": "الحِجر",
+      "root": "ح ج ر",
+      "meaning": "Discernment or intelligence that restrains a person from folly."
+    },
+    "2.2.4": {
+      "word": "المُباهاةِ",
+      "head": "المُباهاة",
+      "root": "ب ه و",
+      "meaning": "Showing off an accomplishment in front of others."
+    },
+    "4.2.1": {
+      "word": "فَما",
+      "head": "ما زال",
+      "meaning": "“Has always been.” The singer begins with fa on the first delivery and drops it when he repeats the half-line."
+    },
+    "4.2.7": {
+      "word": "غَفرِ",
+      "head": "غَفر",
+      "root": "غ ف ر",
+      "meaning": "Pardon, the covering over of a fault."
+    },
+    "6.2.7": {
+      "word": "مُقري",
+      "head": "مُقرِئ",
+      "root": "ق ر أ",
+      "meaning": "Muqri’ is a qualified teacher of Quranic reading. The rhyme softens the final hamza."
+    },
+    "7.2.4-5": {
+      "word": "ذَوي السِّترِ",
+      "head": "ذَوو السِّتر",
+      "root": "س ت ر",
+      "meaning": "People known for discreet, upright conduct. Al-Dani’s manuscript gives sitr. The Azhar copy has sabr."
+    },
+    "8.1.1-2": {
+      "word": "فَلِلسَّبعَةِ القُرّاءِ",
+      "head": "القُرّاء السَّبعَة",
+      "meaning": "The seven readers are early masters associated with five regional centres."
+    },
+    "8.2.4": {
+      "word": "الوِترِ",
+      "head": "الوِتر",
+      "root": "و ت ر",
+      "meaning": "The One, used here of God."
+    },
+    "9.1.1": {
+      "word": "فَبِالحَرَمَينِ",
+      "head": "الحَرَمان",
+      "meaning": "Al-Haraman, the two sanctuaries, are Mecca and Medina."
+    },
+    "9.1.2-3": {
+      "word": "اِبنُ كَثيرٍ",
+      "head": "اِبن كَثير",
+      "meaning": "Ibn Kathir was the Meccan reader Abd Allah ibn Kathir. The first delivery gives his usual name, as in the Azhar manuscript. On repetition the singer adds the article, as in al-Dani’s copy."
+    },
+    "9.1.4": {
+      "word": "وَنافِعٌ",
+      "head": "نافِع",
+      "meaning": "Nafi' ibn Abd al-Rahman taught the Medinan reading."
+    },
+    "9.2.2-3": {
+      "word": "اِبنٌ لِلعَلاءِ",
+      "head": "اِبنٌ لِلعَلاء",
+      "meaning": "A son of al-Ala’, namely Abu Amr of Basra. The singer marks the relationship with li, while the written texts use a direct possessive construction."
+    },
+    "9.2.4-5": {
+      "word": "أَبو عَمرِو",
+      "head": "أَبو عَمرو",
+      "meaning": "Abu Amr ibn al-Ala was the Basran reader and philologist."
+    },
+    "10.1.2-6": {
+      "word": "عَبدُ اللَّهِ وَهوَ اِبنُ عامِرٍ",
+      "head": "اِبن عامِر",
+      "meaning": "Ibn Amir is Abd Allah al-Yahsabi, the Syrian reader."
+    },
+    "10.2.1-2": {
+      "word": "وَعاصِمٌ الكوفيُّ",
+      "head": "عاصِم الكوفي",
+      "meaning": "Asim ibn Abi al-Najud of Kufa taught Shu'ba and Hafs. The n sound at the end of his name takes a short linking i before the article in al-Kufi."
+    },
+    "11.1.1": {
+      "word": "وَحَمزَةُ",
+      "head": "حَمزَة",
+      "meaning": "Hamza ibn Habib al-Zayyat was a Kufan master of the readings."
+    },
+    "11.1.3": {
+      "word": "وَالكِسائِيُّ",
+      "head": "الكِسائي",
+      "meaning": "Al-Kisa'i was Ali ibn Hamza, the Kufan reader and grammarian."
+    },
+    "12.2.7": {
+      "word": "حَدرِ",
+      "head": "حَدر",
+      "root": "ح د ر",
+      "meaning": "Hadr is brisk recitation that preserves the sounds of the text."
+    },
+    "13.2.4": {
+      "word": "مُكثِنا",
+      "head": "مُكث",
+      "root": "م ك ث",
+      "meaning": "Taking time over the reading."
+    },
+    "14.1.1-2": {
+      "word": "وَإِمّا حَدَرنا",
+      "head": "حَدَرَ",
+      "root": "ح د ر",
+      "meaning": "To read at speed. The singer gives the condition “if we read quickly”. Al-Hamad prints wa-amma and al-Azhari wa-mahma before the same past verb."
+    },
+    "16.2.6": {
+      "word": "بِالذُّخرِ",
+      "head": "الذُّخر",
+      "root": "ذ خ ر",
+      "meaning": "A store kept in reserve."
+    },
+    "17.2.6": {
+      "word": "وِزري",
+      "head": "وِزر",
+      "root": "و ز ر",
+      "meaning": "A burden borne by a person, here the weight of wrongdoing."
+    },
+    "18.2.6": {
+      "word": "الإِثرِ",
+      "head": "الإِثر",
+      "root": "أ ث ر",
+      "meaning": "A following immediately on the heels of what came before."
+    },
+    "19.2.2": {
+      "word": "إِعرابَ",
+      "head": "إِعراب",
+      "root": "ع ر ب",
+      "meaning": "I'rab is the inflection of words, particularly their endings in connected speech."
+    },
+    "20.1.4": {
+      "word": "كَالقِدحِ",
+      "head": "القِدح",
+      "root": "ق د ح",
+      "meaning": "An arrowshaft before its point and feathers are attached."
+    },
+    "23.2.2": {
+      "word": "بِاللَّحنِ",
+      "head": "اللَّحن",
+      "root": "ل ح ن",
+      "meaning": "Lahn is a departure from correct pronunciation or inflection."
+    },
+    "23.2.3-4": {
+      "word": "فيهِ إِذا",
+      "meaning": "When the fault occurs in the recitation. A written variant says that it comes from the reader’s mouth."
+    },
+    "25.1.3": {
+      "word": "حَقَّقتَ",
+      "head": "حَقَّقَ",
+      "root": "ح ق ق",
+      "meaning": "Tahqiq is the most deliberate mode of recitation."
+    },
+    "26.1.1": {
+      "word": "زِنِ",
+      "head": "زِن",
+      "root": "و ز ن",
+      "meaning": "Give each sound its proper measure."
+    },
+    "27.2.7": {
+      "word": "عَشرِ",
+      "head": "عَشر",
+      "root": "ع ش ر",
+      "meaning": "Ten Quranic verses in a pupil’s recitation to a teacher."
+    },
+    "28.2.1": {
+      "word": "وَأَدغِم",
+      "head": "أَدغِم",
+      "root": "د غ م",
+      "meaning": "Idgham is merging one consonant into its neighbour."
+    },
+    "28.2.2": {
+      "word": "وَأَخفِ",
+      "head": "أَخفِ",
+      "root": "خ ف ي",
+      "meaning": "Ikhfa is a partial concealment of a consonant."
+    },
+    "30.1.5": {
+      "word": "لِجَزمِها",
+      "head": "الجَزم",
+      "root": "ج ز م",
+      "meaning": "Jazm is the grammatical jussive, often signalled by absence of a final vowel."
+    },
+    "31.2.1": {
+      "word": "وَمَكِّن",
+      "head": "مَكِّن",
+      "root": "م ك ن",
+      "meaning": "Allow a sound its full time to emerge."
+    },
+    "32.2.2-3": {
+      "word": "حُروفَ اللّينِ",
+      "head": "حُروف اللّين",
+      "meaning": "“Letters of softness” is used here for alif, waw and ya."
+    },
+    "33.2.3": {
+      "word": "تَسكُنانِ",
+      "head": "سَكَنَ",
+      "root": "س ك ن",
+      "meaning": "To carry no vowel. The singer first uses the feminine verb and then the printed masculine form on repetition. Arabic letter names allow both genders."
+    },
+    "35.2.7": {
+      "word": "النَّبرِ",
+      "head": "النَّبر",
+      "root": "ن ب ر",
+      "meaning": "A thrust or catch in the voice, here a glottal closure."
+    },
+    "37.1.5": {
+      "word": "يَنذَرِب",
+      "head": "اِنذَرَبَ",
+      "root": "ذ ر ب",
+      "meaning": "Became fluent and quick in speech."
+    },
+    "37.2.4": {
+      "word": "القَولَ",
+      "head": "القَول",
+      "root": "ق و ل",
+      "meaning": "Speech, imagined as a string of pearls."
+    },
+    "38.1.1": {
+      "word": "وَأَنعِم",
+      "head": "أَنعِم",
+      "root": "ن ع م",
+      "meaning": "Give the articulation careful attention."
+    },
+    "39.1.3-4": {
+      "word": "إِتمامِ الكَلامِ",
+      "head": "إِتمام الكَلام",
+      "meaning": "Completion of a unit of sense, a suitable place to stop."
+    },
+    "41.2.3-4": {
+      "word": "إِيّاكَ نَعبُدُ",
+      "head": "إِيّاكَ نَعبُد",
+      "meaning": "Iyyaka na'budu means “You alone we worship” in the Fatiha."
+    },
+    "41.2.6": {
+      "word": "المَرِّ",
+      "head": "المَرّ",
+      "root": "م ر ر",
+      "meaning": "Reading on through the word into the next."
+    },
+    "42.2.4": {
+      "word": "الحَمدِ",
+      "head": "الحَمد",
+      "meaning": "Al-Hamd is a name of the Fatiha, taken from its opening praise."
+    },
+    "43.2.6": {
+      "word": "الخُبرِ",
+      "head": "الخُبر",
+      "root": "خ ب ر",
+      "meaning": "Knowledge informed by experience."
+    },
+    "47.2.2-3": {
+      "word": "مِن خَيلٍ",
+      "head": "مِن خَيل",
+      "meaning": "Min khayl is the example in verse 6 of Surat al-Hashr."
+    },
+    "48.1.2": {
+      "word": "التَّنوينَ",
+      "head": "التَّنوين",
+      "root": "ن و ن",
+      "meaning": "Tanwin is the n sounded at the end of an indefinite noun."
+    },
+    "48.2.1": {
+      "word": "فَقِسهُ",
+      "head": "قِس",
+      "root": "ق ي س",
+      "meaning": "Apply the analogy. The masculine pronoun refers to tanwin. Al-Hamad’s edition instead tells the reader to draw attention to the rule."
+    },
+    "48.2.4-5": {
+      "word": "بِالكاعِبِ البِكرِ",
+      "head": "الكاعِب البِكر",
+      "root": "ك ع ب",
+      "meaning": "A young maiden, an image of reward in the prayer."
+    },
+    "50.1.1-4": {
+      "word": "فَلِابنِ عُبَيدِ اللَّهِ موسى",
+      "head": "موسى بن عُبَيد اللّه",
+      "meaning": "Musa ibn Ubayd Allah is the poet, naming himself as he asks his reader for a prayer."
+    },
+    "51.1.2": {
+      "word": "فيها",
+      "meaning": "In this petition. The written texts have fina, “concerning us”. Either wording leads into the poet’s return prayer for his reader."
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Al-Mardawi and al-Hammadi, compared with Badr al-Turki’s recording"
+  },
+  "title": "The Lamiyya Attributed to Ibn Taymiyya",
+  "intro": "A question about belief draws an answer in sixteen verses rhyming in l. The speaker moves from affection for Muhammad’s companions and family to the language of revelation, then to judgement and the life to come. Al-Alusi quotes the poem under Ibn Taymiyya’s name. Al-Mardawi introduces it as attributed to him, and its authorship remains disputed. Badr al-Turki recites the sixteen verses in al-Raya’s recording.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You ask about my school and my creed.",
+        "May everyone who asks for guidance receive it."
+      ],
+      "sharh": "The answer opens with a prayer for the questioner. A school describes a path one follows, a creed what one holds to be true."
+    },
+    "2": {
+      "translation": [
+        "Hear the words of one who has examined what he says,",
+        "who neither draws back from it nor changes."
+      ],
+      "sharh": "The speaker presents himself as someone who has weighed these beliefs and will stand by them."
+    },
+    "3": {
+      "translation": [
+        "Love for all the Companions is my way.",
+        "Through affection for the Prophet’s kin I seek nearness to God."
+      ],
+      "sharh": "The Companions include those who met Muhammad as believers. The speaker brings them together with his family and makes love for his kin an act of devotion."
+    },
+    "4": {
+      "translation": [
+        "All of them hold high rank and have virtues,",
+        "yet al-Siddiq stands highest among them."
+      ],
+      "sharh": "Having spoken of the Companions together, he makes a distinction of rank within the group. Al-Siddiq is Abu Bakr, the first caliph."
+    },
+    "5": {
+      "translation": [
+        "Of the Quran I say what",
+        "its own verses tell us. It is eternal, sent down."
+      ],
+      "sharh": "He holds that the Quran is God’s speech and that it was revealed to Muhammad. The recording uses “eternal” here. One printed reading has “noble”."
+    },
+    "6": {
+      "translation": [
+        "I say what God, exalted in majesty, has said,",
+        "and what the chosen guide has said. I give it no other sense."
+      ],
+      "sharh": "The chosen guide is Muhammad. The refusal to give the words a different sense leads into the next verse on descriptions of God."
+    },
+    "7": {
+      "translation": [
+        "I let all the verses on God’s attributes stand,",
+        "accepting them as the first generation handed them down."
+      ],
+      "sharh": "He takes the earliest recipients of these verses as his model. To let them pass is to accept the transmitted wording when speaking about God."
+    },
+    "8": {
+      "translation": [
+        "I entrust the account of them to their transmitters",
+        "and guard them against what the mind might picture."
+      ],
+      "sharh": "Transmission rests on the people who handed the texts down. He declines to let a picture formed in the imagination determine what the descriptions mean."
+    },
+    "9": {
+      "translation": [
+        "Shame on whoever casts the Quran behind him",
+        "and, when he needs evidence, says, “Al-Akhtal said.”"
+      ],
+      "sharh": "Throwing the book behind one’s back is a gesture of rejection. The commentaries connect the jibe with a disputed verse attributed to al-Akhtal about what constitutes speech."
+    },
+    "10": {
+      "translation": [
+        "Believers will truly see their Lord.",
+        "He descends to heaven in a manner beyond our telling."
+      ],
+      "sharh": "The first half speaks of the life to come. The second invokes a tradition about descent to the lowest heaven. The speaker affirms it and leaves the manner unspecified."
+    },
+    "11": {
+      "translation": [
+        "I acknowledge the scales and the pool",
+        "from which I hope to drink my fill."
+      ],
+      "sharh": "The scales weigh deeds at the judgement. The pool is the Prophet’s pool, and the speaker imagines himself thirsty beside it."
+    },
+    "12": {
+      "translation": [
+        "Likewise the bridge is stretched above hell.",
+        "One crosses safely and escapes, another is left behind."
+      ],
+      "sharh": "In the account he follows, the bridge lies across hell. The two participles in the second half compress the difference between safe passage and abandonment."
+    },
+    "13": {
+      "translation": [
+        "In His wisdom, the wretched suffer the fire,",
+        "and the God-fearing will enter the gardens."
+      ],
+      "sharh": "The speaker sees divine wisdom in the two destinies. Al-Hammadi explains that the words “and likewise” extend that thought to those who enter the gardens by God’s grace."
+    },
+    "14": {
+      "translation": [
+        "For every thinking person, in the grave,",
+        "there is a deed to keep them company, and they will be questioned."
+      ],
+      "sharh": "A person’s own conduct appears here as a companion in the grave. It is the buried person who is questioned."
+    },
+    "15": {
+      "translation": [
+        "This is the belief of al-Shafii and Malik,",
+        "of Abu Hanifa and then Ahmad, as it is handed down."
+      ],
+      "sharh": "The names identify the four jurists after whom the major Sunni legal schools are named. The speaker presents his account as their transmitted belief."
+    },
+    "16": {
+      "translation": [
+        "Follow their path and you are granted success.",
+        "Introduce innovations and no reliance rests on you."
+      ],
+      "sharh": "The questioner of the opening becomes the addressee again. The closing contrast concerns whose guidance the speaker considers trustworthy."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "مَذهَبي",
+      "head": "مَذهَب",
+      "root": "ذ ه ب",
+      "meaning": "Madhhab, a path or school one follows."
+    },
+    "1.1.5": {
+      "word": "وَعَقيدَتي",
+      "head": "عَقيدَة",
+      "root": "ع ق د",
+      "meaning": "A creed, the convictions a person holds."
+    },
+    "2.1.3": {
+      "word": "مُحَقِّقٍ",
+      "head": "مُحَقِّق",
+      "root": "ح ق ق",
+      "meaning": "Someone who has examined and verified what they say."
+    },
+    "2.2.2": {
+      "word": "يَنثَني",
+      "head": "اِنثَنى",
+      "root": "ث ن ي",
+      "meaning": "To turn back or retreat from a position."
+    },
+    "3.1.2": {
+      "word": "الصَّحابَةِ",
+      "head": "الصَّحابَة",
+      "root": "ص ح ب",
+      "meaning": "Sahaba, Muhammad’s Companions."
+    },
+    "3.2.2": {
+      "word": "القُربى",
+      "root": "ق ر ب",
+      "meaning": "Kinship. Here it stands for the Prophet’s relatives."
+    },
+    "3.2.4": {
+      "word": "أَتَوَسَّلُ",
+      "head": "تَوَسَّلَ",
+      "root": "و س ل",
+      "meaning": "To seek a means of drawing near. Here the means is love."
+    },
+    "4.1.3-4": {
+      "word": "عَلا وَفَضائِلٌ",
+      "meaning": "“Rises, and virtues”: their rank is high and they have many virtues. Al-Alusi quotes “and a shining merit”."
+    },
+    "4.2.2": {
+      "word": "الصِّدّيقُ",
+      "head": "الصِّدّيق",
+      "root": "ص د ق",
+      "meaning": "Al-Siddiq, a title of Abu Bakr, the first caliph."
+    },
+    "5.2.3": {
+      "word": "القَديمُ",
+      "head": "القَديم",
+      "root": "ق د م",
+      "meaning": "Eternal, without beginning. Al-Hammadi and al-Aql print “noble” at this point."
+    },
+    "6.2.1": {
+      "word": "وَالمُصطَفى",
+      "head": "المُصطَفى",
+      "root": "ص ف و",
+      "meaning": "The chosen one, a title of Muhammad."
+    },
+    "6.2.4": {
+      "word": "أَتَأَوَّلُ",
+      "head": "تَأَوَّلَ",
+      "root": "أ و ل",
+      "meaning": "To interpret a passage in a sense other than the one the speaker takes its words to convey."
+    },
+    "7.1.3": {
+      "word": "الصِّفاتِ",
+      "head": "الصِّفات",
+      "root": "و ص ف",
+      "meaning": "Attributes, here descriptions of God in revelation."
+    },
+    "7.1.4": {
+      "word": "أُمِرُّها",
+      "head": "أَمَرَّ",
+      "root": "م ر ر",
+      "meaning": "To allow the scriptural words to stand as transmitted."
+    },
+    "7.2.4-5": {
+      "word": "الطِّرازُ الأَوَّلُ",
+      "head": "الطِّراز الأَوَّل",
+      "meaning": "“The first pattern”, the early generation taken as a model."
+    },
+    "8.1.2": {
+      "word": "عُهدَتَها",
+      "head": "عُهدَة",
+      "root": "ع ه د",
+      "meaning": "Responsibility for a report."
+    },
+    "8.1.4": {
+      "word": "نُقّالِها",
+      "head": "نُقّال",
+      "root": "ن ق ل",
+      "meaning": "Transmitters, those who handed the texts down."
+    },
+    "9.1.3": {
+      "word": "نَبَذَ",
+      "root": "ن ب ذ",
+      "meaning": "To cast aside or reject."
+    },
+    "9.2.5": {
+      "word": "الأَخطَلُ",
+      "head": "الأَخطَل",
+      "meaning": "Al-Akhtal, an Umayyad poet of Taghlib. His name is invoked in a dispute about the use of verse as evidence."
+    },
+    "10.1.3-4": {
+      "word": "حَقّاً رَبَّهُم",
+      "meaning": "“Truly see their Lord”: the adverb affirms the vision. Al-Alusi’s quotation puts the adverb after “their Lord”."
+    },
+    "10.2.3-4": {
+      "word": "بِغَيرِ كَيفٍ",
+      "head": "بِغَيرِ كَيف",
+      "meaning": "“Without a how”, without specifying the manner of descent."
+    },
+    "11.1.2": {
+      "word": "بِالميزانِ",
+      "head": "الميزان",
+      "root": "و ز ن",
+      "meaning": "The scales on which deeds are weighed at the judgement."
+    },
+    "11.1.3": {
+      "word": "وَالحَوضِ",
+      "head": "الحَوض",
+      "root": "ح و ض",
+      "meaning": "The Prophet’s pool, where believers hope to drink on the Last Day."
+    },
+    "11.2.4": {
+      "word": "رِيّاً",
+      "head": "رِيّ",
+      "root": "ر و ي",
+      "meaning": "The quenching of thirst."
+    },
+    "11.2.5": {
+      "word": "أَنهَلُ",
+      "head": "نَهِلَ",
+      "root": "ن ه ل",
+      "meaning": "To drink, especially to take a first draught."
+    },
+    "12.1.2": {
+      "word": "الصِّراطُ",
+      "head": "الصِّراط",
+      "root": "ص ر ط",
+      "meaning": "Sirat, the bridge across hell in accounts of the hereafter."
+    },
+    "12.2.1": {
+      "word": "فَمُسَلَّمٌ",
+      "head": "مُسَلَّم",
+      "root": "س ل م",
+      "meaning": "One granted safe passage. Al-Hammadi’s text has “one who professes God’s oneness”."
+    },
+    "13.1.4": {
+      "word": "بِحِكمَةٍ",
+      "head": "حِكمَة",
+      "root": "ح ك م",
+      "meaning": "With wisdom. The speaker understands this as God’s wisdom in judging."
+    },
+    "14.2.2": {
+      "word": "يُقارِنُهُ",
+      "head": "قارَنَ",
+      "root": "ق ر ن",
+      "meaning": "To accompany and remain beside someone."
+    },
+    "15.1.3": {
+      "word": "الشّافِعِيِّ",
+      "head": "الشّافِعيّ",
+      "meaning": "Al-Shafii, Muhammad ibn Idris, the jurist after whom the Shafii school is named."
+    },
+    "15.1.4": {
+      "word": "وَمالِكٍ",
+      "head": "مالِك",
+      "meaning": "Malik ibn Anas, the Medinan jurist after whom the Maliki school is named."
+    },
+    "15.2.1-2": {
+      "word": "وَأَبي حَنيفَةَ",
+      "head": "أَبو حَنيفَة",
+      "meaning": "Abu Hanifa, al-Numan ibn Thabit, the Kufan jurist after whom the Hanafi school is named."
+    },
+    "15.2.4": {
+      "word": "أَحمَدَ",
+      "head": "أَحمَد",
+      "meaning": "Ahmad ibn Hanbal, the scholar of hadith and law after whom the Hanbali school is named."
+    },
+    "16.2.5": {
+      "word": "مُعَوَّلُ",
+      "head": "مُعَوَّل",
+      "root": "ع و ل",
+      "meaning": "Someone or something on which one can rely."
+    }
+  }
+}

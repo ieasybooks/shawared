@@ -1,0 +1,598 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Al-Sa'di’s Legal Maxims",
+  "intro": "Abd al-Rahman al-Sa'di gathered legal maxims from earlier jurists and finished his own commentary on them in Dhu al-Qa'da 1331 AH. He moves from intention and competing claims of benefit and harm to the language of legal texts and the terms people put into contracts. His examples show how a single incident can raise two questions, such as whether someone who broke another person’s property sinned and whether they owe its owner compensation.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Praise belongs to God, the Most High, the most gentle,",
+        "who brings things together and distinguishes them."
+      ],
+      "sharh": "Gathering things and telling them apart anticipates the jurist’s work. Cases belong together when they share the feature on which a ruling depends."
+    },
+    "2": {
+      "translation": [
+        "whose gifts are ample and abundant,",
+        "whose purposes are many and wondrous."
+      ],
+      "sharh": "The description still belongs to God. A gift is something the recipient enjoys. The wisdom behind giving it may reach further than the recipient sees."
+    },
+    "3": {
+      "translation": [
+        "Then blessings and lasting peace",
+        "upon the Messenger from Quraysh, the last of the prophets,"
+      ],
+      "sharh": "The Messenger is Muhammad. One description places him among the people of Mecca, the other places him last in the succession of prophets."
+    },
+    "4": {
+      "translation": [
+        "and upon his family and his upright companions,",
+        "who attained such heights of honour."
+      ],
+      "sharh": "The prayer extends to those closest to Muhammad. Honour takes the form of ranks attained through faith, support and the transmission of his teaching."
+    },
+    "5": {
+      "translation": [
+        "Know, may you be guided, that the choicest gift",
+        "is knowledge that clears away doubt and grime."
+      ],
+      "sharh": "Doubt clouds judgement. Grime gives moral faults a physical shape, something that can be washed off. Knowledge is valued for changing conduct as well as belief."
+    },
+    "6": {
+      "translation": [
+        "It uncovers the truth for those with understanding",
+        "and brings the servant to what they seek."
+      ],
+      "sharh": "In this idiom the heart is where a person understands. Knowledge first discloses a goal and then shows the learner how to reach it."
+    },
+    "7": {
+      "translation": [
+        "Work to understand the maxims",
+        "that gather scattered questions together."
+      ],
+      "sharh": "A single maxim can explain cases a student first meets in separate chapters. “Scattered” suggests animals that have strayed apart and must be gathered."
+    },
+    "8": {
+      "translation": [
+        "Then you can rise high in learning",
+        "and follow the paths of those granted success."
+      ],
+      "sharh": "The student climbs by learning to connect cases. Following the tracks of earlier scholars means retracing how they reasoned from a common principle."
+    },
+    "9": {
+      "translation": [
+        "Here are maxims I have put into verse,",
+        "gathered from the books of scholars."
+      ],
+      "sharh": "Al-Sa'di distinguishes his part in the work from that of his sources. He has collected rules and put them in a form a learner can carry in memory."
+    },
+    "10": {
+      "translation": [
+        "May the Lord reward them abundantly,",
+        "with pardon, forgiveness and kindness."
+      ],
+      "sharh": "The beneficiaries of this prayer are the scholars whose books he used. He asks both that their teaching earn a reward and that their shortcomings be forgiven."
+    },
+    "11": {
+      "translation": [
+        "Intention is a condition for deeds generally.",
+        "It determines whether a deed is sound or spoilt."
+      ],
+      "sharh": "Two people may wash in the same way. One wants to cool down and the other intends ritual purification. Their outward movements alone cannot settle the religious character of the act."
+    },
+    "12": {
+      "translation": [
+        "Religion is founded on what serves the good,",
+        "securing it and warding off harm."
+      ],
+      "sharh": "A recognised benefit might involve an immediate cost. The rule asks what promotes people’s welfare and what prevents injury, across the consequences of an act."
+    },
+    "13": {
+      "translation": [
+        "When several benefits compete,",
+        "the greater benefit takes precedence."
+      ],
+      "sharh": "There is a choice to make only when obtaining one good rules out another. If both can be secured, the student has no reason to sacrifice either."
+    },
+    "14": {
+      "translation": [
+        "When harms compete, the order is reversed.",
+        "One incurs the lesser harm."
+      ],
+      "sharh": "Where two harms cannot both be avoided, accepting the smaller one may prevent the greater. The comparison depends on what is actually avoidable."
+    },
+    "15": {
+      "translation": [
+        "One rule of the sacred law is to grant ease",
+        "in a matter overtaken by hardship."
+      ],
+      "sharh": "Illness can make standing throughout prayer impossible. A concession changes how the duty is performed in response to the difficulty the worshipper faces."
+    },
+    "16": {
+      "translation": [
+        "No duty binds beyond one’s capacity,",
+        "and necessity can lift a prohibition."
+      ],
+      "sharh": "Ability matters on the side of duty, necessity on the side of prohibition. The following couplet sets a limit to the permission necessity can give."
+    },
+    "17": {
+      "translation": [
+        "What necessity permits of a forbidden thing",
+        "extends only as far as the necessity requires."
+      ],
+      "sharh": "Someone facing starvation may eat otherwise forbidden food to survive. The need determines the extent and duration of the permission."
+    },
+    "18": {
+      "translation": [
+        "Rulings rest on what is known with certainty.",
+        "Doubt cannot dislodge certainty."
+      ],
+      "sharh": "A person sure of having washed for prayer may later wonder whether that state ended. The last established state governs, whichever state it was."
+    },
+    "19": {
+      "translation": [
+        "Our water is presumed ritually pure,",
+        "as are the earth, clothes and stones."
+      ],
+      "sharh": "Purity here concerns fitness for acts such as prayer. Everyday materials start with that presumption, so a worshipper need not establish a fresh history for every garment or patch of ground."
+    },
+    "20": {
+      "translation": [
+        "As for sexual relations, meat,",
+        "and the protected person’s life and property,"
+      ],
+      "sharh": "The sentence continues into the next couplet. Its list brings together matters for which the law requires a positive ground, such as marriage, proper slaughter or a right to property."
+    },
+    "21": {
+      "translation": [
+        "the presumption is prohibition until permission is established.",
+        "Understand, may God guide you, what is being dictated."
+      ],
+      "sharh": "This supplies the missing predicate for the preceding list. Uncertainty about who owns something, for example, gives a person no entitlement to take it."
+    },
+    "22": {
+      "translation": [
+        "Our ordinary customs are presumed permissible",
+        "until something displaces that permission."
+      ],
+      "sharh": "Common practices such as dress and trade can develop over time. A reason grounded in the law is needed to displace their ordinary permissibility."
+    },
+    "23": {
+      "translation": [
+        "Nothing is prescribed as worship",
+        "except what our law provides for."
+      ],
+      "sharh": "The contrast is with everyday custom in the preceding verse. To prescribe a particular act or occasion as a form of worship requires grounds in revelation."
+    },
+    "24": {
+      "translation": [
+        "The means to things take the ruling of their ends.",
+        "Apply that judgement to what follows them too."
+      ],
+      "sharh": "Walking to a prayer is a means of reaching it. Al-Sa'di also includes the journey back among the acts attached to the undertaking."
+    },
+    "25": {
+      "translation": [
+        "For error, coercion and forgetfulness,",
+        "our Lord, the Merciful, lifts the blame."
+      ],
+      "sharh": "The thing lifted is culpability. The three excuses concern the agent’s will. The next verse asks what happens to the rights of a person who suffers a loss."
+    },
+    "26": {
+      "translation": [
+        "Yet if property is destroyed, compensation is due,",
+        "though blame and sin fall away."
+      ],
+      "sharh": "Someone who accidentally breaks another person’s property can owe a replacement. The owner’s right to be made whole is a different question from the agent’s blame."
+    },
+    "27": {
+      "translation": [
+        "Among the rulings is this one about incidentals.",
+        "Something can be valid as an accessory but invalid on its own."
+      ],
+      "sharh": "An unborn animal goes with its mother when she is sold. A separate sale of the unborn animal introduces uncertainty about what the buyer will receive."
+    },
+    "28": {
+      "translation": [
+        "Custom is applied when a ruling comes",
+        "from the sacred law without a stated measure."
+      ],
+      "sharh": "If an obligation is expressed as suitable maintenance, local practice helps establish what is suitable. Custom supplies a measure where the text leaves it open."
+    },
+    "29": {
+      "translation": [
+        "Whoever rushes a forbidden gain before its time",
+        "returns a loser, deprived of it."
+      ],
+      "sharh": "Jurists illustrate the maxim with an heir who kills the person from whom they expect to inherit. The wrongful attempt to hasten succession can disqualify the heir."
+    },
+    "30": {
+      "translation": [
+        "If a prohibition concerns the act itself",
+        "or a condition of it, the act is defective."
+      ],
+      "sharh": "To judge validity one must identify what the prohibition addresses. A prohibition directed at the act or an essential condition reaches its validity in a way an accompanying wrong may not."
+    },
+    "31": {
+      "translation": [
+        "One who destroys something causing them harm owes no compensation",
+        "after trying to repel it by the mildest adequate means."
+      ],
+      "sharh": "The qualification is the order of response. Liability depends in part on whether a gentler effective means was available and whether the response exceeded what was needed."
+    },
+    "32": {
+      "translation": [
+        "The article al can mark the whole class,",
+        "with plural or singular, as in “the All-Knowing”."
+      ],
+      "sharh": "Arabic al can indicate an entire class even before a singular noun. In the divine name “the All-Knowing”, the example concerns the full range of the quality of knowledge."
+    },
+    "33": {
+      "translation": [
+        "Indefinite expressions in the scope of a negation",
+        "convey generality, as they do under a prohibition."
+      ],
+      "sharh": "“Do not wrong anyone” extends to every person covered by “anyone”. In a negative statement the same construction can exclude every instance."
+    },
+    "34": {
+      "translation": [
+        "Likewise, “whoever” and “whatever” both",
+        "express full generality. Listen, dear brother."
+      ],
+      "sharh": "The Arabic forms can introduce an open class. A rule expressed with “whoever does this” applies to each person who meets the condition."
+    },
+    "35": {
+      "translation": [
+        "A singular noun in a possessive construction can do likewise.",
+        "Understand, may you be rightly guided, what is annexed."
+      ],
+      "sharh": "A singular expression such as “God’s blessing” can encompass blessings without number. The relation between the two nouns and the context matter to its reach."
+    },
+    "36": {
+      "translation": [
+        "A ruling takes effect only when",
+        "all its conditions coincide and its impediments are gone."
+      ],
+      "sharh": "Kinship gives a reason to inherit. The law must also find the required conditions and establish that no disqualifying fact stands in the heir’s way."
+    },
+    "37": {
+      "translation": [
+        "Whoever performs the work they owe",
+        "earns what is due for that work."
+      ],
+      "sharh": "A worker’s claim to payment follows fulfilment of the agreed task. What counts as fulfilment is determined by the undertaking."
+    },
+    "38": {
+      "translation": [
+        "Do what you can of the things required",
+        "if the rest of the command proves too difficult."
+      ],
+      "sharh": "Someone able to stand for only part of a prayer can stand for that part. The attainable portion still has a place in the obligation."
+    },
+    "39": {
+      "translation": [
+        "Consequences arising from an authorised act",
+        "do not in themselves create liability."
+      ],
+      "sharh": "Permission covers the ordinary consequences of doing the authorised act properly. Exceeding that permission or acting negligently changes the question of liability."
+    },
+    "40": {
+      "translation": [
+        "Each ruling turns on its effective cause,",
+        "the feature on account of which it was prescribed."
+      ],
+      "sharh": "An effective cause is a legally relevant feature shared by cases. Intoxicating power, for example, can explain why different drinks receive the same ruling."
+    },
+    "41": {
+      "translation": [
+        "A stipulation binds the contracting party",
+        "in sales, marriage and other undertakings,"
+      ],
+      "sharh": "Here a condition is a term the parties introduce into an agreement. It may specify what is being sold or what an undertaking must provide."
+    },
+    "42": {
+      "translation": [
+        "except terms that make the forbidden lawful",
+        "or do the reverse. Know that those terms are void."
+      ],
+      "sharh": "The parties’ agreement has no power to reverse a divine ruling. The verse identifies the offending stipulation as void."
+    },
+    "43": {
+      "translation": [
+        "Lots are drawn when the holder",
+        "of a right is unclear, or equal claims compete."
+      ],
+      "sharh": "Drawing lots can allocate an indivisible opportunity among equally entitled people. It settles which claimant receives it once the right or equality of claims is established."
+    },
+    "44": {
+      "translation": [
+        "When two acts are equivalent, they combine.",
+        "One is performed for both. Listen."
+      ],
+      "sharh": "Two prayers can coincide in purpose. Al-Sa’di gives the example of someone who enters a mosque and offers two units intending both the regular voluntary prayer and the prayer of greeting."
+    },
+    "45": {
+      "translation": [
+        "What is already committed cannot be committed again.",
+        "Examples are pledged property and an endowment."
+      ],
+      "sharh": "A pledged asset secures a creditor’s claim. An endowed asset is already dedicated to a stated use. Each commitment limits later dealings that would defeat it."
+    },
+    "46": {
+      "translation": [
+        "Whoever discharges an obligation for another",
+        "may recover the outlay if they meant to claim it."
+      ],
+      "sharh": "Someone who pays another person’s purchase-price debt intending reimbursement can reclaim it. Zakat or an expiation requires the person’s own religious intention, so a payment made on their behalf discharges it only with their authorisation."
+    },
+    "47": {
+      "translation": [
+        "A natural restraint against wrongdoing",
+        "can act like restraint imposed by the law."
+      ],
+      "sharh": "An instinctive aversion may already deter a particular offence. The comparison concerns its practical power to restrain behaviour."
+    },
+    "48": {
+      "translation": [
+        "Praise belongs to God for bringing this to completion,",
+        "at the beginning, at the close and always."
+      ],
+      "sharh": "The opening words of praise return when the collection is complete. “Always” carries the speaker’s gratitude beyond the occasion of finishing his book."
+    },
+    "49": {
+      "translation": [
+        "Then blessings and peace spreading far",
+        "upon the Prophet, his companions and whoever follows."
+      ],
+      "sharh": "The prayer of the opening returns with a widening circle of recipients. The final singular “follower” can include all who follow in their steps."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "الأَرفَقِ",
+      "head": "الأَرفَق",
+      "root": "ر ف ق",
+      "meaning": "Al-arfaq means supremely gentle in dealing with creation."
+    },
+    "2.2.1": {
+      "word": "وَالحِكَمِ",
+      "head": "حِكمَة",
+      "root": "ح ك م",
+      "meaning": "Hikam are the wise purposes served by an act."
+    },
+    "3.2.3": {
+      "word": "القُرَشِيِّ",
+      "head": "قُرَشِيّ",
+      "meaning": "Qurashi means belonging to Quraysh, Muhammad’s tribe in Mecca."
+    },
+    "4.2.1": {
+      "word": "الحائِزي",
+      "head": "حائِز",
+      "root": "ح و ز",
+      "meaning": "Those who have attained something and possess it."
+    },
+    "5.2.5": {
+      "word": "وَالدَّرَن",
+      "head": "دَرَن",
+      "root": "د ر ن",
+      "meaning": "Grime. Here it is a stain on the inner life."
+    },
+    "7.2.3": {
+      "word": "الشَّوارِدِ",
+      "head": "شارِدَة",
+      "root": "ش ر د",
+      "meaning": "Strays. Here they are legal questions scattered across different topics."
+    },
+    "8.2.1": {
+      "word": "وَتَقتَفي",
+      "head": "اِقتَفى",
+      "root": "ق ف و",
+      "meaning": "To follow someone’s tracks."
+    },
+    "11.1.1": {
+      "word": "وَنِيَّةٌ",
+      "head": "نِيَّة",
+      "root": "ن و ي",
+      "meaning": "Niyya is the intention with which a person acts."
+    },
+    "12.2.3": {
+      "word": "وَالدَّرءِ",
+      "head": "دَرء",
+      "root": "د ر أ",
+      "meaning": "Warding something off before it harms anyone."
+    },
+    "13.1.2": {
+      "word": "تَزاحَم",
+      "head": "تَزاحَمَ",
+      "root": "ز ح م",
+      "meaning": "Tazahum is competition between goods that cannot all be secured."
+    },
+    "14.1.3": {
+      "word": "المَفاسِدِ",
+      "head": "مَفسَدَة",
+      "root": "ف س د",
+      "meaning": "Mafasid are harms recognised in determining a ruling."
+    },
+    "15.2.4": {
+      "word": "نابَهُ",
+      "head": "نابَ",
+      "root": "ن و ب",
+      "meaning": "Befell it or arose in the course of it."
+    },
+    "16.2.4": {
+      "word": "اِضطِرارِ",
+      "head": "اِضطِرار",
+      "root": "ض ر ر",
+      "meaning": "Idtirar is a necessity involving threatened serious harm."
+    },
+    "18.1.3": {
+      "word": "لِليَقينِ",
+      "head": "يَقين",
+      "root": "ي ق ن",
+      "meaning": "Yaqin is an established state of which one is certain."
+    },
+    "19.1.4": {
+      "word": "الطَّهارَه",
+      "head": "طَهارَة",
+      "root": "ط ه ر",
+      "meaning": "Tahara is ritual purity, including freedom from legally recognised impurity."
+    },
+    "20.1.3": {
+      "word": "الأَبضاعِ",
+      "head": "بُضع",
+      "root": "ب ض ع",
+      "meaning": "Abda' is a juristic expression for sexual relations and entitlement to intimacy."
+    },
+    "20.2.3": {
+      "word": "لِلمَعصومِ",
+      "head": "مَعصوم",
+      "root": "ع ص م",
+      "meaning": "Ma'sum here means a person whose life and property the law protects."
+    },
+    "21.1.4": {
+      "word": "الحِلُّ",
+      "head": "حِلّ",
+      "root": "ح ل ل",
+      "meaning": "Hill is the establishment of a lawful ground for an act."
+    },
+    "22.2.3-4": {
+      "word": "صارِفُ الإِباحَه",
+      "head": "صارِفُ الإِباحَة",
+      "meaning": "A ground that displaces the presumption of permissibility."
+    },
+    "24.2.4": {
+      "word": "لِلزَّوائِدِ",
+      "head": "زَوائِد",
+      "root": "ز ي د",
+      "meaning": "Zawa'id are acts or consequences attached to an undertaking after its main part."
+    },
+    "26.1.5": {
+      "word": "البَدَل",
+      "head": "بَدَل",
+      "root": "ب د ل",
+      "meaning": "Badal is a replacement or equivalent value owed for a loss."
+    },
+    "27.1.4-5": {
+      "word": "في التَّبَع",
+      "head": "تَبَع",
+      "root": "ت ب ع",
+      "meaning": "As an accessory included with the principal thing."
+    },
+    "28.1.1": {
+      "word": "وَالعُرفُ",
+      "head": "عُرف",
+      "root": "ع ر ف",
+      "meaning": "Urf is established custom used to determine an unspecified standard."
+    },
+    "29.1.4": {
+      "word": "آنِهِ",
+      "head": "آن",
+      "root": "أ ي ن",
+      "meaning": "Its proper time, when the entitlement falls due."
+    },
+    "30.2.2": {
+      "word": "شَرطِهِ",
+      "head": "شَرط",
+      "root": "ش ر ط",
+      "meaning": "Shart is a prerequisite for validity, such as purity for prayer."
+    },
+    "31.1.4": {
+      "word": "يَضمَنُ",
+      "head": "ضَمِنَ",
+      "root": "ض م ن",
+      "meaning": "To be legally liable for making good a loss."
+    },
+    "32.1.1": {
+      "word": "وَأَل",
+      "head": "أَل",
+      "meaning": "Al is the Arabic definite article. It can extend to an entire class."
+    },
+    "33.1.1": {
+      "word": "وَالنَّكِراتُ",
+      "head": "نَكِرَة",
+      "root": "ن ك ر",
+      "meaning": "Nakirat are indefinite nouns, which leave the individual unspecified."
+    },
+    "35.1.4": {
+      "word": "يُضافُ",
+      "head": "أَضافَ",
+      "root": "ض ي ف",
+      "meaning": "Idafa links a noun to a following noun, as in “God’s blessing”."
+    },
+    "36.2.3": {
+      "word": "وَالمَوانِعُ",
+      "head": "مانِع",
+      "root": "م ن ع",
+      "meaning": "Mawani' are impediments that prevent a ruling taking effect."
+    },
+    "38.2.4": {
+      "word": "سائِرِ",
+      "head": "سائِر",
+      "root": "س أ ر",
+      "meaning": "The rest of the required act. The word can also mean the whole."
+    },
+    "40.1.5": {
+      "word": "عِلَّتِه",
+      "head": "عِلَّة",
+      "root": "ع ل ل",
+      "meaning": "Illa is the effective cause to which a ruling is attached."
+    },
+    "41.1.4": {
+      "word": "لِلعاقِدِ",
+      "head": "عاقِد",
+      "root": "ع ق د",
+      "meaning": "Aqid is a contracting party."
+    },
+    "43.1.2": {
+      "word": "القُرعَةُ",
+      "head": "قُرعَة",
+      "root": "ق ر ع",
+      "meaning": "Qur'a is drawing lots among equal claims."
+    },
+    "45.2.2": {
+      "word": "المَرهونُ",
+      "head": "مَرهون",
+      "root": "ر ه ن",
+      "meaning": "Marhun is an asset pledged as security for a debt."
+    },
+    "45.2.3": {
+      "word": "وَالمُسَبَّلُ",
+      "head": "مُسَبَّل",
+      "root": "س ب ل",
+      "meaning": "Musabbal is endowed property held for a designated use."
+    },
+    "46.2.2": {
+      "word": "الرُّجوعُ",
+      "head": "رُجوع",
+      "root": "ر ج ع",
+      "meaning": "Ruju' here means recourse to the debtor for reimbursement."
+    },
+    "47.1.1": {
+      "word": "والوازِعُ",
+      "head": "وازِع",
+      "root": "و ز ع",
+      "meaning": "Wazi' is a restraint that deters a person from acting."
+    },
+    "49.1.5": {
+      "word": "شائِعِ",
+      "head": "شائِع",
+      "root": "ش ي ع",
+      "meaning": "Spreading widely or circulating."
+    },
+    "38.1.4": {
+      "word": "الأُمورِ",
+      "head": "الأُمور",
+      "root": "أ م ر",
+      "meaning": "The things required. Al-Turki recites al-umur. Both al-Sa'di’s own commentary and al-Furayh’s text print al-ma’mur, “what is commanded”."
+    },
+    "44.2.2": {
+      "word": "إِحداهُما",
+      "head": "إِحدى",
+      "root": "أ ح د",
+      "meaning": "One of the two observances. Al-Furayh has the feminine ihdahuma. Al-Sa'di’s commentary has ahaduhuma, agreeing with the masculine word for the two acts."
+    }
+  }
+}

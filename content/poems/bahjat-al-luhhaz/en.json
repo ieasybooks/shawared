@@ -1,0 +1,331 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared, with Tuhfat al-Huffaz and the commentaries on Bahjat al-Lihaz"
+  },
+  "title": "Bahjat al-Lihaz on Hafs’s Reading in Rawdat al-Huffaz",
+  "intro": "Ibrahim al-Samannudi composed this Egyptian teaching poem to set out a particular transmission of Hafs preserved in Musa al-Mu'addil’s Rawdat al-Huffaz. After the opening prayer he moves from vowel length, pauses and consonant mergers to individual words in the Quran. He then ties combinations of readings to the two named transmitters who handed them down. His closing prayer returns to the opening words.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Yours is the praise, my Lord, in private and in public,",
+        "for the gift of the Quran, which You made easy to remember."
+      ],
+      "sharh": "He gives thanks in both settings for a particular gift. The wording recalls the refrain in Surat al-Qamar about the Quran being made easy to remember."
+    },
+    "2": {
+      "translation": [
+        "It remains a guide through every darkness,",
+        "its signs radiant and high in worth."
+      ],
+      "sharh": "The listener is a traveller in darkness. The Quran’s signs shine out like bright marks by which the traveller can steer."
+    },
+    "3": {
+      "translation": [
+        "In reverence I send blessings and lasting peace",
+        "upon the Chosen One, his family and his radiant companions."
+      ],
+      "sharh": "“The Chosen One” is Muhammad. The poet extends the blessing to his family and companions before turning to the transmission they helped preserve."
+    },
+    "4": {
+      "translation": [
+        "Now to what Mu'addil transmitted",
+        "in his spacious Garden, among the riches of al-Nashr."
+      ],
+      "sharh": "The Garden is Musa al-Mu'addil’s book on the readings. Its title supplies the garden image. Later scholars discussed which of its Hafs routes Ibn al-Jazari himself included in al-Nashr."
+    },
+    "5": {
+      "translation": [
+        "Through his chain from Hafs the scholar, who recited",
+        "to Asim, known as Abu Bakr."
+      ],
+      "sharh": "A pupil recited to his teacher for correction. Hafs is the transmitter of the reading and Asim is his teacher. Abu Bakr here is Asim’s own personal designation."
+    },
+    "6": {
+      "translation": [
+        "When beginning within a sura he has no choice",
+        "over the basmala. He holds to it for its blessing."
+      ],
+      "sharh": "A “part” here can be any passage within a sura. This rule concerns how to begin there, with the formula “In the name of God”."
+    },
+    "7": {
+      "translation": [
+        "Give a joined lengthening its middle measure, a separate one its short measure.",
+        "On the short routes there is no pause before hamza."
+      ],
+      "sharh": "A long vowel followed by hamza within one word takes four counts. Across a word boundary it takes two. The route also excludes a brief suspension of sound before hamza."
+    },
+    "8": {
+      "translation": [
+        "These routes carry no lengthening for magnification,",
+        "no takbir or continuing nasal resonance."
+      ],
+      "sharh": "He excludes three optional features found elsewhere. The final one is a nasal sound retained when nun or its word-final equivalent merges into lam or ra."
+    },
+    "9": {
+      "translation": [
+        "In the two occurrences each of “al-ana”, “al-dhakarayni” and",
+        "“Allahu”, substitute and sustain the vowel fully."
+      ],
+      "sharh": "A question begins with hamza before a word that also begins with an initial hamza. The second becomes a long vowel held for six counts. The three forms occur twice each."
+    },
+    "10": {
+      "translation": [
+        "Round the lips in “ta'manna” and merge in “yalhath”",
+        "and “irkab”. Complete the merger in “nakhluqkum”."
+      ],
+      "sharh": "The lips silently indicate an underlying u in the word from Joseph’s story. The other three examples concern successive consonants that merge, completely in the last example."
+    },
+    "11": {
+      "translation": [
+        "“Bal rana”, “man raqin”, “marqadina” and likewise",
+        "“lahu iwajan” are the four familiar places to read without a pause."
+      ],
+      "sharh": "The four cues come from different suras. This sung version joins without a breathless pause at all four. A different wording of the poem distinguishes the last two."
+    },
+    "12": {
+      "translation": [
+        "From him comes the omission of extra length in “ayn”,",
+        "and a full-sounding ra in “firq” in the verse about the sea."
+      ],
+      "sharh": "Ayn here is the spoken name of a letter at the openings of Maryam and al-Shura. Firq is a divided mass of water in the account of the sea parting."
+    },
+    "13": {
+      "translation": [
+        "In al-Naml drop the ya of “atani” when stopping.",
+        "Drop the alif in “salasila” in al-Dahr too."
+      ],
+      "sharh": "He gives the two sounds to stop on, n and l. Al-Dahr, “Time”, is an alternative title of Surat al-Insan."
+    },
+    "14": {
+      "translation": [
+        "Use sin in place of sad in “am hum al-musaytirun”.",
+        "Both readings occur in its indefinite singular."
+      ],
+      "sharh": "The plural is the word for those in control in Surat al-Tur. Its singular in al-Ghashiya has two transmitted pronunciations, which the following lines assign to particular routes."
+    },
+    "15": {
+      "translation": [
+        "In the first “yabsutu”, in “bastatan” of creation,",
+        "and in Ya Sin, Nun and al-Rum’s “du'f”, follow suit."
+      ],
+      "sharh": "This is an index to the next rules. The examples concern s or emphatic s, the audible ending of two letter names before w, and the vowel in the word for weakness."
+    },
+    "16": {
+      "translation": [
+        "With distinct pronunciation use sad in “musaytir”,",
+        "but sin in “bastatan” and the first “yabsutu”."
+      ],
+      "sharh": "A reader keeping the final n clear at the two sura openings also takes a particular combination of s sounds in the three words. The options belong together in transmission."
+    },
+    "17": {
+      "translation": [
+        "Al-Fil transmits an a in “da'f”,",
+        "Zar'an the opposite. All goes back to Amr."
+      ],
+      "sharh": "The difference is da'f or du'f in the same verse. Al-Fil and Zar'an both pass on the reading of Amr ibn al-Sabbah, who learned from Hafs."
+    },
+    "18": {
+      "translation": [
+        "In closing I offer blessings and peace",
+        "to the Seal of the messengers who guide to goodness,"
+      ],
+      "sharh": "The technical lesson has ended. Its closing blessing runs into the next line, where the poet names the family and companions."
+    },
+    "19": {
+      "translation": [
+        "and to his family and companions, whenever someone says",
+        "“Yours is the praise, my Lord, in private and in public.”"
+      ],
+      "sharh": "The closing half reproduces the poem’s opening half word for word. Every new recitation of those words renews the prayer."
+    }
+  },
+  "words": {
+    "1.2.5": {
+      "word": "لِلذِّكرِ",
+      "head": "الذِّكر",
+      "root": "ذ ك ر",
+      "meaning": "Dhikr means remembrance. The wording echoes the refrain in Surat al-Qamar."
+    },
+    "2.2.2": {
+      "word": "غُرٌّ",
+      "head": "أَغَرّ",
+      "root": "غ ر ر",
+      "meaning": "Bright and readily distinguishable."
+    },
+    "3.1.4": {
+      "word": "سَرمَداً",
+      "head": "سَرمَد",
+      "root": "س ر م د",
+      "meaning": "Perpetually, without a break."
+    },
+    "4.1.5": {
+      "word": "مُعَدِّلٌ",
+      "head": "المُعَدِّل",
+      "meaning": "Al-Mu'addil is Musa ibn al-Husayn, author of Rawdat al-Huffaz."
+    },
+    "4.2.1-2": {
+      "word": "بِرَوضَتِهِ الفَيحاءِ",
+      "head": "الرَّوضَة الفَيحاء",
+      "meaning": "Rawdat al-Huffaz is a book on the readings. Its title means “Garden of the Memorisers”."
+    },
+    "5.1.1": {
+      "word": "بِإِسنادِهِ",
+      "head": "إِسناد",
+      "root": "س ن د",
+      "meaning": "Isnad is the succession of teachers through whom a reading is transmitted."
+    },
+    "5.1.3": {
+      "word": "حَفصٍ",
+      "head": "حَفص",
+      "meaning": "Hafs ibn Sulayman is one of the two principal transmitters of Asim’s reading."
+    },
+    "5.2.2": {
+      "word": "عاصِمٍ",
+      "head": "عاصِم",
+      "meaning": "Asim ibn Abi al-Najud was the Kufan master whose reading Hafs transmitted."
+    },
+    "6.1.3": {
+      "word": "بِالأَجزاءِ",
+      "head": "الأَجزاء",
+      "root": "ج ز ء",
+      "meaning": "Places within a sura at which a reader starts reciting."
+    },
+    "6.1.5": {
+      "word": "مُخَيَّراً",
+      "head": "مُخَيَّر",
+      "root": "خ ي ر",
+      "meaning": "Given a choice. Alafasy opens the vowel after the y, making the reader the person offered a choice. All three written texts have the active form, meaning that Hafs gives the reader no choice."
+    },
+    "6.2.1": {
+      "word": "لِبَسمَلَةٍ",
+      "head": "بَسمَلَة",
+      "root": "ب س م ل",
+      "meaning": "Basmala is the formula beginning “In the name of God”."
+    },
+    "7.1.1": {
+      "word": "وَمُتَّصِلاً",
+      "head": "المُتَّصِل",
+      "root": "و ص ل",
+      "meaning": "Muttasil is a long vowel followed by hamza within one word."
+    },
+    "7.2.2": {
+      "word": "سَكتَ",
+      "head": "سَكت",
+      "root": "س ك ت",
+      "meaning": "Sakt is a brief suspension of sound without drawing breath."
+    },
+    "8.1.3": {
+      "word": "لِلتَّعظيمِ",
+      "head": "التَّعظيم",
+      "root": "ع ظ م",
+      "meaning": "Ta'zim here is an added lengthening of la in the declaration of God’s oneness."
+    },
+    "8.2.5": {
+      "word": "غُنَّةٍ",
+      "head": "غُنَّة",
+      "root": "غ ن ن",
+      "meaning": "Ghunna is nasal resonance. The genitive ending links it to takbir in the recording and in two printed witnesses. Al-Qatt has a nominative. This resonance can accompany a merger before l or r."
+    },
+    "9.2.2": {
+      "word": "أَبدِلها",
+      "head": "أَبدِل",
+      "root": "ب د ل",
+      "meaning": "Replace the second hamza with a long a."
+    },
+    "10.1.1": {
+      "word": "وَأَشمِم",
+      "head": "أَشمِم",
+      "root": "ش م م",
+      "meaning": "Ishmam is lip-rounding that indicates a lost u without sounding it."
+    },
+    "10.2.3": {
+      "word": "وَنَخلُقكُّم",
+      "head": "نَخلُقكُّم",
+      "root": "خ ل ق",
+      "meaning": "“We create you” in Surat al-Mursalat. The doubled k shows where the preceding q merges completely into it."
+    },
+    "11.1.1-2": {
+      "word": "وَبَل رانَ",
+      "head": "بَل ران",
+      "root": "ر ي ن",
+      "meaning": "Bal rana is the phrase about a covering over the heart in al-Mutaffifin."
+    },
+    "11.1.3-4": {
+      "word": "مَن راقٍ",
+      "head": "مَن راق",
+      "root": "ر ق ي",
+      "meaning": "Man raq asks who can heal a dying person in Surat al-Qiyama."
+    },
+    "11.2.6-7": {
+      "word": "الأَربَعِ الغُرِّ",
+      "head": "الأَربَع الغُرّ",
+      "meaning": "The four familiar places for a breathless pause in the reading of Hafs. Alafasy sings the earlier wording. A later text distinguishes the last pair."
+    },
+    "12.1.5": {
+      "word": "عَينٍ",
+      "head": "عَين",
+      "meaning": "Ayn names one of the separate letters at the openings of Maryam and al-Shura."
+    },
+    "12.2.3": {
+      "word": "فِرقٍ",
+      "head": "فِرق",
+      "root": "ف ر ق",
+      "meaning": "Firq is a separated body of water in the account of Moses and the sea."
+    },
+    "13.2.6": {
+      "word": "بِالدَّهرِ",
+      "head": "الدَّهر",
+      "meaning": "Al-Dahr is another title of Surat al-Insan, taken from its opening verse."
+    },
+    "14.2.4-5": {
+      "word": "فَردِهِ النُّكرِ",
+      "head": "الفَرد النُّكر",
+      "root": "ن ك ر",
+      "meaning": "The indefinite singular is the form bimusaytir in Surat al-Ghashiya."
+    },
+    "15.1.6": {
+      "word": "بَصطَةً",
+      "head": "بَصطَة",
+      "root": "ب س ط",
+      "meaning": "Bastatan means an increase in stature in Surat al-A'raf."
+    },
+    "15.2.3-4": {
+      "word": "ضُعفَ رومٍ",
+      "head": "ضُعف روم",
+      "meaning": "Du'f is weakness in the verse on the stages of life in Surat al-Rum."
+    },
+    "16.1.3": {
+      "word": "الإِظهارِ",
+      "head": "الإِظهار",
+      "root": "ظ ه ر",
+      "meaning": "Izhar means making the final n of the letter name distinctly audible."
+    },
+    "16.2.2": {
+      "word": "بَصطَةً",
+      "head": "بَصطَة",
+      "root": "ب س ط",
+      "meaning": "Bastatan, “an increase”, quoted with its Quranic ending even after the preposition fi. The rule concerns the consonant in the word."
+    },
+    "17.1.5": {
+      "word": "الفيلِ",
+      "head": "الفيل",
+      "meaning": "Al-Fil is a transmitter from Amr ibn al-Sabbah on one branch of the reading."
+    },
+    "17.2.3": {
+      "word": "زَرعانَ",
+      "head": "زَرعان",
+      "meaning": "Zar'an transmitted the other branch cited here from Amr ibn al-Sabbah."
+    },
+    "17.2.6": {
+      "word": "عَمرِو",
+      "head": "عَمرو",
+      "meaning": "Amr ibn al-Sabbah learnt from Hafs. Both branches named in the verse go through him."
+    },
+    "18.2.2-3": {
+      "word": "خاتَمِ الرُّسلِ",
+      "head": "خاتَم الرُّسُل",
+      "meaning": "“Seal of the messengers” is a title of Muhammad as the last prophet."
+    }
+  }
+}

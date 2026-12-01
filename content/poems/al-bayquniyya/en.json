@@ -1,0 +1,596 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "The commentaries of al-Uthaymin, al-Najmi and al-Khudayr, compared with Badr al-Turki’s recording"
+  },
+  "title": "Al-Bayquni’s Primer on Hadith",
+  "intro": "Al-Bayquni, a seventeenth-century scholar from Damascus, put the terms used to describe hadith into verse. He begins by grading reports for reliability, then asks whose words they are, who passed them on and how a reader might mistake one narrator for another. In the closing verses he gives the primer its name and counts its thirty-four verses. Badr al-Turki recites them in rhyming pairs.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I begin with praise, invoking blessings upon",
+        "Muhammad, the best prophet ever sent."
+      ],
+      "sharh": "He praises God and asks a blessing for Muhammad. The first half leaves the prayer unfinished until the second supplies the Prophet’s name."
+    },
+    "2": {
+      "translation": [
+        "Here are a number of kinds of hadith,",
+        "each accompanied by its definition."
+      ],
+      "sharh": "Hadith are transmitted accounts of words and deeds. The terms that follow allow a student to ask several different questions about a single account."
+    },
+    "3": {
+      "translation": [
+        "First comes the sound report, one whose chain",
+        "is continuous and which has no anomaly or hidden defect."
+      ],
+      "sharh": "A sound report can be traced through an unbroken succession. Comparison with stronger evidence and a search for hidden faults also matter, even when the list of names looks complete."
+    },
+    "4": {
+      "translation": [
+        "An upright, accurate narrator takes it from another such narrator,",
+        "someone trusted to retain and transmit it."
+      ],
+      "sharh": "Each link must join integrity to accuracy. An honest person can still misremember, so the critic asks both about trustworthiness and about the way the report was preserved."
+    },
+    "5": {
+      "translation": [
+        "The good report has known routes, and its transmitters",
+        "have a different standing from those of a sound report."
+      ],
+      "sharh": "The good report has identifiable lines of transmission. Commentators locate the difference chiefly in precision, since a trustworthy narrator can fall a little short of the accuracy required for the highest grade."
+    },
+    "6": {
+      "translation": [
+        "Whatever falls short of the rank of good",
+        "is weak, and its kinds are many."
+      ],
+      "sharh": "Weakness can enter in different ways. The chain might have a gap, for example, or one of its narrators might lack the accuracy needed to support the report."
+    },
+    "7": {
+      "translation": [
+        "What is attributed to the Prophet is called raised,",
+        "and what belongs to a Successor is called cut off."
+      ],
+      "sharh": "The labels identify the person to whom the material is attributed. A Successor belongs to the generation that met Muhammad’s Companions, and the attribution alone leaves the reliability of the transmission open."
+    },
+    "8": {
+      "translation": [
+        "A supported report has a chain running",
+        "from its narrator to the Chosen One, with no break."
+      ],
+      "sharh": "Here a musnad report combines two features already introduced. Its line of transmission stays intact and has the Prophet as its endpoint."
+    },
+    "9": {
+      "translation": [
+        "When each narrator hears from the one before him",
+        "and the chain reaches the Chosen One, it is connected."
+      ],
+      "sharh": "He illustrates continuity with a chain reaching Muhammad. Critics also call a chain connected when every link is established and the chain ends with someone else."
+    },
+    "10": {
+      "translation": [
+        "Call a report linked in sequence when one detail recurs,",
+        "as in “By God, the young man told me.”"
+      ],
+      "sharh": "Successive transmitters repeat a detail about how they received or delivered the account. The example is a spoken formula that includes an oath."
+    },
+    "11": {
+      "translation": [
+        "Likewise, “He told it to me standing up,”",
+        "or “After he told me, he smiled.”"
+      ],
+      "sharh": "A posture or a smile can pass down with the words. Each pupil sees the teacher do something and repeats it when the pupil becomes the next teacher."
+    },
+    "12": {
+      "translation": [
+        "An aziz report is transmitted by two or three,",
+        "a mashhur by more than three."
+      ],
+      "sharh": "These counts belong to al-Bayquni’s wording. Ibn Hajar’s widely used classification starts aziz at two and mashhur at three, using the least numerous level of transmission to make the distinction."
+    },
+    "13": {
+      "translation": [
+        "A report with successive “froms” runs “from Sa'id, from Karam.”",
+        "An obscure one contains a narrator left unnamed."
+      ],
+      "sharh": "Sa'id and Karam are example names illustrating the repeated “from” of a chain. A different question arises if the account says only “a man” at one of its links."
+    },
+    "14": {
+      "translation": [
+        "A chain with fewer narrators runs high.",
+        "Its opposite is the one that runs low."
+      ],
+      "sharh": "High and low express distance from a common source. Fewer intermediaries bring one closer in this sense, although a longer route may have stronger witnesses."
+    },
+    "15": {
+      "translation": [
+        "Any saying or deed attributed to the Companions",
+        "is recognised as a stopped report."
+      ],
+      "sharh": "An account of a Companion’s own words or conduct is said to stop there. Together with verse seven, this supplies three different possible endpoints."
+    },
+    "16": {
+      "translation": [
+        "A sent-on report drops the Companion.",
+        "Call a report solitary when just one narrator transmits it."
+      ],
+      "sharh": "A Successor says that the Prophet spoke or acted without naming an intermediary. The second half turns to a different feature, a point in the transmission where only one narrator carries the account."
+    },
+    "17": {
+      "translation": [
+        "Whenever a chain fails to connect,",
+        "its links are broken."
+      ],
+      "sharh": "The image makes a gap in transmission feel like a severed joint. A broken chain is a broad description, and the neighbouring verses supply more specific names for particular gaps."
+    },
+    "18": {
+      "translation": [
+        "A severely broken chain is missing two narrators.",
+        "A report passed on with concealment has two kinds."
+      ],
+      "sharh": "The two missing links are consecutive. The next distinction concerns how a narrator can make an intermediary or the identity of a teacher hard to detect."
+    },
+    "19": {
+      "translation": [
+        "First, one leaves out one’s teacher",
+        "and reports from someone earlier with “from” or “that”."
+      ],
+      "sharh": "The wording can leave the listener thinking that the narrator heard the earlier authority in person. Neither of the two formulas quoted here expressly says “I heard”."
+    },
+    "20": {
+      "translation": [
+        "In the second, one keeps the teacher in the chain",
+        "but describes him in terms by which he goes unrecognised."
+      ],
+      "sharh": "Here the teacher is present. An unfamiliar byname or other description can still prevent a listener from recognising who supplied the account."
+    },
+    "21": {
+      "translation": [
+        "When a trustworthy narrator contradicts the company,",
+        "the report is anomalous. Two kinds of inversion follow."
+      ],
+      "sharh": "A trustworthy narrator can differ from still stronger testimony. Recognising an anomaly requires comparison, after which the poem turns to reports in which something has been switched."
+    },
+    "22": {
+      "translation": [
+        "Replacing one narrator with another is one kind.",
+        "Giving a text a different chain is another."
+      ],
+      "sharh": "One kind changes a name in the chain. In the other, a text and a chain that have been transmitted elsewhere are paired up with the wrong partners."
+    },
+    "23": {
+      "translation": [
+        "A report may be singular with respect to one trustworthy source,",
+        "to a group, or to one particular transmission."
+      ],
+      "sharh": "The restriction gives “singular” its scope. A report might be unique to one region, for instance, or to one pupil of a particular teacher, even though the account has another route elsewhere."
+    },
+    "24": {
+      "translation": [
+        "A report with a fault that is obscure or hidden",
+        "is known among them as defective."
+      ],
+      "sharh": "A hidden defect can alter a report’s standing even when the chain first appears sound. Comparing routes may show, for instance, that someone wrongly carried a Companion’s words back to Muhammad."
+    },
+    "25": {
+      "translation": [
+        "A report whose chain or text varies",
+        "is called unsettled by those versed in the field."
+      ],
+      "sharh": "The decisive case involves competing versions of comparable strength that cannot be reconciled. Here experts cannot settle which wording or chain should carry the account."
+    },
+    "26": {
+      "translation": [
+        "Interpolations in a report are words",
+        "of one of the transmitters that became attached to it."
+      ],
+      "sharh": "A narrator’s gloss can enter the next version as part of the quoted saying. Other routes may preserve the point where that narrator’s own words originally began."
+    },
+    "27": {
+      "translation": [
+        "What two peers each transmit from the other",
+        "is called interwoven. Learn it well and take pride in it."
+      ],
+      "sharh": "The two narrators are peers in age or scholarly generation. Each must receive something from the other for the reciprocal relation described here."
+    },
+    "28": {
+      "translation": [
+        "A name alike in sound and script is called matching.",
+        "Its counterpart in what we have said is distinct."
+      ],
+      "sharh": "The first term points to the identical names and the second to the distinct people who bear them. The namesakes’ teachers and pupils can help establish which person a chain intends."
+    },
+    "29": {
+      "translation": [
+        "Names alike in writing alone are called concordant.",
+        "Their counterpart differs in sound, so beware of error."
+      ],
+      "sharh": "Two names may share the same written outline while their vowels or other details of pronunciation differ. Reading a bare Arabic spelling aloud can therefore identify the wrong narrator."
+    },
+    "30": {
+      "translation": [
+        "An objectionable report comes from one narrator whose",
+        "standing as trustworthy cannot sustain such solitary transmission."
+      ],
+      "sharh": "The problem is the weight this lone witness can bear. Critics also use the term for a weaker narrator’s version that conflicts with an authoritative one."
+    },
+    "31": {
+      "translation": [
+        "An abandoned report is one person’s solitary account",
+        "when all agree on his weakness. It is as good as rejected."
+      ],
+      "sharh": "The lone source is someone critics agree is seriously unreliable. Describing the account as abandoned indicates the severity of their judgement."
+    },
+    "32": {
+      "translation": [
+        "A lie invented and made up",
+        "about the Prophet is a fabricated report."
+      ],
+      "sharh": "The account has been made up and then attributed to Muhammad. The cluster of words for invention makes clear why this is the gravest judgement in the primer."
+    },
+    "33": {
+      "translation": [
+        "It has come forth like a treasured jewel.",
+        "I have named it Al-Bayquni’s Poem."
+      ],
+      "sharh": "The author likens his verses to a jewel kept safe. The name under which students still know the primer comes from his own declaration here."
+    },
+    "34": {
+      "translation": [
+        "Four beyond thirty is the number",
+        "of its verses. It is complete and ends well."
+      ],
+      "sharh": "The stated total includes this final verse. Someone learning the whole primer can use the poet’s own count to check that nothing has dropped out."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "مُحَمَّدٍ",
+      "head": "مُحَمَّد",
+      "meaning": "Muhammad, the Prophet whose transmitted words and actions are the subject of many of the terms in the primer."
+    },
+    "2.1.4": {
+      "word": "الحَديثِ",
+      "head": "حَديث",
+      "root": "ح د ث",
+      "meaning": "Hadith, a transmitted account, particularly of Muhammad’s words, conduct, approval or characteristics."
+    },
+    "2.2.4": {
+      "word": "وَحَدَّه",
+      "head": "حَدّ",
+      "root": "ح د د",
+      "meaning": "Hadd, a definition fixing the scope of a technical term."
+    },
+    "3.1.2": {
+      "word": "الصَّحيحُ",
+      "head": "صَحيح",
+      "root": "ص ح ح",
+      "meaning": "Sahih, sound. The lines here and in the following verse give the conditions for this grade."
+    },
+    "3.2.1": {
+      "word": "إِسنادُهُ",
+      "head": "إِسناد",
+      "root": "س ن د",
+      "meaning": "Isnad, the chain of authorities through whom an account is reported."
+    },
+    "3.2.3": {
+      "word": "يَشُذَّ",
+      "head": "شَذَّ",
+      "root": "ش ذ ذ",
+      "meaning": "To give a version at odds with stronger testimony. The poem returns to the term in verse twenty-one."
+    },
+    "3.2.5": {
+      "word": "يُعَلّ",
+      "head": "أُعِلَّ",
+      "root": "ع ل ل",
+      "meaning": "To be found to have a hidden defect that affects a report’s standing."
+    },
+    "4.1.2": {
+      "word": "عَدلٌ",
+      "head": "عَدل",
+      "root": "ع د ل",
+      "meaning": "Adl, a person of integrity who meets the moral requirements for an accepted witness."
+    },
+    "4.1.3": {
+      "word": "ضابِطٌ",
+      "head": "ضابِط",
+      "root": "ض ب ط",
+      "meaning": "Dabit, someone who preserves what was received accurately, in memory or in a properly kept written copy."
+    },
+    "5.1.1": {
+      "word": "وَالحَسَنُ",
+      "head": "حَسَن",
+      "root": "ح س ن",
+      "meaning": "Hasan, good. It is an accepted grade, allowing somewhat less accuracy than sahih requires."
+    },
+    "5.1.3": {
+      "word": "طُرقاً",
+      "head": "طَريق",
+      "root": "ط ر ق",
+      "meaning": "Tariq, one route of transmission. Different routes allow a critic to compare accounts."
+    },
+    "5.2.2-3": {
+      "word": "لا كَالصَّحيحِ",
+      "head": "لا كَالصَّحيح",
+      "meaning": "“Unlike those of a sound report.” The transmitters fall short of that degree of precision. The sung words can also sound like dhaka al-sahih, “that sound report”. All three editions mark the comparison with la, “not”."
+    },
+    "6.2.2": {
+      "word": "الضَّعيفُ",
+      "head": "ضَعيف",
+      "root": "ض ع ف",
+      "meaning": "Da'if, weak. A defect in one or more conditions for acceptance puts an account at this level."
+    },
+    "6.2.4-5": {
+      "word": "أَقسامٌ كُثُر",
+      "head": "أَقسام كُثُر",
+      "meaning": "“Many kinds.” Al-Turki reads kuthur, a plural adjective meaning “many”, as in al-Najmi’s text. Al-Khudayr uses the verb kathura. Al-Uthaymin’s edition prints the preceding noun in the accusative and keeps the initial u in kuthur."
+    },
+    "7.1.4": {
+      "word": "المَرفوعُ",
+      "head": "مَرفوع",
+      "root": "ر ف ع",
+      "meaning": "Marfu', raised to the Prophet. The label identifies the person to whom the account is ascribed."
+    },
+    "7.2.2": {
+      "word": "لِتابِعٍ",
+      "head": "تابِع",
+      "root": "ت ب ع",
+      "meaning": "Tabi', a Successor. In this usage a Muslim of the generation who met one of the Prophet’s Companions."
+    },
+    "7.2.4": {
+      "word": "المَقطوعُ",
+      "head": "مَقطوع",
+      "root": "ق ط ع",
+      "meaning": "Maqtu', cut off. In this verse, a saying or action attributed to a Successor."
+    },
+    "8.1.1": {
+      "word": "وَالمُسنَدُ",
+      "head": "مُسنَد",
+      "root": "س ن د",
+      "meaning": "Musnad, supported by a chain. Here the chain both connects throughout and reaches the Prophet."
+    },
+    "8.2.3": {
+      "word": "المُصطَفى",
+      "head": "مُصطَفى",
+      "root": "ص ف و",
+      "meaning": "Al-Mustafa, the Chosen One, a title of Muhammad."
+    },
+    "9.2.3": {
+      "word": "فَالمُتَّصِل",
+      "head": "مُتَّصِل",
+      "root": "و ص ل",
+      "meaning": "Muttasil, connected. Each narrator has received the account from the preceding authority."
+    },
+    "10.1.1": {
+      "word": "مُسَلسَلٌ",
+      "head": "مُسَلسَل",
+      "root": "س ل س ل",
+      "meaning": "Musalsal, linked in sequence. A feature of transmission recurs from link to link."
+    },
+    "10.2.4": {
+      "word": "أَنباني",
+      "head": "أَنبَأَ",
+      "root": "ن ب أ",
+      "meaning": "“He informed me.” The spoken form anbani smooths the middle hamza of anba’ani, preserving the rhythm. All three printed texts use the shorter form."
+    },
+    "11.2.1": {
+      "word": "أَو",
+      "meaning": "“Or” introduces the second example. The text in al-Nukat al-saniyya has “and” here."
+    },
+    "12.1.1": {
+      "word": "عَزيزُ",
+      "head": "عَزيز",
+      "root": "ع ز ز",
+      "meaning": "Aziz, a report with two or three transmitters under this author’s definition. Other classifications draw the boundary differently."
+    },
+    "12.2.1": {
+      "word": "مَشهورُ",
+      "head": "مَشهور",
+      "root": "ش ه ر",
+      "meaning": "Mashhur, well known. In this particular scheme the number of transmitters exceeds three."
+    },
+    "13.1.1": {
+      "word": "مُعَنعَنٌ",
+      "head": "مُعَنعَن",
+      "root": "ع ن ع ن",
+      "meaning": "Mu'an'an, a chain expressed through the repeated Arabic preposition an, “from”."
+    },
+    "13.1.3-5": {
+      "word": "سَعيدٍ عَن كَرَم",
+      "head": "سَعيد عَن كَرَم",
+      "meaning": "Sa'id and Karam, two names chosen to illustrate a narrator reporting “from” another."
+    },
+    "13.2.1": {
+      "word": "وَمُبهَمٌ",
+      "head": "مُبهَم",
+      "root": "ب ه م",
+      "meaning": "Mubham, unspecified. Someone in the account is mentioned without being named."
+    },
+    "14.1.5": {
+      "word": "عَلا",
+      "root": "ع ل و",
+      "meaning": "To rank high in a chain, having fewer intermediate transmitters between oneself and its source."
+    },
+    "15.2.4": {
+      "word": "مَوقوفٌ",
+      "head": "مَوقوف",
+      "root": "و ق ف",
+      "meaning": "Mawquf, stopped. The words or conduct are attributed to a Companion."
+    },
+    "15.2.5": {
+      "word": "زُكِن",
+      "head": "زُكِنَ",
+      "root": "ز ك ن",
+      "meaning": "Was recognised or known, an uncommon passive verb."
+    },
+    "16.1.1": {
+      "word": "وَمُرسَلٌ",
+      "head": "مُرسَل",
+      "root": "ر س ل",
+      "meaning": "Mursal, sent on. A Successor attributes something directly to the Prophet without naming an intermediary."
+    },
+    "16.2.2": {
+      "word": "غَريبٌ",
+      "head": "غَريب",
+      "root": "غ ر ب",
+      "meaning": "Gharib, solitary. One narrator alone carries the account at some point in its transmission."
+    },
+    "17.2.2-3": {
+      "word": "مُنقَطِعُ الأَوصالِ",
+      "head": "مُنقَطِع الأَوصال",
+      "root": "ق ط ع",
+      "meaning": "“Broken at the joints.” Munqati' describes a chain with a break in transmission."
+    },
+    "18.1.1": {
+      "word": "وَالمُعضَلُ",
+      "head": "مُعضَل",
+      "root": "ع ض ل",
+      "meaning": "Mu'dal, severely broken. Two or more successive intermediaries have dropped from the chain."
+    },
+    "18.2.3": {
+      "word": "مُدَلَّساً",
+      "head": "مُدَلَّس",
+      "root": "د ل س",
+      "meaning": "Mudallas, transmitted with concealment. The following verses distinguish an obscured intermediary from a disguised teacher."
+    },
+    "19.2.4-5": {
+      "word": "بِعَن وَأَن",
+      "head": "عَن وَأَن",
+      "meaning": "“From” and “that”. These ways of reporting what someone said leave open whether the narrator heard it in person."
+    },
+    "20.2.5": {
+      "word": "يَنعَرِف",
+      "head": "اِنعَرَفَ",
+      "root": "ع ر ف",
+      "meaning": "To become recognisable. The teacher’s unfamiliar description prevents a listener from identifying him."
+    },
+    "21.1.3": {
+      "word": "ثِقَةٌ",
+      "head": "ثِقَة",
+      "root": "و ث ق",
+      "meaning": "Thiqa, a reliable narrator who combines integrity and accuracy."
+    },
+    "21.1.4": {
+      "word": "بِهِ",
+      "meaning": "“With it”, referring to the narrator’s version. The three printed commentaries have “in it”, with a different preposition."
+    },
+    "21.1.5": {
+      "word": "المَلا",
+      "head": "مَلَأ",
+      "root": "م ل أ",
+      "meaning": "The company or gathering, here the body of transmitters whose evidence outweighs the version under examination."
+    },
+    "21.2.1": {
+      "word": "فَالشّاذُّ",
+      "head": "شاذّ",
+      "root": "ش ذ ذ",
+      "meaning": "Shadh, anomalous. A reliable source gives a version that conflicts with weightier testimony."
+    },
+    "21.2.2": {
+      "word": "وَالمَقلوبُ",
+      "head": "مَقلوب",
+      "root": "ق ل ب",
+      "meaning": "Maqlub, inverted. An element such as a narrator’s identity or a chain’s attachment to its text has been switched."
+    },
+    "22.2.3": {
+      "word": "لِمَتنٍ",
+      "head": "مَتن",
+      "root": "م ت ن",
+      "meaning": "Matn, the wording of a report, the part delivered through the chain of authorities."
+    },
+    "23.1.1": {
+      "word": "وَالفَردُ",
+      "head": "فَرد",
+      "root": "ف ر د",
+      "meaning": "Fard, singular. Here the uniqueness is relative to a particular circumstance of transmission."
+    },
+    "24.2.1": {
+      "word": "مُعَلَّلٌ",
+      "head": "مُعَلَّل",
+      "root": "ع ل ل",
+      "meaning": "Mu'allal, affected by a hidden defect. It can take comparison of several apparently sound routes to uncover it."
+    },
+    "25.2.1": {
+      "word": "مُضطَرِبٌ",
+      "head": "مُضطَرِب",
+      "root": "ض ر ب",
+      "meaning": "Mudtarib, unsettled. The competing versions cannot be reconciled or ranked by strength."
+    },
+    "26.1.1": {
+      "word": "وَالمُدرَجاتُ",
+      "head": "مُدرَج",
+      "root": "د ر ج",
+      "meaning": "Mudraj, interpolated. At some stage a transmitter’s words became attached to the report."
+    },
+    "27.2.1": {
+      "word": "مُدَبَّجٌ",
+      "head": "مُدَبَّج",
+      "root": "د ب ج",
+      "meaning": "Mudabbaj, reciprocal transmission between peers. Each one reports from the other."
+    },
+    "27.2.4": {
+      "word": "وَاِنتَخِه",
+      "head": "اِنتَخِ",
+      "root": "ن خ و",
+      "meaning": "Take pride in knowing it. Some commentators also give the sense “seek it out”."
+    },
+    "28.1.1": {
+      "word": "مُتَّفِقٌ",
+      "head": "مُتَّفِق",
+      "root": "و ف ق",
+      "meaning": "Muttafiq, matching. Here different transmitters bear one and the same written and spoken name."
+    },
+    "28.2.4": {
+      "word": "المُفتَرِق",
+      "head": "مُفتَرِق",
+      "root": "ف ر ق",
+      "meaning": "Muftariq, distinct. The term points to the separate individuals who share the name."
+    },
+    "29.1.1": {
+      "word": "مُؤتَلِفٌ",
+      "head": "مُؤتَلِف",
+      "root": "أ ل ف",
+      "meaning": "Mu'talif, concordant. Different names share the same written outline."
+    },
+    "29.2.2": {
+      "word": "مُختَلِفٌ",
+      "head": "مُختَلِف",
+      "root": "خ ل ف",
+      "meaning": "Mukhtalif, differing. One written outline can carry, for example, either a single consonant or a doubled one."
+    },
+    "30.1.1": {
+      "word": "وَالمُنكَرُ",
+      "head": "مُنكَر",
+      "root": "ن ك ر",
+      "meaning": "Munkar, objectionable. Under the definition here the lone narrator lacks the standing to support the report."
+    },
+    "30.2.1": {
+      "word": "تَعديلُهُ",
+      "head": "تَعديل",
+      "root": "ع د ل",
+      "meaning": "Ta'dil, a critic’s assessment that a transmitter merits trust."
+    },
+    "31.1.1": {
+      "word": "مَتروكُهُ",
+      "head": "مَتروك",
+      "root": "ت ر ك",
+      "meaning": "Matruk, abandoned. It describes the report of a transmitter whose testimony critics have set aside."
+    },
+    "32.2.4": {
+      "word": "المَوضوعُ",
+      "head": "مَوضوع",
+      "root": "و ض ع",
+      "meaning": "Mawdu', fabricated. The attribution to Muhammad was invented."
+    },
+    "33.2.3": {
+      "word": "البَيقوني",
+      "meaning": "Al-Bayquni, the Damascene author. His byname is also the name from which the primer’s title comes."
+    },
+    "34.2.1-2": {
+      "word": "أَبياتُها تَمَّت",
+      "meaning": "“Its verses are complete.” Al-Uthaymin prints “its classes, then”, counting kinds of report, and al-Khudayr prints “its verses, then”."
+    }
+  }
+}

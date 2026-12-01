@@ -1,0 +1,2492 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Ibn al-Qayyim’s Mimiyya",
+  "intro": "Ibn Qayyim al-Jawziyya sends his friends a greeting at sunrise, then follows the pilgrims from their entry into the sacred state to their farewell at the Kaaba. When they depart, he turns on his own heart and asks what it has made of its learning. The longing for home becomes a longing for Paradise, and the final invitation leads into a garden of knowledge. Abd al-Aziz al-Uwayd recites all 229 bayts.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "When the sun of day rises, take it",
+        "as the sign of my greeting to you, and send yours in return."
+      ],
+      "sharh": "Sunrise carries the same greeting to distant friends every day and gives them a sign they can answer."
+    },
+    "2": {
+      "translation": [
+        "Peace from the Merciful at every hour,",
+        "ease, sweet provision, bounty and blessings,"
+      ],
+      "sharh": "The list of blessings waits for the following verse to name the people who are to receive them."
+    },
+    "3": {
+      "translation": [
+        "to companions, brothers, children, and those",
+        "who cared for them with kindness, giving generously,"
+      ],
+      "sharh": "The greeting reaches beyond the poet’s immediate friends to their children and the people who have cared for them."
+    },
+    "4": {
+      "translation": [
+        "and everyone who followed the undiluted Sunnah",
+        "without swerving from it. Such a one rightly comes first."
+      ],
+      "sharh": "The company expands again, this time through a shared fidelity to the Prophet’s practice."
+    },
+    "5": {
+      "translation": [
+        "These are the Prophet’s followers and his company.",
+        "Without them there would be no Muslim on earth."
+      ],
+      "sharh": "The first of three “without them” clauses credits this community with carrying the faith onward."
+    },
+    "6": {
+      "translation": [
+        "Without them the earth would all but sway beneath its people.",
+        "They are its mountains and its fastening pegs."
+      ],
+      "sharh": "The friends become mountains that steady the earth and pegs that hold something in place."
+    },
+    "7": {
+      "translation": [
+        "Without them the earth would be dark for its people.",
+        "Within it they are full moons and stars."
+      ],
+      "sharh": "The image changes from stability to guidance. These figures illuminate an otherwise dark landscape."
+    },
+    "8": {
+      "translation": [
+        "Such are my companions. A hearty welcome to them.",
+        "Welcome to the good. May you flourish."
+      ],
+      "sharh": "The greeting becomes warm and immediate, as though the absent friends had arrived at his door."
+    },
+    "9": {
+      "translation": [
+        "Each one of them has a greeting of his own.",
+        "Let whoever is nearest deliver it and be glad."
+      ],
+      "sharh": "One communal message gives way to a personal greeting for every friend."
+    },
+    "10": {
+      "translation": [
+        "Whoever will do this kindness, carry my greetings and tell them",
+        "that the one who loves them prays for them and sends peace."
+      ],
+      "sharh": "The messenger now receives words to deliver, including news of the prayers made in the friends’ absence."
+    },
+    "11": {
+      "translation": [
+        "You who blame me for my love and loyalty to them,",
+        "consider, may God guide you, who deserves blame more."
+      ],
+      "sharh": "The love poem’s familiar reproving voice enters a defence of religious fellowship."
+    },
+    "12": {
+      "translation": [
+        "By what proof or argument",
+        "do you count my love for them a disgrace and resent it?"
+      ],
+      "sharh": "The challenge makes the reprover account for an accusation that he had simply assumed."
+    },
+    "13": {
+      "translation": [
+        "The disgrace lies in hating and shunning them.",
+        "Loving their enemies is a disgrace and a sin."
+      ],
+      "sharh": "The speaker answers his own challenge by specifying the conduct he considers shameful."
+    },
+    "14": {
+      "translation": [
+        "By Him who opened up the hearts and placed",
+        "love within them where it never breaks off,"
+      ],
+      "sharh": "An extended oath begins. Its answer will come in verse 18, after a meditation on the force of love."
+    },
+    "15": {
+      "translation": [
+        "and laid its weight on the lover’s heart, although he",
+        "grows weak under the weight of a shirt and feels pain,"
+      ],
+      "sharh": "The nearly weightless shirt makes the unseen burden borne by the lover more startling."
+    },
+    "16": {
+      "translation": [
+        "and humbled those hearts until they bowed to the sway",
+        "of love, neither turning aside nor hesitating,"
+      ],
+      "sharh": "Love commands like a conquering power. Hesitation and the ability to turn away disappear."
+    },
+    "17": {
+      "translation": [
+        "and through it subdued souls that would brave",
+        "the pools of death, wheeling above them, before submitting,"
+      ],
+      "sharh": "Even spirits disposed to hover over death’s watering places rather than submit are humbled by love."
+    },
+    "18": {
+      "translation": [
+        "you are, whether your homes are near or far,",
+        "our beloved, absent or here with us."
+      ],
+      "sharh": "The accumulated oath finally arrives at its declaration of enduring affection."
+    },
+    "19": {
+      "translation": [
+        "Ask the gusts of wind how often they have carried",
+        "the love of one whose longing cannot be hidden."
+      ],
+      "sharh": "The breeze joins the human messenger of the opening and carries what the lover can scarcely conceal."
+    },
+    "20": {
+      "translation": [
+        "The proof is that the wind, as it blows,",
+        "could almost tell of my passion, if it could speak."
+      ],
+      "sharh": "The motion of the breeze almost becomes speech under the pressure of what it carries."
+    },
+    "21": {
+      "translation": [
+        "When longing and inward anguish pressed upon me",
+        "and the bonds of beautiful patience were near to snapping,"
+      ],
+      "sharh": "Patience has fastenings that threaten to come apart, preparing the consolation the speaker tries next."
+    },
+    "22": {
+      "translation": [
+        "I sustained myself with thoughts of meeting soon.",
+        "I let my soul imagine it, and imagine it does."
+      ],
+      "sharh": "The repeated family of words for imagining lets hope and self-deception occupy the same line."
+    },
+    "23": {
+      "translation": [
+        "I turn my gaze toward the place where you are.",
+        "In its protected grounds I have a spring abode and a camp."
+      ],
+      "sharh": "His eyes can travel where he cannot. The image of a camp holds open a place for him among his friends."
+    },
+    "24": {
+      "translation": [
+        "I remember a verse spoken by one who went before,",
+        "whose patience had deserted him and who was deep in love."
+      ],
+      "sharh": "The speaker introduces an older lover’s words by describing the state that made them apt."
+    },
+    "25": {
+      "translation": [
+        "I ask after you of everyone going out or coming home.",
+        "I gesture towards your country and salute you."
+      ],
+      "sharh": "The quoted lover recruits passing travellers as possible bearers of news and salutes the distant place itself."
+    },
+    "26": {
+      "translation": [
+        "How long can one who longs endure separation from the one he loves,",
+        "with the fire of grief blazing in his heart?"
+      ],
+      "sharh": "The question brings the greetings to a close and leaves the longing unresolved."
+    },
+    "27": {
+      "translation": [
+        "By Him to whose House the lovers made pilgrimage,",
+        "answering His call at the appointed place and entering ihram,"
+      ],
+      "sharh": "The oath opens the pilgrimage narrative at the point where the pilgrims announce their intention and enter the sacred state."
+    },
+    "28": {
+      "translation": [
+        "they uncovered their heads in humility",
+        "before the might of Him to whom faces bow and submit."
+      ],
+      "sharh": "The uncovered heads of male pilgrims make a visible act of the submission that motivates their journey."
+    },
+    "29": {
+      "translation": [
+        "Over the open plain they cry, “At Your service, our Lord.",
+        "Yours are dominion and the praise that You know.”"
+      ],
+      "sharh": "The pilgrims’ own voices enter the poem through an echo of the talbiya."
+    },
+    "30": {
+      "translation": [
+        "He called them, and they answered willingly and lovingly.",
+        "When they called upon Him, He was nearer still."
+      ],
+      "sharh": "The direction of the call reverses halfway through the verse, bringing out the intimacy of prayer."
+    },
+    "31": {
+      "translation": [
+        "You see them riding lean mounts, their hair dishevelled",
+        "and their bodies dusty, yet happier and more at ease there."
+      ],
+      "sharh": "The condition of riders and camels records the cost of the journey, while the pilgrims experience delight."
+    },
+    "32": {
+      "translation": [
+        "They have left country and family out of longing.",
+        "Their pleasures and their easy lives could not turn them back."
+      ],
+      "sharh": "Naming the family and comforts left behind gives the pilgrims’ decision its cost."
+    },
+    "33": {
+      "translation": [
+        "They come from the earth’s far quarters and mountain passes,",
+        "on foot and mounted, surrendering themselves to God."
+      ],
+      "sharh": "The convergence of riders and walkers evokes the Quranic call to come from every distant pass."
+    },
+    "34": {
+      "translation": [
+        "When their eyes saw His House, for which",
+        "the hearts of all people blaze with longing,"
+      ],
+      "sharh": "The suspended sentence holds the first sight of the Kaaba in view before describing its effect."
+    },
+    "35": {
+      "translation": [
+        "it was as though they had never tired before seeing it,",
+        "for all their hardship had packed up and left them."
+      ],
+      "sharh": "The travellers have arrived, and the poet makes their fatigue the one thing that now travels away."
+    },
+    "36": {
+      "translation": [
+        "How many a tear, by God, has been poured out there,",
+        "and another following in its tracks, unable to overtake it."
+      ],
+      "sharh": "The succession of tears takes on the form of a little procession following the greater pilgrimage."
+    },
+    "37": {
+      "translation": [
+        "The lover’s eye is choked with its own tears.",
+        "He gazes through them as they run freely."
+      ],
+      "sharh": "A verb usually associated with choking conveys how the eye strains to see through its tears."
+    },
+    "38": {
+      "translation": [
+        "When an eye looks upon the House, its darkness lifts",
+        "and the heavy heart is relieved of its pain."
+      ],
+      "sharh": "The sight acts on eye and heart together, clearing the first and relieving the second."
+    },
+    "39": {
+      "translation": [
+        "The eye beholding it cannot know its beauty fully",
+        "until it looks again, longing greater than before."
+      ],
+      "sharh": "A second look tests the first. Returning with greater longing is itself a measure of the House’s beauty."
+    },
+    "40": {
+      "translation": [
+        "Small wonder at that. When the Merciful ascribed it",
+        "to Himself, it became the House held in reverence."
+      ],
+      "sharh": "The expression “His House” carries the distinction that explains the pilgrims’ reverence."
+    },
+    "41": {
+      "translation": [
+        "He clothed it in the noblest garment of majesty,",
+        "embroidered with a band of beauty."
+      ],
+      "sharh": "Reverence is imagined as cloth with an embroidered border, recalling the actual covering of the Kaaba."
+    },
+    "42": {
+      "translation": [
+        "For this, all hearts love it,",
+        "bow in reverence before it and honour it."
+      ],
+      "sharh": "The outer splendor returns to its effect on the pilgrims’ inward response."
+    },
+    "43": {
+      "translation": [
+        "They set out for the standing at Arafat, hoping for mercy",
+        "and forgiveness from Him who gives generously and honours guests."
+      ],
+      "sharh": "The itinerary moves to Arafat, the gathering at which the pilgrims especially hope for forgiveness."
+    },
+    "44": {
+      "translation": [
+        "How tremendous is that gathering, like",
+        "the standing on the Day of Presentation, though that is greater."
+      ],
+      "sharh": "The assembly at Arafat provides a visible image for the greater assembly at judgment."
+    },
+    "45": {
+      "translation": [
+        "There the Almighty, glorious in His majesty, draws near",
+        "and speaks proudly of them to His angels. How generous He is."
+      ],
+      "sharh": "The “company” addressed in the following verses consists of the angels before whom the pilgrims are honoured."
+    },
+    "46": {
+      "translation": [
+        "He says, “My servants have come to Me out of love.",
+        "I am kind to them. I give, and I show mercy."
+      ],
+      "sharh": "The poem presents the scene in direct speech. Affection motivates the servants’ journey and divine generosity answers it."
+    },
+    "47": {
+      "translation": [
+        "I call you to witness that I have forgiven their sins",
+        "and given them what they hoped for, and I bestow favour.”"
+      ],
+      "sharh": "The angels witness two gifts, forgiveness for what has passed and the granting of what was hoped for."
+    },
+    "48": {
+      "translation": [
+        "Then good news to you, people of this gathering,",
+        "where God forgives sins and shows mercy."
+      ],
+      "sharh": "The poet turns from the words addressed to the angels and brings the news directly to the pilgrims."
+    },
+    "49": {
+      "translation": [
+        "How many here gain the fullness of their freedom,",
+        "while another still works toward it. Your Lord is most merciful."
+      ],
+      "sharh": "The language of manumission pictures release in different stages, with divine mercy as the final hope."
+    },
+    "50": {
+      "translation": [
+        "Never was Satan seen more enraged among creatures",
+        "or more abject than then, contemptible as he is."
+      ],
+      "sharh": "The same gathering that gives the pilgrims hope now produces an opposite response in their enemy."
+    },
+    "51": {
+      "translation": [
+        "What he saw had so angered him",
+        "that he began flinging dust in rage and striking himself,"
+      ],
+      "sharh": "The enemy’s rage becomes an outward spectacle through two gestures of frantic grief."
+    },
+    "52": {
+      "translation": [
+        "at the mercy that had come before his eyes",
+        "and the forgiveness being distributed by the Lord of the Throne."
+      ],
+      "sharh": "What he sees being given away is precisely what can undo the results of his work."
+    },
+    "53": {
+      "translation": [
+        "He built up all he built, until he thought",
+        "he had mastered his structure and made it strong."
+      ],
+      "sharh": "The undoing of temptation is told through a building that its builder considers secure."
+    },
+    "54": {
+      "translation": [
+        "Then God came upon his building at its foundation.",
+        "It fell down over him, collapsing into pieces."
+      ],
+      "sharh": "The point of attack is the supposed foundation on which all the builder’s confidence rested."
+    },
+    "55": {
+      "translation": [
+        "How high, after all, can a building rise, and how far can it reach,",
+        "when he builds it and the Lord of the Throne pulls it down?"
+      ],
+      "sharh": "The question makes the relative strength of builder and destroyer decide the fate of the structure."
+    },
+    "56": {
+      "translation": [
+        "They went on to Jam‘ and spent the night at the Sacred",
+        "Landmark. They prayed at dawn, then moved on"
+      ],
+      "sharh": "Jam‘ is Muzdalifa. The pilgrims spend the night there after Arafat, and the route resumes after the dawn prayer."
+    },
+    "57": {
+      "translation": [
+        "to the Great Pillar, intending to cast their pebbles",
+        "at the time of the festival prayer. Then they turned toward"
+      ],
+      "sharh": "The Great Pillar is Jamrat al-Aqaba at Mina. The second half begins the turn toward the next rite."
+    },
+    "58": {
+      "translation": [
+        "their lodgings for sacrifice, seeking His favour",
+        "and reviving a rite handed down from their honoured forefather."
+      ],
+      "sharh": "Abraham is the forefather whose rite the pilgrims renew at their place of sacrifice."
+    },
+    "59": {
+      "translation": [
+        "Had the sacrifice of their own lives pleased God,",
+        "they would willingly have accepted it and submitted to His command,"
+      ],
+      "sharh": "A hypothetical act measures their readiness to obey. The actual festival sacrifice supplies the comparison."
+    },
+    "60": {
+      "translation": [
+        "as in struggle they exposed their throats",
+        "to His enemies until their blood flowed."
+      ],
+      "sharh": "The word for throat echoes the sacrificial language of the preceding lines as the poet recalls willingness to risk life."
+    },
+    "61": {
+      "translation": [
+        "They submitted by offering their heads to be shaved.",
+        "For servants this is a mark and a sign of humility."
+      ],
+      "sharh": "The offering of the head refers to shaving in the pilgrimage rites. The visible mark becomes a sign of submission."
+    },
+    "62": {
+      "translation": [
+        "Once they had cleared away the traces of pilgrimage,",
+        "fulfilled their vows and brought the rites to completion,"
+      ],
+      "sharh": "The wording recalls the Quranic sequence of ending one’s untidiness and fulfilling vows after the rites."
+    },
+    "63": {
+      "translation": [
+        "He summoned them to visit the Ancient House.",
+        "A welcome to the visitors, and how honoured they are."
+      ],
+      "sharh": "The visitors return to the Kaaba for the circumambulation associated with the day of sacrifice."
+    },
+    "64": {
+      "translation": [
+        "How lovely their visit to Him, by God,",
+        "with all those rewards gathered and being distributed."
+      ],
+      "sharh": "The returning pilgrims become a delegation receiving the bounty of its host."
+    },
+    "65": {
+      "translation": [
+        "God has abundant favours and blessing there,",
+        "kindness and goodness, generosity and mercy."
+      ],
+      "sharh": "A succession of names for bounty conveys abundance without assigning each visitor a fixed share."
+    },
+    "66": {
+      "translation": [
+        "They returned to those lodgings at Mina,",
+        "where they attained their wishes and were glad."
+      ],
+      "sharh": "The Arabic brings Mina, the place, close in sound to muna, the wishes fulfilled there."
+    },
+    "67": {
+      "translation": [
+        "They stayed there a day, another, then a third.",
+        "The call to depart was made among them and they were told."
+      ],
+      "sharh": "The counted days evoke the days of tashriq at Mina. The news of departure begins to shadow the account."
+    },
+    "68": {
+      "translation": [
+        "In the evening they went out to cast the pebbles.",
+        "Their cry was “God is greatest,” and God was with them."
+      ],
+      "sharh": "The movement of casting is accompanied by a spoken declaration of God’s greatness."
+    },
+    "69": {
+      "translation": [
+        "If only your eyes had seen them standing there,",
+        "their palms spread wide to receive mercy,"
+      ],
+      "sharh": "The absent listener is invited to picture the open palms before hearing what their owners say."
+    },
+    "70": {
+      "translation": [
+        "calling to Him, “Our Lord, our Lord. We are",
+        "Your servants. We call on none beside You, as You know."
+      ],
+      "sharh": "Many raised hands gain one collective voice through the repeated address “our Lord.”"
+    },
+    "71": {
+      "translation": [
+        "Here we are, hoping of You what befits You.",
+        "You are the One who gives abundantly and bestows blessings.”"
+      ],
+      "sharh": "Their petition sets its measure by the generosity of the one asked."
+    },
+    "72": {
+      "translation": [
+        "Once they had fulfilled every need at Mina,",
+        "and those broad valleys flowed with them, they moved on"
+      ],
+      "sharh": "The valleys seem to flow because the departing crowds fill the landscape like water."
+    },
+    "73": {
+      "translation": [
+        "to the Kaaba, the Sacred House, at evening.",
+        "They circled it seven times, prayed and gave greeting."
+      ],
+      "sharh": "The explicit seven circuits complete the description of the ritual before attention passes to leave-taking."
+    },
+    "74": {
+      "translation": [
+        "When the time to say goodbye drew near and they knew",
+        "the cord binding them close was about to break,"
+      ],
+      "sharh": "Nearness to the moment of farewell brings nearness to the beloved place to an end."
+    },
+    "75": {
+      "translation": [
+        "and all that remained was a last stop for farewell,",
+        "what eyelids there streamed with tears."
+      ],
+      "sharh": "The last brief stop is filled out by the intensity of the pilgrims’ tears."
+    },
+    "76": {
+      "translation": [
+        "And what hearts there had been made to hold",
+        "this passion, so that fire blazed within them."
+      ],
+      "sharh": "The liver or inward organs are a traditional seat of feeling. Here they hold the heat of separation."
+    },
+    "77": {
+      "translation": [
+        "And what breaths, whose heat all but",
+        "melts the lover distracted and enslaved by love."
+      ],
+      "sharh": "The fire from within escapes as breath hot enough to melt the person breathing."
+    },
+    "78": {
+      "translation": [
+        "You saw only someone stunned and at a loss,",
+        "or another disclosing his sadness in a melody."
+      ],
+      "sharh": "One pilgrim falls silent while another gives the same distress a tune."
+    },
+    "79": {
+      "translation": [
+        "“I have left, but my longings stay with you.",
+        "Within me the fire of sorrow catches and burns."
+      ],
+      "sharh": "A departing pilgrim now speaks for himself and separates the movement of his body from the whereabouts of his longing."
+    },
+    "80": {
+      "translation": [
+        "I bid you farewell, but longing turns my reins back.",
+        "My heart has pitched its tent in your protected grounds.”"
+      ],
+      "sharh": "Longing takes hold of the reins. The heart is still encamped where the traveller can no longer stay."
+    },
+    "81": {
+      "translation": [
+        "There one can lay no blame upon someone",
+        "if what he had been hiding shows itself."
+      ],
+      "sharh": "The farewell licenses emotions a traveller had previously kept from public view."
+    },
+    "82": {
+      "translation": [
+        "You who drive the pale camels, by God your Lord,",
+        "stop for me at those old dwellings and give my greeting."
+      ],
+      "sharh": "The farewell borrows an older poetic convention, asking the camel drivers to halt at the beloved’s dwellings."
+    },
+    "83": {
+      "translation": [
+        "Tell them, “A lover whom longing led to you",
+        "has spent his life for you. May you live and be safe.”"
+      ],
+      "sharh": "A conventional wish for the beloved’s long life stands beside the messenger’s report of the lover’s death."
+    },
+    "84": {
+      "translation": [
+        "Among what God, Lord of the Throne, decreed",
+        "is that passion blinds hearts and takes away their speech."
+      ],
+      "sharh": "Blindness and speechlessness account for the stunned silence visible at the farewell."
+    },
+    "85": {
+      "translation": [
+        "Your love is the root of passion. Around it",
+        "all passion turns. For the lover it is victory and gain."
+      ],
+      "sharh": "The loved ones form the centre around which affection turns and the gain the lover seeks."
+    },
+    "86": {
+      "translation": [
+        "The yearning man’s bones perish after death,",
+        "yet his longings form an endowment, made inviolate for him."
+      ],
+      "sharh": "The legal image of an endowment gives longing a permanence the body lacks."
+    },
+    "87": {
+      "translation": [
+        "O heart whose reins desire has seized,",
+        "how long will you keep trying to sleep?"
+      ],
+      "sharh": "Desire has taken the reins, yet the heart still seeks sleep. The call to wake in the next verse answers the question."
+    },
+    "88": {
+      "translation": [
+        "How long will you stay unawakened? The end is near.",
+        "The cups of departure have drawn close while people sleep."
+      ],
+      "sharh": "While people sleep through the warning, the preparations for their departure are already in place."
+    },
+    "89": {
+      "translation": [
+        "Yes, you will wake when the cover is lifted",
+        "and what you keep hidden stands open before you."
+      ],
+      "sharh": "The reckoning becomes the moment of an awakening that can no longer be put off."
+    },
+    "90": {
+      "translation": [
+        "You light a fire whose light belongs to others",
+        "while its flames burn between your own ribs."
+      ],
+      "sharh": "A teacher gives others the light of knowledge and experiences its burden as heat within his own body."
+    },
+    "91": {
+      "translation": [
+        "Is this the harvest of the knowledge you planted?",
+        "Is this what you hoped that planting would produce?"
+      ],
+      "sharh": "The garden image tests learning by the fruit it has actually borne in the learner’s life."
+    },
+    "92": {
+      "translation": [
+        "Is this the share you have been content to take",
+        "in both worlds, some standing and a silver coin?"
+      ],
+      "sharh": "Public standing and a coin reduce a grand claim about learning to the small rewards the speaker suspects."
+    },
+    "93": {
+      "translation": [
+        "Is this the profit you have made?",
+        "By your life, there is no profit, and even the principal is unsafe."
+      ],
+      "sharh": "The language of an investment raises the stakes from lost earnings to loss of the sum originally invested."
+    },
+    "94": {
+      "translation": [
+        "You were stingy with something it would do you no harm to give,",
+        "and gave away something whose like is beyond all price."
+      ],
+      "sharh": "The sold and the hoarded items remain unnamed for a line, making the distorted valuation conspicuous."
+    },
+    "95": {
+      "translation": [
+        "Meanly you clung to this wretched portion",
+        "and gave away the everlasting home, if only you understood."
+      ],
+      "sharh": "The bad exchange is now named, present advantage purchased at the cost of the eternal home."
+    },
+    "96": {
+      "translation": [
+        "You sold a bliss without end and without",
+        "equal for a paltry price that will soon be gone."
+      ],
+      "sharh": "The buyer loses twice, selling what endures for a payment that soon disappears."
+    },
+    "97": {
+      "translation": [
+        "Why did you not reverse that bargain, if you had judgment?",
+        "You squandered good sense, if you only knew."
+      ],
+      "sharh": "The proper exercise of judgment lies in reversing which good one is prepared to give away."
+    },
+    "98": {
+      "translation": [
+        "With your own hand you tear down what you labour to build.",
+        "So through all your days you build and destroy."
+      ],
+      "sharh": "One pair of hands builds and demolishes, giving a physical form to inconsistent conduct."
+    },
+    "99": {
+      "translation": [
+        "Before God’s will you fade like a dead man.",
+        "Before your own wishes you lay both warp and weft."
+      ],
+      "sharh": "The weaver’s two directions of thread make a complete fabric. His energy is inexhaustible when serving his own wants."
+    },
+    "100": {
+      "translation": [
+        "When you go against the command, you plead destiny,",
+        "claiming compulsion as an ally against the Merciful."
+      ],
+      "sharh": "The speaker challenges the selective use of compulsion as an excuse for conduct one eagerly chose."
+    },
+    "101": {
+      "translation": [
+        "You pronounce your own soul clear of its wrongdoing",
+        "and fault the decrees of God, doing an injustice."
+      ],
+      "sharh": "The imagined court has acquitted the doer and directed the accusation at divine decree."
+    },
+    "102": {
+      "translation": [
+        "You loosen matters the Law tied fast",
+        "and try to bind up what the Law has loosened."
+      ],
+      "sharh": "The verbs of tying and untying accuse him of reversing the force of religious rulings."
+    },
+    "103": {
+      "translation": [
+        "You understand the Messenger’s words in a sense other",
+        "than he intended, because your heart speaks an alien tongue."
+      ],
+      "sharh": "The estrangement lies in the listener’s understanding of familiar words."
+    },
+    "104": {
+      "translation": [
+        "Obedient to the call of error, disobedient to right guidance,",
+        "one day he will be brought back to his Lord and know."
+      ],
+      "sharh": "The shift into the third person begins a portrait of the listener as judgment will expose him."
+    },
+    "105": {
+      "translation": [
+        "He neglects God’s command and cheats his own soul.",
+        "He puts it to shame. How can he be loved and honoured?"
+      ],
+      "sharh": "The person who indulges himself proves unfaithful to his own interests."
+    },
+    "106": {
+      "translation": [
+        "Slow to obey, he rushes to foul behavior faster",
+        "than a flood running undivided in its channel."
+      ],
+      "sharh": "An undivided stream keeps the whole force of the flood, sharpening the comparison with his haste toward wrongdoing."
+    },
+    "107": {
+      "translation": [
+        "And still you claim to be a man of knowledge.",
+        "What you claim is most certainly false."
+      ],
+      "sharh": "Direct address breaks through again. The earlier portrait becomes evidence against the title he claims."
+    },
+    "108": {
+      "translation": [
+        "You are ignorant, and unjust besides,",
+        "and among the ignorant you stand foremost."
+      ],
+      "sharh": "Being “foremost” recalls the honour given to faithful followers at the opening, now turned into an indictment."
+    },
+    "109": {
+      "translation": [
+        "If this is what a servant’s counsel to himself amounts to,",
+        "from whom is guidance to be learned?"
+      ],
+      "sharh": "The question tests a teacher’s authority against the counsel he has actually taken himself."
+    },
+    "110": {
+      "translation": [
+        "Of a condition like this someone long ago said,",
+        "and the speaker put it well,"
+      ],
+      "sharh": "An inherited saying will weigh ignorance against knowledge that fails to change conduct."
+    },
+    "111": {
+      "translation": [
+        "“If you do not know, that is a calamity.",
+        "If you do know, the calamity is greater.”"
+      ],
+      "sharh": "The second condition is worse because the person acts against knowledge already in his possession."
+    },
+    "112": {
+      "translation": [
+        "If you could see this world behind its curtains,",
+        "you would see an apparition in a dream about to end,"
+      ],
+      "sharh": "Pulling back the curtain discloses how little permanence the spectacle of ordinary life possesses."
+    },
+    "113": {
+      "translation": [
+        "like a dream of a phantom that visits in sleep. The dream",
+        "ends, the visitor goes and the lover remains enthralled,"
+      ],
+      "sharh": "The lover wakes still attached to a visitor who existed only inside the dream."
+    },
+    "114": {
+      "translation": [
+        "like a shadow the sun showed at its rising,",
+        "which shortens and breaks apart at noon,"
+      ],
+      "sharh": "At sunrise the shadow stretches out in plain sight. By noon the same sun has drawn it in, like a worldly pleasure that seemed to promise more time."
+    },
+    "115": {
+      "translation": [
+        "like a summer cloud whose noonday shelter pleases,",
+        "then quickly rolls away while the hot wind blazes,"
+      ],
+      "sharh": "The comfort is real while the cloud lasts. Its sudden departure restores the heat."
+    },
+    "116": {
+      "translation": [
+        "like a guest’s food, pleasant as it goes down,",
+        "whose condition in a little while is well known."
+      ],
+      "sharh": "The poet lets ordinary bodily experience complete what becomes of the meal after its pleasant taste."
+    },
+    "117": {
+      "translation": [
+        "Such is this world, like the dreams of a sleeper.",
+        "Beyond it you will come to the home that lasts."
+      ],
+      "sharh": "The sequence of fleeting experiences gives way to a home described by its permanence."
+    },
+    "118": {
+      "translation": [
+        "Cross it as a passage. Take up no residence, and live here",
+        "as a stranger. You will live honourably and come through safe."
+      ],
+      "sharh": "The nearly matching Arabic words for passage and residence turn a small difference of sound into a rule for living."
+    },
+    "119": {
+      "translation": [
+        "Or be a traveller who takes a noonday rest under a spreading tree,",
+        "then goes his way, leaving its shade to be shared."
+      ],
+      "sharh": "The traveller makes full use of the shade during his rest, then leaves it available to others."
+    },
+    "120": {
+      "translation": [
+        "Be a man of travel who finds no settled rest",
+        "until he sees his homeland and gives his greeting."
+      ],
+      "sharh": "Greeting a homeland brings the language of the opening journey into a meditation on the life to come."
+    },
+    "121": {
+      "translation": [
+        "How strange. How many a deathbed has the world shown",
+        "its children as a warning, while they stood blind to its deaths."
+      ],
+      "sharh": "The world is a mother whose repeated examples of mortality fail to instruct her children."
+    },
+    "122": {
+      "translation": [
+        "She gave them cups of love until they grew drunk,",
+        "then cups of poison while the people slept."
+      ],
+      "sharh": "The second cup succeeds because the pleasures of the first have dulled the drinkers’ awareness."
+    },
+    "123": {
+      "translation": [
+        "The strangest thing in a man is that he sees these",
+        "terrible things, yet, immersed in them, remains in love."
+      ],
+      "sharh": "The surprise concerns the coexistence of knowledge and attachment in the same observer."
+    },
+    "124": {
+      "translation": [
+        "It is only that the wine of love for her",
+        "takes a man’s understanding from him and cuts it away."
+      ],
+      "sharh": "The old image of drunken love now explains the disabling of judgment itself."
+    },
+    "125": {
+      "translation": [
+        "Stranger still, the very ones who love her",
+        "she humiliates, while to her enemies she shows care and honour."
+      ],
+      "sharh": "The world proves a fickle beloved, reversing the treatment that attachment might seem to earn."
+    },
+    "126": {
+      "translation": [
+        "That is proof that her worth is",
+        "a gnat’s wing or something smaller and meaner."
+      ],
+      "sharh": "A gnat’s wing supplies the tiny unit by which the world’s ultimate value is weighed."
+    },
+    "127": {
+      "translation": [
+        "Enough for you is the Messenger’s comparison",
+        "of this world and the everlasting home. Its truth can be grasped,"
+      ],
+      "sharh": "The speaker prepares a second comparison, this time measuring two expanses against one another."
+    },
+    "128": {
+      "translation": [
+        "as when someone dips a finger into the sea",
+        "and draws it out again. How much has he gained?"
+      ],
+      "sharh": "The moisture left on a fingertip gives a tangible measure of this life beside the hereafter."
+    },
+    "129": {
+      "translation": [
+        "Would that I knew whether I might spend one night",
+        "on guard against her, with my resolve made firm."
+      ],
+      "sharh": "A traditional formula of longing now introduces the wish to pass even one night fully on guard against the world."
+    },
+    "130": {
+      "translation": [
+        "Will I reach the water of life and drink my fill,",
+        "thirsty as I am, from its brimming pool?"
+      ],
+      "sharh": "A full reservoir stands within the imagination of someone still suffering thirst."
+    },
+    "131": {
+      "translation": [
+        "Will its landmarks become visible again after the winds",
+        "swept dust over its encampment, so it may be recognised?"
+      ],
+      "sharh": "The obscured campsite borrows the language of the ancient ode to express the search for spiritual direction."
+    },
+    "132": {
+      "translation": [
+        "Will I lay my cheek in the dust of their thresholds,",
+        "humbled before them so they may soften and show mercy?"
+      ],
+      "sharh": "An abasement ordinarily painful takes on the character of a petition for mercy."
+    },
+    "133": {
+      "translation": [
+        "Will I cast myself prostrate at their door",
+        "while the birds of love’s deaths circle over me?"
+      ],
+      "sharh": "The wheeling birds make the lover’s vulnerability visible while he waits at the threshold."
+    },
+    "134": {
+      "translation": [
+        "Alas for me. Life wears away and comes to its end,",
+        "and this reproach lasts as long as you remain alive."
+      ],
+      "sharh": "The speaker fears his own life will run out before estrangement has been resolved."
+    },
+    "135": {
+      "translation": [
+        "I cannot do without you or dispense with you.",
+        "I have no store of patience that might let me forget you."
+      ],
+      "sharh": "The speaker rules out both self-sufficiency and the consolation of forgetting."
+    },
+    "136": {
+      "translation": [
+        "Let anyone else who wishes be angry. I come to no harm",
+        "if you are pleased with your servant."
+      ],
+      "sharh": "Calling himself a servant fixes the one relationship whose approval matters to him."
+    },
+    "137": {
+      "translation": [
+        "Patience in loving you has a praiseworthy end.",
+        "Patience away from you is punishment and sin."
+      ],
+      "sharh": "The prepositions do much of the work. Endurance within love and endurance of its absence lead to opposite ends."
+    },
+    "138": {
+      "translation": [
+        "I do not complain of what you are content with.",
+        "I am content with it and submit."
+      ],
+      "sharh": "Their acceptance supplies the ground for his own, expressed in the repetition of the word for contentment."
+    },
+    "139": {
+      "translation": [
+        "It is enough that I may claim kinship with you from a distance.",
+        "What a great and honourable share that is."
+      ],
+      "sharh": "Even a distant affiliation is treated as an honour worth claiming."
+    },
+    "140": {
+      "translation": [
+        "When someone says, “This is their servant and their lover,”",
+        "his face lights up for joy and breaks into a smile."
+      ],
+      "sharh": "The epithet others give him brings visible delight because it recognises the allegiance he chose."
+    },
+    "141": {
+      "translation": [
+        "Here he is, displaying his need and asking you,",
+        "making it known by the language of deed and word."
+      ],
+      "sharh": "His posture conveys the same petition as his actual speech, through the “tongue” of circumstance."
+    },
+    "142": {
+      "translation": [
+        "His loved ones, show him tenderness.",
+        "He is thirsty, and you are the sweet watering place."
+      ],
+      "sharh": "The people addressed become the actual source of the water desired earlier."
+    },
+    "143": {
+      "translation": [
+        "You heedless one, submerged in ignorance and desire,",
+        "felled by wishes, soon you will regret it."
+      ],
+      "sharh": "Wishful thinking becomes an opponent who has already thrown the heedless person to the ground."
+    },
+    "144": {
+      "translation": [
+        "Wake up. The hour draws near beyond which there lies",
+        "only a garden or the heat of a blazing fire."
+      ],
+      "sharh": "The imperative to wake is made urgent by the narrowing interval before a final outcome."
+    },
+    "145": {
+      "translation": [
+        "Hold firmly to the radiant Sunnah.",
+        "It is the strongest handhold, which cannot be broken."
+      ],
+      "sharh": "The radiant prophetic example becomes a handhold a traveller can grasp securely."
+    },
+    "146": {
+      "translation": [
+        "Hold it as a miser holds his money.",
+        "Bite down on it with your molars and be safe."
+      ],
+      "sharh": "The miser’s grip and the bite of the back teeth give two physical measures of tenacity."
+    },
+    "147": {
+      "translation": [
+        "Leave aside what people introduced afterward.",
+        "The grazing ground of those innovations is unwholesome."
+      ],
+      "sharh": "An inviting pasture can make its animals ill. The poet applies the comparison to religious innovations."
+    },
+    "148": {
+      "translation": [
+        "Have an answer ready when you hear the call",
+        "from God on the Day of Presentation, “What answer did you give"
+      ],
+      "sharh": "The question about the messengers runs across the verse boundary, delaying the object of “answer.”"
+    },
+    "149": {
+      "translation": [
+        "My messengers when they came to you?” Whoever",
+        "answered others instead will suffer disgrace and regret."
+      ],
+      "sharh": "The line completes the question from the previous bayt and turns it into a criterion of judgment."
+    },
+    "150": {
+      "translation": [
+        "Take reverence for the Merciful as your strongest shield",
+        "against a day when Hell will stand plainly in view."
+      ],
+      "sharh": "The shield is junna, close in sound to janna, the Garden the listener hopes to reach."
+    },
+    "151": {
+      "translation": [
+        "That bridge will be set over its back.",
+        "One falls, one is scratched, and one comes safely through."
+      ],
+      "sharh": "The bridge over Hell divides the travellers by the outcome of the crossing."
+    },
+    "152": {
+      "translation": [
+        "The God of all worlds will come in fulfillment of His promise",
+        "and pronounce judgment between His servants."
+      ],
+      "sharh": "The frame widens from individual crossings to the judgment of all creation."
+    },
+    "153": {
+      "translation": [
+        "Your Lord will obtain for the wronged what is due to him.",
+        "Alas for the servant who does injustice to others."
+      ],
+      "sharh": "Judgment has a particular consequence for relations between people. A victim’s outstanding claim will be heard."
+    },
+    "154": {
+      "translation": [
+        "The register of the reckoning will be spread open, and",
+        "the scales set up with a justice that wrongs no one."
+      ],
+      "sharh": "The register supplies the record and the scales the measure, two separate images of exact accounting."
+    },
+    "155": {
+      "translation": [
+        "No offender fears an injustice weighing so much as a speck.",
+        "No one who does good is diminished in his reward."
+      ],
+      "sharh": "Justice applies in both directions, to the measure of guilt and to the award for good."
+    },
+    "156": {
+      "translation": [
+        "The wrongdoer’s limbs will testify to what he committed.",
+        "The Guardian will set a seal upon his mouth."
+      ],
+      "sharh": "Once speech is stopped, the limbs that performed the deeds supply their own testimony."
+    },
+    "157": {
+      "translation": [
+        "Would that I knew how you will fare when",
+        "everyone’s records go flying and are handed out."
+      ],
+      "sharh": "Among the many records in motion, the question fixes on the one intended for this listener."
+    },
+    "158": {
+      "translation": [
+        "Will you take your book in your right hand, or will it be",
+        "delivered to you in the other, from behind your back?"
+      ],
+      "sharh": "The hand and the direction from which the book arrives distinguish the two anticipated outcomes."
+    },
+    "159": {
+      "translation": [
+        "You will read in it everything you did.",
+        "Your face will shine, or else turn dark."
+      ],
+      "sharh": "The face makes the response to the otherwise private record visible to everyone."
+    },
+    "160": {
+      "translation": [
+        "You will say, “My book, come read it. It",
+        "brings news of the great triumph and makes it known.”"
+      ],
+      "sharh": "The invitation to read echoes the Quranic speaker who joyfully displays his record in the right hand."
+    },
+    "161": {
+      "translation": [
+        "If it is the other outcome, you will say,",
+        "“Would that it had never been given me.” It is a crushing debt."
+      ],
+      "sharh": "The record becomes a liability its recipient wishes he had never had to assume."
+    },
+    "162": {
+      "translation": [
+        "Make haste while there is still room in your life,",
+        "while your recompense is accepted and what you offer has worth."
+      ],
+      "sharh": "The paired terms for recompense and exchange picture the present as a time when an offering still has value."
+    },
+    "163": {
+      "translation": [
+        "Work hard, hurry, and make the most of youth.",
+        "While you have the power, you can strive and gain."
+      ],
+      "sharh": "Youth is singled out as a time when the ability to act can still answer the warning."
+    },
+    "164": {
+      "translation": [
+        "Hurry on. Death behind you is hurrying too.",
+        "There is no escaping it, nowhere to flee."
+      ],
+      "sharh": "The traveller’s own urgency is matched by the speed of what follows him."
+    },
+    "165": {
+      "translation": [
+        "Such are the deaths that meet you. Whatever valley you enter,",
+        "you must come upon them, or they will come upon you."
+      ],
+      "sharh": "Either direction of movement leads to the encounter. A change of valley cannot alter that."
+    },
+    "166": {
+      "translation": [
+        "All this is out of jealousy lest any attain her",
+        "save one worthy of her. The Lord knows creation best."
+      ],
+      "sharh": "Paradise enters the verse in the figure of a guarded bride. The imagery of a worthy suitor continues below."
+    },
+    "167": {
+      "translation": [
+        "Though every hardship may keep her veiled from us,",
+        "and she be surrounded by what troubles and hurts the soul,"
+      ],
+      "sharh": "The surrounding ring of hardships evokes the prophetic saying about the Garden being surrounded by difficult things."
+    },
+    "168": {
+      "translation": [
+        "how much joy there is, by God, within her,",
+        "and how many delights the one who enters her enjoys."
+      ],
+      "sharh": "The movement from surrounding hardships to the interior changes the reader’s vantage point."
+    },
+    "169": {
+      "translation": [
+        "How cool and easy life is amid her tents",
+        "and gardens, a smiling mouth within the meadow."
+      ],
+      "sharh": "Coolness gives the life of the Garden a bodily ease, and the smile lends it a face."
+    },
+    "170": {
+      "translation": [
+        "And her valley, by God, the place appointed",
+        "for increase to the company of lovers, if only you were among them."
+      ],
+      "sharh": "The unexplained “increase” anticipates the later gathering where the inhabitants of Paradise receive a further gift."
+    },
+    "171": {
+      "translation": [
+        "In that very valley a lover wanders, full of yearning,",
+        "and counts that yearning a gain."
+      ],
+      "sharh": "The affectionate diminutive in the pointing word brings a distant valley close to the speaker’s heart."
+    },
+    "172": {
+      "translation": [
+        "What joys the lovers have when",
+        "He addresses them from above and gives them the greeting of peace."
+      ],
+      "sharh": "A divine greeting answers the human salutations with which the poem began."
+    },
+    "173": {
+      "translation": [
+        "What eyes, by God, shall see God openly,",
+        "with no oppression upon them and no weariness."
+      ],
+      "sharh": "The vision is imagined as public and unwearied. Access to it occasions no crowding or grievance."
+    },
+    "174": {
+      "translation": [
+        "What a look, bringing radiance to the face.",
+        "After that, can the enthralled lover aspire to anything higher?"
+      ],
+      "sharh": "The poet brings naẓra, a gaze, close to naḍra, the radiance it leaves on the face. In al-Uwayd’s reading the lover has reached the height of his desire."
+    },
+    "175": {
+      "translation": [
+        "How many a woman of beauty and goodness, if she smiles,",
+        "shines with a light brighter than the dawn."
+      ],
+      "sharh": "The excellent and beautiful women of the Garden enter the description through the light of a smile."
+    },
+    "176": {
+      "translation": [
+        "What delight for the eyes when she approaches,",
+        "and for the ears when she speaks."
+      ],
+      "sharh": "Her arrival and her voice allow sight and hearing to share in the welcome."
+    },
+    "177": {
+      "translation": [
+        "How the supple branch is put to shame when she bends,",
+        "and how both dawns blush when she smiles."
+      ],
+      "sharh": "The branch and the light of dawn are personified as rivals overcome by her grace."
+    },
+    "178": {
+      "translation": [
+        "If your heart has been made ill with love of her,",
+        "her company is the only balm left for you."
+      ],
+      "sharh": "Love is a wound with a remedy available only in the company of the one loved."
+    },
+    "179": {
+      "translation": [
+        "Especially in kissing her when you hold her close,",
+        "her wrist now lying beneath your neck."
+      ],
+      "sharh": "The small, concrete detail of the wrist conveys the closeness of the embrace."
+    },
+    "180": {
+      "translation": [
+        "See him when she shows him the beauty of her face,",
+        "delighting in her even before their union."
+      ],
+      "sharh": "The verse pauses at the pleasure of seeing her, before the anticipated union."
+    },
+    "181": {
+      "translation": [
+        "The eye feasts on her as it looks upon her,",
+        "on fruits of many kinds whose first growth never fails,"
+      ],
+      "sharh": "The verb for enjoying oneself opens onto the literal fruits named next, turning sight into a kind of feast."
+    },
+    "182": {
+      "translation": [
+        "clusters from a vine, the apples of a garden,",
+        "pomegranates on branches with which the heart is enamored."
+      ],
+      "sharh": "The fruit clusters elaborate the preceding visual feast and gather different shapes and colours into one portrait."
+    },
+    "183": {
+      "translation": [
+        "The rose owes its dress to the colour of her cheeks,",
+        "and wine owes its sweetness to what her lips and mouth contain."
+      ],
+      "sharh": "The usual comparisons reverse. The rose and wine seem indebted to her for their qualities."
+    },
+    "184": {
+      "translation": [
+        "Beauty is divided among her features in a single whole.",
+        "How strange that one thing can be divided."
+      ],
+      "sharh": "The puzzle of unity and division prepares the gathering of beauty’s many factions."
+    },
+    "185": {
+      "translation": [
+        "Many companies of beauty belong to her. They agree,",
+        "all together, that forgetting her is forbidden."
+      ],
+      "sharh": "The varied beauties form an assembly whose unanimous verdict is that she cannot be forgotten."
+    },
+    "186": {
+      "translation": [
+        "She reminds the one who looks of the Merciful,",
+        "and he speaks His praise without a stammer."
+      ],
+      "sharh": "The movement from seeing to speaking turns beauty into an occasion for spontaneous praise."
+    },
+    "187": {
+      "translation": [
+        "If she faces the army of cares with her face,",
+        "the whole army turns on its heels in defeat."
+      ],
+      "sharh": "Personified worries have the full strength of an army until they meet a single face."
+    },
+    "188": {
+      "translation": [
+        "When the water of youth ran through her branch,",
+        "he knew with certainty that he would never grow old."
+      ],
+      "sharh": "The branch envisioned earlier now carries a sap of youth. The man recognises an end to ageing."
+    },
+    "189": {
+      "translation": [
+        "You suitor for this beauty, if you desire her,",
+        "now is the time for the marriage gift. It must be given in advance."
+      ],
+      "sharh": "The imagery of courtship gives present acts the value of a marriage gift paid before the meeting."
+    },
+    "190": {
+      "translation": [
+        "For love of her, turn away from the faithless ones.",
+        "You will win her in their stead and live in delight."
+      ],
+      "sharh": "The fickle alternatives recall the world that earlier betrayed its own lovers."
+    },
+    "191": {
+      "translation": [
+        "Remain unwed to all who are not she.",
+        "For one such as you she stays unwed in the gardens of Eden."
+      ],
+      "sharh": "The repeated language of being without a spouse imagines bride and suitor awaiting one another."
+    },
+    "192": {
+      "translation": [
+        "Fast through this nearer day. Perhaps tomorrow",
+        "you will win the feast of breaking fast while others still fast."
+      ],
+      "sharh": "An entire lifetime takes the form of one day’s fast with a festival at its end."
+    },
+    "193": {
+      "translation": [
+        "Take heart, and do not settle for a life embittered.",
+        "No one wins delight who will never step forward."
+      ],
+      "sharh": "The promised delight gives a reason to undertake the commitment that a troubled present life invites him to avoid."
+    },
+    "194": {
+      "translation": [
+        "If the whole world closes in on you",
+        "and no dwelling is known to be yours in it,"
+      ],
+      "sharh": "The conditional sentence holds the listener briefly in homelessness before answering it."
+    },
+    "195": {
+      "translation": [
+        "come to the gardens of Eden. They are",
+        "your first dwellings. There is the place to pitch your tent."
+      ],
+      "sharh": "The Garden is humanity’s first home through Adam. The camp image also recalls the heart left among the pilgrims."
+    },
+    "196": {
+      "translation": [
+        "Yet we are captives of the enemy. Can it be",
+        "that we will return to our homeland and come safely through?"
+      ],
+      "sharh": "The loss of Adam’s home is retold as captivity, making the desire for Paradise a desire for repatriation."
+    },
+    "197": {
+      "translation": [
+        "They say a stranger far from home,",
+        "with his homeland distant from him, is a man in pain."
+      ],
+      "sharh": "Ordinary homesickness supplies a measure for a displacement the poet considers more severe."
+    },
+    "198": {
+      "translation": [
+        "What exile could exceed our estrangement,",
+        "through which our enemies have come to rule over us?"
+      ],
+      "sharh": "Captivity adds subjection to the geographical distance described in the preceding verse."
+    },
+    "199": {
+      "translation": [
+        "Come to her gardens and tents.",
+        "Come to a life there that never wearies you."
+      ],
+      "sharh": "The repeated invitation “come to” begins a tour of the delights offered to the displaced listener."
+    },
+    "200": {
+      "translation": [
+        "Come to the market where",
+        "the lovers meet. That market is known to its people."
+      ],
+      "sharh": "The market first appears as a meeting place. Its extraordinary terms of trade emerge in the next verse."
+    },
+    "201": {
+      "translation": [
+        "Take from it whatever you wish without a price.",
+        "The merchants have already made their advance and paid in full."
+      ],
+      "sharh": "The technical terms for advance payment explain why nothing is being charged at the market now."
+    },
+    "202": {
+      "translation": [
+        "Come to the Day of Increase, on which",
+        "the inhabitants visit the Lord of the Throne. This is a day of assembly."
+      ],
+      "sharh": "The gathering promised in the earlier valley passage is now named and given its purpose."
+    },
+    "203": {
+      "translation": [
+        "Come to a broad valley there,",
+        "whose earth surpasses the most fragrant musk."
+      ],
+      "sharh": "Size and fragrance furnish the setting before any of the people seated in it are described."
+    },
+    "204": {
+      "translation": [
+        "There are pulpits of light and silver,",
+        "and of pure gold, that never crack apart."
+      ],
+      "sharh": "The materials distinguish places of honour within a gathering whose furnishings never decay."
+    },
+    "205": {
+      "translation": [
+        "Around them, dunes of musk form seats",
+        "for those below them. What a magnificent gift."
+      ],
+      "sharh": "The difference in rank is preserved, yet the humbler places are themselves extraordinary."
+    },
+    "206": {
+      "translation": [
+        "There they see the Merciful, glorious in His majesty,",
+        "as clearly as the full moon, with no room for doubt,"
+      ],
+      "sharh": "The comparison concerns the certainty of seeing. A second image of unobstructed sight follows."
+    },
+    "207": {
+      "translation": [
+        "or the sun in clear weather, with no cloud across its horizon",
+        "and no mist there gathering to obscure it."
+      ],
+      "sharh": "The clear sky supplies the condition that makes the sun comparison exact."
+    },
+    "208": {
+      "translation": [
+        "As they enjoy their life and gladness,",
+        "and their provisions flow to them and are distributed,"
+      ],
+      "sharh": "The residents are already content when an unanticipated event interrupts the course of their gifts."
+    },
+    "209": {
+      "translation": [
+        "suddenly a brilliant light appears to them.",
+        "They lift their eyes, and there they are,"
+      ],
+      "sharh": "A sudden light draws all eyes upward. The verse stops just before revealing whom they see."
+    },
+    "210": {
+      "translation": [
+        "before their Lord above them, speaking to them,",
+        "“Peace be upon you. May you be blessed and joyful.”"
+      ],
+      "sharh": "The greeting completes both the immediately suspended sentence and the hope announced earlier in the poem."
+    },
+    "211": {
+      "translation": [
+        "He says, “Ask Me for whatever you desire. Everything",
+        "you wish for is with Me, and I am most merciful.”"
+      ],
+      "sharh": "The unrestricted offer gives the listeners a chance to name the gift they value above everything already received."
+    },
+    "212": {
+      "translation": [
+        "They all say, “We ask You for Your good pleasure.",
+        "You are the One who confers kindness and shows mercy.”"
+      ],
+      "sharh": "The company gives one answer, choosing divine approval from an open field of possible gifts."
+    },
+    "213": {
+      "translation": [
+        "He gives them this and calls their assembly to witness",
+        "that He has. Exalted is God. How generous God is."
+      ],
+      "sharh": "The public grant recalls the earlier witnesses at Arafat, now within the vision of Paradise itself."
+    },
+    "214": {
+      "translation": [
+        "By God, what excuse has a man who believes",
+        "in this and will neither strive for it nor send anything ahead?"
+      ],
+      "sharh": "The description ends in a practical question about whether belief has changed the listener’s use of the present."
+    },
+    "215": {
+      "translation": [
+        "Yet success is from God alone. He",
+        "grants it by favour to whomever He wills, and gives His blessings."
+      ],
+      "sharh": "The call to strive is followed by an acknowledgment of the grace through which that striving succeeds."
+    },
+    "216": {
+      "translation": [
+        "You who sell all this for a trifle paid at once,",
+        "you act as though you did not know. Yes, you will know."
+      ],
+      "sharh": "The ruinous bargain of the earlier self-reproach returns with the lure of immediate payment made explicit."
+    },
+    "217": {
+      "translation": [
+        "Offer yourself, may my soul ransom you.",
+        "You yourself are the price to be given when the bargain is fulfilled."
+      ],
+      "sharh": "The affectionate aside briefly interrupts the commercial language of price and delivery."
+    },
+    "218": {
+      "translation": [
+        "Wade into the depths of death and climb the ascending ways",
+        "of love. In seeking their pleasure you will rise to the heights."
+      ],
+      "sharh": "The traveller must move both through engulfing depths and up steep ascents to attain the height of love."
+    },
+    "219": {
+      "translation": [
+        "Deliver what you covenanted with them to give",
+        "if you want them in turn to give and deliver."
+      ],
+      "sharh": "The two uses of delivery place a corresponding obligation on each side of the covenant."
+    },
+    "220": {
+      "translation": [
+        "No abject soul has attained union.",
+        "No servant living idly in comfort has won the prize."
+      ],
+      "sharh": "The denial of idle victory closes the appeal for serious commitment."
+    },
+    "221": {
+      "translation": [
+        "If Su‘da has kept you back, then your",
+        "tormented heart is a hostage entirely in her hands."
+      ],
+      "sharh": "Su‘da is a conventional beloved. The image of the heart held hostage introduces a diversion from the journey."
+    },
+    "222": {
+      "translation": [
+        "She has granted her company to someone else. The passion",
+        "for her is yours, while the slanderer enjoys her presence."
+      ],
+      "sharh": "The informer who normally spoils a love affair gains the company that the lover himself desires."
+    },
+    "223": {
+      "translation": [
+        "Leave her, then. Console your soul for her with a garden",
+        "of knowledge, in whose meadows truth smiles."
+      ],
+      "sharh": "The final turn gives gardens and smiles a new referent. A life of learning offers consolation for misdirected love."
+    },
+    "224": {
+      "translation": [
+        "In that garden the clusters have been brought within reach. Whoever desires",
+        "its fruit may gather it as he will and eat."
+      ],
+      "sharh": "The lowered fruit clusters of Paradise become knowledge made accessible to a willing learner."
+    },
+    "225": {
+      "translation": [
+        "Its gates have been opened and it has adorned itself",
+        "for its suitors. Beauty is apportioned throughout it."
+      ],
+      "sharh": "The garden and the bride, formerly images of Paradise, now give learning both hospitality and allure."
+    },
+    "226": {
+      "translation": [
+        "Good are its welcome and its guest.",
+        "Blessed are those who have settled there and enjoyed its bounty."
+      ],
+      "sharh": "The closely related Arabic words for a guest’s provisions and the guest link hospitality to belonging."
+    },
+    "227": {
+      "translation": [
+        "God stationed the herald of guidance at its gates.",
+        "“Come to the home of happiness and you will gain.”"
+      ],
+      "sharh": "God gives the herald a place at the gates of knowledge. His call echoes the invitations to Paradise earlier in the poem."
+    },
+    "228": {
+      "translation": [
+        "The Merciful has planted His own planting there",
+        "from among humankind, and the Merciful knows creation best."
+      ],
+      "sharh": "People themselves become the planting, extending the earlier image of the fruit a learner gathers."
+    },
+    "229": {
+      "translation": [
+        "Whomever the Merciful plants there is",
+        "happy indeed. Otherwise, misery is decreed."
+      ],
+      "sharh": "The final opposition of happiness and misery brings the poem back to the Merciful, the giver named in its opening greeting."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "أَمارَةُ",
+      "head": "أَمارَة",
+      "root": "أ م ر",
+      "meaning": "A sign or indication."
+    },
+    "2.2.1": {
+      "word": "وَرَوحٌ",
+      "head": "رَوح",
+      "root": "ر و ح",
+      "meaning": "Ease, relief or refreshment."
+    },
+    "3.1.5": {
+      "word": "وَالأُلى",
+      "head": "الأُلى",
+      "meaning": "Those who, a relative pronoun for a group."
+    },
+    "4.1.4": {
+      "word": "المَحضَةِ",
+      "head": "مَحض",
+      "root": "م ح ض",
+      "meaning": "Pure, without admixture."
+    },
+    "6.1.3": {
+      "word": "تَميدُ",
+      "head": "مادَ",
+      "root": "م ي د",
+      "meaning": "Sway or shake."
+    },
+    "6.2.2": {
+      "word": "رَواسيها",
+      "head": "راسِيَة",
+      "root": "ر س و",
+      "meaning": "Its stabilizing mountains."
+    },
+    "7.2.1-2": {
+      "word": "وَلَكِن هُمُ",
+      "head": "هُم",
+      "meaning": "The separate pronoun picks up the people praised in the preceding verses. They are the full moons and stars."
+    },
+    "8.1.3-4": {
+      "word": "فَحَيَّ هَلاً",
+      "head": "حَيَّ هَلا",
+      "meaning": "A hearty call of welcome."
+    },
+    "11.1.2": {
+      "word": "لائِمي",
+      "head": "لائِم",
+      "root": "ل و م",
+      "meaning": "The person who reproaches the poet for loving them. The consonant sounds close to an n in the recording. The answer asks which of them deserves reproach, picking up the same Arabic root."
+    },
+    "11.2.6": {
+      "word": "أَلوَمُ",
+      "head": "أَلوَم",
+      "root": "ل و م",
+      "meaning": "More deserving of blame."
+    },
+    "14.2.5": {
+      "word": "تَتَصَرَّمُ",
+      "head": "تَصَرَّمَ",
+      "root": "ص ر م",
+      "meaning": "Break off or come to an end."
+    },
+    "16.1.4": {
+      "word": "لِصَولَةِ",
+      "head": "صَولَة",
+      "root": "ص و ل",
+      "meaning": "An onrush, or mastery won by force."
+    },
+    "17.2.1-2": {
+      "word": "حِياضُ المَنايا",
+      "head": "حِياض المَنايا",
+      "meaning": "The watering places of death, an image for mortal dangers."
+    },
+    "19.2.2": {
+      "word": "صَبٍّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A yearning lover."
+    },
+    "20.2.3": {
+      "word": "الوَجدَ",
+      "head": "وَجد",
+      "root": "و ج د",
+      "meaning": "Passion or longing tinged with grief."
+    },
+    "21.1.7": {
+      "word": "وَالجَوى",
+      "head": "جَوىً",
+      "root": "ج و ي",
+      "meaning": "An inward burning caused by love or grief."
+    },
+    "21.2.2": {
+      "word": "عُرى",
+      "head": "عُروَة",
+      "root": "ع ر و",
+      "meaning": "Loops, bonds or handholds."
+    },
+    "22.1.1": {
+      "word": "أُعَلِّلُ",
+      "head": "عَلَّلَ",
+      "root": "ع ل ل",
+      "meaning": "Console or sustain someone with a hope."
+    },
+    "23.2.3": {
+      "word": "مَربَعٌ",
+      "head": "مَربَع",
+      "root": "ر ب ع",
+      "meaning": "A spring encampment, hence an abode."
+    },
+    "25.1.4-5": {
+      "word": "غادٍ وَرائِحٍ",
+      "head": "غادٍ وَرائِح",
+      "meaning": "One setting out in the morning or returning later, hence every passerby."
+    },
+    "27.2.4": {
+      "word": "المَهَلِّ",
+      "head": "مَهَلّ",
+      "root": "ه ل ل",
+      "meaning": "The place where the pilgrim declares entry into the rites."
+    },
+    "28.2.3": {
+      "word": "تَعنو",
+      "head": "عَنا",
+      "root": "ع ن و",
+      "meaning": "Bow in submission."
+    },
+    "29.1.1": {
+      "word": "يُهِلّونَ",
+      "head": "أَهَلَّ",
+      "root": "ه ل ل",
+      "meaning": "Raise their voices in the pilgrimage response."
+    },
+    "29.1.2": {
+      "word": "بِالبَيداءِ",
+      "head": "بَيداء",
+      "root": "ب ي د",
+      "meaning": "In the open desert plain."
+    },
+    "31.1.3": {
+      "word": "الأَنضاءِ",
+      "head": "نِضو",
+      "root": "ن ض و",
+      "meaning": "Mounts made lean by long travel."
+    },
+    "31.1.4": {
+      "word": "شُعثاً",
+      "head": "أَشعَث",
+      "root": "ش ع ث",
+      "meaning": "Dishevelled from travel."
+    },
+    "33.1.4": {
+      "word": "وَفِجاجِها",
+      "head": "فَجّ",
+      "root": "ف ج ج",
+      "meaning": "Its broad passes through the mountains."
+    },
+    "33.2.1": {
+      "word": "رِجالاً",
+      "head": "راجِل",
+      "root": "ر ج ل",
+      "meaning": "On foot, paired with those travelling mounted."
+    },
+    "35.1.3": {
+      "word": "يَنصَبوا",
+      "head": "نَصِبَ",
+      "root": "ن ص ب",
+      "meaning": "Grow tired or labour wearily."
+    },
+    "35.2.2": {
+      "word": "شَقاهُم",
+      "head": "شَقاء",
+      "root": "ش ق و",
+      "meaning": "The hardships of their journey. The verse shortens the usual ending of shaqāʾ, “hardship”. Al Yusuf’s collection reads “their sickness”."
+    },
+    "36.1.4": {
+      "word": "عَبرَةٍ",
+      "head": "عَبرَة",
+      "root": "ع ب ر",
+      "meaning": "A falling tear."
+    },
+    "36.1.5": {
+      "word": "مُهَراقَةٍ",
+      "head": "مُهَراقَة",
+      "root": "ه ر ق",
+      "meaning": "Poured out or shed."
+    },
+    "37.2.5": {
+      "word": "وَيُسجِمُ",
+      "head": "أَسجَمَ",
+      "root": "س ج م",
+      "meaning": "Lets tears flow."
+    },
+    "41.2.2": {
+      "word": "طِرازٌ",
+      "head": "طِراز",
+      "root": "ط ر ز",
+      "meaning": "An embroidered band on a garment."
+    },
+    "43.1.3": {
+      "word": "التَّعريفِ",
+      "head": "تَعريف",
+      "root": "ع ر ف",
+      "meaning": "The pilgrims’ standing at Arafat."
+    },
+    "44.2.2-3": {
+      "word": "يَومِ العَرضِ",
+      "head": "يَوم العَرض",
+      "meaning": "The Day of Presentation for judgment."
+    },
+    "45.2.3": {
+      "word": "أَملاكَهُ",
+      "head": "مَلَك",
+      "root": "م ل ك",
+      "meaning": "His angels, an Arabic broken plural."
+    },
+    "49.2.2": {
+      "word": "يَستَسعى",
+      "head": "اِستَسعى",
+      "root": "س ع ي",
+      "meaning": "Works toward obtaining freedom, from the language of manumission."
+    },
+    "51.2.2": {
+      "word": "يَحثو",
+      "head": "حَثا",
+      "root": "ح ث و",
+      "meaning": "Scoops and flings handfuls of earth."
+    },
+    "56.1.3": {
+      "word": "جَمعٍ",
+      "head": "جَمع",
+      "meaning": "Jam‘, another name for Muzdalifa."
+    },
+    "56.1.5": {
+      "word": "بِمَشعَرِ",
+      "head": "مَشعَر",
+      "root": "ش ع ر",
+      "meaning": "A ritual landmark, here the Sacred Landmark at Muzdalifa."
+    },
+    "57.1.2-3": {
+      "word": "الجَمرَةِ الكُبرى",
+      "head": "الجَمرَة الكُبرى",
+      "meaning": "The Great Pillar, Jamrat al-Aqaba at Mina."
+    },
+    "57.2.5": {
+      "word": "تَيَمَّموا",
+      "head": "تَيَمَّمَ",
+      "root": "ي م م",
+      "meaning": "Set out for or made their way toward."
+    },
+    "58.2.2": {
+      "word": "نُسُكٍ",
+      "head": "نُسُك",
+      "root": "ن س ك",
+      "meaning": "A rite of worship, specifically the pilgrimage sacrifice here."
+    },
+    "61.2.4": {
+      "word": "وَمَيسَمُ",
+      "head": "مَيسَم",
+      "root": "و س م",
+      "meaning": "A mark or identifying sign, originally a brand."
+    },
+    "62.1.4": {
+      "word": "التَّفَثَ",
+      "head": "تَفَث",
+      "root": "ت ف ث",
+      "meaning": "The untidiness accumulated during ihram, removed on leaving it."
+    },
+    "63.1.3-4": {
+      "word": "البَيتِ العَتيقِ",
+      "head": "البَيت العَتيق",
+      "meaning": "The Ancient House, a Quranic designation of the Kaaba."
+    },
+    "66.1.6": {
+      "word": "مِنى",
+      "meaning": "Mina, the pilgrimage encampment near Mecca."
+    },
+    "66.2.2": {
+      "word": "مُناهُم",
+      "head": "مُنىً",
+      "root": "م ن ي",
+      "meaning": "Their wishes, sounding like the place name Mina."
+    },
+    "68.1.4": {
+      "word": "الجِمارِ",
+      "head": "جَمرَة",
+      "root": "ج م ر",
+      "meaning": "The stoning sites at Mina, also the pebbles used there."
+    },
+    "72.2.4": {
+      "word": "البِطاحُ",
+      "head": "بَطحاء",
+      "root": "ب ط ح",
+      "meaning": "Broad, level valley floors."
+    },
+    "74.2.2": {
+      "word": "التَّداني",
+      "head": "تَدانٍ",
+      "root": "د ن و",
+      "meaning": "Closeness or proximity."
+    },
+    "75.2.4": {
+      "word": "تُسَجَّمُ",
+      "head": "سَجَّمَ",
+      "root": "س ج م",
+      "meaning": "Stream with tears."
+    },
+    "77.2.3": {
+      "word": "المُستَهامُ",
+      "head": "مُستَهام",
+      "root": "ه ي م",
+      "meaning": "Distracted or bewildered by love."
+    },
+    "78.2.3": {
+      "word": "شَجوَهُ",
+      "head": "شَجو",
+      "root": "ش ج و",
+      "meaning": "His distress or grief."
+    },
+    "80.1.4": {
+      "word": "أَعِنَّتي",
+      "head": "عِنان",
+      "root": "ع ن ن",
+      "meaning": "My reins, what the rider uses to guide his mount."
+    },
+    "81.1.3": {
+      "word": "تَثريبَ",
+      "head": "تَثريب",
+      "root": "ث ر ب",
+      "meaning": "Reproach or rebuke."
+    },
+    "82.1.3": {
+      "word": "العيسَ",
+      "head": "عيس",
+      "root": "ع ي س",
+      "meaning": "Pale, slightly reddish camels."
+    },
+    "82.2.5": {
+      "word": "الرُّبوعِ",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "The dwellings or camping grounds of a people."
+    },
+    "83.2.1-2": {
+      "word": "قَضى نَحبَهُ",
+      "meaning": "Reached the end of his life."
+    },
+    "86.2.2": {
+      "word": "وَقفٌ",
+      "head": "وَقف",
+      "root": "و ق ف",
+      "meaning": "An endowment whose principal is held in perpetuity."
+    },
+    "87.2.1": {
+      "word": "أَزِمَّتَهُ",
+      "head": "زِمام",
+      "root": "ز م م",
+      "meaning": "Its reins or leading cords."
+    },
+    "87.2.5": {
+      "word": "التَّنَوُّمُ",
+      "head": "تَنَوُّم",
+      "root": "ن و م",
+      "meaning": "Trying to sleep. Al-Uwayd sings an n, leading into his next question about waking. The printed text has talawwum, lingering or waiting."
+    },
+    "88.2.1": {
+      "word": "وَدانَت",
+      "head": "دانى",
+      "root": "د ن و",
+      "meaning": "The cups of departure have drawn close to the sleepers. Al-Uwayd lengthens the vowel after d. Iraqi prints a doubled n. In Tariq al-hijratayn the cups ring out."
+    },
+    "90.2.2": {
+      "word": "لَظاها",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "Its flame and fierce heat."
+    },
+    "91.1.2": {
+      "word": "جَنى",
+      "head": "جَنىً",
+      "root": "ج ن ي",
+      "meaning": "Harvest or yield, here the fruit of learning."
+    },
+    "96.2.2": {
+      "word": "بِبَخسٍ",
+      "head": "بَخس",
+      "root": "ب خ س",
+      "meaning": "For a deficient or paltry price."
+    },
+    "99.2.4-5": {
+      "word": "تُسدي وَتُلحِمُ",
+      "head": "أَسدى وَأَلحَمَ",
+      "meaning": "Lay the warp and the weft, an image of thorough effort."
+    },
+    "100.2.4": {
+      "word": "لِلجَبرِ",
+      "head": "جَبر",
+      "root": "ج ب ر",
+      "meaning": "Compulsion, the claim that a person has no choice in the act."
+    },
+    "103.2.5": {
+      "word": "مُعَجَّمُ",
+      "head": "مُعَجَّم",
+      "root": "ع ج م",
+      "meaning": "Uncomprehending, as if the words were in a foreign tongue."
+    },
+    "106.1.5": {
+      "word": "لِلخَنا",
+      "head": "خَنا",
+      "root": "خ ن و",
+      "meaning": "Foul or indecent conduct."
+    },
+    "106.1.3": {
+      "word": "الطّاعَةِ",
+      "head": "طاعَة",
+      "root": "ط و ع",
+      "meaning": "Obedience to God. The singer uses the singular for the acts of obedience. Al Yusuf’s collection has the plural."
+    },
+    "109.2.2": {
+      "word": "ذا",
+      "meaning": "The printed question runs “who is it, then, from whom …?” The singer goes straight from man to alladhī. The intervening dhā supplies the long syllable required by the metre."
+    },
+    "112.1.2": {
+      "word": "تُبصِرُ",
+      "head": "أَبصَرَ",
+      "root": "ب ص ر",
+      "meaning": "To see what the world is like behind its screens. The onset in the recording sounds close to tumṣiru. The next half describes what the observer would see."
+    },
+    "113.1.2": {
+      "word": "بِطَيفٍ",
+      "head": "طَيف",
+      "root": "ط ي ف",
+      "meaning": "The beloved’s apparition visiting in a dream."
+    },
+    "114.2.1": {
+      "word": "سَيَقلِصُ",
+      "head": "قَلَصَ",
+      "root": "ق ل ص",
+      "meaning": "Will contract or draw in."
+    },
+    "115.1.1": {
+      "word": "وَمُزنَةِ",
+      "head": "مُزنَة",
+      "root": "م ز ن",
+      "meaning": "A rain cloud."
+    },
+    "115.1.2": {
+      "word": "صَيفٍ",
+      "head": "صَيف",
+      "root": "ص ي ف",
+      "meaning": "Summer. A passing cloud briefly shelters the traveller from the heat. The recorded consonant sounds like ṭayf, the apparition in the dream two verses earlier."
+    },
+    "115.2.3": {
+      "word": "وَالحَرورُ",
+      "head": "حَرور",
+      "root": "ح ر ر",
+      "meaning": "Scorching heat or a hot wind."
+    },
+    "116.1.5": {
+      "word": "مَساغُهُ",
+      "head": "مَساغ",
+      "root": "س و غ",
+      "meaning": "How readily a mouthful goes down."
+    },
+    "119.1.4": {
+      "word": "قالَ",
+      "root": "ق ي ل",
+      "meaning": "Took a midday rest."
+    },
+    "119.1.7": {
+      "word": "دَوحَةٍ",
+      "head": "دَوحَة",
+      "root": "د و ح",
+      "meaning": "A large, spreading tree."
+    },
+    "122.1.6": {
+      "word": "نَشَوا",
+      "head": "نَشِيَ",
+      "root": "ن ش و",
+      "meaning": "Became intoxicated."
+    },
+    "124.2.5": {
+      "word": "وَتَصلِمُ",
+      "head": "صَلَمَ",
+      "root": "ص ل م",
+      "meaning": "Cuts off or severs completely."
+    },
+    "128.1.5": {
+      "word": "اليَمِّ",
+      "head": "يَمّ",
+      "root": "ي م م",
+      "meaning": "The sea."
+    },
+    "129.1.2-3": {
+      "word": "لَيتَ شِعري",
+      "meaning": "Would that I knew, a conventional expression of wondering."
+    },
+    "130.2.6": {
+      "word": "مُفعَمُ",
+      "head": "مُفعَم",
+      "root": "ف ع م",
+      "meaning": "Filled to the brim."
+    },
+    "131.2.4": {
+      "word": "السَّوافي",
+      "head": "سافِيَة",
+      "root": "س ف و",
+      "meaning": "Winds that sweep dust over the traces of a dwelling."
+    },
+    "132.1.4": {
+      "word": "ثَرى",
+      "head": "ثَرىً",
+      "root": "ث ر ي",
+      "meaning": "Earth or fine soil."
+    },
+    "135.1.3": {
+      "word": "بُدٌّ",
+      "head": "بُدّ",
+      "root": "ب د د",
+      "meaning": "A means of dispensing with someone. A negative gives “cannot do without.”"
+    },
+    "137.1.2": {
+      "word": "اِصطِباري",
+      "head": "اِصطِبار",
+      "root": "ص ب ر",
+      "meaning": "My steadfast endurance."
+    },
+    "140.2.1": {
+      "word": "تَهَلَّلَ",
+      "root": "ه ل ل",
+      "meaning": "Lit up with evident joy."
+    },
+    "141.1.5": {
+      "word": "الضَّراعَةَ",
+      "head": "ضَراعَة",
+      "root": "ض ر ع",
+      "meaning": "Entreaty that shows humility and need."
+    },
+    "145.2.2-3": {
+      "word": "العُروَةُ الوُثقى",
+      "head": "العُروَة الوُثقى",
+      "meaning": "The firmest handhold, a Quranic expression of security."
+    },
+    "146.2.3": {
+      "word": "بِالنَّواجِذِ",
+      "head": "ناجِذ",
+      "root": "ن ج ذ",
+      "meaning": "With the back molars, expressing an unyielding hold."
+    },
+    "147.2.4": {
+      "word": "أَوخَمُ",
+      "head": "أَوخَم",
+      "root": "و خ م",
+      "meaning": "More unwholesome or injurious."
+    },
+    "150.1.6": {
+      "word": "جُنَّةٍ",
+      "head": "جُنَّة",
+      "root": "ج ن ن",
+      "meaning": "A shield or protection. The initial vowel distinguishes it from the Garden."
+    },
+    "151.1.6": {
+      "word": "مَتنِها",
+      "head": "مَتن",
+      "root": "م ت ن",
+      "meaning": "Its back or upper surface, referring to Hell."
+    },
+    "151.2.1": {
+      "word": "فَهاوٍ",
+      "head": "هاوٍ",
+      "root": "ه و ي",
+      "meaning": "One who falls from a height."
+    },
+    "155.1.4": {
+      "word": "ظُلامَةَ",
+      "head": "ظُلامَة",
+      "root": "ظ ل م",
+      "meaning": "An injustice suffered."
+    },
+    "155.2.6": {
+      "word": "يُهضَمُ",
+      "head": "هَضَمَ",
+      "root": "ه ض م",
+      "meaning": "Is diminished or deprived of a due."
+    },
+    "156.2.3": {
+      "word": "فيهِ",
+      "head": "فوهُ",
+      "root": "ف و ه",
+      "meaning": "His mouth, in the genitive after ‘ala."
+    },
+    "161.2.6": {
+      "word": "مَغرَمُ",
+      "head": "مَغرَم",
+      "root": "غ ر م",
+      "meaning": "A crushing liability or debt."
+    },
+    "164.1.3": {
+      "word": "فَالمَوتُ",
+      "head": "مَوت",
+      "root": "م و ت",
+      "meaning": "Death is hurrying after the traveller. Al Yusuf prints “the flood”, an image of a different pursuer."
+    },
+    "164.2.1": {
+      "word": "وَهَيهاتَ",
+      "head": "هَيهات",
+      "meaning": "Far indeed, expressing remoteness or impossibility."
+    },
+    "165.1.2": {
+      "word": "المَنايا",
+      "head": "مَنِيَّة",
+      "root": "م ن ي",
+      "meaning": "Deaths or appointed ends."
+    },
+    "166.2.2": {
+      "word": "كُفئِها",
+      "head": "كُفء",
+      "root": "ك ف أ",
+      "meaning": "Her equal or worthy match."
+    },
+    "168.2.4": {
+      "word": "يَتَنَعَّمُ",
+      "head": "تَنَعَّمَ",
+      "root": "ن ع م",
+      "meaning": "Whoever enters enjoys those delights. Al Yusuf has “we enjoy them”. Ibn al-Qayyim’s Hadi al-arwah also gives the third person heard here."
+    },
+    "169.1.2-3": {
+      "word": "بَردُ العَيشِ",
+      "head": "بَرد العَيش",
+      "meaning": "The cool ease of life, like relief from heat."
+    },
+    "169.2.2": {
+      "word": "وَالثَّغرُ",
+      "head": "ثَغر",
+      "root": "ث غ ر",
+      "meaning": "A smiling mouth in the meadow. A manuscript note in Hadi al-arwah has “the fruit”. The singer’s consonant is difficult to distinguish here."
+    },
+    "170.2.1": {
+      "word": "المَزيدِ",
+      "head": "المَزيد",
+      "root": "ز ي د",
+      "meaning": "An additional gift to those in Paradise, developed here as the encounter with their Lord."
+    },
+    "171.1.1": {
+      "word": "بِذَيّالِكَ",
+      "head": "ذَيّالِكَ",
+      "meaning": "At that dear little place, an affectionate diminutive of the demonstrative."
+    },
+    "171.1.4": {
+      "word": "صَبابَةً",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, intense yearning."
+    },
+    "173.2.2": {
+      "word": "الضَّيمُ",
+      "head": "ضَيم",
+      "root": "ض ي م",
+      "meaning": "Wrong, deprivation or oppressive difficulty."
+    },
+    "174.1.6": {
+      "word": "نَضرَةً",
+      "head": "نَضرَة",
+      "root": "ن ض ر",
+      "meaning": "Radiance or freshness of a face."
+    },
+    "174.2.3": {
+      "word": "يَسمو",
+      "head": "سَما",
+      "root": "س م و",
+      "meaning": "To rise or aspire higher. Al-Uwayd sings an m. The printed text has yaslū with an l and asks whether the lover could ever forget his love after that sight."
+    },
+    "175.1.4": {
+      "word": "خَيرَةٍ",
+      "head": "خَيرَة",
+      "root": "خ ي ر",
+      "meaning": "A woman of beauty and goodness."
+    },
+    "175.1.5": {
+      "word": "إِن",
+      "meaning": "If. Her smile is the condition for the light’s appearing. Hadi al-arwah has this wording. Al Yusuf prints “were she to smile”."
+    },
+    "177.2.3": {
+      "word": "الفَجرَينِ",
+      "head": "الفَجران",
+      "root": "ف ج ر",
+      "meaning": "The early light and the true dawn that spreads across the sky. Some manuscripts have “the two seas”, a reading recorded in the notes to Hadi al-arwah."
+    },
+    "179.2.5": {
+      "word": "جيدِكَ",
+      "head": "جيد",
+      "root": "ج ي د",
+      "meaning": "Your neck."
+    },
+    "179.2.6": {
+      "word": "مِعصَمُ",
+      "head": "مِعصَم",
+      "root": "ع ص م",
+      "meaning": "The wrist, where a bracelet rests."
+    },
+    "181.1.5": {
+      "word": "اِجتِلائِها",
+      "head": "اِجتِلاء",
+      "root": "ج ل و",
+      "meaning": "Beholding her beauty as it comes into view."
+    },
+    "182.1.3": {
+      "word": "كَرمٍ",
+      "head": "كَرم",
+      "root": "ك ر م",
+      "meaning": "A grapevine or vineyard."
+    },
+    "185.2.3": {
+      "word": "السُّلُوَّ",
+      "head": "سُلُوّ",
+      "root": "س ل و",
+      "meaning": "Forgetting the beloved or ceasing to long."
+    },
+    "188.2.5": {
+      "word": "يَهرَمُ",
+      "head": "هَرِمَ",
+      "root": "ه ر م",
+      "meaning": "To grow old, answering the “water of youth” in the first half. Al Yusuf’s collection repeats the preceding verse’s word for being defeated."
+    },
+    "189.2.3": {
+      "word": "المَهرِ",
+      "head": "مَهر",
+      "root": "م ه ر",
+      "meaning": "The marriage gift paid by the suitor."
+    },
+    "191.1.2": {
+      "word": "أَيِّماً",
+      "head": "أَيِّم",
+      "root": "أ ي م",
+      "meaning": "Someone without a spouse, whether man or woman."
+    },
+    "191.1.3": {
+      "word": "مِمَّن",
+      "head": "مِن مَن",
+      "meaning": "From anyone else. The pronoun refers to people. Another version has mimmā, “from anything else”."
+    },
+    "192.2.5": {
+      "word": "صُوَّمُ",
+      "head": "صُوَّم",
+      "root": "ص و م",
+      "meaning": "People keeping a fast."
+    },
+    "196.1.2": {
+      "word": "سَبيُ",
+      "head": "سَبي",
+      "root": "س ب ي",
+      "meaning": "Captives carried away from their homeland."
+    },
+    "197.2.1": {
+      "word": "وَشَطَّت",
+      "head": "شَطَّ",
+      "root": "ش ط ط",
+      "meaning": "Became far distant."
+    },
+    "201.2.5": {
+      "word": "وَأَسلَموا",
+      "head": "أَسلَمَ",
+      "root": "س ل م",
+      "meaning": "Paid in advance, using the legal vocabulary of a forward sale."
+    },
+    "203.1.5": {
+      "word": "أَفيَحَ",
+      "head": "أَفيَح",
+      "root": "ف ي ح",
+      "meaning": "Broad and spacious."
+    },
+    "203.2.3": {
+      "word": "أَذفَرِ",
+      "head": "أَذفَر",
+      "root": "ذ ف ر",
+      "meaning": "Of exceedingly strong fragrance."
+    },
+    "204.2.3": {
+      "word": "العِقيانِ",
+      "head": "عِقيان",
+      "root": "ع ق ي",
+      "meaning": "Pure gold."
+    },
+    "205.1.3": {
+      "word": "كُثبانُ",
+      "head": "كَثيب",
+      "root": "ك ث ب",
+      "meaning": "Dunes or mounds, imagined here as musk."
+    },
+    "206.2.2-3": {
+      "word": "بَدرِ التِّمِّ",
+      "head": "بَدر التِّمّ",
+      "meaning": "The moon at the fullness of its light."
+    },
+    "209.1.4": {
+      "word": "ساطِعٍ",
+      "head": "ساطِع",
+      "root": "س ط ع",
+      "meaning": "Brilliantly shining."
+    },
+    "215.1.2": {
+      "word": "التَّوفيقُ",
+      "head": "تَوفيق",
+      "root": "و ف ق",
+      "meaning": "God’s enabling someone to choose and accomplish what is good."
+    },
+    "218.1.2": {
+      "word": "غَمَراتِ",
+      "head": "غَمرَة",
+      "root": "غ م ر",
+      "meaning": "Overwhelming difficulties imaged as deep waters."
+    },
+    "218.1.5": {
+      "word": "مَعارِجَ",
+      "head": "مِعراج",
+      "root": "ع ر ج",
+      "meaning": "Ways or steps of ascent."
+    },
+    "218.2.4": {
+      "word": "تَتَسَنَّمُ",
+      "head": "تَسَنَّمَ",
+      "root": "س ن م",
+      "meaning": "Gain the summit."
+    },
+    "221.2.1": {
+      "word": "المُعَنّى",
+      "head": "مُعَنّى",
+      "root": "ع ن ي",
+      "meaning": "Tormented by love."
+    },
+    "222.1.2": {
+      "word": "ساعَدَت",
+      "head": "ساعَدَ",
+      "root": "س ع د",
+      "meaning": "She granted her company to someone else. Ghayraka, “someone other than you”, is the object. The reciter adds the suffix -ka, “you”, giving the line an extra syllable."
+    },
+    "222.2.3": {
+      "word": "والواشي",
+      "head": "واشٍ",
+      "root": "و ش ي",
+      "meaning": "An informer who stirs discord between lovers."
+    },
+    "224.1.4": {
+      "word": "القُطوفُ",
+      "head": "قِطف",
+      "root": "ق ط ف",
+      "meaning": "Clusters of fruit within reach of a picker."
+    },
+    "224.1.3": {
+      "word": "فيها",
+      "head": "في",
+      "meaning": "In the garden of knowledge named in the preceding verse. Al Yusuf prints “from it”."
+    },
+    "226.1.4": {
+      "word": "نُزُلُها",
+      "head": "نُزُل",
+      "root": "ن ز ل",
+      "meaning": "The provisions or welcome prepared for a guest."
+    },
+    "227.1.4": {
+      "word": "داعِيَ",
+      "head": "داعٍ",
+      "root": "د ع و",
+      "meaning": "A herald who calls people to guidance. Iraqi reads it as the object of “stationed”, with God as the subject. The final case vowel is hard to distinguish in the recording."
+    },
+    "228.1.5": {
+      "word": "غِراسَهُ",
+      "head": "غِراس",
+      "root": "غ ر س",
+      "meaning": "What a gardener plants, used here of people rooted in learning."
+    },
+    "229.2.4": {
+      "word": "مُحَتَّمُ",
+      "head": "مُحَتَّم",
+      "root": "ح ت م",
+      "meaning": "Decreed or made inevitable."
+    }
+  }
+}
