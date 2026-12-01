@@ -10,11 +10,11 @@ The recitation separately marks 4 intervals for the singer’s added words.
 
 ## Text and commentary
 
-Abd al-Rahman al-Shahri published the two-page copy he received from the poet. Its heading is «الفردوس الموعود», its first page has 25 bayts, and the second has 18. The colophon reads Ramadan 1411 AH (1991 CE). A study of al-Andalus in modern verse also identifies the poet. [Author’s copy, first page](https://t.me/amshehri/346) · [Second page and colophon](https://t.me/amshehri/347)
+Abd al-Rahman al-Shahri describes meeting Abd Allah ibn Muhammad al-Shahri in Jeddah and Mecca and receiving the complete poem from him. He reproduced both pages. The heading is «الفردوس الموعود», the first page has 25 bayts, and the second has 18. The colophon reads Ramadan 1411 AH (1991 CE). [Account of the meeting](https://t.me/s/amshehri?before=352) · [Author’s copy, first page](https://t.me/amshehri/346) · [Second page and colophon](https://t.me/amshehri/347)
 
 The singer opens on the second page with the request to greet the people there. He returns to the printed opening and adds the refrain beginning «ذُبنا شوقاً». The two phrases of that refrain have their own timings. They do not enter the 43-bayt count. The title in the library is the poet’s.
 
-[Attribution study](https://crstdla.dz/ojstlemcen/index.php/kpj/article/download/109/88#page=11)
+Majdi al-Ahmadi’s 2025 study of Mohammed Eid’s filmed travels quotes two bayts and names Abd Allah al-Shahri. It calls the poem «الفردوس المفقود». The author’s copy gives «الموعود», the title used here. [Knowledge Prospects Journal, PDF p. 11](https://asjp.cerist.dz/index.php/en/downArticle/980/4/2/285190#page=11)
 
 ## Recording check
 

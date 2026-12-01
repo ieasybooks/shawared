@@ -9,7 +9,7 @@ The sequence in the recording, in app numbers, is 1, 1–2, 2, 2.2, 3, 3–4, 4�
 
 ## Text and commentary
 
-The University of Mostaganem’s study of sung compositions gives the attribution to Mahmud Abu al-Shamat and a text of the song. The table analyses another arrangement. The audio in this edition is Hubaba’s vocal performance by Mustafa Abu Steit. Another singer’s issue independently credits the same poet. A critical diwan or autograph has not been identified. [University study, printed p. 22](https://e-biblio.univ-mosta.dz/server/api/core/bitstreams/583430fa-8d16-49bb-b017-c41c159e31fe/content#page=28) · [Independent performance credit](https://www.youtube.com/watch?v=xl3smznEjK0)
+Amin Bukhari’s 2021–22 master’s thesis at the University of Mostaganem, «معالم التراث الموسيقي في الإنشاد الديني في الجزائر», prints the song and names Mahmud Abu al-Shamat in the author column on printed p. 22. The adjacent column identifies the melody of the arrangement studied as traditional Turkish. The recording here is Hubaba’s vocal performance by Mustafa Abu Steit. Another singer’s release independently credits the same poet. A critical diwan or autograph has not been identified. [University catalog record](https://e-biblio.univ-mosta.dz/items/704e31c5-c765-414d-87bf-2aa225019dfe) · [Thesis, printed p. 22](https://e-biblio.univ-mosta.dz/server/api/core/bitstreams/583430fa-8d16-49bb-b017-c41c159e31fe/content#page=28) · [Independent performance credit](https://www.youtube.com/watch?v=xl3smznEjK0)
 
 The short phrases recur in different combinations. The timeline follows each return, including the opening address and the closing blessing. At 4.1 باب السلام is the name of the gate at the Prophet’s Mosque. The final case vowel is prolonged in song.
 
