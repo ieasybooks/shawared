@@ -1,0 +1,250 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Whose Heart Does Not Break for You?",
+  "intro": "Al-Tabrizi heads these verses as a lament for the sons of Humayd ibn Qahtaba. Abu Tammam remembers men who held their ground after their supporters had gone. The startling image of a hyena carrying a great beast in its jaws gives one death at al-Nibaj a face. Then the speaker turns on the men who survived to gloat.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Whose heart does not break for you?",
+        "Who can still find sleep after losing you?"
+      ],
+      "sharh": "The two questions give grief an inward sign and an outward one. A broken heart during the day leaves someone awake at night."
+    },
+    "2": {
+      "translation": [
+        "The noblest courage never deserted you",
+        "in the hour of terror, when allies and followers did."
+      ],
+      "sharh": "The same verb recurs. Others were absent in the hour of fear, while the quality that mattered most was present."
+    },
+    "3": {
+      "translation": [
+        "Sons of Humayd, I would give my life for those bones of yours,",
+        "left untended, and that blood of yours shed in torrents."
+      ],
+      "sharh": "He offers his own life for what remains of theirs. The word that tells us the bones lie abandoned waits until the second half."
+    },
+    "4": {
+      "translation": [
+        "They sought out deaths where deaths spring up.",
+        "No one before them had ever sought such pasture."
+      ],
+      "sharh": "The verb belongs to people moving in search of pasture. Where another traveller looks for the means of life, these men deliberately head for danger."
+    },
+    "5": {
+      "translation": [
+        "They seemed to have a craving for death",
+        "as they plunged into terror, a greed for it."
+      ],
+      "sharh": "Appetite and greed are unsettling terms of praise. The excess is real in his picture, but the thing these men cannot get enough of is danger."
+    },
+    "6": {
+      "translation": [
+        "Had a naked sword dropped from Capella itself,",
+        "it could only have fallen on their heads."
+      ],
+      "sharh": "Even a sword falling from a distant star would find them directly beneath it. Al-Suli explains the image by their habit of fronting danger."
+    },
+    "7": {
+      "translation": [
+        "When they went into battle, there rose in them",
+        "a princely daring that looked death in its many faces."
+      ],
+      "sharh": "Their high spirit becomes a figure capable of looking out into danger. The old commentary connects the word both with a nobleman’s generosity and with swiftness to act."
+    },
+    "8": {
+      "translation": [
+        "Their spirits could hold all the open earth, yet they",
+        "would not rest until they made them bear more."
+      ],
+      "sharh": "The earth sets a measure of their capacity. The pronoun can also point back to the earth. In a reading attributed to Ibn al-Mustawfi in the printed notes, the men demand more than the earth itself can hold."
+    },
+    "9": {
+      "translation": [
+        "Their enemies wish they themselves had died,",
+        "if only they had done part of what these men did."
+      ],
+      "sharh": "The wish trades places between victors and dead. Even a fraction of the dead men’s achievement would have made their enemies willing to pay the same price."
+    },
+    "10": {
+      "translation": [
+        "I remember the earth lighting up when they camped",
+        "and the whole world gathering when they met."
+      ],
+      "sharh": "Their arrival makes the place itself seem brighter. Al-Tabrizi preserves two ways to hear the gathering, visitors arriving from every quarter or the good they seek already assembled there."
+    },
+    "11": {
+      "translation": [
+        "Time smiled to disclose such noblemen.",
+        "Their days, for all their fellowship, were so many Fridays."
+      ],
+      "sharh": "Time’s smile reveals the men he remembers. Friday, the weekly day of assembly, lends its sociability to every day they were alive."
+    },
+    "12": {
+      "translation": [
+        "Day of al-Nibaj, you left a grief that cries aloud.",
+        "Remembering it tears our insides to pieces, always."
+      ],
+      "sharh": "The name al-Nibaj echoes in a word for something clamorous. The day has left an outcry behind it, and remembering what happened still tears at the survivors."
+    },
+    "13": {
+      "translation": [
+        "Whoever did not see Abu Nasr and the man who killed him",
+        "has never seen a hyena with a great beast in its jaws."
+      ],
+      "sharh": "The killer is the hyena. The more formidable beast is its prey, an inversion that makes the poet’s disbelief visible."
+    },
+    "14": {
+      "translation": [
+        "Why gloat in public over lions of battle?",
+        "They died by standing firm. Panic kept you alive."
+      ],
+      "sharh": "He concedes that one side lived and the other died. The corresponding reasons undo the survivors’ claim to distinction."
+    },
+    "15": {
+      "translation": [
+        "No marvel that they died standing their ground.",
+        "Where spears give judgement, death follows endurance."
+      ],
+      "sharh": "The spears deliver a verdict whose terms the closing line spells out. In such a court, death is the consequence of holding one’s ground."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "يَنصَدِعُ",
+      "head": "اِنصَدَعَ",
+      "root": "ص د ع",
+      "meaning": "To split or crack, here a heart breaking in grief."
+    },
+    "2.2.2": {
+      "word": "الرَّوعِ",
+      "head": "رَوع",
+      "root": "ر و ع",
+      "meaning": "Fear, especially the moment of danger in battle."
+    },
+    "2.2.6": {
+      "word": "وَالشِّيَعُ",
+      "head": "شيعَة",
+      "root": "ش ي ع",
+      "meaning": "Supporters or followers of a party."
+    },
+    "3.1.1-2": {
+      "word": "بَني حُمَيدٍ",
+      "head": "بَنو حُمَيد",
+      "meaning": "Banu Humayd, the sons of Humayd ibn Qahtaba named in the heading to the ode."
+    },
+    "3.2.4": {
+      "word": "دُفَعُ",
+      "head": "دُفعَة",
+      "root": "د ف ع",
+      "meaning": "A surge or gush of a liquid."
+    },
+    "4.1.1": {
+      "word": "يَنتَجِعونَ",
+      "head": "اِنتَجَعَ",
+      "root": "ن ج ع",
+      "meaning": "To go in search of good pasture. The unlikely object here is death."
+    },
+    "4.1.2": {
+      "word": "المَنايا",
+      "head": "مَنِيَّة",
+      "root": "م ن ي",
+      "meaning": "A person’s appointed death."
+    },
+    "5.1.5": {
+      "word": "شَرَهٌ",
+      "head": "شَرَه",
+      "root": "ش ر ه",
+      "meaning": "An excessive appetite or craving."
+    },
+    "6.1.5": {
+      "word": "العَيّوقِ",
+      "head": "العَيّوق",
+      "meaning": "Al-Ayyuq, the bright star Capella, proverbial for its height."
+    },
+    "6.1.6": {
+      "word": "مُنصَلِتاً",
+      "head": "مُنصَلِت",
+      "root": "ص ل ت",
+      "meaning": "Unsheathed, here of a blade hurtling downwards."
+    },
+    "6.2.5": {
+      "word": "هاماتِهِم",
+      "head": "هامَة",
+      "root": "ه و م",
+      "meaning": "The crown of the head."
+    },
+    "7.1.4": {
+      "word": "الهَيجاءَ",
+      "head": "هَيجاء",
+      "root": "ه ي ج",
+      "meaning": "Battle at its fiercest."
+    },
+    "7.2.1": {
+      "word": "تَغَطرُفٌ",
+      "head": "تَغَطرُف",
+      "root": "غ ط ر ف",
+      "meaning": "The daring of a high-spirited nobleman. The commentary associates it with generosity and with rushing into danger."
+    },
+    "8.2.3": {
+      "word": "يُجشِموها",
+      "head": "أَجشَمَ",
+      "root": "ج ش م",
+      "meaning": "To lay a hard burden on someone."
+    },
+    "11.1.5": {
+      "word": "غَطارِفَةٍ",
+      "head": "غِطريف",
+      "root": "غ ط ر ف",
+      "meaning": "A noble chief."
+    },
+    "12.1.2": {
+      "word": "النَّباجِ",
+      "head": "النَّباج",
+      "meaning": "Al-Nibaj, the name of the place commemorated here. The commentary records more than one locality of that name."
+    },
+    "12.1.5": {
+      "word": "نابِجَةً",
+      "head": "نابِجَة",
+      "root": "ن ب ج",
+      "meaning": "A calamity that sets up a cry. The word echoes the place name al-Nibaj."
+    },
+    "13.1.4-5": {
+      "word": "أَبا نَصرٍ",
+      "head": "أَبو نَصر",
+      "meaning": "Abu Nasr, the member of Banu Humayd singled out in the account of the killing."
+    },
+    "13.2.5": {
+      "word": "شِدقِها",
+      "head": "شِدق",
+      "root": "ش د ق",
+      "meaning": "The corner of the mouth, here the hyena’s jaws."
+    },
+    "14.1.4-5": {
+      "word": "بِأُسدِ وَغى",
+      "head": "أُسد وَغى",
+      "meaning": "“Lions of battle.” Warriors likened to lions amid the clamour of combat."
+    },
+    "14.2.5": {
+      "word": "الجَزَعُ",
+      "head": "جَزَع",
+      "root": "ج ز ع",
+      "meaning": "Panic or loss of nerve under pressure."
+    },
+    "15.1.2": {
+      "word": "غَروَ",
+      "head": "غَرو",
+      "root": "غ ر و",
+      "meaning": "Wonder or surprise, in the expression “no wonder”."
+    },
+    "15.2.5": {
+      "word": "القَنا",
+      "head": "قَنا",
+      "root": "ق ن و",
+      "meaning": "Lances or spears."
+    }
+  }
+}

@@ -398,3 +398,47 @@ The final audit checks the current texts and manifests against their saved relea
 | 49 | https://www.youtube.com/watch?v=wRLvKliMkWk | [الأرجوزة الميئية في ذكر حال أشرف البرية](poems/al-urjuza-al-miiyya/sources.md) | ابن أبي العز الحنفي | خالد الشرفي | verified; audio uploaded · 100 bayts / 200 timed halves / 196 paired notes |
 | 50 | https://www.youtube.com/watch?v=1oO8Bp_ihHE | [إني لأشمت بالجبار](poems/ya-samira-al-hayyi/sources.md) | بدوي الجبل | عبد الله العنزي | verified; audio uploaded · 63 bayts / 126 timed halves / 126 paired notes |
 | 51 | https://www.youtube.com/watch?v=wBBt8ibS7n4 | [منظومة التكاسي](poems/manzumat-al-takasi/sources.md) | أسامة الواعظ | همام آدم | verified; audio uploaded · 64 bayts / 128 timed halves / 100 paired notes |
+
+## Al-Nahari recitations, 30 November 2026
+
+Osama al-Nahari recites these 35 poems in just under three hours. The editions include 1,238 bayts, 2,476 individually translated halves, Arabic and English commentary on each bayt and 2,255 paired word notes. Each title links to the sources and to the decisions on the recording.
+
+The counts compare the performance with the complete version named in its source dossier. Nos. 8, 10 and 29 each pass over one internal bayt. No. 34 follows the seven bayts of Ibn Hisham’s *Sira* through its ending. Al-Tunji’s diwan continues for two more.
+
+| # | Edition and source notes | Poet | Bayts recited / full | Edited duration | Recording |
+|---:|---|---|---:|---:|---|
+| 1 | [لا تَحسَبوا رَبعَكُم وَلا طَلَلَه](poems/la-tahsabu-rabakum/sources.md) | المُتَنَبّي | 38 / 38 | 4:27 | [YouTube](https://www.youtube.com/watch?v=IobDtIGkgvo) |
+| 2 | [أَنا لائِمي إِن كُنتُ وَقتَ اللَّوائِمِ](poems/ana-laimi/sources.md) | المُتَنَبّي | 36 / 36 | 5:27 | [YouTube](https://www.youtube.com/watch?v=qt_A6aNVXds) |
+| 3 | [إِنّي لَأَعلَمُ وَاللَّبيبُ خَبيرُ](poems/inni-laalamu/sources.md) | المُتَنَبّي | 13 / 13 | 2:22 | [YouTube](https://www.youtube.com/watch?v=ssrx6zRUPsE) |
+| 4 | [فَدَيناكَ مِن رَبعٍ وَإِن زِدتَنا كَربا](poems/fadaynaka-min-rabin/sources.md) | المُتَنَبّي | 45 / 45 | 6:48 | [YouTube](https://www.youtube.com/watch?v=WEmOCf96sMY) |
+| 5 | [تَقي جَمَحاتي لَستُ طَوعَ مُؤَنِّبي](poems/taqi-jamahati/sources.md) | أَبو تَمّام | 32 / 32 | 4:45 | [YouTube](https://www.youtube.com/watch?v=ZblvUDCG_h0) |
+| 6 | [مَهاةُ النَّقا لَولا الشَّوى وَالمَآبِضُ](poems/mahatu-al-naqa/sources.md) | أَبو تَمّام | 26 / 26 | 4:00 | [YouTube](https://www.youtube.com/watch?v=ISoXjfVWYNE) |
+| 7 | [لَهانَ عَلَينا أَن نَقولَ وَتَفعَلا](poems/lahana-alayna/sources.md) | أَبو تَمّام | 52 / 52 | 7:56 | [YouTube](https://www.youtube.com/watch?v=k4L0od5Mx2g) |
+| 8 | [إِنَّ عَهداً لَو تَعلَمانِ ذَميما](poems/inna-ahdan-law-talamani/sources.md) | أَبو تَمّام | 47 / 48 | 6:22 | [YouTube](https://www.youtube.com/watch?v=rmL5nd5UbvM) |
+| 9 | [أَرامَةُ كُنتِ مَألَفَ كُلِّ ريمِ](poems/a-ramatu-kunti/sources.md) | أَبو تَمّام | 29 / 29 | 3:42 | [YouTube](https://www.youtube.com/watch?v=pwnuXLZURok) |
+| 10 | [مَتى أَنتَ عَن ذُهلِيَّةِ الحَيِّ ذاهِلُ](poems/mata-anta-an-dhuhliyati/sources.md) | أَبو تَمّام | 59 / 60 | 8:40 | [YouTube](https://www.youtube.com/watch?v=Pfc-bSDtnHo) |
+| 11 | [بَذَّ الجِلادُ البَذَّ فَهوَ دَفينُ](poems/badhdha-al-jiladu/sources.md) | أَبو تَمّام | 36 / 36 | 4:39 | [YouTube](https://www.youtube.com/watch?v=STG8dpYlOaA) |
+| 12 | [أَحسِن بِأَيّامِ العَقيقِ وَأَطيِبِ](poems/ahsin-bi-ayyami-al-aqiq/sources.md) | أَبو تَمّام | 45 / 45 | 5:44 | [YouTube](https://www.youtube.com/watch?v=rajpHEHxWg4) |
+| 13 | [غَدا المُلكُ مَعمورَ الحَرا وَالمَنازِلِ](poems/ghada-al-mulku/sources.md) | أَبو تَمّام | 32 / 32 | 4:25 | [YouTube](https://www.youtube.com/watch?v=Cu2Yr3XoslA) |
+| 14 | [أَبى فَلا شَنَباً يَهوى وَلا فَلَجا](poems/aba-fa-la-shanaban/sources.md) | أَبو تَمّام | 38 / 38 | 4:56 | [YouTube](https://www.youtube.com/watch?v=F3Y0hkOfVgI) |
+| 15 | [أَلَم تَرَني خَلَّيتُ نَفسي وَشانَها](poems/alam-tarani-khallaytu/sources.md) | أَبو تَمّام | 8 / 8 | 1:20 | [YouTube](https://www.youtube.com/watch?v=m3NScO2-3Eo) |
+| 16 | [شَهِدتُ لَقَد أَقوَت مَغانيكُمُ بَعدي](poems/shahidtu-laqad-aqwat/sources.md) | أَبو تَمّام | 38 / 38 | 6:00 | [YouTube](https://www.youtube.com/watch?v=5rvAxJRnBwI) |
+| 17 | [بِأَبي وَغَيرِ أَبي وَذاكَ قَليلُ](poems/bi-abi-wa-ghayri-abi/sources.md) | أَبو تَمّام | 30 / 30 | 4:54 | [YouTube](https://www.youtube.com/watch?v=kGSuGkJwZ5I) |
+| 18 | [أَجَل أَيُّها الرَّبعُ الَّذي خَفَّ آهِلُه](poems/ajal-ayyuha-al-rabu/sources.md) | أَبو تَمّام | 42 / 42 | 6:04 | [YouTube](https://www.youtube.com/watch?v=lWhtJNo0pGk) |
+| 19 | [أَيُّ القُلوبِ عَلَيكُم لَيسَ يَنصَدِعُ](poems/ayyu-al-qulubi/sources.md) | أَبو تَمّام | 15 / 15 | 2:21 | [YouTube](https://www.youtube.com/watch?v=sS5kcei6hgs) |
+| 20 | [هُنَّ عَوادي يوسُفَ وَصَواحِبُه](poems/hunna-awadi-yusufa/sources.md) | أَبو تَمّام | 44 / 44 | 6:33 | [YouTube](https://www.youtube.com/watch?v=CN3VdAbYDz0) |
+| 21 | [جَوىً ساوَرَ الأَحشاءَ وَالقَلبَ واغِلُهُ](poems/jawan-sawara-al-ahshaa/sources.md) | أَبو تَمّام | 30 / 30 | 4:29 | [YouTube](https://www.youtube.com/watch?v=woAD1_-ZAxw) |
+| 22 | [لَم يَبقَ في تِلكَ الرُّسومِ بِمَنعِجِ](poems/lam-yabqa-fi-tilka/sources.md) | البُحتُري | 46 / 46 | 6:53 | [YouTube](https://www.youtube.com/watch?v=l94moUnvYis) |
+| 23 | [أَهلاً بِذَلِكُمُ الخَيالِ المُقبِلِ](poems/ahlan-bi-dhalikumu/sources.md) | البُحتُري | 53 / 53 | 7:40 | [YouTube](https://www.youtube.com/watch?v=KOqrc1hsxpk) |
+| 24 | [لِدارِكِ يا لَيلى سَماءٌ تَجودُها](poems/li-dariki-ya-layla/sources.md) | البُحتُري | 46 / 46 | 6:49 | [YouTube](https://www.youtube.com/watch?v=L3A2IsecRe0) |
+| 25 | [مَتى لاحَ بَرقٌ أَو بَدا طَلَلٌ قَفرُ](poems/mata-laha-barqun/sources.md) | البُحتُري | 40 / 40 | 6:08 | [YouTube](https://www.youtube.com/watch?v=dIHntZW2NZE) |
+| 26 | [أَلَم تَرَ تَغليسَ الرَّبيعِ المُبَكِّرِ](poems/alam-tara-taghlisa/sources.md) | البُحتُري | 40 / 40 | 5:37 | [YouTube](https://www.youtube.com/watch?v=qdifZjb2Ek0) |
+| 27 | [رَأى البَرقَ مُجتازاً فَباتَ بِلا لُبٍّ](poems/raa-al-barqa/sources.md) | البُحتُري | 34 / 34 | 5:07 | [YouTube](https://www.youtube.com/watch?v=DqVjNvJmnuA) |
+| 28 | [أَكُنتَ مُعَنِّفي يَومَ الرَّحيلِ](poems/a-kunta-muannifi/sources.md) | البُحتُري | 47 / 47 | 5:56 | [YouTube](https://www.youtube.com/watch?v=9j0gGu4MLuc) |
+| 29 | [عَذيري فيكِ مِن لاحٍ إِذا ما](poems/adhiri-fika/sources.md) | البُحتُري | 34 / 35 | 4:40 | [YouTube](https://www.youtube.com/watch?v=GTWliRdtVtk) |
+| 30 | [خَيالٌ مُلِمٌّ أَم حَبيبٌ مُسَلِّمُ](poems/khayalun-mulimmun/sources.md) | البُحتُري | 38 / 38 | 5:14 | [YouTube](https://www.youtube.com/watch?v=rdgVW48VOas) |
+| 31 | [لَوَت بِالسَّلامِ بَناناً خَضيبا](poems/lawat-bil-salami/sources.md) | البُحتُري | 30 / 30 | 4:15 | [YouTube](https://www.youtube.com/watch?v=PdFKfKLiwK0) |
+| 32 | [أَيُّها العاتِبُ الَّذي لَيسَ يَرضى](poems/ayyuha-al-atibu/sources.md) | البُحتُري | 23 / 23 | 3:16 | [YouTube](https://www.youtube.com/watch?v=5UQuXGZE814) |
+| 33 | [عارَضنَنا أُصُلاً فَقُلنا الرَّبرَبُ](poems/aradnana-asalan/sources.md) | البُحتُري | 52 / 52 | 7:33 | [YouTube](https://www.youtube.com/watch?v=PBT_m0zWgSQ) |
+| 34 | [إِذا اِجتَمَعَت يَوماً قُرَيشٌ لِمَفخَرٍ](poems/idha-ijtamaat-yawman/sources.md) | أبو طالب | 7 / 9 | 1:03 | [YouTube](https://www.youtube.com/watch?v=8R1amPy_EA0) |
+| 35 | [يا عَينُ جودي بِدَمعٍ مِنكِ أَسبالِ](poems/ya-ayni-judi-bi-damin/sources.md) | حَسّان بن ثابِت | 13 / 13 | 2:00 | [YouTube](https://www.youtube.com/watch?v=dcVgGSq-aw0) |

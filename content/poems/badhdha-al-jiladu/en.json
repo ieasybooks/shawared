@@ -1,0 +1,576 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Battle has overcome al-Badhdh and buried it",
+  "intro": "Abu Tammam congratulates al-Afshin on the fall of al-Badhdh, the stronghold of Babak al-Khurrami, under the caliph al-Mu'tasim. The empty fortress opens the poem. The victories at Arshaq and Abrashtawim, the battle at the hill and Babak’s capture give that opening its history. The poet closes with two kings from Persian legend.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Battle has overcome al-Badhdh and buried it.",
+        "Wild beasts are its only residents."
+      ],
+      "sharh": "The opening verb, badhdha, means to outdo or overcome. Its sound catches the name of the defeated fortress, al-Badhdh. Wild animals have taken the townspeople’s place."
+    },
+    "2": {
+      "translation": [
+        "Never was this sword served such endurance",
+        "in battle but this faith rose in strength."
+      ],
+      "sharh": "The guest is a sword, and its host sets endurance before it like a meal. The poet credits the swordsman’s endurance with the triumph he celebrates."
+    },
+    "3": {
+      "translation": [
+        "It had been the virgin citadel of the west. Its seal was broken",
+        "by the sword of the stallion of the east, al-Afshin."
+      ],
+      "sharh": "A fortress no one has taken becomes a virgin, and its conqueror the male of the east. The geographical pairing makes the sexual image a claim about power over territory."
+    },
+    "4": {
+      "translation": [
+        "He left foxes howling in its midst,",
+        "though yesterday it was a lion’s lair."
+      ],
+      "sharh": "The foxes are there now in earnest. Yesterday’s lions were the defenders, whose reputation once made the fortress a den a stranger would fear to enter."
+    },
+    "5": {
+      "translation": [
+        "From the skulls of its people steady rains poured down on it,",
+        "drawn forth by throats and seams of skulls."
+      ],
+      "sharh": "The rain comes from the dead. The word for drawing it forth belongs to rain clouds, while the necks and the seams in the skull are where the poet locates its source."
+    },
+    "6": {
+      "translation": [
+        "Before this it was a trackless waste where blood",
+        "lay deep underground. By evening it was a running spring of it."
+      ],
+      "sharh": "Its defenders’ blood had been as inaccessible as water deep under a desert. In the reversal that follows the capture it becomes a spring at the surface."
+    },
+    "7": {
+      "translation": [
+        "A sea of battle swells, with no ships",
+        "but breastbones and ribs."
+      ],
+      "sharh": "The spring grows into a sea. What floats on its surface accounts for the unsettling choice of breastbones and ribs to stand in for boats."
+    },
+    "8": {
+      "translation": [
+        "A king met them, endowed with high estate",
+        "by Jars and by fortunate Jana Khurra."
+      ],
+      "sharh": "Al-Tabrizi identifies Jars and Jana Khurra as two forebears of al-Afshin. Their names establish the inherited claim that the following verses will test against his own conduct."
+    },
+    "9": {
+      "translation": [
+        "A king whose noble deeds shine when",
+        "his bright brow and forehead appear to kingship."
+      ],
+      "sharh": "Kingship is given eyes to see its ruler. The light on his forehead makes virtues, usually invisible qualities, shine out with his appearance."
+    },
+    "10": {
+      "translation": [
+        "He ruled armies like a man versed in experience,",
+        "watched by the eye of kingship while still in the womb."
+      ],
+      "sharh": "His handling of an army has the assurance of long experience. The poet pushes his fitness to rule even further back, imagining kingship already watching over him before he was born."
+    },
+    "11": {
+      "translation": [
+        "His shaft bent supple, and his power grew.",
+        "A lance strikes hardest when it bends."
+      ],
+      "sharh": "A shaft needs spring to deliver its force. The physical observation lets the poet claim that a ruler’s willingness to bend may be a source of authority."
+    },
+    "12": {
+      "translation": [
+        "You see the noble man gain honour when he humbles himself,",
+        "and the mean man sink lower when he does the same."
+      ],
+      "sharh": "The same verb at the end of both halves can suggest humility or humiliation. The generous man chooses to stoop, while the mean man merely shows how low he stands."
+    },
+    "13": {
+      "translation": [
+        "He led death and the armies. At daybreak",
+        "they wore a beard of battle dust at Arshaq."
+      ],
+      "sharh": "Death marches under his command alongside the soldiers. The low-hanging fringe of dust gives the advancing host a visible face and beard."
+    },
+    "14": {
+      "translation": [
+        "You left Arshaq a name to charm",
+        "the deaf hard rock till springs gush out."
+      ],
+      "sharh": "After the victory, the very place-name acts like a spoken charm. Even stone figuratively deaf to speech responds by bringing forth water."
+    },
+    "15": {
+      "translation": [
+        "If ever a town could make a pilgrimage,",
+        "the Kaaba and Hajun would make theirs to Arshaq."
+      ],
+      "sharh": "The places people travel to in Mecca become pilgrims themselves. This extravagant reversal measures the religious significance the court poet assigns to a military victory."
+    },
+    "16": {
+      "translation": [
+        "Babak met you roaring, then drew back,",
+        "and the roar he gave had turned into a groan."
+      ],
+      "sharh": "Babak begins with a lion’s challenge. His reversal can be heard in the distance between the boast in his first sound and the pain in his last."
+    },
+    "17": {
+      "translation": [
+        "He met in you a resolve worthy of al-Mu'tasim",
+        "that made the once well-fed flank of unbelief grow lean."
+      ],
+      "sharh": "Al-Mu'tasim’s name marks the authority behind the commander. The poet gives the enemy’s faith a well-fed body and makes military defeat visible as wasting flesh."
+    },
+    "18": {
+      "translation": [
+        "When he saw your two insignia he took to his heels,",
+        "and unbelief wept hot tears for him."
+      ],
+      "sharh": "Al-Tabrizi takes the two visible signs to be the commander’s helmet and banner of office. The hot eye belongs to Babak’s cause, personified as a mourner."
+    },
+    "19": {
+      "translation": [
+        "He fled, and did no wrong. What wrong did a man do",
+        "in hurrying away with a dragon at his back?"
+      ],
+      "sharh": "The apparent defence of the fugitive becomes another compliment to his pursuer. Flight is a reasonable response to discovering a dragon behind you."
+    },
+    "20": {
+      "translation": [
+        "At Abrashtawim you won engagements",
+        "that made the grieving faith bare its teeth in a smile."
+      ],
+      "sharh": "The named engagements give the campaign another staging post. Religion itself is the figure that smiles, its teeth just showing where there had been grief."
+    },
+    "21": {
+      "translation": [
+        "You dealt blows in abundance that shattered the kidneys",
+        "and made even the steadfast man start and scatter."
+      ],
+      "sharh": "The first half locates the blow deep inside the body. In the second its effect can be seen in the sudden lightness of a man whose defining quality was steadiness."
+    },
+    "22": {
+      "translation": [
+        "Blows gaped like the mouths of pregnant camels. Beneath them",
+        "were thrusts whose stabs seemed a plague."
+      ],
+      "sharh": "The mouths of pregnant camels give the wounds their scale. In Arabic the words for thrusts and plague sound alike, letting single wounds merge into a common calamity."
+    },
+    "23": {
+      "translation": [
+        "Strength to break the battle lines, and beneath it",
+        "sound judgement that breaks the wits of others."
+      ],
+      "sharh": "The same verb breaks ranks in the field and defeats calculations in the mind. By placing judgement underneath force the poet makes it the support of what the army can see."
+    },
+    "24": {
+      "translation": [
+        "Your fighting emptied his breast, though one used to see",
+        "his heart tenanted by courage."
+      ],
+      "sharh": "Babak’s heart had once been inhabited, like his fortress. Al-Afshin’s assault leaves that inner dwelling empty of its courageous tenant too."
+    },
+    "25": {
+      "translation": [
+        "His experiences jailed the excess of his unruliness.",
+        "Experience makes a prison for the mind."
+      ],
+      "sharh": "Loss has taught Babak limits that bravado did not acknowledge. The prison is experience remembered, the restraint it imposes on what a mind will attempt again."
+    },
+    "26": {
+      "translation": [
+        "On the evening at the hill you withdrew, while right guidance",
+        "longed for you with a yearning that kept coming round."
+      ],
+      "sharh": "The fighting at the hill ended in the commander’s departure. Guidance takes the part of someone left behind, repeatedly visited by longing for his return."
+    },
+    "27": {
+      "translation": [
+        "He laid an ambush for him, with death the result,",
+        "and his own hidden ambush lay in wait for him."
+      ],
+      "sharh": "Babak is the one who sets the trap and then suffers its consequences. The repetition of “ambush” makes the trap seem to change sides of its own accord."
+    },
+    "28": {
+      "translation": [
+        "What a battle, how nobly bred its day,",
+        "when some days of time have a mixed pedigree."
+      ],
+      "sharh": "He rates days as one might rate horses by breeding. This one belongs among the thoroughbreds, and its rivals pay for the comparison."
+    },
+    "29": {
+      "translation": [
+        "Had this victory been mere rumour, hearts",
+        "would have found healing in it. What must its certainty do?"
+      ],
+      "sharh": "Even an unconfirmed report would have brought relief. The poet leaves the fuller effect of confirmation for the listener to supply."
+    },
+    "30": {
+      "translation": [
+        "You took Babak bewildered, short of his hopes.",
+        "The waters of delusion’s hopes are brackish and foul."
+      ],
+      "sharh": "The captive cannot reach what he hoped for. The image of spoiled water adds a second deprivation, since reaching those hopes would scarcely have quenched his thirst."
+    },
+    "31": {
+      "translation": [
+        "Regret pierced his heart. His heart lies stricken",
+        "without a horseman ever thrusting at it."
+      ],
+      "sharh": "Regret takes the place of a mounted fighter. The wound is felt just as sharply even in the absence of an actual blow."
+    },
+    "32": {
+      "translation": [
+        "He hoped for Byzantine lands, but a term appointed to him",
+        "proved deaf to his flight and balked like a restive mount."
+      ],
+      "sharh": "Byzantine territory seemed to promise escape. His appointed end becomes the one mount he would need to obey him, deaf to urging and refusing to move."
+    },
+    "33": {
+      "translation": [
+        "Far from it. He never knew that, had he stayed",
+        "in China, China would not have been far for you."
+      ],
+      "sharh": "China stands for the farthest distance the audience might imagine. Naming it twice gives the commander a whole expanse to cancel in a single line."
+    },
+    "34": {
+      "translation": [
+        "He reached a pitch that neither Pharaoh",
+        "nor Haman in this world nor Qarun had ever reached."
+      ],
+      "sharh": "The three figures from the Qur'an set a scale for worldly excess. Babak is placed beyond all three before the poet turns to a Persian parallel."
+    },
+    "35": {
+      "translation": [
+        "He was Zahhak in his onslaughts",
+        "on the peoples of the world, and you are Afridun."
+      ],
+      "sharh": "In Persian tradition Afridun overthrew the tyrant Zahhak. Matching the two contemporaries to the two legendary figures gives the comparison an ending the audience already knows."
+    },
+    "36": {
+      "translation": [
+        "Islam will give thanks for what you have granted it,",
+        "and God guarantees that debt shall be met."
+      ],
+      "sharh": "Islam owes thanks for the service done it. The last word belongs to the language of surety, with God standing guarantor for the debt."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "بَذَّ",
+      "root": "ب ذ ذ",
+      "meaning": "To outdo or overcome."
+    },
+    "1.1.3": {
+      "word": "البَذَّ",
+      "head": "البَذّ",
+      "meaning": "Al-Badhdh, Babak’s fortress."
+    },
+    "1.2.6": {
+      "word": "قَطينُ",
+      "head": "قَطين",
+      "root": "ق ط ن",
+      "meaning": "Permanent residents."
+    },
+    "2.1.2": {
+      "word": "يُقرَ",
+      "head": "قَرى",
+      "root": "ق ر ي",
+      "meaning": "To give a guest food or hospitality."
+    },
+    "2.2.1": {
+      "word": "هَيجاءَ",
+      "head": "هَيجاء",
+      "root": "ه ي ج",
+      "meaning": "Fierce fighting."
+    },
+    "3.1.3": {
+      "word": "عُذرَةَ",
+      "head": "عُذرَة",
+      "root": "ع ذ ر",
+      "meaning": "Virginity, here standing for the citadel’s inviolate state."
+    },
+    "3.2.4": {
+      "word": "الأَفشينُ",
+      "head": "الأَفشين",
+      "meaning": "Al-Afshin, the commander sent against Babak by al-Mu'tasim."
+    },
+    "4.2.5": {
+      "word": "عَرينُ",
+      "head": "عَرين",
+      "root": "ع ر ن",
+      "meaning": "A lion’s den."
+    },
+    "5.2.1": {
+      "word": "دِيَمٌ",
+      "head": "ديمَة",
+      "root": "د و م",
+      "meaning": "A steady, lasting rainfall."
+    },
+    "5.2.4": {
+      "word": "وَشُئونُ",
+      "head": "شُؤون",
+      "root": "ش أ ن",
+      "meaning": "The sutures between the bones of the skull."
+    },
+    "6.2.1": {
+      "word": "غَوراً",
+      "head": "غَور",
+      "root": "غ و ر",
+      "meaning": "Sunk deep and out of reach."
+    },
+    "6.2.5": {
+      "word": "مَعينُ",
+      "head": "مَعين",
+      "root": "م ع ن",
+      "meaning": "Spring water flowing in plain sight."
+    },
+    "7.1.4": {
+      "word": "يَهفو",
+      "head": "هَفا",
+      "root": "ه ف و",
+      "meaning": "To heave or swell, of the sea."
+    },
+    "7.2.2": {
+      "word": "الجَناجِنَ",
+      "head": "جَناجِن",
+      "root": "ج ن ن",
+      "meaning": "Breastbones."
+    },
+    "8.2.1": {
+      "word": "جَرسٌ",
+      "head": "جَرس",
+      "meaning": "Jars, one of the two forebears named here."
+    },
+    "8.2.2-3": {
+      "word": "وَجانا خُرَّةُ",
+      "head": "جانا خُرَّة",
+      "meaning": "Jana Khurra, a compound personal name."
+    },
+    "9.2.3": {
+      "word": "غُرَّةٌ",
+      "head": "غُرَّة",
+      "root": "غ ر ر",
+      "meaning": "A bright marking on the forehead."
+    },
+    "10.1.4-5": {
+      "word": "اِبنِ تَجارِبٍ",
+      "head": "اِبنُ تَجارِب",
+      "meaning": "A man seasoned by experience."
+    },
+    "11.1.2": {
+      "word": "مَهَزَّتُهُ",
+      "head": "مَهَزَّة",
+      "root": "ه ز ز",
+      "meaning": "The part of a lance that quivers when shaken."
+    },
+    "12.1.3": {
+      "word": "يَعِزُّ",
+      "head": "عَزَّ",
+      "root": "ع ز ز",
+      "meaning": "To grow in power or esteem."
+    },
+    "13.2.2": {
+      "word": "بِأَرشَقَ",
+      "head": "أَرشَق",
+      "meaning": "Arshaq, the scene of an earlier engagement."
+    },
+    "13.2.4": {
+      "word": "عُثنونُ",
+      "head": "عُثنون",
+      "root": "ع ث ن",
+      "meaning": "The beard beneath the chin, here a hanging fringe of dust."
+    },
+    "14.1.4": {
+      "word": "يُرقى",
+      "head": "رَقى",
+      "root": "ر ق ي",
+      "meaning": "To recite a charm or incantation."
+    },
+    "14.2.2": {
+      "word": "الصَّفا",
+      "head": "صَفا",
+      "root": "ص ف و",
+      "meaning": "Smooth, hard rock."
+    },
+    "15.2.4": {
+      "word": "وَحَجونُ",
+      "head": "حَجون",
+      "meaning": "Hajun, a place in Mecca associated with its cemetery."
+    },
+    "16.1.2": {
+      "word": "بابَكُ",
+      "head": "بابَك",
+      "meaning": "Babak al-Khurrami, the leader based at al-Badhdh."
+    },
+    "16.2.5": {
+      "word": "أَنينُ",
+      "head": "أَنين",
+      "root": "أ ن ن",
+      "meaning": "A groan of pain."
+    },
+    "17.1.2": {
+      "word": "شَكائِمَ",
+      "head": "شَكائِم",
+      "root": "ش ك م",
+      "meaning": "Strength of will, literally the metal bars of bridles."
+    },
+    "17.1.4": {
+      "word": "مُعتَصِمِيَّةً",
+      "head": "مُعتَصِمِيَّة",
+      "meaning": "Bearing the stamp of the caliph al-Mu'tasim."
+    },
+    "18.1.3": {
+      "word": "عَلَمَيكَ",
+      "head": "عَلَمان",
+      "root": "ع ل م",
+      "meaning": "Two insignia, explained as the helmet and the standard of command."
+    },
+    "18.2.4": {
+      "word": "سَخينُ",
+      "head": "سَخين",
+      "root": "س خ ن",
+      "meaning": "Hot with tears of grief."
+    },
+    "19.2.2": {
+      "word": "النَّجاءَ",
+      "head": "النَّجاء",
+      "root": "ن ج و",
+      "meaning": "Haste in making an escape."
+    },
+    "20.1.3": {
+      "word": "أَبرَشتَويمَ",
+      "head": "أَبرَشتَويم",
+      "meaning": "Abrashtawim, one of the campaign’s battle sites."
+    },
+    "21.2.5": {
+      "word": "رَكينُ",
+      "head": "رَكين",
+      "root": "ر ك ن",
+      "meaning": "Steady, difficult to shake."
+    },
+    "22.1.3": {
+      "word": "المَخاضِ",
+      "head": "مَخاض",
+      "root": "م خ ض",
+      "meaning": "Pregnant she-camels."
+    },
+    "22.2.3": {
+      "word": "وَجاءَهُ",
+      "head": "وَجاء",
+      "root": "و ج أ",
+      "meaning": "Stabbing or piercing blows."
+    },
+    "23.2.1": {
+      "word": "رَأيٌ",
+      "head": "رَأي",
+      "root": "ر أ ي",
+      "meaning": "Judgement or strategic discernment."
+    },
+    "24.2.3": {
+      "word": "نَجدَةٍ",
+      "head": "نَجدَة",
+      "root": "ن ج د",
+      "meaning": "Courage shown in an encounter."
+    },
+    "25.1.4": {
+      "word": "عُرامِهِ",
+      "head": "عُرام",
+      "root": "ع ر م",
+      "meaning": "Headstrong violence or unruliness."
+    },
+    "26.2.3": {
+      "word": "مُداوِرٌ",
+      "head": "مُداوِر",
+      "root": "د و ر",
+      "meaning": "Returning again and again. A variant means enduring."
+    },
+    "27.1.5": {
+      "word": "لِحَينِهِ",
+      "head": "حَين",
+      "root": "ح ي ن",
+      "meaning": "Death or destruction, here the outcome of the plan."
+    },
+    "28.1.5": {
+      "word": "أَعتَقَ",
+      "head": "عَتيق",
+      "root": "ع ت ق",
+      "meaning": "Thoroughbred or noble, here applied to a day."
+    },
+    "28.2.5": {
+      "word": "هَجينُ",
+      "head": "هَجين",
+      "root": "ه ج ن",
+      "meaning": "Of mixed parentage in the older vocabulary of pedigree."
+    },
+    "29.1.6": {
+      "word": "لَاشتَفَت",
+      "head": "اِشتَفى",
+      "root": "ش ف ي",
+      "meaning": "To find healing or relief."
+    },
+    "30.2.4": {
+      "word": "أُجونُ",
+      "head": "أُجون",
+      "root": "أ ج ن",
+      "meaning": "Stagnant waters gone bad in taste or smell."
+    },
+    "31.1.2": {
+      "word": "التَّلَهُّفُ",
+      "head": "تَلَهُّف",
+      "root": "ل ه ف",
+      "meaning": "Painful regret for something lost."
+    },
+    "32.1.3": {
+      "word": "الرّومِ",
+      "head": "الرّوم",
+      "meaning": "The Byzantines, whose territory offered a possible refuge."
+    },
+    "32.2.5": {
+      "word": "حَرونُ",
+      "head": "حَرون",
+      "root": "ح ر ن",
+      "meaning": "A mount that balks and refuses to go."
+    },
+    "33.1.6": {
+      "word": "ثَوى",
+      "root": "ث و ي",
+      "meaning": "To settle or remain in a place."
+    },
+    "34.1.6": {
+      "word": "فِرعَونُ",
+      "head": "فِرعَون",
+      "meaning": "Pharaoh, the ruler in the account of Moses."
+    },
+    "34.2.1": {
+      "word": "هامانُ",
+      "head": "هامان",
+      "meaning": "Haman, named with Pharaoh in the Qur'an."
+    },
+    "34.2.5": {
+      "word": "قارونُ",
+      "head": "قارون",
+      "meaning": "Qarun, remembered in the Qur'an for his wealth."
+    },
+    "35.1.3": {
+      "word": "كَالضَّحّاكِ",
+      "head": "الضَّحّاك",
+      "meaning": "Zahhak, the tyrannical king of Persian legend."
+    },
+    "35.2.3": {
+      "word": "إِفريدونُ",
+      "head": "إِفريدون",
+      "meaning": "Afridun, the legendary Persian conqueror of Zahhak."
+    },
+    "36.2.4": {
+      "word": "ضَمينُ",
+      "head": "ضَمين",
+      "root": "ض م ن",
+      "meaning": "A guarantor who undertakes to see a debt discharged."
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Do You See How I Leave My Soul to Itself?",
+  "intro": "Al-Tabrizi and al-Suli introduce these verses as a lament for an enslaved woman in Abu Tammam’s household. Neither gives her name. He sees his loss in the grey on his cheeks and feels it in the hand that once held pleasure’s reins. When others tell him he could find ten women in her place, he answers by asking them to look at their own fingers.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Do you see how I leave my soul to itself,",
+        "and pay the world and its upheavals no heed?"
+      ],
+      "sharh": "He begins with a withdrawal the listener can already see. Its cause only becomes explicit when he speaks of the woman he has lost."
+    },
+    "2": {
+      "translation": [
+        "Calamities have frightened me with their changes.",
+        "Even if they offered safety, I would refuse it."
+      ],
+      "sharh": "He imagines the powers that once terrified him offering protection. Their very changeability has made such a guarantee worthless to him."
+    },
+    "3": {
+      "translation": [
+        "How can I make my night camp on the fire of the nights",
+        "when the grey on my cheeks is its smoke?"
+      ],
+      "sharh": "A traveller might welcome a fire for the night. This one has been burning him all along, and the grey hairs on his cheeks give it away."
+    },
+    "4": {
+      "translation": [
+        "I have lost a young woman. I shall live on after her,",
+        "wed to grief, weeping for a long time for her days."
+      ],
+      "sharh": "The repeated word for time measures two different stretches of life, the long mourning ahead and the time with her that it looks back on."
+    },
+    "5": {
+      "translation": [
+        "I once held the reins of pleasure in my hand.",
+        "When my companion died, pleasure took its reins back."
+      ],
+      "sharh": "With his companion he could steer his own pleasures. Her death gives those pleasures agency of their own as they reclaim the reins."
+    },
+    "6": {
+      "translation": [
+        "I have given the living statues my absence. Their skilled ones",
+        "have no love from me, nor do their beauties stir my heart."
+      ],
+      "sharh": "“Statues” is the old comparison for beautiful women. Al-Tabrizi takes the skilled ones to be fine singers. Neither their music nor the sight of beauty draws him back."
+    },
+    "7": {
+      "translation": [
+        "They ask, “Does a man weep for a young woman",
+        "when he could take ten in her place whenever he chose?”"
+      ],
+      "sharh": "His comforters assume that increasing the number of possible companions makes up for the loss of one particular person. Their arithmetic prompts his reply."
+    },
+    "8": {
+      "translation": [
+        "Can anyone replace the five fingers of his hand,",
+        "even if he cast their tips from pure silver?"
+      ],
+      "sharh": "Silver could reproduce the shape of the fingers and make them more costly. It could never restore the hand he felt as part of himself."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "خَلَّيتُ",
+      "head": "خَلّى",
+      "root": "خ ل و",
+      "meaning": "To leave someone to their own devices."
+    },
+    "1.2.2": {
+      "word": "أَحفِلِ",
+      "head": "حَفَلَ",
+      "root": "ح ف ل",
+      "meaning": "To pay attention or attach importance to something."
+    },
+    "1.2.5": {
+      "word": "حَدَثانَها",
+      "head": "حَدَثان",
+      "root": "ح د ث",
+      "meaning": "The turns of time, especially reversals of fortune."
+    },
+    "2.1.3": {
+      "word": "النّائِباتُ",
+      "head": "نائِبَة",
+      "root": "ن و ب",
+      "meaning": "A calamity that befalls a person."
+    },
+    "2.1.4": {
+      "word": "صُروفَها",
+      "head": "صَرف",
+      "root": "ص ر ف",
+      "meaning": "Changes of fortune or sudden reversals."
+    },
+    "3.1.5": {
+      "word": "مُعَرَّسي",
+      "head": "مُعَرَّس",
+      "root": "ع ر س",
+      "meaning": "A traveller’s halt to rest towards the end of the night."
+    },
+    "3.2.4": {
+      "word": "العارِضَينِ",
+      "head": "عارِض",
+      "root": "ع ر ض",
+      "meaning": "The side of the cheek and the beard that grows there."
+    },
+    "4.1.2": {
+      "word": "بِخَودٍ",
+      "head": "خَود",
+      "root": "خ و د",
+      "meaning": "A young woman in the full bloom of youth."
+    },
+    "4.1.4": {
+      "word": "أَغبُرُ",
+      "head": "غَبَرَ",
+      "root": "غ ب ر",
+      "meaning": "To remain or survive someone."
+    },
+    "4.2.1-2": {
+      "word": "حَليفَ أَسىً",
+      "head": "حَليف أَسى",
+      "meaning": "“An ally of sorrow.” Grief has become his inseparable companion."
+    },
+    "5.1.1": {
+      "word": "عِنانٌ",
+      "head": "عِنان",
+      "root": "ع ن ن",
+      "meaning": "Reins for guiding a mount, here the poet’s power over his pleasures."
+    },
+    "5.2.3": {
+      "word": "الإِلفُ",
+      "head": "إِلف",
+      "root": "أ ل ف",
+      "meaning": "A familiar, beloved companion."
+    },
+    "6.1.2": {
+      "word": "الدُّمى",
+      "head": "دُمى",
+      "root": "د م ي",
+      "meaning": "Beautifully wrought figures, a conventional image for beautiful women."
+    },
+    "6.1.5": {
+      "word": "مُحسِناتِها",
+      "head": "مُحسِنَة",
+      "root": "ح س ن",
+      "meaning": "A woman accomplished at an art. Al-Tabrizi suggests an accomplished singer here."
+    },
+    "7.1.5": {
+      "word": "لِخَريدَةٍ",
+      "head": "خَريدَة",
+      "root": "خ ر د",
+      "meaning": "A young woman described as modest and secluded."
+    },
+    "7.2.4": {
+      "word": "اِعتاضَ",
+      "root": "ع و ض",
+      "meaning": "To take one thing in exchange for another."
+    },
+    "8.2.4-5": {
+      "word": "حُرِّ اللُّجَينِ",
+      "head": "حُرّ اللُّجَين",
+      "meaning": "“Pure silver.” Lujayn is an old word for silver."
+    },
+    "8.2.6": {
+      "word": "بَنانَها",
+      "head": "بَنان",
+      "root": "ب ن ن",
+      "meaning": "The fingers or their tips."
+    }
+  }
+}

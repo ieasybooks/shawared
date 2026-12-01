@@ -1,0 +1,885 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Nothing remains in those traces at Man'ij",
+  "intro": "Al-Buhturi asks Abu Nahshal Muhammad ibn Humayd ibn Abd al-Hamid al-Tusi for a mount for a journey towards the Byzantine frontier. Al-Sayrafi dates the poem tentatively to 229 AH. A vanished camp and a procession of litters give way to a choice of horses, each imagined down to its coat and hooves. Even the mule gets a pedigree and strong opinions about which side of the family to claim.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Nothing remains in those traces at Man'ij,",
+        "if you ask, where a traveller might turn aside."
+      ],
+      "sharh": "He addresses a traveller looking for somewhere to stop. The Arabic makes the stopping-place and the person who might turn aside echo one another."
+    },
+    "2": {
+      "translation": [
+        "Marks of a breached trench in the yard,",
+        "the remains of a splintered peg in the open."
+      ],
+      "sharh": "The tent itself has gone. What survives is the ditch that kept rain out and the battered peg that once held down the tent rope."
+    },
+    "3": {
+      "translation": [
+        "Camp marks like the stripes of brocade,",
+        "their glints showing through a threadbare cloak."
+      ],
+      "sharh": "The little streaks of colour stand out precisely because most of the fabric has worn away. That is how faint the camp has become."
+    },
+    "4": {
+      "translation": [
+        "Too faint to bring our youth to mind,",
+        "or stir a longing not already astir."
+      ],
+      "sharh": "The ruins can hardly create a feeling from scratch. The qualification leaves room for a visitor who arrives already in love."
+    },
+    "5": {
+      "translation": [
+        "Yet many a life smiled wide here,",
+        "showing both borders of a time embroidered in these places."
+      ],
+      "sharh": "Memory restores colour to the worn cloth. A whole stretch of life opens in a smile, its two edges as rich as the borders of a robe."
+    },
+    "6": {
+      "translation": [
+        "Before the summons to part and the departure",
+        "that put an end to courting the dark-eyed gazelle."
+      ],
+      "sharh": "The call to move interrupts an intimate exchange. The Arabic sets the word for courting beside the gazelle whose dark eyes suggest the beloved."
+    },
+    "7": {
+      "translation": [
+        "They raised the litters as darkness fell. You saw",
+        "only a star glittering inside a litter."
+      ],
+      "sharh": "Darkness hides the shape of the caravan. Each lit face holds its place in the blackness like a separate star."
+    },
+    "8": {
+      "translation": [
+        "Like ostrich eggs, rocked away into the distance",
+        "by creatures like ostriches striding at speed."
+      ],
+      "sharh": "One bird supplies two comparisons. Its eggs suggest the protected women, its running body the camels that carry them away."
+    },
+    "9": {
+      "translation": [
+        "I shall drive the pale camels to the furthest goal",
+        "to which a frightened or a hopeful man can run."
+      ],
+      "sharh": "Fear sends one traveller in search of protection, hope sends another for a gift. Both can follow the road he is about to take."
+    },
+    "10": {
+      "translation": [
+        "To the chiefs of the sons of Humayd: they",
+        "have become the stars of Madhhij, daughter of Madhhij."
+      ],
+      "sharh": "The stars have moved from the litters to the tribal genealogy. These chiefs make their people visible and give travellers a point to steer by."
+    },
+    "11": {
+      "translation": [
+        "Lions in war: their enemy falls through them.",
+        "Builders of glory: the envious choke on them."
+      ],
+      "sharh": "The open enemy dies in battle. The secret enemy survives, with the family's success lodged like an obstruction in his throat."
+    },
+    "12": {
+      "translation": [
+        "They would never count their graves as lying abroad,",
+        "even if those graves were dug in al-Zabaj."
+      ],
+      "sharh": "Being buried abroad usually means dying unknown. Their names would have arrived even at this distant island before their bodies did."
+    },
+    "13": {
+      "translation": [
+        "They pitched their pavilions on praise's highroad,",
+        "so it became the easiest road to reach them by."
+      ],
+      "sharh": "A camp beside the public road is easy for guests to find. The road leading to this family is what people say about them."
+    },
+    "14": {
+      "translation": [
+        "They lead, and radiant Muhammad leads them,",
+        "proud in upheaval, with his face still bright."
+      ],
+      "sharh": "Muhammad commands people who are leaders themselves. In a crisis his bearing keeps its dignity and his face stays open."
+    },
+    "15": {
+      "translation": [
+        "They set out at dawn for glory. He travelled by night.",
+        "How could the morning traveller catch his lead?"
+      ],
+      "sharh": "The family's early start would normally win it praise. Measuring it against a man who has been riding all night makes the same diligence look late."
+    },
+    "16": {
+      "translation": [
+        "He rose and took the highest rank ahead of them,",
+        "as the sun's station stands above the rest."
+      ],
+      "sharh": "The race becomes a climb. Having already arrived before the others, Muhammad now occupies the highest visible place."
+    },
+    "17": {
+      "translation": [
+        "We came where the earth beneath his shade",
+        "is never dry, the gate of giving never bolted."
+      ],
+      "sharh": "Cool, damp earth makes a traveller welcome before anyone speaks. The open gate promises that the welcome extends to his requests."
+    },
+    "18": {
+      "translation": [
+        "Were there no excellence in the House",
+        "raising it above other houses, no one would make pilgrimage."
+      ],
+      "sharh": "“The House” is the Ka'ba. The pilgrimage supplies his analogy for why one particular door draws travellers from every direction."
+    },
+    "19": {
+      "translation": [
+        "A hero plunging among horses with their tails raised,",
+        "behind the spearpoints, without being sheathed in armour."
+      ],
+      "sharh": "The lifted tails give motion to the mass of horses. The exposed rider can be picked out among the better-protected men around him."
+    },
+    "20": {
+      "translation": [
+        "When he sits in Aswadan's line as a chief,",
+        "his posture gives you Hatim himself among the Hashraj."
+      ],
+      "sharh": "A seated chieftain draws his knees up inside his cloak. Muhammad's bearing makes the poet recognise an earlier model of generosity in his own kin."
+    },
+    "21": {
+      "translation": [
+        "He takes the best of every disposition,",
+        "like Mercury in its mingling nature."
+      ],
+      "sharh": "Medieval astrologers held that Mercury shared the nature of the planet it accompanied. Muhammad draws something good from every possible company."
+    },
+    "22": {
+      "translation": [
+        "By God, what a hand you have: whoever seeks",
+        "the shallows of its great bounty reaches deep water."
+      ],
+      "sharh": "The petitioner plans to wade only at the edge of a gift. Even there he finds himself out of his depth."
+    },
+    "23": {
+      "translation": [
+        "Parting is near. Tomorrow we are travellers,",
+        "conferring in private about the call to leave."
+      ],
+      "sharh": "The impending departure belongs to the speaker this time. Private talk among the travellers prepares the way for his public request for a mount."
+    },
+    "24": {
+      "translation": [
+        "Our journey takes us to the strait on a venture",
+        "that would never have reached so far without Ibn Yusuf."
+      ],
+      "sharh": "The destination is a strait near Constantinople. Ibn Yusuf is what turns a distant intention into a journey that will actually separate him from his host."
+    },
+    "25": {
+      "translation": [
+        "He takes us over the mountains of Sangarius,",
+        "in haste to set us against foreign spearmen."
+      ],
+      "sharh": "The poet follows the expedition beyond the difficult mountain approaches. Speed matters because an encounter awaits on the far side."
+    },
+    "26": {
+      "translation": [
+        "Help me raid the enemy with a mount",
+        "whose belly folds in like a rolled-up letter."
+      ],
+      "sharh": "The first requirement concerns the animal's build. Its belly must tuck up close, as compact as a letter rolled for carrying."
+    },
+    "27": {
+      "translation": [
+        "A bright chestnut, perhaps, to ride into battle",
+        "as though I rode a star on fire."
+      ],
+      "sharh": "The horse is seen from the rider's position. Entering battle on its bright back would feel like riding a burning star."
+    },
+    "28": {
+      "translation": [
+        "Clad in a marking that paints his flanks",
+        "with blood, so you always find him crimsoned."
+      ],
+      "sharh": "A natural coat does the work of both garment and dye. The horse looks bloodstained before he has ever reached the fighting."
+    },
+    "29": {
+      "translation": [
+        "Or one black, pure black, as though",
+        "beneath his armoured rider he wore black leather."
+      ],
+      "sharh": "The second horse has the uniform sheen of prepared black hide. Its coat looks like an outer layer laid over its body."
+    },
+    "30": {
+      "translation": [
+        "Fiery: the whip rouses his rush",
+        "as crosswinds rouse a blaze in arfaj shrubs."
+      ],
+      "sharh": "The comparison concerns the acceleration. A stroke sends the horse forward as suddenly as wind drives a brush fire across dry ground."
+    },
+    "31": {
+      "translation": [
+        "His hoof-falls are light: were he to run",
+        "over the sands of Alij, he would raise no dust."
+      ],
+      "sharh": "Sand is a particularly exacting test of light feet. The imagined absence of a dust cloud makes speed look almost weightless."
+    },
+    "32": {
+      "translation": [
+        "Or a snow-white grey, with a back that lights",
+        "the way behind, like the water's rippling surface."
+      ],
+      "sharh": "Light travels over the moving back as it does over water. The horse leaves a wake of brightness for anyone following it."
+    },
+    "33": {
+      "translation": [
+        "White stockings would vanish, though they reached his chest,",
+        "in a white as bright as a silver armlet."
+      ],
+      "sharh": "A white marking can be recognised only against a darker coat. He imagines exceptionally high stockings and then makes them disappear in the surrounding white."
+    },
+    "34": {
+      "translation": [
+        "He shows a black mane, raven-dark",
+        "against its neighbour, and a turquoise hoof."
+      ],
+      "sharh": "The eye moves from the sharp contrast at the mane down to the coloured hoof. The horse is no longer just an expanse of dazzling white."
+    },
+    "35": {
+      "translation": [
+        "Or a piebald who, the moment he appears,",
+        "offers the eye a sample of every lovely colour."
+      ],
+      "sharh": "Instead of making the patron choose a single colour, he proposes one horse that carries a whole collection of them."
+    },
+    "36": {
+      "translation": [
+        "Delighted, envied by thoroughbreds as he steps",
+        "briskly in the finest suit never woven."
+      ],
+      "sharh": "The colours stay together as he moves. His coat is a complete suit of clothes no weaver can take credit for."
+    },
+    "37": {
+      "translation": [
+        "I would drive him into the thorns of the lances",
+        "and bring him back like a beast scratched by boxthorn."
+      ],
+      "sharh": "The spearpoints become thorns on the way in. On the way back their marks resemble scratches on an animal that has run through a thorn bush."
+    },
+    "38": {
+      "translation": [
+        "And a lean-bellied, powerful mount, half his stock",
+        "among the neighers, half among the brayers."
+      ],
+      "sharh": "A mule enters the pedigree by sound. One branch of the family neighs and the other brays."
+    },
+    "39": {
+      "translation": [
+        "A spirited fellow who lords it over his father",
+        "and declares for the house of al-Dubayb and A'waj."
+      ],
+      "sharh": "The mule chooses its mother's family. It treats a pair of celebrated equine ancestors as if they entitled it to a tribal allegiance."
+    },
+    "40": {
+      "translation": [
+        "Like a man born of a father's brothers",
+        "in Ghafiq and a mother's brothers in Khazraj."
+      ],
+      "sharh": "He explains the mule's preference through a human family in which the mother's kin enjoy greater standing. The joke now has an exact social counterpart."
+    },
+    "41": {
+      "translation": [
+        "No ash-coloured drab: I have never found",
+        "anything to improve the look of that dull coat."
+      ],
+      "sharh": "Ash is what remains when the earlier fire goes out. The poet gives the patron one quite firm instruction about colour."
+    },
+    "42": {
+      "translation": [
+        "Broad across the top of the back: if you covered it",
+        "with streaming quicksilver, it would not quiver."
+      ],
+      "sharh": "Quicksilver registers the slightest tremor. Even a sheet of it, he claims, would ride steadily on that back."
+    },
+    "43": {
+      "translation": [
+        "Its solidly built legs have waded",
+        "through wave upon wave of well-graded curvature."
+      ],
+      "sharh": "The rounded lines of the legs rise one after another like waves. Shape conveys the spring of the animal's movement."
+    },
+    "44": {
+      "translation": [
+        "Your generosity reaches far beyond",
+        "begrudging a pack-saddled beast or a riding horse."
+      ],
+      "sharh": "The two kinds of saddle collect the whole catalogue into one request. Either gift would put the traveller on the road."
+    },
+    "45": {
+      "translation": [
+        "I shall not forget my untroubled days with you",
+        "and the shade of the gentle life I had there."
+      ],
+      "sharh": "The request ends with what he has already received. The mild shade of his stay matters as much as any animal his host might give him."
+    },
+    "46": {
+      "translation": [
+        "I made a home in your bounty and lived",
+        "in its shade, as if I were in Manbij."
+      ],
+      "sharh": "The last place-name, Manbij, is his home town. Its sound recalls the deserted Man'ij of the opening, but this time he knows what it is to be at home."
+    }
+  },
+  "words": {
+    "1.1.6": {
+      "word": "بِمَنعِجِ",
+      "head": "مَنعِج",
+      "meaning": "Man'ij, the valley where the old camp stood."
+    },
+    "1.2.3": {
+      "word": "مُعَرَّجٌ",
+      "head": "مُعَرَّج",
+      "root": "ع ر ج",
+      "meaning": "A stopping-place off the traveller's direct line."
+    },
+    "1.2.4": {
+      "word": "لِمُعَرِّجِ",
+      "head": "مُعَرِّج",
+      "root": "ع ر ج",
+      "meaning": "Someone turning aside to make a halt."
+    },
+    "2.1.2": {
+      "word": "نُؤيٍ",
+      "head": "نُؤي",
+      "root": "ن أ ي",
+      "meaning": "A shallow trench cut round a tent to keep floodwater out."
+    },
+    "2.2.2": {
+      "word": "أَشعَثَ",
+      "head": "أَشعَث",
+      "root": "ش ع ث",
+      "meaning": "A frayed tent peg, its head battered by hammering."
+    },
+    "3.1.1": {
+      "word": "دِمَنٌ",
+      "head": "دِمَن",
+      "root": "د م ن",
+      "meaning": "Dark patches on the ground left by the camp's occupation."
+    },
+    "3.2.4": {
+      "word": "المُنهَجِ",
+      "head": "مُنهَج",
+      "root": "ن ه ج",
+      "meaning": "Worn threadbare through use."
+    },
+    "4.1.5": {
+      "word": "الصِّبا",
+      "root": "ص ب و",
+      "meaning": "The season of youth and its love affairs."
+    },
+    "4.2.4": {
+      "word": "صَبابَةً",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, consuming longing."
+    },
+    "5.2.2": {
+      "word": "طُرَّتَي",
+      "head": "طُرَّة",
+      "root": "ط ر ر",
+      "meaning": "A woven border. The poet gives time the two borders of a garment."
+    },
+    "5.2.5": {
+      "word": "مُدَبَّجِ",
+      "head": "مُدَبَّج",
+      "root": "د ب ج",
+      "meaning": "Embroidered or figured in several colours."
+    },
+    "6.1.3": {
+      "word": "داعِيَةِ",
+      "head": "داعِيَة",
+      "root": "د ع و",
+      "meaning": "A summons or first indication that something is about to happen."
+    },
+    "6.2.4": {
+      "word": "الأَدعَجِ",
+      "head": "أَدعَج",
+      "root": "د ع ج",
+      "meaning": "Large-eyed, with deeply black pupils."
+    },
+    "7.1.2": {
+      "word": "الهَوادِجَ",
+      "head": "هَوادِج",
+      "root": "ه د ج",
+      "meaning": "Covered litters mounted on camels."
+    },
+    "7.1.3": {
+      "word": "مُعتِمينَ",
+      "head": "أَعتَمَ",
+      "root": "ع ت م",
+      "meaning": "To enter or set out in the darkness after nightfall."
+    },
+    "8.1.2-3": {
+      "word": "بَيضاتِ النَّعامِ",
+      "head": "بَيضات النَّعام",
+      "meaning": "“Ostrich eggs” evoke fair skin protected from exposure."
+    },
+    "8.2.4": {
+      "word": "الهُدَّجِ",
+      "head": "هُدَّج",
+      "root": "ه د ج",
+      "meaning": "Striding fast with a swaying gait, said here of ostriches."
+    },
+    "9.1.2": {
+      "word": "العيسَ",
+      "head": "العيس",
+      "root": "ع ي س",
+      "meaning": "Pale camels with a tinge of reddish colour."
+    },
+    "9.2.5": {
+      "word": "مُرتَجِ",
+      "head": "اِرتَجى",
+      "root": "ر ج و",
+      "meaning": "To seek something hoped for, here a patron's gift."
+    },
+    "10.1.2": {
+      "word": "سَراةِ",
+      "head": "سَراة",
+      "root": "س ر و",
+      "meaning": "The leading men of a people."
+    },
+    "10.2.3": {
+      "word": "مَذحِجِ",
+      "head": "مَذحِج",
+      "meaning": "Madhhij, a major South Arabian tribal grouping."
+    },
+    "11.1.5": {
+      "word": "رَدٍ",
+      "root": "ر د ي",
+      "meaning": "Brought to ruin or death."
+    },
+    "11.2.5": {
+      "word": "شَجي",
+      "head": "شَجٍ",
+      "root": "ش ج و",
+      "meaning": "Choked with grief or vexation."
+    },
+    "12.2.3": {
+      "word": "مَضروحَةٌ",
+      "head": "مَضروح",
+      "root": "ض ر ح",
+      "meaning": "Dug into the ground, of a grave."
+    },
+    "12.2.4": {
+      "word": "بِالزَّأبَجِ",
+      "head": "الزَّأبَج",
+      "meaning": "Al-Zabaj, a distant island realm in the eastern seas of medieval geography."
+    },
+    "13.1.2": {
+      "word": "بِقارِعَةِ",
+      "head": "قارِعَة",
+      "root": "ق ر ع",
+      "meaning": "The much-travelled main roadway."
+    },
+    "13.1.4": {
+      "word": "قِبابَهُم",
+      "head": "قِباب",
+      "root": "ق ب ب",
+      "meaning": "High pavilions or tents associated with the chiefs of a camp."
+    },
+    "14.2.2": {
+      "word": "أَبلَخَ",
+      "head": "أَبلَخ",
+      "root": "ب ل خ",
+      "meaning": "Proud and imposing in bearing."
+    },
+    "14.2.4": {
+      "word": "الهَزاهِزِ",
+      "head": "هَزاهِز",
+      "root": "ه ز ز",
+      "meaning": "Shocks or upheavals, especially those of war."
+    },
+    "15.1.2": {
+      "word": "وَأَدلَجَ",
+      "head": "أَدلَجَ",
+      "root": "د ل ج",
+      "meaning": "To travel by night and gain a start on the dawn traveller."
+    },
+    "15.2.3": {
+      "word": "بِشَأوِ",
+      "head": "شَأو",
+      "root": "ش أ و",
+      "meaning": "The lead a competitor has opened up."
+    },
+    "16.2.2": {
+      "word": "وَبُرجُ",
+      "head": "بُرج",
+      "root": "ب ر ج",
+      "meaning": "A celestial station, here an image for high rank."
+    },
+    "17.1.6": {
+      "word": "أَفيائِهِ",
+      "head": "أَفياء",
+      "root": "ف ي ء",
+      "meaning": "Shadows or shaded spaces, originally the returning shade after noon."
+    },
+    "17.2.5": {
+      "word": "بِمُرتَجِ",
+      "head": "مُرتَج",
+      "root": "ر ت ج",
+      "meaning": "Shut fast or bolted."
+    },
+    "18.1.1": {
+      "word": "وَالبَيتُ",
+      "head": "البَيت",
+      "root": "ب ي ت",
+      "meaning": "The House, the Ka'ba in Mecca to which pilgrims travel."
+    },
+    "18.2.5": {
+      "word": "يُحجَجِ",
+      "head": "حُجَّ",
+      "root": "ح ج ج",
+      "meaning": "To be visited on pilgrimage."
+    },
+    "19.1.5": {
+      "word": "شَوائِلٌ",
+      "head": "شَوائِل",
+      "root": "ش و ل",
+      "meaning": "Horses lifting their tails."
+    },
+    "19.2.5": {
+      "word": "مُدَجَّجِ",
+      "head": "مُدَجَّج",
+      "root": "د ج ج",
+      "meaning": "Fully equipped and protected with armour."
+    },
+    "20.1.2": {
+      "word": "اِحتَبى",
+      "root": "ح ب و",
+      "meaning": "To sit with the knees drawn up, held by a cloak or the arms."
+    },
+    "20.1.4": {
+      "word": "أَسوَدانَ",
+      "head": "أَسوَدان",
+      "meaning": "Aswadan, an ancestor in the Tayy genealogy invoked here."
+    },
+    "20.2.3": {
+      "word": "حاتِمٍ",
+      "head": "حاتِم",
+      "meaning": "Hatim al-Ta'i, proverbial for hospitality and generosity."
+    },
+    "21.2.1": {
+      "word": "كَعُطارِدٍ",
+      "head": "عُطارِد",
+      "meaning": "Mercury, said by astrologers to share the nature of neighbouring planets."
+    },
+    "21.2.4": {
+      "word": "المُتَمَزِّجِ",
+      "head": "مُتَمَزِّج",
+      "root": "م ز ج",
+      "meaning": "Blending or taking on a mixture of qualities."
+    },
+    "22.2.1": {
+      "word": "ضَحضاحَ",
+      "head": "ضَحضاح",
+      "root": "ض ح ض",
+      "meaning": "Shallow water, here the least part of a gift."
+    },
+    "22.2.4": {
+      "word": "يُلَجِّجِ",
+      "head": "لَجَّجَ",
+      "root": "ل ج ج",
+      "meaning": "To enter deep water."
+    },
+    "23.1.4": {
+      "word": "سَفرٌ",
+      "head": "سَفر",
+      "root": "س ف ر",
+      "meaning": "A company of travellers, a collective noun."
+    },
+    "23.2.5": {
+      "word": "نَنتَجي",
+      "head": "اِنتَجى",
+      "root": "ن ج و",
+      "meaning": "To confer privately."
+    },
+    "24.1.4": {
+      "word": "الخَليجِ",
+      "head": "الخَليج",
+      "meaning": "The strait on the approach to Constantinople in al-Sayrafi's note."
+    },
+    "24.2.2-3": {
+      "word": "اِبنُ يوسُفَ",
+      "head": "اِبن يوسُف",
+      "meaning": "Ibn Yusuf, Abu Sa'id Muhammad, associated with the Byzantine frontier."
+    },
+    "25.1.3": {
+      "word": "صاغِرَةَ",
+      "head": "صاغِرَة",
+      "meaning": "Sangarius, a region in Byzantine territory on the line of the expedition."
+    },
+    "25.2.4": {
+      "word": "الأَعلُجِ",
+      "head": "أَعلُج",
+      "root": "ع ل ج",
+      "meaning": "A period term for foreign fighting men, applied here to Byzantine opponents."
+    },
+    "26.1.5": {
+      "word": "بِمُنطَوٍ",
+      "head": "مُنطَوٍ",
+      "root": "ط و ي",
+      "meaning": "Tucked up in the belly, a desirable feature of the mount."
+    },
+    "26.2.4": {
+      "word": "المُدرَجِ",
+      "head": "مُدرَج",
+      "root": "د ر ج",
+      "meaning": "Rolled up, as a letter or scroll."
+    },
+    "27.1.2": {
+      "word": "بِأَشقَرَ",
+      "head": "أَشقَر",
+      "root": "ش ق ر",
+      "meaning": "A chestnut horse with a reddish coat."
+    },
+    "27.1.5": {
+      "word": "الوَغى",
+      "root": "و غ ي",
+      "meaning": "Battle, originally the noise of fighting."
+    },
+    "28.1.2": {
+      "word": "شِيَةً",
+      "head": "شِيَة",
+      "root": "و ش ي",
+      "meaning": "A coloured marking in an animal's coat."
+    },
+    "28.2.5": {
+      "word": "مُضَرَّجِ",
+      "head": "مُضَرَّج",
+      "root": "ض ر ج",
+      "meaning": "Stained a deep red, often with blood."
+    },
+    "29.1.2": {
+      "word": "أَدهَمٍ",
+      "head": "أَدهَم",
+      "root": "د ه م",
+      "meaning": "A black horse."
+    },
+    "29.2.4": {
+      "word": "بِيَرَندَجِ",
+      "head": "يَرَندَج",
+      "meaning": "Yarandaj, soft black leather used in clothing or footwear."
+    },
+    "30.1.5": {
+      "word": "شُؤبوبِهِ",
+      "head": "شُؤبوب",
+      "root": "ش أ ب",
+      "meaning": "A sudden burst of speed, like a squall of rain."
+    },
+    "30.2.2": {
+      "word": "الجَنائِبِ",
+      "head": "جَنائِب",
+      "root": "ج ن ب",
+      "meaning": "Winds that drive and fan the fire."
+    },
+    "30.2.5": {
+      "word": "العَرفَجِ",
+      "head": "عَرفَج",
+      "root": "ع ر ف ج",
+      "meaning": "Arfaj, a desert shrub that catches fire readily."
+    },
+    "31.2.3": {
+      "word": "عالِجٍ",
+      "head": "عالِج",
+      "meaning": "Alij, an extensive Arabian sand tract."
+    },
+    "31.2.5": {
+      "word": "يُرهِجِ",
+      "head": "أَرهَجَ",
+      "root": "ر ه ج",
+      "meaning": "To raise a cloud of dust."
+    },
+    "32.1.3": {
+      "word": "يَقَقٍ",
+      "head": "يَقَق",
+      "root": "ي ق ق",
+      "meaning": "Brilliant or immaculate white."
+    },
+    "32.2.3": {
+      "word": "اللُّجَّةِ",
+      "head": "اللُّجَّة",
+      "root": "ل ج ج",
+      "meaning": "A deep expanse of water."
+    },
+    "33.1.2": {
+      "word": "الحُجولُ",
+      "head": "حُجول",
+      "root": "ح ج ل",
+      "meaning": "White stockings or markings on a horse's lower legs."
+    },
+    "33.1.5": {
+      "word": "لَبانَهُ",
+      "head": "لَبان",
+      "root": "ل ب ن",
+      "meaning": "The front or breast of a horse."
+    },
+    "33.2.4": {
+      "word": "كَالدُّملُجِ",
+      "head": "دُملُج",
+      "root": "د م ل ج",
+      "meaning": "A polished armlet worn on the upper arm."
+    },
+    "34.1.4": {
+      "word": "مُتَغَربِبٍ",
+      "head": "مُتَغَربِب",
+      "root": "غ ر ب",
+      "meaning": "Raven-black."
+    },
+    "34.2.4": {
+      "word": "فَيروزَجي",
+      "head": "فَيروزَجيّ",
+      "meaning": "Turquoise-coloured."
+    },
+    "35.1.2": {
+      "word": "أَبلَقٍ",
+      "head": "أَبلَق",
+      "root": "ب ل ق",
+      "meaning": "A piebald horse with contrasting patches."
+    },
+    "35.2.5": {
+      "word": "بِنَموذَجِ",
+      "head": "نَموذَج",
+      "meaning": "A specimen or swatch of a colour."
+    },
+    "36.1.1": {
+      "word": "جَذلانَ",
+      "head": "جَذلان",
+      "root": "ج ذ ل",
+      "meaning": "Exuberant and full of spirits."
+    },
+    "36.2.1": {
+      "word": "عَنَقاً",
+      "head": "عَنَق",
+      "root": "ع ن ق",
+      "meaning": "A brisk, long-striding gait."
+    },
+    "37.2.1": {
+      "word": "كَالسِّمعِ",
+      "head": "السِّمع",
+      "root": "س م ع",
+      "meaning": "Sim', a wild animal described in traditional zoology as the offspring of a wolf and a hyena."
+    },
+    "37.2.5": {
+      "word": "العَوسَجِ",
+      "head": "العَوسَج",
+      "root": "ع س ج",
+      "meaning": "A thorny desert boxthorn."
+    },
+    "38.1.1": {
+      "word": "وَأَقَبَّ",
+      "head": "أَقَبّ",
+      "root": "ق ب ب",
+      "meaning": "Tucked up about the belly."
+    },
+    "38.2.4": {
+      "word": "لِلشُّحَّجِ",
+      "head": "الشُّحَّج",
+      "root": "ش ح ج",
+      "meaning": "Braying beasts. The family claim points to the mule's donkey ancestry."
+    },
+    "39.2.3": {
+      "word": "الضُّبَيبِ",
+      "head": "الضُّبَيب",
+      "meaning": "Al-Dubayb, a celebrated horse of Hassan ibn Hanzala al-Ta'i."
+    },
+    "39.2.4": {
+      "word": "وَأَعوَجِ",
+      "head": "أَعوَج",
+      "meaning": "A'waj, a famous stallion and ancestor of prized Arabian horses."
+    },
+    "40.1.2": {
+      "word": "المُذَرَّعِ",
+      "head": "مُذَرَّع",
+      "root": "ذ ر ع",
+      "meaning": "Someone whose mother has the more distinguished ancestry."
+    },
+    "40.2.2": {
+      "word": "غافِقٍ",
+      "head": "غافِق",
+      "meaning": "Ghafiq, an Azd tribe on the father's side of the comparison."
+    },
+    "40.2.5": {
+      "word": "الخَزرَجِ",
+      "head": "الخَزرَج",
+      "meaning": "Khazraj, one of the two principal Arab tribes of Medina, here the mother's kin."
+    },
+    "41.1.2": {
+      "word": "دَيزَجٌ",
+      "head": "دَيزَج",
+      "meaning": "Dayzaj, a dull, mixed or ash-coloured coat. The term is Persian."
+    },
+    "41.2.4": {
+      "word": "رُواءِ",
+      "head": "رُواء",
+      "root": "ر و ي",
+      "meaning": "Outward appearance or good looks."
+    },
+    "42.1.3": {
+      "word": "المَتنِ",
+      "head": "مَتن",
+      "root": "م ت ن",
+      "meaning": "The upper surface of an animal's back."
+    },
+    "42.2.1": {
+      "word": "بِالزِّئبَقِ",
+      "head": "زِئبَق",
+      "meaning": "Quicksilver, liquid mercury, which moves at the slightest touch."
+    },
+    "43.2.2": {
+      "word": "تَحنيبٍ",
+      "head": "تَحنيب",
+      "root": "ح ن ب",
+      "meaning": "A strong, bowed curve in the limbs of a horse."
+    },
+    "43.2.4": {
+      "word": "مُدَرَّجِ",
+      "head": "مُدَرَّج",
+      "root": "د ر ج",
+      "meaning": "Rising or falling in successive degrees."
+    },
+    "44.2.4": {
+      "word": "بِموكَفٍ",
+      "head": "موكَف",
+      "root": "و ك ف",
+      "meaning": "A beast fitted with a pack saddle."
+    },
+    "44.2.6": {
+      "word": "مُسرَجِ",
+      "head": "مُسرَج",
+      "root": "س ر ج",
+      "meaning": "A horse fitted with a riding saddle."
+    },
+    "45.1.5": {
+      "word": "مُهَذَّباً",
+      "head": "مُهَذَّب",
+      "root": "ه ذ ب",
+      "meaning": "Refined or free of roughness, here a time free of trouble."
+    },
+    "45.2.5": {
+      "word": "سَجسَجِ",
+      "head": "سَجسَج",
+      "root": "س ج ج",
+      "meaning": "Mild and equable, neither hot nor cold."
+    },
+    "46.1.3": {
+      "word": "أَوطَنتُها",
+      "head": "أَوطَنَ",
+      "root": "و ط ن",
+      "meaning": "To make a place one's home."
+    },
+    "46.2.4": {
+      "word": "مَنبِجِ",
+      "head": "مَنبِج",
+      "meaning": "Manbij, al-Buhturi's home town in northern Syria."
+    }
+  }
+}

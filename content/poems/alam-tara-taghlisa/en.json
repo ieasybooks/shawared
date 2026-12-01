@@ -1,0 +1,775 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Have you seen spring on its way before dawn?",
+  "intro": "Al-Buhturi celebrates the naval commander Ahmad ibn Dinar and his ship al-Maymun in an engagement with the Byzantines. Al-Sayrafi cautions that the verses give too little evidence to identify a particular historical battle. The spring meadows spread like carpets and the ship wraps itself in another figured cloth as it heels in a haze of death. By the end the enemy commander has a vessel of his own, reduced in the description to a few pieces of wood.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Have you seen spring on its way before dawn,",
+        "and the figured cloth it wove and spread across the gardens?"
+      ],
+      "sharh": "Spring has been at work before the observer is awake. The patterns visible at daybreak look as if someone had spent the night making them."
+    },
+    "2": {
+      "translation": [
+        "How quickly winter turned and went without a halt,",
+        "slipping away like someone frightened and disguised."
+      ],
+      "sharh": "One season arrives at work early and the other slips out in disguise. The figure explains how the weather could change almost without a witness."
+    },
+    "3": {
+      "translation": [
+        "We passed Bityas. It was like",
+        "lengths of patterned Yemeni cloth or carpets of Abqar."
+      ],
+      "sharh": "The observer is now moving across a specific place. Long strips of cloth and great carpets give two ways of seeing its bands of colour from the road."
+    },
+    "4": {
+      "translation": [
+        "Raindrops falling there, when rain bends",
+        "towards it, are like pearls rolling down."
+      ],
+      "sharh": "The broad carpets resolve into individual bright drops. The pearls are in motion, seen at the moment of descent."
+    },
+    "5": {
+      "translation": [
+        "Among purple-red blossoms",
+        "runs a green watered pattern from the meadow."
+      ],
+      "sharh": "The greenery passes through red like the watered pattern in a blade. A material associated with the later battle appears here in the quiet of the meadow."
+    },
+    "6": {
+      "translation": [
+        "When dew comes to it in the morning, the tips sway",
+        "under scattered pearls and jewels."
+      ],
+      "sharh": "The analogy gives dew an actual weight. The stems bend as if someone had just scattered jewels over their tips."
+    },
+    "7": {
+      "translation": [
+        "When the sun faces it, its light is sent back",
+        "by the polish of the flowering chamomile."
+      ],
+      "sharh": "The flowers do more than receive illumination. Their white faces send it back like newly polished surfaces."
+    },
+    "8": {
+      "translation": [
+        "When wind bends it, I call it a backward glance",
+        "from Alwa in her saffron, safflower-dyed dress."
+      ],
+      "sharh": "Motion makes the leap from meadow to woman possible. The bending flowers briefly wear Alwa's clothes and turn with her gesture."
+    },
+    "9": {
+      "translation": [
+        "My life for what she showed us at parting,",
+        "and what she kept within her dark, striped cloth."
+      ],
+      "sharh": "His devotion extends equally to the visible farewell and to what the garment withheld. Sight, so richly rewarded in the landscape, now meets a limit."
+    },
+    "10": {
+      "translation": [
+        "Between us came the distance of countries and our driving",
+        "lean horses, drawn thin as reins."
+      ],
+      "sharh": "Separation has been made by real travel. The horses that carry him away have grown almost as narrow as the straps on their bridles."
+    },
+    "11": {
+      "translation": [
+        "When we stepped across the Tigris, love broke off.",
+        "Only the backward glance of memory remained,"
+      ],
+      "sharh": "A river crossing marks the change. After it, looking back is an act of memory as much as a turn of the head."
+    },
+    "12": {
+      "translation": [
+        "and a passing longing that keeps stirring us",
+        "for Syria’s nomads and townspeople."
+      ],
+      "sharh": "Longing reaches past a single woman to the people of home. The two ways of living, settled and pastoral, between them fill out Syria."
+    },
+    "13": {
+      "translation": [
+        "Through Ahmad we found the times praiseworthy.",
+        "The rough heights of our quest became level ground."
+      ],
+      "sharh": "Ahmad's name echoes the Arabic verb for finding something worthy of praise. Through him a difficult journey has become a walk over level ground."
+    },
+    "14": {
+      "translation": [
+        "When this man pours into glory's field he fills it,",
+        "and when he gives for honour's sake he gives abundantly."
+      ],
+      "sharh": "The verb for a field filling with water carries the generosity of the spring landscape into the portrait of Ahmad."
+    },
+    "15": {
+      "translation": [
+        "You would think the brilliant stars had become the qualities",
+        "of a radiant man of the purest Persian stock."
+      ],
+      "sharh": "The bright stars become character traits. The mention of Persian ancestry prepares for the later encounter between the “son of Khosrow” and the “son of Caesar”."
+    },
+    "16": {
+      "translation": [
+        "He is rain running down in gifts and largesse",
+        "upon you. Take from the downpour, or leave it."
+      ],
+      "sharh": "The choice belongs entirely to the recipient. The rain will go on falling whether a particular man chooses to collect it or not."
+    },
+    "17": {
+      "translation": [
+        "When he took command of the sea, generosity his twin,",
+        "the sea found itself amid seas of his nature."
+      ],
+      "sharh": "A naval appointment gives the sea a commander. The old metaphor for generosity then surrounds that literal sea with others larger than itself."
+    },
+    "18": {
+      "translation": [
+        "He added uncommon courage to his planning.",
+        "Only a brave man who can plan has true resolve."
+      ],
+      "sharh": "Courage makes the plan executable and judgement makes the action worth taking. Command depends on their being present in the same person."
+    },
+    "19": {
+      "translation": [
+        "When they crowd him with spears, their points shatter",
+        "in the breast of a full-grown lion."
+      ],
+      "sharh": "The spearheads suffer the damage they were meant to inflict. Ahmad stays in place while the weapons break against him."
+    },
+    "20": {
+      "translation": [
+        "You went out at dawn on al-Maymun. In truth",
+        "the Fortunate sailed beneath the Victorious."
+      ],
+      "sharh": "Al-Maymun means “the fortunate”. The second half reads almost like an inscription fitting a named vessel to its commander."
+    },
+    "21": {
+      "translation": [
+        "It showed its two flanks and passed, as though",
+        "it looked out from the neck of a famous stallion."
+      ],
+      "sharh": "The hull takes on flanks and the rising prow a horse's neck. The poet describes the ship in terms a rider would immediately recognise."
+    },
+    "22": {
+      "translation": [
+        "When the sailor thunders from his raised station,",
+        "you see a preacher at the summit of a pulpit."
+      ],
+      "sharh": "The crew's attention gives the sailor something of a preacher's authority. His station provides the height, his command the carrying voice."
+    },
+    "23": {
+      "translation": [
+        "They lower their eyes before the captain,",
+        "and over the ranks before their high commander."
+      ],
+      "sharh": "The sailors give their captain the deference a great commander receives before the ranks in attendance. The image carries the order of a court onto the deck."
+    },
+    "24": {
+      "translation": [
+        "When the south wind blows hard against it, there rise",
+        "the two wings of an eagle flying in the midday sky."
+      ],
+      "sharh": "The wind that fills the sail also supplies the bird's means of flight. The comparisons change with the aspect the vessel presents."
+    },
+    "25": {
+      "translation": [
+        "When it heels over in a haze of death, you would think",
+        "it wrapped itself in the folds of a figured cloak."
+      ],
+      "sharh": "As the ship heels, the haze of battle wraps it in a cloak like the figured textiles at the opening. The reciter’s “death” anticipates the cups that the fighters drink in the next line. The printed “water” makes the cloak out of spray."
+    },
+    "26": {
+      "translation": [
+        "Around you ride men who drink with danger,",
+        "passing death's cups, armoured and unarmoured alike."
+      ],
+      "sharh": "Drinking together becomes an image for accepting danger together. The protection each man wears makes no difference to the shared cup."
+    },
+    "27": {
+      "translation": [
+        "Death turns wherever their hands turn",
+        "when they draw the edge of hard steel."
+      ],
+      "sharh": "The line follows only the turn of a wrist. Death keeps precisely the same direction when those hands bring out the blades."
+    },
+    "28": {
+      "translation": [
+        "When they discharge fire, their volley stops",
+        "only at scorched flesh smoking on the air."
+      ],
+      "sharh": "The battle reaches another sense. The poet describes the aftermath through smoke and the smell left by the fire."
+    },
+    "29": {
+      "translation": [
+        "You drove them into the ruddy-bearded men, before whom",
+        "blows kindled as fiercely as a blaze."
+      ],
+      "sharh": "The Byzantine force is first seen by a single collective feature. Between the two sides the exchange of blows looks like a bank of fire."
+    },
+    "30": {
+      "translation": [
+        "They drive a fleet whose vessels look",
+        "like summer clouds, some dry and others full of rain."
+      ],
+      "sharh": "Distance makes the different hulls appear as separate bodies of cloud. Both full and empty-looking shapes belong to the formation."
+    },
+    "31": {
+      "translation": [
+        "The noise of the sea between their spears",
+        "as they cross is the answering gurgle of an old camel."
+      ],
+      "sharh": "An old camel's throat produces a low, recurring rumble. That inland sound supplies a voice for the water churning between the fleets."
+    },
+    "32": {
+      "translation": [
+        "You bring the two advancing lines together, as though",
+        "joining the necks of wild beasts in flight."
+      ],
+      "sharh": "He commands the point of contact between two moving forces. The comparison gives some sense of their instinctive resistance to being pulled together."
+    },
+    "33": {
+      "translation": [
+        "You held your ground till battle cleared to reveal",
+        "severed necks among them and heads sent flying."
+      ],
+      "sharh": "He holds still while the picture around him is in violent motion. Only after it clears can the outcome be read."
+    },
+    "34": {
+      "translation": [
+        "At a time when no dust blew on the east wind,",
+        "no ground met the fighter as he fell sideways."
+      ],
+      "sharh": "The absence of dust might make this an unusually clear battle. The absence of solid ground makes a fall much more final."
+    },
+    "35": {
+      "translation": [
+        "You were the son of Khosrow before that and after,",
+        "quite able to crack the rock of Caesar's son."
+      ],
+      "sharh": "Two dynastic titles stand for opposing historical powers. The point concerns Ahmad's ancestry and the opponent's defences rather than a literal meeting of two sovereigns."
+    },
+    "36": {
+      "translation": [
+        "You mixed him a draught of instant death. He loathed it",
+        "and flew away on nailed palm-wood planks."
+      ],
+      "sharh": "The fleeing commander rejects the fatal drink. His ship loses the dignity of a name and even of a shape. It is only boards held together."
+    },
+    "37": {
+      "translation": [
+        "He went, a client of the wind, grateful",
+        "to it. Anyone shown a kindness gives thanks."
+      ],
+      "sharh": "The wind has become the fugitive's patron. The proverb about repaying kindness is perfectly civil and, in this setting, deeply embarrassing."
+    },
+    "38": {
+      "translation": [
+        "When the swell kept him from seeing as far as he wished,",
+        "he cast a narrow-eyed glance down the slope of the wave."
+      ],
+      "sharh": "The changing height of the water governs what the fugitive can see. The frightened sideways look is almost the only movement left to him."
+    },
+    "39": {
+      "translation": [
+        "He caught at the great land at last, after",
+        "swift-running death had all but hunted him down."
+      ],
+      "sharh": "The commander of a fleet ends up clutching land. Death remains the quicker animal in the hunting comparison."
+    },
+    "40": {
+      "translation": [
+        "Whenever we climb by your good fortune we reach",
+        "the heights. When we seek victory by your sword we win."
+      ],
+      "sharh": "The closing “we” draws his companions into the victory. Ascent, first a feature of the ship's movement, is now their shared good fortune."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "تَغليسَ",
+      "head": "تَغليس",
+      "root": "غ ل س",
+      "meaning": "Setting out while it is still dark before dawn."
+    },
+    "1.2.4": {
+      "word": "وَشيِ",
+      "head": "وَشي",
+      "root": "و ش ي",
+      "meaning": "A coloured pattern woven into fabric."
+    },
+    "2.2.1": {
+      "word": "تَسَلُّلَ",
+      "head": "تَسَلُّل",
+      "root": "س ل ل",
+      "meaning": "A stealthy departure."
+    },
+    "2.2.4": {
+      "word": "المُتَنَكِّرِ",
+      "head": "مُتَنَكِّر",
+      "root": "ن ك ر",
+      "meaning": "Disguised to evade recognition."
+    },
+    "3.1.3": {
+      "word": "بِطياسَ",
+      "head": "بِطياس",
+      "meaning": "Bityas, a locality near Aleppo."
+    },
+    "3.2.1-2": {
+      "word": "سَبائِبُ عَصبٍ",
+      "head": "سَبائِب عَصب",
+      "meaning": "“Lengths of asb” are pieces of a patterned Yemeni fabric."
+    },
+    "3.2.5": {
+      "word": "عَبقَرِ",
+      "head": "عَبقَر",
+      "meaning": "Abqar, a legendary place associated with the jinn and extraordinary craftsmanship."
+    },
+    "4.1.3": {
+      "word": "القَطرِ",
+      "head": "قَطر",
+      "root": "ق ط ر",
+      "meaning": "Rain, especially as individual drops."
+    },
+    "4.2.4": {
+      "word": "المُتَحَدِّرِ",
+      "head": "مُتَحَدِّر",
+      "root": "ح د ر",
+      "meaning": "Rolling or streaming downhill."
+    },
+    "5.1.4": {
+      "word": "النَّورِ",
+      "head": "نَور",
+      "root": "ن و ر",
+      "meaning": "Blossom, pronounced differently from the Arabic word for light."
+    },
+    "5.2.2": {
+      "word": "بِإِفرِندٍ",
+      "head": "إِفرِند",
+      "meaning": "The watered figure or grain visible in a well-made blade."
+    },
+    "6.1.3": {
+      "word": "النَّدى",
+      "head": "نَدى",
+      "root": "ن د ي",
+      "meaning": "Dew settling on plants in the morning."
+    },
+    "6.2.4": {
+      "word": "نَثيرٍ",
+      "head": "نَثير",
+      "root": "ن ث ر",
+      "meaning": "Scattered loosely like separate beads."
+    },
+    "7.2.2": {
+      "word": "صِقالُ",
+      "head": "صِقال",
+      "root": "ص ق ل",
+      "meaning": "The reflective polish of a surface."
+    },
+    "7.2.3": {
+      "word": "الأُقحُوانِ",
+      "head": "أُقحُوان",
+      "root": "ق ح و",
+      "meaning": "Chamomile or a similar white daisy-like flower."
+    },
+    "8.2.1": {
+      "word": "لِعَلوَةَ",
+      "head": "عَلوَة",
+      "meaning": "Alwa, the beloved named in a number of al-Buhturi's poems."
+    },
+    "8.2.3": {
+      "word": "جادِيِّها",
+      "head": "جادِيّ",
+      "root": "ج د ي",
+      "meaning": "Saffron, or a garment dyed with it."
+    },
+    "8.2.4": {
+      "word": "المُتَعَصفِرِ",
+      "head": "مُتَعَصفِر",
+      "root": "ع ص ف ر",
+      "meaning": "Dyed with safflower."
+    },
+    "9.2.4": {
+      "word": "الأَتحَمِيِّ",
+      "head": "أَتحَمِيّ",
+      "meaning": "Athami, a dark-coloured fabric or mantle."
+    },
+    "9.2.5": {
+      "word": "المُسَيَّرِ",
+      "head": "مُسَيَّر",
+      "root": "س ي ر",
+      "meaning": "Marked with stripes."
+    },
+    "10.1.5": {
+      "word": "وَنَصُّنا",
+      "head": "نَصّ",
+      "root": "ن ص ص",
+      "meaning": "Driving a mount at its utmost speed."
+    },
+    "10.2.1": {
+      "word": "سَواهِمَ",
+      "head": "سَواهِم",
+      "root": "س ه م",
+      "meaning": "Lean mounts drawn by the journey."
+    },
+    "11.1.3": {
+      "word": "دِجلَةَ",
+      "head": "دِجلَة",
+      "meaning": "The Tigris, the river running through Baghdad."
+    },
+    "11.1.4": {
+      "word": "اِنصَرَمَ",
+      "root": "ص ر م",
+      "meaning": "To be severed or brought to an end."
+    },
+    "12.2.1": {
+      "word": "لِبادينَ",
+      "head": "بادين",
+      "root": "ب د و",
+      "meaning": "People living in the open country or desert."
+    },
+    "12.2.5": {
+      "word": "وَحُضَّرِ",
+      "head": "حُضَّر",
+      "root": "ح ض ر",
+      "meaning": "Settled inhabitants of villages and towns."
+    },
+    "13.1.1": {
+      "word": "بِأَحمَدَ",
+      "head": "أَحمَد",
+      "meaning": "Ahmad ibn Dinar ibn Abd Allah, a naval commander in Abbasid service."
+    },
+    "13.1.2": {
+      "word": "أَحمَدنا",
+      "head": "أَحمَدَ",
+      "root": "ح م د",
+      "meaning": "To find something praiseworthy, echoing the name Ahmad."
+    },
+    "14.1.7": {
+      "word": "يَحتَفِل",
+      "head": "اِحتَفَلَ",
+      "root": "ح ف ل",
+      "meaning": "To fill up or brim, as a riverbed with floodwater."
+    },
+    "14.2.5": {
+      "word": "المَكارِمِ",
+      "head": "مَكارِم",
+      "root": "ك ر م",
+      "meaning": "Deeds that earn public honour."
+    },
+    "15.2.1": {
+      "word": "لِأَبلَجَ",
+      "head": "أَبلَج",
+      "root": "ب ل ج",
+      "meaning": "Bright-faced or radiant."
+    },
+    "15.2.3": {
+      "word": "سِرِّ",
+      "head": "سِرّ",
+      "root": "س ر ر",
+      "meaning": "The choicest or purest part of a lineage."
+    },
+    "16.2.4": {
+      "word": "صَيِّبِ",
+      "head": "صَيِّب",
+      "root": "ص و ب",
+      "meaning": "A downpour."
+    },
+    "16.2.7": {
+      "word": "ذَرِ",
+      "head": "ذَر",
+      "root": "و ذ ر",
+      "meaning": "Leave it or let it alone."
+    },
+    "17.1.5": {
+      "word": "صِنوُهُ",
+      "head": "صِنو",
+      "root": "ص ن و",
+      "meaning": "A twin, close counterpart or shoot from the same root."
+    },
+    "17.2.6": {
+      "word": "أَبحُرِ",
+      "head": "أَبحُر",
+      "root": "ب ح ر",
+      "meaning": "Seas, imagined as separate expanses of generosity."
+    },
+    "18.1.3": {
+      "word": "التَّدبيرِ",
+      "head": "تَدبير",
+      "root": "د ب ر",
+      "meaning": "Planning that takes consequences into account."
+    },
+    "18.2.2": {
+      "word": "عَزمَ",
+      "head": "عَزم",
+      "root": "ع ز م",
+      "meaning": "Resolution that carries a plan into action."
+    },
+    "19.1.2": {
+      "word": "شَجَروهُ",
+      "head": "شَجَرَ",
+      "root": "ش ج ر",
+      "meaning": "To press someone with crossing spears."
+    },
+    "19.2.1": {
+      "word": "عَوامِلُها",
+      "head": "عَوامِل",
+      "root": "ع م ل",
+      "meaning": "The working ends of spear shafts behind the heads."
+    },
+    "19.2.5": {
+      "word": "غَضَنفَرِ",
+      "head": "غَضَنفَر",
+      "root": "غ ض ن ف ر",
+      "meaning": "A massive, powerful lion."
+    },
+    "20.1.3": {
+      "word": "المَيمونِ",
+      "head": "المَيمون",
+      "meaning": "Al-Maymun, the name of Ahmad's vessel, meaning fortunate."
+    },
+    "20.2.5": {
+      "word": "المُظَفَّرِ",
+      "head": "مُظَفَّر",
+      "root": "ظ ف ر",
+      "meaning": "Granted victory."
+    },
+    "21.1.2": {
+      "word": "بِعِطفَيهِ",
+      "head": "عِطفان",
+      "root": "ع ط ف",
+      "meaning": "The two flanks of a body or hull."
+    },
+    "21.2.3": {
+      "word": "هادي",
+      "root": "ه د ي",
+      "meaning": "A horse's neck or forepart."
+    },
+    "22.1.3": {
+      "word": "النّوتِيُّ",
+      "head": "نوتِيّ",
+      "meaning": "Nuti, a sailor or helmsman."
+    },
+    "22.1.5": {
+      "word": "عَلاتِهِ",
+      "head": "عَلاة",
+      "root": "ع ل و",
+      "meaning": "An elevated station on the vessel, the word ordinarily denoting an anvil."
+    },
+    "23.1.3": {
+      "word": "الاِشتِيامِ",
+      "head": "الاِشتِيام",
+      "meaning": "Ishtiyam, a nautical title for the master of a vessel."
+    },
+    "23.2.1-2": {
+      "word": "وَفَوقَ السِّماطِ",
+      "head": "فَوقَ السِّماط",
+      "meaning": "Simat is a rank of people attending a ruler. The recitation and al-Sayrafi say “above the ranks”. Cairo has wuqufa al-simat, “as the ranks stand”."
+    },
+    "24.1.4": {
+      "word": "الجَنوبُ",
+      "head": "جَنوب",
+      "root": "ج ن ب",
+      "meaning": "The south wind."
+    },
+    "24.2.5": {
+      "word": "مُهَجِّرِ",
+      "head": "مُهَجِّر",
+      "root": "ه ج ر",
+      "meaning": "Moving in the heat of midday."
+    },
+    "25.1.3": {
+      "word": "اِنكَفا",
+      "root": "ك ف أ",
+      "meaning": "To heel or tip onto one side."
+    },
+    "25.1.5-6": {
+      "word": "هَبوَةِ المَوتِ",
+      "head": "هَبوةُ المَوت",
+      "meaning": "A haze that obscures what lies behind it. Al-Nahari recites “death”, evoking the danger of battle. Both printed diwans give “water”, the ship’s spray, while al-Murtada’s Amali gives “fire”."
+    },
+    "25.2.5": {
+      "word": "مُحَبَّرِ",
+      "head": "مُحَبَّر",
+      "root": "ح ب ر",
+      "meaning": "Decorated with coloured bands or figures."
+    },
+    "26.1.4": {
+      "word": "عاقَروا",
+      "head": "عاقَرَ",
+      "root": "ع ق ر",
+      "meaning": "To drink in company and repeatedly."
+    },
+    "26.2.5": {
+      "word": "وَحُسَّرِ",
+      "head": "حُسَّر",
+      "root": "ح س ر",
+      "meaning": "Fighters without armour."
+    },
+    "27.2.2": {
+      "word": "أَصلَتوا",
+      "head": "أَصلَتَ",
+      "root": "ص ل ت",
+      "meaning": "To draw a blade and expose its edge."
+    },
+    "27.2.5": {
+      "word": "المُذَكَّرِ",
+      "head": "مُذَكَّر",
+      "root": "ذ ك ر",
+      "meaning": "Hard-tempered steel."
+    },
+    "28.1.2": {
+      "word": "رَشَقوا",
+      "head": "رَشَقَ",
+      "root": "ر ش ق",
+      "meaning": "To discharge missiles or loose a volley."
+    },
+    "28.2.5": {
+      "word": "مُقَتِّرِ",
+      "head": "مُقَتِّر",
+      "root": "ق ت ر",
+      "meaning": "Giving off the smoke and smell of roasting meat."
+    },
+    "29.1.3-4": {
+      "word": "صُهبَ العَثانينِ",
+      "head": "صُهب العَثانين",
+      "meaning": "“Ruddy-bearded men” denotes the Byzantine adversaries."
+    },
+    "29.2.3": {
+      "word": "اللَّظى",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "A fierce flame."
+    },
+    "30.1.2": {
+      "word": "أُسطولاً",
+      "head": "أُسطول",
+      "meaning": "Ustul, a fleet of ships."
+    },
+    "30.2.4": {
+      "word": "جَهامٍ",
+      "head": "جَهام",
+      "root": "ج ه م",
+      "meaning": "Cloud without rain."
+    },
+    "31.2.4": {
+      "word": "عَودٍ",
+      "head": "عَود",
+      "root": "ع و د",
+      "meaning": "An old camel."
+    },
+    "31.2.5": {
+      "word": "مُجَرجِرِ",
+      "head": "مُجَرجِر",
+      "root": "ج ر ج ر",
+      "meaning": "Giving a deep rattling or gurgling call."
+    },
+    "32.1.3": {
+      "word": "زَحفيهِمِ",
+      "head": "زَحف",
+      "root": "ز ح ف",
+      "meaning": "A force advancing to meet another."
+    },
+    "32.2.5": {
+      "word": "مُنَفَّرِ",
+      "head": "مُنَفَّر",
+      "root": "ن ف ر",
+      "meaning": "Startled into scattering or flight."
+    },
+    "33.1.2": {
+      "word": "رِمتَ",
+      "head": "رامَ",
+      "root": "ر ي م",
+      "meaning": "To leave one's position, here negated."
+    },
+    "33.1.7": {
+      "word": "طُلاً",
+      "head": "طُلى",
+      "root": "ط ل ي",
+      "meaning": "The sides of the neck, collectively necks."
+    },
+    "34.1.4": {
+      "word": "نَقعٌ",
+      "head": "نَقع",
+      "root": "ن ق ع",
+      "meaning": "Dust raised by troops or horses."
+    },
+    "34.2.5": {
+      "word": "المُقَطَّرِ",
+      "head": "مُقَطَّر",
+      "root": "ق ط ر",
+      "meaning": "Thrown down on one side."
+    },
+    "35.1.2-3": {
+      "word": "اِبنَ كِسرى",
+      "head": "اِبن كِسرى",
+      "meaning": "“Son of Khosrow” invokes the commander's Persian ancestry."
+    },
+    "35.2.4": {
+      "word": "صَفاةَ",
+      "head": "صَفاة",
+      "root": "ص ف و",
+      "meaning": "A smooth, solid rock, here an image of strength."
+    },
+    "36.1.1": {
+      "word": "جَدَحتَ",
+      "head": "جَدَحَ",
+      "root": "ج د ح",
+      "meaning": "To stir a drink in its vessel."
+    },
+    "36.2.4": {
+      "word": "شَطبٍ",
+      "head": "شَطب",
+      "root": "ش ط ب",
+      "meaning": "Fresh palm wood, here the planks of the escaping boat."
+    },
+    "37.1.3-4": {
+      "word": "مَولى الرّيحِ",
+      "head": "مَولى الرّيح",
+      "meaning": "“Client of the wind” makes the fugitive dependent on its favour."
+    },
+    "37.2.4": {
+      "word": "الصَّنيعَةَ",
+      "head": "صَنيعَة",
+      "root": "ص ن ع",
+      "meaning": "A favour or service."
+    },
+    "38.1.5": {
+      "word": "إِدراكَ",
+      "head": "إِدراك",
+      "root": "د ر ك",
+      "meaning": "The reach of one's sight."
+    },
+    "38.2.6": {
+      "word": "أَخزَرِ",
+      "head": "أَخزَر",
+      "root": "خ ز ر",
+      "meaning": "Narrow-eyed or casting a frightened sidelong look."
+    },
+    "39.1.2-3": {
+      "word": "بِالأَرضِ الكَبيرَةِ",
+      "head": "الأَرض الكَبيرة",
+      "meaning": "“The great land” is the mainland or solid ground."
+    },
+    "39.2.4": {
+      "word": "المُتَمَطِّرِ",
+      "head": "مُتَمَطِّر",
+      "root": "م ط ر",
+      "meaning": "Running swiftly in pursuit."
+    },
+    "40.1.4": {
+      "word": "بِجَدِّكَ",
+      "head": "جَدّ",
+      "root": "ج د د",
+      "meaning": "Good fortune or favourable destiny."
+    },
+    "40.2.2": {
+      "word": "وَنَستَنصِر",
+      "head": "اِستَنصَرَ",
+      "root": "ن ص ر",
+      "meaning": "To seek help in gaining victory."
+    }
+  }
+}
