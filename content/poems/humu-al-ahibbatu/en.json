@@ -1,0 +1,168 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared commentary"
+  },
+  "title": "They are my loved ones, whether they wrong me or do right",
+  "intro": "The printed diwan says al-Bura‘i wrote this appeal for intercession when his son was close to death. He opens a longer poem of prophetic praise at the point when his companions leave. Ibrahim al-Jaki sings its first eight verses, before the caravan’s destination at Medina comes into view. He returns to the question about their former days, then gives the travellers something of his own to carry away.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "They are my loved ones, whether they wrong me or do right.",
+        "I have nowhere else to turn, even if they turn away."
+      ],
+      "sharh": "The same verb closes both halves. First it means to act justly, then to turn aside. The lover’s own direction stays fixed."
+    },
+    "2": {
+      "translation": [
+        "For everything apart from them I find a substitute",
+        "in them. For them I find no substitute in anyone else."
+      ],
+      "sharh": "“In them” belongs to the thought begun before the pause. They can take the place of all the rest, while nothing else can take theirs."
+    },
+    "3": {
+      "translation": [
+        "Even if they shatter my liver with love for them,",
+        "I remain devoted to them and accept what they have done."
+      ],
+      "sharh": "The liver is a seat of deep feeling in this poetry. Their power to break it into pieces leaves his devotion intact."
+    },
+    "4": {
+      "translation": [
+        "I drank the cup of chaste love out of thirst.",
+        "In passion I relished both the second drink and the first."
+      ],
+      "sharh": "He calls his love Udhri, the proverbial chaste devotion. The two names for watering camels distinguish a return drink from the first one."
+    },
+    "5": {
+      "translation": [
+        "If only I knew, as this world parts companions",
+        "and fortune passes in turns among humankind,"
+      ],
+      "sharh": "“If only I knew” waits for its question until the next verse. The certainty that fortune changes gives the question its urgency."
+    },
+    "6": {
+      "translation": [
+        "will the house be full of company again after our separation?",
+        "Will those first days of ours come back?"
+      ],
+      "sharh": "A house becomes companionable because of who is there. His second question asks for the harder restoration, the time they shared."
+    },
+    "7": {
+      "translation": [
+        "You who journey off with my heart wherever you go,",
+        "yet dwell within my heart wherever you settle,"
+      ],
+      "sharh": "The travellers can carry his heart away and still live inside it. Their journeys and halts give the two halves opposite motions."
+    },
+    "8": {
+      "translation": [
+        "Be gentle with my heart in your howdahs.",
+        "The camels bore it away the day they departed with my love."
+      ],
+      "sharh": "He asks for the care due to something fragile packed in a litter. One departure carries away the people, the animals and his heart."
+    }
+  },
+  "words": {
+    "1.1.6": {
+      "word": "عَدَلوا",
+      "head": "عَدَلَ",
+      "root": "ع د ل",
+      "meaning": "To do justice, the opposite of wronging someone."
+    },
+    "1.2.3": {
+      "word": "مَعدِلٌ",
+      "head": "مَعدِل",
+      "root": "ع د ل",
+      "meaning": "An alternative direction or place to turn."
+    },
+    "1.2.6": {
+      "word": "عَدَلوا",
+      "head": "عَدَلَ",
+      "root": "ع د ل",
+      "meaning": "To turn away. The identical verb in the first half means to act justly."
+    },
+    "2.1.6": {
+      "word": "بَدَلٌ",
+      "head": "بَدَل",
+      "root": "ب د ل",
+      "meaning": "A substitute. The first word after the pause identifies where he finds it."
+    },
+    "3.1.3": {
+      "word": "فَتَّتوا",
+      "head": "فَتَّتَ",
+      "root": "ف ت ت",
+      "meaning": "To crumble into pieces, here the effect of love on his liver."
+    },
+    "3.1.6": {
+      "word": "كَبِدي",
+      "head": "كَبِد",
+      "root": "ك ب د",
+      "meaning": "The liver, frequently the seat of anguish or desire in classical verse."
+    },
+    "4.1.4": {
+      "word": "العُذرِيِّ",
+      "head": "عُذرِيّ",
+      "root": "ع ذ ر",
+      "meaning": "Udhri, after the tribe of Udhra whose lovers exemplified chaste fidelity."
+    },
+    "4.1.5-6": {
+      "word": "مِن ظَمَإٍ",
+      "head": "ظَمَأ",
+      "root": "ظ م أ",
+      "meaning": "Thirst. The reciter and the digital diwan have “from thirst”. The photographed edition uses the preposition ʿan."
+    },
+    "4.2.5-6": {
+      "word": "العِلُّ وَالنَّهَلُ",
+      "head": "العِلُّ وَالنَّهَل",
+      "meaning": "The second watering and the first, terms used in bringing animals to drink."
+    },
+    "5.1.1-2": {
+      "word": "فَلَيتَ شِعري",
+      "head": "لَيتَ شِعري",
+      "root": "ش ع ر",
+      "meaning": "“If only I knew”. The question itself follows in the next verse."
+    },
+    "5.2.4": {
+      "word": "الوَرى",
+      "root": "و ر ي",
+      "meaning": "Humankind, subject to the turns of fortune."
+    },
+    "5.2.5": {
+      "word": "دُوَلُ",
+      "head": "دُوَل",
+      "root": "د و ل",
+      "meaning": "Turns of fortune, passing from one set of people to another."
+    },
+    "6.1.6": {
+      "word": "آنِسَةً",
+      "head": "آنِسَة",
+      "root": "أ ن س",
+      "meaning": "Cheerful with company, as against the desolate house after departure."
+    },
+    "7.1.2": {
+      "word": "ظاعِنينَ",
+      "head": "ظاعِن",
+      "root": "ظ ع ن",
+      "meaning": "A departing traveller, often one travelling by camel."
+    },
+    "8.1.2": {
+      "word": "بِفُؤادي",
+      "head": "فُؤاد",
+      "root": "ف أ د",
+      "meaning": "My heart. The possessive appears in both performances and in the digital diwan. The photographed edition has “a heart”."
+    },
+    "8.1.4": {
+      "word": "هَوادِجِكُم",
+      "head": "هَودَج",
+      "root": "ه د ج",
+      "meaning": "Howdah, a travelling litter carried on a camel."
+    },
+    "8.2.1": {
+      "word": "راحَت",
+      "head": "راحَ",
+      "root": "ر و ح",
+      "meaning": "To set off, here said of the camels that carry his heart."
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "When Will This Tormented Heart Be Healed of You?",
+  "intro": "Abd al-Sattar Farraj prints all five bayts in the Diwan of Majnun Layla. Ibn al-Dawadari quotes the first four. The last also circulated on its own, attributed by al-Raghib al-Isfahani to al-Khubz Aruzzi and in a closely related form by Ibn al-Jawzi to al-Abbas ibn al-Ahnaf. The lover’s world narrows to a bird in a child’s fist, then opens onto a thousand roads.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "When will this tormented heart be healed of you,",
+        "when death’s arrow is nearer than a meeting with you?"
+      ],
+      "sharh": "He measures the distance to relief against the flight of an arrow. Death seems able to reach him sooner than his beloved can."
+    },
+    "2": {
+      "translation": [
+        "Distance, heartache, longing, trembling.",
+        "You do not draw me near, and I do not come closer."
+      ],
+      "sharh": "The list ends in a physical tremor. The two verbs that follow leave the lovers exactly where they were, each on a different side of the distance."
+    },
+    "3": {
+      "translation": [
+        "Like a little bird a child holds fast in his palm,",
+        "she tastes the pools of death while the child plays."
+      ],
+      "sharh": "The little bird and the child inhabit the same instant quite differently. His game brings her to the water from which creatures drink their death."
+    },
+    "4": {
+      "translation": [
+        "The child has too little sense to pity her,",
+        "the bird too few feathers to fly away."
+      ],
+      "sharh": "A rescue would have to come from understanding on one side or grown feathers on the other. Both the child and the fledgling are too young."
+    },
+    "5": {
+      "translation": [
+        "I know the way in a thousand directions,",
+        "but where can I go without a heart?"
+      ],
+      "sharh": "The bird had no wings to take it away. He has all the routes he needs, yet the part of himself that could choose one belongs to someone else."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "يَشتَفي",
+      "head": "اِشتَفى",
+      "root": "ش ف ي",
+      "meaning": "To recover from an affliction and find relief."
+    },
+    "1.2.2": {
+      "word": "المَنايا",
+      "head": "مَنِيَّة",
+      "root": "م ن ي",
+      "meaning": "The deaths allotted to mortals. The verse gives death a single arrow."
+    },
+    "2.1.2": {
+      "word": "وَوَجدٌ",
+      "head": "وَجد",
+      "root": "و ج د",
+      "meaning": "Heartache, grief felt for someone loved."
+    },
+    "3.1.5": {
+      "word": "يَزُمُّها",
+      "head": "زَمَّ",
+      "root": "ز م م",
+      "meaning": "To bind or hold fast, as with a tether."
+    },
+    "3.2.2-3": {
+      "word": "حِياضَ المَوتِ",
+      "head": "حِياض المَوت",
+      "root": "ح و ض",
+      "meaning": "“The pools of death.” To come and drink there is to face death."
+    },
+    "5.1.3": {
+      "word": "وَجهٍ",
+      "head": "وَجه",
+      "root": "و ج ه",
+      "meaning": "A direction one can take, hence a course open to the speaker."
+    }
+  }
+}

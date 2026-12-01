@@ -1,0 +1,297 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "From the Land of Mirages, Three Years On",
+  "intro": "Amina Qutb places this elegy in Letters to a Martyr three years after her husband, Kamal al-Sananiri, died in prison. She asks whether they will meet again and imagines his voice reminding her of the life they chose together. In Saad al-Ghamdi’s cassette recording the opening question returns even after she has found the resolve to go on.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Shall we meet again, or was it",
+        "on the land of mirages that we met?"
+      ],
+      "sharh": "She doubts even the ground on which they once met. A mirage makes water look real until the traveller reaches it."
+    },
+    "2": {
+      "translation": [
+        "Then it passed, its shadow faded,",
+        "and it turned into memories that torment me."
+      ],
+      "sharh": "The meeting leaves a shadow, then even the shadow goes. Memory survives long enough to hurt her."
+    },
+    "3": {
+      "translation": [
+        "My heart asks this whenever",
+        "the days drag on after your departure."
+      ],
+      "sharh": "Time has become something she measures from his departure. Each day that seems too long sets her heart asking again."
+    },
+    "4": {
+      "translation": [
+        "Then your image looks at me and smiles,",
+        "and I seem to hear an answer."
+      ],
+      "sharh": "His smile is her first answer. The shift from seeing him to hearing him opens a space in which the two can talk again."
+    },
+    "5": {
+      "translation": [
+        "Did we not walk in truth together,",
+        "so goodness might return to the barren earth?"
+      ],
+      "sharh": "Their shared past gives the imagined reply its starting point. They had hoped that goodness could take root again where nothing grew."
+    },
+    "6": {
+      "translation": [
+        "We took a thorny road,",
+        "giving up all we desired along the way."
+      ],
+      "sharh": "The thorns give their choice a bodily cost. The things they love are precisely what they have to leave along the way."
+    },
+    "7": {
+      "translation": [
+        "We buried longing deep inside us",
+        "and went on, content, looking to God for our reward."
+      ],
+      "sharh": "They bury their yearning so that they can carry on together. The reward they look for belongs to their faith and need never be seen in this life."
+    },
+    "8": {
+      "translation": [
+        "We pledged to walk together,",
+        "then you hastened to answer the call to leave."
+      ],
+      "sharh": "The pledge reckoned on two travellers keeping pace. Death becomes a summons that one of them answers first."
+    },
+    "9": {
+      "translation": [
+        "When a gracious Lord called me",
+        "to life in gardens and wide-open spaces,"
+      ],
+      "sharh": "The absent husband now speaks in the first person. What she experienced as his departure he describes as an invitation to live."
+    },
+    "10": {
+      "translation": [
+        "and to a meeting in lasting bliss",
+        "with God’s hosts. Welcome, friends."
+      ],
+      "sharh": "The imagined afterlife has company as well as beauty. His welcome brings individual friends into the picture."
+    },
+    "11": {
+      "translation": [
+        "They offered their souls and their years as a ransom,",
+        "answering the call without a doubt."
+      ],
+      "sharh": "They gave up all the years a life might have held. The call he heard is the same one they had already answered."
+    },
+    "12": {
+      "translation": [
+        "Let your heart wake from its heedlessness,",
+        "for our lasting reunion is in those wide spaces."
+      ],
+      "sharh": "The reply gently calls the wanderer’s heart back. The wide spaces he has just described can hold both of them."
+    },
+    "13": {
+      "translation": [
+        "You who have gone, forgive my complaint.",
+        "It is to your image that I breathe my reproach."
+      ],
+      "sharh": "She takes back the speaking voice and asks the dead man’s indulgence. The reproach has only his image to receive it."
+    },
+    "14": {
+      "translation": [
+        "You left my heart bleeding, weighed down,",
+        "lost at night in a depth of fog."
+      ],
+      "sharh": "Her heart has both a wound to carry and a road to find. The fog makes direction as difficult as movement."
+    },
+    "15": {
+      "translation": [
+        "And then the night is a lonely sea",
+        "where waves of torment meet."
+      ],
+      "sharh": "Night becomes a great expanse of sea. Sorrow reaches her from several directions as its waves run together."
+    },
+    "16": {
+      "translation": [
+        "I press on alone, at a loss,",
+        "covering the long road in dejection."
+      ],
+      "sharh": "The road once chosen by two is the same road she now has to cover alone. Its length is felt in every step."
+    },
+    "17": {
+      "translation": [
+        "No gleam flashes in my night any more.",
+        "Every light of the meteor has gone out of sight."
+      ],
+      "sharh": "Even a passing flash would give the traveller a point to steer by. The meteor’s disappearance leaves her without one."
+    },
+    "18": {
+      "translation": [
+        "Yet I will go on, just as",
+        "you used to find me facing hardship."
+      ],
+      "sharh": "She can appeal to his knowledge of her. He has seen her stand up to hardship before, and that memory helps her do it again."
+    },
+    "19": {
+      "translation": [
+        "I will go on with my head held high,",
+        "yielding to weakness in neither word nor reply."
+      ],
+      "sharh": "The lifted head is a posture she wants to keep even in conversation. Her own words and the answers she gives must bear her out."
+    },
+    "20": {
+      "translation": [
+        "Fragrant blood will urge me on.",
+        "It has lit every pass I must take."
+      ],
+      "sharh": "The memory of lives given has a scent and can guide a traveller. The mountain passes that lay in darkness now have lights."
+    }
+  },
+  "words": {
+    "1.2.2": {
+      "word": "اللُّقيا",
+      "root": "ل ق ي",
+      "meaning": "Meeting or reunion."
+    },
+    "1.2.5": {
+      "word": "السَّرابِ",
+      "head": "السَّراب",
+      "root": "س ر ب",
+      "meaning": "A mirage, the appearance of water on distant ground."
+    },
+    "2.2.1": {
+      "word": "وَاستَحالَت",
+      "head": "اِستَحالَ",
+      "root": "ح و ل",
+      "meaning": "Turned into something else."
+    },
+    "4.1.3": {
+      "word": "يَرنو",
+      "head": "رَنا",
+      "root": "ر ن و",
+      "meaning": "Gazes steadily."
+    },
+    "5.2.5": {
+      "word": "اليَبابِ",
+      "head": "اليَباب",
+      "root": "ي ب ب",
+      "meaning": "Barren or desolate."
+    },
+    "6.2.5": {
+      "word": "الرِّغابِ",
+      "head": "الرِّغاب",
+      "root": "ر غ ب",
+      "meaning": "Things that people prize or desire. The sung consonant is indistinct. Qutb prints the word for things desired."
+    },
+    "7.2.4": {
+      "word": "وَاحتِسابِ",
+      "head": "اِحتِساب",
+      "root": "ح س ب",
+      "meaning": "Looking to God for the reward of endurance."
+    },
+    "8.2.2": {
+      "word": "أَعجَلتَ",
+      "head": "أَعجَلَ",
+      "root": "ع ج ل",
+      "meaning": "Hastened. Qutb gives the departed man the words “I hastened”. Al-Ghamdi sings “you hastened”, with the guttural so faint that it resembles a word meaning “you gave more time”."
+    },
+    "9.2.4": {
+      "word": "وَرِحابِ",
+      "head": "رَحبَة",
+      "root": "ر ح ب",
+      "meaning": "Wide spaces or courts."
+    },
+    "10.2.3": {
+      "word": "مَرحى",
+      "meaning": "A joyful cry of welcome.",
+      "root": "م ر ح"
+    },
+    "11.1.4": {
+      "word": "فِداً",
+      "head": "فِدى",
+      "root": "ف د ي",
+      "meaning": "Something given up as a ransom. Qutb uses the shorter form of the Arabic word, and al-Ghamdi follows her."
+    },
+    "12.2.2": {
+      "word": "الخُلدِ",
+      "head": "الخُلد",
+      "root": "خ ل د",
+      "meaning": "Everlasting life."
+    },
+    "13.1.2": {
+      "word": "الرّاحِلُ",
+      "head": "الرّاحِل",
+      "root": "ر ح ل",
+      "meaning": "The one who has gone away. The book addresses the absent one, the cassette the departed one."
+    },
+    "13.1.5": {
+      "word": "شَكاتي",
+      "head": "شَكاة",
+      "root": "ش ك و",
+      "meaning": "A complaint voiced out of pain or sorrow."
+    },
+    "13.2.3": {
+      "word": "أَنّاتُ",
+      "head": "أَنَّة",
+      "root": "أ ن ن",
+      "meaning": "Groans or sighs drawn out with the breath."
+    },
+    "14.1.4": {
+      "word": "يَدمى",
+      "head": "دَمِيَ",
+      "root": "د م ي",
+      "meaning": "Bleeds, here from the wound of bereavement."
+    },
+    "15.1.3": {
+      "word": "خِضَمٌّ",
+      "head": "خِضَمّ",
+      "root": "خ ض م",
+      "meaning": "A vast sea, as Qutb glosses it in her own footnote."
+    },
+    "15.2.4": {
+      "word": "العَذابِ",
+      "head": "العَذاب",
+      "root": "ع ذ ب",
+      "meaning": "Torment. On the cassette, waves of pain meet. In Qutb’s book the waves are the sea’s swelling waters."
+    },
+    "16.1.2": {
+      "word": "أَطوي",
+      "head": "طَوى",
+      "root": "ط و ي",
+      "meaning": "Covers a distance. In print her solitary step is itself the subject of the next line."
+    },
+    "17.1.6": {
+      "word": "سَناً",
+      "head": "سَنا",
+      "root": "س ن و",
+      "meaning": "A gleam or flash of light."
+    },
+    "18.2.4-5": {
+      "word": "وَجهِ الصِّعابِ",
+      "head": "وَجه الصِّعاب",
+      "meaning": "“In the face of hardships”, meeting difficulties head-on."
+    },
+    "20.1.2": {
+      "word": "تَحدوني",
+      "head": "حَدا",
+      "root": "ح د و",
+      "meaning": "Urges onward, originally as a singer urges camels along."
+    },
+    "20.1.4": {
+      "word": "عابِقاتٌ",
+      "head": "عابِق",
+      "root": "ع ب ق",
+      "meaning": "Fragrant. The printed poem uses a verb meaning that the fragrance spread."
+    },
+    "20.2.1-2": {
+      "word": "قَد أَنارَت",
+      "meaning": "“Have indeed lit up”. The book joins two verbs, “gave off fragrance and lit up”."
+    },
+    "20.2.4": {
+      "word": "فَجٍّ",
+      "head": "فَجّ",
+      "root": "ف ج ج",
+      "meaning": "A broad pass between mountains."
+    }
+  }
+}

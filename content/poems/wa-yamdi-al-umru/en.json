@@ -1,0 +1,227 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "And Life Goes By",
+  "intro": "Faruq Juwayda opens “And Life Goes By” with a word that belongs both to passing time and to the woman he calls “my life”. He imagines tomorrow’s meeting and asks her to hold his poems close. Ziad Ayman moves the summer shore ahead of the stanza about building a home, then returns to the opening call.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Life goes by, my life,",
+        "and I feel that among the days one will bring us together,"
+      ],
+      "sharh": "The Arabic word for a lifetime is also his term of endearment. As his life passes, he holds on to one day in it that might still bring them together."
+    },
+    "2": {
+      "translation": [
+        "that love, for all the distance, will visit our bed,",
+        "and time, after turning us away, will listen again"
+      ],
+      "sharh": "The imagined reconciliation reaches beyond the couple. Love comes in as a visitor and time itself turns back to hear them."
+    },
+    "3": {
+      "translation": [
+        "and wipe away in life’s darkness",
+        "our grief and our tears."
+      ],
+      "sharh": "Time can now touch as well as listen. Grief is made as tangible as the tears that a comforting hand wipes away."
+    },
+    "4": {
+      "translation": [
+        "Tomorrow I will meet you as a song",
+        "my heart longs to hear."
+      ],
+      "sharh": "The beloved takes the form of a song already familiar enough for his heart to miss. Hearing it again would itself be a meeting."
+    },
+    "5": {
+      "translation": [
+        "How often our innermost selves have been drunk,",
+        "and distance lost itself in nearness."
+      ],
+      "sharh": "He remembers closeness so intoxicating that distance itself lost its way. The lovers get to stay where they are."
+    },
+    "6": {
+      "translation": [
+        "We knew only our whispered talk,",
+        "living out love for love’s own sake."
+      ],
+      "sharh": "The whispered exchange needs no listener outside the couple. The repetition makes love both their way of living and their reason for it."
+    },
+    "7": {
+      "translation": [
+        "Tomorrow, wish of all my days,",
+        "our nights will bring us together."
+      ],
+      "sharh": "Calling her the wish of all his days gives the answer to their nights. Every part of the day seems enlisted in the promise."
+    },
+    "8": {
+      "translation": [
+        "We will build love a house",
+        "and set down our past inside it."
+      ],
+      "sharh": "Building a home is a joint project. Their past is something they can carry over its threshold and put down there."
+    },
+    "9": {
+      "translation": [
+        "There we will write an epic",
+        "and entrust it with our wishes."
+      ],
+      "sharh": "A private household has room for a story on an epic scale. Its unwritten future is what they entrust to the story."
+    },
+    "10": {
+      "translation": [
+        "I left my poems with you.",
+        "Press them to your breast"
+      ],
+      "sharh": "The poems can physically remain with her. Holding them to her body is the embrace he cannot give or receive across the distance."
+    },
+    "11": {
+      "translation": [
+        "and say that they are my life,",
+        "and what life have I except yours?"
+      ],
+      "sharh": "First he identifies his life with his poems, then with hers. What she holds belongs to both of them."
+    },
+    "12": {
+      "translation": [
+        "I came to know love as rain",
+        "and as flowers in the radiance of your smile."
+      ],
+      "sharh": "Rain and flowers belong to one moment of growth. The brightness of her mouth gives the blossoming a human face."
+    },
+    "13": {
+      "translation": [
+        "Tomorrow on the shore we will be brought together",
+        "by summer nights and whispered words."
+      ],
+      "sharh": "The promised meeting has a recognisable setting now. The open shore can still give the two a private place for conversation."
+    },
+    "14": {
+      "translation": [
+        "On its joyful sands",
+        "we will forget sorrow and complaint."
+      ],
+      "sharh": "Joy reaches the sand before the couple do. The place seems already to possess the feeling they hope to find there."
+    },
+    "15": {
+      "translation": [
+        "There we will embrace dreams",
+        "that we left without a home."
+      ],
+      "sharh": "The dreams suffered from the lovers’ absence too. Their embrace gives shelter to what once had nowhere to go."
+    },
+    "16": {
+      "translation": [
+        "I might meet you on a journey,",
+        "or I might meet you far from home."
+      ],
+      "sharh": "Certainty gives way to the possibility of a chance encounter. Travel and exile, usually causes of separation, might bring the two face to face."
+    },
+    "17": {
+      "translation": [
+        "We have both lived in longing,",
+        "each at odds with the heart that loved."
+      ],
+      "sharh": "Both people miss each other and both have resisted their own wishes. Geography accounts for only part of the distance."
+    },
+    "18": {
+      "translation": [
+        "For your love in my heart",
+        "will keep its meaning for ever."
+      ],
+      "sharh": "After the return to the opening, the last line explains why he still expects that one day. Her love continues to mean something to him as his life passes."
+    }
+  },
+  "words": {
+    "1.1.3-4": {
+      "word": "يا عُمري",
+      "meaning": "“My life”, a form of address for someone dearly loved."
+    },
+    "2.1.7": {
+      "word": "مَضجَعَنا",
+      "head": "مَضجَع",
+      "root": "ض ج ع",
+      "meaning": "A bed or place to lie down."
+    },
+    "2.2.4": {
+      "word": "الصَّدِّ",
+      "head": "الصَّدّ",
+      "root": "ص د د",
+      "meaning": "Turning away or withholding affection."
+    },
+    "4.1.3": {
+      "word": "أُغنِيَةً",
+      "head": "أُغنِيَة",
+      "root": "غ ن ي",
+      "meaning": "A song. The singer softens the ghayn, making this sound close to the word for a wish. Both the book and his posted lyrics name the song whose singing follows."
+    },
+    "4.2.2": {
+      "word": "لِشَدوِها",
+      "head": "شَدو",
+      "root": "ش د و",
+      "meaning": "The singing or sound of a tune."
+    },
+    "5.1.3": {
+      "word": "حَنايانا",
+      "head": "حَنايا",
+      "root": "ح ن ي",
+      "meaning": "The innermost folds, here the depths of feeling."
+    },
+    "6.1.4": {
+      "word": "النَّجوى",
+      "root": "ن ج و",
+      "meaning": "Intimate speech meant for the other person alone."
+    },
+    "7.1.3": {
+      "word": "مُنيَةَ",
+      "head": "مُنيَة",
+      "root": "م ن ي",
+      "meaning": "A cherished wish."
+    },
+    "9.1.3": {
+      "word": "مَلحَمَةً",
+      "head": "مَلحَمَة",
+      "root": "ل ح م",
+      "meaning": "An epic, here the great story they imagine writing together."
+    },
+    "9.2.1": {
+      "word": "وَنودِعُها",
+      "head": "أَودَعَ",
+      "root": "و د ع",
+      "meaning": "Entrusted something to another’s keeping."
+    },
+    "12.2.3-4": {
+      "word": "سَنا ثَغرِكِ",
+      "head": "سَنا الثَّغر",
+      "meaning": "“The radiance of the mouth”, the light of a smile."
+    },
+    "13.1.3": {
+      "word": "الشَّطِّ",
+      "head": "الشَّطّ",
+      "root": "ش ط ط",
+      "meaning": "The shore or bank at the water’s edge."
+    },
+    "14.1.3": {
+      "word": "الفَرحى",
+      "root": "ف ر ح",
+      "meaning": "Joyful, a feeling the poet gives to the sand."
+    },
+    "15.2.3": {
+      "word": "مَأوى",
+      "root": "أ و ي",
+      "meaning": "A refuge or place to call home."
+    },
+    "17.2.1": {
+      "word": "وَعانَدَ",
+      "head": "عانَدَ",
+      "root": "ع ن د",
+      "meaning": "Resisted or set oneself against someone."
+    },
+    "18.2.2-3": {
+      "word": "خالِدَ المَعنى",
+      "head": "خالِد المَعنى",
+      "meaning": "“Lasting in meaning”. The sung ending also sounds like “for ever with us”. The book and the singer’s published lyric give “lasting in meaning”."
+    }
+  }
+}

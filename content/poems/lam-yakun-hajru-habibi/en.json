@@ -1,0 +1,111 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Beloved Did Not Leave Me Out of Hatred",
+  "intro": "Ibn Zaydun’s speaker tries to account for an abrupt withdrawal of affection. The beloved has seen his gratitude in good times, he reasons, and now wants to find out how much he can bear. An outpouring of names for the beloved leads to a remarkably short list of wishes.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My beloved did not leave me out of hatred,",
+        "nor find fault with me out of weariness."
+      ],
+      "sharh": "He rules out the two explanations that would hurt most. The insistence of the repeated “no” suggests how badly he needs another."
+    },
+    "2": {
+      "translation": [
+        "My gratitude pleased him when he spared me. Uncertain",
+        "how far my patience went, he put it to the test."
+      ],
+      "sharh": "He recasts the change of treatment as an experiment. Kindness brought gratitude to light, hardship may reveal an equal talent for endurance."
+    },
+    "3": {
+      "translation": [
+        "I accept whatever he is pleased to choose",
+        "for me. If he said “Die,” I would never say “No.”"
+      ],
+      "sharh": "The first half runs straight into the words “for me”. He lets his beloved determine even his most personal choice and gives a spoken command as proof."
+    },
+    "4": {
+      "translation": [
+        "He sets the standard for every kind of beauty, just as",
+        "my abasement for love of him has become proverbial."
+      ],
+      "sharh": "The same Arabic word can mean a model and a proverbial example. His beloved illustrates perfect beauty, while he illustrates what devotion can cost."
+    },
+    "5": {
+      "translation": [
+        "O grains of musk, O morning sun,",
+        "O slender bough of ban, gazelle of the open plain."
+      ],
+      "sharh": "Each call turns to a different sense. Fragrance gives way to light, then to two forms that can be seen in motion, a bending branch and a running gazelle."
+    },
+    "6": {
+      "translation": [
+        "If I hope for anything besides your favour,",
+        "may I never be granted that hope."
+      ],
+      "sharh": "His pledge takes the form of a wish against himself. Any desire that rivals the beloved's approval is one he asks never to fulfil."
+    }
+  },
+  "words": {
+    "1.1.6": {
+      "word": "قِلىً",
+      "head": "قِلىً",
+      "root": "ق ل ي",
+      "meaning": "Aversion or hatred."
+    },
+    "1.2.4": {
+      "word": "التَّجَنّي",
+      "head": "التَّجَنّي",
+      "root": "ج ن ي",
+      "meaning": "Finding fault with someone on a false pretext."
+    },
+    "2.1.4": {
+      "word": "عافى",
+      "head": "عافى",
+      "root": "ع ف و",
+      "meaning": "To spare someone trouble, here by treating the lover kindly."
+    },
+    "2.2.5": {
+      "word": "فَابتَلى",
+      "head": "اِبتَلى",
+      "root": "ب ل و",
+      "meaning": "To put someone to the test."
+    },
+    "3.1.5": {
+      "word": "بِهِ",
+      "meaning": "The thing he chooses for me. The final h is so light in the singing that the word sounds like bi, “me”. The printed phrase continues over the line break into li, “for me”."
+    },
+    "4.1.1": {
+      "word": "مَثَلٌ",
+      "head": "مَثَل",
+      "root": "م ث ل",
+      "meaning": "An exemplar, someone whose quality has become a byword."
+    },
+    "5.1.2-3": {
+      "word": "فَتيتَ المِسكِ",
+      "head": "فَتيت المِسك",
+      "root": "ف ت ت",
+      "meaning": "“Grains of musk.” The scent is evoked through the fine particles that give it off."
+    },
+    "5.2.2-3": {
+      "word": "قَضيبَ البانِ",
+      "head": "قَضيب البان",
+      "root": "ق ض ب",
+      "meaning": "“Bough of the ban tree.” A supple, upright branch evokes the beloved’s figure."
+    },
+    "5.2.5-6": {
+      "word": "ريمَ الفَلا",
+      "head": "ريم الفَلا",
+      "meaning": "“Gazelle of the open plain.” Rim is a pale gazelle, fala open country."
+    },
+    "6.2.3": {
+      "word": "بُلِّغتُ",
+      "head": "بَلَّغَ",
+      "root": "ب ل غ",
+      "meaning": "To be brought to a desired end. Here the passive verb introduces a wish about the speaker himself."
+    }
+  }
+}

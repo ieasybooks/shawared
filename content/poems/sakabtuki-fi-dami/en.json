@@ -1,0 +1,177 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "You Are the Harbour of My Life",
+  "intro": "Faruq Juwayda called this poem “You Are the Harbour of My Life” in his collected poems. A dream in one lover’s blood becomes a child the two can see and carry. When one asks whether they might destroy what they have built, the other answers with an image of a voyage and its harbour. Ziad Ayman sings the complete poem, lingering over the question and its reply.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I poured you into my blood as a dream",
+        "for the folds of my heart to tend."
+      ],
+      "sharh": "The dream enters his body as something fluid. Once inside it becomes a living thing the innermost parts of his heart can look after."
+    },
+    "2": {
+      "translation": [
+        "My heart went about in joy,",
+        "singing its secret confidence."
+      ],
+      "sharh": "A confidence is usually spoken so that few can hear. The heart’s joy is too great for that and gives the secret a tune."
+    },
+    "3": {
+      "translation": [
+        "It sings our love as a melody,",
+        "like a bird come home to its nest."
+      ],
+      "sharh": "The bird has arrived at a place where it belongs. Its song gives the heart a way to express that sense of recognition."
+    },
+    "4": {
+      "translation": [
+        "It came to see nothing",
+        "but your eyes, its whole world."
+      ],
+      "sharh": "The heart’s whole field of vision narrows to a pair of eyes. For someone in love those eyes can contain a world."
+    },
+    "5": {
+      "translation": [
+        "It came to believe in the dark of an age",
+        "stubborn in its wrongdoing."
+      ],
+      "sharh": "The heart finds faith even as the age around it persists in doing wrong. Giving the age sins of its own makes that darkness a moral one."
+    },
+    "6": {
+      "translation": [
+        "We sang of love to the world",
+        "and carried it with longing."
+      ],
+      "sharh": "One singing heart gives way to two people acting together. The verb “carried” prepares for the child who will appear in their arms."
+    },
+    "7": {
+      "translation": [
+        "We saw our love as a child",
+        "whose eyes were like morning light."
+      ],
+      "sharh": "Love takes on features they could recognise in a face. The dawn light in the child’s eyes suggests a life just beginning."
+    },
+    "8": {
+      "translation": [
+        "I asked you, “Will we one day, I wonder,",
+        "tear down what we have built?”"
+      ],
+      "sharh": "The danger comes from the very hands that have made the relationship. Asking about it aloud is a sudden break in the couple’s happiness."
+    },
+    "9": {
+      "translation": [
+        "Then you said, “Life is a voyage,",
+        "and you are my life’s harbour."
+      ],
+      "sharh": "The answering lover takes the question about destruction and answers with somewhere to return to. A harbour gives a long voyage its place of rest."
+    },
+    "10": {
+      "translation": [
+        "You live your whole life in my heart.",
+        "If it forgets you, I will forget it."
+      ],
+      "sharh": "The last “it” points back to the heart. The promise is so absolute that the speaker would sooner disown that heart than accept its forgetting."
+    },
+    "11": {
+      "translation": [
+        "My love, our love is our fate.",
+        "However far it goes astray, we find it again.”"
+      ],
+      "sharh": "The reply ends with a plural verb. Finding love again is something the two do together, just as together they once carried it."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "سَكَبتُكَ",
+      "head": "سَكَبَ",
+      "root": "س ك ب",
+      "meaning": "Poured. Ayman addresses a man in the song. The printed poem opens with the feminine form of “you”."
+    },
+    "1.2.1": {
+      "word": "حَنايا",
+      "root": "ح ن ي",
+      "meaning": "Folds or inward curves, here the recesses of the heart."
+    },
+    "2.2.3": {
+      "word": "نَجواهُ",
+      "head": "نَجوى",
+      "root": "ن ج و",
+      "meaning": "A whispered confidence or an intimate inward conversation."
+    },
+    "3.1.1": {
+      "word": "وَيَشدو",
+      "head": "شَدا",
+      "root": "ش د و",
+      "meaning": "Sang or raised the voice in song."
+    },
+    "3.2.3": {
+      "word": "مَأواهُ",
+      "head": "مَأوى",
+      "root": "أ و ي",
+      "meaning": "A place of refuge, here a bird’s home."
+    },
+    "4.2.2": {
+      "word": "عَينَيكَ",
+      "head": "عَين",
+      "root": "ع ي ن",
+      "meaning": "Your two eyes. The performance uses the masculine address here. The book addresses a woman."
+    },
+    "5.1.1": {
+      "word": "وَآمَنَ",
+      "head": "آمَنَ",
+      "root": "أ م ن",
+      "meaning": "Came to believe. The separate collection prints the long opening vowel. The release description instead doubles the middle consonant."
+    },
+    "5.1.3": {
+      "word": "دُجى",
+      "root": "د ج و",
+      "meaning": "Deep darkness, here belonging to an age."
+    },
+    "5.2.3": {
+      "word": "خَطاياهُ",
+      "head": "خَطيئَة",
+      "root": "خ ط ء",
+      "meaning": "Wrongs or sins, attributed here to time as if it were a person."
+    },
+    "8.1.1": {
+      "word": "سَأَلتُكَ",
+      "head": "سَأَلَ",
+      "root": "س أ ل",
+      "meaning": "I asked you. Both sung passes favour the masculine form of address. The book gives the feminine form."
+    },
+    "8.1.3": {
+      "word": "تُرى",
+      "head": "رَأى",
+      "root": "ر أ ي",
+      "meaning": "An impersonal questioning expression, “I wonder”."
+    },
+    "9.1.1": {
+      "word": "فَقُلتَ",
+      "head": "قالَ",
+      "root": "ق و ل",
+      "meaning": "You said. Ayman first sings “then you said” and at the repeat “and you said”. In print the reply comes from a woman."
+    },
+    "9.2.3": {
+      "word": "مَرساهُ",
+      "head": "مَرسى",
+      "root": "ر س و",
+      "meaning": "A harbour or anchorage, where a vessel comes to rest."
+    },
+    "10.2.3": {
+      "word": "أَنساهُ",
+      "head": "نَسِيَ",
+      "root": "ن س ي",
+      "meaning": "Forget. Here the object of “I will forget it” is the heart itself."
+    },
+    "11.2.3": {
+      "word": "نَلقاهُ",
+      "head": "لَقِيَ",
+      "root": "ل ق ي",
+      "meaning": "Come upon or find again."
+    }
+  }
+}

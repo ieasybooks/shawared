@@ -1,0 +1,241 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Remembered You at al-Zahra, Full of Longing",
+  "intro": "Ibn Bassam connects this poem with an outing to Madinat al-Zahra, the palace city near Cordoba. Ibn Zaydun speaks to his beloved from the first line, then looks around him and sees the flowers weeping at the sight of him sleepless. He turns to her again at the close to say what became of their old bond.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I remembered you at al-Zahra, full of longing.",
+        "The sky was clear, and the earth lovely to look on."
+      ],
+      "sharh": "He supplies the place before he says what he saw there. Its beauty revives the memory of someone whose presence once made the view a shared pleasure."
+    },
+    "2": {
+      "translation": [
+        "The breeze grows faint in the late afternoons,",
+        "as though pity for me had made it ill."
+      ],
+      "sharh": "A faint breeze becomes someone feeling faint. The verb for growing tender can describe both the air and a heart touched by another’s pain."
+    },
+    "3": {
+      "translation": [
+        "The garden smiles, showing its silver water,",
+        "as when you part necklaces to bare the throats beneath."
+      ],
+      "sharh": "The garden seems to smile. To picture the flash of silver in the greenery, he asks the listener to imagine drawing necklaces aside and seeing the skin beneath."
+    },
+    "4": {
+      "translation": [
+        "A day like those days of pleasure we once had,",
+        "when time slept and we turned thieves for the night."
+      ],
+      "sharh": "The memory makes time a sleeping watchman. What the lovers steal during his watch is time together."
+    },
+    "5": {
+      "translation": [
+        "We linger over flowers that draw the eye.",
+        "Dew moves through them till their necks bend."
+      ],
+      "sharh": "First the drops travel over the flowers, then the flower heads bow under their weight. Calling the stems necks lets the two lovers see a human gesture in the garden."
+    },
+    "6": {
+      "translation": [
+        "As if their eyes had seen me lying sleepless",
+        "and wept for me, the tears glistening as they ran."
+      ],
+      "sharh": "He imagines the flowers looking back at him. Their dew becomes an answer to the sleeplessness they have witnessed."
+    },
+    "7": {
+      "translation": [
+        "Roses gleam in their sunlit beds,",
+        "brightening the morning itself to the eye."
+      ],
+      "sharh": "Morning usually lends the roses their light. He makes the light appear indebted to them in turn."
+    },
+    "8": {
+      "translation": [
+        "A fragrant water lily breathes its scent against the rose,",
+        "drowsy still, its eyes stirred open by morning."
+      ],
+      "sharh": "The flowers meet through their scents. The water lily opens at daybreak like someone waking slowly and blinking in the light."
+    },
+    "9": {
+      "translation": [
+        "Each sight stirs up memories of my longing",
+        "for you, until my breast can hold no more."
+      ],
+      "sharh": "One memory calls up another. Abd al-Azim reads the tightening of the chest as the effect of so many memories crowding into it."
+    },
+    "10": {
+      "translation": [
+        "May God give no rest to a heart that disowns your memory",
+        "and fails to beat its wings and fly with longing."
+      ],
+      "sharh": "He can feel his own pulse in the image of a bird beating its wings. A heart too still to take flight would be a heart that had forgotten."
+    },
+    "11": {
+      "translation": [
+        "If the morning breeze would carry me on its way,",
+        "it would bring you a young man worn thin by what he has borne."
+      ],
+      "sharh": "The breeze that took pity on him could also be his carrier. By describing himself in the third person he pictures what his beloved would see arrive."
+    },
+    "12": {
+      "translation": [
+        "Had this day fulfilled our wish and brought us together,",
+        "it would have been among the most generous of days."
+      ],
+      "sharh": "The day's good character would consist in a single act of generosity. All its beauty so far has fallen short of granting that one request."
+    },
+    "13": {
+      "translation": [
+        "My rarest, brightest treasure, dearest",
+        "to my soul when lovers gather up their treasures."
+      ],
+      "sharh": "The singular “treasure” comes back in the plural. He imagines placing all that other lovers prize beside the one person he addresses."
+    },
+    "14": {
+      "translation": [
+        "Once we vied in pure affection,",
+        "running freely together on a field of delight."
+      ],
+      "sharh": "The open course gives their earlier love room to move. Each could match the other's pace, an image of reciprocity that the final line breaks."
+    },
+    "15": {
+      "translation": [
+        "And now, when we are truest to our old pledge,",
+        "you have moved on. We are still in love."
+      ],
+      "sharh": "The two sides once ran together. Now the closing verbs give them separate futures, and he is careful to say who still keeps the pledge."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "بِالزَّهراءِ",
+      "head": "الزَّهراء",
+      "meaning": "Al-Zahra, the Umayyad palace city outside Cordoba."
+    },
+    "1.2.2": {
+      "word": "طَلقٌ",
+      "head": "طَلق",
+      "root": "ط ل ق",
+      "meaning": "Clear and open, said of the sky."
+    },
+    "2.1.2": {
+      "word": "اِعتِلالٌ",
+      "head": "اِعتِلال",
+      "root": "ع ل ل",
+      "meaning": "Faintness or illness, transferred here to the soft breeze."
+    },
+    "2.1.4": {
+      "word": "أَصائِلِهِ",
+      "head": "أَصيل",
+      "root": "أ ص ل",
+      "meaning": "Late afternoons, the hours before sunset."
+    },
+    "3.2.4": {
+      "word": "اللَّبّاتِ",
+      "head": "لَبَّة",
+      "root": "ل ب ب",
+      "meaning": "The hollows at the base of the throat, where necklaces rest."
+    },
+    "4.1.3": {
+      "word": "لَذَّةٍ",
+      "head": "لَذَّة",
+      "root": "ل ذ ذ",
+      "meaning": "Pleasure. The singer uses the singular where the Diwan has the plural, “pleasures”."
+    },
+    "4.1.5": {
+      "word": "اِنصَرَمَت",
+      "head": "اِنصَرَمَ",
+      "root": "ص ر م",
+      "meaning": "Came to an end, passed away."
+    },
+    "5.2.6": {
+      "word": "أَعناقا",
+      "head": "عُنُق",
+      "root": "ع ن ق",
+      "meaning": "Necks, here the stems under the flower heads."
+    },
+    "6.2.6": {
+      "word": "رَقراقا",
+      "head": "رَقراق",
+      "root": "ر ق ر ق",
+      "meaning": "Shimmering as it moves, said of tears or water."
+    },
+    "7.1.4-5": {
+      "word": "ضاحي مَنابِتِهِ",
+      "head": "ضاحي المَنابِت",
+      "root": "ض ح و",
+      "meaning": "“The open reaches of its beds.” The roses grow where sunlight falls directly."
+    },
+    "8.1.2": {
+      "word": "يُنافِحُهُ",
+      "head": "نافَحَ",
+      "root": "ن ف ح",
+      "meaning": "To meet one fragrance with a waft of another."
+    },
+    "8.1.3": {
+      "word": "نَيلوفَرٌ",
+      "head": "نَيلوفَر",
+      "meaning": "Water lily, an aquatic flower whose petals open in the light."
+    },
+    "8.2.1": {
+      "word": "وَسنانُ",
+      "head": "وَسنان",
+      "root": "و س ن",
+      "meaning": "Drowsy, on the edge of sleep."
+    },
+    "9.2.3": {
+      "word": "يَعدُ",
+      "head": "عَدا",
+      "root": "ع د و",
+      "meaning": "To go beyond. Here the memories have filled his breast to the point where it can hold no more."
+    },
+    "10.1.5": {
+      "word": "عَقَّ",
+      "head": "عَقَّ",
+      "root": "ع ق ق",
+      "meaning": "To betray a duty of loyalty, as one might wrong a parent."
+    },
+    "11.2.3": {
+      "word": "أَضناهُ",
+      "head": "أَضنى",
+      "root": "ض ن ي",
+      "meaning": "Wore him down until he was thin and weak."
+    },
+    "13.1.2": {
+      "word": "عِلقِيَ",
+      "head": "عِلق",
+      "root": "ع ل ق",
+      "meaning": "A prized possession, a treasure."
+    },
+    "13.1.3": {
+      "word": "الأَخطَرَ",
+      "head": "الأَخطَر",
+      "root": "خ ط ر",
+      "meaning": "Of the highest value or standing."
+    },
+    "14.1.2": {
+      "word": "التَّجاري",
+      "head": "التَّجاري",
+      "root": "ج ر ي",
+      "meaning": "Racing side by side, each keeping pace with the other."
+    },
+    "14.2.5": {
+      "word": "أَطلاقا",
+      "head": "طِلق",
+      "root": "ط ل ق",
+      "meaning": "Running free of restraints, as horses let loose."
+    },
+    "15.2.1": {
+      "word": "سَلَوتُمُ",
+      "head": "سَلا",
+      "root": "س ل و",
+      "meaning": "Grew free of a former attachment, ceased to pine."
+    }
+  }
+}

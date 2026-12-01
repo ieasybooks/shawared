@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Is There a Way for Us After This Parting?",
+  "intro": "Al-Suyuti says that Wallada wrote these lines to Ibn Zaydun. She remembers winter nights when they could still visit each other and even those visits could not cool her longing. The performance ends at the moment when the separation she once feared has come to pass.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "After this parting, is there any way for us",
+        "to meet, so each lover can tell what they have suffered?"
+      ],
+      "sharh": "She imagines what they would do first if they met again. Each would get a turn to speak, so the opening grants her absent lover a grief as real as her own."
+    },
+    "2": {
+      "translation": [
+        "Even in winter, when we used to visit one another,",
+        "I lay on burning embers of longing."
+      ],
+      "sharh": "The visits belong to a happier past, yet she spent even those nights burning. Winter makes the remembered heat almost palpable."
+    },
+    "3": {
+      "translation": [
+        "How must it be now, with us cut off?",
+        "Fate has hurried on the very thing I dreaded."
+      ],
+      "sharh": "She leaves the first question hanging. The past tense that follows gives it an answer in time alone. What she used to guard against is already here."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "صَبٍّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A lover overcome with longing."
+    },
+    "2.1.4": {
+      "word": "التَّزاوُرِ",
+      "head": "التَّزاوُر",
+      "root": "ز و ر",
+      "meaning": "Visits paid back and forth. The word implies that both lovers made the journey."
+    },
+    "2.2.1": {
+      "word": "أَبيتُ",
+      "head": "باتَ",
+      "root": "ب ي ت",
+      "meaning": "To spend the night, whether awake or asleep."
+    },
+    "3.1.6": {
+      "word": "قِطعَةٍ",
+      "head": "قِطعَة",
+      "root": "ق ط ع",
+      "meaning": "An estrangement or break in contact."
+    },
+    "3.2.3": {
+      "word": "المَقدورُ",
+      "head": "المَقدور",
+      "root": "ق د ر",
+      "meaning": "What fate has decreed. Al-Suyuti gives al-miqdar, another name for the decree of fate."
+    },
+    "3.2.6": {
+      "word": "أَتَّقي",
+      "head": "اِتَّقى",
+      "root": "و ق ي",
+      "meaning": "To guard against something one fears."
+    }
+  }
+}

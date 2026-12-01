@@ -1,0 +1,212 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Shall Hide My Longing in My Heart",
+  "intro": "The expanded diwan attributed to Antara preserves this address to Abla, daughter of Malik. A war stands between the lovers, so he asks her to send her image to visit him in a dream. He hears doves lamenting in his own voice and ends as a horseman who can bear a spear thrust more easily than a parting.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I shall hide my longing in my heart and keep it secret.",
+        "I shall keep watch at night while those who blame me sleep."
+      ],
+      "sharh": "The people who blame him for his love sleep through the very hours that reveal its cost. His vow of secrecy leaves him awake and alone."
+    },
+    "2": {
+      "translation": [
+        "I hope for what my days will never grant me.",
+        "I bear the humiliation it inflicts without mercy."
+      ],
+      "sharh": "Time is treated as a power from which he might ask a favour. Its actual gift is the humiliation of waiting without mercy."
+    },
+    "3": {
+      "translation": [
+        "I hope to come close to you, daughter of Malik,",
+        "but between us the fire of war is blazing."
+      ],
+      "sharh": "He calls Abla by her father’s name. A private wish for closeness is blocked by a war involving the people to whom she belongs."
+    },
+    "4": {
+      "translation": [
+        "Then grant me a visit from your phantom and ask it,",
+        "when it returns from me, how the lovesick man passed the night."
+      ],
+      "sharh": "Her dream image can make the journey she cannot. It is given a second task of carrying home its own eyewitness account of his night."
+    },
+    "5": {
+      "translation": [
+        "Do not grieve if your people persist in seeking my blood.",
+        "Estrangement has left me neither flesh nor blood."
+      ],
+      "sharh": "The blood her kinsmen seek means his life. In the answer it becomes literal blood, already drained away by separation."
+    },
+    "6": {
+      "translation": [
+        "Have you heard the doves lamenting in the dark?",
+        "They learnt it from a little of my sorrow and lament."
+      ],
+      "sharh": "He imagines the doves have learnt their song from him. Even all the mourning she can hear accounts for only a small part of his sorrow."
+    },
+    "7": {
+      "translation": [
+        "Nothing recognisable of me remains, Abla,",
+        "except a burning liver that melts and makes me ill."
+      ],
+      "sharh": "His outline has nearly vanished. The one thing by which he can still be known is the burning organ that stands for his pain."
+    },
+    "8": {
+      "translation": [
+        "There are worn bones and ribs,",
+        "with estrangement’s army encamped upon their skin."
+      ],
+      "sharh": "He gives estrangement the weight and staying power of an army. It has taken up quarters on the little covering left over his bones."
+    },
+    "9": {
+      "translation": [
+        "If I live on after parting, I cannot be",
+        "as deeply in love with Abla as I claim."
+      ],
+      "sharh": "He makes a test of his own claim. Simply surviving without Abla would call the depth of his love into question."
+    },
+    "10": {
+      "translation": [
+        "If my eyelids close, sleep is only a solace.",
+        "I tell myself, “Perhaps her phantom will come and greet me.”"
+      ],
+      "sharh": "Sleep offers a small consolation because a dream might bring her. His private words recall the visit he asked her image to make."
+    },
+    "11": {
+      "translation": [
+        "I long for those dwellings whenever",
+        "a bird sings at dawn in a thicket."
+      ],
+      "sharh": "A bird singing where the trees grow thick brings back a place the singer cannot reach. The sound of morning answers the doves he heard at night."
+    },
+    "12": {
+      "translation": [
+        "I have wept at parting that scatters us, though",
+        "I bear lance thrusts patiently, if only you knew."
+      ],
+      "sharh": "He admits the tears he began by promising to hide. Addressing a group now, the horseman measures the pain of separation against a wound he knows he can endure."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "وَجدي",
+      "head": "وَجد",
+      "root": "و ج د",
+      "meaning": "The ache and intensity of longing."
+    },
+    "1.2.3": {
+      "word": "وَالعَواذِلُ",
+      "head": "العَواذِل",
+      "root": "ع ذ ل",
+      "meaning": "Women who blame him for his attachment."
+    },
+    "1.2.4": {
+      "word": "نُوَّمُ",
+      "head": "نُوَّم",
+      "root": "ن و م",
+      "meaning": "A plural meaning asleep."
+    },
+    "2.2.6": {
+      "word": "يَرحَمُ",
+      "head": "رَحِمَ",
+      "root": "ر ح م",
+      "meaning": "To show mercy. The speaker has been brought low by a merciless power."
+    },
+    "3.1.5-6": {
+      "word": "اِبنَةَ مالِكٍ",
+      "head": "اِبنَة مالِك",
+      "meaning": "Daughter of Malik, the name by which he addresses Abla."
+    },
+    "3.2.5": {
+      "word": "تَضَرَّمُ",
+      "head": "تَضَرَّمَ",
+      "root": "ض ر م",
+      "meaning": "To blaze up."
+    },
+    "4.1.2": {
+      "word": "بِطَيفٍ",
+      "head": "طَيف",
+      "root": "ط ي ف",
+      "meaning": "The beloved’s image appearing in a dream."
+    },
+    "4.1.5": {
+      "word": "وَسَليهِ",
+      "head": "سَلي",
+      "root": "س أ ل",
+      "meaning": "“Ask it.” The sung imperative names the phantom as the one to ask. The printed editions leave the object understood."
+    },
+    "4.2.6": {
+      "word": "المُتَيَّمُ",
+      "head": "المُتَيَّم",
+      "root": "ت ي م",
+      "meaning": "A person so in love as to be love’s captive."
+    },
+    "5.1.4": {
+      "word": "لَجَّ",
+      "head": "لَجَّ",
+      "root": "ل ج ج",
+      "meaning": "To persist obstinately."
+    },
+    "6.1.6": {
+      "word": "الدُّجى",
+      "head": "الدُّجى",
+      "root": "د ج و",
+      "meaning": "The darkness of night."
+    },
+    "6.2.3": {
+      "word": "أَشجاني",
+      "head": "أَشجان",
+      "root": "ش ج ن",
+      "meaning": "Sorrows and cares."
+    },
+    "7.1.5": {
+      "word": "عَبلَ",
+      "head": "عَبلَة",
+      "meaning": "Abla, shortened to Abl when directly addressed."
+    },
+    "7.2.3": {
+      "word": "حَرّى",
+      "root": "ح ر ر",
+      "meaning": "Burning hot with thirst or grief."
+    },
+    "8.2.4": {
+      "word": "الصُّدودِ",
+      "head": "الصُّدود",
+      "root": "ص د د",
+      "meaning": "A deliberate turning away from a lover."
+    },
+    "9.2.5": {
+      "word": "مُغرَمُ",
+      "head": "مُغرَم",
+      "root": "غ ر م",
+      "meaning": "Held fast by love."
+    },
+    "10.1.6": {
+      "word": "عُلالَةً",
+      "head": "عُلالَة",
+      "root": "ع ل ل",
+      "meaning": "A small solace or something to tide one over."
+    },
+    "11.2.4": {
+      "word": "أَيكَةٍ",
+      "head": "أَيكَة",
+      "root": "أ ي ك",
+      "meaning": "A thicket or stand of closely growing trees."
+    },
+    "12.1.4": {
+      "word": "المُشِتِّ",
+      "head": "المُشِتّ",
+      "root": "ش ت ت",
+      "meaning": "Scattering people and breaking up their company."
+    },
+    "12.2.4": {
+      "word": "القَنا",
+      "root": "ق ن و",
+      "meaning": "Lances, originally their straight shafts."
+    }
+  }
+}

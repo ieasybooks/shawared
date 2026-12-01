@@ -1,0 +1,112 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Fawz, Flower and Adornment of the World",
+  "intro": "In the full poem Abbas has just described wearing a letter from Fawz on his arm like an amulet. Mustafa Abu Steit begins with the address that follows, as Abbas imagines the light she sheds on her new neighbours in Medina. Even pilgrims from his own town bring him no news of her. The singer repeats the final half, where love finds its way through the whole body.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Fawz, flower and adornment of the world,",
+        "you have roasted my heart and clothed my liver in love."
+      ],
+      "sharh": "The compliment gives way to what beauty costs him. His heart cooks in its heat, while love wraps his liver, another seat of feeling in Arabic verse, like a garment."
+    },
+    "2": {
+      "translation": [
+        "What harm if the people whose ground you trod today",
+        "never see sunlight again?"
+      ],
+      "sharh": "A single day of her presence is enough light for the rest of time. He turns the loss of sunlight into something her neighbours could bear."
+    },
+    "3": {
+      "translation": [
+        "Whoever has her for a neighbour has a lucky star,",
+        "and whoever sees her need never fear sore eyes."
+      ],
+      "sharh": "He switches from speaking to Fawz to describing her. Having her nearby changes one’s astrological fortunes, and a glimpse of her becomes a remedy for the eyes that see her."
+    },
+    "4": {
+      "translation": [
+        "She is in Yathrib and no news of her comes,",
+        "not even when people from my town go on pilgrimage."
+      ],
+      "sharh": "Pilgrims from his own town travel towards the region where she lives. Even so, their journeys have brought no word of her back to him."
+    },
+    "5": {
+      "translation": [
+        "I pray you may never have to avenge my blood,",
+        "people of Yathrib, people of devotion and good sense."
+      ],
+      "sharh": "If longing for Fawz kills him, the people of Yathrib might have to seek redress for his death. He appeals to their devotion and good sense as he prays they may be spared that task."
+    },
+    "6": {
+      "translation": [
+        "Love followed my soul along its paths",
+        "until it flowed through my body as the soul does."
+      ],
+      "sharh": "Love first tracks the soul, then takes the same course through him. Its reach is exactly the reach of life in his body."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "فَوزُ",
+      "head": "فَوز",
+      "meaning": "Fawz, the beloved repeatedly addressed in Abbas’s verse."
+    },
+    "1.2.1": {
+      "word": "أَنضَجتِ",
+      "head": "أَنضَجَ",
+      "root": "ن ض ج",
+      "meaning": "To cook through, here with the heat of love."
+    },
+    "1.2.5": {
+      "word": "كَبِدي",
+      "head": "كَبِد",
+      "root": "ك ب د",
+      "meaning": "The liver, traditionally a seat of intense feeling."
+    },
+    "2.2.6-7": {
+      "word": "آخِرَ الأَبَدِ",
+      "head": "آخِر الأَبَد",
+      "root": "أ ب د",
+      "meaning": "“Till the end of time”, for ever."
+    },
+    "3.1.4-5": {
+      "word": "بِالسَّعدِ طالِعُهُ",
+      "head": "بِالسَّعدِ طالِعُهُ",
+      "root": "س ع د",
+      "meaning": "“His ascendant runs with good fortune.” The stars at his birth are imagined to favour him."
+    },
+    "3.2.6": {
+      "word": "الرَّمَدِ",
+      "head": "الرَّمَد",
+      "root": "ر م د",
+      "meaning": "Inflammation or soreness of the eyes."
+    },
+    "4.1.2": {
+      "word": "بِيَثرِبَ",
+      "head": "يَثرِب",
+      "meaning": "Yathrib, an old name for Medina."
+    },
+    "5.1.4-5": {
+      "word": "تَطلُبوا بِدَمي",
+      "head": "طَلَبَ بِدَمِهِ",
+      "root": "ط ل ب",
+      "meaning": "To seek redress for his death. Dar Sadir gives the active vowels, and al-Khazraji also marks the lām with a ḍamma. The singer’s first vowel sounds like a. The vowel after l is indistinct."
+    },
+    "5.2.5": {
+      "word": "النُّسكِ",
+      "head": "النُّسك",
+      "root": "ن س ك",
+      "meaning": "Religious devotion and observance."
+    },
+    "6.1.5": {
+      "word": "مَسالِكِهِ",
+      "head": "مَسالِك",
+      "root": "س ل ك",
+      "meaning": "Passages along which something travels."
+    }
+  }
+}

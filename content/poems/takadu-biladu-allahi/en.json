@@ -1,0 +1,215 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Even God’s Wide Earth, Umm Ma'mar",
+  "intro": "In Khalid ibn Kulthum’s account, preserved in al-Mastawi’s edition, Lubna told her family that Qays was making excuses for himself when they spoke of his illness. Word of it reached him. His protest to her turns into an argument with his own heart, until he imagines opening his eyes to see her among his visitors.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Even God’s wide earth, Umm Ma'mar,",
+        "for all its breadth sometimes closes in on me."
+      ],
+      "sharh": "He addresses Lubna by her familiar name. The place around him keeps its full extent, yet longing leaves him feeling he has no room to live."
+    },
+    "2": {
+      "translation": [
+        "Lubna thinks I lie about my love. I wish",
+        "she had to bear as much for me and taste it."
+      ],
+      "sharh": "He wants her to have firsthand knowledge of what she doubts. Love is a burden for her to carry and something she can recognise by taste."
+    },
+    "3": {
+      "translation": [
+        "If you could see the unseen, you would know",
+        "I am true to you, by the marked sacrificial beasts."
+      ],
+      "sharh": "Unable to lay his heart open for inspection, he swears by something publicly recognisable. Marking an animal dedicates it as an offering on pilgrimage."
+    },
+    "4": {
+      "translation": [
+        "My soul reaches for you, and I call it back",
+        "out of modesty. Modesty becomes a man like me."
+      ],
+      "sharh": "The movement towards Lubna and the movement back are both his. His reserve can conceal precisely the devotion she has asked him to prove."
+    },
+    "5": {
+      "translation": [
+        "I drive my soul’s grazing herd away from you,",
+        "yet it knows no road to anyone but you."
+      ],
+      "sharh": "His longings are loose livestock and he is their herdsman. He can turn them aside for a moment, yet every track they find leads back to Lubna."
+    },
+    "6": {
+      "translation": [
+        "Even if you try to break with me and leave me,",
+        "I still fear for you when disaster strikes."
+      ],
+      "sharh": "He imagines her deliberately ending the relationship. What he fears in that case is still the harm that might come to her."
+    },
+    "7": {
+      "translation": [
+        "I have seen no days to match the days",
+        "that passed over us when time itself was lovely."
+      ],
+      "sharh": "Time acquires the charm of the person who shared it. The memory is intimate enough to have its own measure of what a good day was."
+    },
+    "8": {
+      "translation": [
+        "Even when you say your promise will be quickly kept,",
+        "you know how far, how very far away it is."
+      ],
+      "sharh": "He quotes one encouraging word from her promise, then sets two words for distance against it. She can measure the delay as well as he can."
+    },
+    "9": {
+      "translation": [
+        "You told me, heart, that you could bear",
+        "parting from Lubna. Now you will taste it."
+      ],
+      "sharh": "The speaker changes addressees. He uses the same test he proposed for Lubna, knowing what something tastes like through experience."
+    },
+    "10": {
+      "translation": [
+        "Then die of grief, or live on sick. You ask",
+        "of me what I cannot see you bearing yourself."
+      ],
+      "sharh": "The heart gives orders to the man who carries it. He challenges it to shoulder the demands it has been making on him."
+    },
+    "11": {
+      "translation": [
+        "You obeyed the tale-bearers. Among them you had",
+        "no close friend, no neighbour who cared for you."
+      ],
+      "sharh": "Friendship and good neighbourliness would both give someone a reason to protect him. The people his heart listened to have neither claim."
+    },
+    "12": {
+      "translation": [
+        "If you have yet to forget her, know that I",
+        "am besotted, heartsick with longing for her."
+      ],
+      "sharh": "After the quarrel he and his heart come to much the same admission. His piling up of words for longing makes any pretence of indifference sound absurd."
+    },
+    "13": {
+      "translation": [
+        "The sickness stirs in me at the thought of Lubna.",
+        "What is left of my life aches to leave me."
+      ],
+      "sharh": "The verb for yearning returns from the fourth bayt. First his soul yearned towards Lubna, now the last breath in his body yearns to escape."
+    },
+    "14": {
+      "translation": [
+        "I call for Lubna at the first fainting spell.",
+        "Were you among the women at my bedside, I would wake."
+      ],
+      "sharh": "He speaks her name, then turns directly to her. An ordinary visit to a sickbed would bring the imagined scene to life and the patient back to consciousness."
+    }
+  },
+  "words": {
+    "1.1.5-6": {
+      "word": "أُمَّ مَعمَرٍ",
+      "head": "أُمّ مَعمَر",
+      "meaning": "Umm Ma'mar, the name by which the speaker addresses Lubna."
+    },
+    "2.2.1": {
+      "word": "تُكَلَّفُ",
+      "head": "كُلِّفَ",
+      "root": "ك ل ف",
+      "meaning": "To be made to bear a difficult burden."
+    },
+    "3.2.2-3": {
+      "word": "وَالهَدايا المُشعَراتِ",
+      "head": "الهَدايا المُشعَرات",
+      "root": "ش ع ر",
+      "meaning": "“The marked offerings.” Sacrificial livestock identified by a mark and taken to the sanctuary."
+    },
+    "4.2.4": {
+      "word": "حَقيقُ",
+      "head": "حَقيق",
+      "root": "ح ق ق",
+      "meaning": "Worthy of something or properly bound to practise it."
+    },
+    "5.1.1": {
+      "word": "أَذودُ",
+      "head": "ذادَ",
+      "root": "ذ و د",
+      "meaning": "To drive animals away or turn them back."
+    },
+    "5.1.2-3": {
+      "word": "سَوامَ النَّفسِ",
+      "head": "سَوام النَّفس",
+      "root": "س و م",
+      "meaning": "“The soul’s grazing herd.” Sawām is livestock turned loose to graze, here his wandering thoughts."
+    },
+    "5.2.1-4": {
+      "word": "إِلى أَحَدٍ إِلّا إِلَيكِ",
+      "meaning": "His thoughts find no road to anyone else. The Diwan uses ala (“upon”) in both places. Al-Jirawi has ila (“to”), as sung."
+    },
+    "6.1.4": {
+      "word": "صَرمي",
+      "head": "صَرم",
+      "root": "ص ر م",
+      "meaning": "A deliberate severing of a relationship."
+    },
+    "6.2.3-4": {
+      "word": "أَحداثِ الرَّدى",
+      "head": "أَحداث الرَّدى",
+      "root": "ر د ي",
+      "meaning": "“The visitations of ruin.” Calamities that may strike without warning."
+    },
+    "7.2.4": {
+      "word": "أَنيقُ",
+      "head": "أَنيق",
+      "root": "أ ن ق",
+      "meaning": "Delightful to look on or to experience."
+    },
+    "8.2.5": {
+      "word": "سَحيقُ",
+      "head": "سَحيق",
+      "root": "س ح ق",
+      "meaning": "Far removed, remote."
+    },
+    "9.2.2": {
+      "word": "البَينِ",
+      "head": "البَين",
+      "root": "ب ي ن",
+      "meaning": "Separation, the distance put between those who love each other."
+    },
+    "10.1.2": {
+      "word": "كَمَداً",
+      "head": "كَمَد",
+      "root": "ك م د",
+      "meaning": "Grief held inside until it wears a person down."
+    },
+    "11.1.2": {
+      "word": "وُشاةً",
+      "head": "واشٍ",
+      "root": "و ش ي",
+      "meaning": "Tale-bearers who pass on gossip to set people against one another."
+    },
+    "12.1.4": {
+      "word": "تَسلُ",
+      "head": "سَلا",
+      "root": "س ل و",
+      "meaning": "To grow reconciled to someone’s absence and cease to long for them."
+    },
+    "13.2.1-2": {
+      "word": "حُشاشَةُ نَفسي",
+      "head": "حُشاشَة النَّفس",
+      "root": "ح ش ش",
+      "meaning": "“The remnant of my life.” The last strength left to someone very ill."
+    },
+    "14.1.5": {
+      "word": "غَشيَةٍ",
+      "head": "غَشيَة",
+      "root": "غ ش ي",
+      "meaning": "A fainting spell, a loss of consciousness."
+    },
+    "14.2.4": {
+      "word": "العائِداتِ",
+      "head": "عائِدَة",
+      "root": "ع و د",
+      "meaning": "Women visiting the sick. The Book of Songs records this sung line. Another version has Qays revive when the caller repeats Lubna’s name."
+    }
+  }
+}
