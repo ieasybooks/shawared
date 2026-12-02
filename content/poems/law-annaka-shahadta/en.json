@@ -1,0 +1,197 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "If You Had Seen My Youth",
+  "intro": "Yazid ibn al-Tathriyya asks Ibn Bawzal to imagine a remembered day among the ghada trees. The cool touch of fingertips and a gaze lowered as if before the sun give it its intimacy. Al-Bakri cites the latter image. By evening the lover feels like a prisoner facing sentence.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Had you seen my youth, Ibn Bawzal,",
+        "where the ghada trees branch and their thickets welcomed me back,"
+      ],
+      "sharh": "The challenge to a witness opens a long conditional sentence. The dense growth belongs as much to his lost youth as to the landscape."
+    },
+    "2": {
+      "translation": [
+        "down by Khill al-Milh, when love's debt",
+        "was paid, and the best of union was its beginning,"
+      ],
+      "sharh": "A debt that was once paid suggests that affection used to meet with an answer. The place-name anchors that memory."
+    },
+    "3": {
+      "translation": [
+        "you would have witnessed, after a long separation",
+        "and distant homes, a day of sweet disposition,"
+      ],
+      "sharh": "The day acquires the character of a gracious host. Its sweetness depends on the long distance that preceded it."
+    },
+    "4": {
+      "translation": [
+        "a day like a sandgrouse's little toe, its morning",
+        "lovely to my eyes, its idle delights mastering me."
+      ],
+      "sharh": "The tiny toe conveys the brevity of a happy day. A morning so attractive is gone almost as soon as it begins."
+    },
+    "5": {
+      "translation": [
+        "My life for one whose cool fingers, passing",
+        "over my liver, would heal me by their touch."
+      ],
+      "sharh": "The cool fingertips answer the heat of longing in the liver, a traditional seat of emotion. The cure requires only contact."
+    },
+    "6": {
+      "translation": [
+        "For one who held me in awe as I did him in everything.",
+        "He would not give, and I would not ask."
+      ],
+      "sharh": "What looks like refusal on one side and silence on the other can arise from the same diffidence."
+    },
+    "7": {
+      "translation": [
+        "When he saw me approaching, he lowered his eyes",
+        "as though the sun's rays had met them before I did."
+      ],
+      "sharh": "The imagined glare explains the quick downward glance without requiring the beloved to say anything."
+    },
+    "8": {
+      "translation": [
+        "How lovely your eyes, Umm Shanbal,",
+        "when kohl moves in the rims of their lids."
+      ],
+      "sharh": "Naming her makes the preceding averted gaze personal. The dark kohl brings the eyes themselves into focus."
+    },
+    "9": {
+      "translation": [
+        "May every fickle friend be your ransom,",
+        "one whose tokens of closeness go to whoever comes along."
+      ],
+      "sharh": "The indiscriminate friend sets off the reserve he admired in her. Easy advances are of little value to him."
+    },
+    "10": {
+      "translation": [
+        "We rejoiced there when Umm Shanbal met us",
+        "in the morning light. By evening its closing hours made us weep."
+      ],
+      "sharh": "One day holds both the delight and the tears promised by the tiny sandgrouse image."
+    },
+    "11": {
+      "translation": [
+        "When her words were words of farewell",
+        "and the bearer laid down the firmly pledged bond, I was like"
+      ],
+      "sharh": "The broken expectation becomes a weight someone has set down. He leaves his own comparison suspended across the line break."
+    },
+    "12": {
+      "translation": [
+        "a hostage for my own life, whose irons were not struck",
+        "from his legs until his executioner drew the sword."
+      ],
+      "sharh": "Unfastening the chains ought to mean release. Its actual purpose makes the image of separation more terrible."
+    },
+    "13": {
+      "translation": [
+        "He said, “Allow me two prostrations.” His insides",
+        "and all his joints shook for fear of death."
+      ],
+      "sharh": "The condemned man's last request is for time to pray. That small delay gives a measure of how fiercely the lover wanted the meeting to last."
+    }
+  },
+  "words": {
+    "1.1.7": {
+      "word": "بَوزَلٍ",
+      "head": "بَوزَل",
+      "meaning": "Bawzal, the father named in the address to Ibn Bawzal."
+    },
+    "1.2.2": {
+      "word": "الغَضا",
+      "root": "غ ض ي",
+      "meaning": "Ghada, a desert shrub valued for its long-burning embers."
+    },
+    "1.2.5": {
+      "word": "غَياطِلُه",
+      "head": "غَياطِل",
+      "root": "غ ط ل",
+      "meaning": "Dense, entangled growth that gives shade."
+    },
+    "3.1.4": {
+      "word": "شُحطٍ",
+      "head": "شَحط",
+      "root": "ش ح ط",
+      "meaning": "Distance or separation in place."
+    },
+    "3.1.6": {
+      "word": "النَّوى",
+      "head": "نَوى",
+      "root": "ن و ي",
+      "meaning": "Separation, the distance between lovers."
+    },
+    "4.1.2-3": {
+      "word": "كَإِبهامِ القَطاةِ",
+      "head": "إِبهام القَطاة",
+      "meaning": "“Like the sandgrouse’s toe”, a figure for a very short time."
+    },
+    "5.1.1": {
+      "word": "بِنَفسِيَ",
+      "head": "بِنَفسي",
+      "root": "ن ف س",
+      "meaning": "“I would give my life for them”: a formula of self-sacrificing devotion."
+    },
+    "5.1.6": {
+      "word": "بَنانِهِ",
+      "head": "بَنان",
+      "root": "ب ن ن",
+      "meaning": "His fingertips."
+    },
+    "5.2.2": {
+      "word": "كَبِدي",
+      "head": "كَبِد",
+      "root": "ك ب د",
+      "meaning": "The liver, traditionally a seat of intense feeling."
+    },
+    "8.1.2": {
+      "word": "حَبَّذا",
+      "meaning": "“How dear” or “how lovely”: a formula expressing admiration."
+    },
+    "8.1.5-6": {
+      "word": "أُمَّ شَنبَلٍ",
+      "head": "أُمّ شُنبُل",
+      "meaning": "Umm Shunbul, the woman remembered at the meeting and the farewell."
+    },
+    "9.1.3": {
+      "word": "الخِلّانِ",
+      "head": "خَليل",
+      "root": "خ ل ل",
+      "meaning": "Intimate friends or trusted companions."
+    },
+    "10.2.1": {
+      "word": "ضُحَيّاً",
+      "head": "ضُحَيّ",
+      "root": "ض ح و",
+      "meaning": "A diminutive of forenoon, narrowing down the hour he recalls."
+    },
+    "10.2.4": {
+      "word": "أَصائِلُه",
+      "head": "أَصيل",
+      "root": "أ ص ل",
+      "meaning": "Late afternoons, the hours before sunset."
+    },
+    "11.2.3": {
+      "word": "موثِقُ",
+      "root": "و ث ق",
+      "meaning": "Mawthiq: a pledge, a covenant."
+    },
+    "12.1.5": {
+      "word": "كُبولُهُ",
+      "head": "كُبول",
+      "root": "ك ب ل",
+      "meaning": "Heavy fetters worn by a captive."
+    },
+    "13.2.2": {
+      "word": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Who Will Help This Soul of Mine",
+  "intro": "Abu al-Atahiya finds worldly desire inside his own profession of renunciation. Abu Hayyan al-Tawhidi quotes three of the central verses in an account of singing. Nawaf uses the first-person opening and ends with the speaker carrying his distress and happiness to God.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Who will help my soul, so far gone in desire?",
+        "Whenever I think it has left folly, it returns."
+      ],
+      "sharh": "In the sung wording the soul is his own. Reform is measured by how often he has mistaken a pause for a lasting change."
+    },
+    "2": {
+      "translation": [
+        "It is evil enough for a man to neglect his soul",
+        "and let it have everything it wants."
+      ],
+      "sharh": "Neglect can look like indulgence. Giving the self everything requires as little judgement as leaving it unattended."
+    },
+    "3": {
+      "translation": [
+        "I displayed detachment from the world, though I desire it.",
+        "I see my desire mixed in with my renunciation."
+      ],
+      "sharh": "His scrutiny reaches even the desire to appear detached. The two opposed impulses can occupy the same act."
+    },
+    "4": {
+      "translation": [
+        "I trained my soul in a habit, and it held fast.",
+        "Breaking with my habit seems an immense thing."
+      ],
+      "sharh": "The repetition of “habit” traces the difficulty back to its maker. He is struggling with something he once taught himself."
+    },
+    "5": {
+      "translation": [
+        "A faulty man's will and a mind that falls short.",
+        "Had my judgement been sound, so would my will."
+      ],
+      "sharh": "The two short diagnoses lead to a condition. A better intention depends on a better understanding."
+    },
+    "6": {
+      "translation": [
+        "Had my planting been good, its fruit would be good.",
+        "Had my hidden life been sound, so would the visible one."
+      ],
+      "sharh": "The tree explains the relation between what is hidden and what can be seen. Fruit continues the character of its source."
+    },
+    "7": {
+      "translation": [
+        "My soul, this world does not deserve your love.",
+        "Leave it to those who have become enemies over it."
+      ],
+      "sharh": "A quarrel is the visible price of the world's attractions. Addressing his soul gives the counsel a particular hearer."
+    },
+    "8": {
+      "translation": [
+        "How seldom do souls remain with their owners",
+        "once deaths visit them evening and morning."
+      ],
+      "sharh": "Morning and evening make death a regular visitor. The possessive “their owners” becomes a claim people cannot enforce."
+    },
+    "9": {
+      "translation": [
+        "Every soul that lives long in error",
+        "dies, even if it has turned aside from death."
+      ],
+      "sharh": "A long reprieve is still a reprieve. The turn of the verb makes evasion itself seem a futile change of direction."
+    },
+    "10": {
+      "translation": [
+        "Where is the one whom pastime and youth carried off?",
+        "Where are the generations that once were, and perished?"
+      ],
+      "sharh": "The question broadens from one pleasure-seeker to whole generations. Their absence supplies the answer."
+    },
+    "11": {
+      "translation": [
+        "I shall be as though I had never been, once I lie in the earth",
+        "and pebbles are my bedding and my pillow."
+      ],
+      "sharh": "An ordinary bed becomes a way of picturing burial. The person examining long-dead generations now imagines his own place among them."
+    },
+    "12": {
+      "translation": [
+        "I have no refuge but the one whose servant I am.",
+        "To God I bring my misery and my happiness."
+      ],
+      "sharh": "The singer’s verb makes the last line an act of entrusting both possible outcomes to God."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "بِالهَوى",
+      "root": "ه و ي",
+      "meaning": "The pull of one's own desires."
+    },
+    "3.1.1": {
+      "word": "تَزاهَدتُ",
+      "head": "تَزاهَدَ",
+      "root": "ز ه د",
+      "meaning": "To affect renunciation, or try to practise it before it comes naturally."
+    },
+    "5.1.2": {
+      "word": "مَدخولٍ",
+      "head": "مَدخول",
+      "root": "د خ ل",
+      "meaning": "Someone whose judgement is impaired or unsound."
+    },
+    "8.2.3": {
+      "word": "المَنايا",
+      "head": "مَنِيَّة",
+      "root": "م ن ي",
+      "meaning": "A person’s appointed death."
+    },
+    "9.1.6": {
+      "word": "الغَيِّ",
+      "head": "غَيّ",
+      "root": "غ و ي",
+      "meaning": "Error in judgement and conduct."
+    },
+    "10.1.7": {
+      "word": "وَالصِّبا",
+      "head": "صِبا",
+      "root": "ص ب و",
+      "meaning": "Youthful infatuation and desire for pleasure."
+    },
+    "11.1.8": {
+      "word": "الثَّرى",
+      "root": "ث ر ي",
+      "meaning": "Moist earth or soil."
+    },
+    "11.2.3": {
+      "word": "رَضراضاً",
+      "head": "رَضراض",
+      "root": "ر ض ض",
+      "meaning": "Small stones or fragments of rock forming the dead person’s bed. Another witness has rad rad."
+    },
+    "12.2.3": {
+      "word": "أُنهي",
+      "head": "أَنهى",
+      "root": "ن ه ي",
+      "meaning": "I bring or refer. One collection reads “my Lord” in place of the verb."
+    }
+  }
+}

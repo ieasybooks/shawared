@@ -1,0 +1,83 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Everyone Who Brings News of Death",
+  "intro": "Abu Nuwas begins with someone who carries news of death and makes him the eventual subject of the same announcement. Mourning gives way to a reflection on what human beings can keep hidden. Abd al-Rahman Ibrahim sings the seven compact verses through that final change in perspective.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Everyone who announces a death will be mourned.",
+        "Everyone who weeps will be wept for."
+      ],
+      "sharh": "The same verbs return in the passive. Time changes the part a person plays without changing the scene."
+    },
+    "2": {
+      "translation": [
+        "Everything stored away will perish.",
+        "Everything remembered will be forgotten."
+      ],
+      "sharh": "Saving and remembering are two ways of holding something back from loss. The pair gives each a limit."
+    },
+    "3": {
+      "translation": [
+        "None endures except God.",
+        "However high anyone rises, God is higher."
+      ],
+      "sharh": "The second half applies the same thought to rank. Every human comparison still leaves God above it."
+    },
+    "4": {
+      "translation": [
+        "A thing whose provision we have been spared",
+        "is what we strive for and suffer over."
+      ],
+      "sharh": "The broken word bridges the two halves. Human exertion is set beside the provision already promised."
+    },
+    "5": {
+      "translation": [
+        "Evil and good alike",
+        "have marks that cannot be hidden."
+      ],
+      "sharh": "The outward signs anticipate the following line about what is hidden. Secrecy offers less shelter than the doer imagines."
+    },
+    "6": {
+      "translation": [
+        "Everyone who conceals a secret",
+        "is still in God's sight."
+      ],
+      "sharh": "A single secret-keeper replaces the abstract pair of good and evil. The watcher sees the person as well as the secret."
+    },
+    "7": {
+      "translation": [
+        "Among all things you will find",
+        "nothing that is hidden from God."
+      ],
+      "sharh": "The doubled reference to “things” extends the preceding case to everything. The clipped cadence closes a poem built out of reversals."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "ناعٍ",
+      "root": "ن ع ي",
+      "meaning": "Na'i: one who announces a death, going about to spread the news."
+    },
+    "1.1.3": {
+      "word": "فَسَيُنعى",
+      "head": "نُعِيَ",
+      "root": "ن ع ي",
+      "meaning": "His own death will in turn be announced."
+    },
+    "2.1.2": {
+      "word": "مَذخورٍ",
+      "head": "مَذخور",
+      "root": "ذ خ ر",
+      "meaning": "Stored treasure or wealth kept in reserve."
+    },
+    "6.1.2": {
+      "word": "مُستَخفٍ",
+      "root": "خ ف ي",
+      "meaning": "Someone trying to keep out of sight."
+    }
+  }
+}

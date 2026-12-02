@@ -1,0 +1,203 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Youth Has Departed",
+  "intro": "Baha al-Din Zuhayr sends tears to fetch back his youth, then remembers that youth cannot hear them. Grey hair reveals old faults while leaving much of his taste for pleasure intact. In the last of the fifteen short verses he discovers a different return is still possible.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Youth has departed before I took",
+        "my share of the pleasure in it."
+      ],
+      "sharh": "Youth is already on the road. The speaker feels cheated of a share he never collected."
+    },
+    "2": {
+      "translation": [
+        "How sweet it was, had it not",
+        "filled the pages with transgressions."
+      ],
+      "sharh": "The pages are those in which human deeds are entered. Pleasure has left a written record."
+    },
+    "3": {
+      "translation": [
+        "I sent my tears after it,",
+        "hoping it might soon come back."
+      ],
+      "sharh": "Tears make unlikely messengers to someone who has already left."
+    },
+    "4": {
+      "translation": [
+        "Far from it. By God, youth",
+        "can neither hear nor answer."
+      ],
+      "sharh": "He withdraws the premise of his own little errand. The addressee cannot be called back."
+    },
+    "5": {
+      "translation": [
+        "The night of youth has cleared,",
+        "and the dawn of grey hair has appeared."
+      ],
+      "sharh": "The usual valuation of dawn is reversed by the colours of dark and whitening hair."
+    },
+    "6": {
+      "translation": [
+        "So bid farewell to the union",
+        "of sweetheart and lover."
+      ],
+      "sharh": "The farewell is addressed to a condition of life as though it too could depart."
+    },
+    "7": {
+      "translation": [
+        "In its light I saw",
+        "faults that used to be hidden."
+      ],
+      "sharh": "The dawn of age has a moral advantage. By its light he can inspect the past."
+    },
+    "8": {
+      "translation": [
+        "Even with white hair, I still have",
+        "the ways of a cheerful man easily moved to song."
+      ],
+      "sharh": "Old age has changed his appearance. His pleasure in wit, love poetry and beauty survives it."
+    },
+    "9": {
+      "translation": [
+        "I love the finer points of beauty",
+        "and the delicate strains of love poetry."
+      ],
+      "sharh": "The listener who enjoys finely made love poetry is also the poet making it."
+    },
+    "10": {
+      "translation": [
+        "The days of my beloved stir my longing,",
+        "though the days by the dune are gone."
+      ],
+      "sharh": "The recording first names the beloved, then the dune where a past encounter can be imagined. The printed diwan repeats the dune in both halves."
+    },
+    "11": {
+      "translation": [
+        "The supple green bough delights me.",
+        "How then can I reach that supple bough?"
+      ],
+      "sharh": "The bough stands for a graceful figure. His delight leads directly to a question about reaching it."
+    },
+    "12": {
+      "translation": [
+        "The wine cup still moves me",
+        "in the hand of a gazelle raised in shelter."
+      ],
+      "sharh": "The gazelle is a graceful attendant in a remembered scene of drinking."
+    },
+    "13": {
+      "translation": [
+        "I lose myself over the full moon",
+        "between buttons and openings of robes."
+      ],
+      "sharh": "The singer’s full moon and the printed diwan’s pearls offer two images for a radiant glimpse framed by a garment."
+    },
+    "14": {
+      "translation": [
+        "How often I hid my longing,",
+        "though God knows all that is hidden."
+      ],
+      "sharh": "The admission turns the love lyric towards prayer without abandoning its subject of concealment."
+    },
+    "15": {
+      "translation": [
+        "I hope for gracious pardon from him.",
+        "It is for the servant who turns back."
+      ],
+      "sharh": "Youth could not be made to return. The speaker himself can turn back towards God."
+    }
+  },
+  "words": {
+    "1.2.3": {
+      "word": "فيهِ",
+      "head": "في",
+      "meaning": "“In it” refers to youth. The printed diwan gives fīhā, with a feminine pronoun."
+    },
+    "2.2.2": {
+      "word": "الصَّحائِفَ",
+      "head": "الصَّحائِف",
+      "root": "ص ح ف",
+      "meaning": "Saha'if: written pages."
+    },
+    "4.1.1": {
+      "word": "هَيهاتَ",
+      "head": "هَيهات",
+      "meaning": "An expression of remoteness or hopelessness."
+    },
+    "5.2.5": {
+      "word": "المَشيبِ",
+      "head": "المَشيب",
+      "root": "ش ي ب",
+      "meaning": "Grey hair, announcing the passing of youth."
+    },
+    "8.1.3": {
+      "word": "فَإِنَّ",
+      "head": "إِنَّ",
+      "meaning": "The singer stresses that these habits still live in him. The printed text has fa-baʿdu fiyya, “there are still in me”."
+    },
+    "8.2.1": {
+      "word": "شَمائِلَ",
+      "head": "شَمائِل",
+      "root": "ش م ل",
+      "meaning": "Traits of temperament apparent in someone’s behaviour."
+    },
+    "9.1.2": {
+      "word": "الدَّقيقَ",
+      "head": "دَقيق",
+      "root": "د ق ق",
+      "meaning": "The fine, subtle details of beauty. The printed diwan uses al-raqīq, “delicate”, in both halves."
+    },
+    "9.2.4": {
+      "word": "النَّسيبِ",
+      "head": "النَّسيب",
+      "root": "ن س ب",
+      "meaning": "Love poetry, especially the opening love passage of an ode."
+    },
+    "10.1.3": {
+      "word": "الحَبي",
+      "head": "الحَبيب",
+      "root": "ح ب ب",
+      "meaning": "The word for “beloved” continues into the second half. The singer names the beloved first and the dune second. The printed text names the dune twice."
+    },
+    "11.2.2": {
+      "word": "فَكَيفَ",
+      "head": "كَيفَ",
+      "meaning": "“How then?” The printed diwan has the same connective. A digital text uses wa-, “and”."
+    },
+    "12.2.5": {
+      "word": "الرَّبيبِ",
+      "head": "الرَّبيب",
+      "root": "ر ب ب",
+      "meaning": "Reared under someone’s care, of a tame gazelle."
+    },
+    "13.1.2": {
+      "word": "بِالبَدرِ",
+      "head": "البَدر",
+      "root": "ب د ر",
+      "meaning": "The full moon. The printed diwan gives al-durr, “pearls”."
+    },
+    "13.2.2": {
+      "word": "الأَزِرَّةِ",
+      "head": "الأَزِرَّة",
+      "root": "ز ر ر",
+      "meaning": "Buttons or fastenings of a garment."
+    },
+    "14.1.3": {
+      "word": "صَبابَتي",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, insistent longing."
+    },
+    "15.2.4": {
+      "word": "المُنيبِ",
+      "head": "المُنيب",
+      "root": "ن و ب",
+      "meaning": "One who turns back to God in repentance."
+    }
+  }
+}
