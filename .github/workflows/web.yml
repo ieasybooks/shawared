@@ -118,7 +118,7 @@ jobs:
         run: bun run --cwd apps/app deploy --message "$SHA" --tag "${SHA:0:12}"
       - name: Check shawared.com serves it
         if: steps.order.outputs.action != 'skip'
-        run: bun scripts/check-live.ts
+        run: bun scripts/check-live.ts --sample
 
   # release-please.yml's vault access check (docs/web-deployment.md): this
   # workflow's jobs get Shawared's deploy token, and not Mofied's or the store

@@ -22,7 +22,7 @@ const FILES: Record<string, string> = {
   "poems/p.html": page("ar", `<meta property="og:audio" content="${AUDIO}"/>`),
   "en/poems/p.html": page("en", `<meta property="og:audio" content="${AUDIO}"/>`),
   "sitemap.xml": ["/", "/en", "/poems/p", "/en/poems/p"].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join("\n"),
-  "content/v1/catalog.json": '{"schema":1,"poems":[{"id":"p"}]}',
+  "content/v1/catalog.json": '{"schema":1,"poems":[{"id":"p","recitations":[{"audio":"p/r.0123456789ab.m4a"}]}]}',
   ".well-known/apple-app-site-association": '{"applinks":{}}',
   ".well-known/assetlinks.json": "[]",
   "_expo/loaders/poems/p": '{"bundle":{"poem":{"id":"p"}}}',
@@ -237,6 +237,26 @@ describe("liveProblems", () => {
 
 describe("checkLive", () => {
   const redirect = { status: 307, headers: { location: "/en/" } };
+
+  it("limits the deploy smoke check to five targets, including the actual recording", async () => {
+    const { fetchFn, asked } = stand();
+    await checkLive(SITE, dist(), fetchFn, async () => {}, 1, "sample");
+    expect(asked.map(({ url }) => url.replace(/\?release-check=\d+$/, "")).sort()).toEqual(
+      [`${SITE}/`, `${SITE}/content/v1/catalog.json`, `${SITE}/poems/p`, `${SITE}/en/poems/p`, AUDIO].sort(),
+    );
+  });
+
+  it("rejects a sampled page that serves a different poem's recording", async () => {
+    const { fetchFn, asked } = stand({
+      "/poems/p": {
+        status: 200,
+        body: page("ar", '<meta property="og:audio" content="https://example.com/other.m4a"/>'),
+        headers: { "content-type": "text/html", "cache-control": REVALIDATE },
+      },
+    });
+    expect((await liveProblems(SITE, dist(), fetchFn, "sample")).problems).toContain("/poems/p: recording differs from the catalog");
+    expect(asked.some(({ url }) => url.includes("example.com"))).toBe(false);
+  });
 
   it("asks again while a location still serves the last deploy, whose scripts were the same", async () => {
     const live = stand();

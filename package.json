@@ -13,6 +13,7 @@
     "web:build": "bun run content:build && bun run --cwd apps/app export:web && bun scripts/sitemap.ts",
     "web:serve": "caddy run --config Caddyfile --adapter caddyfile",
     "web:build:release": "bun scripts/build-content.ts --remote-audio && EXPO_PUBLIC_AUDIO_URL=https://audio.shawared.com bun run --cwd apps/app export:web:clean && bun scripts/sitemap.ts && bun scripts/web-release.ts --remote-audio",
+    "web:build:smoke": "bun scripts/build-content.ts --remote-audio && SHAWARED_WEB_EXPORT=1 EXPO_PUBLIC_AUDIO_URL=https://audio.shawared.com bun run --cwd apps/app expo export --platform web --clear --output-dir .expo/smoke",
     "web:build:test": "bun scripts/build-content.ts --remote-audio && bun scripts/test-audio.ts && EXPO_PUBLIC_AUDIO_URL=http://127.0.0.1:8788 bun run --cwd apps/app export:web:clean && bun scripts/sitemap.ts && bun scripts/web-release.ts",
     "web:preview": "bun run --cwd apps/app preview:cloudflare",
     "deploy:check": "bun run web:build:release && bun run --cwd apps/app deploy:check",
@@ -29,6 +30,7 @@
     "test:python": "python3 -m unittest discover -s scripts -p '*_test.py'",
     "test:e2e": "playwright test",
     "test:release": "playwright test --config playwright.release.config.ts",
+    "test:smoke": "playwright test --config playwright.smoke.config.ts",
     "check": "bun run content:check && bun run typecheck && bun run test",
     "format": "prettier --write ."
   },
