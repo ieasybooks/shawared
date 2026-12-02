@@ -1,6 +1,6 @@
 // Writes sitemap.xml for the exported web site (apps/app/dist), from the pages it holds:
 // every page, in Arabic and English, each pointing at the other.
-// Usage: bun scripts/sitemap.ts   (after `expo export`; `bun run web:build` runs both)
+// Usage: bun scripts/sitemap.ts   (after the web export; `bun run web:build` runs both)
 import { readdirSync, writeFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { SITE, UI_LANGS } from "@shawared/contracts";

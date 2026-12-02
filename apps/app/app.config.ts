@@ -11,4 +11,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   version,
   ios: { ...config.ios, buildNumber: String(buildNumber(version)) },
   android: { ...config.android, versionCode: buildNumber(version) },
+  // The web exports (package.json's export:web and export:web:clean, which set
+  // SHAWARED_WEB_EXPORT) build Expo's server build, whose renderer
+  // scripts/prerender.ts runs for every page. The dev server keeps app.json's
+  // "static", which renders each page when it's asked for.
+  ...(process.env.SHAWARED_WEB_EXPORT === "1" ? { web: { ...config.web, output: "server" as const } } : {}),
 });
