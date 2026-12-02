@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import {
+  catalogPageProblems,
   changedHashedFiles,
   encodedAssetAddresses,
   hashedContents,
@@ -182,5 +183,43 @@ describe("trimFontPreloads", () => {
     expect(html).toContain(preload("Kufi"));
     expect(html).not.toContain(preload("News"));
     expect(html).toContain('font-family:"News_400Regular"');
+  });
+});
+
+describe("catalogPageProblems", () => {
+  const poem = (id: string, lang: string) => JSON.stringify({ bundle: { lang, poem: { id } } });
+  const person = (id: string, lang: string) => JSON.stringify({ catalog: {}, person: { lang, person: { id } } });
+  const site = (): Record<string, string> => ({
+    "content/v1/catalog.json": JSON.stringify({ poems: [{ id: "x" }], poets: { p: {} }, reciters: { r: {} } }),
+    "poems/x.html": "",
+    "en/poems/x.html": "",
+    "_expo/loaders/poems/x": poem("x", "ar"),
+    "_expo/loaders/en/poems/x": poem("x", "en"),
+    "poets/p.html": "",
+    "en/poets/p.html": "",
+    "_expo/loaders/poets/p": person("p", "ar"),
+    "_expo/loaders/en/poets/p": person("p", "en"),
+    "reciters/r.html": "",
+    "en/reciters/r.html": "",
+    "_expo/loaders/reciters/r": person("r", "ar"),
+    "_expo/loaders/en/reciters/r": person("r", "en"),
+  });
+
+  it("finds nothing when every poem, poet and reciter has its pages and their data", () => {
+    expect(catalogPageProblems(dist(site()))).toEqual([]);
+  });
+
+  it("names each page the export lacks, and each whose data is missing or another's", () => {
+    const { "en/poems/x.html": _page, "_expo/loaders/reciters/r": _data, ...files } = site();
+    files["_expo/loaders/en/poems/x"] = poem("x", "ar");
+    files["_expo/loaders/poets/p"] = person("q", "ar");
+    files["_expo/loaders/en/poets/p"] = "null";
+    expect(catalogPageProblems(dist(files))).toEqual([
+      "/en/poems/x has no page",
+      "/en/poems/x's loader data is x's, in ar",
+      "/poets/p's loader data is q's, in ar",
+      "/en/poets/p's loader data is empty",
+      "/reciters/r has no loader data",
+    ]);
   });
 });

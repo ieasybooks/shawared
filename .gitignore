@@ -1,6 +1,7 @@
 node_modules/
 .expo/
 dist/
+dist-server/
 web-build/
 coverage/
 __pycache__/

@@ -25,6 +25,11 @@
 //   once. Since a hashed file is cached under its name for a year, nothing
 //   here may change one: it fails if a step did, as new bytes under an old
 //   name would never reach a browser that has the old ones.
+// - The catalog's pages. Every published poem, poet and reciter has its page and
+//   its loader's data in both languages, and the data is that one's, in that
+//   language. The sitemap lists the pages the export holds, so a page the
+//   export left out would be missing from the sitemap too, and nothing else
+//   would fail.
 //
 // With --remote-audio, for release builds, it also checks that the export
 // holds no audio and that the pages' og:audio points at audio.shawared.com.
@@ -33,7 +38,8 @@
 import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, readdirSync, readFileSync, renameSync, statSync, writeFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
-import { AUDIO_HOST, SITE } from "@shawared/contracts";
+import { AUDIO_HOST, catalogPath, SITE, UI_LANGS } from "@shawared/contracts";
+import { pathInLang, paths } from "../apps/app/src/lib/routes.ts";
 import { IMMUTABLE } from "./recordings.ts";
 import { root } from "./repository.ts";
 
@@ -178,6 +184,46 @@ export function trimPagesFontPreloads(dist: string): number {
   return removed;
 }
 
+/** A poem's or a person's page's loader data (apps/app/src/server/pages.ts), as far as it names them. */
+type PageData = { bundle?: { lang?: string; poem?: { id?: string } }; person?: { lang?: string; person?: { id?: string } } } | null;
+type Named = { id?: string; lang?: string } | undefined;
+const poemNamed = (data: PageData): Named => data?.bundle && { id: data.bundle.poem?.id, lang: data.bundle.lang };
+const personNamed = (data: PageData): Named => data?.person && { id: data.person.person?.id, lang: data.person.lang };
+
+/**
+ * Each page of a poem, poet or reciter in the export's catalog that the export lacks, in
+ * either language, or whose loader data is missing or another's.
+ */
+export function catalogPageProblems(dist: string): string[] {
+  const catalog = JSON.parse(readFileSync(join(dist, "content", catalogPath()), "utf8")) as {
+    poems: { id: string }[];
+    poets: Record<string, unknown>;
+    reciters: Record<string, unknown>;
+  };
+  const pages: (readonly [path: string, id: string, named: (data: PageData) => Named])[] = [
+    ...catalog.poems.map(({ id }) => [paths.poem(id), id, poemNamed] as const),
+    ...Object.keys(catalog.poets).map((id) => [paths.poet(id), id, personNamed] as const),
+    ...Object.keys(catalog.reciters).map((id) => [paths.reciter(id), id, personNamed] as const),
+  ];
+  const problems: string[] = [];
+  for (const [path, id, named] of pages) {
+    for (const lang of UI_LANGS) {
+      const address = pathInLang(path, lang);
+      if (!existsSync(join(dist, `${address}.html`))) problems.push(`${address} has no page`);
+      const loader = join(dist, "_expo/loaders", address);
+      if (!existsSync(loader)) {
+        problems.push(`${address} has no loader data`);
+        continue;
+      }
+      const data = named(JSON.parse(readFileSync(loader, "utf8")) as PageData);
+      if (data?.id !== id || data.lang !== lang) {
+        problems.push(`${address}'s loader data is ${data ? `${data.id ?? "no one"}'s, in ${data.lang ?? "no language"}` : "empty"}`);
+      }
+    }
+  }
+  return problems;
+}
+
 export function remoteAudioProblems(dist: string): string[] {
   const problems: string[] = [];
   for (const file of files(dist)) {
@@ -199,6 +245,12 @@ if (import.meta.main) {
       `the export names assets by addresses Cloudflare redirects; export with SHAWARED_WEB_EXPORT=1 (apps/app/metro.config.js):\n${encoded.map((e) => `  - ${e}`).join("\n")}`,
     );
   }
+  const missing = catalogPageProblems(dist);
+  if (missing.length) {
+    const shown = missing.slice(0, 20).map((p) => `  - ${p}`);
+    if (missing.length > shown.length) shown.push(`  - and ${missing.length - shown.length} more`);
+    throw new Error(`the export's pages don't match its catalog (scripts/prerender.ts):\n${shown.join("\n")}`);
+  }
   const before = hashedContents(dist);
   const trimmed = trimPagesFontPreloads(dist);
   copyFileSync(join(dist, "+not-found.html"), join(dist, "404.html"));
@@ -208,7 +260,7 @@ if (import.meta.main) {
   const changed = changedHashedFiles(dist, before);
   if (changed.length) throw new Error(`finishing the export changed files cached as immutable under their names: ${changed.join(", ")}`);
   console.log(
-    `web: plain asset addresses, ${trimmed} font preloads of faces pages don't draw with dropped, 404.html, ${moved.join(", ") || "no pages moved"}, and immutable caching for ${hashed} hashed files`,
+    `web: the catalog's pages, plain asset addresses, ${trimmed} font preloads of faces pages don't draw with dropped, 404.html, ${moved.join(", ") || "no pages moved"}, and immutable caching for ${hashed} hashed files`,
   );
   if (process.argv.includes("--remote-audio")) {
     const problems = remoteAudioProblems(dist);

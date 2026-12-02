@@ -2,11 +2,15 @@ import { bundlePath, Catalog, catalogPath, PersonBundle, personPath, PoemBundle,
 import type { z } from "zod";
 
 // The published content (public/content), read while web pages are rendered ahead of time:
-// by `expo export`, and by the dev server. Route files reach this only from `loader`,
-// `generateMetadata` and `generateStaticParams`, which never run in a browser or an app.
+// by the web export (Expo's server build, run by scripts/prerender.ts), and by the dev server.
+// Route files reach this only from `loader`, `generateMetadata` and `generateStaticParams`,
+// which never run in a browser or an app.
 // Node's modules are looked up at run time, so no bundle ever tries to include them.
 
 const ROOT = "public/content";
+// Only the catalog is kept, which every page reads. A poem's or a person's file serves its own
+// page, and keeping them all would make rendering every page (scripts/prerender.ts) hold the
+// whole published content.
 const cache = new Map<string, { mtime: number; data: unknown }>();
 
 // The little of Node we use, typed here: the app has no Node types (it runs in browsers and apps).
@@ -18,7 +22,7 @@ type NodeProcess = { cwd(): string; getBuiltinModule(id: string): unknown };
 const node = () => process as unknown as NodeProcess;
 const fs = () => node().getBuiltinModule("node:fs") as Fs;
 
-/** A published file, or null when there is none. Re-read when it changes (the dev server). */
+/** A published file, or null when there is none. The catalog is re-read when it changes (the dev server). */
 function read<S extends z.ZodType>(rel: string, schema: S): z.infer<S> | null {
   const file = `${node().cwd()}/${ROOT}/${rel}`;
   let mtime: number;
@@ -30,7 +34,7 @@ function read<S extends z.ZodType>(rel: string, schema: S): z.infer<S> | null {
   const hit = cache.get(rel);
   if (hit?.mtime === mtime) return hit.data as z.infer<S>;
   const data = schema.parse(JSON.parse(fs().readFileSync(file, "utf8")));
-  cache.set(rel, { mtime, data });
+  if (rel === catalogPath()) cache.set(rel, { mtime, data });
   return data;
 }
 
