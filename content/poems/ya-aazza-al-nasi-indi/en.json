@@ -1,0 +1,105 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Dearest of All People to Me",
+  "intro": "Baha al-Din Zuhayr reserves his most affectionate form of address for someone who has just broken a promise. His immediate wish is simply for one of them to be where the other is. The ending turns loss into life and being lost into a form of guidance.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Dearest of all people to me,",
+        "how could you break your pledge to me today?"
+      ],
+      "sharh": "The beloved retains first place even in the very act of breaking faith."
+    },
+    "2": {
+      "translation": [
+        "I shall complain to you of being far away.",
+        "Perhaps my complaint will do some good."
+      ],
+      "sharh": "The person responsible for separation is also the only one able to relieve it."
+    },
+    "3": {
+      "translation": [
+        "Where is my master to see me",
+        "with tears upon my cheek?"
+      ],
+      "sharh": "His tears are ready evidence, if only the person they are meant for would come and see."
+    },
+    "4": {
+      "translation": [
+        "I pass the night enduring",
+        "what I endure there alone."
+      ],
+      "sharh": "Repeating the verb instead of listing sorrows gives the solitary night its duration."
+    },
+    "5": {
+      "translation": [
+        "If only I were with you, my master,",
+        "or you were here with me."
+      ],
+      "sharh": "Two imagined journeys have exactly the same destination, being together."
+    },
+    "6": {
+      "translation": [
+        "Be content with me. This alone",
+        "is what I seek and intend."
+      ],
+      "sharh": "The repeated alternatives of the last verse give way to a single wish."
+    },
+    "7": {
+      "translation": [
+        "Where is anyone to be found",
+        "whose love among people equals mine?"
+      ],
+      "sharh": "His claim to consideration rests on the exceptional measure of what he gives."
+    },
+    "8": {
+      "translation": [
+        "I have spoiled you for every",
+        "lover who comes after me."
+      ],
+      "sharh": "“Spoiled” is a compliment to his own devotion. Future lovers will be judged by an impossible standard."
+    },
+    "9": {
+      "translation": [
+        "I have become your servant,",
+        "but what a servant I am."
+      ],
+      "sharh": "He can boast even about how completely he belongs to another."
+    },
+    "10": {
+      "translation": [
+        "In being lost in you is my life.",
+        "In going astray in you is my guidance."
+      ],
+      "sharh": "Loss and direction exchange their familiar meanings once love determines the destination."
+    }
+  },
+  "words": {
+    "2.2.3": {
+      "word": "تُجدي",
+      "head": "أَجدى",
+      "root": "ج د ي",
+      "meaning": "Do some good or bear fruit, as he hopes his complaint will."
+    },
+    "7.1.3": {
+      "word": "يُلفى",
+      "root": "ل ف ي",
+      "meaning": "Is found or encountered."
+    },
+    "8.1.2": {
+      "word": "أَفسَدتُكَ",
+      "head": "أَفسَدَ",
+      "root": "ف س د",
+      "meaning": "Spoiled you for later lovers by setting a standard of devotion they cannot match."
+    },
+    "10.1.1": {
+      "word": "تَلَفي",
+      "head": "تَلَف",
+      "root": "ت ل ف",
+      "meaning": "My undoing or destruction, called his life in the paradox that closes the poem."
+    }
+  }
+}

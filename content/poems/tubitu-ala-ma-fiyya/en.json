@@ -1,0 +1,57 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Was Formed As I Am",
+  "intro": "Bashshar tests freedom of choice against the simplest experiences of wanting and receiving. Each pair of opposites leaves the speaker with less certainty about what directs his life. Al-Murtada transmits another reading alongside the tradition represented by the sung text.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I was formed as I am, with no choice",
+        "over my desire. Given the choice, I would have been refined."
+      ],
+      "sharh": "His argument starts with a gap between who he is and who he would have chosen to be."
+    },
+    "2": {
+      "translation": [
+        "I want and receive nothing. I receive what I never wanted.",
+        "My knowledge falls short of reaching what is hidden."
+      ],
+      "sharh": "The mirrored clauses let the reader feel how little wanting predicts receiving."
+    },
+    "3": {
+      "translation": [
+        "I am turned aside from my aim. My knowledge falls short.",
+        "By evening all I have gained is astonishment."
+      ],
+      "sharh": "Wonder is the sole return on an enterprise that began as a claim about choice."
+    }
+  },
+  "words": {
+    "1.1.6": {
+      "word": "مُخَيَّرٍ",
+      "head": "مُخَيَّر",
+      "root": "خ ي ر",
+      "meaning": "Someone given a choice over a matter."
+    },
+    "2.2.1": {
+      "word": "وَقَصَّرَ",
+      "head": "قَصَّرَ",
+      "root": "ق ص ر",
+      "meaning": "Fell short. He is speaking of how far human knowledge can reach."
+    },
+    "2.2.5": {
+      "word": "المُغَيَّبا",
+      "head": "مُغَيَّب",
+      "root": "غ ي ب",
+      "meaning": "What is hidden, including consequences not yet apparent."
+    },
+    "3.1.1": {
+      "word": "فَأُصرَفُ",
+      "head": "صُرِفَ",
+      "root": "ص ر ف",
+      "meaning": "I am turned from my aim, a passive verb that leaves the agent unnamed."
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Reproach a Time Unmoved by Reproach",
+  "intro": "In the received Diwan of Antara, the speaker's people call him by his mother's name in peace and claim him as noble when they need a defender. He turns from their double standard to his love for Ablah. A warrior confident of his worth ends by measuring the distance from his hand to the stars.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I reproach a time unmoved by reproach.",
+        "I seek safety from the turns of disaster."
+      ],
+      "sharh": "Time is given ears for a complaint it has no intention of answering."
+    },
+    "2": {
+      "translation": [
+        "The days make promises to beguile me,",
+        "and I know for certain their promise is false."
+      ],
+      "sharh": "He recognises the deception even while he waits for the promise to be kept."
+    },
+    "3": {
+      "translation": [
+        "I served people and took them for kin",
+        "to help me. They turned into scorpions."
+      ],
+      "sharh": "Service was meant to make allies of them. The sting comes from those he drew close."
+    },
+    "4": {
+      "translation": [
+        "In peace they call me “son of Zabiba”,",
+        "when horses clash, “son of the noblest”."
+      ],
+      "sharh": "Their two names for the same man expose how quickly prejudice gives way to need."
+    },
+    "5": {
+      "translation": [
+        "Without love, one like me would never bow to them,",
+        "nor desert lions submit to foxes."
+      ],
+      "sharh": "Love explains an inversion he otherwise finds unimaginable, the lion yielding to the fox."
+    },
+    "6": {
+      "translation": [
+        "My people will remember me when horses",
+        "carry riders wheeling among the tents."
+      ],
+      "sharh": "The tents bring the danger home. His people will miss the protection they once took for granted."
+    },
+    "7": {
+      "translation": [
+        "If they forget, swords and lances",
+        "will remind them of my deeds and the fall of my blows."
+      ],
+      "sharh": "What people choose to forget survives in the weapons that witnessed his fighting."
+    },
+    "8": {
+      "translation": [
+        "If only time brought my loved ones close",
+        "as readily as it brings my troubles."
+      ],
+      "sharh": "Time has already proved it can bring things near. He asks it to change what it delivers."
+    },
+    "9": {
+      "translation": [
+        "If only a night visitor from you, Ablah,",
+        "could see my eyelids overflowing with tears."
+      ],
+      "sharh": "Even a dream of Ablah would give his otherwise solitary tears a witness."
+    },
+    "10": {
+      "translation": [
+        "I shall endure till my reproachers abandon me",
+        "and patience itself cries out within my ribs."
+      ],
+      "sharh": "The man remains silent long after the very faculty of patience has begun to protest."
+    },
+    "11": {
+      "translation": [
+        "Your station is high in the open sky.",
+        "My reach falls short of the stars."
+      ],
+      "sharh": "The warrior who could protect an entire camp cannot stretch far enough to reach the beloved."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "صُروفِ",
+      "head": "صُروف",
+      "root": "ص ر ف",
+      "meaning": "The turns and changes of fortune."
+    },
+    "1.2.5": {
+      "word": "النَّوائِبِ",
+      "head": "نائِبَة",
+      "root": "ن و ب",
+      "meaning": "Calamities that befall a person."
+    },
+    "4.1.3": {
+      "word": "السِّلمِ",
+      "head": "السِّلم",
+      "root": "س ل م",
+      "meaning": "Peace, the absence of warfare."
+    },
+    "4.1.6": {
+      "word": "زَبيبَةَ",
+      "head": "زَبيبَة",
+      "meaning": "Zabiba, Antara's mother. His people switch from her name to a claim of noble kinship when they need him."
+    },
+    "5.2.4": {
+      "word": "الفَلا",
+      "root": "ف ل و",
+      "meaning": "The open desert."
+    },
+    "6.2.5": {
+      "word": "المَضارِبِ",
+      "head": "مَضرِب",
+      "root": "ض ر ب",
+      "meaning": "Tent sites. The similar word at the end of the next verse evokes the striking of the sword."
+    },
+    "7.1.4": {
+      "word": "فَالصَّوارِمُ",
+      "head": "الصَّوارِم",
+      "root": "ص ر م",
+      "meaning": "Keen, cutting swords."
+    },
+    "7.1.5": {
+      "word": "وَالقَنا",
+      "head": "القَنا",
+      "root": "ق ن و",
+      "meaning": "Spears made from cane shafts."
+    },
+    "9.1.5": {
+      "word": "عَبلَ",
+      "head": "عَبلَة",
+      "meaning": "Ablah, Antara’s cousin in the received tradition. Her name is shortened in direct address."
+    },
+    "9.1.6": {
+      "word": "طارِقاً",
+      "head": "طارِق",
+      "root": "ط ر ق",
+      "meaning": "A night visitor. It is her image that can reach him."
+    },
+    "9.2.5": {
+      "word": "السَّواكِبِ",
+      "head": "السَّواكِب",
+      "root": "س ك ب",
+      "meaning": "Tears streaming in abundance."
+    }
+  }
+}

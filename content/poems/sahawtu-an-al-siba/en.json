@@ -1,0 +1,274 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Have Come to My Senses After Youthful Folly",
+  "intro": "Uhayha of Yathrib exchanges the pleasures of youth for the management of wealth, animals and a fortress. Each precaution leads back to what a man cannot foresee. The singer gives the twenty-one verses in Jamharat ash'ar al-Arab and a verse about a newborn camel from the longer diwan version.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I have come to my senses after youthful folly. Time is a ghoul,",
+        "and at times a man's own self can kill him."
+      ],
+      "sharh": "The ghoul makes the danger outside him visible. The second half locates an equally dangerous companion within."
+    },
+    "2": {
+      "translation": [
+        "If I chose, I could live comfortably",
+        "and wake to a morning drink or meat fresh from the pot."
+      ],
+      "sharh": "Breakfast makes the life of ease he could have chosen tangible."
+    },
+    "3": {
+      "translation": [
+        "Dark-lipped women would sport with me on figured carpets,",
+        "ginger on their lips."
+      ],
+      "sharh": "Ginger gives the imagined kiss both fragrance and heat."
+    },
+    "4": {
+      "translation": [
+        "Instead I make my wealth my charge.",
+        "Then I may keep little or give freely."
+      ],
+      "sharh": "Managing his resources leaves him a choice about keeping and giving."
+    },
+    "5": {
+      "translation": [
+        "What soothsayer, what man with a god,",
+        "when the setting of a lord is due,"
+      ],
+      "sharh": "A ruler's passing is a setting star. The challenge is to predict when it will happen."
+    },
+    "6": {
+      "translation": [
+        "will wager his sons against my sons",
+        "on the truth of what I say?"
+      ],
+      "sharh": "The wager raises the cost of claiming certainty to something no parent would lightly risk."
+    },
+    "7": {
+      "translation": [
+        "The poor man has no idea when he will be rich.",
+        "The rich man has no idea when he will fall into want."
+      ],
+      "sharh": "Poverty and wealth are symmetrical in at least one respect, their ignorance of the future."
+    },
+    "8": {
+      "translation": [
+        "Though you have had your she-camels covered, you cannot tell",
+        "whether they will conceive again or prove barren."
+      ],
+      "sharh": "Breeding a herd supplies a concrete test of the difference between careful provision and certainty."
+    },
+    "9": {
+      "translation": [
+        "When you feel for a male calf at birth, you cannot know",
+        "whether the weanling will belong to you or another."
+      ],
+      "sharh": "The distance between birth and weaning is long enough to overturn a person's claim to property."
+    },
+    "10": {
+      "translation": [
+        "However firmly you have made a plan, you cannot tell",
+        "in what land noon will overtake you."
+      ],
+      "sharh": "His example reduces the unpredictable future to a single day's journey."
+    },
+    "11": {
+      "translation": [
+        "By your father's life, whole circles of young men in council",
+        "cannot take my place."
+      ],
+      "sharh": "The contrast is between the number gathered to talk and the work one man can carry out."
+    },
+    "12": {
+      "translation": [
+        "He would act, yet will not spring up in haste",
+        "at a danger exposed. He lies heavy on his bed."
+      ],
+      "sharh": "The man can form an intention from his bed. It is getting up when danger threatens that proves beyond him."
+    },
+    "13": {
+      "translation": [
+        "He follows his wife wherever she is",
+        "like a calf returning time and again to its milch mother."
+      ],
+      "sharh": "The domestic comparison belongs to the speaker's own ideal of independence."
+    },
+    "14": {
+      "translation": [
+        "If I spend the night clinging to her, may",
+        "a wasting fever lie on me in her place."
+      ],
+      "sharh": "The warmth of an embrace changes into fever in his self-directed oath."
+    },
+    "15": {
+      "translation": [
+        "That clinging of yours may seek out war for you,",
+        "and a guide may show them where you are exposed."
+      ],
+      "sharh": "The man staying close to home has no need to go looking for a war. A guide can bring it to his door."
+    },
+    "16": {
+      "translation": [
+        "I have made a fortress ready against the turns of fortune,",
+        "if a man's calculations can do him good."
+      ],
+      "sharh": "The qualification returns to the uncertainty of the opening despite the scale of his preparations."
+    },
+    "17": {
+      "translation": [
+        "Tall at its summit, white and towering,",
+        "it gleams like a polished sword."
+      ],
+      "sharh": "The fort appears as a single brilliant edge against the landscape."
+    },
+    "18": {
+      "translation": [
+        "The smith burnished it and left it unmarred",
+        "on any side. Its edge has no notches."
+      ],
+      "sharh": "He inspects the imagined blade along its sides and its edge. Its soundness conveys the strength of the fortress."
+    },
+    "19": {
+      "translation": [
+        "There no base man matches me,",
+        "no intruder or man of tangled lineage."
+      ],
+      "sharh": "The fortress becomes a vantage point for a tribal claim to standing."
+    },
+    "20": {
+      "translation": [
+        "Banu Amr know that I am one",
+        "of the chiefs who straighten what leans awry."
+      ],
+      "sharh": "Leadership is proved, in his account, whenever something out of alignment needs setting right."
+    },
+    "21": {
+      "translation": [
+        "No brothers, however numerous and fine",
+        "in their youth, can spare their mother grief."
+      ],
+      "sharh": "The distinction claimed for his own people cannot exempt any family from separation."
+    },
+    "22": {
+      "translation": [
+        "She will lose a child, or her sons will soon leave her,",
+        "or another tribe will bear down on them."
+      ],
+      "sharh": "Death, departure and tribal hostility offer three ways the apparent security of a large family can dissolve."
+    }
+  },
+  "words": {
+    "1.2.3": {
+      "word": "آوِنَةً",
+      "head": "أَوان",
+      "root": "ء و ن",
+      "meaning": "At times or in their seasons."
+    },
+    "2.2.2": {
+      "word": "صَبوحٌ",
+      "head": "صَبوح",
+      "root": "ص ب ح",
+      "meaning": "A drink taken in the morning."
+    },
+    "2.2.4": {
+      "word": "نَشيلُ",
+      "head": "نَشيل",
+      "root": "ن ش ل",
+      "meaning": "Meat lifted from the cooking pot before it is fully done."
+    },
+    "3.1.4": {
+      "word": "لُعسٌ",
+      "head": "لَعساء",
+      "root": "ل ع س",
+      "meaning": "Women with the dark tint of lip celebrated in older love poetry."
+    },
+    "8.1.5": {
+      "word": "شَولاً",
+      "head": "شائِل",
+      "root": "ش و ل",
+      "meaning": "She-camels whose milk has diminished after calving."
+    },
+    "9.1.5": {
+      "word": "سَقباً",
+      "head": "سَقب",
+      "root": "س ق ب",
+      "meaning": "A newborn male camel. This verse is in the longer diwan and in the recording."
+    },
+    "11.2.3": {
+      "word": "أَنجِيَةٌ",
+      "head": "نَجِيّ",
+      "root": "ن ج و",
+      "meaning": "Groups that gather for confidential counsel."
+    },
+    "12.1.1": {
+      "word": "يَرومُ",
+      "head": "رامَ",
+      "root": "ر و م",
+      "meaning": "Seeks or tries to obtain."
+    },
+    "12.1.4": {
+      "word": "مُشمَعِلّاً",
+      "head": "مُشمَعِلّ",
+      "root": "ش م ع ل",
+      "meaning": "Moving briskly, ready to be off."
+    },
+    "12.2.4": {
+      "word": "ثَقيلُ",
+      "head": "ثَقيل",
+      "root": "ث ق ل",
+      "meaning": "Slow to stir. The sung word weighs down the man's resting place. The longer digital diwan has “the calf”."
+    },
+    "15.1.3": {
+      "word": "يَبغيكَ",
+      "head": "بَغى",
+      "root": "ب غ ي",
+      "meaning": "Seeks out or brings upon you. Another version has “comes to you”."
+    },
+    "16.1.3": {
+      "word": "لِلحَدَثانِ",
+      "head": "حَدَثان",
+      "root": "ح د ث",
+      "meaning": "For the calamities and changes of fortune."
+    },
+    "17.2.4": {
+      "word": "صَقيلُ",
+      "head": "صَقيل",
+      "root": "ص ق ل",
+      "meaning": "Polished bright, with its cutting edge and shine perfected."
+    },
+    "18.1.2": {
+      "word": "القَينُ",
+      "head": "قَين",
+      "root": "ق ي ن",
+      "meaning": "A smith, here burnishing a sword."
+    },
+    "18.2.1": {
+      "word": "بِناحِيَةٍ",
+      "head": "ناحِيَة",
+      "root": "ن ح و",
+      "meaning": "On any side. The other reading, bi-sha'ina, means “with a disfigurement”."
+    },
+    "18.2.4": {
+      "word": "فُلولُ",
+      "head": "فُلول",
+      "root": "ف ل ل",
+      "meaning": "Nicks in a blade’s edge."
+    },
+    "21.2.1": {
+      "word": "بِناشِئَةٍ",
+      "head": "ناشِئَة",
+      "root": "ن ش أ",
+      "meaning": "A young or growing generation. The transcription sounds closer to bi-nasiba, a reading the sources consulted do not establish."
+    },
+    "21.2.3": {
+      "word": "الهَبولُ",
+      "head": "هَبول",
+      "root": "ه ب ل",
+      "meaning": "A mother bereaved of a child."
+    }
+  }
+}

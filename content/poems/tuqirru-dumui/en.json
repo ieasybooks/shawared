@@ -1,0 +1,90 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Tears Confess My Longing for You",
+  "intro": "The Beirut diwan heads these six verses as a letter from Abu Firas to his brother Abu al-Hayja. His tears confess his longing and his heart testifies to how long he has suffered. He tells his brother why, even in anger, one should keep something in reserve for reconciliation.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My tears confess my longing for you.",
+        "My heart bears witness to my lasting distress."
+      ],
+      "sharh": "Tears make a confession and the heart supplies testimony. Longing has two witnesses."
+    },
+    "2": {
+      "translation": [
+        "I do my utmost to keep my eyes dry,",
+        "but my very soul refuses to lie."
+      ],
+      "sharh": "Dry eyes would belie the confession in the opening. The printed diwan gives another way of concealing love, outright denial."
+    },
+    "3": {
+      "translation": [
+        "For you my tears flow freely.",
+        "For you I am lovesick and worn ill."
+      ],
+      "sharh": "Two nearly identical Arabic sounds carry him from yearning for his brother to ailing."
+    },
+    "4": {
+      "translation": [
+        "I would never have spared my life",
+        "had I gone as far as duty required."
+      ],
+      "sharh": "Keeping himself alive seems to him a concession when measured against the claims of love."
+    },
+    "5": {
+      "translation": [
+        "Yet I have allowed it to live on,",
+        "in hope of the meeting you would wish."
+      ],
+      "sharh": "He puts the prospect of seeing his brother again ahead of his own desire to surrender to grief."
+    },
+    "6": {
+      "translation": [
+        "In an hour of anger a wise man keeps",
+        "something in reserve for the hour of reconciliation."
+      ],
+      "sharh": "What he saves through the quarrel is the possibility of meeting again."
+    }
+  },
+  "words": {
+    "2.1.4": {
+      "word": "الجُمودِ",
+      "head": "جُمود",
+      "root": "ج م د",
+      "meaning": "Dryness of the eye, holding back tears. Both transcriptions give this reading. The diwan has juhud, denial."
+    },
+    "3.2.3": {
+      "word": "لَصَبٌّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "Consumed by longing, here addressed to his brother Abu al-Hayja according to the heading in the Beirut diwan."
+    },
+    "3.2.4": {
+      "word": "وَصِبُ",
+      "head": "وَصِب",
+      "root": "و ص ب",
+      "meaning": "Ailing or sick. It plays on the preceding sabb, a yearning lover."
+    },
+    "4.1.5": {
+      "word": "مُهجَتي",
+      "head": "مُهجَة",
+      "root": "م ه ج",
+      "meaning": "Muhja: life, heart's blood."
+    },
+    "6.1.2": {
+      "word": "اللَّبيبُ",
+      "head": "اللَّبيب",
+      "root": "ل ب ب",
+      "meaning": "A person of discernment and sound judgement."
+    },
+    "6.1.4": {
+      "word": "عُدَّةً",
+      "head": "عُدَّة",
+      "root": "ع د د",
+      "meaning": "A reserve kept for a future need. He preserves his life in hope of reconciliation."
+    }
+  }
+}

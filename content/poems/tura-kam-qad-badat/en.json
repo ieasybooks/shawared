@@ -1,0 +1,193 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "How Many Things Have You Shown of Late",
+  "intro": "Baha al-Din Zuhayr presents an elaborate account of how thoroughly he has broken with the beloved. He keeps a foot from walking, lowers an eye and seals a window between two houses. The final offer makes the reader reconsider the entire performance of indifference.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "How many things have you shown of late",
+        "that we never knew in you before."
+      ],
+      "sharh": "The plural address lets a private grievance take the form of a formal complaint."
+    },
+    "2": {
+      "translation": [
+        "You hinted at things in words",
+        "whose meaning we know perfectly well."
+      ],
+      "sharh": "Indirect remarks have done as much harm as an open accusation would have."
+    },
+    "3": {
+      "translation": [
+        "You dug up things between us",
+        "that we had long since buried."
+      ],
+      "sharh": "Buried grievances were meant to stay at rest. The image will return when he buries the relationship itself."
+    },
+    "4": {
+      "translation": [
+        "You opened up a road to treachery",
+        "on which we have never set foot."
+      ],
+      "sharh": "They are responsible both for the road and for the decision to travel it."
+    },
+    "5": {
+      "translation": [
+        "You called things ugly names",
+        "and made the things themselves look fine."
+      ],
+      "sharh": "Names and the conduct they describe have come apart in their hands."
+    },
+    "6": {
+      "translation": [
+        "How many stories about you",
+        "came to us and we turned them away."
+      ],
+      "sharh": "His old loyalty once acted as a barrier against unwelcome reports."
+    },
+    "7": {
+      "translation": [
+        "There were things we saw",
+        "and said we had never seen."
+      ],
+      "sharh": "The protection he offered them extended even to denying his own senses."
+    },
+    "8": {
+      "translation": [
+        "By God, it does nobody credit",
+        "to speak of them in public."
+      ],
+      "sharh": "The omission is deliberate. He keeps the embarrassing particulars out of the poem."
+    },
+    "9": {
+      "translation": [
+        "We recited the chapter of forgetting you.",
+        "Indeed, we learned it by heart."
+      ],
+      "sharh": "Memorising a lesson in forgetting is an irony the lover seems only partly to recognise."
+    },
+    "10": {
+      "translation": [
+        "You kept at us until",
+        "we found the courage and actually did it."
+      ],
+      "sharh": "Even his resolve is represented as something their conduct produced."
+    },
+    "11": {
+      "translation": [
+        "A foot that wanted to make its way to you",
+        "we held back."
+      ],
+      "sharh": "His foot seems to know the way by heart and has to be restrained."
+    },
+    "12": {
+      "translation": [
+        "An eye that longed",
+        "to see you, we lowered."
+      ],
+      "sharh": "The eye repeats the rebellion of the foot on a smaller scale."
+    },
+    "13": {
+      "translation": [
+        "A soul that longed each time",
+        "to meet you, we rebuked."
+      ],
+      "sharh": "Even with movement and sight controlled, desire still has an internal voice."
+    },
+    "14": {
+      "translation": [
+        "There was an opening between us.",
+        "Look, we have sealed it up."
+      ],
+      "sharh": "The relationship becomes two neighbouring rooms whose little opening can be walled up."
+    },
+    "15": {
+      "translation": [
+        "Even if you were gardens",
+        "of everlasting bliss, we would never enter them."
+      ],
+      "sharh": "The extravagant price he would pay for distance reveals how attractive the destination remains."
+    },
+    "16": {
+      "translation": [
+        "As for the other state we shared,",
+        "we have grown quite consoled for it."
+      ],
+      "sharh": "His evasive name for their former intimacy keeps it present even as he claims to have moved on."
+    },
+    "17": {
+      "translation": [
+        "It died. We prayed over it",
+        "and buried it."
+      ],
+      "sharh": "The elaborate funeral gives a supposedly forgotten attachment a remarkably vivid afterlife."
+    },
+    "18": {
+      "translation": [
+        "We abandoned all mention of it,",
+        "as though we had never known it."
+      ],
+      "sharh": "“As though” gives away the memory behind his profession of forgetfulness."
+    },
+    "19": {
+      "translation": [
+        "Here we are and here you are.",
+        "When have we ever brought it up?"
+      ],
+      "sharh": "The entire poem has been bringing up what its speaker now challenges anyone to name."
+    },
+    "20": {
+      "translation": [
+        "Yet in the heart are remnants",
+        "of stories we have kept hidden."
+      ],
+      "sharh": "The buried stories have found a hiding place in the heart."
+    },
+    "21": {
+      "translation": [
+        "If our very lives could please you,",
+        "we would give them freely."
+      ],
+      "sharh": "The final gift is larger than everything the lover claimed to have withdrawn."
+    }
+  },
+  "words": {
+    "2.1.1": {
+      "word": "وَعَرَّضتُم",
+      "head": "عَرَّضَ",
+      "root": "ع ر ض",
+      "meaning": "Hinted at something without saying it openly."
+    },
+    "3.1.1": {
+      "word": "نَبَشتُم",
+      "head": "نَبَشَ",
+      "root": "ن ب ش",
+      "meaning": "Dug up or reopened buried quarrels and past events."
+    },
+    "9.1.1-2": {
+      "word": "قَرَأنا سورَةَ",
+      "head": "سورَة",
+      "meaning": "A chapter recited until memorised, here an image of repeatedly practising forgetfulness."
+    },
+    "14.1.3": {
+      "word": "طاقٌ",
+      "head": "طاق",
+      "meaning": "An opening in the dividing wall. Closing it cuts off contact."
+    },
+    "15.2.2": {
+      "word": "عَدنٍ",
+      "head": "عَدن",
+      "root": "ع د ن",
+      "meaning": "Lasting residence, as in the Qur'anic “gardens of lasting abode”."
+    },
+    "16.2.3": {
+      "word": "سَلَوناها",
+      "head": "سَلا",
+      "root": "س ل و",
+      "meaning": "Ceased to be preoccupied with someone or something."
+    }
+  }
+}

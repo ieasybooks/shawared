@@ -1,0 +1,117 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "How Many Fathers Time Has Bereaved",
+  "intro": "Abu al-Atahiya begins with bereaved parents and then singles out a young man of noble birth, brave in battle and generous to guests. Neither quality exempts him from the fate of others. The examples give way to an examination of those still alive to witness them.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "How many fathers time has bereaved,",
+        "how many mothers time has left childless."
+      ],
+      "sharh": "Time's toll is counted here in the parents left behind."
+    },
+    "2": {
+      "translation": [
+        "How many a lord time has left",
+        "barely rising on a single foot."
+      ],
+      "sharh": "Rank offers no support to the body struggling to stand."
+    },
+    "3": {
+      "translation": [
+        "How often we have seen a noble youth",
+        "spring as a branch from a noble house,"
+      ],
+      "sharh": "The branch belongs to an honourable tree, but the youth's own deeds will establish his worth."
+    },
+    "4": {
+      "translation": [
+        "rousing the armoured men in war,",
+        "feeding others on a cold night."
+      ],
+      "sharh": "The public courage of battle has a domestic counterpart in feeding cold and hungry guests."
+    },
+    "5": {
+      "translation": [
+        "Time struck him with death's arrow.",
+        "He joined the still company of the dead."
+      ],
+      "sharh": "The energetic youth of the preceding lines vanishes into a motionless company."
+    },
+    "6": {
+      "translation": [
+        "Why then do I see people heedless,",
+        "as if their hearts were idling away?"
+      ],
+      "sharh": "The catalogue of deaths becomes evidence against the living who have witnessed them."
+    },
+    "7": {
+      "translation": [
+        "They bought their world at the price of God's approval,",
+        "knowing the world is bound to perish."
+      ],
+      "sharh": "Knowing the goods will perish makes the bargain particularly poor."
+    },
+    "8": {
+      "translation": [
+        "Come morning they are like lions",
+        "that spent the night hungry and enraged."
+      ],
+      "sharh": "The heedless are lethargic about death but ravenous for worldly gain."
+    },
+    "9": {
+      "translation": [
+        "They obey their desires even in error",
+        "while claiming those desires guide them straight."
+      ],
+      "sharh": "Their defence consists in renaming the very impulse that misleads them."
+    },
+    "10": {
+      "translation": [
+        "You see forms that delight the onlooker",
+        "and a corrupt reality underneath."
+      ],
+      "sharh": "The last contrast asks the eye to mistrust the attractive surface it first encounters."
+    }
+  },
+  "words": {
+    "4.1.1": {
+      "word": "يُشَمِّصُ",
+      "head": "شَمَّصَ",
+      "root": "ش م ص",
+      "meaning": "Urges on or rouses, here among the armoured riders."
+    },
+    "4.1.4": {
+      "word": "بِالدّارِعينَ",
+      "head": "دارِع",
+      "root": "د ر ع",
+      "meaning": "An armoured warrior, wearing a coat of mail."
+    },
+    "5.1.4": {
+      "word": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "6.2.3": {
+      "word": "سامِدَة",
+      "head": "سامِد",
+      "root": "س م د",
+      "meaning": "Heedless, taking no notice of a warning."
+    },
+    "8.2.4": {
+      "word": "حارِدَة",
+      "head": "حارِد",
+      "root": "ح ر د",
+      "meaning": "Enraged, said of the hungry lions."
+    },
+    "9.1.3": {
+      "word": "الغَيِّ",
+      "head": "غَيّ",
+      "root": "غ و ي",
+      "meaning": "Error in judgement and conduct."
+    }
+  }
+}

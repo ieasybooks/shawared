@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "After My Hair Has Whitened",
+  "intro": "Sibt ibn al-Jawzi says Ibn Qudama recited verses of his own to him. Ibn Rajab preserves the nine heard in this performance. The jurist imagines the mourners at his own burial calling him by his familiar title before he commends himself to God's care.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "After my hair has whitened, should I build a dwelling",
+        "other than my grave? What a fool I would be."
+      ],
+      "sharh": "The change in his hair makes an ordinary building project a question about the use of his remaining time."
+    },
+    "2": {
+      "translation": [
+        "My grey hair tells me I shall die",
+        "soon. It announces my death to me, and it speaks true."
+      ],
+      "sharh": "Grey hair is both a bodily sign and a bearer of news normally delivered to the survivors."
+    },
+    "3": {
+      "translation": [
+        "My life wears through by day and night.",
+        "Can I mend what keeps on tearing?"
+      ],
+      "sharh": "A lifetime becomes cloth that wears thin faster than it can be repaired. Three possible words for mending preserve the image."
+    },
+    "4": {
+      "translation": [
+        "I seem to see my body stretched upon my bier,",
+        "one person silent, another crying aloud in anguish."
+      ],
+      "sharh": "He can describe the mourners because imagination lets him witness his own funeral."
+    },
+    "5": {
+      "translation": [
+        "When asked about me they answer and lament,",
+        "their tears pouring down, “This is al-Muwaffaq.”"
+      ],
+      "sharh": "His familiar title, spoken aloud by others, makes the imagined procession unmistakably his own."
+    },
+    "6": {
+      "translation": [
+        "I disappear into a narrow cleft in the ground,",
+        "laid in a niche with stone closed over it."
+      ],
+      "sharh": "Each successive enclosure removes him further from the sight of those above ground."
+    },
+    "7": {
+      "translation": [
+        "My most trusted friend scatters earth over me.",
+        "The one who cares for me delivers me to the grave."
+      ],
+      "sharh": "The burial hurts precisely because it is the faithful friend's last act of care."
+    },
+    "8": {
+      "translation": [
+        "My Lord, keep me company on my day of loneliness.",
+        "I believe what You have sent down."
+      ],
+      "sharh": "He has imagined the point at which human company ends and turns to another listener."
+    },
+    "9": {
+      "translation": [
+        "What harm is there in my returning to God,",
+        "to One kinder and gentler to me than my own family?"
+      ],
+      "sharh": "The family has just lost the power to accompany him. The repeated ending entrusts him to a still greater kindness."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "الشَّعرِ",
+      "head": "شَعر",
+      "root": "ش ع ر",
+      "meaning": "Hair. The upload title says “grey hair”, while both biographical sources give “the whitening of hair”."
+    },
+    "3.2.3": {
+      "word": "رَقعَ",
+      "head": "رَقع",
+      "root": "ر ق ع",
+      "meaning": "Mending a tear. The sung word is uncertain. Ibn Rajab gives ratq and Sibt ibn al-Jawzi gives rafw, both meaning repair."
+    },
+    "4.2.4": {
+      "word": "مُعوِلٍ",
+      "head": "مُعوِل",
+      "root": "ع و ل",
+      "meaning": "Someone who cries aloud in mourning."
+    },
+    "5.2.4": {
+      "word": "المُوَفَّقُ",
+      "head": "المُوَفَّق",
+      "meaning": "Al-Muwaffaq, the author's own honorific, used by the mourners he imagines."
+    },
+    "6.2.2": {
+      "word": "لَحداً",
+      "head": "لَحد",
+      "root": "ل ح د",
+      "meaning": "A burial recess in the side of a grave."
+    },
+    "8.2.2": {
+      "word": "لِما",
+      "meaning": "“In what You have sent down”. The two sources and the transcriptions divide over the opening preposition."
+    }
+  }
+}
