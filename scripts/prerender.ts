@@ -20,10 +20,14 @@
 //   which no address reaches.
 // - loader data: _expo/loaders/<key>, as the static export files it.
 //
-// Then it moves the client's files, the site, to <site>. Memory stays level
-// however many pages there are: about 55 MB of live heap at 3,200 pages.
+// Then it moves the client's files, the site, to apps/app/dist. Memory stays
+// level however many pages there are: about 55 MB of live heap at 3,200 pages.
 //
-//   node scripts/prerender.ts <server build> <site> [--concurrency 6]
+// It reads the build from apps/app/dist-server, where the web exports put it.
+// A build renders once: its client's files become the site, so a second run
+// fails and leaves the site alone. Export again to render again.
+//
+//   node scripts/prerender.ts [--concurrency 6]
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
@@ -31,6 +35,9 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
 const APP = resolve(dirname(fileURLToPath(import.meta.url)), "../apps/app");
+/** Where the web exports (apps/app's package.json) put Expo's server build, and the site. */
+const BUILD = join(APP, "dist-server");
+const SITE = join(APP, "dist");
 
 type Params = Record<string, string | string[]>;
 type Assets = { css?: unknown[]; externalCss?: unknown[]; js?: string[]; favicon?: string };
@@ -180,18 +187,35 @@ async function pool<T>(items: T[], limit: number, task: (item: T) => Promise<voi
   await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
 }
 
-async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { concurrency: { type: "string", default: "6" } } });
-  if (positionals.length !== 2) throw new Error("usage: node scripts/prerender.ts <server build> <site> [--concurrency 6]");
-  const [build, site] = positionals.map((path) => resolve(path)) as [string, string];
+export type Options = {
+  /** Expo's server build: server/, with the renderer and the loaders, and client/, the browser's files. */
+  build: string;
+  /** Where the site goes: the client's files and the pages. Whatever is there is replaced. */
+  site: string;
+  /** How many pages render at a time. */
+  concurrency: number;
+  /** The Expo Router plugin's options (app.json's), which Expo hands the manifest as well. */
+  router?: Record<string, unknown>;
+};
+
+/**
+ * Renders every page of `build` among its client's files, then moves them to `site`. Fails,
+ * before writing anything, unless the client's files are all there: after a run they're the
+ * site, and the pages alone would replace it.
+ */
+export async function prerender({ build, site, concurrency, router = {} }: Options) {
+  if (!Number.isSafeInteger(concurrency) || concurrency < 1) throw new Error("--concurrency takes a whole number of pages, 1 or more");
   const server = join(build, "server");
   const client = join(build, "client");
-  const limit = Number(values.concurrency);
-  // The pages' server code reads the published content from the app's folder (src/server/content.ts).
-  process.chdir(APP);
-
   const manifest = JSON.parse(readFileSync(join(server, "_expo/routes.json"), "utf8")) as RoutesManifest;
   if (manifest.rendering?.mode !== "ssr") throw new Error(`${build} isn't a server build: export it with web.output "server"`);
+  const scripts = manifest.assets?.js ?? [];
+  const missing = scripts.filter((script) => !existsSync(join(client, script)));
+  if (!scripts.length || missing.length) {
+    throw new Error(
+      `${client} lacks the site's scripts (${missing.join(", ") || "the manifest names none"}): a run has made it a site already; export again`,
+    );
+  }
   const require = createRequire(import.meta.url);
   const render = require(join(server, manifest.rendering.file)) as RenderModule;
   const loaders = new Map<string, LoaderModule>();
@@ -200,19 +224,13 @@ async function main() {
     return loaders.get(file)!;
   };
 
-  // The Expo Router plugin's options (app.json), which Expo hands the manifest as well: with
-  // `sitemap: false`, no /_sitemap page.
-  const expo = createRequire(createRequire(join(APP, "package.json")).resolve("expo/package.json"));
-  const { getConfig } = expo("@expo/config") as {
-    getConfig(root: string): { exp: { extra?: { router?: Record<string, unknown> } } };
-  };
-  const router = getConfig(APP).exp.extra?.router ?? {};
-
   const started = performance.now();
   const routes = await render.getManifest({ preserveApiRoutes: false, ...router });
   const pages = pagesOf(routes.screens).filter((page) => !page.includes("["));
+  if (!pages.length) throw new Error(`${build}'s routes have no pages`);
+  let written = 0;
   let largest = { page: "", size: 0 };
-  await pool(pages, limit, async (page) => {
+  await pool(pages, concurrency, async (page) => {
     const address = addressOf(page);
     try {
       const found = page === "+not-found" ? match(manifest.notFoundRoutes, address) : match(manifest.htmlRoutes, address);
@@ -236,6 +254,7 @@ async function main() {
       }
       const html = await render.getStreamingContent(new URL(address, ORIGIN), options);
       write(join(client, fileOf(page)), html);
+      written++;
       if (html.length > largest.size) largest = { page: address, size: html.length };
     } catch (error) {
       throw new Error(`rendering ${address}: ${error instanceof Error ? error.message : String(error)}`, { cause: error });
@@ -244,10 +263,25 @@ async function main() {
 
   if (existsSync(site)) rmSync(site, { recursive: true });
   renameSync(client, site);
-  const seconds = (performance.now() - started) / 1000;
+  return { pages: written, loaders: loaders.size, largest, seconds: (performance.now() - started) / 1000 };
+}
+
+async function main() {
+  const { values } = parseArgs({ options: { concurrency: { type: "string", default: "6" } } });
+  const concurrency = /^\d+$/.test(values.concurrency) ? Number(values.concurrency) : NaN;
+  // The pages' server code reads the published content from the app's folder (src/server/content.ts).
+  process.chdir(APP);
+  // With app.json's `sitemap: false`, no /_sitemap page.
+  const expo = createRequire(createRequire(join(APP, "package.json")).resolve("expo/package.json"));
+  const { getConfig } = expo("@expo/config") as {
+    getConfig(root: string): { exp: { extra?: { router?: Record<string, unknown> } } };
+  };
+  const router = getConfig(APP).exp.extra?.router ?? {};
+
+  const { pages, loaders, largest, seconds } = await prerender({ build: BUILD, site: SITE, concurrency, router });
   console.log(
-    `prerendered ${pages.length} pages in ${seconds.toFixed(1)} s, ${limit} at a time, into ${site} ` +
-      `(${loaders.size} loaders; the largest page, ${largest.page}, ${(largest.size / 2 ** 20).toFixed(1)} MB)`,
+    `prerendered ${pages} pages in ${seconds.toFixed(1)} s, ${concurrency} at a time, into ${SITE} ` +
+      `(${loaders} loaders; the largest page, ${largest.page}, ${(largest.size / 2 ** 20).toFixed(1)} MB)`,
   );
 }
 
