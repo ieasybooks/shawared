@@ -1,0 +1,84 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "You Stole My Heart When You Looked",
+  "intro": "Al-Rundi makes a glance and a last breath rhyme in the opening of a six-verse love poem. A moth at a flame gives way to the mountain levelled at a revelation. Nawaf ends on the request for a second, gentler look.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You stole my heart the moment you looked.",
+        "Your love has left me neither patience nor a breath of life."
+      ],
+      "sharh": "One form of the word means to look. The almost identical rhyme means the last breath left in a body."
+    },
+    "2": {
+      "translation": [
+        "Do not ask what my liver has endured today.",
+        "If only separation and love had never been created."
+      ],
+      "sharh": "The liver is the seat of deep emotion. Wishing away the entire existence of love conveys more than recounting one pain."
+    },
+    "3": {
+      "translation": [
+        "It was no choice of mine to taste love a second time.",
+        "Fate dealt unjustly, and so it happened."
+      ],
+      "sharh": "“A second time” gives the six-line lyric a past without supplying a separate story."
+    },
+    "4": {
+      "translation": [
+        "In the passion that beckoned me to ruin I was",
+        "like a moth that loved the flame and burned."
+      ],
+      "sharh": "The moth does not encounter its danger by accident. Its attraction supplies the direction of flight."
+    },
+    "5": {
+      "translation": [
+        "You revealed yourself to my innermost being and levelled me,",
+        "shaking my heart when it fell senseless."
+      ],
+      "sharh": "The levelling and swoon recall the mountain and Moses in Qur'an 7:143. The scene is now inward."
+    },
+    "6": {
+      "translation": [
+        "Look at me. My life is spent.",
+        "Be gentle with me. My spirit has ebbed away."
+      ],
+      "sharh": "The first look took his heart. He asks for another look that might also carry compassion."
+    }
+  },
+  "words": {
+    "1.1.6": {
+      "word": "رَمَقا",
+      "head": "رَمَقَ",
+      "root": "ر م ق",
+      "meaning": "Looked or glanced, playing against the noun for a last breath."
+    },
+    "2.1.6": {
+      "word": "كَبَدي",
+      "head": "كَبِد",
+      "root": "ك ب د",
+      "meaning": "The liver, traditionally a seat of intense feeling."
+    },
+    "4.2.2": {
+      "word": "الفِراشِ",
+      "head": "الفَراش",
+      "root": "ف ر ش",
+      "meaning": "Moths drawn towards a flame."
+    },
+    "5.2.1": {
+      "word": "دَكّاً",
+      "head": "دَكّ",
+      "root": "د ك ك",
+      "meaning": "Level with the ground. The wording recalls the mountain in Qur'an 7:143."
+    },
+    "6.2.6": {
+      "word": "زَهِقا",
+      "head": "زَهَقَ",
+      "root": "ز ه ق",
+      "meaning": "Departed or ebbed away, of the spirit."
+    }
+  }
+}

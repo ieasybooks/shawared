@@ -1,0 +1,125 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Pass by the Grave Where She Lies",
+  "intro": "Al-Muwaylik mourns his wife, Umm al-Ala, and the small daughter she left behind. A greeting sent to a grave gives way to the child’s cries at night and the father digging a second grave. Nawaf sings the nine-verse telling preserved across the Hamasa text and its notes.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Pass by the grave where Umm al-Ala has come to dwell,",
+        "and greet her, if only she could hear."
+      ],
+      "sharh": "The mourner asks someone else to carry a greeting he knows cannot receive an answer. He uses her familiar name as a mother."
+    },
+    "2": {
+      "translation": [
+        "How did you come, timid as you always were,",
+        "to dwell in a place where even a brave man starts with fear?"
+      ],
+      "sharh": "His knowledge of her ordinary fears makes this particular resting place unbearable to imagine."
+    },
+    "3": {
+      "translation": [
+        "May God bless you in your grave,",
+        "for this desolate place is no companion for you."
+      ],
+      "sharh": "The prayer does the work the living man can still do. The emptiness of the graveyard recalls her need for company."
+    },
+    "4": {
+      "translation": [
+        "You left a little girl to be pitied,",
+        "too young to know what it is to grieve for you."
+      ],
+      "sharh": "Pity belongs to those who understand what the girl has lost. She experiences the loss before she can give it a name."
+    },
+    "5": {
+      "translation": [
+        "She misses the sweet ways of being always beside you.",
+        "She spends her nights awake and aching with loss."
+      ],
+      "sharh": "Her grief consists of missing familiar gestures. The domestic detail gives substance to the preceding verse."
+    },
+    "6": {
+      "translation": [
+        "When I hear her moaning at night,",
+        "the wells of my eyes begin to flow for you."
+      ],
+      "sharh": "The child supplies the sound and the father the tears. Each becomes an expression of the other's loss."
+    },
+    "7": {
+      "translation": [
+        "She lived only a little while after you before she saw",
+        "an angel calling, whose summons all await."
+      ],
+      "sharh": "The longer version now turns into a second bereavement. A summons shared by everyone comes early to this particular child."
+    },
+    "8": {
+      "translation": [
+        "I carried her and dug her grave beside you,",
+        "distraught, though I had thought myself beyond such grief."
+      ],
+      "sharh": "The verbs give the father two tasks to perform with his own hands. His former confidence in his endurance fails him there."
+    },
+    "9": {
+      "translation": [
+        "Is there any hope of speaking with you or meeting you once,",
+        "Ulayya, before the Resurrection?"
+      ],
+      "sharh": "The desire has narrowed to a single encounter. The intimate name at the end brings us back to the unanswered opening greeting."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "الجَدَثِ",
+      "head": "الجَدَث",
+      "root": "ج د ث",
+      "meaning": "A grave."
+    },
+    "1.2.1-2": {
+      "word": "أُمُّ العَلاءِ",
+      "head": "أُمّ العَلاء",
+      "meaning": "Umm al-Ala, the poet’s wife, addressed by name at the end."
+    },
+    "2.1.1": {
+      "word": "أَنّى",
+      "meaning": "How, by what means."
+    },
+    "2.1.5": {
+      "word": "فَروقَةٍ",
+      "head": "فَروقَة",
+      "root": "ف ر ق",
+      "meaning": "Very timid or easily frightened. The ending intensifies the description."
+    },
+    "3.2.5": {
+      "word": "البَلقَعُ",
+      "head": "البَلقَع",
+      "root": "ب ل ق ع",
+      "meaning": "Desolate, empty of human company."
+    },
+    "5.1.2": {
+      "word": "شَمائِلَ",
+      "head": "شَمائِل",
+      "root": "ش م ل",
+      "meaning": "Traits of character apparent in one’s dealings with others."
+    },
+    "6.2.3": {
+      "word": "شُؤونُ",
+      "head": "شُؤون",
+      "root": "ش أ ن",
+      "meaning": "The channels through which tears were thought to reach the eye."
+    },
+    "7.1.3": {
+      "word": "خِلافَكِ",
+      "head": "خِلاف",
+      "root": "خ ل ف",
+      "meaning": "After you, surviving your departure."
+    },
+    "9.2.4": {
+      "word": "عُلَيَّةُ",
+      "head": "عُلَيَّة",
+      "meaning": "Ulayya, the name with which the husband addresses Umm al-Ala."
+    }
+  }
+}

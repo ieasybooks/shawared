@@ -1,0 +1,204 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Anxieties and Sorrows Keep Sleep Away",
+  "intro": "Abd Allah ibn al-Ziba'ra addresses the Prophet after opposing him in Mecca. A sleepless night opens into an account of what the poet regrets and an acknowledgement of the mission he once opposed. The fourteen verses carry the appeal through to its close.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Anxieties and cares kept sleep away.",
+        "Night's curtain was a tangle of utter darkness."
+      ],
+      "sharh": "The word for night's curtain makes darkness feel enclosed. Unease has already begun before he names its cause."
+    },
+    "2": {
+      "translation": [
+        "Word came to me that Ahmad blamed me",
+        "over it. I passed the night as though in a fever."
+      ],
+      "sharh": "Ahmad is the Prophet. The reported reproach gives the opening sleeplessness a bodily expression."
+    },
+    "3": {
+      "translation": [
+        "Best of men ever carried upon the frame",
+        "of a strong she-camel, long in stride and headlong,"
+      ],
+      "sharh": "The address takes the familiar travelling camel as its measure. Of everyone such a mount ever bore, he singles out his listener."
+    },
+    "4": {
+      "translation": [
+        "I come to excuse myself to you for what",
+        "I did when I wandered blindly in error,"
+      ],
+      "sharh": "He describes his past as movement without a destination. His present speech at last has a definite addressee."
+    },
+    "5": {
+      "translation": [
+        "in the days when Sahm urged the most misguided course on me",
+        "and Makhzum urged it too."
+      ],
+      "sharh": "Naming the two Meccan clans makes the social pressure precise. It also identifies the loyalties he has left behind."
+    },
+    "6": {
+      "translation": [
+        "I stretched out the cords of ruin, led along",
+        "by those who went astray, and their counsel brought ill fortune."
+      ],
+      "sharh": "He both holds the cords and is led. Following a bad lead does not relieve him of his part in making the danger worse."
+    },
+    "7": {
+      "translation": [
+        "Today my heart believes in the Prophet Muhammad.",
+        "Whoever misses this is deprived."
+      ],
+      "sharh": "“Today” answers “in the days when”. The change he claims has taken place in the heart."
+    },
+    "8": {
+      "translation": [
+        "Enmity has passed and its causes are spent.",
+        "Bonds between us and better judgement call us back."
+      ],
+      "sharh": "Kinship and forbearance figure as voices calling. Both had been present even while hostility governed conduct."
+    },
+    "9": {
+      "translation": [
+        "So forgive my lapse, both my parents your ransom.",
+        "You show mercy and are shown mercy."
+      ],
+      "sharh": "The conventional offer of both parents expresses devotion. The turn from active to passive brings divine mercy into his plea."
+    },
+    "10": {
+      "translation": [
+        "Upon you is a sign of the Sovereign's own mark,",
+        "a shining light and a seal impressed."
+      ],
+      "sharh": "Light can be seen and a seal can be recognised. Both are images of testimony to the Prophet's commission."
+    },
+    "11": {
+      "translation": [
+        "Out of love He gave you His proof",
+        "as an honour, and God's proof is great."
+      ],
+      "sharh": "The gift of proof is itself a distinction. The giver's greatness lends weight to the testimony."
+    },
+    "12": {
+      "translation": [
+        "I have borne witness that your faith is true",
+        "and right, and that your standing among men is great."
+      ],
+      "sharh": "What began as a change of heart has become a public testimony by the former opponent."
+    },
+    "13": {
+      "translation": [
+        "God bears witness that Ahmad is chosen,",
+        "honoured and welcomed among the righteous,"
+      ],
+      "sharh": "The authority changes between the two declarations. The poet's declaration is followed by God's choosing of the Prophet."
+    },
+    "14": {
+      "translation": [
+        "a chief whose lofty house springs from Hashim,",
+        "a branch established on the heights, with deep roots."
+      ],
+      "sharh": "Branch and root express at once height and continuity. The apology from a man of Quraysh ends with Muhammad's descent within it."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "الرُّقادَ",
+      "head": "الرُّقاد",
+      "root": "ر ق د",
+      "meaning": "Sleep, rather than merely lying down."
+    },
+    "1.1.3": {
+      "word": "بَلابِلٌ",
+      "head": "بَلابِل",
+      "root": "ب ل ل",
+      "meaning": "Cares, anxious thoughts that churn in the breast."
+    },
+    "1.2.3": {
+      "word": "الرَّواقِ",
+      "head": "الرِّواق",
+      "root": "ر و ق",
+      "meaning": "The hanging curtain of a tent, an image for the enclosing night."
+    },
+    "1.2.4": {
+      "word": "بِهيمُ",
+      "head": "بَهيم",
+      "root": "ب ه م",
+      "meaning": "Unrelievedly dark."
+    },
+    "2.1.4": {
+      "word": "أَحمَدَ",
+      "head": "أَحمَد",
+      "meaning": "Ahmad: one of the Prophet's names."
+    },
+    "3.2.1": {
+      "word": "عَيرانَةٌ",
+      "head": "عَيرانَة",
+      "root": "ع ي ر",
+      "meaning": "A she-camel whose strength recalls a wild ass."
+    },
+    "3.2.4": {
+      "word": "غَشومُ",
+      "head": "غَشوم",
+      "root": "غ ش م",
+      "meaning": "An unjust person heedless of whom he wrongs."
+    },
+    "5.1.4": {
+      "word": "خُطَّةٍ",
+      "head": "خُطَّة",
+      "root": "خ ط ط",
+      "meaning": "An undertaking or proposed course."
+    },
+    "6.1.3": {
+      "word": "الرَّدى",
+      "root": "ر د ي",
+      "meaning": "Death or destruction."
+    },
+    "6.2.2": {
+      "word": "الغُواةِ",
+      "head": "غاوٍ",
+      "root": "غ و ي",
+      "meaning": "People led astray by desire."
+    },
+    "8.2.2": {
+      "word": "أَواصِرُ",
+      "head": "آصِرَة",
+      "root": "أ ص ر",
+      "meaning": "Strong ties or bonds, particularly kinship."
+    },
+    "9.1.2": {
+      "word": "فِدىً",
+      "head": "فَدى",
+      "root": "ف د ي",
+      "meaning": "Ransomed or saved someone by offering a substitute."
+    },
+    "10.2.2": {
+      "word": "أَغَرُّ",
+      "head": "أَغَرّ",
+      "root": "غ ر ر",
+      "meaning": "Radiant in appearance and distinguished in deeds."
+    },
+    "14.1.1": {
+      "word": "قَرمٌ",
+      "head": "قَرم",
+      "root": "ق ر م",
+      "meaning": "A chief or leading man."
+    },
+    "14.2.4": {
+      "word": "الذُّرى",
+      "head": "ذُروَة",
+      "root": "ذ ر و",
+      "meaning": "Mountain tops or summits; plural of dhurwa."
+    },
+    "14.2.5": {
+      "word": "وَأُرومُ",
+      "head": "أُروم",
+      "root": "أ ر م",
+      "meaning": "The roots of a family’s descent."
+    }
+  }
+}

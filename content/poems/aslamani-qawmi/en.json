@@ -1,0 +1,57 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My People Gave Me Up",
+  "intro": "Tarafa measures his friends by their response when his people abandon him. A fox supplies the comparison before the speaker folds his experience into a single saying. The proverb collections preserve the last line about tonight’s resemblance to last night.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My people gave me up and felt no anger",
+        "at a grievous disgrace that fell on them."
+      ],
+      "sharh": "Their failure is a disgrace to the people who abandon him. Their own lack of anger compounds his."
+    },
+    "2": {
+      "translation": [
+        "Every friend I ever took for a friend,",
+        "may God leave him no shining tooth."
+      ],
+      "sharh": "The repeated word for a friend sharpens the betrayal. The curse strikes at the bright teeth that show when someone smiles."
+    },
+    "3": {
+      "translation": [
+        "Every one of them slips away more slyly than a fox.",
+        "How like last night this night is."
+      ],
+      "sharh": "The proverbial last line arises from a particular disappointment. This night's friends behave exactly as yesterday's did."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "لِسَوأَةٍ",
+      "head": "سَوأَة",
+      "root": "س و أ",
+      "meaning": "A disgrace that exposes someone to reproach."
+    },
+    "2.1.2": {
+      "word": "خَليلٍ",
+      "head": "خَليل",
+      "root": "خ ل ل",
+      "meaning": "An intimate and devoted friend."
+    },
+    "2.2.5": {
+      "word": "واضِحَه",
+      "head": "واضِحَة",
+      "root": "و ض ح",
+      "meaning": "A tooth visible in a smile. The speaker invokes its loss."
+    },
+    "3.1.2": {
+      "word": "أَروَغُ",
+      "head": "أَروَغ",
+      "root": "ر و غ",
+      "meaning": "More adept at dodging or slipping away."
+    }
+  }
+}

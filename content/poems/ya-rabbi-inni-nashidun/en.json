@@ -1,0 +1,132 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Lord, I Appeal to Muhammad",
+  "intro": "Ibn Hisham records Amr ibn Salim’s journey to Medina to invoke Khuza'a’s alliance after the attack at al-Watir. He names the old bond before describing what happened to his people. The sixteen short rajaz lines are sung in eight pairs.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My Lord, I remind Muhammad",
+        "of the ancient pact between our forefather and his."
+      ],
+      "sharh": "Nashid invokes an obligation by solemnly recalling it. The speaker's appeal rests on a covenant older than the immediate quarrel."
+    },
+    "2": {
+      "translation": [
+        "You were children and we were as a father.",
+        "Then we embraced Islam and did not withdraw a hand."
+      ],
+      "sharh": "The family language describes an old relationship of protection. The hand stands for a pledge still being kept."
+    },
+    "3": {
+      "translation": [
+        "Help us, may God guide you, with mighty help.",
+        "Call God's servants and they will come as reinforcements."
+      ],
+      "sharh": "The old claim has a present purpose. The petitioner's blessing falls between two closely related words for help."
+    },
+    "4": {
+      "translation": [
+        "Among them is God's Messenger, fully committed.",
+        "When faced with humiliation, his face darkens."
+      ],
+      "sharh": "A change of complexion makes indignation visible. The image answers the humiliation the petitioner will describe."
+    },
+    "5": {
+      "translation": [
+        "In a great host like the sea running white with foam.",
+        "Quraysh has broken its appointment with you."
+      ],
+      "sharh": "The sea image completes the preceding sentence. With the broken promise, the poem turns from the help imagined to the grievance behind it."
+    },
+    "6": {
+      "translation": [
+        "They undid your binding covenant",
+        "and set an ambush for me at Kada."
+      ],
+      "sharh": "A named place gives the accusation a setting. The speaker uses “me” on behalf of those for whom he speaks."
+    },
+    "7": {
+      "translation": [
+        "They supposed I had no one to call on,",
+        "although they are weaker and fewer in number."
+      ],
+      "sharh": "His very appearance to make the appeal contradicts the enemy's assumption that no one would hear him."
+    },
+    "8": {
+      "translation": [
+        "They came upon us by night at al-Watir as we slept",
+        "and killed us bowing and prostrate in prayer."
+      ],
+      "sharh": "The place near Mecca and the two attitudes of prayer make the final charge specific. The petition ends with what happened to the people it represents."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "ناشِدٌ",
+      "head": "ناشِد",
+      "root": "ن ش د",
+      "meaning": "One invoking an obligation or reminding someone of a pledge."
+    },
+    "1.2.1": {
+      "word": "حِلفَ",
+      "head": "حِلف",
+      "root": "ح ل ف",
+      "meaning": "A treaty or sworn alliance between groups."
+    },
+    "1.2.4": {
+      "word": "الأَتلَدا",
+      "head": "الأَتلَد",
+      "root": "ت ل د",
+      "meaning": "Older and inherited from forebears, of an alliance."
+    },
+    "3.1.5": {
+      "word": "أَيِّدا",
+      "head": "أَيِّد",
+      "root": "أ ي د",
+      "meaning": "Strong or mighty. Ibn Hisham also transmits a reading meaning ready at hand."
+    },
+    "4.2.3": {
+      "word": "خَسفاً",
+      "head": "خَسف",
+      "root": "خ س ف",
+      "meaning": "Khasf: humiliation, injustice."
+    },
+    "4.2.5": {
+      "word": "تَرَبَّدا",
+      "head": "تَرَبَّدَ",
+      "root": "ر ب د",
+      "meaning": "Darkened or changed colour in anger."
+    },
+    "5.1.2": {
+      "word": "فَيلَقٍ",
+      "head": "فَيلَق",
+      "root": "ف ل ق",
+      "meaning": "A large body of troops."
+    },
+    "5.1.5": {
+      "word": "مُزبِداً",
+      "head": "مُزبِد",
+      "root": "ز ب د",
+      "meaning": "Foaming at the surface as rough water breaks."
+    },
+    "6.2.4": {
+      "word": "كَداءٍ",
+      "head": "كَداء",
+      "meaning": "Kada', a pass at Mecca associated here with the ambush."
+    },
+    "8.1.3": {
+      "word": "بِالوَتيرِ",
+      "head": "الوَتير",
+      "meaning": "Al-Watir, a watering place of Khuza'a where the attack in the sira took place."
+    },
+    "8.1.4": {
+      "word": "هُجَّداً",
+      "head": "هُجَّد",
+      "root": "ه ج د",
+      "meaning": "Asleep. The root can also refer to waking for night prayer."
+    }
+  }
+}

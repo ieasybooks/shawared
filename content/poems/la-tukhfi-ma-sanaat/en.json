@@ -1,0 +1,149 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Do Not Hide What Longing Has Done to You",
+  "intro": "Al-Shabb al-Zarif offers a lover the company of other lovers, then speaks of his own sleepless nights. Language that first promises companionship begins to echo the sound of separation. The last of Nawaf’s twelve verses turns from eyes freely watching to eyes lowered under the beloved’s gaze.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Do not hide what longing has done to you.",
+        "Tell us of your love. We are all lovers here."
+      ],
+      "sharh": "The plural voice offers the lover a company in which confession is possible."
+    },
+    "2": {
+      "translation": [
+        "Love might have stayed concealed but for the tears",
+        "that run from you, and your beating heart."
+      ],
+      "sharh": "His body has already told the story that words might have withheld."
+    },
+    "3": {
+      "translation": [
+        "Perhaps the one to whom you complain of love",
+        "will help you carry it. Lovers are companions."
+      ],
+      "sharh": "The reason to speak is practical as well as sympathetic. A burden can sometimes be shared."
+    },
+    "4": {
+      "translation": [
+        "Do not be overcome. You are not the first lover",
+        "struck down by cheeks and eyes."
+      ],
+      "sharh": "The unnamed predecessors make his experience part of a long and recognisable history."
+    },
+    "5": {
+      "translation": [
+        "Bear the beloved’s absence. Perhaps",
+        "union will return. Love has its ways."
+      ],
+      "sharh": "The encouragement rests on love’s changes of mood. Present estrangement need not decide its future."
+    },
+    "6": {
+      "translation": [
+        "How many a night I lay with eyes wide open,",
+        "thoughts gathering round me from every side."
+      ],
+      "sharh": "The Arabic for eyes echoes the word for encirclement. The sleepless speaker lies surrounded by his thinking."
+    },
+    "7": {
+      "translation": [
+        "Lord, the people I love are far from me.",
+        "Separation itself has grown used to parting companions."
+      ],
+      "sharh": "Companions and separation sound strikingly alike in the Arabic. Separation has become a familiar visitor."
+    },
+    "8": {
+      "translation": [
+        "My fortune with them blackened when",
+        "the fire of my longing spread its scorch through it."
+      ],
+      "sharh": "Bad luck has a colour here and longing supplies a physical cause for the blackening."
+    },
+    "9": {
+      "translation": [
+        "I saw among those Arabs that their surest promise",
+        "was that no promise of theirs would hold."
+      ],
+      "sharh": "Experience has taught him to trust one paradoxical pledge, the constancy of their inconstancy."
+    },
+    "10": {
+      "translation": [
+        "On the camels, inside the curtained canopies, is one who turns away,",
+        "ever shrinking back and dissembling."
+      ],
+      "sharh": "The curtained litter makes physical withdrawal possible alongside the emotional one."
+    },
+    "11": {
+      "translation": [
+        "Whenever he rises, his heavy hips contend",
+        "with a waist girdled by the eyes that follow it."
+      ],
+      "sharh": "The onlookers’ eyes form the belt. Their attention outlines the narrow waist."
+    },
+    "12": {
+      "translation": [
+        "Eyes gaze at him while his head is bowed.",
+        "When he looks up, every one of them looks down."
+      ],
+      "sharh": "The direction of looking reverses in an instant. The person with lowered eyes holds power over all the watchers."
+    }
+  },
+  "words": {
+    "2.1.3": {
+      "word": "يَخفى",
+      "head": "خَفِيَ",
+      "root": "خ ف ي",
+      "meaning": "To remain hidden. Al-Hashimi vocalises love as the subject of the verb. The lover’s tears and racing heart give the secret away."
+    },
+    "4.2.4": {
+      "word": "وَالأَحداقُ",
+      "head": "الأَحداق",
+      "root": "ح د ق",
+      "meaning": "The pupils of the eyes."
+    },
+    "6.2.4": {
+      "word": "إِحداقُ",
+      "head": "إِحداق",
+      "root": "ح د ق",
+      "meaning": "Encirclement, a different sense of the root in the preceding word for eyes."
+    },
+    "8.2.3": {
+      "word": "صَبابتي",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, insistent longing."
+    },
+    "9.1.4": {
+      "word": "ميثاقٍ",
+      "head": "ميثاق",
+      "root": "و ث ق",
+      "meaning": "A binding pledge, the object of the lover’s paradox."
+    },
+    "10.1.4": {
+      "word": "الأَكلَّةِ",
+      "head": "الأَكِلَّة",
+      "root": "ك ل ل",
+      "meaning": "Curtains or netted canopies around a litter or bed."
+    },
+    "12.1.1": {
+      "word": "تَرنو",
+      "head": "رَنا",
+      "root": "ر ن و",
+      "meaning": "To gaze steadily, often with longing."
+    },
+    "12.2.2": {
+      "word": "رَنا",
+      "root": "ر ن و",
+      "meaning": "Gazed steadily."
+    },
+    "12.2.4": {
+      "word": "إِطراقُ",
+      "head": "إِطراق",
+      "root": "ط ر ق",
+      "meaning": "Lowering one’s head and gaze."
+    }
+  }
+}

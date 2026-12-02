@@ -1,0 +1,941 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Wakeful Lightning, Wake the Acacias",
+  "intro": "Al-Ma'arri celebrates Abd Allah al-Fusaysi’s return before the Feast of Sacrifice. The occasion emerges slowly through seventy-four verses, from the opening lightning to a horse that seems to hear the footfall of disaster. In the closing conceit, even the festival would change months to wait for its traveller.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Wakeful lightning, wake the sleeping acacias.",
+        "Perhaps at the valley bend someone will keep vigil with me."
+      ],
+      "sharh": "The night landscape is a possible companion. The call makes the flash of lightning an act of waking."
+    },
+    "2": {
+      "translation": [
+        "If you grudge the other tribes your rain,",
+        "at least let the rain clouds water a camp of Banu Matar."
+      ],
+      "sharh": "The tribe’s name sounds like the Arabic for rain. The desired shower would fulfil a promise already in the name."
+    },
+    "3": {
+      "translation": [
+        "Captive of your own anklets, it seems folly",
+        "to carry jewels for someone powerless to look."
+      ],
+      "sharh": "The anklets seem to hold their wearer captive. Her adornment almost defeats the purpose of putting it on."
+    },
+    "4": {
+      "translation": [
+        "I never travel without a phantom of you beside me,",
+        "travelling ahead by night and following on my return."
+      ],
+      "sharh": "Her apparition occupies every position a fellow traveller could take."
+    },
+    "5": {
+      "translation": [
+        "If someone lifted my baggage and set it on a star,",
+        "I would find an image of you already waiting there."
+      ],
+      "sharh": "Even an impossible ascent could not put him beyond the reach of her image."
+    },
+    "6": {
+      "translation": [
+        "It wishes the dark of night could last for ever,",
+        "deepened by the black of heart and eye."
+      ],
+      "sharh": "A night visitor has reason to resist the dawn. The darkness in the lover’s own body is pressed into service."
+    },
+    "7": {
+      "translation": [
+        "Had you offered a little less kindness, I would have visited.",
+        "Even sweet water is shunned when too bitterly cold."
+      ],
+      "sharh": "The sweetness is real in both cases. Excess in another quality makes a good thing difficult to approach."
+    },
+    "8": {
+      "translation": [
+        "Only after a year does a swift camel confide in longing?",
+        "Why not when we were ten nights from the ushar trees?"
+      ],
+      "sharh": "Al-Tabrizi takes the first word as ten nights and the second as the ushar shrub or the place where it grows. Their likeness in sound brings the old route into focus."
+    },
+    "9": {
+      "translation": [
+        "How many white gazelles and wild cows spent a night",
+        "asking you for your graceful ways and dark eyes."
+      ],
+      "sharh": "Animals usually lend women their beauty in this poetry. Here they have come to borrow it."
+    },
+    "10": {
+      "translation": [
+        "You gave them none of the traits they recognise,",
+        "but freely gave unfamiliar pearls."
+      ],
+      "sharh": "Grace cannot be taken off and handed over. Jewels can, a distinction the next verses explore."
+    },
+    "11": {
+      "translation": [
+        "At Dhat al-Dal you left no gazelle unadorned",
+        "and no wild cow bare of ornaments."
+      ],
+      "sharh": "The poet surveys an entire habitat changed by the woman’s generosity."
+    },
+    "12": {
+      "translation": [
+        "You hung a young woman’s necklace on every oryx",
+        "and won the gratitude of pale and tawny gazelles."
+      ],
+      "sharh": "Different kinds of gazelle now form a public capable of thanking a benefactor."
+    },
+    "13": {
+      "translation": [
+        "Many a young wild calf there trails brocade",
+        "who used to strut in a garment of hair."
+      ],
+      "sharh": "Hair and costly woven cloth are two successive costumes for the same animal."
+    },
+    "14": {
+      "translation": [
+        "You beautified the words in which you are described",
+        "and a dwelling peopled by your modesty."
+      ],
+      "sharh": "Her presence gives distinction to two places she can inhabit, a home and a poem."
+    },
+    "15": {
+      "translation": [
+        "Beauty shows its lustre in two things,",
+        "a house of verse and a house of hair."
+      ],
+      "sharh": "A change of vowel turns a line of poetry into a tent woven from hair. Both can be called a bayt, a house."
+    },
+    "16": {
+      "translation": [
+        "I speak while the beasts shoot glances at me",
+        "and birds wonder why I have not flown,"
+      ],
+      "sharh": "The onlookers are animals once again. The grammatical object of his speech arrives in the next line."
+    },
+    "17": {
+      "translation": [
+        "to two brisk companions like blades, riding",
+        "two mounts like lance shafts from fatigue and leanness,"
+      ],
+      "sharh": "Riders and mounts have different shapes in the same picture, blades above and long shafts below."
+    },
+    "18": {
+      "translation": [
+        "in a land smooth as a gazelle’s back, where at night",
+        "I felt perched for fear on a gazelle’s horn."
+      ],
+      "sharh": "The same animal supplies a level-looking surface and an impossibly precarious perch."
+    },
+    "19": {
+      "translation": [
+        "“Do not fold a secret away from me on a day of trouble.",
+        "That would be an offence beyond forgiveness.”"
+      ],
+      "sharh": "The long address to his companions reaches its request, for trust in a crisis."
+    },
+    "20": {
+      "translation": [
+        "A friend is like water. When clear, he shows me what lies within.",
+        "When troubled, he conceals it."
+      ],
+      "sharh": "Clarity and cloudiness describe both the water and the condition of the friendship."
+    },
+    "21": {
+      "translation": [
+        "May God frighten my whip. How often I use it to frighten",
+        "the heart of a stout she-camel, wary as a bird."
+      ],
+      "sharh": "He briefly imagines turning the animal’s fear back on the object that caused it."
+    },
+    "22": {
+      "translation": [
+        "She boasted of Mahra against Adnan. I told her,",
+        "“But for al-Fusaysi, glory would belong to Mudar.”"
+      ],
+      "sharh": "The camel takes pride in Mahra, famed for its camels. A genealogical contest introduces the patron."
+    },
+    "23": {
+      "translation": [
+        "My destiny has become clear to me. Knowing",
+        "the man you know will reconcile me to my lot."
+      ],
+      "sharh": "The related words for station and fate connect a personal friendship with the speaker’s fortunes."
+    },
+    "24": {
+      "translation": [
+        "He slays drought when the sky appears to us",
+        "wrapped in garments stained with drought’s own blood,"
+      ],
+      "sharh": "The sky’s threatening colour becomes evidence of drought’s death at the patron’s hands."
+    },
+    "25": {
+      "translation": [
+        "and apportions generosity high and low",
+        "as rain divides itself between herbs and trees."
+      ],
+      "sharh": "Here najm is low vegetation. The distribution of rain gives the patron a model of impartial reach."
+    },
+    "26": {
+      "translation": [
+        "Had he lived in an earlier age, wondrous verses",
+        "and chapters would have come down describing him."
+      ],
+      "sharh": "The conditional takes the praise into an imagined age of revelation."
+    },
+    "27": {
+      "translation": [
+        "His cheerful face tells of kindness already prepared,",
+        "as the marks on a sword tell what it can do."
+      ],
+      "sharh": "His expression can be read as evidence of what is to come, like markings on a well-made blade."
+    },
+    "28": {
+      "translation": [
+        "Do not be deceived by someone else’s bright face.",
+        "Many a blossom shines and bears no fruit."
+      ],
+      "sharh": "The glow of a flower can promise fruit without producing it. The poet extends the warning to other patrons."
+    },
+    "29": {
+      "translation": [
+        "Son of those who knew no cry but the call to horses",
+        "when others called their sheep and camel herds,"
+      ],
+      "sharh": "The particular calls used for different animals identify ancestral occupations."
+    },
+    "30": {
+      "translation": [
+        "who led the horses away with their guests, followed",
+        "by their stablemates, thousands of mail coats and purses,"
+      ],
+      "sharh": "Guests leave equipped like a host. Similar-sounding words link the horses’ companions to thousands of gifts."
+    },
+    "31": {
+      "translation": [
+        "They adorned this earth when alive.",
+        "After death they adorn books and histories."
+      ],
+      "sharh": "Their place changes from landscape to written history. The same verb of adornment spans both."
+    },
+    "32": {
+      "translation": [
+        "You match them despite the difference of your times.",
+        "The full moon early at night is the same before dawn."
+      ],
+      "sharh": "One moon seen at distant hours explains how the patron can equal men of another age."
+    },
+    "33": {
+      "translation": [
+        "They lit in Najd a fire plain to see.",
+        "They stayed in the open. Glory, they held, is lost in towns."
+      ],
+      "sharh": "The visible fire is an invitation to travellers. The preference for the open country belongs to the poem’s portrait of the ancestors."
+    },
+    "34": {
+      "translation": [
+        "When the rain streamed down, their servants lit it",
+        "under the clouds for travellers crossing that country."
+      ],
+      "sharh": "The rain that makes the night difficult is precisely when the guiding fire is most needed."
+    },
+    "35": {
+      "translation": [
+        "Each was a radiant man whose heart never grew wanton",
+        "for a cheek to kiss or a row of gleaming teeth."
+      ],
+      "sharh": "The expected love scene is deliberately set up so that a very different object of affection can replace it."
+    },
+    "36": {
+      "translation": [
+        "His mouth instead kisses a horse’s two ears,",
+        "a horse noble on both sides as sun and moon."
+      ],
+      "sharh": "The pair of ears answers the two sides of an illustrious pedigree."
+    },
+    "37": {
+      "translation": [
+        "The ears seem to bring its heart news",
+        "from heaven of whatever changes it must face."
+      ],
+      "sharh": "The horse appears to know events before they reach it. Its ears are messengers to its heart."
+    },
+    "38": {
+      "translation": [
+        "It feels disasters’ footfall as they descend",
+        "and in its sprint steals the very breath of scheming fate."
+      ],
+      "sharh": "Speed changes the roles. What was pursuing the horse is now out of breath."
+    },
+    "39": {
+      "translation": [
+        "One of those horses the sons of al-Fusays",
+        "accustomed to meeting lances on the frontier."
+      ],
+      "sharh": "The marvellous animal returns to family history and frontier service."
+    },
+    "40": {
+      "translation": [
+        "They can forgo the watering place when swords are drawn",
+        "before them, bright steel looking so like pools."
+      ],
+      "sharh": "Polished metal and water share a surface brilliance visible to thirsty horses."
+    },
+    "41": {
+      "translation": [
+        "May its Creator shield your glory, Abd Allah,",
+        "from the eyes of stars, never mind human eyes."
+      ],
+      "sharh": "The evil eye expands to a cosmic scale commensurate with what the poet wishes to protect."
+    },
+    "42": {
+      "translation": [
+        "Things the eye sees and recoils from are safe from it.",
+        "It fastens on the forms it loves."
+      ],
+      "sharh": "Admiration creates the danger in the old belief about the envious eye."
+    },
+    "43": {
+      "translation": [
+        "How many a lion’s prize you have won,",
+        "seizing it from between tooth and claw."
+      ],
+      "sharh": "Nothing already possessed could be less accessible than prey in a lion’s grasp."
+    },
+    "44": {
+      "translation": [
+        "Numayr surged and stirred a maned lion in you.",
+        "A lion is deadlier in its deeds than leopards."
+      ],
+      "sharh": "The tribe’s name, Numayr, echoes the word for leopards. The patron takes the lion’s part in the play on names."
+    },
+    "45": {
+      "translation": [
+        "They made ready and came on. When near, they stopped",
+        "like a wild ass between going to water and turning back."
+      ],
+      "sharh": "Short successive verbs send the men forward until the comparison arrests them in a moment of hesitation."
+    },
+    "46": {
+      "translation": [
+        "Fear weakened their hands until a thrust with their lances",
+        "was less than the prick of a needle."
+      ],
+      "sharh": "Size and effectiveness go in opposite directions once fear reaches the men’s hands."
+    },
+    "47": {
+      "translation": [
+        "Women throw off their pearl guards in alarm.",
+        "The men throw off their mail for weakness."
+      ],
+      "sharh": "The two groups abandon different possessions in the same flight."
+    },
+    "48": {
+      "translation": [
+        "How many smooth coats of mail lie on the gravel,",
+        "how many pearls are scattered among its stones."
+      ],
+      "sharh": "A still image of the ground records the preceding panic more clearly than an account of pursuit."
+    },
+    "49": {
+      "translation": [
+        "Leave reed pens to people who boast of them.",
+        "Take pride in long Rudayni lances."
+      ],
+      "sharh": "The apparent dismissal of pens prepares a closer comparison between writing and the patron’s deeds."
+    },
+    "50": {
+      "translation": [
+        "Those are your pens. When they write glory,",
+        "their ink is blood spilt in battle."
+      ],
+      "sharh": "The warrior’s reputation is a text written by his own career."
+    },
+    "51": {
+      "translation": [
+        "And every bright Indian blade with ridges",
+        "like ripples travelling down a stream,"
+      ],
+      "sharh": "The blade is still and the stream is moving, yet their surface markings have the same shape."
+    },
+    "52": {
+      "translation": [
+        "upon which lives compete to die,",
+        "the lives of lions, knights and slaughter camels,"
+      ],
+      "sharh": "The strange rivalry unites hunting, combat and the slaughter of animals for a feast."
+    },
+    "53": {
+      "translation": [
+        "a garden of deaths, where blood in its different hues",
+        "takes the place of flowers."
+      ],
+      "sharh": "The garden’s colours come from what the sword has encountered."
+    },
+    "54": {
+      "translation": [
+        "Before it lived in its sheath I never thought a sheath",
+        "could close around a fire or a river,"
+      ],
+      "sharh": "The sheath must somehow contain everything its occupant resembles, fire as well as flowing water."
+    },
+    "55": {
+      "translation": [
+        "nor thought tiny ants could walk",
+        "the deep sea or run through flames."
+      ],
+      "sharh": "The small markings on a blade recur in Arabic sword imagery as the tracks of ants."
+    },
+    "56": {
+      "translation": [
+        "Your enemies say that glory cannot be earned,",
+        "like poor-bred horses claiming speed wins no races."
+      ],
+      "sharh": "A slow horse has an obvious interest in discounting speed. The same motive is ascribed to the detractors."
+    },
+    "57": {
+      "translation": [
+        "They saw you with the eye and guesses misled them.",
+        "They never saw you with thought that tells the truth."
+      ],
+      "sharh": "The poem repeatedly tests visual evidence. Here the failure is in the observer’s judgement."
+    },
+    "58": {
+      "translation": [
+        "The eyes make a star’s form look small.",
+        "The fault in that smallness lies with sight, not the star."
+      ],
+      "sharh": "A distant star provides the exact case of an accurate visual impression producing a false conclusion."
+    },
+    "59": {
+      "translation": [
+        "Rain for the discerning people of Fahm, if my camels reel,",
+        "the sight of you will cure their dizziness."
+      ],
+      "sharh": "Fahm is a name as well as a word for understanding. The patron is imagined as restorative weather."
+    },
+    "60": {
+      "translation": [
+        "A man whose stay brings nobody any benefit",
+        "is a cloud that screened the sun, gave no rain and stayed."
+      ],
+      "sharh": "The useless cloud takes away sunlight without supplying the rain that would justify its presence."
+    },
+    "61": {
+      "translation": [
+        "May God grace them with meeting you, as he graced",
+        "the daughters of A'waj with white stockings and blazes."
+      ],
+      "sharh": "A'waj is a famous horse ancestor. A meeting can decorate the camels as white markings decorate noble horses."
+    },
+    "62": {
+      "translation": [
+        "A little travel, kept up, has spent their strength.",
+        "A great pool is drained by a small cup dipped long enough."
+      ],
+      "sharh": "The small unit and the long repetition matter more than the size of any one effort."
+    },
+    "63": {
+      "translation": [
+        "We ruled lines across the breadth of the desert with them,",
+        "each stout she-camel like a nun in the line."
+      ],
+      "sharh": "The Arabic letter nun supplies a shape in the written caravan crossing the blank landscape."
+    },
+    "64": {
+      "translation": [
+        "You rose high, then chose humility in confidence,",
+        "while some men are humble only because they are unsure."
+      ],
+      "sharh": "Outwardly similar gestures can express quite different degrees of security."
+    },
+    "65": {
+      "translation": [
+        "Pride and praise are opposites. Their meeting",
+        "is like youth meeting old age."
+      ],
+      "sharh": "The double sense of age and greatness supplies another of the poem’s verbal balances."
+    },
+    "66": {
+      "translation": [
+        "One grows by the other’s decline.",
+        "When night lengthens, it steals length from day."
+      ],
+      "sharh": "The seasons give an observable measure to a moral claim."
+    },
+    "67": {
+      "translation": [
+        "Others grew flighty. Your judgement kept you steady.",
+        "An ember has none of the lightness of sparks."
+      ],
+      "sharh": "Spark and ember both burn, but only one stays where it is and keeps its heat."
+    },
+    "68": {
+      "translation": [
+        "You are a man whose face, even seen",
+        "in sleep, would leave one safe from danger."
+      ],
+      "sharh": "The sense of safety reaches someone who has encountered the patron only in a dream."
+    },
+    "69": {
+      "translation": [
+        "A servant of anyone else suffers through service",
+        "like a sheath worn out guarding a keen blade."
+      ],
+      "sharh": "A protective object wears out through its very usefulness. The old sword image acquires a social meaning."
+    },
+    "70": {
+      "translation": [
+        "Had you not arrived before the Feast of Sacrifice,",
+        "those with power would have postponed it until you came."
+      ],
+      "sharh": "The occasion of the poem comes into view as the patron’s return for Eid al-Adha."
+    },
+    "71": {
+      "translation": [
+        "You went away. Everyone kept watch",
+        "for the feast itself to return from its travels."
+      ],
+      "sharh": "A feast normally returns with the calendar. Here it has gone on a journey with Abd Allah."
+    },
+    "72": {
+      "translation": [
+        "Had you stayed away this month and the one after it,",
+        "and then come back, the feast would have moved to Safar."
+      ],
+      "sharh": "Safar falls two lunar months after Dhu al-Hijja. The imagined change measures how much homecoming means to the celebrants."
+    },
+    "73": {
+      "translation": [
+        "Enjoy your glory and this day on which you are safe with us.",
+        "What more could it bring than our other days?"
+      ],
+      "sharh": "If the patron makes every day festive, the formal feast has little left to add."
+    },
+    "74": {
+      "translation": [
+        "May you always have years of enjoyment",
+        "in family, fortune, honour and length of days."
+      ],
+      "sharh": "The elaborate panegyric ends with recognisable wishes for the patron and the people around him."
+    }
+  },
+  "words": {
+    "1.1.6": {
+      "word": "السَّمُرِ",
+      "head": "السَّمُر",
+      "root": "س م ر",
+      "meaning": "Acacia trees of the dry country."
+    },
+    "1.2.2": {
+      "word": "بِالجِزعِ",
+      "head": "جِزع",
+      "root": "ج ز ع",
+      "meaning": "The bend of a valley or watercourse."
+    },
+    "2.1.4": {
+      "word": "الأَحياءِ",
+      "head": "حَيّ",
+      "root": "ح ي ي",
+      "meaning": "A tribal community or clan; aḥyā’ is the plural."
+    },
+    "2.2.5-6": {
+      "word": "بَني مَطَرِ",
+      "head": "بَنو مَطَر",
+      "meaning": "Banu Matar, a tribal name echoing the rain the speaker wants for them."
+    },
+    "3.1.3": {
+      "word": "حِجلَيها",
+      "head": "حِجل",
+      "root": "ح ج ل",
+      "meaning": "The pair of anklets on a woman’s legs."
+    },
+    "5.1.3": {
+      "word": "رَحلِيَ",
+      "head": "رَحل",
+      "root": "ر ح ل",
+      "meaning": "A camel saddle and riding gear."
+    },
+    "5.2.3": {
+      "word": "خَيالاً",
+      "head": "خَيال",
+      "root": "خ ي ل",
+      "meaning": "A phantom or dream-image without a substantial body."
+    },
+    "7.2.5": {
+      "word": "الخَصَرِ",
+      "head": "الخَصَر",
+      "root": "خ ص ر",
+      "meaning": "Biting cold, what makes even fresh water uninviting."
+    },
+    "8.1.5": {
+      "word": "ناجِيَةٌ",
+      "head": "ناجِيَة",
+      "root": "ن ج و",
+      "meaning": "Najiya: a swift she-camel."
+    },
+    "8.2.6": {
+      "word": "العُشَرِ",
+      "head": "العُشَر",
+      "root": "ع ش ر",
+      "meaning": "Ushar, the desert milkweed or a place where it grows. Al-Tabrizi reckons ten nights from it."
+    },
+    "9.1.5": {
+      "word": "ريمٍ",
+      "head": "ريم",
+      "root": "ر ي م",
+      "meaning": "A white gazelle."
+    },
+    "9.1.6": {
+      "word": "وَجازِيَةٍ",
+      "head": "جازِيَة",
+      "root": "ج ز ي",
+      "meaning": "A wild cow, admired for the contrast of black and white in its eyes."
+    },
+    "11.1.3-4": {
+      "word": "بِذاتِ الضّالِ",
+      "head": "ذات الضّال",
+      "meaning": "Dhat al-Dal, a place named for wild lote trees."
+    },
+    "12.1.5": {
+      "word": "غانِيَةٍ",
+      "head": "الغانِيَة",
+      "root": "غ ن ي",
+      "meaning": "A beautiful woman."
+    },
+    "12.2.4": {
+      "word": "الآرامِ",
+      "head": "ريم",
+      "root": "ر ي م",
+      "meaning": "A white gazelle; aram is its plural."
+    },
+    "13.1.3": {
+      "word": "وَشيٍ",
+      "head": "وَشي",
+      "root": "و ش ي",
+      "meaning": "The patterned colouring of woven cloth."
+    },
+    "13.1.5": {
+      "word": "جَآذِرِها",
+      "head": "جُؤذَر",
+      "meaning": "Ja'adhir: calves of the wild cow."
+    },
+    "15.2.3": {
+      "word": "الشِّعرِ",
+      "head": "الشِّعر",
+      "root": "ش ع ر",
+      "meaning": "Verse, one vowel away from the hair of which a tent is woven."
+    },
+    "15.2.7": {
+      "word": "الشَّعَرِ",
+      "head": "الشَّعَر",
+      "root": "ش ع ر",
+      "meaning": "Animal hair woven into a tent, the second side of the pun on poetry."
+    },
+    "17.1.1": {
+      "word": "لِمُشمَعِلّينِ",
+      "head": "مُشمَعِلّ",
+      "root": "ش م ع ل",
+      "meaning": "Brisk and energetic on the road, describing two companions."
+    },
+    "17.2.4": {
+      "word": "أَينٍ",
+      "head": "الأَين",
+      "root": "أ ي ن",
+      "meaning": "Fatigue brought on by travelling."
+    },
+    "18.2.3": {
+      "word": "رَوقِ",
+      "head": "رَوق",
+      "root": "ر و ق",
+      "meaning": "A gazelle’s horn, pictured as a precarious perch."
+    },
+    "19.2.5": {
+      "word": "مُغتَفَرِ",
+      "head": "مُغتَفَر",
+      "root": "غ ف ر",
+      "meaning": "Forgivable, overlooked."
+    },
+    "21.2.2": {
+      "word": "وَجناءَ",
+      "head": "وَجناء",
+      "root": "و ج ن",
+      "meaning": "A powerfully built she-camel."
+    },
+    "22.1.2": {
+      "word": "بِمَهرَةَ",
+      "head": "مَهرَة",
+      "meaning": "Mahra, a southern Arabian tribe associated with fine camels."
+    },
+    "22.2.2": {
+      "word": "الفُصَيصِيُّ",
+      "head": "الفُصَيصيّ",
+      "meaning": "Al-Fusaysi, Abd Allah, the patron addressed by name in verse forty-one."
+    },
+    "24.1.2": {
+      "word": "المَحلَ",
+      "head": "مَحل",
+      "root": "م ح ل",
+      "meaning": "Drought, barrenness, and lack of abundance."
+    },
+    "24.2.3": {
+      "word": "نَجيعِ",
+      "head": "نَجيع",
+      "root": "ن ج ع",
+      "meaning": "Blood, especially blood flowing from within the body."
+    },
+    "25.2.2": {
+      "word": "الغَيثِ",
+      "head": "الغَيث",
+      "root": "غ ي ث",
+      "meaning": "Rain that brings relief when it is needed."
+    },
+    "25.2.4": {
+      "word": "النَّجمِ",
+      "head": "النَّجم",
+      "root": "ن ج م",
+      "meaning": "Low vegetation, set beside trees receiving the same rain."
+    },
+    "26.2.4": {
+      "word": "الآيِ",
+      "head": "آيَة",
+      "meaning": "Verses of the Quran."
+    },
+    "27.1.2": {
+      "word": "بِالبِشرِ",
+      "head": "بِشر",
+      "root": "ب ش ر",
+      "meaning": "The brightness of a welcoming face."
+    },
+    "28.2.4": {
+      "word": "نَورٍ",
+      "head": "نَور",
+      "root": "ن و ر",
+      "meaning": "Blossom, sometimes specifically white flowers."
+    },
+    "29.2.6": {
+      "word": "وَالعَكَرِ",
+      "head": "العَكَر",
+      "root": "ع ك ر",
+      "meaning": "Large herds of camels."
+    },
+    "30.2.3": {
+      "word": "اللَّأمِ",
+      "head": "اللَّأم",
+      "root": "ل أ م",
+      "meaning": "Coats of mail and protective armour."
+    },
+    "33.1.2": {
+      "word": "بِنَجدٍ",
+      "head": "نَجد",
+      "meaning": "Najd, the high country of the Arabian interior."
+    },
+    "34.1.2": {
+      "word": "هَمى",
+      "root": "ه م ي",
+      "meaning": "Poured down, of rain."
+    },
+    "35.2.6": {
+      "word": "أُشُرِ",
+      "head": "أَشَر",
+      "root": "أ ش ر",
+      "meaning": "The fine serrations at the edges of attractive young teeth."
+    },
+    "36.1.4": {
+      "word": "سامِعَي",
+      "head": "سامِع",
+      "root": "س م ع",
+      "meaning": "The two ears of the horse, the unexpected destination of the kiss."
+    },
+    "43.1.3": {
+      "word": "ضِرغامٍ",
+      "head": "الضِّرغام",
+      "root": "ض ر غ م",
+      "meaning": "A mighty lion; one of the animal's traditional Arabic names."
+    },
+    "43.1.4": {
+      "word": "ظَفِرتَ",
+      "head": "ظَفِرَ",
+      "root": "ظ ف ر",
+      "meaning": "Obtained the desired prize or goal."
+    },
+    "44.1.2": {
+      "word": "نُمَيرٌ",
+      "head": "نُمَير",
+      "meaning": "Numayr, the tribe whose name the poet plays against the word for leopards."
+    },
+    "44.1.6": {
+      "word": "لِبَدٍ",
+      "head": "لِبَد",
+      "root": "ل ب د",
+      "meaning": "The thick, matted locks of a lion’s mane."
+    },
+    "45.2.2": {
+      "word": "العَيرِ",
+      "head": "العَير",
+      "root": "ع ي ر",
+      "meaning": "An onager or wild ass."
+    },
+    "45.2.5": {
+      "word": "وَالصَّدَرِ",
+      "head": "صَدَر",
+      "root": "ص د ر",
+      "meaning": "Leaving the water after drinking, paired with the approach to it."
+    },
+    "46.2.1": {
+      "word": "بِالسَّمهَرِيَّةِ",
+      "head": "سَمهَرِيَّة",
+      "root": "س م ه ر",
+      "meaning": "Stiff, straight spears; traditionally associated with the maker Samhar."
+    },
+    "47.2.4": {
+      "word": "السَّردَ",
+      "head": "السَّرد",
+      "root": "س ر د",
+      "meaning": "Interwoven mail links or the armour made of them."
+    },
+    "47.2.6": {
+      "word": "خَوَرِ",
+      "head": "خَوَر",
+      "root": "خ و ر",
+      "meaning": "Weakness or failure of nerve."
+    },
+    "48.1.2": {
+      "word": "دِلاصٍ",
+      "head": "الدِّلاص",
+      "root": "د ل ص",
+      "meaning": "Bright, smooth-linked mail."
+    },
+    "48.2.2": {
+      "word": "جُمانٍ",
+      "head": "الجُمان",
+      "meaning": "Silver beads resembling pearls."
+    },
+    "48.2.4": {
+      "word": "الحَصباءِ",
+      "head": "الحَصباء",
+      "root": "ح ص ب",
+      "meaning": "Small pebbles or gravelly ground."
+    },
+    "49.1.2": {
+      "word": "اليَراعَ",
+      "head": "اليَراع",
+      "root": "ي ر ع",
+      "meaning": "Reed, especially a reed cut for use as a pen."
+    },
+    "49.2.2": {
+      "word": "الرُّدَينِيّاتِ",
+      "head": "رُدَينِيَّة",
+      "root": "ر د ن",
+      "meaning": "Spears traditionally associated with Rudayna."
+    },
+    "50.1.3": {
+      "word": "اللّاتي",
+      "head": "اللّاتي",
+      "meaning": "A feminine plural relative pronoun. The weapons have become pens. The diwan has allātī here. The sung vowel is also close to the singular allatī."
+    },
+    "51.1.3": {
+      "word": "هِندِيٍّ",
+      "head": "الهِندِيّ",
+      "meaning": "Hindi, a blade of Indian steel, traditionally prized."
+    },
+    "51.1.5": {
+      "word": "شُطَبٌ",
+      "head": "شُطَب",
+      "root": "ش ط ب",
+      "meaning": "Shutab: the grooves running along a sword blade."
+    },
+    "52.2.2": {
+      "word": "الضَّراغِمِ",
+      "head": "ضِرغام",
+      "root": "ض ر غ م",
+      "meaning": "Al-daraghim: lions."
+    },
+    "52.2.4": {
+      "word": "وَالجُزُرِ",
+      "head": "الجُزُر",
+      "root": "ج ز ر",
+      "meaning": "Camels slaughtered for their meat, as for a feast."
+    },
+    "54.2.2": {
+      "word": "الجَفنِ",
+      "head": "الجَفن",
+      "root": "ج ف ن",
+      "meaning": "A sword’s scabbard."
+    },
+    "56.2.2": {
+      "word": "الهُجنِ",
+      "head": "الهُجن",
+      "root": "ه ج ن",
+      "meaning": "Horses of mixed breeding in the terminology of the period."
+    },
+    "61.2.2": {
+      "word": "أَعوَجَ",
+      "head": "أَعوَج",
+      "meaning": "A'waj, a celebrated ancestor in the pedigrees of Arabian horses."
+    },
+    "62.2.2": {
+      "word": "يُفنيهِ",
+      "head": "أَفنى",
+      "root": "ف ن ي",
+      "meaning": "Gradually exhausts it, through repeated dipping."
+    },
+    "63.1.4": {
+      "word": "البَيداءَ",
+      "head": "البَيداء",
+      "root": "ب ي د",
+      "meaning": "The broad, open desert."
+    },
+    "63.2.4": {
+      "word": "النّونِ",
+      "head": "النّون",
+      "meaning": "Nun, the Arabic letter imagined in the line the caravan writes."
+    },
+    "65.2.3": {
+      "word": "فَتاءِ",
+      "head": "الفَتاء",
+      "root": "ف ت ي",
+      "meaning": "The prime or vigour of youth, also its open-handed nobility."
+    },
+    "68.2.6": {
+      "word": "خَطبٍ",
+      "head": "خَطب",
+      "root": "خ ط ب",
+      "meaning": "A grave or pressing affair."
+    },
+    "69.2.1": {
+      "word": "كَالغِمدِ",
+      "head": "غِمد",
+      "root": "غ م د",
+      "meaning": "A sword’s sheath or scabbard."
+    },
+    "69.2.4": {
+      "word": "الصّارِمِ",
+      "head": "الصّارِم",
+      "root": "ص ر م",
+      "meaning": "A sharp, cutting sword."
+    },
+    "70.1.4": {
+      "word": "النَّحرِ",
+      "head": "النَّحر",
+      "root": "ن ح ر",
+      "meaning": "The Day of Sacrifice, the tenth of Dhu al-Hijja."
+    },
+    "71.2.2": {
+      "word": "إِيابَ",
+      "head": "إِياب",
+      "root": "ء و ب",
+      "meaning": "The return home of a traveller."
+    },
+    "72.2.5": {
+      "word": "صَفَرِ",
+      "head": "صَفَر",
+      "meaning": "Safar, the second month of the Islamic lunar year."
+    }
+  }
+}
