@@ -1,0 +1,220 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Greetings from Us to You, Rudayna",
+  "intro": "Ibn Sa'id al-Maghribi places these verses among the munsifat, battle poems that give the opposing side its due. Abd al-Shariq asks Rudayna to witness in imagination a meeting she never saw. The two groups call, advance and withdraw in answering movements, each taking its wounded home.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Greetings from us to you, Rudayna.",
+        "We salute her, dear as she is to us."
+      ],
+      "sharh": "Rudayna gives the battle narrative an audience. The greeting moves from addressing her to speaking of her."
+    },
+    "2": {
+      "translation": [
+        "Rudayna, if only you had seen us that morning,",
+        "arriving with our old resentments, gathered together."
+      ],
+      "sharh": "The invitation to witness takes the hearer back to the morning before either side knew the outcome."
+    },
+    "3": {
+      "translation": [
+        "We sent Abu Amr to keep a lookout.",
+        "He said, “Take heart, there are the men.”"
+      ],
+      "sharh": "The scout’s short report gives the first sign of the other party and lets a second voice enter the story."
+    },
+    "4": {
+      "translation": [
+        "They sent a rider in secret at dusk.",
+        "While he was with us, we did not betray him."
+      ],
+      "sharh": "The enemy has a scout of its own. How the first party treats him belongs to the account of its honour."
+    },
+    "5": {
+      "translation": [
+        "They came like a bank of hailcloud, and we",
+        "like a flood pressing hard upon those who held us back."
+      ],
+      "sharh": "Cloud and torrent give the two approaches equal force. The men charged with holding the line are pressed from behind."
+    },
+    "6": {
+      "translation": [
+        "At sight of us they called for Buhtha.",
+        "We cried, “Stand firm, Juhayna.”"
+      ],
+      "sharh": "Each side calls on its own people. The two cries occupy equal halves of the verse."
+    },
+    "7": {
+      "translation": [
+        "We heard a call from out of sight.",
+        "We wheeled away a moment, then recovered."
+      ],
+      "sharh": "An unseen voice briefly unsettles his own side. Admitting that movement prepares for his even-handed account."
+    },
+    "8": {
+      "translation": [
+        "After we had stood facing each other a while,",
+        "we settled in place and exchanged shots."
+      ],
+      "sharh": "The pause before the exchange makes the shift from waiting to fighting perceptible."
+    },
+    "9": {
+      "translation": [
+        "When there was neither bow nor arrow left unused,",
+        "we walked towards them and they towards us."
+      ],
+      "sharh": "The two clauses move towards one another like the two groups in the scene."
+    },
+    "10": {
+      "translation": [
+        "One raincloud flashes back at another.",
+        "When they step forward with swords, we spring to meet them."
+      ],
+      "sharh": "Hajala suggests a short, hopping step, while radayna gives his own side a swift stride. Both groups are moving."
+    },
+    "11": {
+      "translation": [
+        "We rushed them. I killed three young men",
+        "of theirs, and I killed Qayn."
+      ],
+      "sharh": "The count begins on the opposing side. Naming one of the fallen prepares for a name dearer to the speaker."
+    },
+    "12": {
+      "translation": [
+        "They came on in their turn, dragging away",
+        "as many by the feet, and they struck Juwayn."
+      ],
+      "sharh": "Their countercharge balances the first. Juwayn’s name breaks into the arithmetic of losses."
+    },
+    "13": {
+      "translation": [
+        "Juwayn, my brother, stood by his obligations.",
+        "To young men such a death brought honour."
+      ],
+      "sharh": "Only now does he call Juwayn his brother. What was a balanced report becomes a personal bereavement."
+    },
+    "14": {
+      "translation": [
+        "They went back with their spears broken.",
+        "We went back with our swords bent."
+      ],
+      "sharh": "The damaged weapons carry the encounter home with both parties."
+    },
+    "15": {
+      "translation": [
+        "They spent the night groaning on the open ground.",
+        "Had our wounded fared better, we could have taken comfort."
+      ],
+      "sharh": "The cries from one camp answer the grief in the other. The survivors can take little comfort while their own wounded suffer."
+    }
+  },
+  "words": {
+    "2.1.4": {
+      "word": "غَداةَ",
+      "head": "غَداة",
+      "root": "غ د و",
+      "meaning": "The early part of the morning."
+    },
+    "2.2.2": {
+      "word": "أَضَماتِنا",
+      "head": "أَضَمات",
+      "root": "أ ض م",
+      "meaning": "Long-held grievances."
+    },
+    "3.1.4": {
+      "word": "رَبيئاً",
+      "head": "رَبيء",
+      "root": "ر ب أ",
+      "meaning": "A lookout sent ahead to observe and report."
+    },
+    "5.1.2": {
+      "word": "عارِضاً",
+      "head": "عارِض",
+      "root": "ع ر ض",
+      "meaning": "A bank of cloud appearing on the horizon."
+    },
+    "5.2.4": {
+      "word": "وازِعينا",
+      "head": "وازِع",
+      "root": "و ز ع",
+      "meaning": "One who keeps a body of fighters in order."
+    },
+    "6.1.3": {
+      "word": "لَبُهثَةَ",
+      "head": "بُهثَة",
+      "meaning": "Buhtha, the clan invoked in the opposing party’s cry."
+    },
+    "6.2.4": {
+      "word": "جُهَينا",
+      "head": "جُهَينَة",
+      "meaning": "Juhayna, the speaker’s tribe, addressed by a shortened name."
+    },
+    "7.2.4": {
+      "word": "اِرعَوَينا",
+      "head": "اِرعَوى",
+      "root": "ر ع و",
+      "meaning": "We checked ourselves after wheeling round."
+    },
+    "9.1.3": {
+      "word": "تَدَع",
+      "head": "وَدَع",
+      "root": "و د ع",
+      "meaning": "Leaves or spares. The sung verb can refer back to the encounter. Ibn Tabataba reads “we left”."
+    },
+    "10.1.2": {
+      "word": "مُزنَةٍ",
+      "head": "مُزنَة",
+      "root": "م ز ن",
+      "meaning": "A rain-bearing cloud."
+    },
+    "10.2.2": {
+      "word": "حَجَلوا",
+      "head": "حَجَلَ",
+      "root": "ح ج ل",
+      "meaning": "Advanced in short, hopping steps."
+    },
+    "10.2.4": {
+      "word": "رَدَينا",
+      "head": "رَدى",
+      "root": "ر د ي",
+      "meaning": "We moved swiftly forwards."
+    },
+    "11.2.4": {
+      "word": "قَينا",
+      "head": "قَين",
+      "meaning": "Qayn, named as a horseman of the opposing side."
+    },
+    "12.2.4": {
+      "word": "جُوَينا",
+      "head": "جُوَين",
+      "meaning": "Juwayn, the poet’s brother."
+    },
+    "13.1.5": {
+      "word": "حِفاظٍ",
+      "head": "الحِفاظ",
+      "root": "ح ف ظ",
+      "meaning": "Hifaz: the defence of one's women and honour in war."
+    },
+    "15.1.4": {
+      "word": "أُحاحٌ",
+      "head": "أُحاح",
+      "root": "أ ح ح",
+      "meaning": "A groan from deep in the chest."
+    },
+    "15.2.4": {
+      "word": "الكَلمى",
+      "root": "ك ل م",
+      "meaning": "The wounded, whom the survivors must tend."
+    },
+    "15.2.5": {
+      "word": "سَلينا",
+      "head": "سَلِيَ",
+      "root": "س ل و",
+      "meaning": "We would have found some comfort. The singer uses an l sound. Ibn Tabataba reads sarayna with r, “we would have travelled by night”."
+    }
+  }
+}

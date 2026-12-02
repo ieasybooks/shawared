@@ -1,0 +1,147 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Messenger of Reconciliation, Welcome",
+  "intro": "Baha al-Din Zuhayr welcomes a messenger after a lovers’ quarrel. He wants every detail of the reconciliation and simultaneously insists on discretion about the beloved’s name. A dream visit supplies an unexpected ending. Ammar Muhsin sings the closing verse twice.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Messenger of reconciliation, welcome. Come in.",
+        "How sweet and good your news is to me."
+      ],
+      "sharh": "The messenger is welcomed for the change his arrival already implies."
+    },
+    "2": {
+      "translation": [
+        "You who bring a greeting from the one I love,",
+        "God’s peace be on you as long as the east wind blows."
+      ],
+      "sharh": "The east wind often carries greetings in Arabic love poetry. It measures the duration of his blessing."
+    },
+    "3": {
+      "translation": [
+        "Kind man from a kind sender,",
+        "good man who has brought good words,"
+      ],
+      "sharh": "Sender, bearer and message acquire one another’s qualities."
+    },
+    "4": {
+      "translation": [
+        "the news of favour I heard delighted me.",
+        "That account moved me and set me singing."
+      ],
+      "sharh": "Delight has become a physical movement."
+    },
+    "5": {
+      "translation": [
+        "You gave me glad news of the day we shall meet.",
+        "That day indeed will have a tale to tell."
+      ],
+      "sharh": "The future meeting is already imagined as a story."
+    },
+    "6": {
+      "translation": [
+        "When you pass the ban trees and the protected ground, speak in hints.",
+        "Take care you do not forget and mention Zaynab."
+      ],
+      "sharh": "His warning names Zaynab at the very moment he asks for secrecy."
+    },
+    "7": {
+      "translation": [
+        "A gesture towards the person will suffice.",
+        "Leave the beauty of that name behind its veil."
+      ],
+      "sharh": "A description can carry recognition without making the beloved public."
+    },
+    "8": {
+      "translation": [
+        "Point me to a single one of those qualities.",
+        "It will be as if you gave name, byname and title."
+      ],
+      "sharh": "Three Arabic ways of identifying a person make the single clue seem wonderfully economical."
+    },
+    "9": {
+      "translation": [
+        "Tell me more of the news, in case",
+        "I can believe a thing I once thought false."
+      ],
+      "sharh": "Hearing it again might make the welcome news credible."
+    },
+    "10": {
+      "translation": [
+        "From the reproaches that passed between us I shall write",
+        "in my tears a book for lovers to follow."
+      ],
+      "sharh": "The private exchange grows into a text in which other lovers might recognise themselves."
+    },
+    "11": {
+      "translation": [
+        "I wondered at a phantom that visited my bed at night",
+        "and went away without healing my tormented heart."
+      ],
+      "sharh": "The dream visitor gives him a second message to interpret."
+    },
+    "12": {
+      "translation": [
+        "It set me imagining things. Perhaps, I thought,",
+        "it saw something it disliked and stayed away."
+      ],
+      "sharh": "The earlier quarrel shapes his first explanation of the dream."
+    },
+    "13": {
+      "translation": [
+        "It did not turn away from anything suspicious.",
+        "It saw me slain in the dark and shrank back in awe."
+      ],
+      "sharh": "The closing correction turns an apparent rejection into a tribute to how deeply he suffers."
+    }
+  },
+  "words": {
+    "1.1.1-2": {
+      "word": "رَسولُ الرِّضا",
+      "root": "ر س ل",
+      "meaning": "“Messenger of reconciliation”, the person bringing news that estrangement is over."
+    },
+    "2.2.6": {
+      "word": "الصَّبا",
+      "root": "ص ب و",
+      "meaning": "The east wind, whose return renews the greeting."
+    },
+    "6.1.1": {
+      "word": "فَعَرِّض",
+      "head": "عَرِّض",
+      "root": "ع ر ض",
+      "meaning": "Allude indirectly, leaving the name unsaid."
+    },
+    "6.1.6": {
+      "word": "وَالحِمى",
+      "root": "ح م ي",
+      "meaning": "Al-Hima: “the protected ground”, pasture closed to grazing."
+    },
+    "6.2.5": {
+      "word": "زَينَبا",
+      "head": "زَينَب",
+      "meaning": "Zaynab, the name the messenger is warned against saying aloud."
+    },
+    "8.2.5": {
+      "word": "وَكَنّى",
+      "head": "كَنّى",
+      "root": "ك ن ي",
+      "meaning": "Used a kunya, a name such as “father of so-and-so”."
+    },
+    "13.2.4": {
+      "word": "الدُّجى",
+      "head": "دُجى",
+      "root": "د ج و",
+      "meaning": "The darkness of night."
+    },
+    "13.2.5": {
+      "word": "فَتَهَيَّبا",
+      "head": "تَهَيَّبَ",
+      "root": "ه ي ب",
+      "meaning": "Shrank back in apprehension."
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Grieving Man Has Yet to Get His Wish",
+  "intro": "Umar ibn Abi Rabi'a follows a lover whose apparent recovery lasts only until the next recollection. Neither distance nor desire gets him what he wants. The concluding portrait adds sound judgement and character to the beauty that first drew him.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "The grieving man has gained nothing from the one who wastes him.",
+        "Love has led him astray for years."
+      ],
+      "sharh": "The poem begins by taking stock of years spent and a wish still unfulfilled."
+    },
+    "2": {
+      "translation": [
+        "He follows a beauty whose destination",
+        "only wishes could make near to us or close at hand."
+      ],
+      "sharh": "Two words for nearness measure how little power a wish has over an actual journey."
+    },
+    "3": {
+      "translation": [
+        "Whenever I think he has recovered, a fresh pang",
+        "returns to stir his longing and unrest."
+      ],
+      "sharh": "An observer can mistake a pause in the symptoms for recovery."
+    },
+    "4": {
+      "translation": [
+        "Tears follow longing faithfully. At every mention of her",
+        "they well up in his eyes and fall."
+      ],
+      "sharh": "Her name alone produces a visible response in the body."
+    },
+    "5": {
+      "translation": [
+        "When distance took her away it gave him no relief.",
+        "Love for her never brought him what he sought."
+      ],
+      "sharh": "The alternatives of gaining her and growing forgetful have both failed him."
+    },
+    "6": {
+      "translation": [
+        "He resembles a man in torment, neither dying",
+        "nor living, so grievously has love worn him down."
+      ],
+      "sharh": "Even the line break leaves him suspended until the second alternative arrives."
+    },
+    "7": {
+      "translation": [
+        "His senses reel. He has wearied of life.",
+        "To fall for one like her is to risk ruin."
+      ],
+      "sharh": "The case of one unsteady mind becomes a claim about the danger anyone might face."
+    },
+    "8": {
+      "translation": [
+        "Tall and slender, she has been given, with her beauty,",
+        "intelligence and a wonderfully noble character."
+      ],
+      "sharh": "The final distinction belongs to the woman’s mind and character, enlarging what the preceding distress has been about."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "الشَّجوِ",
+      "head": "الشَّجو",
+      "root": "ش ج و",
+      "meaning": "An abiding sorrow or yearning."
+    },
+    "1.1.6": {
+      "word": "شَفَّهُ",
+      "head": "شَفَّ",
+      "root": "ش ف ف",
+      "meaning": "Wore someone thin."
+    },
+    "1.1.7": {
+      "word": "أَرَبا",
+      "head": "أَرَب",
+      "root": "أ ر ب",
+      "meaning": "The lover’s longed-for end."
+    },
+    "2.1.3": {
+      "word": "غانِيَةٍ",
+      "head": "الغانِيَة",
+      "root": "غ ن ي",
+      "meaning": "A beautiful woman."
+    },
+    "2.1.6": {
+      "word": "طِيَّتُها",
+      "head": "طِيَّة",
+      "root": "ط و ي",
+      "meaning": "The destination towards which a traveller sets out."
+    },
+    "2.2.3": {
+      "word": "أَمَماً",
+      "head": "أَمَم",
+      "root": "أ م م",
+      "meaning": "Within easy reach, paired with another word for nearness."
+    },
+    "3.2.1": {
+      "word": "رَدعٌ",
+      "head": "رَدع",
+      "root": "ر د ع",
+      "meaning": "A returning trace or impression that revives longing."
+    },
+    "4.1.3": {
+      "word": "مِتباعٌ",
+      "head": "مِتباع",
+      "root": "ت ب ع",
+      "meaning": "Quick to follow. Tears immediately answer the reminder of her."
+    },
+    "4.2.2": {
+      "word": "تَرَقرَقَ",
+      "root": "ر ق ر ق",
+      "meaning": "Of a tear, to glisten and tremble before falling."
+    },
+    "5.1.3": {
+      "word": "النَّأيُ",
+      "head": "النَّأي",
+      "root": "ن أ ي",
+      "meaning": "Separation by distance."
+    },
+    "6.1.3": {
+      "word": "المُعَنّى",
+      "head": "مُعَنّى",
+      "root": "ع ن ي",
+      "meaning": "Tormented by love."
+    },
+    "8.1.1": {
+      "word": "سَيفانَةٌ",
+      "head": "سَيفانَة",
+      "root": "س ي ف",
+      "meaning": "A tall, slender woman whose figure recalls a sword blade."
+    }
+  }
+}

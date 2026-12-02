@@ -1,0 +1,110 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Shall Wash the Shame from Me with the Sword",
+  "intro": "The Hamasa commentators connect Sa'd ibn Nashib’s poem with the destruction of his house in Basra. A building and a reputation can both be damaged, and the speaker makes a difficult choice between them. Umar sings the verse about the house even though the video’s written lyrics omit it.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I shall wash the shame from me with the sword,",
+        "bringing upon myself whatever God decrees."
+      ],
+      "sharh": "The washing image gives disgrace a physical presence. The speaker accepts that the outcome lies beyond his control."
+    },
+    "2": {
+      "translation": [
+        "I shall put my house from my mind and make its demolition",
+        "a screen for my honour against lasting blame."
+      ],
+      "sharh": "The ruined house takes on a new use in his imagination. Its loss would stand as evidence of what he refused to surrender."
+    },
+    "3": {
+      "translation": [
+        "My inherited wealth looks small to me once",
+        "my right hand brings home what I have sought."
+      ],
+      "sharh": "Inherited possessions and a purpose achieved by his own hand appear on opposite sides of his reckoning."
+    },
+    "4": {
+      "translation": [
+        "If you treacherously pull down my house, it is",
+        "the legacy of a generous man who took no account of consequences."
+      ],
+      "sharh": "The inheritance contains a disposition as well as a building. Losing one can prove the survival of the other."
+    },
+    "5": {
+      "translation": [
+        "A man at home in dire straits, he seeks no companion",
+        "in the terrible affair he means to undertake."
+      ],
+      "sharh": "Calling him a brother to dangers makes familiarity with them sound like kinship. He is ready to face a grave undertaking alone."
+    },
+    "6": {
+      "translation": [
+        "when he resolved, his determination was never turned back,",
+        "and fear never accompanied what he did."
+      ],
+      "sharh": "The repeated words for intention sound like a decision being made firm before it is carried out."
+    },
+    "7": {
+      "translation": [
+        "People of Rizam, put me forward as the man",
+        "who will lead your companies into the thick of death."
+      ],
+      "sharh": "The ancestral portrait gives way to a public request to be measured against it."
+    },
+    "8": {
+      "translation": [
+        "When he resolves, he sets his purpose before his eyes",
+        "and turns aside from thoughts of the consequences."
+      ],
+      "sharh": "A decision becomes something he can literally keep in view. The repetition of resolve recalls the earlier portrait."
+    },
+    "9": {
+      "translation": [
+        "He takes counsel in his business with himself alone",
+        "and accepts only his sword's hilt for companion."
+      ],
+      "sharh": "The opening sword returns in the final word for companionship, closing an unusually solitary declaration."
+    }
+  },
+  "words": {
+    "2.2.1": {
+      "word": "لِعِرضِيَ",
+      "head": "عِرض",
+      "root": "ع ر ض",
+      "meaning": "Personal honour or reputation."
+    },
+    "3.1.4": {
+      "word": "تِلادي",
+      "head": "تِلاد",
+      "root": "ت ل د",
+      "meaning": "Property inherited or long held."
+    },
+    "5.1.2": {
+      "word": "غَمَراتٍ",
+      "head": "غَمرَة",
+      "root": "غ م ر",
+      "meaning": "Overwhelming difficulties imaged as deep waters."
+    },
+    "5.2.4": {
+      "word": "مُفظِعِ",
+      "head": "مُفظِع",
+      "root": "ف ظ ع",
+      "meaning": "Appalling or formidable. Al-Jirawi’s Moroccan Hamasa also transmits this reading."
+    },
+    "7.1.2": {
+      "word": "لَرِزامٍ",
+      "head": "رِزام",
+      "meaning": "Rizam, the clan addressed in the appeal for a leader."
+    },
+    "9.2.4-5": {
+      "word": "قائِمَ السَّيفِ",
+      "head": "قائِمُ السَّيف",
+      "root": "ق و م",
+      "meaning": "The hilt where the hand grips the sword."
+    }
+  }
+}

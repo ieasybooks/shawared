@@ -1,0 +1,95 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Speak to My Soul as It Scatters",
+  "intro": "Qatari ibn al-Fuja'a makes his own frightened soul the other party in a conversation. He tests whether submission could buy one more day of life, and what such a day would be worth. The seven verses entered the Hamasa tradition as a study in speaking back to fear.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I tell my soul, scattered in terror",
+        "at the champions, “Easy now, you shall not be afraid.”"
+      ],
+      "sharh": "The addressee is his own frightened self. Courage enters as a conversation with fear."
+    },
+    "2": {
+      "translation": [
+        "“Even if you asked for one day more",
+        "than the span appointed you, it would be refused.”"
+      ],
+      "sharh": "He asks what fear could obtain in exchange for submission. It cannot buy so much as one day."
+    },
+    "3": {
+      "translation": [
+        "“Steadiness, then, where death comes and goes, steadiness.",
+        "Immortality lies beyond our reach.”"
+      ],
+      "sharh": "The repeated appeal to patience holds the first half together while the second supplies its reason."
+    },
+    "4": {
+      "translation": [
+        "“The robe of life is no robe of honour",
+        "to be folded away from the cringing coward.”"
+      ],
+      "sharh": "Life can clothe a coward too. Honour has a different measure from the length of one’s days."
+    },
+    "5": {
+      "translation": [
+        "“Death's road is the end of every living thing.",
+        "Its summoner calls to everyone on earth.”"
+      ],
+      "sharh": "A solitary argument takes in every listener once death becomes a herald whose voice reaches everywhere."
+    },
+    "6": {
+      "translation": [
+        "“Whoever escapes an early death grows weary and old,",
+        "and fate hands him over to his end.”"
+      ],
+      "sharh": "Survival changes the route to the end, passing through weariness and age."
+    },
+    "7": {
+      "translation": [
+        "“What good is a man's life to him",
+        "once he is reckoned among discarded goods?”"
+      ],
+      "sharh": "The discarded belongings give the closing judgement its sting. The question that began in fear ends in self-respect."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "شَعاعاً",
+      "root": "ش ع ع",
+      "meaning": "Scattered in all directions, of the frightened soul."
+    },
+    "1.2.3": {
+      "word": "وَيحَكِ",
+      "head": "وَيح",
+      "meaning": "An admonition carrying concern or pity; an appeal to take heed."
+    },
+    "4.2.5": {
+      "word": "اليَراعِ",
+      "head": "اليَراع",
+      "root": "ي ر ع",
+      "meaning": "A timorous person, likened to a hollow reed."
+    },
+    "6.1.3": {
+      "word": "يُعتَبَط",
+      "head": "اِعتُبِطَ",
+      "root": "ع ب ط",
+      "meaning": "To be cut off in one’s prime."
+    },
+    "6.2.2": {
+      "word": "المَنونُ",
+      "head": "مَنون",
+      "root": "م ن ن",
+      "meaning": "Death or the wearing power of time."
+    },
+    "7.2.5-6": {
+      "word": "سَقَطِ المَتاعِ",
+      "head": "سَقَطُ المَتاع",
+      "root": "س ق ط",
+      "meaning": "“Discarded goods”, things too worthless to keep."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Have a Beloved Whose Name Is Never Given",
+  "intro": "Baha al-Din Zuhayr cannot explain himself without disclosing the person he loves. The lover’s tears speak while his tongue falters, and the grammar of definite and indefinite names becomes part of the joke. In several verses a single word runs across the break between the sung halves.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I have a beloved whose name is never given",
+        "and a story never explained."
+      ],
+      "sharh": "The listener is admitted to the existence of a secret while its contents remain private."
+    },
+    "2": {
+      "translation": [
+        "My faultfinder has worn himself out",
+        "over the story of my passion, baffled."
+      ],
+      "sharh": "Withholding the name has made even the critic a puzzled reader."
+    },
+    "3": {
+      "translation": [
+        "Ah, if only I could speak,",
+        "perhaps someone would excuse me."
+      ],
+      "sharh": "A defence would cost the lover his discretion."
+    },
+    "4": {
+      "translation": [
+        "I cannot bear that my beloved",
+        "should be mentioned before everyone."
+      ],
+      "sharh": "Secrecy is presented as a duty owed to another person."
+    },
+    "5": {
+      "translation": [
+        "He is well known, and yet",
+        "known and left unidentified."
+      ],
+      "sharh": "The terms echo Arabic grammar’s distinction between definite and indefinite."
+    },
+    "6": {
+      "translation": [
+        "He is a gazelle. Whenever",
+        "I ask for closeness, he turns tiger."
+      ],
+      "sharh": "Gentleness changes species in a single verb."
+    },
+    "7": {
+      "translation": [
+        "Then you see my tears running",
+        "and my tongue stumbling."
+      ],
+      "sharh": "The body tells the story his speech cannot manage."
+    },
+    "8": {
+      "translation": [
+        "My lord, pay no heed to the informer,",
+        "however much he has to say."
+      ],
+      "sharh": "For the first time the speaker addresses the person whose name he has protected."
+    },
+    "9": {
+      "translation": [
+        "My story is quite different from",
+        "the informer’s guesses and calculations."
+      ],
+      "sharh": "The speaker asks the beloved to distinguish intimacy from speculation."
+    },
+    "10": {
+      "translation": [
+        "Betrayal in love is indeed",
+        "a sin no atonement wipes away."
+      ],
+      "sharh": "The vocabulary of sin and expiation makes fidelity a demanding obligation."
+    },
+    "11": {
+      "translation": [
+        "My complaint has gone on so long that the ear",
+        "is weary of what comes round again."
+      ],
+      "sharh": "The listener’s fatigue enters the poem as another measure of elapsed time."
+    },
+    "12": {
+      "translation": [
+        "A lifetime has passed, and my condition",
+        "is the same as ever. Nothing has changed."
+      ],
+      "sharh": "The ending makes the protected secret outlast an entire lifetime."
+    }
+  },
+  "words": {
+    "2.1.2": {
+      "word": "العاذِلُ",
+      "head": "العاذِل",
+      "root": "ع ذ ل",
+      "meaning": "Someone who reproaches a lover for being in love."
+    },
+    "2.2.2": {
+      "word": "وَجدي",
+      "head": "وَجد",
+      "root": "و ج د",
+      "meaning": "The ache and intensity of longing."
+    },
+    "5.2.3": {
+      "word": "مُنَكَّر",
+      "root": "ن ك ر",
+      "meaning": "Left indefinite. The word plays on grammatical definiteness as well as a concealed identity."
+    },
+    "6.2.1": {
+      "word": "سُمتُهُ",
+      "head": "سامَ",
+      "root": "س و م",
+      "meaning": "I asked it of him, seeking his consent to closeness."
+    },
+    "6.2.3": {
+      "word": "تَنَمَّر",
+      "root": "ن م ر",
+      "meaning": "To turn fierce like a leopard."
+    },
+    "9.2.2": {
+      "word": "الواشي",
+      "root": "و ش ي",
+      "meaning": "A tale-bearer who sets lovers against one another."
+    },
+    "10.2.4": {
+      "word": "يُكَفَّر",
+      "head": "كَفَّرَ",
+      "root": "ك ف ر",
+      "meaning": "Is expiated or atoned for."
+    }
+  }
+}

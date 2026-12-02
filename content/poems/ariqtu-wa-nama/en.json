@@ -1,0 +1,209 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Lay Awake While the Carefree Slept",
+  "intro": "Mutammim ibn Nuwayra mourns his brother Malik. A well bucket running over gives his tears a shape, and doves start them afresh whenever his eyes dry. Al-Anbari records both a thirteen-verse ending and a transmission with three further verses. Al-Majarish sings the shorter recension, repeating its opening.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I lay awake while the carefree slept.",
+        "Night stirred a painful trouble in my heart."
+      ],
+      "sharh": "The whole camp has the same night. Grief gives the mourner a different one to live through."
+    },
+    "2": {
+      "translation": [
+        "Remembering Malik roused my sorrow.",
+        "Even when I slept my heart was afraid."
+      ],
+      "sharh": "Even sleep fails to give him a place beyond the reach of his brother’s death."
+    },
+    "3": {
+      "translation": [
+        "Whenever I held one tear back after another,",
+        "it disobeyed, and more tears poured out."
+      ],
+      "sharh": "Each refusal to weep sets up the next rush of tears. The grammar gives the tear a will of its own."
+    },
+    "4": {
+      "translation": [
+        "Like a great bucket brimming between the pulley posts,",
+        "its water and the drawing of it soak the garden beds."
+      ],
+      "sharh": "Water drawn again and again from a well gives the tears the scale of irrigation. The anthology names the crops the water reaches."
+    },
+    "5": {
+      "translation": [
+        "Its leather loops newly patched, its hide worn thin,",
+        "drawn clear of the well's side at the slanting stand."
+      ],
+      "sharh": "Fresh fittings on an old leather bucket cannot make its hide hold water. The image gives a physical reason for the tears escaping."
+    },
+    "6": {
+      "translation": [
+        "All for a dear one I recall long after the camp grows still,",
+        "as the late stars are about to rise."
+      ],
+      "sharh": "The imagined well gives way to the silent camp again. The late stars show how much of the night has passed."
+    },
+    "7": {
+      "translation": [
+        "When my eyes dry, I am reminded of him",
+        "by doves calling and settling in the branches."
+      ],
+      "sharh": "The moment that looks like relief is exactly when another sound reaches him."
+    },
+    "8": {
+      "translation": [
+        "They called for Hadil, and I grieved for Malik.",
+        "Longing for him has cracked my breast."
+      ],
+      "sharh": "In Arabic lore the doves lament a lost young bird. Their call for Hadil becomes his grief for Malik."
+    },
+    "9": {
+      "translation": [
+        "As though I had never sat beside him, never seen him",
+        "of an evening, never shared a morning with him."
+      ],
+      "sharh": "An ordinary sequence of evenings and mornings once seemed inexhaustible. Its sudden disappearance feels impossible."
+    },
+    "10": {
+      "translation": [
+        "A man who lived no day in disgrace. Round him",
+        "stood the camps of those who sought his bounty."
+      ],
+      "sharh": "The private companion comes into view as a public figure through the dwellings clustered around his tent."
+    },
+    "11": {
+      "translation": [
+        "He had a following. People knew him to be",
+        "summer rain and spring rain to those who came near,"
+      ],
+      "sharh": "The two rains make Malik a source of recurring plenty for those within reach."
+    },
+    "12": {
+      "translation": [
+        "when the tribe's milk camels came home lean",
+        "before a northern blast that pinched and scorched men's faces."
+      ],
+      "sharh": "The image of abundant rain is set against an actual day of deprivation in the camp."
+    },
+    "13": {
+      "translation": [
+        "When a guest alighted at Malik's tent,",
+        "a proud, unassailable protector took him into his keeping."
+      ],
+      "sharh": "Hospitality includes responsibility for the guest’s safety. That assurance closes the shorter transmission of the elegy."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "الأَخلِياءُ",
+      "head": "الأَخلِياء",
+      "root": "خ ل و",
+      "meaning": "People free of the grief that keeps the speaker awake."
+    },
+    "2.1.5": {
+      "word": "مالِكٍ",
+      "head": "مالِك",
+      "meaning": "Malik ibn Nuwayra, Mutammim’s brother."
+    },
+    "3.1.2": {
+      "word": "عَبرَةٌ",
+      "head": "عَبرَة",
+      "root": "ع ب ر",
+      "meaning": "A tear shed in grief."
+    },
+    "3.1.3": {
+      "word": "وَرَّعتُها",
+      "head": "وَرَّعَ",
+      "root": "و ر ع",
+      "meaning": "Held a tear back."
+    },
+    "4.1.3": {
+      "word": "غَربٌ",
+      "head": "غَرب",
+      "root": "غ ر ب",
+      "meaning": "A large leather bucket for drawing water."
+    },
+    "4.1.6": {
+      "word": "قامَةٍ",
+      "head": "قامَة",
+      "root": "ق و م",
+      "meaning": "The pulley support, or the pulley itself in other interpretations of the well apparatus."
+    },
+    "4.2.2": {
+      "word": "دِباراً",
+      "head": "دِبار",
+      "root": "د ب ر",
+      "meaning": "Irrigation beds or channels."
+    },
+    "4.2.4": {
+      "word": "وَنُزوعُ",
+      "head": "نُزوع",
+      "root": "ن ز ع",
+      "meaning": "Drawing water up. The Mufaddaliyyat has “and crops”, naming what the bucket irrigates."
+    },
+    "5.1.2": {
+      "word": "الكُلى",
+      "root": "ك ل ي",
+      "meaning": "Kidney-shaped leather patches reinforcing a bucket’s loops."
+    },
+    "5.2.2": {
+      "word": "العِبرِ",
+      "head": "العِبر",
+      "root": "ع ب ر",
+      "meaning": "The side or lip of the well."
+    },
+    "7.1.2": {
+      "word": "رَقَأَت",
+      "head": "رَقَأَ",
+      "root": "ر ق أ",
+      "meaning": "Stopped flowing, of tears."
+    },
+    "8.1.2": {
+      "word": "هَديلاً",
+      "head": "هَديل",
+      "root": "ه د ل",
+      "meaning": "A dove’s coo or the lost nestling for which the doves call."
+    },
+    "10.2.4": {
+      "word": "رُبوعُ",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "The dwellings or camping grounds of a people."
+    },
+    "11.2.4": {
+      "word": "صَيِّفٌ",
+      "head": "صَيِّف",
+      "root": "ص ي ف",
+      "meaning": "Summer rain, paired with spring rain as an image for Malik’s aid."
+    },
+    "12.1.2": {
+      "word": "لِقاحُ",
+      "head": "لِقاح",
+      "root": "ل ق ح",
+      "meaning": "Milch camels, yielding little in the drought."
+    },
+    "12.2.4": {
+      "word": "سَفوعُ",
+      "head": "سَفوع",
+      "root": "س ف ع",
+      "meaning": "A wind that scorches or darkens the face. The apparent final h sound in the recording departs from the poem’s regular ‘ayn rhyme."
+    },
+    "13.2.3": {
+      "word": "أَشَمُّ",
+      "head": "أَشَمّ",
+      "root": "ش م م",
+      "meaning": "High-nosed, a conventional image of dignity and proud bearing."
+    },
+    "13.2.4": {
+      "word": "مَنيعُ",
+      "head": "مَنيع",
+      "root": "م ن ع",
+      "meaning": "Unassailable, protected against those seeking to reach it."
+    }
+  }
+}

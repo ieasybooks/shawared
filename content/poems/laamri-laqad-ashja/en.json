@@ -1,0 +1,208 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "By My Life, Tamim Is Bowed with Grief",
+  "intro": "Jarir mourns al-Farazdaq, the poet with whom he had exchanged satires for decades. A funeral procession gives way to a series of questions about who will now help an orphan, release a captive or speak for Tamim. The fourteen verses are collected in Muhammad ibn Habib’s edition of Jarir.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "By my life, the death of al-Farazdaq has grieved Tamim",
+        "and shaken it amid all the blows of time."
+      ],
+      "sharh": "The lifelong rival speaks here as a member of the same tribe. The loss belongs to both men’s people."
+    },
+    "2": {
+      "translation": [
+        "That evening they bore his bier away in farewell",
+        "to a grave dug deep in the hollow earth."
+      ],
+      "sharh": "The elegy moves from the whole tribe to the narrow downward path of the body."
+    },
+    "3": {
+      "translation": [
+        "They left in that grave a man whose lineage rose",
+        "to every star that hangs high in the sky."
+      ],
+      "sharh": "Ancestry reaches skyward just as the body is lowered. The opposite directions sustain both praise and grief."
+    },
+    "4": {
+      "translation": [
+        "There lies the bearer of every debtor's load,",
+        "the man who crushed the insolent tyrant's devil."
+      ],
+      "sharh": "His standing shows in the financial burdens he lifted as much as in the bullies he confronted."
+    },
+    "5": {
+      "translation": [
+        "The pillar of all Tamim, its tongue,",
+        "its proud speaker whenever men took the floor."
+      ],
+      "sharh": "The tribe had relied on him both for support and for a public voice. A poet could discharge both duties."
+    },
+    "6": {
+      "translation": [
+        "Who is there after Ibn Ghalib for kinsmen,",
+        "for a neighbour, for a prisoner bound in chains?"
+      ],
+      "sharh": "Kinship, protection and captivity each gave someone a claim on him. Those people remain after his death."
+    },
+    "7": {
+      "translation": [
+        "Who now looks after an orphan, a mother",
+        "with a hungry household and little children?"
+      ],
+      "sharh": "The public loss can be measured at the level of one household struggling for food."
+    },
+    "8": {
+      "translation": [
+        "Whose hands will loose captives and spare blood,",
+        "and soothe a heart burning with anger?"
+      ],
+      "sharh": "Releasing a prisoner and quietening vengeance are complementary acts of peacemaking."
+    },
+    "9": {
+      "translation": [
+        "How often he shouldered a costly blood payment.",
+        "He could carry much and keep faith with his word."
+      ],
+      "sharh": "Compensation could settle a blood claim. A promise of payment mattered because his people trusted him to meet it."
+    },
+    "10": {
+      "translation": [
+        "How many strongholds, of mighty chiefs and lesser men,",
+        "never shut their gates upon his coming."
+      ],
+      "sharh": "An open gate makes his standing visible wherever he travels."
+    },
+    "11": {
+      "translation": [
+        "Kings opened their doors at the sight of his face,",
+        "with no chamberlain between and no flattery."
+      ],
+      "sharh": "At a royal threshold two usual obstacles disappear, the official who controls access and the need to ingratiate oneself."
+    },
+    "12": {
+      "translation": [
+        "Let humankind and jinn, west and east,",
+        "weep for the champion of Mudar now laid to rest."
+      ],
+      "sharh": "Tribe, ancestry and finally the inhabited world form widening circles of mourning."
+    },
+    "13": {
+      "translation": [
+        "A man who spent ninety pilgrim seasons building honour,",
+        "always climbing towards goodness and renown."
+      ],
+      "sharh": "A pilgrim season marks a year. The long life becomes a succession of opportunities to build a reputation."
+    },
+    "14": {
+      "translation": [
+        "When he died he left no serpent of the valley",
+        "with force to strike who had escaped his thunderbolt."
+      ],
+      "sharh": "The valley’s formidable serpents stand for rivals. Even a fellow satirist remembers the force that once overwhelmed them."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "لَعَمري",
+      "root": "ع م ر",
+      "meaning": "“By my life”: a conventional oath."
+    },
+    "1.2.5": {
+      "word": "الفَرَزدَقِ",
+      "head": "الفَرَزدَق",
+      "meaning": "Al-Farazdaq, Hammam ibn Ghalib of Tamim, Jarir’s longtime poetic rival."
+    },
+    "2.2.2": {
+      "word": "جَدَثٍ",
+      "head": "جَدَث",
+      "root": "ج د ث",
+      "meaning": "A grave or tomb."
+    },
+    "2.2.4": {
+      "word": "هُوَّةِ",
+      "head": "هُوَّة",
+      "root": "ه و ي",
+      "meaning": "A deep hollow or pit."
+    },
+    "3.1.4": {
+      "word": "اللَّحدِ",
+      "head": "اللَّحد",
+      "root": "ل ح د",
+      "meaning": "The burial niche in a grave's side; also, the grave itself."
+    },
+    "4.1.1": {
+      "word": "ثَوى",
+      "root": "ث و ي",
+      "meaning": "To settle or stay in one place."
+    },
+    "4.1.6": {
+      "word": "مُغرَمٍ",
+      "head": "مَغرَم",
+      "root": "غ ر م",
+      "meaning": "A crushing liability or debt."
+    },
+    "4.2.3": {
+      "word": "الغَشومِ",
+      "head": "غَشوم",
+      "root": "غ ش م",
+      "meaning": "An oppressive or overbearing person."
+    },
+    "4.2.4": {
+      "word": "السَّمَلَّقِ",
+      "head": "السَّمَلَّق",
+      "root": "س م ل ق",
+      "meaning": "An epithet of abuse for the oppressor. The doubled form also describes an outright lie."
+    },
+    "5.2.2": {
+      "word": "البَذّاخُ",
+      "head": "البَذّاخ",
+      "root": "ب ذ خ",
+      "meaning": "One who speaks out proudly of his people’s distinction."
+    },
+    "6.2.2": {
+      "word": "وَعانٍ",
+      "head": "عانٍ",
+      "root": "ع ن و",
+      "meaning": "A prisoner held in bonds and in need of release."
+    },
+    "7.2.4": {
+      "word": "وَدَردَقِ",
+      "head": "دَردَق",
+      "root": "د ر د ق",
+      "meaning": "Small children dependent on the household."
+    },
+    "9.1.3": {
+      "word": "دَمٍ",
+      "head": "دَم",
+      "root": "د م ي",
+      "meaning": "Liability for a killing, including compensation owed in a settlement."
+    },
+    "10.1.4": {
+      "word": "هُمامٍ",
+      "head": "هُمام",
+      "root": "ه م م",
+      "meaning": "A courageous man of great resolve."
+    },
+    "10.1.5": {
+      "word": "وَسوقَةٍ",
+      "head": "سوقَة",
+      "root": "س و ق",
+      "meaning": "An ordinary subject, a person outside the ruling class."
+    },
+    "12.2.2": {
+      "word": "مُضَرٍ",
+      "head": "مُضَر",
+      "meaning": "Mudar, the larger tribal grouping to which Tamim belonged."
+    },
+    "14.2.3": {
+      "word": "صَولَةٍ",
+      "head": "صَولَة",
+      "root": "ص و ل",
+      "meaning": "A forceful charge or attack."
+    }
+  }
+}

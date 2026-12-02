@@ -1,0 +1,165 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Mine Is Your Love, Far and Near",
+  "intro": "Al-Shabb al-Zarif addresses a figure whose beauty has left its marks on the speaker’s eyes and heart. Even the weather acquires eyes and joins in his tears. The last line plays on nada, moisture and generosity, to turn the love prelude towards praise of the chief judge.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Mine is your love, its far reaches and its near.",
+        "Yours is beauty in all its marvel and rarity."
+      ],
+      "sharh": "Balanced pairs assign the experience of love to one person and the beauty that inspires it to another."
+    },
+    "2": {
+      "translation": [
+        "I invoke your majesty to protect your beauty,",
+        "for fear the eyes may strike it."
+      ],
+      "sharh": "A protective invocation borrows its power from the beloved’s own grandeur."
+    },
+    "3": {
+      "translation": [
+        "If you are not my eye, you are its light.",
+        "If you are not my heart, you are its beloved."
+      ],
+      "sharh": "The parallel clauses place the beloved at the centre of both seeing and feeling."
+    },
+    "4": {
+      "translation": [
+        "Is there regard or mercy for a man in thrall,",
+        "with so few allies and so small a share in you?"
+      ],
+      "sharh": "He asks for consideration from the very person on whom his fortunes depend."
+    },
+    "5": {
+      "translation": [
+        "He has composed poem upon poem in love of you",
+        "until a love prelude about you seems his kinsman."
+      ],
+      "sharh": "Nasib can name an amatory prelude or a relative. Poetry has become his family."
+    },
+    "6": {
+      "translation": [
+        "Spare me a heart you set aflame with love.",
+        "Preserve a temple your coldness turns grey."
+      ],
+      "sharh": "Passion and rejection leave different marks on the same body."
+    },
+    "7": {
+      "translation": [
+        "I have no secret left for you to divulge,",
+        "no heart left for you to melt."
+      ],
+      "sharh": "The perfect parallelism describes utter depletion."
+    },
+    "8": {
+      "translation": [
+        "Many a night I have spent sleepless,",
+        "my own poured tears wounding my eyes."
+      ],
+      "sharh": "The eye is injured by what it produces to relieve itself."
+    },
+    "9": {
+      "translation": [
+        "The stars are nearer my reach than a meeting with you,",
+        "and their setting is further off than your favour."
+      ],
+      "sharh": "The impossibility of reaching the star and the delay of its setting measure two kinds of waiting."
+    },
+    "10": {
+      "translation": [
+        "The very sky has taken pity on me, its eyes",
+        "and eyelids, its north wind and its south."
+      ],
+      "sharh": "Human features and opposite winds turn the whole sky into a sympathetic witness."
+    },
+    "11": {
+      "translation": [
+        "It is an eye that parting’s arrow strikes.",
+        "Its tears pour down in a driving shower."
+      ],
+      "sharh": "The arrow of separation releases a downpour from the figurative eye."
+    },
+    "12": {
+      "translation": [
+        "And an inward fire whose embers blaze. Without the bounty",
+        "of the chief judge, its flame would finish me."
+      ],
+      "sharh": "Nada means both moisture and generosity. The final turn to the judge depends on both senses."
+    }
+  },
+  "words": {
+    "2.1.3": {
+      "word": "أُعيذُ",
+      "head": "أَعاذَ",
+      "root": "ع و ذ",
+      "meaning": "I seek protection for his beauty from the evil eye. A competing transcription gives “I return”."
+    },
+    "4.1.5": {
+      "word": "لِمُتيَّمٍ",
+      "head": "مُتَيَّم",
+      "root": "ت ي م",
+      "meaning": "A lover held captive by love."
+    },
+    "5.2.4": {
+      "word": "النَّسيبَ",
+      "head": "النَّسيب",
+      "root": "ن س ب",
+      "meaning": "The love prelude of a poem. The same consonants then give “his kinsman”."
+    },
+    "6.2.2": {
+      "word": "فَوداً",
+      "head": "فَود",
+      "root": "ف و د",
+      "meaning": "The hair at the temple, where grey first shows."
+    },
+    "6.2.3": {
+      "word": "بِالصُّدودِ",
+      "head": "الصُّدود",
+      "root": "ص د د",
+      "meaning": "A deliberate turning away from a lover."
+    },
+    "8.2.3": {
+      "word": "مُقلَتي",
+      "head": "مُقلَة",
+      "root": "م ق ل",
+      "meaning": "My eye; the noun denotes the eyeball as a whole."
+    },
+    "10.2.2": {
+      "word": "وَشِمالُهُ",
+      "head": "شَمال",
+      "root": "ش م ل",
+      "meaning": "The north wind, paired with the south wind."
+    },
+    "11.2.2": {
+      "word": "وابِلُ",
+      "head": "وابِل",
+      "root": "و ب ل",
+      "meaning": "A heavy downpour."
+    },
+    "12.1.1": {
+      "word": "وَجَوىً",
+      "head": "جَوى",
+      "root": "ج و ي",
+      "meaning": "An inward burning or wasting ache of love."
+    },
+    "12.1.2": {
+      "word": "تَضَرَّمَ",
+      "root": "ض ر م",
+      "meaning": "To blaze up."
+    },
+    "12.1.5": {
+      "word": "نَدى",
+      "root": "ن د ي",
+      "meaning": "Bounty or generosity."
+    },
+    "12.2.1-2": {
+      "word": "قاضي القُضاةِ",
+      "head": "قاضي القُضاة",
+      "meaning": "Qadi al-qudat, the chief judge. The title marks the turn from love poetry to praise."
+    }
+  }
+}

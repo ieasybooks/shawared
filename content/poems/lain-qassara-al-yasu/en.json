@@ -1,0 +1,267 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Though Despair of You Cut My Hopes Short",
+  "intro": "Ibn Zaydun addresses a beloved who gave a hearing to his detractors. He answers with a record of his own forbearance, then imagines her excuses as arguments from a theological debate. Farewell replaces welcome at the close. A supplement printed in the Dhakhira gives a different opening.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Though despair of you cut my hopes short",
+        "and your invented grievances barred every remedy,"
+      ],
+      "sharh": "The opening condition stretches across several lines before his own conduct is disclosed."
+    },
+    "2": {
+      "translation": [
+        "though the envious man whispered lies about me to you",
+        "and you openly granted what he asked,"
+      ],
+      "sharh": "A private insinuation wins a public concession."
+    },
+    "3": {
+      "translation": [
+        "though the enemies’ fabricated spell delighted you",
+        "and their contrived falsehood deceived you,"
+      ],
+      "sharh": "The language of enchantment accounts for the power of a story he calls wholly invented."
+    },
+    "4": {
+      "translation": [
+        "though you met them with a receptive face",
+        "and your fresh smile welcomed them,"
+      ],
+      "sharh": "Repeated sounds of receiving make her welcome seem especially lavish."
+    },
+    "5": {
+      "translation": [
+        "I have kept faith with love’s covenant",
+        "and continue to guard it as I always did."
+      ],
+      "sharh": "The long-delayed answer is simply that he has kept faith."
+    },
+    "6": {
+      "translation": [
+        "My life for you, if you hasten to treat me coldly,",
+        "a little delay can sometimes grant what haste seeks."
+      ],
+      "sharh": "Even his request to slow down begins with an offering of himself."
+    },
+    "7": {
+      "translation": [
+        "What calls of hatred drew you away?",
+        "What rebukes of the faultfinders turned you back?"
+      ],
+      "sharh": "Calls and prohibitions make the beloved seem surrounded by competing voices."
+    },
+    "8": {
+      "translation": [
+        "Did I not keep patient to spare you a burden,",
+        "often stay away so you would never tire of me?"
+      ],
+      "sharh": "His apparent absence was, he says, an act of consideration."
+    },
+    "9": {
+      "translation": [
+        "Did I not accept even your displeasure",
+        "and show delight in what I never received?"
+      ],
+      "sharh": "He speaks of maintaining the expression of a grateful recipient without receiving the gift."
+    },
+    "10": {
+      "translation": [
+        "Did I not pardon grave offences,",
+        "whether you committed them deliberately or by mistake?"
+      ],
+      "sharh": "Intention, ordinarily decisive in assigning blame, made no difference to his pardon."
+    },
+    "11": {
+      "translation": [
+        "I never suspected that beauty like yours",
+        "could treat me ill, until it did."
+      ],
+      "sharh": "The two senses of goodness cease to coincide."
+    },
+    "12": {
+      "translation": [
+        "This when you were all my heart required",
+        "and my wishes sought no one in your place."
+      ],
+      "sharh": "Her conduct comes at the very moment he has given up the idea of a substitute."
+    },
+    "13": {
+      "translation": [
+        "A loyal, proud man kept you safe from himself,",
+        "lest the jewel of attachment be cheapened."
+      ],
+      "sharh": "He presents discretion as a gift once given to the beloved."
+    },
+    "14": {
+      "translation": [
+        "You sought to cloud a covenant once clear",
+        "and to diminish an affection once complete."
+      ],
+      "sharh": "The parallel shapes give damage to trust a visible form."
+    },
+    "15": {
+      "translation": [
+        "My affection was never spared injury,",
+        "nor my trust spared the shame of being misplaced."
+      ],
+      "sharh": "Confidence itself becomes something he can feel embarrassed about."
+    },
+    "16": {
+      "translation": [
+        "Whenever I brandished a reproach at you,",
+        "you piled excuse upon excuse."
+      ],
+      "sharh": "The drawn-out exchange starts to resemble a formal disputation."
+    },
+    "17": {
+      "translation": [
+        "As though you had debated the theologians",
+        "and been taught the science of argument."
+      ],
+      "sharh": "Theology enters as a model of expert debate in a lovers’ quarrel."
+    },
+    "18": {
+      "translation": [
+        "If you chose, you could return to noble conduct",
+        "and recover those first qualities."
+      ],
+      "sharh": "Hope persists in the conditional offer of a return."
+    },
+    "19": {
+      "translation": [
+        "Then my portion with you would not be the meanest,",
+        "nor would my allotted share rank lowest."
+      ],
+      "sharh": "The archer’s share or lot gives love a language of distribution."
+    },
+    "20": {
+      "translation": [
+        "Peace be upon you, the peace of farewell,",
+        "farewell to a love dead before its time."
+      ],
+      "sharh": "A routine greeting changes meaning in the act of repetition."
+    },
+    "21": {
+      "translation": [
+        "It was no choice of mine to get over you.",
+        "I am a man compelled, no hero."
+      ],
+      "sharh": "The familiar formula punctures any claim to heroic self-mastery."
+    },
+    "22": {
+      "translation": [
+        "My heart never knew how to pull away",
+        "until it saw an example and followed it."
+      ],
+      "sharh": "Imitation completes the argument that he was driven to withdraw."
+    },
+    "23": {
+      "translation": [
+        "If only the power that led my untamed love",
+        "willingly to you on the rein of poetry"
+      ],
+      "sharh": "The rein joins love poetry to the unlikely taming of a proud heart."
+    },
+    "24": {
+      "translation": [
+        "would change the sweetness of those dark lips",
+        "and cure those languid eyes of their sickness."
+      ],
+      "sharh": "A lover’s conventional compliment turns into a rueful wish for a cure."
+    }
+  },
+  "words": {
+    "1.2.2": {
+      "word": "تَجَنّيكِ",
+      "head": "تَجَنٍّ",
+      "root": "ج ن ي",
+      "meaning": "Charging a lover with an offence without good grounds."
+    },
+    "2.1.2": {
+      "word": "بِالإِفكِ",
+      "head": "الإِفك",
+      "root": "أ ف ك",
+      "meaning": "Slander or a false accusation."
+    },
+    "5.1.2": {
+      "word": "ذِمامَ",
+      "head": "ذِمام",
+      "root": "ذ م م",
+      "meaning": "A binding pledge or obligation."
+    },
+    "6.2.3": {
+      "word": "الرّيثَ",
+      "head": "الرَّيث",
+      "root": "ر ي ث",
+      "meaning": "Rayth: delay, slowness."
+    },
+    "7.1.2": {
+      "word": "اِطَّبَتكِ",
+      "head": "اِطَّبى",
+      "root": "ط ب و",
+      "meaning": "Enticed you or drew you over."
+    },
+    "7.1.4": {
+      "word": "القِلى",
+      "root": "ق ل ي",
+      "meaning": "Hatred, aversion."
+    },
+    "7.2.4": {
+      "word": "العَذَل",
+      "head": "العَذل",
+      "root": "ع ذ ل",
+      "meaning": "Reproach directed at a lover."
+    },
+    "10.1.3": {
+      "word": "موبِقاتِ",
+      "head": "موبِقات",
+      "root": "و ب ق",
+      "meaning": "Ruinous or grave offences."
+    },
+    "13.1.4": {
+      "word": "أَبِيٌّ",
+      "head": "أَبِيّ",
+      "root": "أ ب ي",
+      "meaning": "Proud, refusing humiliation."
+    },
+    "13.2.1": {
+      "word": "لِعِلقِ",
+      "head": "عِلق",
+      "root": "ع ل ق",
+      "meaning": "A treasured possession, the relationship he guards from cheapening."
+    },
+    "15.1.3": {
+      "word": "مِقَتي",
+      "head": "مِقَة",
+      "root": "و م ق",
+      "meaning": "My affection. The word derives from wamiqa, to love."
+    },
+    "17.1.3-4": {
+      "word": "أَهلَ الكَلامِ",
+      "head": "أَهلُ الكَلام",
+      "meaning": "Ahl al-kalam, theologians trained in formal disputation."
+    },
+    "18.2.3": {
+      "word": "السَّجايا",
+      "head": "سَجِيَّة",
+      "root": "س ج و",
+      "meaning": "An ingrained trait of character."
+    },
+    "23.2.4": {
+      "word": "عَنانِ",
+      "head": "عِنان",
+      "root": "ع ن ن",
+      "meaning": "The rein held by a rider, an image for the force directing desire."
+    },
+    "24.1.4": {
+      "word": "اللَّمى",
+      "root": "ل م ي",
+      "meaning": "Lama: a darkish tint of the lips, prized by Arabs."
+    }
+  }
+}
