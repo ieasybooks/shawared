@@ -1,0 +1,137 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Counsel You to Grieve and Ask No Fortitude of You",
+  "intro": "Ibn Aydamir records that Abu Firas sent these verses from captivity to Sayf al-Dawla on the death of his brother. He begins by allowing grief its due and offers to keep the same sleepless watch from a distance. At the close the prisoner awaiting ransom offers to ransom the mourner instead.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I counsel grief, not fortitude.",
+        "This loss is too great for rebuke or blame."
+      ],
+      "sharh": "He reverses the customary advice to bear a death patiently."
+    },
+    "2": {
+      "translation": [
+        "I honour you too much to think consolation enough",
+        "for the best of those lost, best of mourners."
+      ],
+      "sharh": "Nearly identical forms of the same Arabic word distinguish the lost person from the one left behind."
+    },
+    "3": {
+      "translation": [
+        "This one loss is every calamity. If eyes begrudge it their store,",
+        "they will never spend a tear on anyone."
+      ],
+      "sharh": "He makes this death stand for every calamity. The eyes hold a store they must spend now, if ever."
+    },
+    "4": {
+      "translation": [
+        "I feel your sorrow and your anguish.",
+        "I have sought refuge in patience and found none."
+      ],
+      "sharh": "The admission makes his counsel credible. He has already tried the remedy."
+    },
+    "5": {
+      "translation": [
+        "My distance from you takes nothing from my grief.",
+        "One can share sorrow close at hand or far away."
+      ],
+      "sharh": "Distance gives the letter its purpose and makes solidarity a deliberate act."
+    },
+    "6": {
+      "translation": [
+        "I will share adversity with you if it comes,",
+        "just as I shared your ease and abundance."
+      ],
+      "sharh": "The past gift of good company makes a claim on the present."
+    },
+    "7": {
+      "translation": [
+        "I weep with tears my regret replenishes",
+        "and turn for rest to patience with no reserves."
+      ],
+      "sharh": "The repeated word for reinforcements measures the unequal resources of grief and patience."
+    },
+    "8": {
+      "translation": [
+        "I will never allow myself a moment’s joy",
+        "when I know what grief you endure."
+      ],
+      "sharh": "Joy begins to feel like a privilege he cannot accept alone."
+    },
+    "9": {
+      "translation": [
+        "I keep sleep from visiting my eyes,",
+        "knowing you are held captive by sleeplessness."
+      ],
+      "sharh": "The man elsewhere can keep the mourner company by sharing his wakefulness."
+    },
+    "10": {
+      "translation": [
+        "You spend the night alone, weeping without help.",
+        "May God give you resignation and strength."
+      ],
+      "sharh": "Fortitude returns as a prayer for help after the opening refusal to demand it."
+    },
+    "11": {
+      "translation": [
+        "This captive, still left without a ransom,",
+        "would ransom you with himself, family and child."
+      ],
+      "sharh": "The man awaiting ransom offers to be someone else’s ransom. It is the poem’s most personal reversal."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "بِالجَلَدِ",
+      "head": "الجَلَد",
+      "root": "ج ل د",
+      "meaning": "Fortitude in the face of a loss."
+    },
+    "1.2.5": {
+      "word": "وَالفَنَدِ",
+      "head": "الفَنَد",
+      "root": "ف ن د",
+      "meaning": "Folly or error in judgment and conduct."
+    },
+    "2.2.3": {
+      "word": "مُفتَقَدٍ",
+      "head": "مُفتَقَد",
+      "root": "ف ق د",
+      "meaning": "The person who is missed. A change of one vowel in the following address gives the one who misses him."
+    },
+    "3.1.2": {
+      "word": "الرَّزِيّاتُ",
+      "head": "رَزِيّات",
+      "root": "ر ز أ",
+      "meaning": "Calamities. The plural gathers every loss into this one. Another reading is singular."
+    },
+    "6.1.3": {
+      "word": "اللَّأواءِ",
+      "head": "اللَّأواء",
+      "root": "ل أ ي",
+      "meaning": "Adversity and straitened circumstances."
+    },
+    "6.2.5": {
+      "word": "وَالرَّغَدِ",
+      "head": "رَغد",
+      "root": "ر غ د",
+      "meaning": "Ample and easy."
+    },
+    "8.2.6": {
+      "word": "كَمَدِ",
+      "head": "كَمَد",
+      "root": "ك م د",
+      "meaning": "Grief that a person carries inwardly."
+    },
+    "9.2.5": {
+      "word": "السُّهُدِ",
+      "head": "السُّهُد",
+      "root": "س ه د",
+      "meaning": "Wakefulness that holds someone through the night."
+    }
+  }
+}

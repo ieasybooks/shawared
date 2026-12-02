@@ -1,0 +1,312 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Mourned the Pilgrims, and My Enemies Said",
+  "intro": "Al-Suli says Ibn al-Mu'tazz recited this defence to him after opponents misconstrued his elegy for pilgrims. It turns from Ali’s learning and courage to Husayn’s death and the mourning of his kin. Ammar sings twenty-six verses. Al-Suli’s 27-verse account adds a verse about the Qarmatians in fifth position.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I mourned the pilgrims, and my enemies said,",
+        "“He reviled Ali and the Prophet’s household.”"
+      ],
+      "sharh": "The pilgrims’ deaths occasioned an elegy. His opponents have given that poem a hostile reading."
+    },
+    "2": {
+      "translation": [
+        "Would I eat my own flesh and drink my blood?",
+        "My people, what a strange thing to suppose."
+      ],
+      "sharh": "The Abbasid poet and Ali share a Hashimite ancestor. The charge amounts to devouring his own kin."
+    },
+    "3": {
+      "translation": [
+        "Ali, of all people, they think I hate.",
+        "They might as well have charged me with unbelief."
+      ],
+      "sharh": "Putting Ali’s name first gives the denial its force. The accusation strikes at the speaker’s faith."
+    },
+    "4": {
+      "translation": [
+        "Then may his hand give me no drink tomorrow",
+        "from the Pool, from that sweetest water."
+      ],
+      "sharh": "He stakes his hope of a drink in the next world on the truth of his denial."
+    },
+    "5": {
+      "translation": [
+        "I was reviled. Whoever among them blames me",
+        "will get neither satisfaction nor an apology."
+      ],
+      "sharh": "The passive makes the speaker the target of abuse. The longer recension gives him an active verb and names the men he reviled."
+    },
+    "6": {
+      "translation": [
+        "The dispeller of distress, the lion of battle",
+        "in the fearsome rising dust."
+      ],
+      "sharh": "The lion is easiest to recognise at the moment the dust makes it hardest to see."
+    },
+    "7": {
+      "translation": [
+        "An ocean of knowledge, the vexation of opponents,",
+        "he wrestles down any fancy that challenges him."
+      ],
+      "sharh": "The wrestling image carries the portrait from physical courage into argument."
+    },
+    "8": {
+      "translation": [
+        "He turns a tongue of eloquence in his mouth",
+        "like the throat-sac of an unbroken camel."
+      ],
+      "sharh": "The comparison evokes the force of a camel’s resonant call and the visible motion that accompanies it."
+    },
+    "9": {
+      "translation": [
+        "The first who stood in prayer",
+        "beside the pure and good one."
+      ],
+      "sharh": "The Prophet is named here by his qualities. Precedence in worship stands beside precedence in battle."
+    },
+    "10": {
+      "translation": [
+        "He was a brother to the Prophet of guidance,",
+        "singled out for that honour. Do not deny it."
+      ],
+      "sharh": "Brotherhood here is an honour conferred by the Prophet."
+    },
+    "11": {
+      "translation": [
+        "A fitting match for the best of women",
+        "from east to west."
+      ],
+      "sharh": "The bride is Fatima. The line assumes its audience will recognise her without a name."
+    },
+    "12": {
+      "translation": [
+        "The soundest of judges in decisive cases,",
+        "with the fairest and truest speech."
+      ],
+      "sharh": "Eloquent speech gains a public purpose when it gives litigants a just decision."
+    },
+    "13": {
+      "translation": [
+        "On the night of the Cave he shielded the Prophet",
+        "from dusk until the pale light of dawn."
+      ],
+      "sharh": "The cave dates the episode. The next line places Ali in the bed left behind in Mecca."
+    },
+    "14": {
+      "translation": [
+        "He lay there in the bed in his place,",
+        "his mind made up to face the worst."
+      ],
+      "sharh": "Protection takes the form of lying still through a dangerous night."
+    },
+    "15": {
+      "translation": [
+        "To Amr ibn Abd and his allies",
+        "he gave draughts of death in Yathrib."
+      ],
+      "sharh": "Yathrib is Medina. The drinking image now belongs to the defeated opponent."
+    },
+    "16": {
+      "translation": [
+        "Ask fortified Khaybar about him.",
+        "It will tell you of him and of Marhab."
+      ],
+      "sharh": "A place stands in for everyone who could recount the encounter."
+    },
+    "17": {
+      "translation": [
+        "His two grandsons have Ahmad for their grandfather.",
+        "What a grandfather and what a father are theirs."
+      ],
+      "sharh": "Hasan and Husayn link the Prophet to Ali through their mother."
+    },
+    "18": {
+      "translation": [
+        "Nothing is stranger than Husayn’s killing,",
+        "thirsty and kept away from water."
+      ],
+      "sharh": "The return to drinking gives Husayn’s thirst particular force after the promise of the Pool."
+    },
+    "19": {
+      "translation": [
+        "O lion among dogs,",
+        "torn by their teeth, your paw bloodied."
+      ],
+      "sharh": "The animal comparison separates the worth of the solitary victim from the strength of the pack."
+    },
+    "20": {
+      "translation": [
+        "His loss indeed struck terror into us",
+        "and came from where no one expected it."
+      ],
+      "sharh": "The first-person plural makes the family the speaker in the following lament."
+    },
+    "21": {
+      "translation": [
+        "How often we wept blood for him",
+        "with straight brown spears."
+      ],
+      "sharh": "The instruments of mourning unexpectedly turn out to be spears."
+    },
+    "22": {
+      "translation": [
+        "And with polished white blades",
+        "that drink whenever their stroke is tested."
+      ],
+      "sharh": "The implied object of drinking is supplied by the previous line’s bloody tears."
+    },
+    "23": {
+      "translation": [
+        "How often his name has been our rallying cry,",
+        "renewing its force against the guilty."
+      ],
+      "sharh": "A remembered name becomes a public cry as well as a private cause for grief."
+    },
+    "24": {
+      "translation": [
+        "How much black we have worn in mourning for him,",
+        "letting our hair grow down to the shoulder."
+      ],
+      "sharh": "Black clothing and uncut hair make grief visible."
+    },
+    "25": {
+      "translation": [
+        "Our lament for him is horses neighing",
+        "and bridles ringing on a mountain road."
+      ],
+      "sharh": "The listener hears a mounted company where a procession of mourners might have been."
+    },
+    "26": {
+      "translation": [
+        "Even that is little for him to receive from",
+        "his father’s people and his nearest kin."
+      ],
+      "sharh": "Kinship closes the defence. The catalogue of loyalty is still too little for the dead man."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "الحَجيجَ",
+      "head": "الحَجيج",
+      "root": "ح ج ج",
+      "meaning": "The pilgrims whose deaths prompted his earlier elegy."
+    },
+    "1.2.2": {
+      "word": "عَلِيّاً",
+      "head": "عَلِيّ",
+      "meaning": "Ali ibn Abi Talib, the Prophet’s cousin and Fatima’s husband. The speaker defends his attachment to him."
+    },
+    "4.2.2": {
+      "word": "الحَوضِ",
+      "head": "الحَوض",
+      "root": "ح و ض",
+      "meaning": "The Prophet’s pool, where people come to drink at the Resurrection."
+    },
+    "5.1.1": {
+      "word": "سُبِبتُ",
+      "head": "سُبَّ",
+      "root": "س ب ب",
+      "meaning": "I was reviled. Al-Suli’s longer version reads “I reviled”, referring back to the Qarmatians named in the preceding verse."
+    },
+    "5.2.4": {
+      "word": "مُعتِبِ",
+      "head": "مُعتِب",
+      "root": "ع ت ب",
+      "meaning": "Someone who makes amends and satisfies the complainant."
+    },
+    "8.1.4": {
+      "word": "مِقوَلاً",
+      "head": "مِقوَل",
+      "root": "ق و ل",
+      "meaning": "The tongue as the instrument of eloquence."
+    },
+    "8.2.1": {
+      "word": "كَشِقشِقَةِ",
+      "head": "شِقشِقَة",
+      "root": "ش ق ش ق",
+      "meaning": "The pouch a camel thrusts from its mouth when bellowing, an image for a forceful orator."
+    },
+    "13.1.2-3": {
+      "word": "لَيلَةِ الغارِ",
+      "head": "لَيلَةُ الغار",
+      "meaning": "“The night of the cave”, the Hijra episode in which Ali is said to have slept in the Prophet’s bed in Mecca."
+    },
+    "13.2.3": {
+      "word": "الفَلَقِ",
+      "head": "الفَلَق",
+      "root": "ف ل ق",
+      "meaning": "Daybreak, when light splits the darkness."
+    },
+    "15.1.1-3": {
+      "word": "وَعَمرو بنُ عَبدٍ",
+      "head": "عَمرُو بنُ عَبد",
+      "meaning": "Amr ibn Abd Wudd, associated in the narratives of the Trench with a duel against Ali."
+    },
+    "15.2.5": {
+      "word": "يَثرِبِ",
+      "head": "يَثرِب",
+      "meaning": "Yathrib: the old name of Medina."
+    },
+    "16.1.3": {
+      "word": "خَيبَرَ",
+      "head": "خَيبَر",
+      "meaning": "Khaybar, a fortified oasis north of Medina."
+    },
+    "16.2.4": {
+      "word": "مَرحَبِ",
+      "head": "مَرحَب",
+      "meaning": "Marhab, a warrior named in accounts of Ali at Khaybar."
+    },
+    "17.1.1": {
+      "word": "وَسِبطاهُ",
+      "head": "سِبط",
+      "root": "س ب ط",
+      "meaning": "The Prophet’s two grandsons, Hasan and Husayn, the sons of Fatima and Ali."
+    },
+    "17.1.3": {
+      "word": "أَحمَدٌ",
+      "head": "أَحمَد",
+      "meaning": "Ahmad: one of the Prophet's names."
+    },
+    "18.1.5": {
+      "word": "الحُسَينِ",
+      "head": "الحُسَين",
+      "meaning": "Al-Husayn ibn Ali: Fatima's son and al-Hasan's brother."
+    },
+    "21.2.2-3": {
+      "word": "مُثَقَّفَةِ الأَكعُبِ",
+      "head": "مُثَقَّفَةُ الأَكعُب",
+      "root": "ث ق ف",
+      "meaning": "Spears whose knotted shafts have been straightened."
+    },
+    "23.1.3": {
+      "word": "شِعارٍ",
+      "head": "شِعار",
+      "root": "ش ع ر",
+      "meaning": "A rallying cry used to recognise one’s own company."
+    },
+    "24.1.3": {
+      "word": "سَوادٍ",
+      "head": "سَواد",
+      "root": "س و د",
+      "meaning": "Black clothing worn in mourning. Black was also the Abbasid dynastic colour."
+    },
+    "25.2.2": {
+      "word": "اللُّجُمِ",
+      "head": "اللُّجُم",
+      "root": "ل ج م",
+      "meaning": "Bridles, including the iron bits held in horses’ mouths."
+    },
+    "25.2.4": {
+      "word": "مِقنَبِ",
+      "head": "مِقنَب",
+      "root": "ق ن ب",
+      "meaning": "A company of mounted warriors. Al-Suli writes miqnab (مقنب). The singer transposes the middle consonants and sings minqab (منقب)."
+    }
+  }
+}

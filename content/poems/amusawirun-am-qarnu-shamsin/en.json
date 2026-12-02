@@ -1,0 +1,251 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Is This Musawir or the Rim of the Sun?",
+  "intro": "Al-Mutanabbi opens by asking whether the approaching figure is Musawir, the sun or a lion. The capture of Ibn Yazdadh sets an experienced horseman beside an ambitious aspirant to frontier command. The uncommon dhal rhyme holds through a final compliment that reverses the opening expression of wonder.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Is this Musawir, or the sun’s first rim,",
+        "or a lion of the thicket going before the master?"
+      ],
+      "sharh": "The opening offers three ways to recognise the approaching figure, by name, by light and by courage."
+    },
+    "2": {
+      "translation": [
+        "Sheathe what you drew. You have left its edge in pieces,",
+        "and it has left men in fragments."
+      ],
+      "sharh": "Damage to the blade measures its work. Both sword and opponents bear the result."
+    },
+    "3": {
+      "translation": [
+        "Granted you smashed Ibn Yazdadh and his men,",
+        "do you suppose everyone is a son of Yazdadh?"
+      ],
+      "sharh": "The defeated enemy’s family name supplies a teasing plea for restraint."
+    },
+    "4": {
+      "translation": [
+        "Where you met them you left their faces",
+        "the backs of their heads, their livers in pieces."
+      ],
+      "sharh": "The disorientation of defeat becomes a bodily impossibility."
+    },
+    "5": {
+      "translation": [
+        "At a stand where death stood over them",
+        "and took complete possession in that narrow place."
+      ],
+      "sharh": "The repeated root of standing makes death another presence at the encounter."
+    },
+    "6": {
+      "translation": [
+        "Their lifeblood stood still until you came.",
+        "You set it flowing and gave them steel to drink."
+      ],
+      "sharh": "The steel is what they drink and what makes their own blood run."
+    },
+    "7": {
+      "translation": [
+        "Seeing you, they saw your father Muhammad",
+        "in armour and your father’s brother Muadh."
+      ],
+      "sharh": "A family likeness appears through conduct in battle."
+    },
+    "8": {
+      "translation": [
+        "Your stroke upon their necks forestalled their tongues",
+        "before they could say, “Here is the only horseman.”"
+      ],
+      "sharh": "Their unspoken tribute is supplied by the poet."
+    },
+    "9": {
+      "translation": [
+        "An inexperienced man, you came upon him like a cloud",
+        "raining death in downpour and drizzle."
+      ],
+      "sharh": "Even the lighter rain of this cloud is fatal."
+    },
+    "10": {
+      "translation": [
+        "He became your captive. You soaked his clothes in blood,",
+        "and he soaked his own thighs in urine."
+      ],
+      "sharh": "The shared verb makes the contrast between injury and fear particularly harsh."
+    },
+    "11": {
+      "translation": [
+        "The blades of Mashraf barred his paths.",
+        "He turned aside, towards neither Aleppo nor Baghdad."
+      ],
+      "sharh": "Two cities mark directions of escape closed to the prisoner."
+    },
+    "12": {
+      "translation": [
+        "He sought a frontier command, though he grew up",
+        "between Karkhaya and Kalwadha."
+      ],
+      "sharh": "The speaker treats the comfortable surroundings of his youth as poor training for a frontier command."
+    },
+    "13": {
+      "translation": [
+        "He must have counted spearpoints sweet",
+        "or mistaken them for Barni and Azadh dates."
+      ],
+      "sharh": "The names belong to choice dates. The joke makes the aspirant’s expectations edible."
+    },
+    "14": {
+      "translation": [
+        "Before you he had never met a man who, when lances crossed,",
+        "made thrusting his refuge from thrusts."
+      ],
+      "sharh": "The same word for thrusting supplies both the danger and the answer to it."
+    },
+    "15": {
+      "translation": [
+        "A man whom life and its delights do not suit",
+        "until fulfilment answers his resolve."
+      ],
+      "sharh": "The thought turns from this single victory to a habit of finishing what he undertakes."
+    },
+    "16": {
+      "translation": [
+        "So used to mail he thinks it silk in the cold",
+        "and fine gauze in the heat of noon."
+      ],
+      "sharh": "Mail takes the properties of two different fabrics to express ease in armour."
+    },
+    "17": {
+      "translation": [
+        "Marvel at your capture of him. Stranger still",
+        "would be your failing to capture his like."
+      ],
+      "sharh": "The closing compliment changes what the audience should really find surprising."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَمُساوِرٌ",
+      "head": "مُساوِر",
+      "meaning": "Musawir ibn al-Rumi, named by al-Wahidi as the man being praised."
+    },
+    "1.1.3-4": {
+      "word": "قَرنُ شَمسٍ",
+      "head": "قَرنُ شَمس",
+      "root": "ق ر ن",
+      "meaning": "The first edge or rays of the sun as it rises."
+    },
+    "2.1.1": {
+      "word": "شِم",
+      "root": "ش ي م",
+      "meaning": "Sheathe the sword that has just been drawn."
+    },
+    "2.1.6": {
+      "word": "ذُبابَهُ",
+      "head": "ذُباب",
+      "root": "ذ ب ب",
+      "meaning": "The blade’s tip or cutting edge."
+    },
+    "3.1.2-3": {
+      "word": "اِبنَ يَزداذٍ",
+      "head": "اِبنُ يَزداذ",
+      "meaning": "Ibn Yazdadh, Musawir’s opponent and captive in the poem."
+    },
+    "3.2.2": {
+      "word": "الوَرى",
+      "root": "و ر ي",
+      "meaning": "Created beings or people."
+    },
+    "4.2.3": {
+      "word": "أَفَلاذا",
+      "head": "أَفلاذ",
+      "root": "ف ل ذ",
+      "meaning": "Pieces or lobes of a liver."
+    },
+    "5.1.4": {
+      "word": "الحِمامُ",
+      "head": "الحِمام",
+      "root": "ح م م",
+      "meaning": "Death as a destined end."
+    },
+    "7.2.2": {
+      "word": "جَوشَنٍ",
+      "head": "جَوشَن",
+      "meaning": "Jawshan, a coat of armour protecting the torso."
+    },
+    "9.1.5": {
+      "word": "عارِضٍ",
+      "head": "عارِض",
+      "root": "ع ر ض",
+      "meaning": "A cloud bank appearing on the horizon."
+    },
+    "11.1.3": {
+      "word": "المَشرَفِيَّةُ",
+      "head": "المَشرَفِيّ",
+      "meaning": "Mashrafi: swords named after al-Masharif, villages on the edge of Arabia."
+    },
+    "11.2.1": {
+      "word": "فَانصاعَ",
+      "head": "اِنصاعَ",
+      "root": "ص و ع",
+      "meaning": "To wheel round and dart away."
+    },
+    "12.1.4": {
+      "word": "الثُّغورِ",
+      "head": "الثُّغور",
+      "root": "ث غ ر",
+      "meaning": "Thughur: the frontier posts facing Byzantium."
+    },
+    "12.2.3": {
+      "word": "كَرخايا",
+      "meaning": "Karkhaya, a locality or watercourse near Baghdad."
+    },
+    "12.2.5": {
+      "word": "كَلواذا",
+      "head": "كَلواذى",
+      "meaning": "Kalwadha, a place near Baghdad set against the military frontier."
+    },
+    "13.1.3": {
+      "word": "الأَسِنَّةَ",
+      "head": "سِنان",
+      "root": "س ن ن",
+      "meaning": "The iron points of spears."
+    },
+    "13.2.3": {
+      "word": "البَرنِيَّ",
+      "head": "البَرنيّ",
+      "meaning": "Barni, a variety of date."
+    },
+    "13.2.4": {
+      "word": "وَالآزاذا",
+      "head": "الآزاذ",
+      "meaning": "Azadh, another variety of Iraqi date."
+    },
+    "14.1.7": {
+      "word": "القَنا",
+      "head": "قَناة",
+      "root": "ق ن و",
+      "meaning": "Spears; the singular is qanat."
+    },
+    "14.2.2": {
+      "word": "الطِّعانَ",
+      "head": "طِعان",
+      "root": "ط ع ن",
+      "meaning": "Fighting with spears or lances."
+    },
+    "16.2.4": {
+      "word": "وَالهَواجِرِ",
+      "head": "الهَواجِر",
+      "root": "ه ج ر",
+      "meaning": "The hottest hours of midday."
+    },
+    "16.2.5": {
+      "word": "لاذا",
+      "head": "لاذ",
+      "meaning": "Ladh, a light cloth that al-Wahidi identifies as linen worn in the heat."
+    }
+  }
+}

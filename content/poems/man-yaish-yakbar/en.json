@@ -1,0 +1,130 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Whoever Lives Grows Old, and Whoever Grows Old Dies",
+  "intro": "Abu al-Atahiya compresses a lifetime into a short chain of verbs. He measures the living against earlier generations and sees their rapid activity suddenly subside. The last verse leaves the listener with a choice within reach, to say something good or to keep silent.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Whoever lives grows old, and whoever grows old dies.",
+        "Death cares little what it takes."
+      ],
+      "sharh": "The chain of verbs makes a whole lifespan pass in one breath."
+    },
+    "2": {
+      "translation": [
+        "How many generations passed before us,",
+        "and how many more have already gone."
+      ],
+      "sharh": "Repetition makes the vanished generations seem to file past in succession."
+    },
+    "3": {
+      "translation": [
+        "Deluded one, what is this youthful folly?",
+        "If you forbade yourself, you could refrain."
+      ],
+      "sharh": "The admonition appeals to a power the listener still possesses, the ability to stop."
+    },
+    "4": {
+      "translation": [
+        "Have you forgotten death and decay in your ignorance,",
+        "so your mind has turned aside and played?"
+      ],
+      "sharh": "Decay gives the abstract thought of mortality an unmistakably bodily consequence."
+    },
+    "5": {
+      "translation": [
+        "We live in a dwelling of trial and harm,",
+        "of misery, labour and hardship."
+      ],
+      "sharh": "The change to “we” includes the speaker in the condition about which he warns."
+    },
+    "6": {
+      "translation": [
+        "A lodging where a man remains unharmed",
+        "only a little while, if he remains at all."
+      ],
+      "sharh": "The qualification at the end makes even a short interval of safety uncertain."
+    },
+    "7": {
+      "translation": [
+        "A man moves swiftly about this world,",
+        "then suddenly his movements fall still."
+      ],
+      "sharh": "The cessation of movement conveys the event without naming it."
+    },
+    "8": {
+      "translation": [
+        "The world has dealt its inhabitants",
+        "the same decay and diminution it always brings."
+      ],
+      "sharh": "The world can offer its inhabitants no lasting exemption from wear."
+    },
+    "9": {
+      "translation": [
+        "The world is only provision for the journey.",
+        "However you manage to get through it, it goes by."
+      ],
+      "sharh": "A traveller asks what will carry him to his destination. That standard changes how much seems necessary."
+    },
+    "10": {
+      "translation": [
+        "May God have mercy on the one who does himself justice,",
+        "speaking a kind word or staying silent."
+      ],
+      "sharh": "After a meditation on what nobody controls, the blessing rests on a choice one can make today."
+    }
+  },
+  "words": {
+    "1.2.1": {
+      "word": "وَالمَنايا",
+      "head": "المَنايا",
+      "root": "م ن ي",
+      "meaning": "Deaths or fatal destinies; plural of maniyya."
+    },
+    "2.1.4": {
+      "word": "دَرَجَت",
+      "head": "دَرَجَ",
+      "root": "د ر ج",
+      "meaning": "Passed away, of generations."
+    },
+    "4.1.4": {
+      "word": "وَالبِلى",
+      "head": "بِلى",
+      "root": "ب ل ي",
+      "meaning": "Decay and wearing away with time."
+    },
+    "4.2.1": {
+      "word": "فَسَلَت",
+      "head": "سَلا",
+      "root": "س ل و",
+      "meaning": "Forgot or ceased to dwell on the thought of death."
+    },
+    "5.2.3": {
+      "word": "وَعَنَت",
+      "head": "عَنَت",
+      "root": "ع ن ت",
+      "meaning": "Hardship or distress."
+    },
+    "7.2.4": {
+      "word": "خَفَت",
+      "head": "خَفَتَ",
+      "root": "خ ف ت",
+      "meaning": "Fell quiet after activity, like a fading voice."
+    },
+    "9.1.4": {
+      "word": "بُلغَةٍ",
+      "head": "بُلغَة",
+      "root": "ب ل غ",
+      "meaning": "Enough provision to reach one’s destination."
+    },
+    "9.2.2": {
+      "word": "زَجَّيتَ",
+      "head": "زَجّى",
+      "root": "ز ج و",
+      "meaning": "Made do and carried on through the days."
+    }
+  }
+}

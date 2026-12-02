@@ -1,0 +1,124 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Lived on the Least That Was Lawful",
+  "intro": "Al-Ma'arri reproaches the world as a companion capable of hearing him. As his time and strength dwindle he asks her to spare a single hour for prayer. The lost kingdom at the end of the poem is youth.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I have lived on the least that was lawfully mine",
+        "and come to resemble a shadow."
+      ],
+      "sharh": "The shadow gives a bodily form to an extremely frugal life."
+    },
+    "2": {
+      "translation": [
+        "I am no friend to give you undivided affection,",
+        "and you are no friend either."
+      ],
+      "sharh": "The address to the world begins before the addressee has been named."
+    },
+    "3": {
+      "translation": [
+        "A man sometimes puts his weight",
+        "on a paralysed limb."
+      ],
+      "sharh": "The failure of what ought to support a person explains the failed friendship."
+    },
+    "4": {
+      "translation": [
+        "World, may God rebuke you,",
+        "such a mistress of coquetry."
+      ],
+      "sharh": "The reproach acknowledges that the world still has power to charm him."
+    },
+    "5": {
+      "translation": [
+        "My heart has not forgotten you,",
+        "even if people think it has."
+      ],
+      "sharh": "An ascetic appearance tells outsiders less than they suppose."
+    },
+    "6": {
+      "translation": [
+        "You have left my friends",
+        "only the smallest part of me."
+      ],
+      "sharh": "The cost of living is measured in how little of him is left for other people."
+    },
+    "7": {
+      "translation": [
+        "Yesterday you carried off a part of me.",
+        "Tomorrow all of me will go."
+      ],
+      "sharh": "Each day’s loss is an instalment of the final one."
+    },
+    "8": {
+      "translation": [
+        "My hours are yours, so release me",
+        "when I rise to pray."
+      ],
+      "sharh": "The world is treated as a creditor from whom he asks a brief release."
+    },
+    "9": {
+      "translation": [
+        "Leave me one hour within you",
+        "for my Lord, the most exalted."
+      ],
+      "sharh": "He can set aside time for worship only while still living in the world he addresses."
+    },
+    "10": {
+      "translation": [
+        "Youth is a kingdom, and one may weep",
+        "over a kingdom that has passed away."
+      ],
+      "sharh": "The comparison allows the ascetic to admit the scale of what age has taken."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "حِلِّ",
+      "head": "حِلّ",
+      "root": "ح ل ل",
+      "meaning": "What one may lawfully live on, in this verse the smallest such allowance."
+    },
+    "2.1.2": {
+      "word": "بِالخِلِّ",
+      "head": "الخِلّ",
+      "root": "خ ل ل",
+      "meaning": "An intimate friend. The implied companion is the world."
+    },
+    "4.1.3": {
+      "word": "لَحاكِ",
+      "head": "لَحا",
+      "root": "ل ح ي",
+      "meaning": "A curse calling disgrace upon the person addressed."
+    },
+    "4.2.3": {
+      "word": "دَلِّ",
+      "head": "دَلّ",
+      "root": "د ل ل",
+      "meaning": "Coquetry shown by someone confident of another’s affection."
+    },
+    "5.1.3": {
+      "word": "خَلَدي",
+      "head": "خَلَد",
+      "root": "خ ل د",
+      "meaning": "The inward mind or heart."
+    },
+    "7.1.2": {
+      "word": "أَودَيتِ",
+      "head": "أَودى",
+      "root": "و د ي",
+      "meaning": "Carried off a portion of his life or strength."
+    },
+    "10.1.1": {
+      "word": "وَالصِّبا",
+      "head": "الصِّبا",
+      "root": "ص ب و",
+      "meaning": "Youth imagined as a kingdom slipping from its possessor."
+    }
+  }
+}

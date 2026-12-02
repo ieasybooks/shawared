@@ -1,0 +1,217 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Memory Keeps Me Awake at Night",
+  "intro": "Al-Khansa' remembers her brother Sakhr as the man to whom a guest, a frightened stranger or a wronged neighbour could turn. Both sunrise and sunset recall him, and the sight of other women in mourning becomes her only consolation. Zuhayr ibn Khalid sings the fifteen-verse version and repeats the last half-line.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Memory keeps me awake at night.",
+        "By morning my sickness has returned in full."
+      ],
+      "sharh": "Grief has the course of an illness. A night spent remembering brings on a fresh attack by morning."
+    },
+    "2": {
+      "translation": [
+        "For Sakhr. What young man was his equal",
+        "on a day of hardship and sudden spear thrusts?"
+      ],
+      "sharh": "Only now does she name her brother. His worth shows when danger leaves no time to prepare."
+    },
+    "3": {
+      "translation": [
+        "Or to face a stubborn adversary who oversteps,",
+        "and win a wronged man's right by force?"
+      ],
+      "sharh": "His strength also belongs in a dispute. Someone without the power to recover a claim could turn to him."
+    },
+    "4": {
+      "translation": [
+        "I have never seen his loss among the jinn,",
+        "nor such a loss among humankind."
+      ],
+      "sharh": "She searches both the visible and invisible worlds for a loss to set beside her own."
+    },
+    "5": {
+      "translation": [
+        "Who had greater strength against the turns of time,",
+        "or judged hard matters with a clearer mind?"
+      ],
+      "sharh": "Endurance and judgement go together. He could withstand a crisis and still see clearly enough to settle it."
+    },
+    "6": {
+      "translation": [
+        "A guest knocking at night, or a man seeking refuge,",
+        "whose heart starts at every sound,"
+      ],
+      "sharh": "The frightened traveller listens for pursuit. The sentence pauses with him still outside the host’s protection."
+    },
+    "7": {
+      "translation": [
+        "he welcomed and made safe, till by evening",
+        "his mind was free of every trouble."
+      ],
+      "sharh": "The preceding verse’s anxious guest can hear the same sounds in peace once Sakhr has taken him in."
+    },
+    "8": {
+      "translation": [
+        "The sunrise makes me think of Sakhr.",
+        "I remember him at every setting of the sun."
+      ],
+      "sharh": "The two ends of a day give remembrance a rhythm that will continue for as long as she lives."
+    },
+    "9": {
+      "translation": [
+        "If so many round me did not weep",
+        "for their brothers, I would take my life."
+      ],
+      "sharh": "Other mourners give her a reason to endure. The intensity of the confession makes that company matter."
+    },
+    "10": {
+      "translation": [
+        "I keep seeing a mother frantic with loss,",
+        "a woman wailing over her day of misfortune."
+      ],
+      "sharh": "Consolation takes the form of particular women she can see, each with a day of disaster of her own."
+    },
+    "11": {
+      "translation": [
+        "I see her distracted, weeping for a brother",
+        "the evening he was lost, or the day after."
+      ],
+      "sharh": "She can date the other woman’s sorrow almost to the evening it began."
+    },
+    "12": {
+      "translation": [
+        "Those they mourn are hardly my brother's equal,",
+        "yet their example consoles me for him."
+      ],
+      "sharh": "What she can share with the others is the work of mourning. Her attachment to Sakhr remains singular."
+    },
+    "13": {
+      "translation": [
+        "By God, I shall remember you until",
+        "my life leaves me and my grave is dug."
+      ],
+      "sharh": "The brother she has described becomes the person she addresses. Her own burial sets the limit of her pledge."
+    },
+    "14": {
+      "translation": [
+        "The day I parted from Sakhr, Abu Hassan,",
+        "I said farewell to my pleasures and my company."
+      ],
+      "sharh": "His family name, Abu Hassan, brings him close again. His death emptied the pleasures that once gave shape to her day."
+    },
+    "15": {
+      "translation": [
+        "How I grieve for him, and how my mother grieves.",
+        "Does he spend both morning and evening in the grave?"
+      ],
+      "sharh": "The morning and evening that mark her memories above ground also pass over the single place where he lies."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "يُؤَرِّقُني",
+      "head": "أَرَّقَ",
+      "root": "أ ر ق",
+      "meaning": "Keeps me awake and prevents sleep."
+    },
+    "1.2.5": {
+      "word": "نُكسِ",
+      "head": "نُكس",
+      "root": "ن ك س",
+      "meaning": "A relapse or fresh return of distress."
+    },
+    "2.1.2": {
+      "word": "صَخرٍ",
+      "head": "صَخر",
+      "meaning": "Sakhr ibn Amr of Sulaym, al-Khansa'’s brother and the subject of the elegy."
+    },
+    "2.2.2": {
+      "word": "كَريهَةٍ",
+      "head": "كَريهَة",
+      "root": "ك ر ه",
+      "meaning": "A battle or perilous encounter."
+    },
+    "2.2.4": {
+      "word": "حِلسِ",
+      "head": "حِلس",
+      "root": "ح ل س",
+      "meaning": "Something that clings, like a camel’s saddle cloth. The fighting persists."
+    },
+    "3.1.2": {
+      "word": "الأَلَدِّ",
+      "head": "الأَلَدّ",
+      "root": "ل د د",
+      "meaning": "Tenacious or formidable in argument."
+    },
+    "4.1.4": {
+      "word": "رُزءاً",
+      "head": "رُزء",
+      "root": "ر ز أ",
+      "meaning": "A grievous loss, especially the loss of someone dear."
+    },
+    "5.1.3": {
+      "word": "صُروفِ",
+      "head": "صُروف",
+      "root": "ص ر ف",
+      "meaning": "The turns and changes of fortune."
+    },
+    "5.1.5": {
+      "word": "أَيداً",
+      "head": "أَيد",
+      "root": "أ ي د",
+      "meaning": "Strength to withstand reversals."
+    },
+    "5.2.3": {
+      "word": "الخُطوبِ",
+      "head": "الخُطوب",
+      "root": "خ ط ب",
+      "meaning": "Grave events and difficult crises."
+    },
+    "5.2.5": {
+      "word": "لَبسِ",
+      "head": "لَبَسَ",
+      "root": "ل ب س",
+      "meaning": "To mix things up or confound them."
+    },
+    "6.1.2": {
+      "word": "طارِقٍ",
+      "head": "طارِق",
+      "root": "ط ر ق",
+      "meaning": "A visitor arriving by night."
+    },
+    "10.1.5": {
+      "word": "عَجولاً",
+      "head": "عَجول",
+      "root": "ع ج ل",
+      "meaning": "A bereaved mother. The word also describes a she-camel that has lost her calf."
+    },
+    "12.2.4": {
+      "word": "بِالتَّأَسّي",
+      "head": "تَأَسٍّ",
+      "root": "أ س و",
+      "meaning": "Finding consolation through others' losses and learning endurance from them."
+    },
+    "13.2.2": {
+      "word": "مُهجَتي",
+      "head": "مُهجَة",
+      "root": "م ه ج",
+      "meaning": "Muhja: life, heart's blood."
+    },
+    "13.2.4": {
+      "word": "رَمسي",
+      "head": "رَمس",
+      "root": "ر م س",
+      "meaning": "A grave and the earth heaped over it."
+    },
+    "14.2.1-2": {
+      "word": "أَبي حَسّانَ",
+      "head": "أَبو حَسّان",
+      "meaning": "Abu Hassan, Sakhr’s kunya."
+    }
+  }
+}

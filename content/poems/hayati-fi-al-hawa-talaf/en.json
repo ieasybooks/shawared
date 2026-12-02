@@ -1,0 +1,117 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Life in Love Is a Wasting Away",
+  "intro": "Mahmud Sami al-Barudi moves from a sleepless night to the image of a horseman who can make a battlefield open before him. The soldier’s courage gives him no advantage in a dispute with love. The poem closes with the predicament of seeking justice from a power that is also one’s opponent.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My life in love is a wasting away,",
+        "and my fortunes in it change."
+      ],
+      "sharh": "His condition can change in many ways and still consume him."
+    },
+    "2": {
+      "translation": [
+        "I spend the night dejected,",
+        "my heart trembling within my ribs."
+      ],
+      "sharh": "The verb gives dejection a nervous physical motion."
+    },
+    "3": {
+      "translation": [
+        "All my sleep is wakefulness,",
+        "all my living regret."
+      ],
+      "sharh": "Two short sentences replace ordinary life with the emotions that have taken it over."
+    },
+    "4": {
+      "translation": [
+        "The longing and sorrow I conceal",
+        "are greater than all I can describe."
+      ],
+      "sharh": "The description becomes evidence only of its own limits."
+    },
+    "5": {
+      "translation": [
+        "Is there a companion who will pity",
+        "what I endure and turn to me?"
+      ],
+      "sharh": "The appeal makes space for another person in what has been a solitary lament."
+    },
+    "6": {
+      "translation": [
+        "Shall love kill me unjustly",
+        "when no one among men can take my place?"
+      ],
+      "sharh": "Pride interrupts the plea and prepares the image of the cavalryman."
+    },
+    "7": {
+      "translation": [
+        "Grant that I am a horseman in battle,",
+        "that I enter it and it parts before me."
+      ],
+      "sharh": "The soldier’s confidence is granted in full before love puts it to the test."
+    },
+    "8": {
+      "translation": [
+        "Is love not a sovereign",
+        "before whom all creation trembles?"
+      ],
+      "sharh": "The power against him now exceeds the scale of any battlefield."
+    },
+    "9": {
+      "translation": [
+        "If love itself is my opponent,",
+        "tell me how I am to obtain justice."
+      ],
+      "sharh": "The last difficulty is judicial. Love is both sovereign and opponent, leaving him no court of appeal."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "تَلَفُ",
+      "head": "تَلَف",
+      "root": "ت ل ف",
+      "meaning": "Ruin or loss, here the condition of a life spent in love."
+    },
+    "2.2.3": {
+      "word": "الحَشا",
+      "head": "حَشا",
+      "root": "ح ش و",
+      "meaning": "The body’s inner parts, imagined as the seat of emotion."
+    },
+    "2.2.4": {
+      "word": "يَجِفُ",
+      "head": "وَجَف",
+      "root": "و ج ف",
+      "meaning": "Trembles or beats with fear, from wajafa; not “dries up”."
+    },
+    "5.1.4": {
+      "word": "يَرثي",
+      "head": "رَثى",
+      "root": "ر ث ي",
+      "meaning": "Feels pity for someone still alive."
+    },
+    "6.2.5": {
+      "word": "خَلَفُ",
+      "head": "خَلَف",
+      "root": "خ ل ف",
+      "meaning": "Someone who could take his place."
+    },
+    "9.1.4": {
+      "word": "خَصمي",
+      "head": "خَصم",
+      "root": "خ ص م",
+      "meaning": "His opponent in a legal dispute, a role given to love itself."
+    },
+    "9.2.4": {
+      "word": "أَنتَصِفُ",
+      "head": "اِنتَصَفَ",
+      "root": "ن ص ف",
+      "meaning": "Obtain redress from the one who has wronged me."
+    }
+  }
+}

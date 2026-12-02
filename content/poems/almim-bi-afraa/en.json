@@ -1,0 +1,161 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Call on Afra', Your Companions Have Set Out",
+  "intro": "Umar ibn Abi Rabi'a sends a companion to ask after Afra' before the party leaves. The freshness of her smile occasions a sequence of comparisons drawn from rainwater, perfume and wine. At the point of parting Afra' gets the final word and addresses Umar by name.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Call on Afra' now your companions are up early.",
+        "Ask them whether there is still hope of seeing her today."
+      ],
+      "sharh": "The party’s early departure gives the enquiry a time limit. The whole poem grows from the wish for a visit."
+    },
+    "2": {
+      "translation": [
+        "How I long for Afra', when the place she stays is near.",
+        "I care little whether people blame or excuse me."
+      ],
+      "sharh": "When proximity makes a meeting possible, the judgement of observers loses its hold."
+    },
+    "3": {
+      "translation": [
+        "And if a distant land carries her away,",
+        "neither love nor our desire is spent."
+      ],
+      "sharh": "The road may end the visits without bringing the desire for them to any conclusion."
+    },
+    "4": {
+      "translation": [
+        "A young woman slender above, when she turns away",
+        "she nearly breaks in two under the weight of her hips."
+      ],
+      "sharh": "The portrait begins in motion. The turn brings out the contrast between the two parts of the figure."
+    },
+    "5": {
+      "translation": [
+        "She smiles to show fine-edged teeth, sweet as honey,",
+        "set slightly apart, gleaming with delicate ridges."
+      ],
+      "sharh": "The physical detail of the teeth supplies a bridge from visible beauty to imagined taste."
+    },
+    "6": {
+      "translation": [
+        "When I visit after dark her mouth is like",
+        "wine from Baysan or a vintage aged at Jadar,"
+      ],
+      "sharh": "The two place names give the imagined vintage a particular provenance."
+    },
+    "7": {
+      "translation": [
+        "mixed with rain that slipped off smooth stones,",
+        "bright water untouched by any cloudiness."
+      ],
+      "sharh": "Water runs straight from cloud to stone. Its clarity is part of the taste he imagines."
+    },
+    "8": {
+      "translation": [
+        "Dark ambergris ground fine is mixed in,",
+        "with ginger and sweet boughs stirred at dawn."
+      ],
+      "sharh": "Ambergris and spice deepen the sensation, then a tree releases its scent into the early air."
+    },
+    "9": {
+      "translation": [
+        "Dark-eyed, round of calf, a full-grown beauty,",
+        "with no excess of height or shortness in her form."
+      ],
+      "sharh": "After an elaborate imagined drink, the gaze returns to the proportion of the whole figure."
+    },
+    "10": {
+      "translation": [
+        "Like the sun appearing on its fortunate day,",
+        "a pearl polished for sale, or the moon."
+      ],
+      "sharh": "The pearl being prepared for a buyer introduces a human hand between the two celestial images."
+    },
+    "11": {
+      "translation": [
+        "Once she knew I was leaving she said,",
+        "“Umar, I wish I had died before today.”"
+      ],
+      "sharh": "The admired woman at last speaks. By naming Umar she turns a long description into a remembered exchange."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "بِعَفراءَ",
+      "head": "عَفراء",
+      "meaning": "Afra', the woman to whom the speaker sends his companion and whose words close the poem."
+    },
+    "2.1.1": {
+      "word": "واهاً",
+      "meaning": "An exclamation of admiration or delight."
+    },
+    "3.2.6": {
+      "word": "الوَطَرُ",
+      "head": "الوَطَر",
+      "root": "و ط ر",
+      "meaning": "A desire waiting for fulfilment."
+    },
+    "4.1.1": {
+      "word": "خَودٌ",
+      "head": "خَود",
+      "root": "خ و د",
+      "meaning": "A beautiful, soft-skinned young woman."
+    },
+    "4.1.2": {
+      "word": "مُهَفهَفَةُ",
+      "head": "مُهَفهَفَة",
+      "root": "ه ف ه ف",
+      "meaning": "Slender-waisted and delicately built."
+    },
+    "4.2.5": {
+      "word": "تَنبَتِرُ",
+      "head": "اِنبَتَرَ",
+      "root": "ب ت ر",
+      "meaning": "Break in two. The poet exaggerates the contrast between her slender waist and the weight of her hips."
+    },
+    "5.1.4": {
+      "word": "غُروبٍ",
+      "head": "غُروب",
+      "root": "غ ر ب",
+      "meaning": "The bright, sharply defined edges of the teeth."
+    },
+    "5.2.5": {
+      "word": "أُشُرُ",
+      "head": "أُشُر",
+      "root": "أ ش ر",
+      "meaning": "Fine ridges or serrations along the teeth."
+    },
+    "6.2.2": {
+      "word": "بِبَيسانَ",
+      "head": "بَيسان",
+      "meaning": "Baysan, a town in the Jordan Valley associated with vineyards."
+    },
+    "6.2.6": {
+      "word": "جَدَرُ",
+      "head": "جَدَر",
+      "meaning": "Jadar, a place named for the wine aged there."
+    },
+    "7.1.6": {
+      "word": "رَصَفٍ",
+      "head": "رَصَف",
+      "root": "ر ص ف",
+      "meaning": "Stones laid close together over which clear rainwater runs."
+    },
+    "8.2.2": {
+      "word": "وَرَندٌ",
+      "head": "رَند",
+      "root": "ر ن د",
+      "meaning": "A fragrant tree, often identified with laurel."
+    },
+    "9.1.4": {
+      "word": "بَهكَنَةٌ",
+      "head": "بَهكَنَة",
+      "meaning": "Full-bodied and soft."
+    }
+  }
+}

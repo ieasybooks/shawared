@@ -1,0 +1,206 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Among Us Are Clans Who Never Built for Their People",
+  "intro": "Al-Afwah al-Awdi addresses clans whose choice of leaders is undoing their work. The ruined peoples of old give way to the familiar sight of a tent, which needs poles, pegs and an occupant. His argument about public life ends with the private cost of leaving his kin.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "We have clansmen who built nothing for their people.",
+        "When their people built, they came back to spoil it."
+      ],
+      "sharh": "Building gives the complaint a concrete shape. The damage comes from inside the community."
+    },
+    "2": {
+      "translation": [
+        "They find no right course and heed no guide.",
+        "Error unites them and folly is their meeting place."
+      ],
+      "sharh": "He imagines folly as the one appointment at which all these men reliably appear."
+    },
+    "3": {
+      "translation": [
+        "They were like Luqaym among his kin",
+        "when Ad perished through what it had done."
+      ],
+      "sharh": "Luqaym and the lost people of Ad give present misconduct a history with a known ending."
+    },
+    "4": {
+      "translation": [
+        "Or like Qudar after him, when people followed",
+        "his disastrous course and vanished."
+      ],
+      "sharh": "Qudar brings to mind the slaying of the she-camel of Thamud. His followers shared the consequences."
+    },
+    "5": {
+      "translation": [
+        "A house cannot go up without poles,",
+        "and poles are useless unless the pegs hold fast."
+      ],
+      "sharh": "A tent pole only works because taut ropes and fixed pegs support it. Leadership depends on people whose work is less visible."
+    },
+    "6": {
+      "translation": [
+        "Bring pegs and poles together with someone to live there,",
+        "and they accomplish what they set out to do."
+      ],
+      "sharh": "The tent comes into its own when someone can inhabit it. Each member contributes to a purpose they share."
+    },
+    "7": {
+      "translation": [
+        "Gather men of standing together",
+        "and a wise hand can bring their affairs under control."
+      ],
+      "sharh": "The hunting image adds skill to inherited standing. Bringing capable people together still takes judgement."
+    },
+    "8": {
+      "translation": [
+        "People cannot thrive in disorder without leaders,",
+        "nor can they have leaders if their fools take charge."
+      ],
+      "sharh": "The second half puts a condition on the first. Installing a fool in authority leaves the disorder in place."
+    },
+    "9": {
+      "translation": [
+        "Affairs prosper while sound heads attend to them.",
+        "When those withdraw, the wicked take the reins."
+      ],
+      "sharh": "When those with judgement step away, someone else takes hold of the reins. Withdrawal has public consequences."
+    },
+    "10": {
+      "translation": [
+        "When the foremost men manage their people's affairs,",
+        "their common strength grows, and so do they."
+      ],
+      "sharh": "Good leadership shows in the capacity of the whole community to grow."
+    },
+    "11": {
+      "translation": [
+        "One sign of error is to see them at decision time",
+        "with tails where shoulders ought to be."
+      ],
+      "sharh": "Shoulders bear weight. Giving that place to a tail makes a council’s misplaced authority visible."
+    },
+    "12": {
+      "translation": [
+        "How can you find your way among people",
+        "shackled and chained away from sound judgement?"
+      ],
+      "sharh": "Bad habits have become physical restraints. The speaker begins to see his own position among them as untenable."
+    },
+    "13": {
+      "translation": [
+        "In folly they handed their reins to men astray.",
+        "Now every one is led by error's ropes."
+      ],
+      "sharh": "Those now tied up first gave the reins away themselves. The change from an act to a condition is the sting."
+    },
+    "14": {
+      "translation": [
+        "It is time to go to a people, however distant,",
+        "where a man seeking a home finds decency and guidance."
+      ],
+      "sharh": "The search for a new camp is also a search for people with whom sound judgement can find a home."
+    },
+    "15": {
+      "translation": [
+        "I shall put the breadth of the earth between us,",
+        "however close our blood and birth."
+      ],
+      "sharh": "Geographical distance becomes a deliberate answer to the obligations of kinship."
+    },
+    "16": {
+      "translation": [
+        "For a man with eyes, escape from the blaze of error",
+        "lies in putting distance upon distance behind him."
+      ],
+      "sharh": "The repeated word for getting away sounds like further steps from a fire."
+    },
+    "17": {
+      "translation": [
+        "Answer goodness with goodness and yours increases.",
+        "Of evil, a very little more is quite enough."
+      ],
+      "sharh": "The closing maxim offers a practical measure for choosing the company he will keep."
+    }
+  },
+  "words": {
+    "3.1.3": {
+      "word": "لُقَيمٍ",
+      "head": "لُقَيم",
+      "meaning": "Luqaym, a figure in the traditions about Ad."
+    },
+    "3.2.6": {
+      "word": "عادُ",
+      "head": "عاد",
+      "meaning": "Ad, an ancient Arabian people named to convey immense age."
+    },
+    "4.1.3": {
+      "word": "كَقُدارٍ",
+      "head": "قُدار",
+      "meaning": "Qudar ibn Salif, traditionally named as the man who hamstrung the she-camel of Thamud."
+    },
+    "4.2.2": {
+      "word": "الغِوايَةِ",
+      "head": "غَوايَة",
+      "root": "غ و ي",
+      "meaning": "Straying from sound judgement into folly or dissipation."
+    },
+    "5.1.6": {
+      "word": "عَمَدٌ",
+      "head": "عَمد",
+      "root": "ع م د",
+      "meaning": "Deliberate intent, rather than chance."
+    },
+    "7.1.5": {
+      "word": "حَسَبٍ",
+      "head": "حَسَب",
+      "root": "ح س ب",
+      "meaning": "Honour measured by a person’s deeds and ancestral standing."
+    },
+    "8.1.6": {
+      "word": "سَراةَ",
+      "head": "سَراة",
+      "root": "س ر و",
+      "meaning": "The leading men of a people."
+    },
+    "11.1.1": {
+      "word": "أَمارَةُ",
+      "head": "أَمارَة",
+      "root": "أ م ر",
+      "meaning": "A sign or indication."
+    },
+    "11.1.2": {
+      "word": "الغَيِّ",
+      "head": "غَيّ",
+      "root": "غ و ي",
+      "meaning": "Error in judgement and conduct."
+    },
+    "11.2.4": {
+      "word": "أَكتادُ",
+      "head": "أَكتاد",
+      "root": "ك ت د",
+      "meaning": "The upper backs or withers. Tails occupying their place suggest an inversion of rank."
+    },
+    "12.2.4": {
+      "word": "أَغلالٌ",
+      "head": "غُلّ",
+      "root": "غ ل ل",
+      "meaning": "Fetters or an iron collar used in binding someone."
+    },
+    "13.1.4": {
+      "word": "مَقادَتَهُم",
+      "head": "مَقادَة",
+      "root": "ق و د",
+      "meaning": "The reins of leadership over the group."
+    },
+    "16.2.2": {
+      "word": "أَجَّةِ",
+      "head": "أَجَّة",
+      "root": "أ ج ج",
+      "meaning": "A blaze, an image for the heat of collective folly."
+    }
+  }
+}
