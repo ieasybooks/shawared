@@ -7,8 +7,9 @@ shawared.com is the Expo app's web export, every page rendered ahead of time in 
 | Command | For | Audio |
 | --- | --- | --- |
 | `bun run web:build`, then `bun run web:serve` | Looking at the site on the tailnet, through Caddy on port 8090 | The recordings in `media/audio`, copied into the export |
+| `bun run web:build:smoke`, then `bun run test:smoke` | CI builds Expo's production server bundle and serves the three sampled pages on demand | One public recording on `audio.shawared.com` |
 | `bun run web:build:test`, then `bun run test:release` | The browser and hosting tests, against the export as Cloudflare serves it (`wrangler dev` on 8787) | Silent stand-ins of each recording's length (`scripts/test-audio.ts`), on 127.0.0.1:8788, which answers Range requests as `audio.shawared.com` does and `wrangler dev` doesn't |
-| `bun run web:build:release`, then `bun run deploy:check` | What deploys, and Wrangler's dry run of the upload | None in the export: the pages play `audio.shawared.com` |
+| `bun run deploy:check` | Build the full release and run Wrangler's deployment dry run | The pages play recordings from `audio.shawared.com` |
 
 The exports (`export:web` and `export:web:clean` in `apps/app`) render the pages in two steps. Expo builds the app's server build into `apps/app/dist-server`: the browser's files, the page renderer (`_expo/server/render.js`) and each route's loader, built once. `app.config.ts` asks for it (web.output `"server"`) when `SHAWARED_WEB_EXPORT=1`; the dev server keeps app.json's `"static"`. Then `scripts/prerender.ts` runs the renderer for every page, six at a time, with the calls, options and loader data Expo's static export uses, writes each page and its loader's data among the browser's files, and moves them to `apps/app/dist`. A build renders once: its browser's files become the site, so running `prerender.ts` on it again stops before writing anything, and the site stays as it is. Expo's own static export starts every page at once and bundles and runs a route's loader again for each page, about 20 MB a page ([expo/expo#54288](https://github.com/expo/expo/issues/54288)): from 381 poems it ran out of the 4 GB a Node heap has on GitHub's runners. The two steps take about 1.5 minutes and 2.5 GB at 435 poems, and the pages hold about 55 MB of live heap however many there are. The pages are the static export's, without the copies it adds under group names (`(tabs)/poets.html`) and the pages it renders for a dynamic route's own name (`poems/[id].html`), which no address reaches.
 
@@ -60,7 +61,7 @@ It uploads each recording whose key isn't in the bucket yet, with `Content-Type:
 
 ## Checks
 
-`.github/workflows/check.yml` runs on pull requests, and on each commit pushed to main before it deploys: `bun run check`, the test build and `bun run test:release`, and the release build with `bun run deploy:check`.
+`.github/workflows/check.yml` runs `bun run check` on pull requests and on the merged commit before deployment. It then builds one production web bundle in `apps/app/.expo/smoke`. The smoke test opens the Arabic home page and one poem in Arabic and English, checks the published verse data and requests the first byte of its public recording. It selects a changed poem with audio when available, falling back to the newest recorded poem. The deployment workflow builds the complete static site into `apps/app/dist`.
 
 ## Deploys
 
@@ -69,7 +70,7 @@ Each commit pushed to main deploys once its checks pass. When a release pull req
 1. gets `SHAWARED_WEB_DEPLOY_TOKEN` from the vault, a token that can deploy the `shawared-web` Worker and nothing else;
 2. compares the commit with the one live (`scripts/deploy-order.ts`);
 3. checks `audio.shawared.com` serves every recording (`audio:verify`), builds the release, and deploys it with `wrangler deploy --message <commit> --tag <its first 12 digits>`;
-4. checks shawared.com serves it (`scripts/check-live.ts`).
+4. runs `scripts/check-live.ts --sample` against five live targets including the home page for its build scripts, the published catalog, the newest recorded poem in Arabic and English, and its recording. Deployment retries while a location catches up.
 
 The site only moves forward along main. Each deploy records its full commit SHA as its Worker version's message, and `deploy-order.ts` reads the commit of the version serving all of the site's traffic, then asks GitHub how the new commit compares:
 
@@ -82,7 +83,7 @@ The site only moves forward along main. Each deploy records its full commit SHA 
 
 Deploys wait for each other in one queue (`queue: max`, up to 100) from reading the live commit to checking the site, so none can go live in between. GitHub starts queued runs roughly in order but doesn't promise it, so a commit that waited behind a newer one is skipped instead of putting the site back.
 
-`check-live.ts` checks that the home page loads the new build's scripts, then that the sitemap, the published catalog and the app-links files are this build's, every address in the sitemap answers in its language without a redirect, a poem's loader is JSON, a hashed script is cached as immutable, an unknown address is a 404, and the recording a poem page links plays from `audio.shawared.com`. A deploy takes a few seconds to reach every location, and one that changes no script looks like the last until it has, so while the scripts and then anything else are off, it asks again every 10 seconds, for up to two minutes each.
+For a full audit, run `bun scripts/check-live.ts` against the completed release build. It also verifies the sitemap and app-links files, all sitemap addresses, a poem's loader, a hashed script's cache headers and the 404 response.
 
 ### Who deploys
 

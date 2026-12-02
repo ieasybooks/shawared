@@ -22,7 +22,8 @@ Run through mise so bun, node and caddy match `mise.toml`: `mise exec -- bun run
 - `bun run check` – content check, typecheck, unit tests.
 - `bun run test:e2e` – Playwright against the dev server; `BASE_URL=http://localhost:8090` tests the production build instead. Includes the overlap audit (`tests/typography.spec.ts`).
 - `bun run web:build`, then `bun run web:serve` – every page rendered ahead of time, in both languages, plus the sitemap, served through Caddy on port 8090.
-- `bun run web:build:test`, then `bun run test:release` – the browser tests and the hosting tests against the export as Cloudflare serves it, with silent stand-ins for the recordings. CI runs these ([docs/web-deployment.md](docs/web-deployment.md)).
+- `bun run web:build:smoke`, then `bun run test:smoke` – CI builds the production web bundle once and checks the Arabic home page, one recorded poem in Arabic and English, its verse data and its public audio.
+- `bun run web:build:test`, then `bun run test:release` – the full browser and hosting suite against the Cloudflare export, with silent stand-ins for the recordings ([docs/web-deployment.md](docs/web-deployment.md)).
 - `bun run deploy:check` – the release build (audio from `audio.shawared.com`) and Wrangler's dry run of its deploy.
 - Each commit pushed to main deploys to shawared.com once its checks pass, and only moves the site forward along main ([docs/web-deployment.md](docs/web-deployment.md#deploys)).
 - `bun run store:check`, `bun run store:screenshots` – the stores' listing (`apps/app/store`): its check, and its images redrawn from the test build. `bun run fastlane:check` loads the release lanes.
