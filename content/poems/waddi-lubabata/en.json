@@ -1,0 +1,154 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Bid Lubaba Farewell Before You Leave",
+  "intro": "Umar ibn Abi Rabi'a asks his companions for a chance to bid Lubaba farewell. One answers him directly, the watchers fall asleep, and the lovers at last come face to face. Her final movement towards him leaves open how much she means to grant.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Bid Lubaba farewell before you set off.",
+        "Ask her. At the very least you can ask."
+      ],
+      "sharh": "The insistence on asking betrays how little certainty the lover has of a favourable answer."
+    },
+    "2": {
+      "translation": [
+        "Stay one night, by your life, and give it time.",
+        "Perhaps what she has withheld may yet be given."
+      ],
+      "sharh": "A tiny change to the journey might change the meaning of the whole visit."
+    },
+    "3": {
+      "translation": [
+        "He said, “Decide as you like. We will not dispute",
+        "what you desire, for we are in no hurry."
+      ],
+      "sharh": "A second voice turns a solitary wish into an actual opportunity."
+    },
+    "4": {
+      "translation": [
+        "We do not mind, if you attain your object,",
+        "whether the mounts stay hobbled by night or by day."
+      ],
+      "sharh": "The hobbled riding animals translate an offer of time into a practical arrangement."
+    },
+    "5": {
+      "translation": [
+        "We are repaying favours you used to do us.",
+        "It is a debt we are bound to discharge.”"
+      ],
+      "sharh": "The companions remember earlier kindnesses. Their delay pays a social debt."
+    },
+    "6": {
+      "translation": [
+        "When night finally drew its darkness about us",
+        "I watched for the enemy to forget to inform,"
+      ],
+      "sharh": "The threat is a report, so the watch concerns other people’s attention."
+    },
+    "7": {
+      "translation": [
+        "and sleep wedded those we feared,",
+        "and drowsiness struck their doorkeeper senseless,"
+      ],
+      "sharh": "Sleep itself becomes the lovers’ ally and takes charge of the door."
+    },
+    "8": {
+      "translation": [
+        "she came out swaying in her clothes like",
+        "a snake gliding down a bank of loose sand."
+      ],
+      "sharh": "The comparison describes a supple, nearly soundless emergence."
+    },
+    "9": {
+      "translation": [
+        "The lifted veil disclosed a conspicuous white cloud,",
+        "so bright that the eye could scarcely look long."
+      ],
+      "sharh": "The face is both revealed and too brilliant to look at directly."
+    },
+    "10": {
+      "translation": [
+        "I greeted her when we met. Her face lit up",
+        "to greet me as she saw me coming."
+      ],
+      "sharh": "The singer gives the beloved an answering greeting to match the poet's own."
+    },
+    "11": {
+      "translation": [
+        "I stayed, working on her with words that,",
+        "cast like a charm on a wary creature, would bring it down."
+      ],
+      "sharh": "Words are the lover’s charm. The final line will measure their actual power."
+    },
+    "12": {
+      "translation": [
+        "She draws near and raises hope, then her own resolve",
+        "withholds the gift and will not let the bond come loose."
+      ],
+      "sharh": "The hoped-for outcome remains hers to grant or withhold, even after the night’s obstacles have fallen away."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "لُبابَةَ",
+      "head": "لُبابَة",
+      "meaning": "Lubaba, the woman he hopes to see before setting out."
+    },
+    "3.1.2": {
+      "word": "اِئتَمِر",
+      "head": "اِئتَمَرَ",
+      "root": "أ م ر",
+      "meaning": "Go by your own counsel and choose for yourself."
+    },
+    "4.2.5": {
+      "word": "المَطِيُّ",
+      "head": "المَطِيّ",
+      "root": "م ط و",
+      "meaning": "Camels saddled for riding."
+    },
+    "4.2.6": {
+      "word": "مُعَقَّلا",
+      "head": "مُعَقَّل",
+      "root": "ع ق ل",
+      "meaning": "Hobbled, with the camels' legs secured while they wait."
+    },
+    "6.2.3": {
+      "word": "كاشِحٍ",
+      "head": "كاشِح",
+      "root": "ك ش ح",
+      "meaning": "An enemy who harbours spite."
+    },
+    "6.2.5": {
+      "word": "يَمحُلا",
+      "head": "مَحَلَ",
+      "root": "م ح ل",
+      "meaning": "Carry a malicious report to someone who could harm the lovers."
+    },
+    "7.2.2": {
+      "word": "الكَرى",
+      "root": "ك ر ي",
+      "meaning": "Sleep overtaking those keeping watch."
+    },
+    "8.2.1": {
+      "word": "أَيمٌ",
+      "head": "الأَيم",
+      "root": "أ ي م",
+      "meaning": "Aym: a snake."
+    },
+    "8.2.4": {
+      "word": "كَثيبٍ",
+      "head": "كَثيب",
+      "root": "ك ث ب",
+      "meaning": "A sandhill over which a snake glides in the simile for Lubaba's movement."
+    },
+    "9.1.2": {
+      "word": "القِناعُ",
+      "head": "قِناع",
+      "root": "ق ن ع",
+      "meaning": "A covering for a woman's head and face."
+    }
+  }
+}

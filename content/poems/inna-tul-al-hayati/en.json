@@ -1,0 +1,730 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Long Life Brings No Good Fortune",
+  "intro": "Abu Zayd al-Qurashi included Abu Zubayd's lament for al-Lajlaj among the elegies in his anthology. The lost man is remembered in the press of a rescue and beside the fire he kept burning for travellers. Midway through those recollections the poet speaks directly to him as the son of Khansa. Ammar Muhsin names Ali al-Bijawi's edition as the text from which he sang.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Length of life is no sure good fortune.",
+        "It is folly to hope for lasting life."
+      ],
+      "sharh": "A survivor has reason to question whether a long life is good luck."
+    },
+    "2": {
+      "translation": [
+        "Hope keeps a man going, yet by morning he stands",
+        "a mark for death, like a stake set upright."
+      ],
+      "sharh": "Hope gives the upright figure an inner life. From death’s point of view he is simply a target."
+    },
+    "3": {
+      "translation": [
+        "Each day one of us is the mark of its arrow.",
+        "One shaft hits, another swerves but does not fall far off."
+      ],
+      "sharh": "The words “one of us” draw the speaker and his people inside the range of death's bow."
+    },
+    "4": {
+      "translation": [
+        "The loss of a loved one makes even the staunch forget restraint,",
+        "until you see him stunned and at a loss."
+      ],
+      "sharh": "The code of public composure gives way before a private loss."
+    },
+    "5": {
+      "translation": [
+        "I have borne with every death. I do not break down",
+        "for the loss of parent or child."
+      ],
+      "sharh": "The general claim of endurance makes the exception in the next line more startling."
+    },
+    "6": {
+      "translation": [
+        "Yet losing al-Lajlaj broke my wing",
+        "the day I parted from him on the high ground,"
+      ],
+      "sharh": "A broken wing expresses dependence. He will no longer move through the world as he did."
+    },
+    "7": {
+      "translation": [
+        "in a grave with a heavy load above him",
+        "of earth and stones laid one on another,"
+      ],
+      "sharh": "The weight overhead gives a physical finality to the parting."
+    },
+    "8": {
+      "translation": [
+        "to the right of the road, beside a thirsting night bird,",
+        "calling out in anguish, with no visitor,"
+      ],
+      "sharh": "The graveside bird recalls an early belief that the unquiet dead could call like a thirsty owl."
+    },
+    "9": {
+      "translation": [
+        "thirsty, calling for help that never comes.",
+        "Once he was the refuge of the distressed."
+      ],
+      "sharh": "The same appeal that he used to answer now goes unanswered on his behalf."
+    },
+    "10": {
+      "translation": [
+        "How many a man overtaken under the shadow",
+        "of death, distraught, struggling and worn out,"
+      ],
+      "sharh": "The praise takes the form of one extended rescue, seen first through the helpless man."
+    },
+    "11": {
+      "translation": [
+        "his back teeth bared, death already settled",
+        "in the limbs he used to warm at the fire,"
+      ],
+      "sharh": "The image of hands and feet once stretched towards a fire makes their present condition tangible."
+    },
+    "12": {
+      "translation": [
+        "his nearest kin absent when the brown",
+        "spear shafts came thirsting towards him,"
+      ],
+      "sharh": "The spears come to a water place, but the water place is a man."
+    },
+    "13": {
+      "translation": [
+        "he cried the cry of one choked, his very collar",
+        "caught on a splintered spearhead."
+      ],
+      "sharh": "The description of the throat explains the sound of the appeal."
+    },
+    "14": {
+      "translation": [
+        "Then you saved him and gave him room to breathe",
+        "with a deep thrust or a blow that cut a furrow,"
+      ],
+      "sharh": "The first direct “you” brings the dead man momentarily back into action."
+    },
+    "15": {
+      "translation": [
+        "with a cutting blade or the bite of a lean point,",
+        "a wound whose outcome the bravest could not know."
+      ],
+      "sharh": "Even an experienced fighter cannot tell how the wound will end."
+    },
+    "16": {
+      "translation": [
+        "He cries, “Enough!” as he meets death",
+        "for the first time. Death is the worst of novelties."
+      ],
+      "sharh": "The cry interrupts the narrative. The aside about a first encounter belongs to the poet."
+    },
+    "17": {
+      "translation": [
+        "His horsemen wheeled back towards him, afraid",
+        "of a woodland lion hooded in iron."
+      ],
+      "sharh": "The helmet becomes a hood concealing the rescuer’s face."
+    },
+    "18": {
+      "translation": [
+        "Far from flinching, he goes slowly,",
+        "neither driven hard nor broken,"
+      ],
+      "sharh": "His pace is evidence. He has time to move deliberately."
+    },
+    "19": {
+      "translation": [
+        "the bit holding an open mouth in check,",
+        "seasoned in a narrow place and never bolting,"
+      ],
+      "sharh": "The horse’s discipline matches the rider’s composure."
+    },
+    "20": {
+      "translation": [
+        "ready to do it again if they come close,",
+        "though his colt’s breast shows something like a swerve."
+      ],
+      "sharh": "A small movement in the mount’s chest qualifies the otherwise still portrait."
+    },
+    "21": {
+      "translation": [
+        "In the fallen man’s eyes, as he heaves against their arms",
+        "and stumbles in the reek of freshly drawn blood,"
+      ],
+      "sharh": "The viewpoint changes to that of the man whom his companions are trying to lift."
+    },
+    "22": {
+      "translation": [
+        "In his eyes is the look of a lion intent on prey",
+        "brought down by a practised hunter's hands."
+      ],
+      "sharh": "The sentence carries over the horse's eyes from the preceding verse and now gives them the look of a hunting lion."
+    },
+    "23": {
+      "translation": [
+        "They propped him up. When they could see",
+        "no strength in his body to bear their support,"
+      ],
+      "sharh": "The physical test is the point at which the companions recognise how little they can do."
+    },
+    "24": {
+      "translation": [
+        "they lost hope and left him to the birds",
+        "gathered round him like delegations at court."
+      ],
+      "sharh": "The formal image of a delegation makes the waiting birds especially unsettling."
+    },
+    "25": {
+      "translation": [
+        "They look, knowing that to seek vengeance",
+        "would bring them against a headstrong, unforgiving foe."
+      ],
+      "sharh": "Looking is as far as they can go. To move closer would renew the encounter."
+    },
+    "26": {
+      "translation": [
+        "A fearful venture, to draw near to avenge their brother.",
+        "They would flag. His numbers have already turned them back."
+      ],
+      "sharh": "The conditional imagines the dead man's companions attempting retaliation and losing heart before superior numbers."
+    },
+    "27": {
+      "translation": [
+        "Son of Khansa, half of my own soul,",
+        "Lajlaj, you have left me to a grievous thing."
+      ],
+      "sharh": "The personal name itself runs over the metrical break, making the call to the dead man almost impossible to interrupt."
+    },
+    "28": {
+      "translation": [
+        "Hardship reaches even the stout-hearted among us.",
+        "Whoever is caught unawares will perish."
+      ],
+      "sharh": "This is the hard fate named in the call to his nephew."
+    },
+    "29": {
+      "translation": [
+        "Every year I am shot at, and arrows fly before me,",
+        "from hands that miss and hands that aim true."
+      ],
+      "sharh": "The opening target now has the poet’s own position and field of vision."
+    },
+    "30": {
+      "translation": [
+        "Then you left me alone and toppled my throne",
+        "when leader after acknowledged leader was lost,"
+      ],
+      "sharh": "The throne is the support his kinsmen lent him. It collapses as each is lost."
+    },
+    "31": {
+      "translation": [
+        "men who were our splendour, stars to steer by.",
+        "Today their company is the people of Thamud."
+      ],
+      "sharh": "Thamud stands for a people remembered after its disappearance."
+    },
+    "32": {
+      "translation": [
+        "Time betrayed them, men once fit",
+        "for great acts and the praise they earn,"
+      ],
+      "sharh": "Their end feels like a breach of faith precisely because of their stature."
+    },
+    "33": {
+      "translation": [
+        "men who defended Iraq's open country against others",
+        "on sleek horses carrying riders like lions,"
+      ],
+      "sharh": "The open space and the lean horses make a scene of defence out of a claim about ancestry."
+    },
+    "34": {
+      "translation": [
+        "each year meeting another people with the full hand",
+        "of time, and taking further spoils,"
+      ],
+      "sharh": "The men whom time betrayed once seemed to wield its hand themselves."
+    },
+    "35": {
+      "translation": [
+        "horses crossing towards them, the valley beds humbled,",
+        "watered for sustenance with thin, diluted mash,"
+      ],
+      "sharh": "Their rich gains were won on mounts kept moving with scant feed."
+    },
+    "36": {
+      "translation": [
+        "girt up, slender as Indian spear shafts,",
+        "their hard pace curbing even a restive one’s wildness,"
+      ],
+      "sharh": "The comparison to spears conveys the leanness of animals worked over distance."
+    },
+    "37": {
+      "translation": [
+        "across land where the guides lose their way. When the horses",
+        "cross one upland they join it to more uplands."
+      ],
+      "sharh": "Even a guide is at a loss, while the mounts make separate uplands into one continuous ride."
+    },
+    "38": {
+      "translation": [
+        "Today I am a broken horn left over from them.",
+        "I see only those who plot and those plotted against."
+      ],
+      "sharh": "His loss is a diminished power to defend himself, not simply an empty house."
+    },
+    "39": {
+      "translation": [
+        "Yet my wing does not droop before any people",
+        "when the scorching heat darkens faces."
+      ],
+      "sharh": "The wing broken by grief still refuses the gesture of submission."
+    },
+    "40": {
+      "translation": [
+        "After God it was your defence that turned from me",
+        "the quarrels of the stubborn rebel."
+      ],
+      "sharh": "The claim to independence leaves room for gratitude to the man who formerly shielded him."
+    },
+    "41": {
+      "translation": [
+        "If anyone meant me harm, you were to him",
+        "a bone lodged between throat and jugular,"
+      ],
+      "sharh": "The obstacle to an enemy is felt at the point where one most needs freedom to breathe."
+    },
+    "42": {
+      "translation": [
+        "a lion, no stunted creature, tenacious as he stands,",
+        "hauling even a star up a steep ascent,"
+      ],
+      "sharh": "The singer follows the printed Jamhara's star on a steep ascent. A second commentary reads an adversary whom the warrior drives uphill."
+    },
+    "43": {
+      "translation": [
+        "an orator when faces changed colour",
+        "at a gathering where the stakes were plain to all,"
+      ],
+      "sharh": "His voice held its own when the whole assembly could see what hung on his words."
+    },
+    "44": {
+      "translation": [
+        "hands raining bounty to earn good praise",
+        "when every heavy, hard man held his gifts back,"
+      ],
+      "sharh": "The rain is most valuable when everything around it is dry."
+    },
+    "45": {
+      "translation": [
+        "a bright, open face to which eyes rose,",
+        "clear as the full moon in the season of early rains,"
+      ],
+      "sharh": "The season matters to the comparison. Rain-washed air makes the moon especially clear."
+    },
+    "46": {
+      "translation": [
+        "a man whose pot kept working, his fire plain to guests,",
+        "when others already thought of letting theirs go out."
+      ],
+      "sharh": "A visible fire effectively invites a stranger to eat."
+    },
+    "47": {
+      "translation": [
+        "He masters hard times when they master weaker men,",
+        "and rises towards what is wholly praiseworthy."
+      ],
+      "sharh": "The direction of pressure reverses. He rises above what weighs others down."
+    },
+    "48": {
+      "translation": [
+        "When a people's provisions came down to meat,",
+        "broken into pieces or still whole,"
+      ],
+      "sharh": "The printed qaf gives meat broken into portions. The reading with an f in another witness evokes blood drawn for food in an emergency."
+    },
+    "49": {
+      "translation": [
+        "they travelled with mounts and slender, dark spear shafts",
+        "into trackless stretches beyond the desert,"
+      ],
+      "sharh": "The few things they can carry are set against a seemingly boundless space."
+    },
+    "50": {
+      "translation": [
+        "into land where the winds themselves wail. No sleeper",
+        "can cross it in the darkness."
+      ],
+      "sharh": "A place empty enough for the wind to sound like a lament is a poor road for a drowsy traveller."
+    },
+    "51": {
+      "translation": [
+        "You would take its eerie desert voices for music",
+        "to drinking companions from a tuneful drinker."
+      ],
+      "sharh": "Desert sounds once ascribed to jinn conjure up the social sound of singing over wine."
+    },
+    "52": {
+      "translation": [
+        "He would say, “Onward. Night travel is the shrewd man’s chance.",
+        "Campaigning is no bed spread ready.”"
+      ],
+      "sharh": "For the first time the dead leader’s own practical voice is heard."
+    },
+    "53": {
+      "translation": [
+        "When the milch camel sniffed the camp's sand",
+        "one day on the smooth, bare plain,"
+      ],
+      "sharh": "In the singer's text the camel finds sand where a camp stood. Another recension has its ashes."
+    },
+    "54": {
+      "translation": [
+        "the expedition turned men’s faces black",
+        "that had not been dark when first they set out."
+      ],
+      "sharh": "The journey has written its length on the travellers’ skin."
+    },
+    "55": {
+      "translation": [
+        "he shouldered the weak men's burdens. Night grew full",
+        "like a long, straight track surviving from ancient times."
+      ],
+      "sharh": "Al-Bijawi's note understands the ancient track as a long line of human traces, giving the night a visible length."
+    },
+    "56": {
+      "translation": [
+        "In cloth shelters whose uprights are spears,",
+        "beside sleek horses rearing their heads like proud chiefs,"
+      ],
+      "sharh": "Two upright shapes take the eye, a temporary shelter raised on spears and the uplifted heads of thoroughbred horses."
+    },
+    "57": {
+      "translation": [
+        "like tethered beasts at a grave, heads under the saddlecloths,",
+        "turning their darkened cheeks to the scorching wind."
+      ],
+      "sharh": "The grave returns through an old image of animals tethered beside a burial place."
+    },
+    "58": {
+      "translation": [
+        "Though you have escaped my reach, I cannot accept your loss.",
+        "I have been allotted an ungrateful age."
+      ],
+      "sharh": "Memory has brought the man near without making his absence tolerable."
+    },
+    "59": {
+      "translation": [
+        "Each year comes as though it had a blood debt",
+        "against us, like an avenger demanding his due."
+      ],
+      "sharh": "The anonymous arrows of the opening acquire an avenger’s memory and purpose."
+    }
+  },
+  "words": {
+    "2.1.1": {
+      "word": "عُلِّلَ",
+      "head": "عَلَّلَ",
+      "root": "ع ل ل",
+      "meaning": "Kept going with the promise of something to come."
+    },
+    "2.2.2": {
+      "word": "لِلمَنونِ",
+      "head": "المَنون",
+      "root": "م ن ن",
+      "meaning": "Death, figured as an archer choosing a target."
+    },
+    "3.2.3": {
+      "word": "صافٍ",
+      "head": "صافَ",
+      "root": "ص ي ف",
+      "meaning": "Swerved past the target, said of an arrow."
+    },
+    "4.1.2": {
+      "word": "حَميمٍ",
+      "head": "الحَميم",
+      "root": "ح م م",
+      "meaning": "A close relation or intimate friend."
+    },
+    "4.1.5": {
+      "word": "جَليدَ",
+      "head": "جَليد",
+      "root": "ج ل د",
+      "meaning": "Hardy, able to endure."
+    },
+    "4.2.4": {
+      "word": "كَالمَبلودِ",
+      "head": "مَبلود",
+      "root": "ب ل د",
+      "meaning": "Stunned into helplessness by a calamity."
+    },
+    "6.1.3": {
+      "word": "اللَّجلاجَ",
+      "head": "اللَّجلاج",
+      "meaning": "Al-Lajlaj, the man being mourned, later addressed by his mother's name."
+    },
+    "7.2.3": {
+      "word": "وَجَندَلٍ",
+      "head": "جَندَل",
+      "root": "ج ن د ل",
+      "meaning": "Large stones piled over the grave."
+    },
+    "8.1.5": {
+      "word": "صَدىً",
+      "head": "صَدى",
+      "root": "ص د ي",
+      "meaning": "A night bird whose call evokes the loneliness of the grave."
+    },
+    "9.2.3-4": {
+      "word": "عَصرَةَ المَنجودِ",
+      "head": "عَصرَة المَنجود",
+      "meaning": "“The distressed man's refuge.” The commentary describes someone pressed hard enough to break into a sweat."
+    },
+    "10.1.2": {
+      "word": "مُستَلحِمٍ",
+      "head": "مُستَلحَم",
+      "root": "ل ح م",
+      "meaning": "A man overtaken and hemmed in by the enemy."
+    },
+    "11.1.2": {
+      "word": "ناجِذاهُ",
+      "head": "ناجِذ",
+      "root": "ن ج ذ",
+      "meaning": "Back teeth, bared in distress."
+    },
+    "12.2.2": {
+      "word": "العَوالي",
+      "root": "ع ل و",
+      "meaning": "Lances, or their upper parts near the spearheads."
+    },
+    "13.2.4": {
+      "word": "عامِلٍ",
+      "head": "عامِل",
+      "root": "ع م ل",
+      "meaning": "The leading section of a lance next to the head."
+    },
+    "14.2.1": {
+      "word": "بِغَموسٍ",
+      "head": "غَموس",
+      "root": "غ م س",
+      "meaning": "A deep thrust in which the spearhead disappears."
+    },
+    "16.1.2": {
+      "word": "بِقَدكَ",
+      "head": "قَدكَ",
+      "root": "ق د د",
+      "meaning": "“Enough from you.” The wounded man begs his assailant to stop."
+    },
+    "17.2.3": {
+      "word": "مُقَنَّعاً",
+      "head": "مُقَنَّع",
+      "root": "ق ن ع",
+      "meaning": "With his head encased in armour."
+    },
+    "18.1.3": {
+      "word": "ناكِلٍ",
+      "head": "ناكِل",
+      "root": "ن ك ل",
+      "meaning": "One who shrinks back or refuses combat."
+    },
+    "21.2.5": {
+      "word": "كَالفَصيدِ",
+      "head": "فَصيد",
+      "root": "ف ص د",
+      "meaning": "Blood let from an opened vein."
+    },
+    "24.2.1": {
+      "word": "عُكَّفٍ",
+      "head": "عاكِف",
+      "root": "ع ك ف",
+      "meaning": "Those who remain gathered closely around someone."
+    },
+    "25.2.4": {
+      "word": "شَموسٍ",
+      "head": "شَموس",
+      "root": "ش م س",
+      "meaning": "Fiercely intractable, a term also used of a mount that resists its rider."
+    },
+    "26.1.1": {
+      "word": "قُحمَةٌ",
+      "head": "قُحمَة",
+      "root": "ق ح م",
+      "meaning": "A perilous undertaking into which a person plunges."
+    },
+    "28.1.4": {
+      "word": "الحَصاةِ",
+      "head": "الحَصاة",
+      "root": "ح ص ي",
+      "meaning": "Sound judgement. Even the clear-headed man can be worn down."
+    },
+    "31.2.5": {
+      "word": "ثَمودِ",
+      "head": "ثَمود",
+      "meaning": "Thamud: an ancient Arab people, to whom the prophet Salih was sent."
+    },
+    "33.2.2": {
+      "word": "بِجُردٍ",
+      "head": "جُرد",
+      "root": "ج ر د",
+      "meaning": "On sleek, short-coated horses."
+    },
+    "34.2.4": {
+      "word": "فَيءٍ",
+      "head": "فَيء",
+      "root": "ف ي ء",
+      "meaning": "Spoils added to those from earlier encounters."
+    },
+    "35.2.4": {
+      "word": "ضِياحَ",
+      "head": "ضِياح",
+      "root": "ض ي ح",
+      "meaning": "A heavily watered mixture, fed here to the mounts."
+    },
+    "36.2.3": {
+      "word": "الوَجيفُ",
+      "head": "الوَجيف",
+      "root": "و ج ف",
+      "meaning": "A quick, driving gait."
+    },
+    "38.1.4": {
+      "word": "أَعضَبُ",
+      "head": "أَعضَب",
+      "root": "ع ض ب",
+      "meaning": "Broken at the horn. Grief has left him less able to defend himself."
+    },
+    "41.2.1": {
+      "word": "كَالشَّجا",
+      "root": "ش ج ي",
+      "meaning": "Shaja: a bone lodged in the throat."
+    },
+    "42.2.5": {
+      "word": "كَؤودِ",
+      "head": "كَؤود",
+      "root": "ك أ د",
+      "meaning": "A steep and arduous ascent."
+    },
+    "43.2.4": {
+      "word": "مَأزِقٍ",
+      "head": "مَأزِق",
+      "root": "أ ز ق",
+      "meaning": "A narrow battlefield or confined place of combat."
+    },
+    "44.2.5": {
+      "word": "جِبسٍ",
+      "head": "جِبس",
+      "root": "ج ب س",
+      "meaning": "A contemptible, disagreeable person; also used of a coward."
+    },
+    "44.2.6": {
+      "word": "صَلودِ",
+      "head": "صَلود",
+      "root": "ص ل د",
+      "meaning": "Hard and unyielding when asked to give."
+    },
+    "45.2.4": {
+      "word": "العُهودِ",
+      "head": "عُهود",
+      "root": "ع ه د",
+      "meaning": "Successive rains following the first rain of the season."
+    },
+    "48.2.2": {
+      "word": "قَصيداً",
+      "head": "قَصيد",
+      "root": "ق ص د",
+      "meaning": "Meat divided into pieces, paired with meat left whole."
+    },
+    "49.1.2": {
+      "word": "بِالمَطِيِّ",
+      "head": "المَطِيّ",
+      "root": "م ط و",
+      "meaning": "Camels saddled for riding."
+    },
+    "49.1.3": {
+      "word": "وَالذُّبَّلِ",
+      "head": "ذُبَّل",
+      "root": "ذ ب ل",
+      "meaning": "Slender, pliant lances."
+    },
+    "49.2.5": {
+      "word": "بيدِ",
+      "head": "بيد",
+      "root": "ب ي د",
+      "meaning": "Vast stretches of open desert."
+    },
+    "51.1.2": {
+      "word": "العَزيفَ",
+      "head": "العَزيف",
+      "root": "ع ز ف",
+      "meaning": "An eerie sound in the open desert, traditionally attributed to jinn."
+    },
+    "52.1.4": {
+      "word": "السُّرى",
+      "root": "س ر ي",
+      "meaning": "Travelling by night."
+    },
+    "52.1.5": {
+      "word": "نُهزَةُ",
+      "head": "نُهزَة",
+      "root": "ن ه ز",
+      "meaning": "An opportunity to seize while it lasts."
+    },
+    "53.1.4": {
+      "word": "سافَت",
+      "head": "سافَ",
+      "root": "س و ف",
+      "meaning": "To sniff at something."
+    },
+    "53.2.3": {
+      "word": "بِالسَّملَقِ",
+      "head": "سَملَق",
+      "root": "س م ل ق",
+      "meaning": "Level, bare ground."
+    },
+    "55.1.1": {
+      "word": "ناطَ",
+      "root": "ن و ط",
+      "meaning": "Tied, hung."
+    },
+    "55.2.3": {
+      "word": "العادِيَّةِ",
+      "head": "العادِيَّة",
+      "root": "ع د و",
+      "meaning": "Al-Bijawi glosses it as an ancient track. The commentary on the Ikhtiyarayn understands an ancient well with a long rope."
+    },
+    "56.2.2": {
+      "word": "جُردٍ",
+      "head": "جُرد",
+      "root": "ج ر د",
+      "meaning": "Sleek horses. Both al-Bijawi's printed text and the commentary on the Ikhtiyarayn place horses beside the shelters."
+    },
+    "56.2.5": {
+      "word": "الصّيدِ",
+      "head": "الصِّيد",
+      "root": "ص ي د",
+      "meaning": "Figures holding their heads high. The word can describe proud chiefs. The Ikhtiyarayn commentary compares camels with upraised heads."
+    },
+    "57.1.1": {
+      "word": "كَالبَلايا",
+      "head": "بَلِيَّة",
+      "root": "ب ل ي",
+      "meaning": "A camel traditionally tethered beside its dead owner's grave."
+    },
+    "57.1.4": {
+      "word": "الوَلايا",
+      "head": "وَلِيَّة",
+      "root": "و ل ي",
+      "meaning": "The cloths laid against a mount’s back beneath the saddle."
+    },
+    "58.2.5": {
+      "word": "كَنودِ",
+      "head": "كَنود",
+      "root": "ك ن د",
+      "meaning": "Ungrateful, withholding the good once given."
+    },
+    "59.1.5": {
+      "word": "وِتراً",
+      "head": "وِتر",
+      "root": "و ت ر",
+      "meaning": "An outstanding blood debt."
+    }
+  }
+}

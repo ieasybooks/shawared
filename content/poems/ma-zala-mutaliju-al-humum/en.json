@@ -1,0 +1,224 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Sorrows Kept Wrestling in His Breast",
+  "intro": "Ibn Khalawayh’s recension places the poem at Abu Firas’s parting from his older brother. Abu Firas begins with a secret that tears reveal despite its keeper. The difficulty of concealing love leads to another difficulty, maintaining a friendship after a betrayal or an inept apology. His closing example is an encounter in which a smile disarmed a grudge.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Sorrows kept wrestling in his breast",
+        "until he let you into the secret he had folded away."
+      ],
+      "sharh": "The secret first appears as something carefully folded and put away."
+    },
+    "2": {
+      "translation": [
+        "You concealed your love, and tears broadcast it.",
+        "You folded up your longing. Passion unfolds it."
+      ],
+      "sharh": "Fold and unfold are both physical actions and ways of handling a secret."
+    },
+    "3": {
+      "translation": [
+        "For all his ribs conceal, tears come",
+        "one after another to his cheeks or throat."
+      ],
+      "sharh": "The distance the tears travel measures the pressure of what the chest contains."
+    },
+    "4": {
+      "translation": [
+        "Who can win me the affection of a cruel one",
+        "who forgets the tongue forever speaking of him?"
+      ],
+      "sharh": "The tongue occupied with a name has no counterpart in the beloved's memory."
+    },
+    "5": {
+      "translation": [
+        "Would that the one forever safe from my forgetting,",
+        "as long as doves call, would keep me safe from estrangement."
+      ],
+      "sharh": "A repeated word for safety binds a lifelong assurance to an unanswered wish."
+    },
+    "6": {
+      "translation": [
+        "Who can help me force the tears back",
+        "when love sets out girded to their aid?"
+      ],
+      "sharh": "Love dresses for action and takes the tears' side."
+    },
+    "7": {
+      "translation": [
+        "A brother whose affection I trusted has baffled me.",
+        "In every circumstance I felt safe from his betrayal."
+      ],
+      "sharh": "The disappointed lover's question now opens onto the difficulty of friendship."
+    },
+    "8": {
+      "translation": [
+        "I have tested time as an expert tests his wares,",
+        "until its good and evil both grew familiar."
+      ],
+      "sharh": "The expert can assay the quality of a coin. Experience allows a comparable judgment of conduct."
+    },
+    "9": {
+      "translation": [
+        "After all this trial I never acquire a companion",
+        "without wishing I had made no such purchase."
+      ],
+      "sharh": "The metaphor of a costly purchase carries the expert's vocabulary into friendship."
+    },
+    "10": {
+      "translation": [
+        "One betrayer after another owns up to his offence,",
+        "then makes his excuse the worst offence of all."
+      ],
+      "sharh": "The apology supplies stronger evidence against the friend than the original act."
+    },
+    "11": {
+      "translation": [
+        "Sometimes in ignorance he harms me by helping,",
+        "and sometimes his harm proves to be a help."
+      ],
+      "sharh": "The exchange of benefit and injury makes incompetence itself a danger."
+    },
+    "12": {
+      "translation": [
+        "I bore with him and kept our bonds of friendship whole.",
+        "I covered what I could of his faults."
+      ],
+      "sharh": "The wronged friend still has a choice about severing or preserving their bond."
+    },
+    "13": {
+      "translation": [
+        "Another brother failed to see how I obeyed him",
+        "until, to obey his order, I stepped beyond it."
+      ],
+      "sharh": "The identical word for order on either side exposes a conflict between instruction and intent."
+    },
+    "14": {
+      "translation": [
+        "I left the sweetness of an easy life behind",
+        "when I saw its greatest prize lay in the bitter."
+      ],
+      "sharh": "The two flavours separate immediate comfort from a more dearly valued end."
+    },
+    "15": {
+      "translation": [
+        "A man achieves little while he stays on his ground.",
+        "A falcon cannot hunt inside its nest."
+      ],
+      "sharh": "The nest offers safety but denies the bird its proper exercise of power."
+    },
+    "16": {
+      "translation": [
+        "Spend freely of gracious patience.",
+        "No spender of patience ever feared poverty."
+      ],
+      "sharh": "Patience is the one currency whose lavish use carries no threat of impoverishment."
+    },
+    "17": {
+      "translation": [
+        "Show forbearance when a companion speaks foolishly.",
+        "Answer his offensive talk with decent words."
+      ],
+      "sharh": "Self-command is exercised at the point where one remark invites a matching insult."
+    },
+    "18": {
+      "translation": [
+        "Dearest of my brothers is the most welcoming",
+        "to his friend, in private or in public."
+      ],
+      "sharh": "Consistency across private and public settings gives the welcome its worth."
+    },
+    "19": {
+      "translation": [
+        "A man's kindness is worth little unless",
+        "its clearest draught comes from his cheerful face."
+      ],
+      "sharh": "A gift comes with the expression on its giver's face, as water comes with its taste."
+    },
+    "20": {
+      "translation": [
+        "I meet a man and want his overflowing good cheer.",
+        "I am too proud to settle for his overflowing gifts."
+      ],
+      "sharh": "Good cheer and good deeds are nearly the same sound in Arabic. The small difference matters to the recipient."
+    },
+    "21": {
+      "translation": [
+        "Many a heart bearing a grudge I have met",
+        "with an open face and drawn the grudge from its breast."
+      ],
+      "sharh": "The secret forced from the breast at the opening has become resentment gently drawn out at the close."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "مُعتَلِجُ",
+      "head": "مُعتَلَج",
+      "root": "ع ل ج",
+      "meaning": "The place where his cares jostle and wrestle with one another."
+    },
+    "3.2.1": {
+      "word": "تَترى",
+      "root": "و ت ر",
+      "meaning": "One after the next, said of successive tears."
+    },
+    "5.1.4": {
+      "word": "سُلُوّي",
+      "head": "سُلُوّ",
+      "root": "س ل و",
+      "meaning": "My recovery from love, the forgetting of an absent beloved."
+    },
+    "5.2.1": {
+      "word": "وُرقُ",
+      "head": "الوُرق",
+      "root": "و ر ق",
+      "meaning": "Grey doves, their plumage mixing light and dark."
+    },
+    "6.1.5": {
+      "word": "قَسراً",
+      "head": "قَسر",
+      "root": "ق س ر",
+      "meaning": "By force, overpowering him."
+    },
+    "8.1.1": {
+      "word": "وَخَبَرتُ",
+      "head": "خَبَرَ",
+      "root": "خ ب ر",
+      "meaning": "I tested and came to know through experience."
+    },
+    "11.1.2": {
+      "word": "طَوراً",
+      "head": "طَور",
+      "root": "ط و ر",
+      "meaning": "At one time, now and then."
+    },
+    "15.2.5": {
+      "word": "وَكرِهِ",
+      "head": "وَكر",
+      "root": "و ك ر",
+      "meaning": "The falcon's nest, which it must leave to hunt."
+    },
+    "17.2.5": {
+      "word": "بِهُجرِهِ",
+      "head": "هُجر",
+      "root": "ه ج ر",
+      "meaning": "Abusive or unseemly speech, answered with civil words."
+    },
+    "20.1.5": {
+      "word": "بِشرِهِ",
+      "head": "بِشر",
+      "root": "ب ش ر",
+      "meaning": "An open, welcoming face. Bishr, cheerfulness, plays against birr, beneficence."
+    },
+    "21.1.3": {
+      "word": "مُضطَغِنِ",
+      "head": "مُضطَغِن",
+      "root": "ض غ ن",
+      "meaning": "Harbouring a lasting grudge."
+    }
+  }
+}

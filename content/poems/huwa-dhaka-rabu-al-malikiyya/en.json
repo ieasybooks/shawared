@@ -1,0 +1,570 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "There Is the Malikiyya Campsite. Halt There",
+  "intro": "Ibn Hayyus's diwan identifies the patron of this poem as the sharif Fakhr al-Dawla. Summer and spring quarters echo each other at its opening before the traveller takes the road out of Syria. At the far end he finds gifts which arrive before a request, and whose scent makes them known before any report.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "There is the Malikiyya campsite. Halt there.",
+        "Ask a vanished summer camp about a spring one."
+      ],
+      "sharh": "Camp, halt and spring quarters share sounds in Arabic. The echo is the first thing to answer him."
+    },
+    "2": {
+      "translation": [
+        "Ask the bright clouds to water the deserted traces here.",
+        "Make my excuses for my tears."
+      ],
+      "sharh": "The clouds must take the place of the conventional tears shed over a campsite."
+    },
+    "3": {
+      "translation": [
+        "My tears ran out before one near yet estranged,",
+        "and behind another set on going far away."
+      ],
+      "sharh": "One separation happens in company and the other on departure. Between them they exhaust his tears."
+    },
+    "4": {
+      "translation": [
+        "If the riders told my story, they would tell",
+        "of a tearful eye and a heart in pain."
+      ],
+      "sharh": "Travellers can carry away a description of his face and infer the condition of his heart."
+    },
+    "5": {
+      "translation": [
+        "Give us back the time by the sandhill. It was a time",
+        "that will return whenever your faithfulness returns."
+      ],
+      "sharh": "The sandhill belongs to memory. Its time can return only through the beloved's conduct."
+    },
+    "6": {
+      "translation": [
+        "Had you known the least part of my anguish,",
+        "you would restore the utmost favour you withdrew."
+      ],
+      "sharh": "The least insight into his pain would, he hopes, bring the greatest reversal of her withholding."
+    },
+    "7": {
+      "translation": [
+        "Indeed, if the outward sign of love sufficed you",
+        "for what lies hidden between ribs and heart,"
+      ],
+      "sharh": "Tears are available as testimony while inward feeling cannot be displayed directly."
+    },
+    "8": {
+      "translation": [
+        "you would make amends after reproach, draw near after",
+        "avoidance, and give after withholding."
+      ],
+      "sharh": "Three reversals give the imagined reconciliation the form of a balanced exchange."
+    },
+    "9": {
+      "translation": [
+        "Had I done my own soul justice, I would have spared it",
+        "the plight of a suitor whose petition fails."
+      ],
+      "sharh": "The failed suitor prepares the transition to a patron who gives before he is asked."
+    },
+    "10": {
+      "translation": [
+        "I sought honour where it lives",
+        "and left the people of Syria with a traveller's farewell,"
+      ],
+      "sharh": "A farewell to Syria replaces the opening vigil among abandoned homes."
+    },
+    "11": {
+      "translation": [
+        "on horses kept close, bringing the distant close,",
+        "unwearied by a land however far its reach."
+      ],
+      "sharh": "A single Arabic root describes both the valued horses kept near and their gift for shortening distance."
+    },
+    "12": {
+      "translation": [
+        "They sped on, tugging at our reins, after",
+        "draining the country across tract after barren tract."
+      ],
+      "sharh": "The repeated consonants run as insistently as the mounts that strain at the reins."
+    },
+    "13": {
+      "translation": [
+        "All for love of a glory beyond the climber's reach,",
+        "in honour's strongest, most exalted seat,"
+      ],
+      "sharh": "The climbing image postpones the patron's name one more line."
+    },
+    "14": {
+      "translation": [
+        "the lofty dwelling of Fakhr al-Dawla,",
+        "safety to the frightened, refuge of those in distress."
+      ],
+      "sharh": "The title, Pride of the State, leads into a definition of power as a place of refuge."
+    },
+    "15": {
+      "translation": [
+        "His bounty outran the request. His conscience stayed pure.",
+        "I found a giver freely generous and scrupulous."
+      ],
+      "sharh": "The Arabic words for freely giving and scrupulous nearly rhyme within the line."
+    },
+    "16": {
+      "translation": [
+        "A branch that grew between Muhammad the Prophet,",
+        "best of creation, and Ali of the broad belly and bare brow."
+      ],
+      "sharh": "A genealogical branch, rather than the camp's seasonal growth, now connects present and past."
+    },
+    "17": {
+      "translation": [
+        "His followers are well bred, his domain defended,",
+        "his honour's surface clear, his shade far-reaching."
+      ],
+      "sharh": "A succession of short descriptions takes in his company, his territory, his reputation and his protection."
+    },
+    "18": {
+      "translation": [
+        "His favours are unclouded, the drink unbroken by",
+        "meagre sips, the company safe from fright."
+      ],
+      "sharh": "The open-handed welcome is experienced as a good drink taken in safety."
+    },
+    "19": {
+      "translation": [
+        "Seats of state rose through him. Long before, pulpits",
+        "were honoured in him by an eloquent speaker."
+      ],
+      "sharh": "Office and pulpit gain distinction from their occupant."
+    },
+    "20": {
+      "translation": [
+        "May all people's hopes rejoice. They have attached themselves",
+        "to a commanding man enamoured of noble deeds."
+      ],
+      "sharh": "Hope appears as an independent suitor certain of its reception."
+    },
+    "21": {
+      "translation": [
+        "He gives. If youth itself were among his gifts,",
+        "if he granted life with wealth, he would still be unsatisfied."
+      ],
+      "sharh": "Youth and life are the imagined gifts against which ordinary generosity is measured."
+    },
+    "22": {
+      "translation": [
+        "May a rich man be your ransom,",
+        "a man who gets no enjoyment from his great stores,"
+      ],
+      "sharh": "The proposed ransom introduces a rich man whose wealth has never become an act of generosity."
+    },
+    "23": {
+      "translation": [
+        "and a hopeful giver whose gift came after praise,",
+        "so that he might never have given without the lure."
+      ],
+      "sharh": "A gift elicited by a flattering prelude looks like the result of persuasion."
+    },
+    "24": {
+      "translation": [
+        "A vain man raced you, and his hopes betrayed him.",
+        "Can one who must be asked catch a volunteer?"
+      ],
+      "sharh": "The patron wins simply by beginning before his rival receives a request."
+    },
+    "25": {
+      "translation": [
+        "You travelled without taking a companion",
+        "along a road to greatness that few could follow."
+      ],
+      "sharh": "The praise returns to the road, this time a route with no well-worn track."
+    },
+    "26": {
+      "translation": [
+        "People turned back from it in fear",
+        "as a guide turns back from a road thick with lions."
+      ],
+      "sharh": "If even the guide retreats, the solitude of the patron's route becomes intelligible."
+    },
+    "27": {
+      "translation": [
+        "You face no crowd in acquiring excellence.",
+        "The craftsman has won what the pretender sought."
+      ],
+      "sharh": "Near-identical words distinguish the accomplished craftsman from the person affecting his skill."
+    },
+    "28": {
+      "translation": [
+        "When the man in the right makes his case plain,",
+        "its very clarity undoes the impostor's claim."
+      ],
+      "sharh": "A genuine achievement answers a rival claim without a separate rebuttal."
+    },
+    "29": {
+      "translation": [
+        "An untouched ambition that none has reached",
+        "reserved for you a height of honour none has scaled."
+      ],
+      "sharh": "Two closely related verbs link something untouched with a height never attained."
+    },
+    "30": {
+      "translation": [
+        "Everyone claims the glory he has not won.",
+        "You hold what you make no claim to."
+      ],
+      "sharh": "The two halves exchange possession and claim between the patron and his rivals."
+    },
+    "31": {
+      "translation": [
+        "Yours are the swords whose marks have always been,",
+        "on a day of battle, openings in coats of mail."
+      ],
+      "sharh": "The two forms at the rhyme make the damage to armour audible in the name of armour itself."
+    },
+    "32": {
+      "translation": [
+        "In a battle where, if the paths grew narrow,",
+        "you told the spearheads, “Make room.”"
+      ],
+      "sharh": "A command addressed to inanimate points compresses a whole scene of pressing forward."
+    },
+    "33": {
+      "translation": [
+        "Yours are swift horses whose pursuit of enemies",
+        "will never let them settle in one place."
+      ],
+      "sharh": "The horses' restlessness enlarges the reach of the family being praised."
+    },
+    "34": {
+      "translation": [
+        "Yours the grazing herds your blades have charge of,",
+        "for slaughter at evening and defence at pasture."
+      ],
+      "sharh": "Defending the herd and feeding guests are complementary duties of the same household."
+    },
+    "35": {
+      "translation": [
+        "And yours, tomorrow at the gathering, are those",
+        "in whom salvation is hoped for, each accepted intercessor."
+      ],
+      "sharh": "The poet brings the family's sacred descent to bear on a scene of final judgment."
+    },
+    "36": {
+      "translation": [
+        "Such are your merits. Who hopes to rival them?",
+        "Such the marks of your glory. What can anyone hope for?"
+      ],
+      "sharh": "Desiring and an object of desire answer one another at the close of the praise catalogue."
+    },
+    "37": {
+      "translation": [
+        "I called to the generosity of noble men. No answer.",
+        "I shall thank the bounty that answered uncalled."
+      ],
+      "sharh": "The patron responds to a call never addressed to him."
+    },
+    "38": {
+      "translation": [
+        "I gained from his bounty things hope never imagined",
+        "and harvested what I had never sown."
+      ],
+      "sharh": "The harvest is his, though neither labour nor expectation prepared it."
+    },
+    "39": {
+      "translation": [
+        "Favours reached me near and far,",
+        "bringing together the scattered parts of my hope."
+      ],
+      "sharh": "Travel scatters the speaker while a single source of help gathers his hopes."
+    },
+    "40": {
+      "translation": [
+        "If I draw near, your hand's bounty is my homeland.",
+        "If I go abroad, I still return to your kindness."
+      ],
+      "sharh": "The patron's hand supplies a home capable of surviving geographical separation."
+    },
+    "41": {
+      "translation": [
+        "Your generosity has no need to watch for my arrival.",
+        "When I leave, it travels at my heels."
+      ],
+      "sharh": "Generosity leaves the audience chamber and becomes a travelling companion."
+    },
+    "42": {
+      "translation": [
+        "Gifts whose unbroken continuance alone tells me",
+        "they are something other than heavy showers."
+      ],
+      "sharh": "Continuity is the one point on which the comparison with rain fails."
+    },
+    "43": {
+      "translation": [
+        "Beside them stories of other generous men disappear",
+        "like pools lost in onrushing floods."
+      ],
+      "sharh": "Small separate bodies of water lose their outlines in a flood."
+    },
+    "44": {
+      "translation": [
+        "They have filled my thoughts, I swear, grown immense",
+        "before my eyes, and come repeatedly to my ears."
+      ],
+      "sharh": "Mind, sight and hearing are all occupied by the same gifts."
+    },
+    "45": {
+      "translation": [
+        "They visit me hurrying all day.",
+        "When night grows black, they visit my bed."
+      ],
+      "sharh": "The gifts follow a daily itinerary with the poet as their constant destination."
+    },
+    "46": {
+      "translation": [
+        "One wonder among the many wonders",
+        "is slow thanks trailing after headlong generosity."
+      ],
+      "sharh": "The giver's speed explains the apparent slowness of the poet."
+    },
+    "47": {
+      "translation": [
+        "I stopped like a man whose steps fell short",
+        "in bewilderment, not one withholding himself."
+      ],
+      "sharh": "His pause is the stunned pause of someone outstripped."
+    },
+    "48": {
+      "translation": [
+        "You left me too amazed to speak. Your gifts",
+        "have spoken for my tongue. Listen to them."
+      ],
+      "sharh": "The poet asks his audience to hear deeds taking the place of words."
+    },
+    "49": {
+      "translation": [
+        "You trusted a kindness to silence and hid it",
+        "out of courtesy. Its spreading scent spoke for it."
+      ],
+      "sharh": "The patron is the one who conceals his gift. The Arabic gives kindness itself the fragrance which breaks the silence."
+    },
+    "50": {
+      "translation": [
+        "Our noses outran our ears in recognising it.",
+        "Even one who never heard understood."
+      ],
+      "sharh": "Recognition travels by scent before any report can reach the ear."
+    },
+    "51": {
+      "translation": [
+        "Tell the gifts, “Enough.” The traces of rain",
+        "can only appear when you let up."
+      ],
+      "sharh": "The petition to stop is itself praise. Only an interval could let the results be seen."
+    },
+    "52": {
+      "translation": [
+        "You who alone possess such heights, your attributes",
+        "are beyond another's claim, your rock beyond a blow."
+      ],
+      "sharh": "With identical spelling the Arabic moves from his qualities to his hard rock."
+    },
+    "53": {
+      "translation": [
+        "For me to predict the end of your honour would be",
+        "to tell calamities, “Rule as you please, or leave off.”"
+      ],
+      "sharh": "To imagine the end of the patron's standing is to imagine surrender to misfortune, an idea the following verse rejects."
+    },
+    "54": {
+      "translation": [
+        "Whoever is under your protection has no fear",
+        "of a blow already fallen or one yet expected."
+      ],
+      "sharh": "Protection answers both the fact of misfortune and the fear of what is coming."
+    },
+    "55": {
+      "translation": [
+        "Let my people know that here, in this sanctuary,",
+        "I meet adversity with the bridge of my nose intact."
+      ],
+      "sharh": "An unmutilated nose marks an honour that has suffered no disfigurement."
+    },
+    "56": {
+      "translation": [
+        "Should our homes lie far apart tomorrow, I can spare you",
+        "if barren land can ever do without rich pasture."
+      ],
+      "sharh": "The impossible condition gives the apparent declaration of independence its real meaning."
+    },
+    "57": {
+      "translation": [
+        "Live safe. May the envious nurse his anger",
+        "until he dies with a thirst still unquenched."
+      ],
+      "sharh": "The rival's unquenched thirst closes a poem so lavish with water for everyone else."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "رَبعُ",
+      "head": "رَبع",
+      "root": "ر ب ع",
+      "meaning": "The site of a former encampment."
+    },
+    "1.1.5": {
+      "word": "فَاِربَعِ",
+      "head": "اِربَع",
+      "root": "ر ب ع",
+      "meaning": "Halt for a while. The verb echoes both the campsite and the spring quarters."
+    },
+    "1.2.5": {
+      "word": "مَربَعِ",
+      "head": "مَربَع",
+      "root": "ر ب ع",
+      "meaning": "A spring encampment, hence an abode."
+    },
+    "3.2.5": {
+      "word": "مُزمِعِ",
+      "head": "مُزمِع",
+      "root": "ز م ع",
+      "meaning": "Resolved or determined upon something."
+    },
+    "4.2.2": {
+      "word": "مُقلَةٍ",
+      "head": "مُقلَة",
+      "root": "م ق ل",
+      "meaning": "The eye, especially its globe."
+    },
+    "4.2.3": {
+      "word": "عَبرى",
+      "head": "العَبرى",
+      "root": "ع ب ر",
+      "meaning": "Tearful and grieving; the feminine of abran."
+    },
+    "7.2.4": {
+      "word": "الحَشا",
+      "head": "حَشا",
+      "root": "ح ش و",
+      "meaning": "The body’s inner parts, imagined as the seat of emotion."
+    },
+    "8.1.1": {
+      "word": "أَعتَبتِ",
+      "head": "أَعتَب",
+      "root": "ع ت ب",
+      "meaning": "To be reconciled after a grievance."
+    },
+    "9.2.6": {
+      "word": "يَنجَعِ",
+      "head": "نَجَعَ",
+      "root": "ن ج ع",
+      "meaning": "Has a useful effect, like an effective remedy."
+    },
+    "12.1.3": {
+      "word": "الأَعِنَّةَ",
+      "head": "عِنان",
+      "root": "ع ن ن",
+      "meaning": "Reins used to guide horses."
+    },
+    "12.2.5": {
+      "word": "بَلقَعِ",
+      "head": "بَلقَع",
+      "root": "ب ل ق ع",
+      "meaning": "Desolate and empty of company."
+    },
+    "14.1.2-3": {
+      "word": "فَخرِ الدَّولَةِ",
+      "head": "فَخر الدَّولَة",
+      "meaning": "Fakhr al-Dawla, the patron's honorific. The poem has moved from a deserted campsite to his home."
+    },
+    "16.2.3-4": {
+      "word": "وَالبَطينِ الأَنزَعِ",
+      "head": "البَطين الأَنزَع",
+      "meaning": "Two epithets for Ali ibn Abi Talib, invoked in the patron's genealogy."
+    },
+    "17.2.3": {
+      "word": "العِرضِ",
+      "head": "عِرض",
+      "root": "ع ر ض",
+      "meaning": "The personal honour a person guards."
+    },
+    "17.2.4": {
+      "word": "ضافي",
+      "head": "ضافٍ",
+      "root": "ض ف و",
+      "meaning": "Ample or numerous, here describing the patron's following."
+    },
+    "18.2.2": {
+      "word": "مُصَرَّدٍ",
+      "head": "مُصَرَّد",
+      "root": "ص ر د",
+      "meaning": "Scant and grudged, insufficient to satisfy thirst."
+    },
+    "21.1.6": {
+      "word": "اللُّهى",
+      "head": "لُهى",
+      "root": "ل ه و",
+      "meaning": "Lavish gifts, imagined as pouring from the patron's hands."
+    },
+    "23.1.4": {
+      "word": "نَوالَهُ",
+      "head": "نَوال",
+      "root": "ن و ل",
+      "meaning": "His bounty, already bestowed before the poet's praise."
+    },
+    "31.1.2": {
+      "word": "الصَّوارِمُ",
+      "head": "الصَّوارِم",
+      "root": "ص ر م",
+      "meaning": "Keen, cutting swords."
+    },
+    "31.2.2": {
+      "word": "الكَريهَةِ",
+      "head": "كَريهَة",
+      "root": "ك ر ه",
+      "meaning": "An ordeal, often a battle."
+    },
+    "32.2.3": {
+      "word": "الأَسِنَّةِ",
+      "head": "سِنان",
+      "root": "س ن ن",
+      "meaning": "The iron points of spears."
+    },
+    "35.1.4": {
+      "word": "الحَشرِ",
+      "head": "الحَشر",
+      "root": "ح ش ر",
+      "meaning": "The gathering of humanity at resurrection."
+    },
+    "38.2.2": {
+      "word": "سَيبِهِ",
+      "head": "سَيب",
+      "root": "س ي ب",
+      "meaning": "Bounty flowing freely to others."
+    },
+    "39.1.5": {
+      "word": "وَالنَّوى",
+      "head": "نَوى",
+      "root": "ن و ي",
+      "meaning": "Separation, the distance between lovers."
+    },
+    "42.2.4": {
+      "word": "الهُمَّعِ",
+      "head": "هُمَّع",
+      "root": "ه م ع",
+      "meaning": "Pouring or streaming, a word used of both heavy rain and tears."
+    },
+    "51.1.5": {
+      "word": "الحَيا",
+      "root": "ح ي ي",
+      "meaning": "The rain that gives life to the earth, an image for continuing generosity."
+    },
+    "53.2.1": {
+      "word": "لِلنّائِباتِ",
+      "head": "نائِبَة",
+      "root": "ن و ب",
+      "meaning": "Calamities that befall a person."
+    }
+  }
+}

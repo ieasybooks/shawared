@@ -1,0 +1,148 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Witnessed Beardless Riders on Sleek Horses",
+  "intro": "The ten verses sung here are the version in al-Asma'i's anthology. Amr ibn Ma'di Karib sees horses coming like water released into irrigation channels and acknowledges a moment when his courage faltered. At the close even the right to speak depends on what the spears have done.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Beardless riders on sleek horses, I saw them give chase",
+        "just before sunrise, or as it first broke."
+      ],
+      "sharh": "Two short rhyming words pair the smooth faces of the riders with the smooth coats of their mounts."
+    },
+    "2": {
+      "translation": [
+        "I came on them at dawn with a gleaming host, its helmets flashing",
+        "so that eyes looking into it narrowed against the glare."
+      ],
+      "sharh": "The whiteness is a mass of polished armour catching the first sunlight."
+    },
+    "3": {
+      "translation": [
+        "When I saw the horsemen streaming on",
+        "like irrigation channels let loose to run their length,"
+      ],
+      "sharh": "A familiar agricultural sight supplies the shape and motion of the cavalry."
+    },
+    "4": {
+      "translation": [
+        "my heart surged into my throat at the first shock.",
+        "I forced it back to what it feared, and it steadied."
+      ],
+      "sharh": "The courage claimed here includes a moment of fear and the work of overcoming it."
+    },
+    "5": {
+      "translation": [
+        "Why say the spear weighs on my shoulder",
+        "if I never thrust when the horsemen turn away?"
+      ],
+      "sharh": "The weight of an idle weapon becomes a reproach to its bearer."
+    },
+    "6": {
+      "translation": [
+        "I hamstrung the mount of both sons of Durayd.",
+        "Pride in my ties by marriage did not stay me."
+      ],
+      "sharh": "Marriage ties complicate the opposition between the two sides."
+    },
+    "7": {
+      "translation": [
+        "God curse Jarm every time the sun rises,",
+        "dogs’ faces that snarl and bristle when set fighting."
+      ],
+      "sharh": "The dawn of the opening returns as the measure of a curse renewed daily."
+    },
+    "8": {
+      "translation": [
+        "I stood there like a target for spears,",
+        "fighting for the sons of Jarm while Jarm fled."
+      ],
+      "sharh": "Their retreat leaves the defender more exposed than the men he came to defend."
+    },
+    "9": {
+      "translation": [
+        "Jarm was of no help to its kinsmen Nahd when they met.",
+        "At the encounter Jarm scattered in terror."
+      ],
+      "sharh": "The named ally makes the accusation specific."
+    },
+    "10": {
+      "translation": [
+        "If my people’s spears had given me something to say,",
+        "I would have spoken. Their spears tied my tongue."
+      ],
+      "sharh": "A warrior’s deeds supply a poet with his words. Their absence leaves him speechless."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "وَمُردٍ",
+      "head": "أَمرَد",
+      "root": "م ر د",
+      "meaning": "Beardless youths. Their smooth faces are paired with the sleek coats of their horses."
+    },
+    "1.1.3": {
+      "word": "جُردٍ",
+      "head": "أَجرَد",
+      "root": "ج ر د",
+      "meaning": "Horses with short, sleek coats."
+    },
+    "1.1.5": {
+      "word": "طِرادَها",
+      "head": "طِراد",
+      "root": "ط ر د",
+      "meaning": "The pursuit and counter-pursuit of mounted riders."
+    },
+    "2.1.4": {
+      "word": "بَيضُها",
+      "head": "بَيض",
+      "root": "ب ي ض",
+      "meaning": "Iron helmets, bright in the early sunlight."
+    },
+    "3.2.4": {
+      "word": "فَاسبَطَرَّتِ",
+      "head": "اِسبَطَرَّ",
+      "root": "س ب ط ر",
+      "meaning": "Stretched out in an unbroken course, like newly released irrigation water."
+    },
+    "6.2.4": {
+      "word": "الخُتونَةِ",
+      "head": "خُتونَة",
+      "root": "خ ت ن",
+      "meaning": "Kinship through marriage, which might have held him back."
+    },
+    "7.1.6": {
+      "word": "شارِقٌ",
+      "head": "شارِق",
+      "root": "ش ر ق",
+      "meaning": "The rising sun or its first light."
+    },
+    "7.2.4": {
+      "word": "فَازبَأَرَّتِ",
+      "head": "اِزبَأَرَّ",
+      "root": "ز ب أ ر",
+      "meaning": "Bristled, as dogs do when they snarl at one another."
+    },
+    "8.1.4": {
+      "word": "دَريئَةٌ",
+      "head": "دَريئَة",
+      "root": "د ر أ",
+      "meaning": "A target set up for practice. The speaker feels exposed in the same way."
+    },
+    "9.2.5": {
+      "word": "اِبذَعَرَّتِ",
+      "head": "اِبذَعَرَّ",
+      "root": "ب ذ ع ر",
+      "meaning": "Scattered in fright."
+    },
+    "10.2.4": {
+      "word": "أَجَرَّتِ",
+      "head": "أَجَرَّ",
+      "root": "ج ر ر",
+      "meaning": "Held his tongue fast. His people's conduct leaves him with no boast to utter."
+    }
+  }
+}

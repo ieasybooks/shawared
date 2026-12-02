@@ -1,0 +1,230 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My She-Camel as Ransom for Banu Dhuhl ibn Shayban",
+  "intro": "Al-A'sha salutes Banu Dhuhl ibn Shayban for their part at Dhu Qar, a battle between men of Bakr and a Persian force with its allies. He offers his mount and its rider before describing helmets, standards and massed movement. The waiting camel litters show what depended on the outcome.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "May my she-camel ransom the sons of Dhuhl ibn Shayban,",
+        "her rider too, on the day of encounter. It is little enough."
+      ],
+      "sharh": "The rider he offers is himself. The short final phrase says how small even that gift seems."
+    },
+    "2": {
+      "translation": [
+        "At the bend, the bend of Quraqir, they struck",
+        "Hamarz’s vanguard until it turned away."
+      ],
+      "sharh": "A precise place-name sets the tribal claim in a landscape listeners could recognise."
+    },
+    "3": {
+      "translation": [
+        "What a sight for the man who ever saw a company",
+        "harder on the agents' hands than the one"
+      ],
+      "sharh": "The singer has the agents or runners where another text has cupbearers. The identity of the company emerges in the next verse."
+    },
+    "4": {
+      "translation": [
+        "that came from the stony plain, helmets flashing,",
+        "standards raised and riding high."
+      ],
+      "sharh": "The advancing force is seen first through flashes and moving banners."
+    },
+    "5": {
+      "translation": [
+        "They rose and so did we, with death between us.",
+        "A great surge broke over us, then cleared."
+      ],
+      "sharh": "Matching verbs bring the sides face to face before both disappear into the surge."
+    },
+    "6": {
+      "translation": [
+        "A grey-haired, pregnant war bestirred itself among men,",
+        "a war that had borne before, whose fierce labour left them astray."
+      ],
+      "sharh": "War is an old mother still producing calamity. Her past pregnancies make the present one more ominous."
+    },
+    "7": {
+      "translation": [
+        "They held the line when Hamarz came, above him a flutter",
+        "like an eagle’s shadow when it swoops low."
+      ],
+      "sharh": "The standard looks like a bird of prey bearing down on the defenders."
+    },
+    "8": {
+      "translation": [
+        "They kept inviolate what they had undertaken to guard.",
+        "Our women’s litters, long halted, could now come to rest."
+      ],
+      "sharh": "The victory is measured by the moment the families can unload and settle."
+    },
+    "9": {
+      "translation": [
+        "They made them drink a bitter cup of death",
+        "while their proud horsemen humbled their foes."
+      ],
+      "sharh": "The cup returns with a bitter new content."
+    },
+    "10": {
+      "translation": [
+        "Their ample mail was bright and light. Above them",
+        "helmets rose like stars."
+      ],
+      "sharh": "The mounted ranks appear to carry a sky of their own."
+    },
+    "11": {
+      "translation": [
+        "Only broad, flowing coats of mail were left to see.",
+        "A band of them took to the plain and came in sight."
+      ],
+      "sharh": "The terrain changes what the watcher can see of the force."
+    },
+    "12": {
+      "translation": [
+        "At the bend of Quraqir and at Dhu Qar",
+        "the troops came upon them in the morning and broke them."
+      ],
+      "sharh": "The repeated place-name closes the distance between the first clash and the rout."
+    },
+    "13": {
+      "translation": [
+        "On every firm-knit mount, its back well bound,",
+        "like an eagle dropping from a high lookout."
+      ],
+      "sharh": "The eagle image now supplies the movement of the horses themselves."
+    },
+    "14": {
+      "translation": [
+        "Over Hamarz in the midst of their tents",
+        "a driving rain of death poured down in sheets."
+      ],
+      "sharh": "Rain, normally a gift in desert poetry, becomes a figure for loss."
+    },
+    "15": {
+      "translation": [
+        "The sons of the freeborn drew back when broad-necked",
+        "horsemen of Shayban stood their ground, and turned away."
+      ],
+      "sharh": "The opposing groups each receive an honourable designation. What distinguishes them is their conduct in this encounter."
+    },
+    "16": {
+      "translation": [
+        "Qays slipped away from them. I said perhaps",
+        "he would recover, even if his sandal had slipped."
+      ],
+      "sharh": "A literal-looking stumble gives the poet a discreet way to speak about a man’s reverse."
+    },
+    "17": {
+      "translation": [
+        "They held on until their women were hurried away",
+        "and lots were cast over them, and they were humbled."
+      ],
+      "sharh": "The outcome is felt among the families, a dark counterpart to the protected litters earlier."
+    },
+    "18": {
+      "translation": [
+        "By your life, nothing wears a man thin like his care",
+        "when a great need lodges between his ribs."
+      ],
+      "sharh": "An account of whole armies ends inside one anxious chest."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "ذُهلِ",
+      "head": "ذُهل",
+      "meaning": "Dhuhl ibn Shayban, the branch of Bakr ibn Wa'il honoured at the opening."
+    },
+    "2.1.3": {
+      "word": "بِالحِنوِ",
+      "head": "حِنو",
+      "root": "ح ن و",
+      "meaning": "A bend in the terrain. Quraqir specifies which bend is meant."
+    },
+    "2.2.2": {
+      "word": "الهامَرزِ",
+      "head": "الهامَرز",
+      "meaning": "Hamarz, a Persian commander in the accounts of Dhu Qar."
+    },
+    "3.1.6": {
+      "word": "عِصابَةٍ",
+      "head": "عِصابَة",
+      "root": "ع ص ب",
+      "meaning": "A band of people united in a cause."
+    },
+    "3.2.4": {
+      "word": "السُّعاةِ",
+      "head": "ساعٍ",
+      "root": "س ع ي",
+      "meaning": "Officials who collect levies. The singer uses su'at. A circulating text has suqat, cupbearers."
+    },
+    "6.1.4": {
+      "word": "شَمطاءُ",
+      "root": "ش م ط",
+      "meaning": "Shamta': a woman whose hair has turned grey."
+    },
+    "6.2.1": {
+      "word": "عَوانٌ",
+      "head": "عَوان",
+      "root": "ع و ن",
+      "meaning": "A female that has borne before, applied to a war already fought more than once."
+    },
+    "8.1.2": {
+      "word": "حِمىً",
+      "head": "حِمى",
+      "root": "ح م ي",
+      "meaning": "Hima: a protected ground no one may enter."
+    },
+    "8.2.2": {
+      "word": "ظُعُنٌ",
+      "head": "ظَعينَة",
+      "root": "ظ ع ن",
+      "meaning": "A travelling litter or the woman travelling in it."
+    },
+    "10.2.2": {
+      "word": "البَيضِ",
+      "head": "البَيض",
+      "root": "ب ي ض",
+      "meaning": "Iron helmets worn by warriors."
+    },
+    "11.1.6": {
+      "word": "مُفاضَةٌ",
+      "head": "مُفاضَة",
+      "root": "ف ي ض",
+      "meaning": "A long, ample coat of mail."
+    },
+    "12.2.5": {
+      "word": "فَفُلَّتِ",
+      "head": "فَلَّ",
+      "root": "ف ل ل",
+      "meaning": "Were routed, their strength broken."
+    },
+    "13.1.3": {
+      "word": "مَحبوكِ",
+      "head": "مَحبوك",
+      "root": "ح ب ك",
+      "meaning": "Tightly woven, applied to the compact muscles along the horse’s back."
+    },
+    "13.2.4": {
+      "word": "مَرقَبٍ",
+      "head": "مَرقَب",
+      "root": "ر ق ب",
+      "meaning": "High ground that serves as a lookout."
+    },
+    "14.2.1": {
+      "word": "شَآبيبُ",
+      "head": "شَآبيب",
+      "root": "ش أ ب",
+      "meaning": "Successive heavy showers or bursts."
+    },
+    "15.1.3": {
+      "word": "الأَحرارِ",
+      "head": "الأَحرار",
+      "meaning": "“Sons of the freeborn,” a name for the Persians in this account."
+    }
+  }
+}
