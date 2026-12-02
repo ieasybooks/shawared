@@ -1,0 +1,50 @@
+# لَنا عَدَدٌ يُربي عَلى عَدَدِ الحَصى
+
+## Recording
+
+عمار محسن published this performance on the artist’s channel on 16 October 2026. The source runs 316.481 s. The app keeps 0.000–315.278 s. The master runs 315.28 s at -20.1 LUFS integrated. [YouTube recording](https://www.youtube.com/watch?v=DXmVTHbnVB8) · [App audio](https://audio.shawared.com/lana-adadun-yurbi/ammar-muhsin.c31f2da8f7a4.m4a)
+
+The singer performs 30 of the 30 bayts of the reference version. There are 60 half-verse cues.
+
+## Text and commentary
+
+The Dar al-Kutub al-Ilmiyya *Diwan al-Farazdaq* carries the poem from p. 197 to the first two lines of p. 199. The other annotated print numbers it through 30 and explains the hungry summer, lean she-camels and warriors in the closing verses. Both include the final «ونعرف حقّ المشرفيّة». The shorter electronic extract stops after fourteen verses. [Diwan, pp. 197–199](https://archive.org/details/3383pdf/page/n196/mode/1up) · [Final two lines](https://archive.org/details/3383pdf/page/n198/mode/1up) · [Second print, pp. 374–376](https://archive.org/details/sonaa_1_20141210/page/n373/mode/1up) · [Numbered close](https://archive.org/details/sonaa_1_20141210/page/n375/mode/1up) · [Electronic text of all thirty](https://qafiyah.com/poems/cgos)
+
+The poet moves from counting Tamim to naming its branches and the services they render in scarcity. At 22.1 the first print has «بمرهفة», one slender blade. The singer uses «بمرهفات», a plural, with a singular verb whose subject is the impact of the blades. At 14.2 «ضمنت» makes the graves contain the dead.
+
+## Readings against the recording
+
+Each pair was compared on the same sung half with a 0.28 s margin. A higher CTC score favours that reading. Small gaps and differences of vowel length need support from the editions and the clip in context.
+
+| Half | First reading and score | Second reading and score | Edited reading |
+| --- | --- | --- | --- |
+| 5.2 | تَحاقَرَ (-29.93) | تَحَقَّرَ (-29.93) | تَحاقَرَ |
+| 14.2 | ضَمِنَت (-52.69) | ضامَنَت (-53.47) | ضَمِنَت |
+| 22.1 | بِمُرهَفَةٍ (-70.37) | بِمُرهَفاتٍ (-70.37) | بِمُرهَفاتٍ |
+
+## Recording check
+
+All 60 playback cues were transcribed as separate clips from the app master. The word comparison flagged 16 occurrences.
+
+The middle column shows edited words at left and the isolated transcript at right. Cohere and Audar refer to independent transcriptions of the full recording. A wider clip contains an additional 1.65 s on each side.
+
+| Cue and start | Isolated difference | Context and decision |
+| --- | --- | --- |
+| 1.1 · 0.20 s | «الحصي» → «الحصاد» | Cohere recovers the edited words. |
+| 4.2 · 36.86 s | «حيي تميم» → «حييتم» | Cohere recovers the edited words. |
+| 5.1 · 42.18 s | «نفر» → «فار» | Cohere recovers the edited words. |
+| 5.2 · 47.20 s | «حيي تميم» → «حييتم من» | Cohere agrees after normalising stretched vowels and endings. See the scored readings above. |
+| 9.1 · 83.10 s | «لخندف اسره» → «لخندي فاسرته» | Cohere gives «ولو ضمنت حربا لخند فاسره». Retained «وَلَو ضَمِنَت حَرباً لِخِندِفَ أُسرَةٌ». |
+| 9.2 · 88.14 s | missing «عبانا لها من خندف من يبيرها» | Audar agrees after normalising stretched vowels and endings. |
+| 18.1 · 176.88 s | «قبيله» → «قبلت» | Cohere recovers the edited words. |
+| 20.1 · 197.82 s | «وكنده» → «وكن داتا» | Audar agrees after normalising stretched vowels and endings. |
+| 20.2 · 202.92 s | «عمايم» → «نعمايم» | Cohere gives «عمايم لا تخفي من الموت». Retained «عَمائِمَ لا تَخفى مِنَ المَوتِ نيرُها». |
+| 22.2 · 223.84 s | «ويفلق هام» → «ويفلقها ما» | Cohere gives «ويفلقها ما الدارعين ذكورها». Retained «وَيَفلِقُ هامَ الدّارِعينَ ذُكورُها». |
+| 26.2 · 264.98 s | «الممحلين» → «المحالين» | Cohere gives «جيلات لقاح الممحلين وخورها». Retained «جِلادُ لِقاحِ المُمحِلينَ وَخورُها». |
+| 27.1 · 270.34 s | «الشول محدودب القرا» → «الشو ل محدودي بلقار» | Audar gives «وراح قريع الشول محذودي بلقرا». Retained «وَراحَ قَريعُ الشَّولِ مُحدَودَبَ القَرا». |
+| 29.1 · 291.28 s | «المعتفين» → «المعتي فينا» | Cohere, Audar agree after normalising stretched vowels and endings. |
+| 29.2 · 296.36 s | «الحالبين درورها» → «الحال بندرها» | Cohere gives «اذا الشول اعيا الحال بندورها». Retained «إِذا الشَّولُ أَعيا الحالِبينَ دُرورُها». |
+| 30.1 · 301.66 s | «المشرفيه» → «الماشرفيات» | Cohere agrees after normalising stretched vowels and endings. |
+| 30.2 · 306.66 s | «اطار جناه» → «اتري جنات» | Cohere agrees after normalising stretched vowels and endings. |
+
+The 0.05 s clip margins produced the following edge words. 18.2 · 181.84 s begins with «هي» in the isolated transcript. 23.2 · 233.56 s begins with «ما» in the isolated transcript. The timeline follows the aligned words of the verse.

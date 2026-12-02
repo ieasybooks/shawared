@@ -1,0 +1,84 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Spare Time Your Reproach for the Plight It Dealt You",
+  "intro": "Baha al-Din Zuhayr's diwan says these verses went to a friend whose property was lost at sea. He invites the survivor to reckon up the good years as carefully as he has counted the damage. The freshly trimmed candle makes the prospect of recovery visible.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Spare time your reproach for the plight it dealt you.",
+        "If it took something back, how long it gave before."
+      ],
+      "sharh": "Time has lent what the shipwrecked man considers lost. The verb asks him to remember receiving it."
+    },
+    "2": {
+      "translation": [
+        "Settle accounts with your time in both its dealings.",
+        "You will find it gave you many times what it took."
+      ],
+      "sharh": "The advice borrows the language of keeping accounts, apt for a man counting his losses."
+    },
+    "3": {
+      "translation": [
+        "God has made the days turn in a circle.",
+        "You will see neither ease nor hardship endure."
+      ],
+      "sharh": "The turn that takes ease away can also bring hardship to an end."
+    },
+    "4": {
+      "translation": [
+        "Your capital, your very life, has come through safe.",
+        "Do not grieve over what went after that."
+      ],
+      "sharh": "The surviving passenger still has the capital from which any fresh beginning must come."
+    },
+    "5": {
+      "translation": [
+        "You are not the first to earn praise in adversity.",
+        "Time has always gone this way, and I speak the truth."
+      ],
+      "sharh": "The poet gives his friend credit for his endurance and calls time itself as witness. The Dar Sadir edition calls the friend “tried by misfortune.”"
+    },
+    "6": {
+      "translation": [
+        "Many a fortune has grown after a loss.",
+        "See how a candle burns after its wick is trimmed."
+      ],
+      "sharh": "Trimming takes material away and restores brightness. The candle makes the prospect of recovery visible."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "حالٍ",
+      "head": "حال",
+      "root": "ح و ل",
+      "meaning": "A plight or circumstance. The singer and the Dar al-Ma’arif edition have hal. The Dar Sadir edition gives khatb, a calamity."
+    },
+    "5.1.4": {
+      "word": "مَمدوحٍ",
+      "head": "مَمدوح",
+      "root": "م د ح",
+      "meaning": "Praised for his bearing in adversity. The singer follows the Dar al-Ma’arif text. Dar Sadir prints mamnuww, someone tried by misfortune."
+    },
+    "5.2.5": {
+      "word": "بِدعاً",
+      "head": "بِدع",
+      "root": "ب د ع",
+      "meaning": "Something unprecedented or outside ordinary experience."
+    },
+    "6.1.6": {
+      "word": "مَرزِأَةٍ",
+      "head": "مَرزِئَة",
+      "root": "ر ز أ",
+      "meaning": "A serious loss or bereavement."
+    },
+    "6.2.5": {
+      "word": "القَطِّ",
+      "head": "قَطّ",
+      "root": "ق ط ط",
+      "meaning": "Trimming the burnt tip of a wick so the candle burns brighter."
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Grave of the Stranger, May the Rains Water You",
+  "intro": "Al-Marrakushi records that al-Mu'tamid wanted these words inscribed on his grave at Aghmat. The exiled ruler imagines the earth sheltering a king and the planks of a bier carrying a mountain. A prayer for rain gives him a way to address the place that will outlast him.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Grave of the stranger, may the evening and morning rain water you.",
+        "You truly hold the mortal remains of Ibn Abbad."
+      ],
+      "sharh": "The exiled king composes his own epitaph. Rain on a grave is a conventional blessing for the dead."
+    },
+    "2": {
+      "translation": [
+        "You hold forbearance, learning, bounty without a break,",
+        "plenty in a drought and water for the thirsty."
+      ],
+      "sharh": "The verb “hold” carries over from the opening. Qualities take the place of the body the grave encloses."
+    },
+    "3": {
+      "translation": [
+        "The spearman, swordsman, archer when battle joined,",
+        "red death, the charging lion."
+      ],
+      "sharh": "After water and life come the colours of battle. The grave contains both aspects of the king."
+    },
+    "4": {
+      "translation": [
+        "Time itself in vengeance, the sea in gifts,",
+        "the full moon in darkness, the foremost in council."
+      ],
+      "sharh": "Four images give him four different kinds of pre-eminence. The last places him among people again."
+    },
+    "5": {
+      "translation": [
+        "Yes, it is true. A decree from heaven reached me",
+        "and kept its appointment with me."
+      ],
+      "sharh": "The voice that listed powers now speaks as the person summoned at an appointed hour."
+    },
+    "6": {
+      "translation": [
+        "Until I saw that bier I did not know",
+        "mountains could be borne on wooden poles."
+      ],
+      "sharh": "A few pieces of wood can carry the man whose weight in the world seemed mountainous."
+    },
+    "7": {
+      "translation": [
+        "Enough. Be gentle with the nobility entrusted to you.",
+        "May every frowning, thundering storm cloud drench you."
+      ],
+      "sharh": "The grave is a custodian. A dark storm cloud becomes the dead king’s sympathetic mourner."
+    },
+    "8": {
+      "translation": [
+        "It weeps for its brother, whose downpour you have hidden",
+        "beneath the slabs, with tears morning and evening."
+      ],
+      "sharh": "The cloud and the king were brothers in generosity. Only one of them can still give rain."
+    },
+    "9": {
+      "translation": [
+        "May even the dew shower its tears on you",
+        "from the eyes of flowers, unstinting in their sympathy."
+      ],
+      "sharh": "Dew on the flowers continues the mourning after the storm has passed."
+    },
+    "10": {
+      "translation": [
+        "May God’s blessings always rest",
+        "on the one you hold, beyond all counting."
+      ],
+      "sharh": "The poet gives a future visitor the words with which to bless him."
+    }
+  },
+  "words": {
+    "1.1.4-5": {
+      "word": "الرّائِحُ الغادي",
+      "head": "الرّائِح الغادي",
+      "meaning": "Rain arriving evening and morning. He asks that it keep visiting the grave."
+    },
+    "2.1.1": {
+      "word": "بِالحِلمِ",
+      "head": "الحِلم",
+      "root": "ح ل م",
+      "meaning": "Forbearance, restraining oneself under provocation."
+    },
+    "2.1.3": {
+      "word": "بِالنُّعمى",
+      "head": "النُّعمى",
+      "root": "ن ع م",
+      "meaning": "Bounty or abundant favour."
+    },
+    "2.2.5": {
+      "word": "لِلصّادي",
+      "head": "صادٍ",
+      "root": "ص د ي",
+      "meaning": "For the thirsty person seeking water."
+    },
+    "3.2.3": {
+      "word": "بِالضِّرغامَةِ",
+      "head": "ضِرغامَة",
+      "root": "ض ر غ م",
+      "meaning": "A powerful lion, the king's image for his former self in battle."
+    },
+    "4.2.6": {
+      "word": "النادي",
+      "root": "ن د و",
+      "meaning": "A gathering place or the people assembled there."
+    },
+    "6.1.5": {
+      "word": "النَّعشِ",
+      "root": "ن ع ش",
+      "meaning": "The bier on which the dead are carried."
+    },
+    "7.2.3": {
+      "word": "قَطوبِ",
+      "head": "قَطوب",
+      "root": "ق ط ب",
+      "meaning": "Frowning. The darkening thundercloud draws its brows together."
+    },
+    "8.1.5": {
+      "word": "وابِلَهُ",
+      "head": "وابِل",
+      "root": "و ب ل",
+      "meaning": "A heavy downpour with large drops."
+    },
+    "8.2.2": {
+      "word": "الصَّفيحِ",
+      "head": "صَفيح",
+      "root": "ص ف ح",
+      "meaning": "Broad, flat stones laid over a grave."
+    },
+    "9.1.4": {
+      "word": "الطَّلِّ",
+      "head": "الطَّلّ",
+      "root": "ط ل ل",
+      "meaning": "Fine rain or dew. Each flower seems to shed a tear."
+    }
+  }
+}

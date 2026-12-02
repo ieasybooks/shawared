@@ -1,0 +1,114 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Eyes, Pour Freely and Do Not Run Dry",
+  "intro": "Al-Khansa mourns her brother Sakhr by asking her eyes for the generosity she remembers in him. His people reach for honour together, and his hand reaches beyond theirs. Ahmad al-Tabib returns to that gesture before singing the opening appeal to her eyes again.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My eyes, pour freely and do not run dry.",
+        "Will you not weep for Sakhr of the open hand?"
+      ],
+      "sharh": "She asks her eyes for the very generosity for which her brother was known."
+    },
+    "2": {
+      "translation": [
+        "Will you not weep for the brave and handsome man?",
+        "Will you not weep for the young lord?"
+      ],
+      "sharh": "Each return to the question brings another side of Sakhr into view."
+    },
+    "3": {
+      "translation": [
+        "Long was his sword belt, high his tent pole.",
+        "He led his people before his beard had grown."
+      ],
+      "sharh": "The long sword belt suggests stature. A tall tent could be found by guests from far away."
+    },
+    "4": {
+      "translation": [
+        "When the men stretched out their hands",
+        "towards honour, he too reached out a hand."
+      ],
+      "sharh": "She lets all the hands rise together before showing how far his alone can reach."
+    },
+    "5": {
+      "translation": [
+        "He grasped the honour just beyond their hands,",
+        "then went on climbing."
+      ],
+      "sharh": "The height others could barely reach is only a stage in his ascent."
+    },
+    "6": {
+      "translation": [
+        "His people laid on him whatever weighed them down,",
+        "though he was the youngest among them."
+      ],
+      "sharh": "The youngest carries the elders’ burden, a reversal that measures their trust."
+    },
+    "7": {
+      "translation": [
+        "You could see honour swooping towards his tent.",
+        "He thought the finest gain was to earn praise."
+      ],
+      "sharh": "Earlier he reached for honour. Now honour comes looking for him."
+    },
+    "8": {
+      "translation": [
+        "Speak of honour and you found him",
+        "wearing it as waistcloth and mantle."
+      ],
+      "sharh": "The two garments clothe the whole man. There is no part of his life outside this praise."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "جودا",
+      "head": "جادَ",
+      "root": "ج و د",
+      "meaning": "Pour freely. She asks both eyes for tears in the language of generosity."
+    },
+    "1.2.3": {
+      "word": "لِصَخرِ",
+      "head": "صَخر",
+      "meaning": "Sakhr ibn Amr of Sulaym, al-Khansa’s brother."
+    },
+    "1.2.4": {
+      "word": "النَّدى",
+      "head": "نَدى",
+      "root": "ن د ي",
+      "meaning": "Generosity and open-handed giving."
+    },
+    "3.1.2": {
+      "word": "النِّجادِ",
+      "head": "النِّجاد",
+      "root": "ن ج د",
+      "meaning": "Nijad: the baldric a sword hangs from."
+    },
+    "3.1.4": {
+      "word": "العِمادِ",
+      "head": "العِماد",
+      "root": "ع م د",
+      "meaning": "The upright tent pole. A tall tent signals the standing and hospitality of its owner."
+    },
+    "3.2.3": {
+      "word": "أَمرَدا",
+      "head": "أَمرَد",
+      "root": "م ر د",
+      "meaning": "Still beardless. Sakhr had already become a leader at that age."
+    },
+    "6.1.4": {
+      "word": "عالَهُم",
+      "head": "عالَ",
+      "root": "ع و ل",
+      "meaning": "Proved too heavy or difficult for them."
+    },
+    "8.2.1": {
+      "word": "تَأَزَّرَ",
+      "root": "أ ز ر",
+      "meaning": "Put on a waist wrapper. The cloak in the next half completes the image of honour clothing him from head to foot."
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "You Are Stirred, as You Sometimes Are",
+  "intro": "Hudba ibn Khashram imagines news travelling between a prisoner and his family on the north and south winds. The poem remembers a life of receiving guests and facing hardship before the separation. Mubarak al-Muhaymid sings the first thirteen verses and the last two of the twenty-four-verse text.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You are stirred, as sometimes you are.",
+        "How so, now grey hair has overtaken you?"
+      ],
+      "sharh": "The opening lets the older man be both the one who feels and the one who questions the feeling."
+    },
+    "2": {
+      "translation": [
+        "Distance renews your memory in my heart",
+        "when other hearts forget what lies far away."
+      ],
+      "sharh": "Absence serves as a reminder in its own right."
+    },
+    "3": {
+      "translation": [
+        "Abu Numayr’s sorrow keeps me awake.",
+        "My heart is saddened by his sadness."
+      ],
+      "sharh": "One man’s trouble has become a second man’s sleeplessness."
+    },
+    "4": {
+      "translation": [
+        "I told him, “Gently, may God guide you.”",
+        "The best counsel has sense and hits its mark."
+      ],
+      "sharh": "The quiet address enacts the very restraint it recommends."
+    },
+    "5": {
+      "translation": [
+        "Perhaps behind the anguish in which you spend this evening",
+        "there is relief close at hand."
+      ],
+      "sharh": "The hope is deliberately modest. Relief may be nearer than suffering makes it seem."
+    },
+    "6": {
+      "translation": [
+        "The frightened may feel safe, the captive be released,",
+        "the distant stranger come home to his people."
+      ],
+      "sharh": "Each verb puts a reversibly human condition in place of an abstract promise."
+    },
+    "7": {
+      "translation": [
+        "If only the winds were at our command,",
+        "going out at dawn for us or returning at dusk,"
+      ],
+      "sharh": "The prisoner imagines a messenger whose movement no guard can bar."
+    },
+    "8": {
+      "translation": [
+        "so the north wind might bring us news when it comes",
+        "and the south wind carry news of us to our people."
+      ],
+      "sharh": "Each wind has a separate direction and a separate errand."
+    },
+    "9": {
+      "translation": [
+        "We have come to dwell in a house of trial.",
+        "Death may miss us here or strike."
+      ],
+      "sharh": "The house has an address, but its inmates do not know their fate."
+    },
+    "10": {
+      "translation": [
+        "Though the first part of today has gone,",
+        "tomorrow is near for one who waits."
+      ],
+      "sharh": "Passing time can help the captive as well as wear him down."
+    },
+    "11": {
+      "translation": [
+        "Sulayma knows the wood I am made of",
+        "is strong and hard against misfortune,"
+      ],
+      "sharh": "The grain of wood is a figure for character that pressure can reveal."
+    },
+    "12": {
+      "translation": [
+        "and that generosity is in my nature. When wars",
+        "bare their back teeth, I"
+      ],
+      "sharh": "War takes on a mouth. The suspended sentence holds the speaker at the instant of response."
+    },
+    "13": {
+      "translation": [
+        "I help my people to noble deeds and face",
+        "their hard tasks when the timid turn back."
+      ],
+      "sharh": "Turning back is the test of the two characters. The printed verb for shrinking away conveys much the same contrast."
+    },
+    "14": {
+      "translation": [
+        "Events have left a solid pillar in you,",
+        "one that disasters cannot drive to despair,"
+      ],
+      "sharh": "The strong timber of the earlier self-portrait has become a supporting pillar."
+    },
+    "15": {
+      "translation": [
+        "though death may come",
+        "at its appointed hour, and reverses take their turn."
+      ],
+      "sharh": "Hope is possible precisely because neither the prisoner nor his fears set the hour."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "المَشيبُ",
+      "head": "المَشيب",
+      "root": "ش ي ب",
+      "meaning": "Grey hair, announcing the passing of youth."
+    },
+    "2.1.2": {
+      "word": "النَّأيُ",
+      "head": "النَّأي",
+      "root": "ن أ ي",
+      "meaning": "Separation by distance."
+    },
+    "3.1.3-4": {
+      "word": "أَبي نُمَيرٍ",
+      "head": "أَبو نُمَير",
+      "meaning": "Abu Numayr, the man whose dejection keeps Hudba awake in prison."
+    },
+    "4.2.4": {
+      "word": "اللُّبِّ",
+      "head": "اللُّبّ",
+      "root": "ل ب ب",
+      "meaning": "Lubb: intelligence."
+    },
+    "6.1.4": {
+      "word": "عانٍ",
+      "root": "ع ن و",
+      "meaning": "A captive hoping for release."
+    },
+    "7.2.4": {
+      "word": "تَؤوبُ",
+      "head": "آبَ",
+      "root": "أ و ب",
+      "meaning": "Return after setting out early."
+    },
+    "9.1.5": {
+      "word": "بَلوى",
+      "head": "البَلوى",
+      "root": "ب ل و",
+      "meaning": "A trial or affliction that tests endurance."
+    },
+    "11.1.5": {
+      "word": "عودي",
+      "head": "عود",
+      "root": "ع و د",
+      "meaning": "“My wood,” the fibre of which he is made, tested by adversity."
+    },
+    "11.2.2": {
+      "word": "الحَدَثانِ",
+      "head": "الحَدَثان",
+      "root": "ح د ث",
+      "meaning": "The reversals and afflictions of time."
+    },
+    "12.2.3": {
+      "word": "نَواجِذَها",
+      "head": "ناجِذ",
+      "root": "ن ج ذ",
+      "meaning": "Back teeth. War bares them as fighting intensifies."
+    },
+    "13.2.4": {
+      "word": "الهَيوبُ",
+      "head": "هَيوب",
+      "root": "ه ي ب",
+      "meaning": "One easily daunted. The singer has raja'a, turned back, where the diwan text has ka'a, recoiled."
+    },
+    "14.2.4": {
+      "word": "الخُطوبُ",
+      "head": "الخُطوب",
+      "root": "خ ط ب",
+      "meaning": "Grave events and difficult crises."
+    }
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "The Ball",
+  "intro": "Shawqi's collected poems give this piece the title The Ball and date its occasion to a gathering at Abdin Palace in Cairo in 1904. A lover's complaint opens onto the dancers, the banquet and the ruler who hosts it. The lines are so short that a single word sometimes crosses the division between their halves. At the close Shawqi presents the poem itself as a bride.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "He turned aside and hid,",
+        "claiming he was angry."
+      ],
+      "sharh": "A turn of the body and a claim of anger start the poem in two quick beats."
+    },
+    "2": {
+      "translation": [
+        "If only the one who shuns me",
+        "would explain the reason."
+      ],
+      "sharh": "The lover asks for the elementary kindness of an explanation."
+    },
+    "3": {
+      "translation": [
+        "His reproach would be contentment.",
+        "If only he would reproach me."
+      ],
+      "sharh": "Even a complaint would reopen communication."
+    },
+    "4": {
+      "translation": [
+        "Perhaps between us",
+        "a talebearer lied,"
+      ],
+      "sharh": "The thought of a third party gives hope of a repair."
+    },
+    "5": {
+      "translation": [
+        "or a faultfinder",
+        "is inventing doubts."
+      ],
+      "sharh": "Doubt becomes a manufactured obstacle."
+    },
+    "6": {
+      "translation": [
+        "Who will aid a lovesick man",
+        "whose tears are clouds?"
+      ],
+      "sharh": "The short image leaves the listener to supply the rainfall."
+    },
+    "7": {
+      "translation": [
+        "He passes the night worn out.",
+        "His beloved cares for play."
+      ],
+      "sharh": "Weariness and play take up two halves of the same night."
+    },
+    "8": {
+      "translation": [
+        "To him a heart free of love",
+        "and a lovesick one are alike."
+      ],
+      "sharh": "The beloved treats an indifferent bystander and a devoted lover with the same detachment."
+    },
+    "9": {
+      "translation": [
+        "I tasted his rejection",
+        "without expecting it."
+      ],
+      "sharh": "The speaker now bears the complaint in his own person."
+    },
+    "10": {
+      "translation": [
+        "I have tired, over him,",
+        "of messengers and letters."
+      ],
+      "sharh": "The word for messengers crosses the metrical break while messages keep going unanswered."
+    },
+    "11": {
+      "translation": [
+        "Whenever he walks",
+        "he puts the branches to shame."
+      ],
+      "sharh": "Supple branches are the traditional measure of a graceful figure."
+    },
+    "12": {
+      "translation": [
+        "Between his eyes",
+        "and the oryx there is kinship."
+      ],
+      "sharh": "Resemblance is strong enough to be called a family relationship."
+    },
+    "13": {
+      "translation": [
+        "The lustre of his cheek",
+        "shows a flame through it."
+      ],
+      "sharh": "A moist sheen and a flush of colour make water and flame coexist."
+    },
+    "14": {
+      "translation": [
+        "Cupbearer, the wine",
+        "must now be drunk."
+      ],
+      "sharh": "The turn to the cupbearer begins to open the private complaint into a social occasion."
+    },
+    "15": {
+      "translation": [
+        "Bring it. The ages",
+        "have walked over it."
+      ],
+      "sharh": "Whole eras pass in procession over the stored wine."
+    },
+    "16": {
+      "translation": [
+        "Babylonian wine",
+        "breathing out bubbles."
+      ],
+      "sharh": "Bubbles give an ancient wine the breath of a living thing."
+    },
+    "17": {
+      "translation": [
+        "Surely its vine",
+        "was the Adam of grapes."
+      ],
+      "sharh": "A genealogy of grapes takes the claim of age to its limit."
+    },
+    "18": {
+      "translation": [
+        "It was well schooled.",
+        "Even its jar holds refinement."
+      ],
+      "sharh": "Training the wine prepares the account of its drinker's own self-command."
+    },
+    "19": {
+      "translation": [
+        "Give it to a young man,",
+        "the best who ever drank."
+      ],
+      "sharh": "The object of praise shifts from what is poured to the person who receives it."
+    },
+    "20": {
+      "translation": [
+        "Whenever he grows excessive,",
+        "his noble breeding tames the wine."
+      ],
+      "sharh": "Breeding restrains the very exhilaration the cup has invited."
+    },
+    "21": {
+      "translation": [
+        "Is this Abdin",
+        "or a wondrous halo?"
+      ],
+      "sharh": "The first place-name discloses the palace as the true setting of the ball."
+    },
+    "22": {
+      "translation": [
+        "Guidance is its foundation,",
+        "high honour its tent rope."
+      ],
+      "sharh": "The palace is pictured as a tent held upright by moral qualities."
+    },
+    "23": {
+      "translation": [
+        "High in its summits,",
+        "its breadth surges."
+      ],
+      "sharh": "Height defines the outline while movement fills the interior."
+    },
+    "24": {
+      "translation": [
+        "Its master rose",
+        "and lifted the curtains."
+      ],
+      "sharh": "The host's gesture of admission brings the ruler into view."
+    },
+    "25": {
+      "translation": [
+        "Beside his throne",
+        "stands the throne of Mentuhotep."
+      ],
+      "sharh": "An ancient Egyptian royal name sets a second historical throne beside the modern one."
+    },
+    "26": {
+      "translation": [
+        "Short of his might fall",
+        "the victorious Tubba' kings."
+      ],
+      "sharh": "The comparison adds the royal past of Arabia to that of Egypt."
+    },
+    "27": {
+      "translation": [
+        "The eminent men among",
+        "his guests are handpicked."
+      ],
+      "sharh": "The composition of the company reflects the standing of its host."
+    },
+    "28": {
+      "translation": [
+        "Around a threshold",
+        "that people rightly seek,"
+      ],
+      "sharh": "The doorway becomes the centre around which the gathering arranges itself."
+    },
+    "29": {
+      "translation": [
+        "happy there are",
+        "Arabs and non-Arabs alike."
+      ],
+      "sharh": "The welcome is presented as wide enough to encompass different languages and peoples."
+    },
+    "30": {
+      "translation": [
+        "The company welcomed",
+        "those of the Cross."
+      ],
+      "sharh": "The Cross identifies the Christian guests among the wider company."
+    },
+    "31": {
+      "translation": [
+        "From among their beauties",
+        "a flock glided through,"
+      ],
+      "sharh": "The guests cease to be a list as soon as a group begins to move."
+    },
+    "32": {
+      "translation": [
+        "among stars",
+        "trailing their trains,"
+      ],
+      "sharh": "A dancer's train becomes the tail of a moving star."
+    },
+    "33": {
+      "translation": [
+        "beside a fawn",
+        "with enchanting teeth,"
+      ],
+      "sharh": "A young wild ox lends its grace to a figure distinguished by a smile."
+    },
+    "34": {
+      "translation": [
+        "beside a gazelle",
+        "with a bare throat."
+      ],
+      "sharh": "The eye moves from a smile to the place at the throat where a necklace would lie."
+    },
+    "35": {
+      "translation": [
+        "All sense goes",
+        "wherever the dancer goes."
+      ],
+      "sharh": "The dancer leads even those who remain in their seats."
+    },
+    "36": {
+      "translation": [
+        "The company turns",
+        "at every leap."
+      ],
+      "sharh": "A leap at the centre sends a smaller movement through the audience."
+    },
+    "37": {
+      "translation": [
+        "In fine tunics",
+        "of fresh silk,"
+      ],
+      "sharh": "Fine new silk is introduced before the poet reveals what it can overcome."
+    },
+    "38": {
+      "translation": [
+        "against those garments",
+        "armour cannot hold firm."
+      ],
+      "sharh": "The softest material wins an imaginary contest with protective armour."
+    },
+    "39": {
+      "translation": [
+        "The breast stays still.",
+        "The flank sways."
+      ],
+      "sharh": "The poet briefly isolates two different movements within one pose."
+    },
+    "40": {
+      "translation": [
+        "The waist is a mote,",
+        "the chest a slope."
+      ],
+      "sharh": "Size and outline are sketched with two spare nouns."
+    },
+    "41": {
+      "translation": [
+        "That trotting step",
+        "sets minds racing."
+      ],
+      "sharh": "A gait associated with a horse sets the audience's thoughts in motion."
+    },
+    "42": {
+      "translation": [
+        "lingering at will",
+        "among the sand dunes,"
+      ],
+      "sharh": "In the sung reading the young gazelle can stay at will among the dunes before drawing near its companion."
+    },
+    "43": {
+      "translation": [
+        "finding company, drawn",
+        "towards a like companion,"
+      ],
+      "sharh": "The attraction of like to like introduces the dance partner."
+    },
+    "44": {
+      "translation": [
+        "carried lightly",
+        "wherever the dancer turns"
+      ],
+      "sharh": "The sentence keeps turning until the next verse supplies the force that moves him."
+    },
+    "45": {
+      "translation": [
+        "by an enchanting strain,",
+        "chosen from the melodies."
+      ],
+      "sharh": "The music belongs to the scene Shawqi describes. Its effect on the dancer precedes its name."
+    },
+    "46": {
+      "translation": [
+        "It gathers the company,",
+        "makes the absent present."
+      ],
+      "sharh": "The melody can draw even remembered figures into the gathering."
+    },
+    "47": {
+      "translation": [
+        "No joy before it",
+        "ever sang the oryx onward."
+      ],
+      "sharh": "The camel driver's song becomes a figure for the tune that guides the dancers."
+    },
+    "48": {
+      "translation": [
+        "Son of a noble father,",
+        "father of noble sons,"
+      ],
+      "sharh": "Direct address replaces the moving panorama of the ballroom."
+    },
+    "49": {
+      "translation": [
+        "You are Hatim himself",
+        "coming forward to feed guests."
+      ],
+      "sharh": "Hatim is the proverbial Arab host. The name introduces the banquet."
+    },
+    "50": {
+      "translation": [
+        "Upon his table",
+        "is everything called for."
+      ],
+      "sharh": "The table passes the test of every guest's expectation."
+    },
+    "51": {
+      "translation": [
+        "No domes have ever risen",
+        "above its like."
+      ],
+      "sharh": "The architecture returns as a canopy over the banquet."
+    },
+    "52": {
+      "translation": [
+        "He gave all people drink",
+        "and never ran dry."
+      ],
+      "sharh": "The drinking party expands to embrace everyone whom generosity can reach."
+    },
+    "53": {
+      "translation": [
+        "He fed the world",
+        "and never pleaded drought."
+      ],
+      "sharh": "Even a lean season fails as an excuse for closing this table."
+    },
+    "54": {
+      "translation": [
+        "No thirst afflicts them,",
+        "no hunger afflicts them."
+      ],
+      "sharh": "Two bodily needs answer the preceding two acts of hospitality."
+    },
+    "55": {
+      "translation": [
+        "Rise, Abu Nuwas.",
+        "Look at this wealth."
+      ],
+      "sharh": "The Abbasid poet is summoned as a witness qualified to judge a patron's table."
+    },
+    "56": {
+      "translation": [
+        "What is al-Khasib beside this?",
+        "What is a sea of swelling waves?"
+      ],
+      "sharh": "Al-Khasib was Abu Nuwas's Egyptian patron. The swelling sea is the customary foil for a generous man."
+    },
+    "57": {
+      "translation": [
+        "Have you ever known it",
+        "to rain gold?"
+      ],
+      "sharh": "The imagined shower of gold outdoes even the extravagant maritime comparison."
+    },
+    "58": {
+      "translation": [
+        "Here is the domain",
+        "that truly grew fertile."
+      ],
+      "sharh": "The verb for becoming fertile plays on al-Khasib's name."
+    },
+    "59": {
+      "translation": [
+        "Its tangled garden",
+        "shaded all the people."
+      ],
+      "sharh": "The host's protection becomes a canopy more extensive than the palace domes."
+    },
+    "60": {
+      "translation": [
+        "Best of those who invite,",
+        "best of those who feast their guests."
+      ],
+      "sharh": "One verb calls the guests. The second seats and feeds them."
+    },
+    "61": {
+      "translation": [
+        "Lord of Egypt, live long",
+        "and attain your desire."
+      ],
+      "sharh": "The address returns from earlier rulers to the present host."
+    },
+    "62": {
+      "translation": [
+        "May your nights",
+        "always be eagerly awaited."
+      ],
+      "sharh": "The guests' anticipation becomes part of the blessing."
+    },
+    "63": {
+      "translation": [
+        "Time has never granted",
+        "the like of their serenity."
+      ],
+      "sharh": "Time is imagined as a giver challenged to match the occasion."
+    },
+    "64": {
+      "translation": [
+        "Keep them alive for us,",
+        "as many as the stars."
+      ],
+      "sharh": "The counting is done by the very lights visible at a night-time gathering."
+    },
+    "65": {
+      "translation": [
+        "Take the tribute",
+        "of a practised poet."
+      ],
+      "sharh": "The object presented to the ruler is the poem the reader is hearing."
+    },
+    "66": {
+      "translation": [
+        "He led it like a bride",
+        "to the worthiest suitor."
+      ],
+      "sharh": "The courtly presentation takes the form of a bridal procession."
+    },
+    "67": {
+      "translation": [
+        "Persian in character,",
+        "it has outdone the Arabs."
+      ],
+      "sharh": "The poem gives itself a Persian air as it makes a claim for novelty in Arabic verse."
+    },
+    "68": {
+      "translation": [
+        "No poet gone before",
+        "has brought its like."
+      ],
+      "sharh": "The boast enhances the value of the offering placed in the patron's hands."
+    },
+    "69": {
+      "translation": [
+        "If you lend it your ear,",
+        "you will hear a marvel."
+      ],
+      "sharh": "Listening has the last word after a poem so full of things to watch."
+    },
+    "70": {
+      "translation": [
+        "And yet it is",
+        "only part of what was due."
+      ],
+      "sharh": "The gift the poet called unprecedented still pays only a fraction of his debt."
+    }
+  },
+  "words": {
+    "5.1.2": {
+      "word": "مُفَنِّداً",
+      "head": "مُفَنِّد",
+      "root": "ف ن د",
+      "meaning": "Someone who calls a statement false or foolish."
+    },
+    "6.1.2": {
+      "word": "لِمُدنِفٍ",
+      "head": "مُدنَف",
+      "root": "د ن ف",
+      "meaning": "Worn down by illness, here lovesick."
+    },
+    "8.2.2": {
+      "word": "وَصَب",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A lovesick person, paired with someone untouched by love."
+    },
+    "11.2.2": {
+      "word": "القُضُب",
+      "head": "قُضُب",
+      "root": "ق ض ب",
+      "meaning": "Slender, supple branches, evoked by the beloved's walk."
+    },
+    "12.2.1": {
+      "word": "وَالمَها",
+      "head": "المَها",
+      "root": "م ه و",
+      "meaning": "The Arabian oryx, a white desert antelope."
+    },
+    "14.1.2": {
+      "word": "الطِّلا",
+      "root": "ط ل ي",
+      "meaning": "An old poetic name for wine."
+    },
+    "16.2.2": {
+      "word": "الحَبَب",
+      "head": "حَبَب",
+      "root": "ح ب ب",
+      "meaning": "Bubbles rising to the surface as the wine is poured."
+    },
+    "17.2.1": {
+      "word": "آدَمُ",
+      "head": "آدَم",
+      "meaning": "Adam. The vine is imagined as the ancestor of all grapes, making the wine impossibly old."
+    },
+    "21.1.1": {
+      "word": "عابِدينَ",
+      "head": "عابدين",
+      "meaning": "Abdin Palace in Cairo, the setting of the ball in 1904."
+    },
+    "26.2.1": {
+      "word": "تُبَّعُ",
+      "head": "تُبَّع",
+      "meaning": "Tubba', a title borne by kings of Himyar in ancient Yemen."
+    },
+    "31.2.1": {
+      "word": "سِربٌ",
+      "head": "سِرب",
+      "root": "س ر ب",
+      "meaning": "A herd or company."
+    },
+    "33.2.2": {
+      "word": "الشَّنَب",
+      "head": "شَنَب",
+      "root": "ش ن ب",
+      "meaning": "Freshness and delicate brightness of the teeth."
+    },
+    "34.1.2": {
+      "word": "شادِنٍ",
+      "head": "الشّادِن",
+      "root": "ش د ن",
+      "meaning": "A fawn old enough to follow its mother."
+    },
+    "34.2.2": {
+      "word": "اللَّبَب",
+      "head": "لَبَب",
+      "root": "ل ب ب",
+      "meaning": "The upper chest where a necklace rests, here uncovered."
+    },
+    "35.1.2": {
+      "word": "النُّهى",
+      "head": "نُهى",
+      "root": "ن ه ي",
+      "meaning": "Minds or powers of discernment."
+    },
+    "37.1.2": {
+      "word": "غَلائِلٍ",
+      "head": "غِلَالَة",
+      "root": "غ ل ل",
+      "meaning": "Fine, light garments worn next to the skin."
+    },
+    "37.2.2": {
+      "word": "قُشُب",
+      "root": "ق ش ب",
+      "meaning": "Fresh and new, of the dancers’ silk clothes."
+    },
+    "38.2.2": {
+      "word": "اليَلَب",
+      "meaning": "Yalab: armour of woven leather thongs."
+    },
+    "49.1.2": {
+      "word": "حاتِمٌ",
+      "head": "حاتِم",
+      "meaning": "Hatim al-Ta'i, the proverbial generous host."
+    },
+    "50.1.2": {
+      "word": "خِوانِهِ",
+      "head": "خِوان",
+      "root": "خ و ن",
+      "meaning": "A table or spread set out for guests."
+    },
+    "54.1.3": {
+      "word": "صَدىً",
+      "head": "صَدى",
+      "root": "ص د ي",
+      "meaning": "Thirst, paired with the hunger named in the second half."
+    },
+    "54.2.3": {
+      "word": "سَغَب",
+      "root": "س غ ب",
+      "meaning": "Hunger."
+    },
+    "55.1.2-3": {
+      "word": "أَبا نُواس",
+      "head": "أَبو نُواس",
+      "meaning": "Abu Nuwas, the Abbasid poet who praised al-Khasib in Egypt and whom Shawqi now summons as a witness."
+    },
+    "55.2.2": {
+      "word": "النَّشَب",
+      "root": "ن ش ب",
+      "meaning": "Accumulated property, including landed wealth."
+    },
+    "60.2.3": {
+      "word": "أَدَب",
+      "head": "أَدَبَ",
+      "root": "أ د ب",
+      "meaning": "Gave a feast and invited others to eat."
+    },
+    "70.1.1": {
+      "word": "بَيدَ",
+      "meaning": "“Except that” or “yet,” qualifying his last claim for the poem."
+    }
+  }
+}

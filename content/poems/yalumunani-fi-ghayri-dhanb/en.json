@@ -1,0 +1,107 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "They Blame Me for a Fault I Never Committed",
+  "intro": "Abu Dahbal's diwan names Musa ibn Ya'qub as hearing the poet sing these verses of Amra, and the Book of Songs also quotes lines under his name. The singer follows the seven-verse version printed in Umar ibn Abi Rabi'a's diwan. This edition credits Abu Dahbal on the named witness's evidence and follows the performance, including the fifth verse's plea against abandonment.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "They blame me for a fault I never committed.",
+        "Another bears far more blame for everything that happened."
+      ],
+      "sharh": "The poet opens as someone answering a charge before its origin has been explained."
+    },
+    "2": {
+      "translation": [
+        "I trusted people whom you yourselves trust.",
+        "They added to the tale about us and gave a false impression."
+      ],
+      "sharh": "The shared trust turns gossip into a betrayal of both sides."
+    },
+    "3": {
+      "translation": [
+        "They put words in our mouths, spoke against us at length",
+        "and made public what I had been keeping secret."
+      ],
+      "sharh": "An invention can do damage even when mixed with an authentic secret."
+    },
+    "4": {
+      "translation": [
+        "Parting has lined my eyes with grit",
+        "and brought back their steady streaming tears."
+      ],
+      "sharh": "The expected cosmetic is replaced with grit. Separation has given the eye a painful new lining."
+    },
+    "5": {
+      "translation": [
+        "Do not cut me off when you see how I love you.",
+        "I acknowledge my fault. I am more to blame."
+      ],
+      "sharh": "The reversal from the opening shows what preserving contact is worth to him."
+    },
+    "6": {
+      "translation": [
+        "So delicately reared, if ants crept over her body,",
+        "their tiny tracks would nearly wound her skin."
+      ],
+      "sharh": "The skin in the second half makes the almost imperceptible contact even more precise."
+    },
+    "7": {
+      "translation": [
+        "Is it not a great thing that we live in one town,",
+        "both stay here, and never speak?"
+      ],
+      "sharh": "The same small town contains both lovers. The silence is a social distance rather than a geographical one."
+    }
+  },
+  "words": {
+    "3.2.2": {
+      "word": "وَباحوا",
+      "head": "باحَ",
+      "root": "ب و ح",
+      "meaning": "Divulged something that had been kept secret."
+    },
+    "4.1.4": {
+      "word": "القَذى",
+      "root": "ق ذ ي",
+      "meaning": "Grit in the eye. Parting has supplied it in place of kohl."
+    },
+    "4.2.3": {
+      "word": "تَهتانُها",
+      "head": "تَهتان",
+      "root": "ه ت ن",
+      "meaning": "A steady fall of tears, like continuous rain."
+    },
+    "4.2.5": {
+      "word": "تَسجُمُ",
+      "head": "سَجَمَ",
+      "root": "س ج م",
+      "meaning": "Streams with tears."
+    },
+    "5.1.2": {
+      "word": "تَصرِميني",
+      "head": "صَرَمَ",
+      "root": "ص ر م",
+      "meaning": "Cut off the bond of affection between us."
+    },
+    "6.1.1": {
+      "word": "مُنَعَّمَةٌ",
+      "head": "مُنَعَّمَة",
+      "root": "ن ع م",
+      "meaning": "Raised in ease and sheltered from hardship."
+    },
+    "6.2.6": {
+      "word": "يَكلِمُ",
+      "head": "كَلَمَ",
+      "root": "ك ل م",
+      "meaning": "Wounds the skin, from the old verb kalama."
+    },
+    "7.2.3": {
+      "word": "ثاوٍ",
+      "root": "ث و ي",
+      "meaning": "Dwelling in the same town, close enough to meet."
+    }
+  }
+}

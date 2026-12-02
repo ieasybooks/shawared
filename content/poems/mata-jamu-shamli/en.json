@@ -1,0 +1,169 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "When Shall I Be Reunited with My Angry Beloved?",
+  "intro": "Ibn al-Fuwati says that when he wrote asking Saadi for his Arabic poetry, the poet sent him verses from this very work. A dove sounds like a raven, and rain that looks like pearls on a garden strikes the lover like stones. The letter ends when its scribe tires of explaining a love that has yet to exhaust its author.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "When shall I be reunited with my angry beloved?",
+        "How can the heart escape the hand that stole it?"
+      ],
+      "sharh": "A reunion is desired with the very person from whose grasp the heart seeks release."
+    },
+    "2": {
+      "translation": [
+        "I think the one unmoved by a lover in tears",
+        "mistakes a man robbed of his heart for one at play."
+      ],
+      "sharh": "Mistaking suffering for play makes the observer's indifference possible."
+    },
+    "3": {
+      "translation": [
+        "I lost the time of union. A man is ignorant",
+        "of the worth of a sweet life before misfortune."
+      ],
+      "sharh": "The loss supplies a measure of value that happiness itself never required."
+    },
+    "4": {
+      "translation": [
+        "My friend holds aloof, but love keeps to my side.",
+        "My companion leaves, his image keeps its visits."
+      ],
+      "sharh": "Each departure leaves behind a companion that refuses to depart."
+    },
+    "5": {
+      "translation": [
+        "From this day, whenever I see a friend who blames me",
+        "for loving you, I turn my side away."
+      ],
+      "sharh": "The physical turn replaces an argument with the reproaching friend."
+    },
+    "6": {
+      "translation": [
+        "Keep all the scolding women's harshness from a man",
+        "taken captive by the glances of young beauties."
+      ],
+      "sharh": "The captive image gives literal force to the plea that choice has gone out of his hands."
+    },
+    "7": {
+      "translation": [
+        "Desire enticed my soul to ruin.",
+        "How often I told it before, “My soul, keep watch.”"
+      ],
+      "sharh": "The warning is quoted from a time when he still believed he could protect himself."
+    },
+    "8": {
+      "translation": [
+        "I liken what I suffer to a day of resurrection,",
+        "the torrents of my tears to the scattering of stars."
+      ],
+      "sharh": "Stars losing their places lend a cosmic scale to the tears on his face."
+    },
+    "9": {
+      "translation": [
+        "When the turtledove coos at dawn, loss makes me",
+        "hear it like the harsh cry of a raven."
+      ],
+      "sharh": "The sweetness of a familiar birdcall cannot survive the listener's altered circumstances."
+    },
+    "10": {
+      "translation": [
+        "I see clouds in the air raining pearls",
+        "on gardens, but on me they fall like stones."
+      ],
+      "sharh": "The speaker and the garden experience one shower as two entirely different things."
+    },
+    "11": {
+      "translation": [
+        "How long can I hope when distance bars my way?",
+        "How can I bear absence when longing pulls me close?"
+      ],
+      "sharh": "Opposing forces hold him between hope and resignation."
+    },
+    "12": {
+      "translation": [
+        "Who would desire paradise without you?",
+        "Let fire be my home if you are the one to punish me."
+      ],
+      "sharh": "The identity of the companion reverses the ordinary choice between reward and punishment."
+    },
+    "13": {
+      "translation": [
+        "Hard on Saadi is parting with a friend.",
+        "Blessed the one who chooses a hermit's solitude."
+      ],
+      "sharh": "The poet places his own name beside the ideal of a recluse whose chosen solitude spares him separation."
+    },
+    "14": {
+      "translation": [
+        "This is a letter after which no message follows.",
+        "My scribe has cried out at explaining so much love."
+      ],
+      "sharh": "The scribe's protest ends a correspondence that the lover himself seems unable to bring to a close."
+    }
+  },
+  "words": {
+    "2.1.5": {
+      "word": "الصَّبَّ",
+      "head": "صَبّ",
+      "root": "ص ب ب",
+      "meaning": "A lover overcome by longing."
+    },
+    "4.1.2": {
+      "word": "خِلّي",
+      "head": "خِلّ",
+      "root": "خ ل ل",
+      "meaning": "An intimate, devoted friend."
+    },
+    "6.2.3": {
+      "word": "الغانِياتِ",
+      "head": "غانِيَة",
+      "root": "غ ن ي",
+      "meaning": "Beautiful young women."
+    },
+    "6.2.4": {
+      "word": "الكَواعِبِ",
+      "head": "الكَواعِب",
+      "root": "ك ع ب",
+      "meaning": "Young women whose breasts have begun to swell."
+    },
+    "7.1.4": {
+      "word": "بِتَدلِيَةِ",
+      "head": "تَدلِيَة",
+      "root": "د ل و",
+      "meaning": "A gradual lowering. Desire lures the speaker down by degrees."
+    },
+    "8.2.1": {
+      "word": "وَسَبلَ",
+      "head": "سَبل",
+      "root": "س ب ل",
+      "meaning": "The streaming of tears. The singer has sabl. Forughi’s edition reads sayl, a flood."
+    },
+    "9.1.3": {
+      "word": "القُمرِيُّ",
+      "head": "قُمرِيّ",
+      "root": "ق م ر",
+      "meaning": "A turtle dove. To the bereaved listener its coo becomes an ominous call."
+    },
+    "9.2.4": {
+      "word": "ناعِبِ",
+      "head": "ناعِب",
+      "root": "ن ع ب",
+      "meaning": "A croaking raven."
+    },
+    "10.2.5": {
+      "word": "كَحاصِبِ",
+      "head": "حاصِب",
+      "root": "ح ص ب",
+      "meaning": "A wind that pelts people with small stones."
+    },
+    "13.1.3": {
+      "word": "السَّعدِيِّ",
+      "head": "السَّعدِيّ",
+      "meaning": "Saadi's own poetic name, woven into the verse about separation from a friend."
+    }
+  }
+}

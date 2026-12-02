@@ -1,0 +1,183 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Soul, Be Gracious in Your Grief",
+  "intro": "Aws ibn Hajar addresses his own soul on the death of Fadala ibn Kalada. The elegy measures the loss by what a generous man meant in a season when households guarded their last food. A mother trying to quiet a hungry child with water makes that loss immediate.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My soul, be seemly in your grief.",
+        "The thing you feared has come to pass."
+      ],
+      "sharh": "The command is addressed inwards. The loss has already happened, and the speaker must decide how to live with it."
+    },
+    "2": {
+      "translation": [
+        "The man who gathered open-handedness,",
+        "courage, firm judgement and strength all in one,"
+      ],
+      "sharh": "A single suspended sentence holds the portrait together. Its main verb comes in verse ten."
+    },
+    "3": {
+      "translation": [
+        "the quick-witted man whose surmise about you",
+        "was as sure as seeing and hearing,"
+      ],
+      "sharh": "His ability to read a situation made inference as dependable as an eyewitness report."
+    },
+    "4": {
+      "translation": [
+        "the man who replaced what he spent, lavish and much drawn upon,",
+        "who never lived in weakness or died in disgrace,"
+      ],
+      "sharh": "The apparent opposition between acquiring and spending describes a house that can keep giving."
+    },
+    "5": {
+      "translation": [
+        "who kept the people safe in a lean season",
+        "when they could spare no young camel for its nursing mother,"
+      ],
+      "sharh": "Even the milk normally left to a calf is needed for the household."
+    },
+    "6": {
+      "translation": [
+        "when the two girth rings drew tight on people",
+        "and their spirits scattered in alarm,"
+      ],
+      "sharh": "Tightening a girth on a wasting mount gives distress a physical measure."
+    },
+    "7": {
+      "translation": [
+        "when the north wind mastered all winds",
+        "and the young woman’s bedfellow wrapped himself tight,"
+      ],
+      "sharh": "Even a shared bed offers little warmth in this winter."
+    },
+    "8": {
+      "translation": [
+        "when even a hulking, slow-witted man",
+        "resembled a calf wrapped in a hairy covering,"
+      ],
+      "sharh": "Size offers little defence. The large man is reduced to the outline of a shivering calf."
+    },
+    "9": {
+      "translation": [
+        "when even the lovely, carefully guarded girl",
+        "became a beast of prey over the family provisions,"
+      ],
+      "sharh": "The hunger reaches inside the most sheltered household and changes its customary behaviour."
+    },
+    "10": {
+      "translation": [
+        "has perished. What can turning aside avail",
+        "anyone who tries an unheard-of escape?"
+      ],
+      "sharh": "The delayed verb makes the listener feel the scale of what a single death takes away."
+    },
+    "11": {
+      "translation": [
+        "Let the drinking companions weep for you, and the wine,",
+        "all the young men and everyone who came in hope."
+      ],
+      "sharh": "Wine itself joins the mourners, an image for the convivial life he made possible."
+    },
+    "12": {
+      "translation": [
+        "And the woman in rags with bare forearms",
+        "who quiets a stunted child with water,"
+      ],
+      "sharh": "The hungry child who can be given only water makes the public loss painfully particular."
+    },
+    "13": {
+      "translation": [
+        "and the clan fearing what dawn might bring,",
+        "dreading a raider or a tall, advancing figure."
+      ],
+      "sharh": "Feeding a household and guarding a settlement emerge as two parts of the same duty."
+    }
+  },
+  "words": {
+    "3.1.1": {
+      "word": "الأَلمَعِيَّ",
+      "head": "الأَلمَعي",
+      "root": "ل م ع",
+      "meaning": "A discerning, quick-witted person who notices what is amiss."
+    },
+    "4.1.3": {
+      "word": "المُرَزَّأَ",
+      "head": "مُرَزَّأ",
+      "root": "ر ز أ",
+      "meaning": "Repeatedly called on to part with his wealth for the sake of others."
+    },
+    "5.1.4": {
+      "word": "تَحوطَ",
+      "head": "تَحوط",
+      "meaning": "A traditional name for a year of severe dearth."
+    },
+    "5.2.4": {
+      "word": "عائِذٍ",
+      "head": "عائِذ",
+      "root": "ع و ذ",
+      "meaning": "A she-camel that has recently given birth."
+    },
+    "5.2.5": {
+      "word": "رُبَعا",
+      "head": "رُبَع",
+      "root": "ر ب ع",
+      "meaning": "A camel calf born in spring."
+    },
+    "6.1.3": {
+      "word": "البِطانِ",
+      "head": "بِطان",
+      "root": "ب ط ن",
+      "meaning": "The girth beneath a mount's belly. Its rings approach each other as the animal wastes away."
+    },
+    "7.2.2": {
+      "word": "كَميعُ",
+      "head": "كَميع",
+      "root": "ك م ع",
+      "meaning": "A bedfellow sharing another person's covering."
+    },
+    "8.1.3": {
+      "word": "العَبامُ",
+      "head": "عَبام",
+      "root": "ع ب م",
+      "meaning": "A bulky, slow-witted man."
+    },
+    "10.1.1": {
+      "word": "أَودى",
+      "root": "و د ي",
+      "meaning": "Has perished or died."
+    },
+    "11.1.2": {
+      "word": "الشَّربُ",
+      "head": "الشَّرب",
+      "root": "ش ر ب",
+      "meaning": "A company of drinkers gathered together."
+    },
+    "11.1.3": {
+      "word": "وَالمُدامَةُ",
+      "root": "د و م",
+      "meaning": "Wine."
+    },
+    "11.2.2": {
+      "word": "طُرّاً",
+      "root": "ط ر ر",
+      "meaning": "All together, without exception."
+    },
+    "12.1.2": {
+      "word": "هِدمٍ",
+      "head": "هِدم",
+      "root": "ه د م",
+      "meaning": "A worn, ragged garment."
+    },
+    "12.2.3": {
+      "word": "تَولَباً",
+      "head": "تَولَب",
+      "root": "و ل ب",
+      "meaning": "Literally a young ass. Here it evokes the poorly nourished child the mother quiets with water."
+    }
+  }
+}

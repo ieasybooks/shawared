@@ -1,0 +1,364 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Whose Deserted Traces Lie on the Lava Plain of Darghad?",
+  "intro": "Ubayd ibn al-Abras reads the outline of Sa'da's deserted camp like writing that has just been renewed. Memories of affection give way to the harder work of judging whom to trust. The man who wishes him dead must finally travel the same road.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Whose abandoned camp is this on Harrat Darghad,",
+        "showing like a heading freshly written?"
+      ],
+      "sharh": "Marks on the dark volcanic ground are legible like writing. The question begins an act of reading."
+    },
+    "2": {
+      "translation": [
+        "It was Sa'da’s when she returned affection",
+        "and met you only with good fortune,"
+      ],
+      "sharh": "Sa'da’s name and the word for good fortune echo one another."
+    },
+    "3": {
+      "translation": [
+        "when she was a tender girl with dark, bright eyes,",
+        "like a free oryx cow with a calf,"
+      ],
+      "sharh": "The comparison grows into a separate scene of a mother oryx and her young."
+    },
+    "4": {
+      "translation": [
+        "she lets it graze in the lush thickets by morning",
+        "and shelters it among arak and boxthorn,"
+      ],
+      "sharh": "Her beauty is now seen in the care with which she chooses food and shelter."
+    },
+    "5": {
+      "translation": [
+        "she keeps it before her eyes among the herd",
+        "and bends her neck over it wherever it lies."
+      ],
+      "sharh": "The curve of the neck belongs both to the animal’s grace and to a mother watching over her calf."
+    },
+    "6": {
+      "translation": [
+        "She has left in my heart a sickness that returns",
+        "as venom courses back through the body."
+      ],
+      "sharh": "The tenderness of the preceding scene gives way to a sensation of poison working inward."
+    },
+    "7": {
+      "translation": [
+        "That morning she came out from behind her curtain,",
+        "her front teeth seemingly rimmed with dark antimony,"
+      ],
+      "sharh": "Darkness around the teeth makes their whiteness all the more vivid."
+    },
+    "8": {
+      "translation": [
+        "she smiled with sweet gums, her teeth like",
+        "daisies on the uplands, dew still on them."
+      ],
+      "sharh": "Dew gives the smile its freshness as well as its shine."
+    },
+    "9": {
+      "translation": [
+        "For Sa'da, however long she is away,",
+        "I thirst as long as I live, circling the water."
+      ],
+      "sharh": "A creature can be close enough to circle the water and still go thirsty."
+    },
+    "10": {
+      "translation": [
+        "If you place no value on a considered opinion,",
+        "take no advice and ignore a sound guide,"
+      ],
+      "sharh": "The poem turns from a lover’s want to the habits expected of someone fit to lead."
+    },
+    "11": {
+      "translation": [
+        "if you do not guard against your whole clan’s reproach",
+        "and defend them with your tongue and hand,"
+      ],
+      "sharh": "Speech and action carry equal obligations to the group."
+    },
+    "12": {
+      "translation": [
+        "or forgive their foolish man and look after them",
+        "and beat back the arrogance of one who threatens them,"
+      ],
+      "sharh": "Leadership calls for different responses to the wayward kinsman and the threatening outsider."
+    },
+    "13": {
+      "translation": [
+        "or take the place among them where",
+        "merit in this world is seen to outstrip self-praise,"
+      ],
+      "sharh": "The community can distinguish actual standing from a claim made on one’s own behalf."
+    },
+    "14": {
+      "translation": [
+        "then, however you feed yourself on hopes,",
+        "you have no manifest lordship, nor are you near to being a lord."
+      ],
+      "sharh": "Only now does the long conditional sentence deliver its verdict."
+    },
+    "15": {
+      "translation": [
+        "By your life, my companion need fear no foul talk",
+        "from me, nor do I turn from one who offers friendship."
+      ],
+      "sharh": "He begins his evidence with what a companion experiences at close quarters."
+    },
+    "16": {
+      "translation": [
+        "I do not court someone with little good in him,",
+        "nor hold my head high against a friend who seeks me."
+      ],
+      "sharh": "A proud tilt of the head would undo the openness he owes a proven friend."
+    },
+    "17": {
+      "translation": [
+        "I put out war after it has blazed up,",
+        "though I have kindled its fires wherever wrong required it."
+      ],
+      "sharh": "The fire can be damped or lit. His claim is to judge which moment calls for which."
+    },
+    "18": {
+      "translation": [
+        "I light it for the wrongdoer who will feel its heat",
+        "when his own judgement fails to check his course."
+      ],
+      "sharh": "The aggressor comes close enough to the blaze to suffer its heat himself."
+    },
+    "19": {
+      "translation": [
+        "I overlook a kinsman's lapse though it troubles me,",
+        "short-changing his due of blame till he gives me cause for rancour."
+      ],
+      "sharh": "The speaker jokes about doing a relative an injustice by withholding a deserved rebuke."
+    },
+    "20": {
+      "translation": [
+        "Whoever among them aims to wrong me",
+        "might as well fall headlong from a mountain peak."
+      ],
+      "sharh": "The earlier forbearance ends where deliberate injury begins."
+    },
+    "21": {
+      "translation": [
+        "I have a judgement whose benefits sustain people.",
+        "I am no beginner in the knowledge of affairs."
+      ],
+      "sharh": "His claim to expertise rests on other people having lived by his decisions."
+    },
+    "22": {
+      "translation": [
+        "Entrust something precious to a traitor",
+        "and you have given it the worst possible support."
+      ],
+      "sharh": "A trust needs someone who can bear its weight. A traitor offers the weakest support."
+    },
+    "23": {
+      "translation": [
+        "I find a traitor among men is avoided like mange.",
+        "A neighbour’s distress, I think, is my own charge."
+      ],
+      "sharh": "Contagion explains why betrayal isolates a man. Neighbourliness offers the contrary example."
+    },
+    "24": {
+      "translation": [
+        "Do not show love before you have tried a man.",
+        "After trial you may blame or praise him."
+      ],
+      "sharh": "Experience must come before a public declaration of either friendship or blame."
+    },
+    "25": {
+      "translation": [
+        "Do not follow the counsel of one you have not examined.",
+        "Take as your guide the judgement of a thinking man."
+      ],
+      "sharh": "The person giving advice needs the same scrutiny as the advice itself."
+    },
+    "26": {
+      "translation": [
+        "Do not think little of keeping ties with kin as a reserve.",
+        "Be sparing about ties with those far removed."
+      ],
+      "sharh": "The metaphor of a reserve gives kinship a practical value in uncertain times."
+    },
+    "27": {
+      "translation": [
+        "If you win some gain in pursuit of honour,",
+        "return to where you found it and seek more."
+      ],
+      "sharh": "One success is a reason to continue the practice that produced it."
+    },
+    "28": {
+      "translation": [
+        "Take provisions from this world while you can.",
+        "In all circumstances the provision you carry is best."
+      ],
+      "sharh": "The traveller’s supplies prepare the turn to mortality."
+    },
+    "29": {
+      "translation": [
+        "Imru al-Qays wished me dead. If I die,",
+        "this is a road I do not travel alone."
+      ],
+      "sharh": "A personal taunt is answered by widening the scene to everyone on the road."
+    },
+    "30": {
+      "translation": [
+        "Perhaps the man who hopes for my ruin and death,",
+        "in folly and fear, will himself be the one to fall."
+      ],
+      "sharh": "Neither adversary controls the order in which they will die."
+    },
+    "31": {
+      "translation": [
+        "The life of the man who wants me dead cannot hurt me,",
+        "nor can those who died before me make me immortal."
+      ],
+      "sharh": "The matched clauses strip both friend and enemy of power over his allotted time."
+    },
+    "32": {
+      "translation": [
+        "A man’s days are numbered. Death’s snares",
+        "keep watch for the young man at every lookout."
+      ],
+      "sharh": "What is fixed as a number is felt in the body as danger at every path."
+    },
+    "33": {
+      "translation": [
+        "Death runs towards its hour. His journey ends",
+        "in meeting it one day without an appointment."
+      ],
+      "sharh": "The appointment exists for death even though the traveller has never been told its date."
+    },
+    "34": {
+      "translation": [
+        "Whoever does not die today",
+        "will be caught in death’s snare tomorrow."
+      ],
+      "sharh": "A day gained is not a release from the net."
+    },
+    "35": {
+      "translation": [
+        "Tell the man who expects the future to break with the past,",
+        "“Prepare for another like it. It is as good as here.”"
+      ],
+      "sharh": "The unfinished-sounding final expression makes the next death feel imminent."
+    },
+    "36": {
+      "translation": [
+        "We and our people who have perished are like",
+        "the evening traveller and the man packing to leave at dawn."
+      ],
+      "sharh": "The poem closes on two travellers making the same journey one night apart."
+    }
+  },
+  "words": {
+    "1.1.2": {
+      "word": "دِمنَةٌ",
+      "head": "دِمنَة",
+      "root": "د م ن",
+      "meaning": "A mark left in the earth by an old encampment."
+    },
+    "1.1.3": {
+      "word": "أَقوَت",
+      "head": "أَقوى",
+      "root": "ق و ي",
+      "meaning": "To become empty of inhabitants."
+    },
+    "1.1.5": {
+      "word": "ضَرغَدِ",
+      "head": "ضَرغَد",
+      "meaning": "Darghad: a mountain or lava tract in Ghatafan territory, according to differing explanations."
+    },
+    "3.2.5": {
+      "word": "فَرقَدِ",
+      "head": "فَرقَد",
+      "root": "ف ر ق د",
+      "meaning": "The calf of a wild cow, whose mother watches over it."
+    },
+    "4.1.4": {
+      "word": "الخَمائِلِ",
+      "head": "الخَمائِل",
+      "root": "خ م ل",
+      "meaning": "Groves of thickly interlaced growth."
+    },
+    "4.2.5": {
+      "word": "وَغَرقَدِ",
+      "head": "غَرقَد",
+      "root": "غ ر ق د",
+      "meaning": "A thorny desert shrub that gives the wild cow cover."
+    },
+    "5.2.3": {
+      "word": "الجيدَ",
+      "head": "جيد",
+      "root": "ج ي د",
+      "meaning": "The neck."
+    },
+    "7.2.4": {
+      "word": "إِثمِدِ",
+      "head": "إِثمِد",
+      "meaning": "Antimony, a dark mineral used to make kohl."
+    },
+    "8.2.1": {
+      "word": "أَقاحي",
+      "head": "أُقحُوان",
+      "root": "ق ح و",
+      "meaning": "White daisy-like flowers, an image for teeth revealed in a smile."
+    },
+    "8.2.2": {
+      "word": "الرُّبى",
+      "head": "رَبوَة",
+      "root": "ر ب و",
+      "meaning": "Hills or raised ground."
+    },
+    "15.1.4": {
+      "word": "الخَليطُ",
+      "head": "الخَليط",
+      "root": "خ ل ط",
+      "meaning": "A companion who spends time with someone."
+    },
+    "17.2.3": {
+      "word": "لِلغَيِّ",
+      "head": "الغَيّ",
+      "root": "غ و ي",
+      "meaning": "Destructive error, pictured as a fire kindled in many places."
+    },
+    "19.1.3": {
+      "word": "هَناةً",
+      "head": "هَناة",
+      "root": "ه ن و",
+      "meaning": "A small lapse or slight he chooses to overlook in a kinsman."
+    },
+    "20.2.5": {
+      "word": "صِندِدِ",
+      "head": "صِندِد",
+      "root": "ص ن د",
+      "meaning": "A stalwart chief, a man of consequence among his people."
+    },
+    "22.1.4": {
+      "word": "الخَؤونَ",
+      "head": "خَؤون",
+      "root": "خ و ن",
+      "meaning": "Someone habitually false to a trust."
+    },
+    "23.1.4": {
+      "word": "كَالعُرِّ",
+      "head": "العُرّ",
+      "root": "ع ر ر",
+      "meaning": "Mange. Treachery makes its possessor someone others avoid."
+    },
+    "28.2.6": {
+      "word": "المُزَوِّدِ",
+      "head": "مُزَوِّد",
+      "root": "ز و د",
+      "meaning": "The person who furnishes a traveller with provisions."
+    }
+  }
+}
