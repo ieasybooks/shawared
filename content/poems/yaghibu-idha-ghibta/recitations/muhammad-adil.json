@@ -1,0 +1,16 @@
+{
+  "reciter": "muhammad-adil",
+  "audio": "yaghibu-idha-ghibta/muhammad-adil.db8b5b0fd1bf.m4a",
+  "duration": 69.06,
+  "source": "https://www.youtube.com/watch?v=HDBQs6u6nSM",
+  "timeline": [
+    ["1.1", 0.14, 7.00],
+    ["1.2", 7.84, 13.66],
+    ["2.1", 15.58, 22.28],
+    ["2.2", 23.32, 29.12],
+    ["3.1", 30.96, 36.90],
+    ["3.2", 38.66, 44.46],
+    ["4.1", 46.38, 54.10],
+    ["4.2", 54.12, 68.00]
+  ]
+}

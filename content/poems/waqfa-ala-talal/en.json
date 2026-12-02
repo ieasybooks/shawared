@@ -1,0 +1,303 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "A Halt at a Ruin",
+  "intro": "Mahmud Ghunaym dates this poem to the April 1935 issue of al-Risala and says in his diwan that he wrote it to greet the Hijri new year. A sleepless night with a star leads him to the Alhambra, the mosque of Damascus and the graves of Baghdad. Wahib al-Shaykh closes his selection with a prayer for someone to tend a scattered flock.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "What is there between the star and me, each watching the other?",
+        "Both pairs of eyelids have come to shun sleep."
+      ],
+      "sharh": "The sleepless man gives the star eyelids of its own. Keeping watch becomes something they do for each other."
+    },
+    "2": {
+      "translation": [
+        "Night, there are sighs I send back through you.",
+        "If only a sigh could help someone in sorrow."
+      ],
+      "sharh": "His repeated cry makes the night ring, yet brings him no relief."
+    },
+    "3": {
+      "translation": [
+        "I remembered, and the memory kept me wakeful,",
+        "an ancient glory we lost by our own hands."
+      ],
+      "sharh": "The change from “I” to “we” gives the opening vigil a public cause and places responsibility close to home."
+    },
+    "4": {
+      "translation": [
+        "Wherever you turn to look for Islam in a land,",
+        "you find a bird with both wings clipped."
+      ],
+      "sharh": "The image locates the injury in the wings, the very means of movement."
+    },
+    "5": {
+      "translation": [
+        "Alas for the Arabs, for whom the world was once a stage,",
+        "now slipping out of sight in its corners."
+      ],
+      "sharh": "The world remains the same size. What shrinks is the space its former actors occupy."
+    },
+    "6": {
+      "translation": [
+        "How often a hand we once directed has turned us aside.",
+        "A people we once ruled has come to rule us."
+      ],
+      "sharh": "The hand changes masters. Repeating the verb in reverse makes the political reversal audible."
+    },
+    "7": {
+      "translation": [
+        "Ask civilisation, both past and present,",
+        "whether its two ages would meet without it."
+      ],
+      "sharh": "He calls civilisation itself to testify to the historical bridge he sees in Islam."
+    },
+    "8": {
+      "translation": [
+        "Who united the Arabs so closely that even a blood enemy,",
+        "seeing the son of the man he wronged, called him brother?"
+      ],
+      "sharh": "The test of kinship is a meeting where custom could have called for vengeance."
+    },
+    "9": {
+      "translation": [
+        "How did they come to be a single hand in war,",
+        "each who entered it trading this life for the next?"
+      ],
+      "sharh": "A single hand stands for many people acting together. A sale gives that unity its price."
+    },
+    "10": {
+      "translation": [
+        "How did camel herders govern a realm",
+        "such as no Caesar or shah had governed before?"
+      ],
+      "sharh": "Caesar and shah set the scale for his astonishment at the passage from pastoral life to empire."
+    },
+    "11": {
+      "translation": [
+        "How did they acquire learning and philosophy,",
+        "and come to have ships and waters of their own?"
+      ],
+      "sharh": "Ships extend the earlier desert image into an unfamiliar element. Learning belongs to the same widening of experience."
+    },
+    "12": {
+      "translation": [
+        "They established equality between Arab and non-Arab.",
+        "A person's only honour lay in reverence for God."
+      ],
+      "sharh": "He echoes the Qur'anic measure of honour in 49:13 and applies it to the division by ancestry."
+    },
+    "13": {
+      "translation": [
+        "Their government adopted consultation as a principle.",
+        "No individual could have whatever he wished."
+      ],
+      "sharh": "Consultation becomes tangible in the limit it sets on a ruler's wishes."
+    },
+    "14": {
+      "translation": [
+        "People welcomed Islam when they saw",
+        "that peace and justice were its aim."
+      ],
+      "sharh": "The proximity of the Arabic words for Islam and peace reinforces the reason he gives for its reception."
+    },
+    "15": {
+      "translation": [
+        "Think of Umar wrapped in his cloak,",
+        "oil his relish, a hut his shelter."
+      ],
+      "sharh": "A cloak, a little oil to eat with bread, and a hut serve as a miniature portrait of the caliph."
+    },
+    "16": {
+      "translation": [
+        "The Persian king trembles on his throne",
+        "at Umar's strength, and Byzantine kings fear him."
+      ],
+      "sharh": "The throne answers the hut in the previous line. The man with the finer dwelling is the one who trembles."
+    },
+    "17": {
+      "translation": [
+        "Ask the heights about us, for we are Arabs.",
+        "Glory is our badge. It loves us and we love it."
+      ],
+      "sharh": "Glory takes the part of a lover who returns the speaker's affection."
+    },
+    "18": {
+      "translation": [
+        "The West asked its past for guidance and received it.",
+        "We too had a past, and we forgot it."
+      ],
+      "sharh": "He grants the West the ability to learn from its own history and asks his audience to account for its forgetfulness."
+    },
+    "19": {
+      "translation": [
+        "We walked behind the West to borrow some of its light.",
+        "Splinters from it struck us."
+      ],
+      "sharh": "Light encourages the approach. Flying fragments change the meaning of the same source of brightness."
+    },
+    "20": {
+      "translation": [
+        "For God's sake ask beyond the Byzantine Sea about Arabs",
+        "who were here yesterday and have gone astray today."
+      ],
+      "sharh": "The “Byzantine Sea” is the Mediterranean. Yesterday brings the span of Andalusi history within a lifetime of feeling."
+    },
+    "21": {
+      "translation": [
+        "If the Alhambra comes into view nearby,",
+        "ask the palace where power and honour went."
+      ],
+      "sharh": "The building survives to receive a question its departed inhabitants cannot answer."
+    },
+    "22": {
+      "translation": [
+        "Go down to Damascus and ask the stone of its mosque",
+        "about its builder. Perhaps the stone will mourn him."
+      ],
+      "sharh": "The Umayyad mosque carries memory in its very stone. He asks that stone to perform the human duty of announcing a death."
+    },
+    "23": {
+      "translation": [
+        "Go round Baghdad and search its graves.",
+        "Perhaps you will meet a man of the Abbasids."
+      ],
+      "sharh": "The itinerary from palace to mosque now ends in a cemetery. Meeting an Abbasid means finding his grave."
+    },
+    "24": {
+      "translation": [
+        "These landmarks are mute, yet each one",
+        "stands up like an orator with mouth open."
+      ],
+      "sharh": "An open mouth gives the silent buildings the posture of public speakers."
+    },
+    "25": {
+      "translation": [
+        "When I visit the traces they left, I feel",
+        "like a monk entering his place of prayer."
+      ],
+      "sharh": "He borrows a monk's gesture to describe the reverence of a visitor to historical sites."
+    },
+    "26": {
+      "translation": [
+        "God knows I have never turned the pages of their lives",
+        "without tears finding their way down my face."
+      ],
+      "sharh": "Turning pages is another way of visiting the dead, and the tears follow a familiar course."
+    },
+    "27": {
+      "translation": [
+        "O God, our desires have split us into factions.",
+        "Grant us a shepherd who meets with Your approval."
+      ],
+      "sharh": "The address changes to God. The shepherd belongs to the present political need the lament has uncovered."
+    },
+    "28": {
+      "translation": [
+        "A shepherd who restores Islam to its former course,",
+        "who watches over its children while God's eye watches him."
+      ],
+      "sharh": "The final verb recalls the star's watch in the opening. A sleepless exchange has grown into a prayer for the whole community."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "الغُمضَ",
+      "head": "غُمض",
+      "root": "غ م ض",
+      "meaning": "Sleep, from closing the eyelids."
+    },
+    "3.1.4": {
+      "word": "مُؤَرِّقَةٌ",
+      "head": "مُؤَرَّقَة",
+      "root": "أ ر ق",
+      "meaning": "Kept awake at night."
+    },
+    "3.2.2": {
+      "word": "تَليداً",
+      "head": "تَليد",
+      "root": "ت ل د",
+      "meaning": "Long inherited from earlier generations."
+    },
+    "8.1.6": {
+      "word": "واتِرُهُم",
+      "head": "واتِر",
+      "root": "و ت ر",
+      "meaning": "Someone who has killed a relative and left a blood debt."
+    },
+    "8.2.4": {
+      "word": "المَوتورِ",
+      "head": "مَوتور",
+      "root": "و ت ر",
+      "meaning": "Someone whose relative has been killed and who has a claim for vengeance."
+    },
+    "10.1.2": {
+      "word": "ساسَ",
+      "root": "س و س",
+      "meaning": "Governed a people and managed their affairs."
+    },
+    "10.2.3": {
+      "word": "قَيصَرٌ",
+      "head": "قَيصَر",
+      "meaning": "Caesar: the title of the Roman or Byzantine emperor."
+    },
+    "11.2.5": {
+      "word": "وَأَمواهُ",
+      "head": "أَمواه",
+      "root": "م و ه",
+      "meaning": "Waters or watercourses, an older plural of water."
+    },
+    "12.1.6": {
+      "word": "عَجَمٌ",
+      "head": "العَجَم",
+      "root": "ع ج م",
+      "meaning": "The non-Arab peoples."
+    },
+    "16.1.2": {
+      "word": "كِسرى",
+      "meaning": "Kisra: Chosroes, title of the Persian kings."
+    },
+    "16.2.4": {
+      "word": "الرّومِ",
+      "head": "الرّوم",
+      "meaning": "Al-Rum: “the Romans”, the Byzantines."
+    },
+    "17.1.2": {
+      "word": "المَعاليَ",
+      "head": "مَعالٍ",
+      "root": "ع ل و",
+      "meaning": "Noble qualities and high attainments."
+    },
+    "21.1.2": {
+      "word": "تَراءَت",
+      "head": "تَراءى",
+      "root": "ر أ ي",
+      "meaning": "Became visible or showed itself."
+    },
+    "21.1.6": {
+      "word": "كَثَبٍ",
+      "head": "كَثَب",
+      "root": "ك ث ب",
+      "meaning": "Nearness or close reach."
+    },
+    "21.2.5": {
+      "word": "وَالجاهُ",
+      "head": "الجاه",
+      "root": "ج و ه",
+      "meaning": "Jah: standing, rank, especially in the eyes of those in power."
+    },
+    "24.1.2": {
+      "word": "مَعالِمُ",
+      "head": "مَعالِم",
+      "root": "ع ل م",
+      "meaning": "Landmarks identifying places and routes."
+    },
+    "27.1.1": {
+      "word": "لاهُمَّ",
+      "meaning": "A vocative addressed to God. Ghunaym prints the contraction in two parts, «لا هُمَّ». In the performance it sounds close to the familiar «اللهم»."
+    }
+  }
+}

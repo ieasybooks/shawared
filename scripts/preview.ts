@@ -111,6 +111,7 @@ body:not(.show-ex) .ex{display:none}
     <label><input type="checkbox" data-c="show-t" checked> التوقيت</label>
     <label><input type="checkbox" id="follow" checked> متابعة</label>
   </div>
+  <p id="interlude" class="meta" hidden></p>
 </div></header>
 <main id="main"></main>
 <script>
@@ -186,15 +187,21 @@ main.addEventListener("click", (e) => {
 });
 
 const audio = $("#audio");
-let cur = null, userAt = 0;
+let cur = null, interlude = null, userAt = 0;
 addEventListener("wheel", () => (userAt = performance.now()), { passive: true });
 addEventListener("touchmove", () => (userAt = performance.now()), { passive: true });
 function tick() {
   if (rec) {
     const t = audio.currentTime;
+    const part = rec.interludes?.find(({ start, end }) => start <= t && t < end) ?? null;
+    if (part !== interlude) {
+      const label = $("#interlude");
+      label.hidden = !part;
+      label.textContent = part?.text.ar ?? "";
+      interlude = part;
+    }
     let hit = null;
-    for (const [a, s] of rec.timeline) if (t >= s - 0.05) hit = a;
-    if (t < rec.timeline[0][1] - 0.05) hit = null;
+    if (!part) for (const [a, s] of rec.timeline) if (t >= s - 0.05) hit = a;
     if (hit !== cur) {
       document.querySelectorAll(".on").forEach((x) => x.classList.remove("on"));
       if (hit) {

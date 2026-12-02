@@ -1,5 +1,6 @@
 import { waitForApp } from "./app-ready";
 import { expect, test, type Page } from "@playwright/test";
+import { hasHandler, press, watchMediaSession } from "./media-session";
 import { scrollToRow } from "./scroll-to-row";
 
 const POEM = "/poems/taqulu-buthaynatu";
@@ -8,6 +9,19 @@ const playButton = (page: Page) => page.getByRole("button", { name: "تشغيل"
 const slider = (page: Page) => page.getByRole("slider").first();
 /** A word of a verse, however much kashida it is shown with. */
 const verseWord = (page: Page, word: string) => page.getByText(new RegExp(`^${[...word].join("ـ*")}$`));
+
+test("a sung blessing is labelled between verses and clears when the poem resumes", async ({ page }) => {
+  await watchMediaSession(page);
+  await page.goto("/en/poems/nahj-al-burda");
+  await waitForApp(page);
+  await page.getByRole("button", { name: "Play", exact: true }).filter({ visible: true }).first().click();
+  await expect.poll(() => hasHandler(page, "seekto")).toBe(true);
+  const blessing = page.getByText(/^Sung blessing/).filter({ visible: true });
+  await press(page, "seekto", { seekTime: 36 });
+  await expect(blessing).toBeVisible();
+  await press(page, "seekto", { seekTime: 47 });
+  await expect(blessing).toHaveCount(0);
+});
 
 async function open(page: Page) {
   const errors: string[] = [];

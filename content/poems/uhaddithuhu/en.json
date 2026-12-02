@@ -1,0 +1,125 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "I Speak to Him When the Watcher Looks Away",
+  "intro": "Baha al-Din Zuhayr arranges a small scene for a lover, a beloved and a watchful third person. The lover finds his moment to speak and receives no answer. His last resource is an ingenious piece of reasoning. Surely so beautiful a face must promise him something good.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "I speak to him when the watcher looks away.",
+        "I ask him for an answer, but he gives none."
+      ],
+      "sharh": "He has solved the problem of the watcher only to meet the silence of the person he wants to speak to. The first bayt supplies the entire predicament."
+    },
+    "2": {
+      "translation": [
+        "When I try to turn him towards me, I hope",
+        "he may bend, for he is a fresh green branch."
+      ],
+      "sharh": "A supple figure is conventionally likened to a green branch. The lover takes the comparison literally enough to hope that both body and feelings will bend."
+    },
+    "3": {
+      "translation": [
+        "I melt when I hear him speak.",
+        "Such sweetness almost melts in his mouth."
+      ],
+      "sharh": "The first melting happens to the listener. The second happens to sweetness itself in the beloved’s mouth. Repeating the verb lets sensation pass between them."
+    },
+    "4": {
+      "translation": [
+        "My heart beats fast when it sees him.",
+        "No wonder the enraptured one should dance."
+      ],
+      "sharh": "His heart is given eyes of its own. Its sudden beating then looks perfectly reasonable to him, since someone carried away by delight would naturally dance."
+    },
+    "5": {
+      "translation": [
+        "He has become my portion of the world,",
+        "yet in this world I have no portion of him."
+      ],
+      "sharh": "The same word for an allotted share occurs in each half. The entire world has shrunk to one person of whom he has received no share at all."
+    },
+    "6": {
+      "translation": [
+        "My lord, tell me what offence",
+        "I have committed, so perhaps I may repent."
+      ],
+      "sharh": "Calling the beloved his lord makes rejection sound like a judgement. If only the charge were stated, he could try to put it right."
+    },
+    "7": {
+      "translation": [
+        "I find you harder of heart towards me than anyone,",
+        "though mine is a plight that softens hearts."
+      ],
+      "sharh": "Everyone can be moved by his condition except the one person who has the power to change it. Hardness and tenderness belong to the same heart metaphor."
+    },
+    "8": {
+      "translation": [
+        "Tell me, are you a beloved or an enemy?",
+        "No one who loves would do what you do."
+      ],
+      "sharh": "He tries the title “beloved” against the evidence of the beloved’s conduct. The apparent question is an accusation in the form of a definition."
+    },
+    "9": {
+      "translation": [
+        "Beloved, my enemies over you are of many kinds:",
+        "an envier, a blamer, an informer, a watcher."
+      ],
+      "sharh": "The four enemies each exercise a different kind of social pressure. The watcher listed last is the very person whose inattention made this conversation possible."
+    },
+    "10": {
+      "translation": [
+        "Here I am, I swear by you, still struggling,",
+        "hoping soon to win a meeting with you."
+      ],
+      "sharh": "The list of adversaries prompts military language. Victory would amount simply to being received by the person who refuses him an answer."
+    },
+    "11": {
+      "translation": [
+        "I shall reveal to you the secret of my love.",
+        "I cannot tell whether I shall err or be right."
+      ],
+      "sharh": "He can decide to reveal his secret. What he cannot decide in advance is whether speaking will help or ruin his chances."
+    },
+    "12": {
+      "translation": [
+        "I take this beauty as a sign of good,",
+        "bringing me news that I shall not be disappointed."
+      ],
+      "sharh": "The beloved still says nothing. The speaker makes beauty itself into a favourable reply, an inference that owes as much to hope as to evidence."
+    }
+  },
+  "words": {
+    "1.1.4": {
+      "word": "الرَّقيبُ",
+      "head": "رَقيب",
+      "root": "ر ق ب",
+      "meaning": "The watcher who keeps the lovers under observation."
+    },
+    "2.2.4": {
+      "word": "رَطيبُ",
+      "head": "رَطيب",
+      "root": "ر ط ب",
+      "meaning": "Fresh and pliant, like a branch that can bend. He hopes the beloved will yield as easily."
+    },
+    "9.1.4": {
+      "word": "ضُروبٌ",
+      "head": "ضَرب",
+      "root": "ض ر ب",
+      "meaning": "Several kinds, introducing his list of people who come between the lovers."
+    },
+    "9.2.2": {
+      "word": "عاذِلٌ",
+      "head": "عاذِل",
+      "root": "ع ذ ل",
+      "meaning": "Someone who reproaches or tries to dissuade another."
+    },
+    "9.2.3": {
+      "word": "واشٍ",
+      "root": "و ش ي",
+      "meaning": "A tale-bearer who sets people against each other."
+    }
+  }
+}

@@ -95,6 +95,8 @@ export const Recitation = z.strictObject({
   duration: z.number().positive(),
   source: z.url().optional(),
   timeline: z.array(TimelineEntry).min(1),
+  /** Sung or spoken material between the poet’s verses, in recording order. */
+  interludes: z.array(z.strictObject({ start: z.number().nonnegative(), end: z.number().positive(), text: BilingualText })).optional(),
 });
 
 export const Poet = z.strictObject({

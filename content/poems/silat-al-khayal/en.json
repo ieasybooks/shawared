@@ -1,0 +1,231 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "In Separation, a Dream Is a Meeting",
+  "intro": "Al-Barudi’s poem opens with the meeting that a dream might grant. Ahmad Hassan al-Barhu starts one bayt later, with a direct appeal to the person who has withdrawn. By the end the speaker has moved from asking one person for affection to asking whether friendship can be expected of the world at all.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You who forsake me though love has done no wrong,",
+        "go gently. Your desertion and death are alike."
+      ],
+      "sharh": "The singer enters after the diwan's opening, at the direct address to the absent beloved."
+    },
+    "2": {
+      "translation": [
+        "You set your glance on my heart and it wore it thin.",
+        "Eyes can bring suffering down upon souls."
+      ],
+      "sharh": "The glance acts as an agent deliberately set upon its prey."
+    },
+    "3": {
+      "translation": [
+        "It was a glance. Grant me its sister.",
+        "Wine relieves the ache of the morning after."
+      ],
+      "sharh": "The sister is another glance. The same substance causes and relieves the pain."
+    },
+    "4": {
+      "translation": [
+        "My heart folds in upon the burning you have caused.",
+        "Without these tears my very life would catch fire."
+      ],
+      "sharh": "Weeping protects the speaker from the fire it betrays."
+    },
+    "5": {
+      "translation": [
+        "You show no mercy, the fire of love does not die,",
+        "and my soul finds no consolation for your absence."
+      ],
+      "sharh": "Three clauses deny relief from outside, within, and through forgetting."
+    },
+    "6": {
+      "translation": [
+        "Look at me. You will find the shadow of a figure",
+        "with scarcely a breath of life left in it."
+      ],
+      "sharh": "The beloved's glance might now find little more than an outline."
+    },
+    "7": {
+      "translation": [
+        "The grey dove on the branch tips took pity on me.",
+        "The dews wept their tears over me."
+      ],
+      "sharh": "Bird and dew supply the sympathy the human addressee has withheld."
+    },
+    "8": {
+      "translation": [
+        "Hidden love lies in the heart of every young man,",
+        "pride in the turn of every beautiful woman's shoulder."
+      ],
+      "sharh": "Body placement distinguishes the hidden feeling from its visible counterpart."
+    },
+    "9": {
+      "translation": [
+        "Leave off divination, physician.",
+        "My illness is love, and every soul has its malady."
+      ],
+      "sharh": "The doctor is displaced by a patient certain of the cause."
+    },
+    "10": {
+      "translation": [
+        "Longing's pain is a pleasure my soul lives by.",
+        "My illness, if you knew, is a cure."
+      ],
+      "sharh": "The cure would remove something he experiences as necessary to life."
+    },
+    "11": {
+      "translation": [
+        "For my life I would ransom a fawn-like girl, guarded",
+        "by lions whose reed bed is made of spearshafts."
+      ],
+      "sharh": "The image turns a guarded household into a reed bed inhabited by lions."
+    },
+    "12": {
+      "translation": [
+        "A slender woman, bent gently by a life of ease,",
+        "her step shorter than a sandgrouse's, her speech a sign."
+      ],
+      "sharh": "Even speech contracts into a gesture in this description."
+    },
+    "13": {
+      "translation": [
+        "She looks with a dark, bright eye. If that glance",
+        "settled on rock, water would burst from it."
+      ],
+      "sharh": "Rock is the test case for a look strong enough to soften anything."
+    },
+    "14": {
+      "translation": [
+        "People resemble one another, yet their judgements",
+        "set them apart in rank."
+      ],
+      "sharh": "The physical portrait gives way to differences that cannot be seen."
+    },
+    "15": {
+      "translation": [
+        "A sound soul grows in goodness. Empty of discernment,",
+        "it becomes a plaything for its desires."
+      ],
+      "sharh": "Desires begin to act on the person who loses judgement."
+    },
+    "16": {
+      "translation": [
+        "Without differences among men",
+        "there would be neither leaders nor herdsmen."
+      ],
+      "sharh": "Historical social ranks supply the terms of this comparison."
+    },
+    "17": {
+      "translation": [
+        "I have tested people in their changing states",
+        "and tired of testing until the test itself tired of me."
+      ],
+      "sharh": "Turning the verb around makes weariness reciprocal."
+    },
+    "18": {
+      "translation": [
+        "Then affection proved a false claim among people,",
+        "and fidelity a matter of appearances."
+      ],
+      "sharh": "The sweeping verdict belongs to a disappointed speaker recounting his own trials."
+    },
+    "19": {
+      "translation": [
+        "How trust a companion's pledge",
+        "when every heart contains a dark spot?"
+      ],
+      "sharh": "A tiny invisible mark becomes enough to undermine an entire promise."
+    },
+    "20": {
+      "translation": [
+        "If true affection existed in this world,",
+        "estrangement would never separate two friends."
+      ],
+      "sharh": "The standard is deliberately absolute, explaining the severity of the conclusion."
+    },
+    "21": {
+      "translation": [
+        "Shake the dust of time and its people from your hands.",
+        "The search for a friend is scattered dust."
+      ],
+      "sharh": "A physical gesture of giving up meets the final image of drifting particles."
+    }
+  },
+  "words": {
+    "1.2.3": {
+      "word": "وَالمَنونُ",
+      "head": "مَنون",
+      "root": "م ن ن",
+      "meaning": "Death or the wearing power of time."
+    },
+    "2.1.4": {
+      "word": "فَشَفَّهُ",
+      "head": "شَفَّ",
+      "root": "ش ف ف",
+      "meaning": "Wore it thin. The beloved’s glance has weakened his heart."
+    },
+    "4.1.6": {
+      "word": "جَوىً",
+      "head": "جَوى",
+      "root": "ج و ي",
+      "meaning": "A consuming inward ache of longing."
+    },
+    "8.1.4": {
+      "word": "غَرامٌ",
+      "head": "الغَرام",
+      "root": "غ ر م",
+      "meaning": "Gharam: love that clings and torments."
+    },
+    "10.1.2": {
+      "word": "الصَّبابَةِ",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, consuming longing."
+    },
+    "11.1.2": {
+      "word": "رَشَئِيَّةٌ",
+      "head": "رَشَئِيَّة",
+      "root": "ر ش أ",
+      "meaning": "Like a gazelle fawn."
+    },
+    "13.1.1": {
+      "word": "تَرنو",
+      "head": "رَنا",
+      "root": "ر ن و",
+      "meaning": "To gaze steadily, often with longing."
+    },
+    "17.1.2": {
+      "word": "بَلَوتُ",
+      "head": "بَلا",
+      "root": "ب ل و",
+      "meaning": "Tested."
+    },
+    "18.1.3": {
+      "word": "خَلَّةٌ",
+      "head": "خُلَّة",
+      "root": "خ ل ل",
+      "meaning": "Intimate affection or friendship."
+    },
+    "18.2.2": {
+      "word": "البَرِيَّةِ",
+      "head": "البَرِيَّة",
+      "root": "ب ر أ",
+      "meaning": "Creation, especially humanity."
+    },
+    "20.1.5": {
+      "word": "وِدادٌ",
+      "head": "الوِداد",
+      "root": "و د د",
+      "meaning": "Mutual affection between friends."
+    },
+    "20.2.5": {
+      "word": "جَفاءُ",
+      "head": "الجَفاء",
+      "root": "ج ف و",
+      "meaning": "Withholding intimacy or turning away, rather than simply harsh speech."
+    }
+  }
+}

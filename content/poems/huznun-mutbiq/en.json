@@ -1,0 +1,193 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "An Enveloping Sorrow",
+  "intro": "Hubaba credits the words to Khalil al-Siddiq and the voice to Ziad Ayman. The absent friend’s presence has been stolen, and even a room full of people makes the loss more palpable. The first half-line returns at the close with a new answer, leaving the speaker suspended between experiencing the separation and believing it.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Today an engulfing sorrow sweeps through my chest.",
+        "It goes on ravaging and burning my heart."
+      ],
+      "sharh": "Grief enters like a raiding force. The burning continues inside the body after the first shock of its arrival."
+    },
+    "2": {
+      "translation": [
+        "Longing is a lover’s due, as you see.",
+        "Is the grief of parting not always truer?"
+      ],
+      "sharh": "Parting supplies evidence for a feeling that companionship alone might never have brought to light."
+    },
+    "3": {
+      "translation": [
+        "Why hide this lump in what life I have left",
+        "when longing nearly tears me apart?"
+      ],
+      "sharh": "The lump in his throat has become too large for secrecy. An inward emotion threatens the body that contains it."
+    },
+    "4": {
+      "translation": [
+        "Absent friend, absence has stolen your presence.",
+        "How shall I bear a presence being stolen?"
+      ],
+      "sharh": "Absence acts like a thief. Repeating “presence” gives the loss an object he might once have expected to keep."
+    },
+    "5": {
+      "translation": [
+        "I watch the days and wait for us to meet.",
+        "When we meet, worries are erased and ground away."
+      ],
+      "sharh": "Many days of waiting are weighed against one curative meeting. Worries would be both wiped out and crushed."
+    },
+    "6": {
+      "translation": [
+        "I want no friend if you are not the one.",
+        "My soul would fall senseless if it turned elsewhere."
+      ],
+      "sharh": "A mere turn of the head towards another person would be enough to strike him down. Friendship has become exclusive."
+    },
+    "7": {
+      "translation": [
+        "People are gathered here beside me,",
+        "yet separation from someone like you chokes me."
+      ],
+      "sharh": "A crowd can fill the room without filling this one absence. Its company does nothing to ease his breathing."
+    },
+    "8": {
+      "translation": [
+        "The earth has become a place of terrors",
+        "since an alarming absence split it like a trumpet blast."
+      ],
+      "sharh": "The trumpet evokes the blast of Judgement Day. One person’s absence has taken on the scale of a world-ending sound."
+    },
+    "9": {
+      "translation": [
+        "A loss like travellers losing their way",
+        "in the desert. I speak neither falsely nor to flatter."
+      ],
+      "sharh": "The absent friend had supplied a sense of direction. He insists that the danger of losing it is as real as disorientation in the desert."
+    },
+    "10": {
+      "translation": [
+        "Fortunate is the one who tastes warmth beside you.",
+        "Happy the one on whom your eyes dwell."
+      ],
+      "sharh": "The gaze singles one person out for a happiness that everyone else can see but cannot share."
+    },
+    "11": {
+      "translation": [
+        "Whoever sees you sees abundant bliss.",
+        "A stirring delight settles in his breast."
+      ],
+      "sharh": "Another person’s chest can house delight just as the speaker’s houses sorrow. Seeing the friend makes the difference."
+    },
+    "12": {
+      "translation": [
+        "You claim you are like everyone else.",
+        "Tell me, by your Lord, who would believe that?"
+      ],
+      "sharh": "The praise takes the shape of an argument with the friend’s modesty. No imagined witness will accept the claim of ordinariness."
+    },
+    "13": {
+      "translation": [
+        "I need no further praises for you in this poem.",
+        "My verse comes straight and shines at the mention of you."
+      ],
+      "sharh": "Naming his friend straightens the line and makes it shine. The writer finds that the name itself can do the work of a longer tribute."
+    },
+    "14": {
+      "translation": [
+        "Since you went away sorrow has unloaded its baggage.",
+        "The sun does not rise, so great is the grief."
+      ],
+      "sharh": "Sorrow moves into the vacancy and unpacks for a long stay. The missing sunrise turns that stay into a night without measure."
+    },
+    "15": {
+      "translation": [
+        "Affection, longing and the distance between us",
+        "have filled my heart with worries and drowned it."
+      ],
+      "sharh": "Intimacy is part of the pain as well as distance. It gives the flood of present worries its depth."
+    },
+    "16": {
+      "translation": [
+        "How good the days are when built on",
+        "companionship with someone beside whom we shine."
+      ],
+      "sharh": "The companionship that one person lacks becomes a broader claim about how people flourish in one another’s presence."
+    },
+    "17": {
+      "translation": [
+        "If everyone were among their own people,",
+        "people would gain their wishes and excel."
+      ],
+      "sharh": "He imagines his own wish being granted universally, with the support of a household helping each person succeed."
+    },
+    "18": {
+      "translation": [
+        "Then grief would find no strength for its excesses,",
+        "and we would see no tear run down."
+      ],
+      "sharh": "Grief is pictured as a power dependent on supplies. With separation removed, it would lose the means to keep tears flowing."
+    },
+    "19": {
+      "translation": [
+        "Through reunion people found life at its best.",
+        "By its opposite, those who parted died."
+      ],
+      "sharh": "Meeting and parting have acquired the stakes of life and death. His private lament has grown into a general judgement."
+    },
+    "20": {
+      "translation": [
+        "Today an engulfing sorrow sweeps through my chest.",
+        "You have not returned. I cannot believe the parting."
+      ],
+      "sharh": "The unchanged first half now receives a different ending. All his descriptions of parting have still not made it believable."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "مُطبِقُ",
+      "head": "مُطبِق",
+      "root": "ط ب ق",
+      "meaning": "Closing in on every side. His sorrow leaves him no breathing space."
+    },
+    "2.2.3": {
+      "word": "البَينِ",
+      "head": "البَين",
+      "root": "ب ي ن",
+      "meaning": "Separation from those one loves."
+    },
+    "3.1.4": {
+      "word": "الحُشاشَةِ",
+      "head": "حُشاشَة",
+      "root": "ح ش ش",
+      "meaning": "The last spark of life, here the innermost place where he hides his grief."
+    },
+    "4.2.2": {
+      "word": "اِصطِباري",
+      "head": "اِصطِبار",
+      "root": "ص ب ر",
+      "meaning": "Deliberate endurance or steadfastness."
+    },
+    "9.2.2": {
+      "word": "البيدِ",
+      "head": "بيد",
+      "root": "ب ي د",
+      "meaning": "Wide stretches of open desert."
+    },
+    "14.2.4": {
+      "word": "الأَسى",
+      "root": "أ س ي",
+      "meaning": "Grief or sorrow over a loss."
+    },
+    "15.1.1": {
+      "word": "إِلفٌ",
+      "head": "إِلف",
+      "root": "أ ل ف",
+      "meaning": "A familiar and cherished companion."
+    }
+  }
+}

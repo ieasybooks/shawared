@@ -1,0 +1,531 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Greet the Ruins at Rama This Morning",
+  "intro": "Jarir’s answer to al-Akhtal begins at a campsite whose inhabitants have packed up and gone. Muhammad ibn Habib identifies Rama as a watering place belonging to Qays. From that small site the poem ranges over the tribal past, ending with an insult that turns Iraq’s cultivated lands into imagined spoils.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Greet the ruins at Rama this morning,",
+        "the trace its people left when they packed and went."
+      ],
+      "sharh": "A greeting ordinarily meant for people now goes to the outline of their camp."
+    },
+    "2": {
+      "translation": [
+        "Night showers and morning rains have left",
+        "the wind a passage and a playground there."
+      ],
+      "sharh": "Empty space measures what the rain has erased."
+    },
+    "3": {
+      "translation": [
+        "I have met no dwelling like you since those days.",
+        "May the showers of al-Simak pour over you in buckets."
+      ],
+      "sharh": "A star's season promises rain. The bucket image turns a wish into an almost audible downpour."
+    },
+    "4": {
+      "translation": [
+        "With all your people gone you are a deserted patch,",
+        "where once people settled and returned to stay."
+      ],
+      "sharh": "The same site carries two descriptions, frequent habitation remembered and abandonment seen."
+    },
+    "5": {
+      "translation": [
+        "I marvel at the dwellings and their people,",
+        "and at the way time changes one thing for another."
+      ],
+      "sharh": "The question of a single campsite opens onto the power that empties all camps."
+    },
+    "6": {
+      "translation": [
+        "I see youth's riding beast has drawn to a halt",
+        "after its swift pace, weary of journeys."
+      ],
+      "sharh": "The halted mount introduces a second departure, that of his own youth."
+    },
+    "7": {
+      "translation": [
+        "The women travelling on the day of Burqat Aqil",
+        "stirred a sick man and deepened his disorder."
+      ],
+      "sharh": "The departing caravan gives a cause and a date to the lover's illness."
+    },
+    "8": {
+      "translation": [
+        "My heart stirred at their memory as",
+        "the wings of the stars swept on through the night."
+      ],
+      "sharh": "Moving stars mark the time his memory has kept him awake."
+    },
+    "9": {
+      "translation": [
+        "They kept the watercourse of Aqilayn on their right",
+        "and the stony ground of Ramatayn on their left."
+      ],
+      "sharh": "Two landmarks recover the vanished caravan's direction."
+    },
+    "10": {
+      "translation": [
+        "When they boast of their kin they claim no tie to Taghlib.",
+        "They have been granted rich adornment and beauty."
+      ],
+      "sharh": "The rival tribe first appears in a description of the women, long before the explicit attack."
+    },
+    "11": {
+      "translation": [
+        "Umm Hazra's image visited late at night.",
+        "How dear that fleeting visitor was."
+      ],
+      "sharh": "A dream can visit someone the caravan has left behind."
+    },
+    "12": {
+      "translation": [
+        "If only I knew whether, on the day at Darat Sulsul,",
+        "you meant to break with me or were only coy."
+      ],
+      "sharh": "Two readings of her conduct keep a past meeting alive."
+    },
+    "13": {
+      "translation": [
+        "If the white-marked ibex of Amayatayn and Yadhbul",
+        "heard you speak, your voice would bring them down."
+      ],
+      "sharh": "The wild goats' inaccessible heights measure the reach of her voice."
+    },
+    "14": {
+      "translation": [
+        "Greetings to you. Tomorrow you will not travel with them",
+        "over the ridge of Wajra as they hurry on."
+      ],
+      "sharh": "The greeting is already a farewell to a journey he cannot share."
+    },
+    "15": {
+      "translation": [
+        "They cast their young in haste at six months,",
+        "and were shod again when their sandals wore out."
+      ],
+      "sharh": "The passage is measured in the toll on the camels, including those carrying young."
+    },
+    "16": {
+      "translation": [
+        "When the day's shadows grow short",
+        "and the mounts slow down from weariness,"
+      ],
+      "sharh": "The shortening shadows set the hour before we see who sits in the saddles."
+    },
+    "17": {
+      "translation": [
+        "the mounts carry each pale, drawn traveller,",
+        "his shirt worn thin, yet his bearing almost proud."
+      ],
+      "sharh": "Pride is an impression formed by someone looking at a visibly exhausted traveller."
+    },
+    "18": {
+      "translation": [
+        "I have made, and shall grant Taghlib no respite,",
+        "a punishment and example for wrongdoers."
+      ],
+      "sharh": "Jarir now presents his own verse as the penalty in a public quarrel."
+    },
+    "19": {
+      "translation": [
+        "May God disfigure the faces of Taghlib.",
+        "How little their noses and moustaches count with me."
+      ],
+      "sharh": "Nose and moustache turn an attack on honour into an insult one can picture."
+    },
+    "20": {
+      "translation": [
+        "May God disfigure Taghlib's faces each time",
+        "the pilgrims raise their arms and proclaim God's greatness."
+      ],
+      "sharh": "The recurring pilgrimage gives a once-spoken imprecation an imagined future."
+    },
+    "21": {
+      "translation": [
+        "They worshipped the cross and disbelieved Muhammad,",
+        "and disbelieved Gabriel and Michael."
+      ],
+      "sharh": "The religion of al-Akhtal and his tribe becomes material for Jarir's polemic."
+    },
+    "22": {
+      "translation": [
+        "When a Taghlibi clears his throat to host a guest,",
+        "he scratches his backside and recites proverbs."
+      ],
+      "sharh": "A performance of hospitality fills the time in which a meal ought to appear."
+    },
+    "23": {
+      "translation": [
+        "Have you forgotten your day in Upper Mesopotamia,",
+        "with the ruin it finally brought upon you?"
+      ],
+      "sharh": "Al-Jazira here is the land between the upper Tigris and Euphrates."
+    },
+    "24": {
+      "translation": [
+        "The defenders of Qays drove their horses against you,",
+        "unkempt, grim mounts bearing champions."
+      ],
+      "sharh": "The horses' battered appearance carries the memory of the encounter."
+    },
+    "25": {
+      "translation": [
+        "Ever since, you take everything you see",
+        "for horses charging you and men closing in."
+      ],
+      "sharh": "The consequence of one encounter is an imagined army in every sight."
+    },
+    "26": {
+      "translation": [
+        "Zufar the chief, Abu al-Hudhayl, laid you waste,",
+        "took women captive and carried off the property."
+      ],
+      "sharh": "Naming the opposing commander places the boast within a remembered tribal feud."
+    },
+    "27": {
+      "translation": [
+        "Little Akhtal said when he saw their banners,",
+        "“Saint Sergius, we want no fight.”"
+      ],
+      "sharh": "Jarir invents his rival's speech and gives it the form of an invocation to a Christian saint."
+    },
+    "28": {
+      "translation": [
+        "Why not ask the Tigris flotsam what became of you,",
+        "or the limping scavengers gathering the limbs?"
+      ],
+      "sharh": "The river and the scavengers serve as grim substitutes for surviving witnesses."
+    },
+    "29": {
+      "translation": [
+        "Little Akhtal left his mother as though she were",
+        "the worn track of a water camel turning a wheel."
+      ],
+      "sharh": "The water wheel supplies the humiliating image of a path endlessly trodden underfoot."
+    },
+    "30": {
+      "translation": [
+        "Little Akhtal was foolish enough to hope",
+        "for what neither he nor his father could attain."
+      ],
+      "sharh": "The insult expands from the rival's judgement to his family's standing."
+    },
+    "31": {
+      "translation": [
+        "Make way. You have seen our great stallions",
+        "drive other champions off through boldness and strength."
+      ],
+      "sharh": "The breeding stallion is a familiar figure for a leading man."
+    },
+    "32": {
+      "translation": [
+        "My Tamim stands complete, little Akhtal. Gird yourself.",
+        "Akhtal was disgraced when he and I exchanged words."
+      ],
+      "sharh": "The verse contest becomes an encounter that can confer tribal victory or disgrace."
+    },
+    "33": {
+      "translation": [
+        "If Khindif pressed her flanks",
+        "against a mountain of solid rock, it would shift."
+      ],
+      "sharh": "A genealogy acquires the weight of a structure pushing against rock."
+    },
+    "34": {
+      "translation": [
+        "My rhymes have had their cords twisted tight",
+        "for Banu Fadawkas, since they cut Iqal's nose."
+      ],
+      "sharh": "A remembered mutilation supplies the grievance. The tightly twisted rope figures verbal craftsmanship."
+    },
+    "35": {
+      "translation": [
+        "Between you and me stood the men of Khuzayma,",
+        "with long, proud-swelling throat sacs raised against you."
+      ],
+      "sharh": "The camel's inflated throat sac makes pride and loud defiance visible."
+    },
+    "36": {
+      "translation": [
+        "Khuzayma set out with horses that seemed",
+        "like cloud-dark eagles shaking off the dew."
+      ],
+      "sharh": "A shake of wet feathers makes the horses' sudden departure come alive."
+    },
+    "37": {
+      "translation": [
+        "For just such a day we keep them,",
+        "giving them milk and lining them with saddlecloths."
+      ],
+      "sharh": "Milk and cloth record the cost of having fine horses ready."
+    },
+    "38": {
+      "translation": [
+        "In battle you would never find my horsemen",
+        "swaying in the saddle or riding as dependants behind."
+      ],
+      "sharh": "Balance in the saddle stands for ability and independence."
+    },
+    "39": {
+      "translation": [
+        "They came at dawn on Taghlib's women and took them captive.",
+        "Al-Hudhayl saw the horses arrive in companies."
+      ],
+      "sharh": "The name and the hour give the boast the shape of an eyewitness tale."
+    },
+    "40": {
+      "translation": [
+        "Count the deeds of Qays and Khindif,",
+        "and they surpass your father's in worth and honour."
+      ],
+      "sharh": "The unequal scale of the comparison is part of the taunt."
+    },
+    "41": {
+      "translation": [
+        "If they declare you inviolate, enemies must spare you.",
+        "If they release you, you are lawful prey."
+      ],
+      "sharh": "The vocabulary of permission and prohibition makes the rival dependent on others for protection."
+    },
+    "42": {
+      "translation": [
+        "Do you possess a single one of the pilgrimage sites,",
+        "or settle in the shade of the arak trees?"
+      ],
+      "sharh": "Control and proximity to sacred places become claims to social standing."
+    },
+    "43": {
+      "translation": [
+        "We occupy a nobler home than you,",
+        "and our mountains rise higher into the sky."
+      ],
+      "sharh": "Mountain height lends a measurable shape to a claim about rank."
+    },
+    "44": {
+      "translation": [
+        "You know that we led Khuzayma away by force,",
+        "and al-Hudhayl spent the winter wrestling with chains."
+      ],
+      "sharh": "A whole winter in chains makes captivity an experience of time as well as defeat."
+    },
+    "45": {
+      "translation": [
+        "At al-Adab Husayna saw my horsemen",
+        "gather the booty and divide the spoils."
+      ],
+      "sharh": "The division of property marks the aftermath and supplies the poet with a named witness."
+    },
+    "46": {
+      "translation": [
+        "If Taghlib gathered its entire stock of honour",
+        "on the day of comparison, it would weigh nothing."
+      ],
+      "sharh": "A scale turns a subjective insult into an imaginary public reckoning."
+    },
+    "47": {
+      "translation": [
+        "Seek no mother's kin in Taghlib.",
+        "Even the Zanj, he claims, make nobler uncles."
+      ],
+      "sharh": "The slur works through ethnic hierarchy and the importance attached to maternal kin in tribal boasts."
+    },
+    "48": {
+      "translation": [
+        "You shot at our high ground with a shaft lacking head and notch.",
+        "You asked for an archery contest and have found one."
+      ],
+      "sharh": "The defective arrow is the rival poem. The answering shot is the poem we have just heard."
+    },
+    "49": {
+      "translation": [
+        "Were it not for tribute, the Iraqi lowlands and Taghlib",
+        "would have been divided among the Muslims, yourselves as spoils."
+      ],
+      "sharh": "The final counterfactual invokes tribute and the fertile lands of Iraq to sharpen the insult."
+    }
+  },
+  "words": {
+    "1.1.3": {
+      "word": "بِرامَةَ",
+      "head": "رامَة",
+      "meaning": "Rama, a watering place of Qays in Ibn Habib’s commentary."
+    },
+    "2.1.3": {
+      "word": "وَالغَوادِيَ",
+      "head": "غادِيَة",
+      "root": "غ د و",
+      "meaning": "Rainclouds that arrive in the morning."
+    },
+    "3.2.3": {
+      "word": "سَبَلِ",
+      "head": "سَبَل",
+      "root": "س ب ل",
+      "meaning": "Rain hanging down from a cloud."
+    },
+    "3.2.4": {
+      "word": "السِّماكِ",
+      "head": "السِّماك",
+      "meaning": "Al-Simak, a star associated with summer rains. The speaker asks for rain on the abandoned site."
+    },
+    "4.1.5": {
+      "word": "دِمنَةً",
+      "head": "دِمنَة",
+      "root": "د م ن",
+      "meaning": "A mark left in the earth by an old encampment."
+    },
+    "4.2.1": {
+      "word": "قَفراً",
+      "head": "قَفر",
+      "root": "ق ف ر",
+      "meaning": "Deserted, empty of inhabitants and plenty."
+    },
+    "6.2.2": {
+      "word": "الوَجيفِ",
+      "head": "وَجيف",
+      "root": "و ج ف",
+      "meaning": "A swift gait of a camel."
+    },
+    "7.2.4": {
+      "word": "سَقَمٍ",
+      "head": "سُقم",
+      "root": "س ق م",
+      "meaning": "Illness and wasting attributed to love."
+    },
+    "7.2.6": {
+      "word": "خِبالا",
+      "head": "خَبال",
+      "root": "خ ب ل",
+      "meaning": "Impairment or debility affecting body or mind."
+    },
+    "8.1.1": {
+      "word": "طَرِبَ",
+      "root": "ط ر ب",
+      "meaning": "Tarab: a sudden stirring of the heart, by grief or joy."
+    },
+    "9.2.2": {
+      "word": "أَمعَزَ",
+      "head": "الأَمعَز",
+      "root": "م ع ز",
+      "meaning": "A rough, gravel-covered tract."
+    },
+    "11.1.2": {
+      "word": "الخَيالُ",
+      "head": "الخَيال",
+      "root": "خ ي ل",
+      "meaning": "The apparition of an absent person in sleep."
+    },
+    "11.1.5": {
+      "word": "مَوهِناً",
+      "head": "مَوهِن",
+      "root": "و ه ن",
+      "meaning": "Late in the night."
+    },
+    "12.2.2": {
+      "word": "صُرمي",
+      "head": "صَرم",
+      "root": "ص ر م",
+      "meaning": "A deliberate severing of a relationship."
+    },
+    "14.2.2": {
+      "word": "وَجرَةَ",
+      "head": "وَجرَة",
+      "meaning": "Wajra: a place known for its wild deer."
+    },
+    "14.2.4": {
+      "word": "يَخِدنَ",
+      "head": "وَخَدَ",
+      "root": "و خ د",
+      "meaning": "To travel briskly with a lengthened stride."
+    },
+    "16.2.2": {
+      "word": "المَطِيُّ",
+      "head": "المَطِيّ",
+      "root": "م ط و",
+      "meaning": "Camels saddled for riding."
+    },
+    "17.1.5": {
+      "word": "شاحِبٍ",
+      "head": "شاحِب",
+      "root": "ش ح ب",
+      "meaning": "Sallow, drawn."
+    },
+    "20.2.2": {
+      "word": "الحَجيجُ",
+      "head": "الحَجيج",
+      "root": "ح ج ج",
+      "meaning": "The pilgrims travelling to Mecca. The oath invokes their destination."
+    },
+    "24.2.1": {
+      "word": "شُعثاً",
+      "head": "أَشعَث",
+      "root": "ش ع ث",
+      "meaning": "Dishevelled from travel."
+    },
+    "25.2.2": {
+      "word": "تَشُدُّ",
+      "head": "شَدَّ",
+      "root": "ش د د",
+      "meaning": "Charge at someone. Bouziga sings tashuddu. Ibn Habib has takurru, to wheel round and charge."
+    },
+    "34.1.2": {
+      "word": "القَوافِيَ",
+      "head": "قافِيَة",
+      "root": "ق ف و",
+      "meaning": "Rhymes, standing for the body of poetry he has written."
+    },
+    "35.1.5": {
+      "word": "مَعشَراً",
+      "head": "مَعشَر",
+      "root": "ع ش ر",
+      "meaning": "A company or group of people."
+    },
+    "36.1.3": {
+      "word": "بِالجِيادِ",
+      "head": "جَواد",
+      "root": "ج و د",
+      "meaning": "Swift, well-bred horses."
+    },
+    "36.2.1": {
+      "word": "عِقبانُ",
+      "head": "عِقبان",
+      "root": "ع ق ب",
+      "meaning": "Iqban: eagles, birds of prey known for their swoop."
+    },
+    "42.1.4": {
+      "word": "المَشاعِرِ",
+      "head": "المَشاعِر",
+      "root": "ش ع ر",
+      "meaning": "The stations associated with the rites of pilgrimage."
+    },
+    "44.2.4": {
+      "word": "الأَغلالا",
+      "head": "غُلّ",
+      "root": "غ ل ل",
+      "meaning": "Shackles binding prisoners."
+    },
+    "45.2.2": {
+      "word": "النِّهابَ",
+      "head": "النِّهاب",
+      "root": "ن ه ب",
+      "meaning": "Booty gathered in fighting."
+    },
+    "45.2.4": {
+      "word": "الأَنفالا",
+      "head": "الأَنفال",
+      "root": "ن ف ل",
+      "meaning": "Spoils apportioned after an encounter."
+    },
+    "46.2.2": {
+      "word": "التَّفاضُلِ",
+      "head": "تَفاضُل",
+      "root": "ف ض ل",
+      "meaning": "Comparison of claims to excellence or honour."
+    }
+  }
+}

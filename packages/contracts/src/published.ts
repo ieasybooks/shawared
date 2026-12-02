@@ -126,6 +126,7 @@ export const PublishedRecitation = z.object({
   audio: z.string(),
   duration: z.number(),
   timeline: z.array(z.tuple([z.string(), z.number(), z.number()])),
+  interludes: z.array(z.object({ start: z.number(), end: z.number(), text: z.string() })).optional(),
 });
 export type PublishedRecitation = z.infer<typeof PublishedRecitation>;
 

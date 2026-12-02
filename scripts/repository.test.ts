@@ -53,6 +53,29 @@ const run = (root: string, script: string, ...args: string[]) =>
     env: { ...process.env, SHAWARED_ROOT: root },
   });
 
+it("reports the uncovered part of a gap when a refrain ends early", () => {
+  const root = fixture();
+  const text = { ar: "لازمة", en: "Refrain" };
+  put(root, "content/poems/poem/recitations/reader.json", {
+    reciter: "reader",
+    audio: "poem/reader.m4a",
+    duration: 36,
+    timeline: [
+      ["1.1", 0, 1],
+      ["1.2", 15, 16],
+      ["1.1", 35, 36],
+    ],
+    interludes: [
+      { start: 4, end: 11, text },
+      { start: 18, end: 22, text },
+    ],
+  });
+  const check = run(root, "check.ts");
+  expect(check.status).toBe(0);
+  expect(check.stdout).not.toContain("gap after 1.1");
+  expect(check.stdout).toContain("13.0 s gap after 1.2");
+});
+
 it("recognizes base and named language sources without admitting malformed filenames", () => {
   expect(parseLanguageFile("ar.json")).toEqual({ lang: "ar" });
   expect(parseLanguageFile("en.edition-2.json")).toEqual({ lang: "en", source: "edition-2" });
