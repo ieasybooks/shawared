@@ -1,0 +1,45 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Have You Forsaken Me Along With Those Who Did?",
+  "intro": "Akhbar Abi al-Atahiya preserves this brief reproach to al-Fadl ibn al-Rabi'. Three verses place a friend's early assurances beside his conduct in adversity. The final line turns an abstract change of fortune into a choice of sides.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Have you forsaken me along with those who did,",
+        "and made your cause a different one from mine?"
+      ],
+      "sharh": "The reproach is sharper because the two once seemed to have a common cause."
+    },
+    "2": {
+      "translation": [
+        "How often you once reassured me",
+        "against what I now see, with every hope."
+      ],
+      "sharh": "Past reassurance supplies the standard by which the present desertion is judged."
+    },
+    "3": {
+      "translation": [
+        "Then when time turned against me,",
+        "you took time's side."
+      ],
+      "sharh": "The friend need say nothing against him. Simply siding with fortune is betrayal enough."
+    }
+  },
+  "words": {
+    "1.1.1": {
+      "word": "أَجَفَوتَني",
+      "head": "جَفا",
+      "root": "ج ف و",
+      "meaning": "Turned away from a friend after former affection."
+    },
+    "2.1.2": {
+      "word": "أَمَّنتَني",
+      "head": "أَمَّنَ",
+      "root": "أ م ن",
+      "meaning": "You reassured me or gave me security."
+    }
+  }
+}

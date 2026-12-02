@@ -1,0 +1,123 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "My Two Friends, Hardship Will Come Round",
+  "intro": "Bashshar invites two friends to outwait a spell of hardship, then speaks to Adma about what he can afford to give her. Wealth becomes a question of friendship as much as purchasing power. Abu Tammam quotes the opening in al-Wahshiyyat, and a longer passage appears in Kitab al-Aghani.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "My two friends, hardship will come round,",
+        "and tomorrow may well bring ease."
+      ],
+      "sharh": "Hard times seem to recover their senses like someone emerging from a fit. Tomorrow need not resemble today."
+    },
+    "2": {
+      "translation": [
+        "Let me mingle wine with my sorrow.",
+        "I see both openings and narrow straits in time."
+      ],
+      "sharh": "His sorrow is one ingredient in the cup. Fortune can open out as readily as it closes in."
+    },
+    "3": {
+      "translation": [
+        "I have only ever been like time. When it is sober",
+        "I am sober. When time acts the fool, so do I."
+      ],
+      "sharh": "Sobriety belongs to both the drinker's world and the vocabulary of sound judgement."
+    },
+    "4": {
+      "translation": [
+        "Adma, with so little wealth I cannot provide",
+        "rich fabrics and brocade. Small means soon run out."
+      ],
+      "sharh": "The costly textiles make scarcity a question of what he can actually give his companion."
+    },
+    "5": {
+      "translation": [
+        "Take what little my hand offers. Our times",
+        "are skittish, and men's kindness is wearing thin."
+      ],
+      "sharh": "The hand offers something solid amid two uncertainties, a restive world and dwindling help from others."
+    },
+    "6": {
+      "translation": [
+        "Once I would settle for no mean livelihood,",
+        "and no companion had cause to call me stingy."
+      ],
+      "sharh": "A companion's testimony matters more to him than the size of his present gift."
+    },
+    "7": {
+      "translation": [
+        "My friends, wealth does no good",
+        "unless a brother and a friend get a share."
+      ],
+      "sharh": "A fortune acquires value by changing hands inside a circle of friendship."
+    },
+    "8": {
+      "translation": [
+        "When one dwelling place grew cramped for me,",
+        "I made for another that had room for me."
+      ],
+      "sharh": "A literal change of lodging gives a practical shape to his confidence in alternatives."
+    },
+    "9": {
+      "translation": [
+        "No one who works goes unrewarded before God and people",
+        "if piety or honourable deeds find a market in him."
+      ],
+      "sharh": "He turns the language of trade towards things whose value can outlast a shortage of money."
+    },
+    "10": {
+      "translation": [
+        "God's bounty is never too narrow for the self-respecting.",
+        "It is people's dispositions that grow narrow."
+      ],
+      "sharh": "The narrow straits of the opening turn out to lie in human generosity."
+    }
+  },
+  "words": {
+    "1.2.5": {
+      "word": "لَخَليقُ",
+      "head": "خَليق",
+      "root": "خ ل ق",
+      "meaning": "Likely or to be expected. An easier day can follow a hard one."
+    },
+    "2.1.1": {
+      "word": "ذَراني",
+      "head": "ذَرا",
+      "root": "و ذ ر",
+      "meaning": "“Leave me”, addressed to two people together."
+    },
+    "2.1.4": {
+      "word": "بِراحٍ",
+      "head": "راح",
+      "root": "ر و ح",
+      "meaning": "Wine, imagined here as fuel on the fire of his cares."
+    },
+    "3.2.3": {
+      "word": "ماقَ",
+      "root": "م و ق",
+      "meaning": "Acted foolishly. He claims to follow even time's folly."
+    },
+    "4.2.1": {
+      "word": "خُزوزاً",
+      "head": "خَزّ",
+      "root": "خ ز ز",
+      "meaning": "Fine silk textiles. Al-Aghani supplies this reading where the recorded consonant sounds closer to an r."
+    },
+    "5.2.1": {
+      "word": "شَموسٌ",
+      "head": "شَموس",
+      "root": "ش م س",
+      "meaning": "A restive animal that resists its handler, here an image of unmanageable times."
+    },
+    "9.2.6": {
+      "word": "المَحامِدِ",
+      "head": "مَحمَدَة",
+      "root": "ح م د",
+      "meaning": "Praiseworthy qualities and the good name they earn."
+    }
+  }
+}

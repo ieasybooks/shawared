@@ -1,0 +1,167 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "You Whose Face Is a Moon",
+  "intro": "Al-Abbas ibn al-Ahnaf addresses a beloved with a moon for a face and stone for a heart. He finds himself apologising even when she is at fault. The singer brings the closing contrast between tears and the look that caused them back for a second hearing.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You whose face is a moon,",
+        "you whose heart is stone,"
+      ],
+      "sharh": "The moon invites him closer and the stone gives him no welcome."
+    },
+    "2": {
+      "translation": [
+        "you who stand so high in my eyes,",
+        "while I carry no weight with you,"
+      ],
+      "sharh": "The lover weighs the relationship twice. The person who matters most to him gives him little standing in return."
+    },
+    "3": {
+      "translation": [
+        "you without whom there is nothing",
+        "in all the world my soul desires,"
+      ],
+      "sharh": "The imbalance is unavoidable for someone who admits no second object of desire."
+    },
+    "4": {
+      "translation": [
+        "has it made you overconfident that love for you",
+        "burns in the core of my heart,"
+      ],
+      "sharh": "His constancy may itself have licensed her indifference."
+    },
+    "5": {
+      "translation": [
+        "with such dominion over my body",
+        "that it spares and leaves nothing,"
+      ],
+      "sharh": "The language of rule turns a feeling into a power occupying the entire body."
+    },
+    "6": {
+      "translation": [
+        "and that whenever you do wrong",
+        "it is I who come to you to apologise?"
+      ],
+      "sharh": "The wronged party does the apologising. The question begun two verses earlier is complete."
+    },
+    "7": {
+      "translation": [
+        "You wrong me continually",
+        "and I lack the strength to defend myself."
+      ],
+      "sharh": "Time seems to give her injustice unlimited scope while he has no means of redress."
+    },
+    "8": {
+      "translation": [
+        "Yet what can you know? The days",
+        "hold lessons in their changing course."
+      ],
+      "sharh": "The turn of fortune could make the confident beloved a learner in turn."
+    },
+    "9": {
+      "translation": [
+        "Perhaps you will suffer what",
+        "I now suffer, and I will learn restraint."
+      ],
+      "sharh": "The reversal would teach them different lessons from the same experience."
+    },
+    "10": {
+      "translation": [
+        "Whenever I try to leave you",
+        "my heart comes close to splitting."
+      ],
+      "sharh": "Separation fails before it begins because he experiences it as bodily rupture."
+    },
+    "11": {
+      "translation": [
+        "By God, if only I",
+        "could endure estrangement,"
+      ],
+      "sharh": "His oath leaves the listener waiting for the consequence of an almost impossible condition."
+    },
+    "12": {
+      "translation": [
+        "then I could give rest to an eye",
+        "long tormented by sleeplessness."
+      ],
+      "sharh": "The reward he imagines for leaving is as modest as a night's sleep."
+    },
+    "13": {
+      "translation": [
+        "You who know nothing of love,",
+        "ask me. I have the knowledge."
+      ],
+      "sharh": "The powerless lover can still speak with the authority of experience."
+    },
+    "14": {
+      "translation": [
+        "Its taste is bitter. Even its clear draught",
+        "has cloudiness to drink."
+      ],
+      "sharh": "Even the clearest cup contains the sediment he hoped to avoid."
+    },
+    "15": {
+      "translation": [
+        "My whole day is tears.",
+        "My whole night is waking."
+      ],
+      "sharh": "The matching halves make grief a full twenty-four-hour occupation."
+    },
+    "16": {
+      "translation": [
+        "The water of my eyelids is pearls.",
+        "The filling of my heart is thoughts."
+      ],
+      "sharh": "Pearls make the tears visible while the thoughts that multiply inside remain private."
+    },
+    "17": {
+      "translation": [
+        "My calamity was that",
+        "I looked, and the look brought me ill fortune."
+      ],
+      "sharh": "One look accounts for an entire history of tears. The recording sings this and the preceding verse again."
+    }
+  },
+  "words": {
+    "2.1.5": {
+      "word": "عَيني",
+      "head": "عَين",
+      "root": "ع ي ن",
+      "meaning": "“In my eyes”, by my estimation. Atika al-Khazraji prints this reading. The digital diwan has “in the world”."
+    },
+    "2.2.4": {
+      "word": "خَطَرُ",
+      "head": "خَطَر",
+      "root": "خ ط ر",
+      "meaning": "Standing or importance in another person's eyes."
+    },
+    "3.2.3": {
+      "word": "وَطَرُ",
+      "head": "وَطَر",
+      "root": "و ط ر",
+      "meaning": "A wish one seeks to fulfil."
+    },
+    "10.2.3": {
+      "word": "يَنفَطِرُ",
+      "head": "اِنفَطَرَ",
+      "root": "ف ط ر",
+      "meaning": "Splits or cracks apart."
+    },
+    "14.2.3": {
+      "word": "الكَدَرُ",
+      "head": "كَدَر",
+      "root": "ك د ر",
+      "meaning": "Turbidity or sediment that clouds a clear drink."
+    },
+    "17.2.2": {
+      "word": "فَشامَني",
+      "head": "شامَ",
+      "root": "ش أ م",
+      "meaning": "Brought me ill fortune. His first look set everything else in motion."
+    }
+  }
+}

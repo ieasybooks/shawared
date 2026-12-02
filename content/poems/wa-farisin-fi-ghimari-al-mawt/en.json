@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "A Horseman Plunged in the Thick of Death",
+  "intro": "Abu Tammam includes these three verses by Bal'a ibn Qays in the martial section of his Hamasa. The rider's account opens with a tribute to his opponent's courage and closes with a claim about his own composure. Abd al-Rahman Ibrahim sings the entire selection twice.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "A horseman plunged in the thick of death,",
+        "true to his oath when he swore to face a fearful thing."
+      ],
+      "sharh": "The adversary receives a character and a reputation before the speaker claims the encounter."
+    },
+    "2": {
+      "translation": [
+        "I came upon him amid a dark, dread host",
+        "with a keen blade that struck the middle of his head."
+      ],
+      "sharh": "The mass of the host narrows to one encounter. The verse belongs to the martial selection in Abu Tammam's anthology."
+    },
+    "3": {
+      "translation": [
+        "My blow was no furtive stroke,",
+        "nor did I hurry it out of cowardice or fear."
+      ],
+      "sharh": "His final claim concerns composure. The singer then returns to the opening and sings the three verses again."
+    }
+  },
+  "words": {
+    "1.2.2": {
+      "word": "تَأَلّى",
+      "root": "أ ل و",
+      "meaning": "Swore an oath, here to undertake something perilous."
+    },
+    "2.1.4": {
+      "word": "جَأواءَ",
+      "head": "جَأواء",
+      "root": "ج أ ي",
+      "meaning": "A force dark with closely packed armour."
+    },
+    "2.1.5": {
+      "word": "باسِلَةٍ",
+      "head": "باسِل",
+      "root": "ب س ل",
+      "meaning": "Fierce and forbidding to encounter."
+    },
+    "2.2.1": {
+      "word": "عَضباً",
+      "head": "عَضب",
+      "root": "ع ض ب",
+      "meaning": "A keen, cutting sword."
+    },
+    "2.2.3-4": {
+      "word": "سَواءَ الرَّأسِ",
+      "head": "سَواء الرَّأس",
+      "root": "س و ي",
+      "meaning": "The very middle of the head."
+    },
+    "3.1.5": {
+      "word": "مُخالَسَةً",
+      "head": "مُخالَسَة",
+      "root": "خ ل س",
+      "meaning": "Catching an opponent unawares."
+    },
+    "3.2.5": {
+      "word": "فَرَقاً",
+      "head": "فَرَق",
+      "root": "ف ر ق",
+      "meaning": "Fear or alarm."
+    }
+  }
+}

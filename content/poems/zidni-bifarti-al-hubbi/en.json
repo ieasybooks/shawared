@@ -1,0 +1,138 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "Increase My Bewilderment in Love for You",
+  "intro": "Ibn al-Farid asks for deeper bewilderment in love and recalls Moses' request for a vision of God. He turns from the Beloved to his own heart and then to lovers of every generation. By the end a visible condition has to speak where human language falters.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "Increase my bewilderment in this excess of love for You.",
+        "Have mercy on a heart aflame with longing for You."
+      ],
+      "sharh": "The lover welcomes the very bewilderment that gives him occasion to ask for mercy."
+    },
+    "2": {
+      "translation": [
+        "If I ask to see You in truth,",
+        "grant it. Do not answer me, “You shall not see.”"
+      ],
+      "sharh": "The reply recalls the Quranic passage in which Moses asks to see his Lord."
+    },
+    "3": {
+      "translation": [
+        "Heart, you promised me patience in loving them.",
+        "Beware of faltering and growing weary."
+      ],
+      "sharh": "The heart has made a promise and can now be held to it like a companion."
+    },
+    "4": {
+      "translation": [
+        "Passionate love is life itself. Die of it",
+        "in longing, for yours is a death that earns pardon."
+      ],
+      "sharh": "Life and death change their usual places within the lover's scale of value."
+    },
+    "5": {
+      "translation": [
+        "Tell those who came before me, those",
+        "after me, and everyone who sees my sorrows,"
+      ],
+      "sharh": "He calls up an audience wider than any one generation."
+    },
+    "6": {
+      "translation": [
+        "“Learn from me, follow and listen to me.",
+        "Speak among people of the longing I bear.”"
+      ],
+      "sharh": "A private discipline has become something other lovers can inherit and recount."
+    },
+    "7": {
+      "translation": [
+        "I was alone with the Beloved. Between us lay",
+        "a secret finer than a breeze passing at night."
+      ],
+      "sharh": "The intimacy is perceptible in passing but too delicate to seize."
+    },
+    "8": {
+      "translation": [
+        "He allowed my eye the glance I hoped for.",
+        "I became known, having been unrecognised."
+      ],
+      "sharh": "The granted look changes the lover's standing as well as what he can see."
+    },
+    "9": {
+      "translation": [
+        "I stood amazed between His beauty and His majesty.",
+        "My condition spoke on my behalf."
+      ],
+      "sharh": "Beauty draws him near and majesty overawes him. His visible state supplies the speech he cannot make."
+    },
+    "10": {
+      "translation": [
+        "Turn your gaze among the beauties of His face.",
+        "You will find all beauty pictured there."
+      ],
+      "sharh": "The lover asks a witness to seek in one face what is scattered throughout the world."
+    },
+    "11": {
+      "translation": [
+        "If all beauty could take a perfect form",
+        "and see Him, it would proclaim God's oneness and greatness."
+      ],
+      "sharh": "Even beauty personified would become a worshipper before the vision."
+    }
+  },
+  "words": {
+    "1.2.3": {
+      "word": "بِلَظى",
+      "head": "لَظى",
+      "root": "ل ظ ي",
+      "meaning": "Flame, the heat in which the lover's heart burns."
+    },
+    "2.2.5-6": {
+      "word": "لَن تَرى",
+      "meaning": "“You shall not see”, recalling the answer to Moses in Qur'an 7.143."
+    },
+    "4.1.2": {
+      "word": "الغَرامَ",
+      "head": "غَرام",
+      "root": "غ ر م",
+      "meaning": "Clinging passion and the suffering it brings."
+    },
+    "6.2.2": {
+      "word": "بِصَبابَتي",
+      "head": "صَبابَة",
+      "root": "ص ب ب",
+      "meaning": "Tender, persistent longing."
+    },
+    "6.2.4": {
+      "word": "الوَرى",
+      "root": "و ر ي",
+      "meaning": "Created beings or people."
+    },
+    "7.2.6": {
+      "word": "سَرى",
+      "root": "س ر ي",
+      "meaning": "Travelled by night."
+    },
+    "8.2.4": {
+      "word": "مُنَكَّرا",
+      "head": "مُنَكَّر",
+      "root": "ن ك ر",
+      "meaning": "Indefinite or unknown, paired with “known” in a play on Arabic grammatical definiteness."
+    },
+    "9.2.2-3": {
+      "word": "لِسانُ الحالِ",
+      "head": "لِسان الحال",
+      "meaning": "“The tongue of one's condition”, what one’s appearance expresses without speech."
+    },
+    "10.1.2": {
+      "word": "لِحاظَكَ",
+      "head": "لِحاظ",
+      "root": "ل ح ظ",
+      "meaning": "Glances, especially looks from the corner of the eye."
+    }
+  }
+}

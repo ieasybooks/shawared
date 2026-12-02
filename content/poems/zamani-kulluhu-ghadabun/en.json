@@ -1,0 +1,218 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "All My Days Are Anger and Reproach",
+  "intro": "Abu Firas addresses his cousin Sayf al-Dawla from captivity, an occasion recorded in al-Durr al-farid. Rumours have reached him with an ease denied to the captive himself. He reminds the prince of their shared ancestry before promising loyalty even if justice is withheld.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "All my days are anger and reproach.",
+        "You and the days make common cause against me."
+      ],
+      "sharh": "The captive expects his cousin to take his side. Time has found an ally in the very man he appeals to."
+    },
+    "2": {
+      "translation": [
+        "Everyone finds life easy at your side.",
+        "Only my life at your door is hard."
+      ],
+      "sharh": "The prince's door ordinarily stands for access to his bounty. The speaker finds himself the one exception."
+    },
+    "3": {
+      "translation": [
+        "You who turn aside every calamity",
+        "are one more calamity beside the one that struck me."
+      ],
+      "sharh": "He puts the rescuer and the disaster in the same sentence, then gives them the same name."
+    },
+    "4": {
+      "translation": [
+        "How long this reproach when there is no offence?",
+        "How long these excuses when there is no fault?"
+      ],
+      "sharh": "Reproach demands an apology, yet neither side can name what he has done."
+    },
+    "5": {
+      "translation": [
+        "No drink tasted sweet in Syria,",
+        "nor did a single heart soften towards me in captivity."
+      ],
+      "sharh": "Even Syria brings no memory of comfort to set against the indifference of his captors."
+    },
+    "6": {
+      "translation": [
+        "Do not bear down on a wounded heart",
+        "already scarred by what the days have brought."
+      ],
+      "sharh": "The old scar is his reason for asking the prince to spare him another wound."
+    },
+    "7": {
+      "translation": [
+        "Is a man like me the subject of credited rumours?",
+        "Can a lie pass unnoticed by a man like you?"
+      ],
+      "sharh": "Believing the slander would call both the captive's reputation and the prince's judgement into question."
+    },
+    "8": {
+      "translation": [
+        "My heart is the one you know. I have a tongue,",
+        "a keen blade that cuts through armour and man."
+      ],
+      "sharh": "The blade is his tongue. His cousin knows what he can accomplish with courage and with words."
+    },
+    "9": {
+      "translation": [
+        "My firestick, which is yours, never fails.",
+        "My fire, which is yours, never dies."
+      ],
+      "sharh": "Two kinsmen strike fire from the same stock. His brilliance reflects back on the prince."
+    },
+    "10": {
+      "translation": [
+        "My branch is your flourishing, exalted branch.",
+        "My root is your lofty root. That suffices."
+      ],
+      "sharh": "Both men grow from one family tree. He calls its branch flourishing and its roots noble in the order Nawaf sings them."
+    },
+    "11": {
+      "translation": [
+        "I am a pride to Ishmael and his sons,",
+        "a wonder to Isaac and his sons."
+      ],
+      "sharh": "Ishmael and Isaac stand for the two lines of descent he claims through his father and mother."
+    },
+    "12": {
+      "translation": [
+        "My father's kin are Rabiʿa, men who carry their heads high.",
+        "My mother's kin are the mighty Banu al-Asfar."
+      ],
+      "sharh": "The proud bearing of his father's people answers the might he claims for his mother's Byzantine kin."
+    },
+    "13": {
+      "translation": [
+        "The most accomplished fall short of my excellence,",
+        "for you are its source and glory is my age-mate."
+      ],
+      "sharh": "Pride becomes a compliment to the prince. Even glory is an old companion."
+    },
+    "14": {
+      "translation": [
+        "My life for the prince. It seems my favour",
+        "and closeness counted only while I was close by."
+      ],
+      "sharh": "The same word means intimacy and physical nearness. Captivity puts the first meaning to the test."
+    },
+    "15": {
+      "translation": [
+        "Then the enemy came between us,",
+        "and a sea and a mountain pass divided us."
+      ],
+      "sharh": "Sea and pass give the separation a geography. The sentence continues into the next verse."
+    },
+    "16": {
+      "translation": [
+        "You changed what you said once I was gone.",
+        "Word of your talk behind my back reaches me without fail."
+      ],
+      "sharh": "His person cannot cross the distance, yet reports of the prince's words cross it regularly."
+    },
+    "17": {
+      "translation": [
+        "Say what you please about me. My tongue",
+        "is still moist and full of praise for you."
+      ],
+      "sharh": "A moist tongue is one kept busy speaking. He will use his voice in his cousin's favour."
+    },
+    "18": {
+      "translation": [
+        "Treat me with justice or with injustice.",
+        "In either case you will find me as you wish."
+      ],
+      "sharh": "He gives the prince the last word on his treatment while claiming the last word on his own loyalty."
+    }
+  },
+  "words": {
+    "1.2.4": {
+      "word": "إِلبُ",
+      "head": "إِلب",
+      "root": "أ ل ب",
+      "meaning": "Allies acting against someone. The prince and time have joined forces against him."
+    },
+    "3.1.5": {
+      "word": "خَطبٍ",
+      "head": "خَطب",
+      "root": "خ ط ب",
+      "meaning": "A grave or pressing affair."
+    },
+    "5.1.2": {
+      "word": "بِالشّامِ",
+      "head": "الشّام",
+      "meaning": "Al-Sham: Greater Syria, with Damascus its chief city."
+    },
+    "6.2.4": {
+      "word": "نَدبُ",
+      "head": "نَدَب",
+      "root": "ن د ب",
+      "meaning": "A scar left after a wound heals."
+    },
+    "8.2.4": {
+      "word": "عَضبُ",
+      "head": "عَضب",
+      "root": "ع ض ب",
+      "meaning": "A sharp, effective sword."
+    },
+    "9.1.1": {
+      "word": "وَزَندي",
+      "head": "زَند",
+      "root": "ز ن د",
+      "meaning": "A fire stick. His spark and his cousin's come from the same stock."
+    },
+    "10.1.3": {
+      "word": "الزّاكي",
+      "head": "زاكٍ",
+      "root": "ز ك و",
+      "meaning": "Healthy and flourishing. Nawaf applies the word to the branch. The diwan applies it to the root."
+    },
+    "11.1.1": {
+      "word": "لِإِسماعيلَ",
+      "head": "إِسماعيل",
+      "meaning": "Isma'il: Ishmael, Abraham's son by Hagar, ancestor of the northern Arabs."
+    },
+    "12.1.2": {
+      "word": "رَبيعَةُ",
+      "head": "رَبيعَة",
+      "meaning": "Rabi'a, the tribal grouping that includes Taghlib and hence Abu Firas's own Hamdanid family."
+    },
+    "12.1.4": {
+      "word": "صيدٌ",
+      "head": "أَصيَد",
+      "root": "ص ي د",
+      "meaning": "Proud, high-headed men. The Beirut edition supports the sung plural. The digital diwan gives rasid."
+    },
+    "12.2.2": {
+      "word": "بَلَصفَرَ",
+      "head": "بَنو الأَصفَر",
+      "meaning": "Banu al-Asfar, a traditional Arabic name for the Byzantines, compressed into one word here."
+    },
+    "12.2.4": {
+      "word": "غُلبُ",
+      "head": "غُلب",
+      "root": "غ ل ب",
+      "meaning": "Thick-necked, powerful men."
+    },
+    "13.2.4": {
+      "word": "تِربُ",
+      "head": "تِرب",
+      "root": "ت ر ب",
+      "meaning": "A contemporary or companion of the same age."
+    },
+    "16.2.4": {
+      "word": "يُغِبُّ",
+      "head": "أَغَبَّ",
+      "root": "غ ب ب",
+      "meaning": "To skip a day between visits or events. Here the reports arrive without a break."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "lang": "en",
+  "source": {
+    "name": "Shawared"
+  },
+  "title": "You Who Hoard Money",
+  "intro": "Abu al-Atahiya addresses a man who saves everything because he fears want. In two verses he turns the argument inside out, showing how the habit already imposes the condition it seeks to escape. The closing image locates the resulting darkness in the heart.",
+  "abyat": {
+    "1": {
+      "translation": [
+        "You hoard money while the days deceive you,",
+        "fearing poverty. This itself is poverty and want."
+      ],
+      "sharh": "A man can have plenty of money and still impose on himself every deprivation he fears."
+    },
+    "2": {
+      "translation": [
+        "You have thought ill of God, to whom all necks bow,",
+        "and so darkness has clouded your heart."
+      ],
+      "sharh": "All necks bent in submission contrast with a single heart unable to trust."
+    }
+  },
+  "words": {
+    "1.1.5": {
+      "word": "تَخدَعُهُ",
+      "head": "خَدَعَ",
+      "root": "خ د ع",
+      "meaning": "Deceive him. The passing days tempt him to assume that he can always spend later."
+    },
+    "1.2.6": {
+      "word": "وَالعَدَمُ",
+      "head": "العُدم",
+      "root": "ع د م",
+      "meaning": "Want, lack of means."
+    },
+    "2.2.3": {
+      "word": "فَشابَت",
+      "head": "شابَ",
+      "root": "ش و ب",
+      "meaning": "Mingled with or clouded. The darkness has entered his heart."
+    }
+  }
+}
