@@ -7,8 +7,11 @@ import { rememberList } from "../player/queue";
 import {
   createPlaylist,
   deletePlaylist,
+  moveFavourite,
+  movePlaylist,
   movePoem,
   newPlaylistId,
+  removeFavourite,
   removeFromPlaylist,
   renamePlaylist,
   toggleFavourite,
@@ -17,6 +20,9 @@ import {
 } from "./model";
 
 export const toggleFav = (kind: FavouriteKind, id: string) => updateSaved((s) => toggleFavourite(s, kind, id));
+export const removeFav = (kind: FavouriteKind, id: string) => updateSaved((s) => removeFavourite(s, kind, id));
+export const moveFav = (kind: FavouriteKind, id: string, to: string) => updateSaved((s) => moveFavourite(s, kind, id, to));
+export const moveList = (id: string, to: string) => updateSaved((s) => movePlaylist(s, id, to));
 
 export async function newPlaylist(name: string, poems: string[] = []): Promise<string> {
   const id = newPlaylistId();

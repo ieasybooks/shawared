@@ -7,12 +7,16 @@ import {
   deletePlaylist,
   EMPTY,
   isFavourite,
+  moveFavourite,
+  movePlaylist,
   movePoem,
+  moveTo,
   NAME_MAX,
   newPlaylistId,
   parseSaved,
   playlistOf,
   playlistContent,
+  removeFavourite,
   removeFromPlaylist,
   renamePlaylist,
   toggleFavourite,
@@ -31,6 +35,27 @@ describe("favourites", () => {
     s = toggleFavourite(s, "poems", "a");
     expect(s.poems).toEqual(["b"]);
     expect(isFavourite(s, "poems", "a")).toBe(false);
+  });
+
+  it("take out only what is there", () => {
+    const s = toggleFavourite(toggleFavourite(EMPTY, "poets", "x"), "poets", "y");
+    expect(removeFavourite(s, "poets", "x").poets).toEqual(["y"]);
+    expect(removeFavourite(s, "poets", "missing")).toBe(s);
+    // Twice, as a double tap does: still out, not back in.
+    expect(removeFavourite(removeFavourite(s, "poets", "x"), "poets", "x").poets).toEqual(["y"]);
+  });
+
+  it("move to where another is, in each kind on its own", () => {
+    let s = EMPTY;
+    for (const id of ["d", "c", "b", "a"]) s = toggleFavourite(s, "poems", id);
+    s = toggleFavourite(s, "reciters", "r");
+    expect(s.poems).toEqual(["a", "b", "c", "d"]);
+    expect(moveFavourite(s, "poems", "a", "c").poems).toEqual(["b", "c", "a", "d"]);
+    expect(moveFavourite(s, "poems", "d", "b").poems).toEqual(["a", "d", "b", "c"]);
+    expect(moveFavourite(s, "poems", "a", "c").reciters).toEqual(["r"]);
+    expect(moveFavourite(s, "poems", "a", "a")).toBe(s);
+    expect(moveFavourite(s, "poems", "a", "missing")).toBe(s);
+    expect(moveFavourite(s, "poems", "missing", "a")).toBe(s);
   });
 
   it("keeps poems, poets and reciters apart", () => {
@@ -68,11 +93,32 @@ describe("playlists", () => {
     expect(movePoem(withList, "l1", "missing", "a")).toEqual(withList);
   });
 
+  it("are reordered as wholes, keeping their poems", () => {
+    let s = createPlaylist(withList, "l2", "ب", ["x"]);
+    s = createPlaylist(s, "l3", "ج");
+    expect(s.playlists.map((p) => p.id)).toEqual(["l3", "l2", "l1"]);
+    const moved = movePlaylist(s, "l3", "l1");
+    expect(moved.playlists.map((p) => p.id)).toEqual(["l2", "l1", "l3"]);
+    expect(playlistOf(moved, "l2")?.poems).toEqual(["x"]);
+    expect(movePlaylist(s, "l1", "l3").playlists.map((p) => p.id)).toEqual(["l1", "l3", "l2"]);
+    expect(movePlaylist(s, "l1", "missing")).toBe(s);
+  });
+
   it("are renamed and deleted; an unknown id changes nothing", () => {
     expect(playlistOf(renamePlaylist(withList, "l1", "ليل"), "l1")?.name).toBe("ليل");
     expect(deletePlaylist(withList, "l1").playlists).toEqual([]);
     expect(addToPlaylist(withList, "nope", "a")).toBe(withList);
     expect(renamePlaylist(withList, "nope", "x")).toBe(withList);
+  });
+});
+
+describe("moveTo", () => {
+  it("puts an item where another is, before it going up and after it going down", () => {
+    expect(moveTo(["a", "b", "c", "d"], "d", "b")).toEqual(["a", "d", "b", "c"]);
+    expect(moveTo(["a", "b", "c", "d"], "a", "c")).toEqual(["b", "c", "a", "d"]);
+    const list = ["a", "b"];
+    expect(moveTo(list, "a", undefined)).toBe(list);
+    expect(moveTo(list, "a", "a")).toBe(list);
   });
 });
 

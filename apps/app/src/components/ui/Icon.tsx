@@ -42,7 +42,8 @@ export type IconName =
   | "volumeOff"
   | "clock"
   | "notes"
-  | "chevron";
+  | "chevron"
+  | "grip";
 
 /** Icons that point along the reading direction. They are drawn for left-to-right and mirrored in Arabic. */
 const DIRECTIONAL = new Set<IconName>(["play", "prev", "next", "back", "chevron"]);
@@ -170,6 +171,16 @@ export function Icon({ name, size = 22, color }: { name: IconName; size?: number
       {name === "downloaded" && <Path {...stroke} strokeWidth={1.9} d="M5 19.5h14M7.5 11.5l3.2 3.2 6-6.2" />}
       {name === "library" && <Path {...stroke} strokeWidth={1.8} d="M5.5 4.5v14.5M10 4.5v14.5M14 5.8l4.3 13.2M3.5 19.5h17" />}
       {name === "plus" && <Path {...stroke} strokeWidth={2} d="M12 5v14M5 12h14" />}
+      {name === "grip" && (
+        <G fill={color}>
+          {[6, 12, 18].map((y) => (
+            <G key={y}>
+              <Circle cx={9} cy={y} r={1.6} />
+              <Circle cx={15} cy={y} r={1.6} />
+            </G>
+          ))}
+        </G>
+      )}
       {name === "check" && <Path {...stroke} strokeWidth={2} d="M5 12.5l4.5 4.5L19 7.5" />}
       {name === "trash" && (
         <G {...stroke} strokeWidth={1.8}>

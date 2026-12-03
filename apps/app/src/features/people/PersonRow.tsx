@@ -1,4 +1,4 @@
-import type { CatalogPerson, PersonKind } from "@shawared/contracts";
+import type { CatalogPerson, PersonKind, UiLang } from "@shawared/contracts";
 import { space } from "@shawared/design";
 import { Link } from "expo-router";
 import { Pressable, StyleSheet, Text } from "react-native";
@@ -9,6 +9,12 @@ import { usePrefetch } from "../../lib/prefetch";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { listEdges, type ListEdges } from "../library/ListEdges";
+
+/** A person's line under their name: how many poems (or recordings), and when they died. */
+export function personFacts(person: CatalogPerson, lang: UiLang, recordings?: number) {
+  const count = recordings === undefined ? poemsCount(person.poems, lang) : directoryCount("recordings", recordings, lang);
+  return [count, person.died ? t(lang, "died", { h: person.died.hijri, c: person.died.ce }) : null].filter(Boolean).join(" · ");
+}
 
 export function PersonRow({
   kind,
@@ -23,8 +29,7 @@ export function PersonRow({
 } & ListEdges) {
   const { palette, lang, start, href } = useSettings();
   const type = useType();
-  const count = recordings === undefined ? poemsCount(person.poems, lang) : directoryCount("recordings", recordings, lang);
-  const facts = [count, person.died ? t(lang, "died", { h: person.died.hijri, c: person.died.ce }) : null].filter(Boolean).join(" · ");
+  const facts = personFacts(person, lang, recordings);
   const to = href(kind === "poets" ? paths.poet(person.id) : paths.reciter(person.id));
   const prefetch = usePrefetch(to);
   return (

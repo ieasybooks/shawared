@@ -48,6 +48,39 @@ export function toggleFavourite(s: Saved, kind: FavouriteKind, id: string): Save
   return { ...s, [kind]: list.includes(id) ? list.filter((x) => x !== id) : [id, ...list] };
 }
 
+export function removeFavourite(s: Saved, kind: FavouriteKind, id: string): Saved {
+  return s[kind].includes(id) ? { ...s, [kind]: s[kind].filter((x) => x !== id) } : s;
+}
+
+/**
+ * `id` moved to where `to` is, the rest keeping their order: before it when moving up, after it
+ * when moving down. Unknown ids change nothing, and give back the same list.
+ */
+export function moveTo<T>(list: readonly T[], id: T, to: T | undefined): readonly T[] {
+  const from = list.indexOf(id);
+  const at = to === undefined ? -1 : list.indexOf(to);
+  if (from < 0 || at < 0 || from === at) return list;
+  const next = [...list];
+  next.splice(from, 1);
+  next.splice(at, 0, id);
+  return next;
+}
+
+/** A favourite moved to where another is, as the reader drags it. */
+export function moveFavourite(s: Saved, kind: FavouriteKind, id: string, to: string | undefined): Saved {
+  const list = moveTo(s[kind], id, to);
+  return list === s[kind] ? s : { ...s, [kind]: [...list] };
+}
+
+/** A playlist moved to where another is, in the library's order (and the sidebar's). */
+export function movePlaylist(s: Saved, id: string, to: string | undefined): Saved {
+  const ids = s.playlists.map((p) => p.id);
+  const order = moveTo(ids, id, to);
+  if (order === ids) return s;
+  const byId = new Map(s.playlists.map((p) => [p.id, p] as const));
+  return { ...s, playlists: order.map((x) => byId.get(x)!) };
+}
+
 /** A name as typed: spaces trimmed and collapsed, at most NAME_MAX characters. */
 export function cleanName(name: string): string {
   return [...name.replace(/\s+/g, " ").trim()].slice(0, NAME_MAX).join("").trim();
@@ -86,16 +119,11 @@ export const removeFromPlaylist = (s: Saved, id: string, poemId: string) =>
 export const togglePoemInPlaylist = (s: Saved, id: string, poemId: string) =>
   playlistOf(s, id)?.poems.includes(poemId) ? removeFromPlaylist(s, id, poemId) : addToPlaylist(s, id, poemId);
 
-/** Move toward a visible neighbor; withdrawn poems keep their stored identities. */
+/** Move to where a visible poem is; withdrawn poems keep their stored places. */
 export function movePoem(s: Saved, id: string, poemId: string, neighborId: string | undefined): Saved {
   return updatePlaylist(s, id, (p) => {
-    const from = p.poems.indexOf(poemId);
-    const to = neighborId === undefined ? -1 : p.poems.indexOf(neighborId);
-    if (from < 0 || to < 0 || from === to) return p;
-    const poems = [...p.poems];
-    const [poem] = poems.splice(from, 1);
-    poems.splice(to, 0, poem!);
-    return { ...p, poems };
+    const poems = moveTo(p.poems, poemId, neighborId);
+    return poems === p.poems ? p : { ...p, poems: [...poems] };
   });
 }
 
