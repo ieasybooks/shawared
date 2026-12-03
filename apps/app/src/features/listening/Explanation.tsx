@@ -11,6 +11,7 @@ import { Only, useLayout } from "../../lib/responsive";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { useReveal } from "./PanelScroll";
+import { RecordingLink } from "./RecordingLink";
 import { useCurrentLine, useInterlude } from "./playback";
 import { useCurrentBayt, useListening, usePanel } from "./state";
 
@@ -86,6 +87,7 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
                 })}
               </Text>
             )}
+            {recitation.source && <RecordingLink url={recitation.source} onOpen={playback.pause} />}
           </>
         ) : (
           <>

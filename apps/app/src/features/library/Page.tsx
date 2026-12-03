@@ -1,8 +1,8 @@
 import { space } from "@shawared/design";
-import { LegendList } from "@legendapp/list/react-native";
+import { LegendList, type LegendListRef } from "@legendapp/list/react-native";
 import { useIsFocused } from "expo-router";
-import { Activity, Fragment, type ReactElement, type ReactNode } from "react";
-import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Activity, createContext, Fragment, useContext, useMemo, useRef, useState, type ReactElement, type ReactNode } from "react";
+import { Platform, ScrollView, StyleSheet, Text, View, type HostInstance } from "react-native";
 import { Nuqta } from "../../components/ui/controls";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
@@ -13,6 +13,23 @@ import { Sidebar } from "../navigation/Sidebar";
 import { TopBar, WideToolbar } from "../navigation/TopBar";
 import { MiniPlayer } from "../player/MiniPlayer";
 import { GlobalPlayerBar } from "../player/PlayerBar";
+
+/** The page's list, for a row dragged in it (`features/saved/Reorder`): where it is, and scrolling it. */
+export type ListScroll = {
+  /** The list's top and bottom in the window. */
+  bounds: () => Promise<{ top: number; bottom: number } | null>;
+  /** How far it is scrolled, and how far it can be. */
+  offset: () => number;
+  max: () => number;
+  scrollTo: (offset: number) => void;
+  /** Holds the list still while a finger drags in it. The web needs nothing: the grip takes no touch scrolling. */
+  hold: (held: boolean) => void;
+};
+
+const ListScrollContext = createContext<ListScroll | null>(null);
+
+/** The list of the page this is drawn in, or null outside a `ListPage`. */
+export const useListScroll = () => useContext(ListScrollContext);
 
 /**
  * A page whose body is a long list, rendered only as far as it is on screen.
@@ -58,6 +75,27 @@ export function ListPage<T>({
   const layout = useLayout();
   const hydrated = useHydrated();
   const focused = useIsFocused();
+  const listRef = useRef<LegendListRef>(null);
+  const boxRef = useRef<HostInstance>(null);
+  const [held, setHeld] = useState(false);
+  const scroll = useMemo<ListScroll>(
+    () => ({
+      bounds: () =>
+        new Promise((resolve) => {
+          const box = boxRef.current;
+          if (!box) resolve(null);
+          else box.measureInWindow((_x, y, _w, h) => resolve({ top: y, bottom: y + h }));
+        }),
+      offset: () => listRef.current?.getState().scroll ?? 0,
+      max: () => {
+        const state = listRef.current?.getState();
+        return state ? Math.max(0, state.contentLength - state.scrollLength) : 0;
+      },
+      scrollTo: (offset) => void listRef.current?.scrollToOffset({ offset, animated: false }),
+      hold: Platform.OS === "web" ? () => {} : setHeld,
+    }),
+    [],
+  );
   // The virtual list positions rows across its full width and ignores padding on itself.
   const column = [styles.column, { maxWidth: maxWidth + 2 * space.xl }];
   const rowOf = (item: T, at: number) => <View style={column}>{renderItem(item, at)}</View>;
@@ -100,6 +138,7 @@ export function ListPage<T>({
     </ScrollView>
   ) : (
     <LegendList
+      ref={listRef}
       style={style}
       data={data}
       keyExtractor={keyOf}
@@ -109,14 +148,18 @@ export function ListPage<T>({
       ListHeaderComponent={top}
       ListEmptyComponent={none}
       ListFooterComponent={foot}
-      {...(Platform.OS === "web" ? {} : { keyboardShouldPersistTaps: "handled" as const })}
+      {...(Platform.OS === "web" ? {} : { keyboardShouldPersistTaps: "handled" as const, scrollEnabled: !held })}
     />
   );
   return (
     <PageFrame title={title} back={back} lead={lead}>
       {/* A hidden web route measures every row at zero. Pause the list's layout effects
           until the route returns, preserving its rows and scroll position for Back. */}
-      {Platform.OS === "web" && hydrated ? <Activity mode={focused ? "visible" : "hidden"}>{list}</Activity> : list}
+      <ListScrollContext value={scroll}>
+        <View ref={boxRef} style={styles.listBox}>
+          {Platform.OS === "web" && hydrated ? <Activity mode={focused ? "visible" : "hidden"}>{list}</Activity> : list}
+        </View>
+      </ListScrollContext>
     </PageFrame>
   );
 }
@@ -202,6 +245,7 @@ const headTop = responsive({ paddingTop: space.s }, { paddingTop: space.xs });
 const styles = StyleSheet.create({
   frame: { flex: 1 },
   pageColumn: { flex: 1, minWidth: 0, minHeight: 0 },
+  listBox: { flex: 1, minHeight: 0 },
   // Auto margins centre it in the list, whose header sits in a block rather than a flex box.
   column: { width: "100%", marginHorizontal: "auto", paddingHorizontal: space.xl },
   head: { gap: space.l },

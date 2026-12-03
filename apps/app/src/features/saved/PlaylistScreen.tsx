@@ -1,13 +1,12 @@
-import type { Catalog, CatalogPoem } from "@shawared/contracts";
+import type { CatalogPoem } from "@shawared/contracts";
 import { space } from "@shawared/design";
 import { router, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useState } from "react";
 import { StyleSheet, Text, View } from "react-native";
-import { Chip, IconButton } from "../../components/ui/controls";
+import { Chip } from "../../components/ui/controls";
 import { Dialog } from "../../components/ui/Dialog";
 import { StateView } from "../../components/ui/StateView";
 import { useCatalog } from "../../lib/content";
-import { nameOf } from "../../lib/catalog";
 import { t } from "../../lib/i18n";
 import { paths } from "../../lib/routes";
 import { useSaved, useSavedLoaded } from "./storage";
@@ -17,11 +16,14 @@ import { useHydrated } from "../../lib/viewport";
 import { ListPage, PageFrame } from "../library/Page";
 import { CoverTile } from "../../components/ui/Girih";
 import { PoemRow } from "../library/PoemCard";
-import { listEdges } from "../library/ListEdges";
 import { move, removePlaylist, removePoem, rename } from "./actions";
 import { playlistFacts, playlistName } from "./labels";
 import { PlayAll } from "./PlayAll";
+import { OrderPoem } from "./OrderRows";
+import { ReorderList } from "./Reorder";
 import { NAME_MAX, playlistContent, type Saved } from "./model";
+
+type Row = { k: "poem"; poem: CatalogPoem; index: number } | { k: "order"; poems: CatalogPoem[] };
 
 /**
  * It lives on the device, so its id comes in the address's query, read once the page is live.
@@ -42,8 +44,12 @@ export function PlaylistScreen() {
     () => (catalog.data && playlist ? playlistContent(playlist, catalog.data) : { poems: [], ids: [], seconds: 0 }),
     [catalog.data, playlist],
   );
-  // The list draws a row again only when its item changes, so reordering makes new items.
-  const rows = useMemo(() => poems.map((poem, index) => ({ poem, index, editing })), [poems, editing]);
+  // The list draws a row again only when its item changes, so reordering makes new items. In
+  // reorder mode the poems are one item, so they move within it.
+  const rows = useMemo<Row[]>(
+    () => (editing ? (poems.length ? [{ k: "order", poems }] : []) : poems.map((poem, index) => ({ k: "poem", poem, index }))),
+    [poems, editing],
+  );
 
   if (!catalog.data || !loaded || !id || !playlist)
     return (
@@ -89,10 +95,23 @@ export function PlaylistScreen() {
         title={name}
         header={header}
         data={rows}
-        keyOf={(r) => `${r.poem.id}${r.editing ? ":edit" : ""}`}
+        keyOf={(r) => (r.k === "order" ? "order" : r.poem.id)}
         renderItem={(r) =>
-          r.editing ? (
-            <EditRow poem={r.poem} catalog={catalog.data!} index={r.index} ids={ids} playlistId={playlist.id} />
+          r.k === "order" ? (
+            <ReorderList
+              items={r.poems}
+              keyOf={(p) => p.id}
+              labelOf={(p) => p.title}
+              onMove={(poemId, to) => void move(playlist.id, poemId, to)}
+              renderRow={(p) => (
+                <OrderPoem
+                  poem={p}
+                  catalog={catalog.data!}
+                  remove={t(lang, "removeFromPlaylist")}
+                  onRemove={() => void removePoem(playlist.id, p.id)}
+                />
+              )}
+            />
           ) : (
             <PoemRow poem={r.poem} catalog={catalog.data!} show="poet" list={ids} first={r.index === 0} last={r.index === ids.length - 1} />
           )
@@ -124,65 +143,10 @@ export function PlaylistScreen() {
   );
 }
 
-function EditRow({
-  poem,
-  catalog,
-  index,
-  ids,
-  playlistId,
-}: {
-  poem: CatalogPoem;
-  catalog: Catalog;
-  index: number;
-  ids: readonly string[];
-  playlistId: string;
-}) {
-  const { palette, lang, start } = useSettings();
-  const type = useType();
-  const poet = catalog.poets[poem.poet];
-  const count = ids.length;
-  return (
-    <View style={[styles.edit, { borderTopColor: palette.line }, index === 0 && listEdges.first, index === count - 1 && listEdges.last]}>
-      <View style={styles.flex}>
-        <Text numberOfLines={1} style={[type.listTitle, styles.rtl, { color: palette.fg, textAlign: start }]}>
-          {poem.title}
-        </Text>
-        <Text numberOfLines={1} style={[type.label, { color: palette.muted, textAlign: start }]}>
-          {nameOf(poet, lang)}
-        </Text>
-      </View>
-      <IconButton
-        icon="up"
-        label={t(lang, "moveUp")}
-        onPress={() => void move(playlistId, poem.id, ids[index - 1])}
-        size={38}
-        iconSize={19}
-        color={index > 0 ? palette.fg : palette.line}
-      />
-      <IconButton
-        icon="down"
-        label={t(lang, "moveDown")}
-        onPress={() => void move(playlistId, poem.id, ids[index + 1])}
-        size={38}
-        iconSize={19}
-        color={index < count - 1 ? palette.fg : palette.line}
-      />
-      <IconButton
-        icon="close"
-        label={t(lang, "removeFromPlaylist")}
-        onPress={() => void removePoem(playlistId, poem.id)}
-        size={38}
-        iconSize={18}
-      />
-    </View>
-  );
-}
-
 const styles = StyleSheet.create({
   header: { gap: space.xl },
   top: { flexDirection: "row", alignItems: "center", gap: space.xl },
   actions: { flexDirection: "row", flexWrap: "wrap", gap: space.s, alignItems: "center" },
-  edit: { flexDirection: "row", alignItems: "center", gap: space.xs, borderTopWidth: 1, paddingVertical: space.l, minHeight: 44 },
   flex: { flex: 1, minWidth: 0, gap: space.s },
   rtl: { writingDirection: "rtl" },
 });

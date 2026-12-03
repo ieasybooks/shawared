@@ -125,6 +125,8 @@ export const PublishedRecitation = z.object({
   /** A key under the audio base URL: <poem>/<recitation>.<hash>.m4a once uploaded, which never takes other bytes. */
   audio: z.string(),
   duration: z.number(),
+  /** Where the recording was published (a YouTube video, an islamweb or IslamHouse page). */
+  source: z.string().optional(),
   timeline: z.array(z.tuple([z.string(), z.number(), z.number()])),
   interludes: z.array(z.object({ start: z.number(), end: z.number(), text: z.string() })).optional(),
 });

@@ -41,6 +41,32 @@ async function openLibrary(page: Page) {
   await expect(page).toHaveURL(/\/library$/);
 }
 
+/** Drags a row by its grip until it is over another row: by touch on phones, by mouse on computers. */
+async function dragOnto(page: Page, grip: Locator, target: Locator) {
+  const from = (await grip.boundingBox())!;
+  const to = (await target.boundingBox())!;
+  const x = from.x + from.width / 2;
+  const y0 = from.y + from.height / 2;
+  const y1 = to.y + to.height / 2;
+  const steps = 12;
+  if (await page.evaluate(() => matchMedia("(pointer: coarse)").matches)) {
+    const cdp = await page.context().newCDPSession(page);
+    const touch = (type: "touchStart" | "touchMove" | "touchEnd", y: number) =>
+      cdp.send("Input.dispatchTouchEvent", { type, touchPoints: type === "touchEnd" ? [] : [{ x, y }] });
+    await touch("touchStart", y0);
+    for (let i = 1; i <= steps; i++) await touch("touchMove", y0 + ((y1 - y0) * i) / steps);
+    await touch("touchEnd", y1);
+  } else {
+    await page.mouse.move(x, y0);
+    await page.mouse.down();
+    await page.mouse.move(x, y1, { steps });
+    await page.mouse.up();
+  }
+}
+
+const stored = (page: Page) =>
+  page.evaluate(() => JSON.parse(localStorage.getItem("shawared.saved.v1") ?? "{}") as { poems: string[]; playlists: { id: string }[] });
+
 /** Closes a menu by tapping beside it. */
 async function closeMenu(page: Page) {
   const size = page.viewportSize()!;
@@ -121,9 +147,9 @@ test("a playlist is made from a poem's page, reordered, renamed, played and dele
   };
   await expect.poll(order).toBe("ab");
 
-  // Reordered: the second poem moves up.
+  // Reordered: the second poem is dragged above the first.
   await button(page, "رتّب").click();
-  await live(page, page.getByRole("button", { name: "انقل إلى أعلى" }).nth(1)).click();
+  await dragOnto(page, live(page, page.getByLabel(`انقل «${b!.title}»`)), live(page, page.getByLabel(`انقل «${a!.title}»`)));
   await button(page, "تمّ").click();
   await expect.poll(order).toBe("ba");
 
@@ -149,6 +175,60 @@ test("a playlist is made from a poem's page, reordered, renamed, played and dele
   await expect(page).not.toHaveURL(/\/playlist/);
   await openLibrary(page);
   await expect(page.getByRole("link", { name: /ليل/ })).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test("the library is put in order by dragging, and ✕ takes things out", async ({ page }) => {
+  const errors = watchErrors(page);
+  const [a, b, c] = (await catalogOf(page)).poems;
+  await open(page, "/library");
+  await page.evaluate(
+    (saved) => localStorage.setItem("shawared.saved.v1", JSON.stringify(saved)),
+    {
+      poems: [a!.id, b!.id, c!.id],
+      poets: [],
+      reciters: [],
+      playlists: [
+        { id: "l1", name: "الأولى", poems: [a!.id] },
+        { id: "l2", name: "الثانية", poems: [b!.id] },
+      ],
+    },
+  );
+  await page.reload();
+  await waitForApp(page);
+  const grip = (name: string) => live(page, page.getByLabel(`انقل «${name}»`));
+
+  // One Reorder, beside My playlists, for every section; what doesn't move steps aside.
+  await button(page, "رتّب").click();
+  await expect(button(page, "تمّ")).toBeVisible();
+  await expect(page.getByText("قائمة جديدة", { exact: true }).filter({ visible: true })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "شغّل الكل" }).filter({ visible: true })).toHaveCount(0);
+
+  await dragOnto(page, grip(c!.title), grip(a!.title));
+  await expect.poll(async () => (await stored(page)).poems).toEqual([c!.id, a!.id, b!.id]);
+  await dragOnto(page, grip("الثانية"), grip("الأولى"));
+  await expect.poll(async () => (await stored(page)).playlists.map((p) => p.id)).toEqual(["l2", "l1"]);
+  // A focused grip moves a step with the arrow keys.
+  await grip(a!.title).focus();
+  await page.keyboard.press("ArrowDown");
+  await expect.poll(async () => (await stored(page)).poems).toEqual([c!.id, b!.id, a!.id]);
+
+  // ✕ takes a favourite out at once, and asks before deleting a list.
+  await button(page, "أزل من المفضّلة").click();
+  await expect.poll(async () => (await stored(page)).poems).toEqual([b!.id, a!.id]);
+  await button(page, "احذف القائمة").click();
+  await expect(live(page, page.getByText(/أتحذف قائمة «الثانية»/))).toBeVisible();
+  await button(page, "إلغاء").click();
+  await button(page, "احذف القائمة").click();
+  await button(page, "احذف").click();
+  await expect.poll(async () => (await stored(page)).playlists.map((p) => p.id)).toEqual(["l1"]);
+
+  // Done: the library as it was, in the new order.
+  await button(page, "تمّ").click();
+  await expect(button(page, "رتّب")).toBeVisible();
+  const first = await titled(page, b!.title).boundingBox();
+  const second = await titled(page, a!.title).boundingBox();
+  expect(first!.y).toBeLessThan(second!.y);
   expect(errors).toEqual([]);
 });
 
