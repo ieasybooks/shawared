@@ -12,7 +12,7 @@ export default function NotFound() {
     <View style={[styles.wrap, { backgroundColor: palette.bg }]}>
       <Text style={[type.heading, { color: palette.fg }]}>{t(lang, "notFound")}</Text>
       <TextLink href={href("/")}>
-        <Text style={[type.control, { color: palette.accent }]}>{t(lang, "home")}</Text>
+        <Text style={[type.control, { color: palette.accentInk }]}>{t(lang, "home")}</Text>
       </TextLink>
     </View>
   );

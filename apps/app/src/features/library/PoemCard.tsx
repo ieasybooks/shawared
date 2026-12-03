@@ -57,9 +57,9 @@ function ListenFace({ playing }: { playing: boolean }) {
   return (
     <>
       <View style={styles.listenMark}>
-        {playing ? <Eq on color={palette.accent} /> : <Icon name="play" size={12} color={palette.accent} />}
+        {playing ? <Eq on color={palette.accentInk} /> : <Icon name="play" size={12} color={palette.accentInk} />}
       </View>
-      <Text style={[type.labelStrong, { color: palette.accent }]}>{t(lang, playing ? "pause" : "listen")}</Text>
+      <Text style={[type.labelStrong, { color: palette.accentInk }]}>{t(lang, playing ? "pause" : "listen")}</Text>
     </>
   );
 }
@@ -138,7 +138,7 @@ export function PoemEntry({
                 <Text style={[type.labelStrong, { color: palette.line2 }]}>/</Text>
               </>
             ) : null}
-            <Text style={[type.labelStrong, { color: palette.accent }]}>{t(lang, "read")}</Text>
+            <Text style={[type.labelStrong, { color: palette.accentInk }]}>{t(lang, "read")}</Text>
           </View>
           <View style={styles.titles}>
             <Text style={[type.cardTitle, styles.rtl, { color: palette.fg, textAlign: start }]}>{poem.title}</Text>

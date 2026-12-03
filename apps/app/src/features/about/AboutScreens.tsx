@@ -68,7 +68,7 @@ function TextPage({ path, text, note, extra }: { path: string; text: PageText; n
     <View style={styles.pages}>
       {PAGES.filter((p) => p.path !== path).map((p) => (
         <TextLink key={p.path} href={href(p.path)}>
-          <Text style={[type.controlStrong, { color: palette.accent }]}>{t(lang, p.label)}</Text>
+          <Text style={[type.controlStrong, { color: palette.accentInk }]}>{t(lang, p.label)}</Text>
         </TextLink>
       ))}
     </View>

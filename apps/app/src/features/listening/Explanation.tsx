@@ -6,6 +6,7 @@ import { Chip, IconButton, Nuqta, Tag } from "../../components/ui/controls";
 import { Dir } from "../../components/ui/Dir";
 import { Half } from "../../components/ui/Measure";
 import { t } from "../../lib/i18n";
+import { ease } from "../../lib/motion";
 import { Only, useLayout } from "../../lib/responsive";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
@@ -42,7 +43,7 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
     if (last.current === key) return;
     last.current = key;
     fade.setValue(0.1);
-    Animated.timing(fade, { toValue: 1, duration: 220, useNativeDriver: false }).start();
+    Animated.timing(fade, { toValue: 1, duration: 220, easing: ease, useNativeDriver: false }).start();
   }, [key, fade]);
 
   const verseColor = (h: 1 | 2) => (live && (liveHalf === null || liveHalf === h) ? palette.accent : palette.fg);
@@ -60,9 +61,9 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
         </View>
         <View style={styles.sp} />
         {showNowPlaying && (
-          <Pressable accessibilityRole="button" onPress={follow} style={[styles.np, { borderColor: palette.accent }]}>
+          <Pressable accessibilityRole="button" onPress={follow} style={[styles.np, { borderColor: palette.accentInk }]}>
             <Nuqta />
-            <Text style={[type.label, { color: palette.accent }]}>{t(lang, "nowPlaying")}</Text>
+            <Text style={[type.label, { color: palette.accentInk }]}>{t(lang, "nowPlaying")}</Text>
           </Pressable>
         )}
         {onCollapse && (

@@ -1,7 +1,7 @@
 import { space } from "@shawared/design";
 import { nextTarget, previousTarget, segmentAt, type Track } from "@shawared/listening";
 import { memo, useCallback, useEffect, useRef, useState } from "react";
-import { Animated, Easing, Platform, Pressable, StyleSheet, Text, View, type GestureResponderEvent } from "react-native";
+import { Animated, Platform, Pressable, StyleSheet, Text, View, type GestureResponderEvent } from "react-native";
 import { IconButton, type PressState } from "../../components/ui/controls";
 import type { TipText } from "../../components/ui/Tip";
 import { Eq } from "../../components/ui/Eq";
@@ -9,6 +9,7 @@ import { Icon, type IconName } from "../../components/ui/Icon";
 import { TextLink } from "../../components/ui/TextLink";
 import { clock, t } from "../../lib/i18n";
 import { paths } from "../../lib/routes";
+import { ease } from "../../lib/motion";
 import { useSettings } from "../../lib/settings";
 import { useStore, type Store } from "../../lib/store";
 import { useType } from "../../lib/type";
@@ -398,7 +399,7 @@ export function GlobalPlayerBar() {
     }
     if (was.current) return;
     was.current = true;
-    Animated.timing(shown, { toValue: 1, duration: 420, easing: Easing.bezier(0.32, 0.72, 0, 1), useNativeDriver: !web }).start();
+    Animated.timing(shown, { toValue: 1, duration: 420, easing: ease, useNativeDriver: !web }).start();
   }, [visible, shown]);
   if (!source) return null;
   return (
