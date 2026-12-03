@@ -149,6 +149,7 @@ for (const id of directories(join(CONTENT, "poems"))) {
       reciter: r.reciter,
       audio: r.audio,
       duration: r.duration,
+      ...(r.source ? { source: r.source } : {}),
       timeline: r.timeline,
       interludes: r.interludes,
     };

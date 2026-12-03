@@ -135,6 +135,19 @@ test("the poem opens on its introduction; the recitation and the info button mov
   await expect(page.getByText(/قبيلة عذرة|بني عُذرة/)).toHaveCount(0);
 });
 
+test("the introduction ends with the original recording, which pauses the recitation and opens where it was published", async ({ page }) => {
+  await page.context().route("https://www.youtube.com/**", (route) => route.fulfill({ contentType: "text/html", body: "<title>video</title>" }));
+  await watchMediaSession(page);
+  await open(page);
+  await playButton(page).click();
+  await expect.poll(() => page.evaluate(() => navigator.mediaSession.playbackState)).toBe("playing");
+  await page.getByRole("button", { name: "عن القصيدة" }).filter({ visible: true }).first().click();
+  const video = page.context().waitForEvent("page");
+  await page.getByRole("link", { name: "التسجيل الأصلي على يوتيوب" }).filter({ visible: true }).first().click();
+  expect((await video).url()).toBe("https://www.youtube.com/watch?v=QCB-8EGvfGM");
+  await expect.poll(() => page.evaluate(() => navigator.mediaSession.playbackState)).toBe("paused");
+});
+
 test("the poem badges fit closely between the title and the first verse and keep a full tap target", async ({ page }, info) => {
   await open(page);
   await page.evaluate(() => document.fonts.ready.then(() => {}));
