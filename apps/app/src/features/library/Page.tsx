@@ -148,7 +148,7 @@ export function PageFrame({
       <View style={styles.pageColumn}>
         <Only on="wide">
           <GirihBand />
-          <WideToolbar back={back} />
+          <WideToolbar back={back} about={!!lead && !title} />
         </Only>
         <Only on="phone">
           <TopBar back={back} title={title} lead={lead} />

@@ -77,9 +77,11 @@ export function TopBar({
 
 /**
  * The top of the page column on wide windows, over the girih band: back on pages opened from
- * another, and the settings at the other end.
+ * another, and the settings at the other end. With `about` (at home, as on phones) the settings
+ * also open About Shawared; elsewhere the sidebar's foot links it, and a poem's own "i" opens its
+ * introduction.
  */
-export function WideToolbar({ back }: { back?: boolean | undefined }) {
+export function WideToolbar({ back, about = false }: { back?: boolean | undefined; about?: boolean }) {
   const { palette, lang } = useSettings();
   const type = useType();
   const goBack = useGoBack();
@@ -97,7 +99,7 @@ export function WideToolbar({ back }: { back?: boolean | undefined }) {
         </Pressable>
       )}
       <View style={styles.title} />
-      <SettingsButtons about />
+      <SettingsButtons about={about} />
     </View>
   );
 }
