@@ -17,6 +17,8 @@ export const palettes = {
     muted: "#5A6283",
     /** Saffron: the nuqta and what is active (the half being recited), never body text. */
     accent: "#B8650C",
+    /** Saffron for words (links, labels): darker than `accent`, so small text reaches 4.5:1 on the page. */
+    accentInk: "#9B550A",
     /** A wash of saffron behind something picked out. */
     accentSoft: "#F1DFC6",
     line: "#E0D9CB",
@@ -36,6 +38,7 @@ export const palettes = {
     rest: "#ECE7DC",
     muted: "#B3B7C8",
     accent: "#E0A458",
+    accentInk: "#E0A458",
     accentSoft: "#3D2C18",
     line: "#2A3042",
     line2: "#3B4259",

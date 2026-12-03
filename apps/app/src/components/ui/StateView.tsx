@@ -16,8 +16,8 @@ export function StateView({ error, onRetry, message }: { error?: Error | undefin
         <>
           <Text style={[type.heading, { color: palette.fg }]}>{t(lang, "loadError")}</Text>
           {onRetry && (
-            <Pressable accessibilityRole="button" onPress={onRetry} style={[styles.btn, { borderColor: palette.accent }]}>
-              <Text style={[type.control, { color: palette.accent }]}>{t(lang, "retry")}</Text>
+            <Pressable accessibilityRole="button" onPress={onRetry} style={[styles.btn, { borderColor: palette.accentInk }]}>
+              <Text style={[type.control, { color: palette.accentInk }]}>{t(lang, "retry")}</Text>
             </Pressable>
           )}
         </>

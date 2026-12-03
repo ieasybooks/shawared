@@ -1,5 +1,6 @@
 import { createContext, use, useEffect, useRef, useState, type ReactNode } from "react";
-import { Animated, Easing, PanResponder, Platform, StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
+import { Animated, PanResponder, Platform, StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
+import { ease } from "../../lib/motion";
 import { useSettings } from "../../lib/settings";
 
 const native = Platform.OS !== "web";
@@ -43,7 +44,7 @@ export function Sheet({
     const animation = Animated.timing(shown, {
       toValue: open ? 1 : 0,
       duration: 340,
-      easing: Easing.bezier(0.2, 0.8, 0.2, 1),
+      easing: ease,
       useNativeDriver: native,
     });
     animation.start(({ finished }) => {
@@ -61,7 +62,7 @@ export function Sheet({
       onPanResponderMove: (_, g) => drag.setValue(Math.max(0, g.dy)),
       onPanResponderRelease: (_, g) => {
         if (g.dy > 60 || g.vy > 0.8) onCloseRef.current();
-        else Animated.spring(drag, { toValue: 0, useNativeDriver: native }).start();
+        else Animated.spring(drag, { toValue: 0, overshootClamping: true, useNativeDriver: native }).start();
       },
     }),
   ).current;

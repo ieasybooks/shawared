@@ -63,8 +63,8 @@ export function WordPeek() {
       </View>
       <Text style={[type.proseSmall, { color: palette.fg, textAlign: start }]}>{hit.note.meaning}</Text>
       <View style={styles.hint}>
-        <Icon name="notes" size={14} color={palette.accent} />
-        <Text style={[type.caption, { color: palette.accent }]}>{t(lang, "wordHint")}</Text>
+        <Icon name="notes" size={14} color={palette.accentInk} />
+        <Text style={[type.caption, { color: palette.accentInk }]}>{t(lang, "wordHint")}</Text>
       </View>
     </View>
   );

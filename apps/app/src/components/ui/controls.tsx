@@ -142,7 +142,7 @@ export function Chip({
 }) {
   const { palette } = useSettings();
   const type = useType();
-  const color = accent ? palette.accent : active || href ? palette.fg : palette.muted;
+  const color = accent ? palette.accentInk : active || href ? palette.fg : palette.muted;
   const text = <Text style={[type.label, { color }]}>{children}</Text>;
   const body =
     icon || lead ? (

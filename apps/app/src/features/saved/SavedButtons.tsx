@@ -6,6 +6,7 @@ import { Dialog } from "../../components/ui/Dialog";
 import { Dir } from "../../components/ui/Dir";
 import { Icon } from "../../components/ui/Icon";
 import { t } from "../../lib/i18n";
+import { ease } from "../../lib/motion";
 import { useSaved } from "./storage";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
@@ -32,14 +33,14 @@ export function FavouriteButton({
 }) {
   const { palette, lang } = useSettings();
   const on = useFavourite(kind, id);
-  // A heart filled by the reader pops; one that loads filled doesn't.
+  // A heart the reader fills grows into place, without a bounce; one that loads filled stays still.
   const pop = useRef(new Animated.Value(1)).current;
   const pressed = useRef(false);
   useEffect(() => {
     if (!on || !pressed.current) return;
     pressed.current = false;
-    pop.setValue(0.6);
-    Animated.spring(pop, { toValue: 1, friction: 4, tension: 160, useNativeDriver: Platform.OS !== "web" }).start();
+    pop.setValue(0.85);
+    Animated.timing(pop, { toValue: 1, duration: 180, easing: ease, useNativeDriver: Platform.OS !== "web" }).start();
   }, [on, pop]);
   return (
     <Animated.View style={{ transform: [{ scale: pop }] }}>
