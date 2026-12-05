@@ -2,6 +2,7 @@ import { SITE, themeOf, type Catalog, type CatalogPerson, type CatalogPoem, type
 import type { Metadata } from "expo-router/server";
 import { ABOUT, PRIVACY, SUPPORT, TERMS } from "../features/about/texts";
 import { abyatCount, METER_FEET, METER_IDS, meterName, poemsCount, rhymeName, t } from "../lib/i18n";
+import { CARD, CARD_ALT, cardPath } from "../lib/card";
 import { recordingsByReciter } from "../lib/counts";
 import { nameOf, poemsForMeter, poemsForRhyme, poemsForTheme, poemsWithIds } from "../lib/catalog";
 import { rhymeById, rhymeCounts } from "../lib/rhymes";
@@ -105,6 +106,15 @@ function clip(text: string, max = 180): string {
   return `${cut.slice(0, Math.max(cut.lastIndexOf(" "), max / 2)).replace(/[\s,.،؛:]+$/, "")}…`;
 }
 
+/** What a shared link to any page shows, large: the card in the page's language (lib/card). */
+const cardImage = (lang: UiLang) => ({
+  url: `${SITE}${cardPath(lang)}`,
+  width: CARD.width,
+  height: CARD.height,
+  type: "image/png",
+  alt: CARD_ALT[lang],
+});
+
 /** A page in both languages: its address, the other language's address, and its preview. */
 function describe(lang: UiLang, path: string, title: string, description: string, more: { type?: string; audio?: string } = {}): Metadata {
   const url = (l: UiLang) => `${SITE}${pathInLang(path, l)}`;
@@ -122,15 +132,24 @@ function describe(lang: UiLang, path: string, title: string, description: string
       type: more.type ?? "website",
       locale: lang === "ar" ? "ar_AR" : "en_US",
       alternateLocale: [other === "ar" ? "ar_AR" : "en_US"],
+      images: cardImage(lang),
       ...(more.audio ? { audio: { url: more.audio, type: "audio/mp4" } } : {}),
     },
-    twitter: { card: "summary", title, description },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 
 const titled = (lang: UiLang, ...parts: string[]) => [...parts, t(lang, "brand")].join(" · ");
 
-const notFound = (lang: UiLang): Metadata => ({ title: titled(lang, t(lang, "notFound")), robots: { index: false } });
+/** A page search engines leave out, with no description: its title, and the card. */
+const titleOnly = (lang: UiLang, title: string): Metadata => ({
+  title,
+  robots: { index: false },
+  openGraph: { title, images: cardImage(lang) },
+  twitter: { card: "summary_large_image" },
+});
+
+const notFound = (lang: UiLang): Metadata => titleOnly(lang, titled(lang, t(lang, "notFound")));
 
 /** Each page's title, description and preview. */
 export const pageMeta = {
@@ -167,7 +186,7 @@ export const pageMeta = {
     ...describe(lang, paths.library, titled(lang, t(lang, "library")), t(lang, "metaLibrary")),
     robots: { index: false },
   }),
-  playlist: (lang: UiLang): Metadata => ({ title: titled(lang, t(lang, "playlists")), robots: { index: false } }),
+  playlist: (lang: UiLang): Metadata => titleOnly(lang, titled(lang, t(lang, "playlists"))),
   // A phone leaves this page for its store as it loads (lib/stores): an address to share, not
   // a page for search engines. Link previews still read its title and description.
   app: (lang: UiLang): Metadata => ({

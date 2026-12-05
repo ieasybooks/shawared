@@ -43,8 +43,8 @@ test("a missing hashed file is a 404 that isn't cached", async ({ request }) => 
   expect(header(r, "cache-control")).toBe(REVALIDATE);
 });
 
-test("pages, loaders, published content and the sitemap are revalidated", async ({ request }) => {
-  for (const path of ["/", "/en", POEM, `/en${POEM}`, "/content/v1/catalog.json", "/sitemap.xml"]) {
+test("pages, loaders, published content, the sitemap and the link previews are revalidated", async ({ request }) => {
+  for (const path of ["/", "/en", POEM, `/en${POEM}`, "/content/v1/catalog.json", "/sitemap.xml", "/og-card-ar.png", "/og-card-en.png"]) {
     const r = await request.get(path);
     expect(r.status(), path).toBe(200);
     expect(header(r, "cache-control"), path).toBe(REVALIDATE);

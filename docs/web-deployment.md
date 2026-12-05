@@ -24,10 +24,16 @@ Expo names the files of packages under `node_modules/.bun` by their folders, wit
 - Font preloads. Expo preloads every face the app loads, on every page. A page keeps the preloads of the faces its markup draws with, inline or through a class it uses; the others (English on an Arabic page) load when the app asks for them, out of the way of those it needs and of the scripts.
 - `404.html`, the not-found page, which Cloudflare serves with a 404 for any unknown address.
 - `en.html`, the English home page, moved from `en/index.html`. Cloudflare serves `/x` from `x.html` but redirects it to `/x/` when the page is `x/index.html`, and the sitemap and the pages' canonical links name `/en`.
-- `_headers`. Files whose names carry their content's hash (`_expo/static`, `assets`) are cached for a year as immutable, each by its own rule: a rule with `*` would also mark the 404 page served for a missing one immutable. It fails the build if a file there has no hash, or if the rules pass Cloudflare's 100. Loaders (`_expo/loaders`) are served as JSON, and so is Apple's app-links file, `/.well-known/apple-app-site-association`, which has no extension. Everything else (pages, loaders, `content/`, the sitemap) keeps Cloudflare's `public, max-age=0, must-revalidate`, so a deploy shows at once.
+- `_headers`. Files whose names carry their content's hash (`_expo/static`, `assets`) are cached for a year as immutable, each by its own rule: a rule with `*` would also mark the 404 page served for a missing one immutable. It fails the build if a file there has no hash, or if the rules pass Cloudflare's 100. Loaders (`_expo/loaders`) are served as JSON, and so is Apple's app-links file, `/.well-known/apple-app-site-association`, which has no extension. Everything else (pages, loaders, `content/`, the sitemap, the link previews) keeps Cloudflare's `public, max-age=0, must-revalidate`, so a deploy shows at once.
 - For the release build, a check that the export holds no audio and that every page's `og:audio` points at `audio.shawared.com`.
 
 `tests/hosting.spec.ts` checks each kind of file's status, type and caching, including names with `+`, `[id]` and `@`, a missing hashed file and an unknown page, and that every address in the sitemap and every file a page loads, its fonts included, answers without a redirect.
+
+## Link previews
+
+A link to any page shows a large picture in chats and social apps: the card in the page's language, `apps/app/public/og-card-ar.png` or `og-card-en.png`, at 1200x630. `server/pages.ts` names it on every page (`og:image` with its size, type and alt text, and `twitter:card` `summary_large_image`), and a poem's page keeps its recording (`og:audio`) beside it. `lib/card.ts` holds the card's size, addresses and alt texts.
+
+`scripts/og-card.ts` draws both cards in Chrome with the app's fonts. Shawared's cover tile sits in the caesura of the bayt the name comes from, al-Mutanabbi's «أنام ملء جفوني عن شواردها», read from its poem (`wa-harra-qalbah`, bayt 17) and set to one measure with kashida as the app sets it; شواردها is in saffron. The English card has "SHAWARED" under the wordmark and the bayt's translation under the tile. Chat apps that crop a preview to a square keep the tile. Run it after changing the tile, the palette or the bayt, and commit the two PNGs: `scripts/og-card.test.ts` checks their size and that they're opaque, and `tests/previews.spec.ts` that pages name them and the site serves them.
 
 ## App links
 
