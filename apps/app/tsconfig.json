@@ -2,7 +2,10 @@
   "extends": ["expo/tsconfig.base", "../../tsconfig.base.json"],
   "compilerOptions": {
     "jsx": "react-jsx",
-    "lib": ["ESNext", "DOM", "DOM.Iterable"]
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    // view-shot's "react-native" export is its TypeScript source, which the stricter rules here
+    // reject; check against its published declarations instead.
+    "paths": { "react-native-view-shot": ["./node_modules/react-native-view-shot/lib/index.d.ts"] }
   },
   "include": ["src/**/*.ts", "src/**/*.tsx"]
 }
