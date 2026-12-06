@@ -78,20 +78,68 @@ test("with translations each half carries its own, and the image holds four", as
   await expect(page.getByText("4 of 4 verses").filter({ visible: true })).toBeVisible();
   await page.getByRole("button", { name: "Next", exact: true }).click();
   expect(await imageSize(page)).toEqual({ width: 1080, height: 1920 });
+  const card = page.getByTestId("share-card");
+  for (const line of ["Buthayna said, when she saw", "streaks of red in my hair:", "in the nights we spent at Dhu Jahwar,"])
+    await expect(card.getByText(line, { exact: true })).toHaveCount(1);
 });
 
-test("a browser that can't share files downloads the image instead", async ({ page }) => {
+/** Makes the browser able to share files or not; `share` records what it was given, or backs out. */
+async function webShare(page: Page, can: "none" | "share" | "abort") {
+  await page.addInitScript((can) => {
+    const shared: string[] = [];
+    Object.assign(window, { shared });
+    Object.defineProperty(navigator, "canShare", { configurable: true, value: () => can !== "none" });
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: async (data: ShareData) => {
+        if (can === "abort") throw new DOMException("The share was cancelled", "AbortError");
+        shared.push(...(data.files ?? []).map((f) => f.name));
+      },
+    });
+  }, can);
+}
+
+async function pickAndShow(page: Page, abyat: number[]) {
   await open(page);
   await pressPoemAction(page, "مشاركة الأبيات");
-  await bayt(page, 1).click();
+  for (const n of abyat) await bayt(page, n).click();
   await page.getByRole("button", { name: "التالي", exact: true }).click();
   await imageSize(page);
-  const canShare = await page.evaluate(
-    () => typeof navigator.canShare === "function" && navigator.canShare({ files: [new File([], "x.png", { type: "image/png" })] }),
-  );
-  await expect(page.getByRole("dialog").getByRole("button", { name: "مشاركة", exact: true })).toHaveCount(canShare ? 1 : 0);
-  const [file] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "تنزيل", exact: true }).click()]);
+}
+
+test("where the browser can't share files, the image is copied or downloaded", async ({ page }) => {
+  await webShare(page, "none");
+  await pickAndShow(page, [1]);
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByRole("button", { name: "مشاركة", exact: true })).toHaveCount(0);
+  const [file] = await Promise.all([page.waitForEvent("download"), dialog.getByRole("button", { name: "تنزيل", exact: true }).click()]);
   expect(file.suggestedFilename()).toBe("shawared-taqulu-buthaynatu-1.png");
+});
+
+test("shared through the browser, the reader is back on the poem", async ({ page }) => {
+  await webShare(page, "share");
+  await pickAndShow(page, [1, 3]);
+  await page.getByRole("dialog").getByRole("button", { name: "مشاركة", exact: true }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.getByRole("checkbox")).toHaveCount(0);
+  expect(await page.evaluate(() => (window as unknown as { shared: string[] }).shared)).toEqual(["shawared-taqulu-buthaynatu-1-3.png"]);
+});
+
+test("backing out of the browser's share sheet keeps the image open", async ({ page }) => {
+  await webShare(page, "abort");
+  await pickAndShow(page, [2]);
+  await page.getByRole("dialog").getByRole("button", { name: "مشاركة", exact: true }).click();
+  await expect(page.getByRole("dialog").locator("img")).toBeVisible();
+  await expect(page.getByRole("dialog").getByRole("button", { name: "مشاركة", exact: true })).toBeEnabled();
+});
+
+test("a bayt is picked with Space too, without playing or pausing the recitation", async ({ page }) => {
+  await open(page);
+  await pressPoemAction(page, "مشاركة الأبيات");
+  await bayt(page, 2).focus();
+  await page.keyboard.press("Space");
+  await expect(bayt(page, 2)).toBeChecked();
+  expect(await page.evaluate(() => navigator.mediaSession.playbackState)).not.toBe("playing");
 });
 
 test("Escape puts the image away, then stops the picking", async ({ page }) => {
