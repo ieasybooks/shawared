@@ -130,6 +130,17 @@ for (const lang of ["ar", "en"] as const) {
       await expectNoOverlap(page, "the introduction, from its chip");
     });
 
+    test("picking abyat to share, and their image", async ({ page }) => {
+      await page.goto(at(lang, POEM));
+      await pressPoemAction(page, lang === "ar" ? "مشاركة الأبيات" : "Share verses");
+      for (const n of [1, 2])
+        await page.getByRole("checkbox", { name: lang === "ar" ? `البيت ${"٠١٢٣٤٥٦٧٨٩"[n]}` : `Verse ${n}`, exact: true }).click();
+      await expectNoOverlap(page, "two abyat picked");
+      await page.getByRole("button", { name: lang === "ar" ? "التالي" : "Next", exact: true }).click();
+      await expect(page.getByRole("dialog").locator("img").first()).toBeVisible({ timeout: 20_000 });
+      await expectNoOverlap(page, "the image of two abyat");
+    });
+
     for (const path of [
       "/poets",
       "/poets/jamil-buthayna",
