@@ -1,3 +1,4 @@
+import type { PoemBundle, UiLang } from "@shawared/contracts";
 import { palettes, tile } from "@shawared/design";
 import { useRef, useState, type Ref } from "react";
 import { StyleSheet, Text, View, type HostInstance, type TextStyle } from "react-native";
@@ -18,6 +19,12 @@ export const CARD_SCALE = 2;
 /** 60 pixels in the image: a little larger than the poem page on a phone the image fills. */
 const VERSE_MAX = 30;
 const VERSE_MIN = 22;
+
+/** The poem's title as the image names it: its translation on English pages when it has one, else the Arabic in «». */
+export function imageTitle(bundle: PoemBundle, lang: UiLang): { text: string; arabic: boolean } {
+  const translated = lang === "en" ? bundle.sources.find((s) => s.title)?.title : undefined;
+  return translated ? { text: translated, arabic: false } : { text: `«${bundle.poem.title}»`, arabic: true };
+}
 
 /** The card's size in pixels, by shape. */
 export const imageSize = (shape: Shape) => ({
@@ -46,7 +53,7 @@ export function ShareCard({
   ref: Ref<HostInstance>;
   onReady: () => void;
 }) {
-  const { bundle, ordered, sources } = useListening();
+  const { bundle, ordered } = useListening();
   const { lang, start } = useSettings();
   const type = useType();
   const [size, setSize] = useState(VERSE_MAX);
@@ -65,7 +72,7 @@ export function ShareCard({
 
   const { verse, translation } = shareVerseType(size);
   const { poem, poet } = bundle;
-  const title = lang === "en" ? sources.find((s) => s.title)?.title : undefined;
+  const title = imageTitle(bundle, lang);
   const ink = palettes.day;
   const verseStyle: TextStyle = { ...verse, color: ink.fg };
   const trStyle: TextStyle = { ...translation, color: ink.muted, textAlign: "center", writingDirection: "ltr" };
@@ -130,8 +137,8 @@ export function ShareCard({
       </View>
       <Dir dir={lang === "ar" ? "rtl" : "ltr"} style={[styles.foot, { borderTopColor: ink.line }]}>
         <View style={styles.who}>
-          <Text numberOfLines={2} style={[title ? type.shareTitle : typeFor("ar").shareTitle, { color: ink.fg, textAlign: start }]}>
-            {title ?? `«${poem.title}»`}
+          <Text numberOfLines={2} style={[(title.arabic ? typeFor("ar") : type).shareTitle, { color: ink.fg, textAlign: start }]}>
+            {title.text}
           </Text>
           <Text numberOfLines={1} style={[type.sharePoet, { color: ink.muted, textAlign: start }]}>
             {poet.name}

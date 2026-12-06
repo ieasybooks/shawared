@@ -11,7 +11,7 @@ import { useType } from "../../lib/type";
 import { useListening } from "../listening/state";
 import { copyImage, downloadImage, imageActions, makeImage, releaseImage, shareImage, type CardImage } from "./image";
 import { ASPECT } from "./selection";
-import { imageSize, ShareCard } from "./ShareCard";
+import { imageSize, imageTitle, ShareCard } from "./ShareCard";
 import { useShare } from "./state";
 
 /** Around the image: the sheet's head, its buttons and margins, so the image takes what's left. */
@@ -45,6 +45,7 @@ function Preview({ picked }: { picked: number[] }) {
   const [room, setRoom] = useState<{ w: number; h: number } | null>(null);
   const size = imageSize(share.shape);
   const name = `shawared-${bundle.poem.id}-${picked.join("-")}.png`;
+  const about = `${abyatCount(picked.length, lang)} · ${imageTitle(bundle, lang).text}`;
 
   const make = () => {
     setFailed(false);
@@ -97,7 +98,7 @@ function Preview({ picked }: { picked: number[] }) {
                 <Text style={[type.bodyStrong, { color: palette.fg, textAlign: start }]}>{t(lang, "imageOf")}</Text>
               </View>
               <Text numberOfLines={1} style={[type.caption, { color: palette.muted, textAlign: start }]}>
-                {`${abyatCount(picked.length, lang)} · «${bundle.poem.title}»`}
+                {about}
               </Text>
             </View>
             <IconButton icon="close" label={t(lang, "close")} onPress={share.hide} size={40} iconSize={18} />
@@ -105,11 +106,7 @@ function Preview({ picked }: { picked: number[] }) {
           {shown !== null && (
             <View style={[styles.frame, { width: shown, height: shown * aspect, borderColor: palette.line, backgroundColor: palette.bg }]}>
               {image ? (
-                <Image
-                  source={{ uri: image.uri }}
-                  accessibilityLabel={`${abyatCount(picked.length, lang)} · «${bundle.poem.title}»`}
-                  style={StyleSheet.absoluteFill}
-                />
+                <Image source={{ uri: image.uri }} accessibilityLabel={about} style={StyleSheet.absoluteFill} />
               ) : (
                 <View style={styles.waiting}>
                   <Text style={[type.label, { color: palette.muted, textAlign: "center" }]}>

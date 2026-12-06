@@ -80,7 +80,7 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
         (pair || sentence) && styles.baytTr,
         isCurrent && { backgroundColor: palette.raise, borderColor: palette.line },
         isPinned && !isCurrent && { backgroundColor: palette.fold, borderColor: palette.line },
-        picked && { backgroundColor: `${palette.accent}14`, borderColor: `${palette.accent}59` },
+        picked && { backgroundColor: palette.fold, borderColor: palette.line },
         left && styles.left,
       ]}
     >
