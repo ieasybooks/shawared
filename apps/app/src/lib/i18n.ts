@@ -132,6 +132,21 @@ const ar = {
   removeFav: "أزل من المفضّلة",
   favourite: "في المفضّلة",
   addToPlaylist: "أضف إلى قائمة",
+  more: "المزيد",
+  shareVerses: "مشاركة الأبيات",
+  shareBayt: "شارك هذا البيت",
+  pickUpTo: "اختر حتى {n} أبيات",
+  imageFull: "هذا أقصى ما تتّسع له الصورة",
+  nextStep: "التالي",
+  imageOf: "صورة الأبيات",
+  share: "مشاركة",
+  copyImage: "نسخ الصورة",
+  imageCopied: "نُسخت الصورة",
+  copyFailed: "تعذّر نسخ الصورة",
+  shareFailed: "تعذّرت المشاركة",
+  downloadImage: "تنزيل",
+  makingImage: "جارٍ تحضير الصورة",
+  imageFailed: "تعذّر تحضير الصورة",
   newPlaylist: "قائمة جديدة",
   playlistName: "اسم القائمة",
   untitled: "قائمة بلا اسم",
@@ -151,13 +166,11 @@ const ar = {
   movedTo: "«{title}» في الموضع {n} من {count}",
   removeFromPlaylist: "أزل من القائمة",
   download: "نزّل للاستماع دون اتصال",
-  downloading: "جارٍ التنزيل",
-  downloadingPct: "جارٍ التنزيل، {p}٪",
   stopDownload: "أوقف التنزيل",
-  downloaded: "منزّلة للاستماع دون اتصال",
+  stopDownloadAt: "أوقف التنزيل ({p}٪)",
   removeDownload: "احذف التنزيل",
   removeDownloadAsk: "أتحذف تنزيل «{title}»؟ ستحتاج بعدها إلى اتصال لتسمعها.",
-  libraryEmpty: "احفظ هنا ما تحب: اضغط القلب في صفحة قصيدة أو شاعر أو مُلقٍ، وأنشئ قوائم تسمع فيها القصائد بالترتيب الذي تريد.",
+  libraryEmpty: "احفظ هنا ما تحب: أضفه إلى المفضّلة من صفحة القصيدة أو الشاعر أو المُلقي، وأنشئ قوائم تسمع فيها القصائد بالترتيب الذي تريد.",
   playlistEmpty: "القائمة فارغة. أضف إليها قصائد من صفحاتها، بزر «أضف إلى قائمة».",
   playlistMissing: "لم نجد هذه القائمة على هذا الجهاز.",
   savedApp: "يُحفظ هذا على جهازك وحده.",
@@ -305,6 +318,21 @@ const en: Record<StringKey, string> = {
   removeFav: "Remove from favorites",
   favourite: "In favorites",
   addToPlaylist: "Add to a playlist",
+  more: "More",
+  shareVerses: "Share verses",
+  shareBayt: "Share this verse",
+  pickUpTo: "Pick up to {n} verses",
+  imageFull: "That's all the image holds",
+  nextStep: "Next",
+  imageOf: "Image of the verses",
+  share: "Share",
+  copyImage: "Copy image",
+  imageCopied: "Image copied",
+  copyFailed: "Couldn't copy the image",
+  shareFailed: "Couldn't share",
+  downloadImage: "Download",
+  makingImage: "Making the image",
+  imageFailed: "Couldn't make the image",
   newPlaylist: "New playlist",
   playlistName: "Playlist name",
   untitled: "Untitled playlist",
@@ -324,14 +352,12 @@ const en: Record<StringKey, string> = {
   movedTo: "“{title}” is {n} of {count}",
   removeFromPlaylist: "Remove from playlist",
   download: "Download for offline listening",
-  downloading: "Downloading",
-  downloadingPct: "Downloading, {p}%",
   stopDownload: "Stop downloading",
-  downloaded: "Downloaded for offline listening",
+  stopDownloadAt: "Stop downloading ({p}%)",
   removeDownload: "Remove download",
   removeDownloadAsk: "Remove the download of “{title}”? You'll need a connection to hear it again.",
   libraryEmpty:
-    "Keep what you love here: tap the heart on a poem's, poet's or reciter's page, and make playlists to hear poems in the order you like.",
+    "Keep what you love here: add it to your favorites from the poem's, poet's or reciter's page, and make playlists to hear poems in the order you like.",
   playlistEmpty: "This playlist is empty. Add poems to it from their pages, with “Add to a playlist”.",
   playlistMissing: "We couldn't find this playlist on this device.",
   savedApp: "This is saved on this device only.",
@@ -374,7 +400,11 @@ export function abyatCount(n: number, lang: UiLang) {
   return `${digits(n, lang)} بيتًا`;
 }
 
-/** "١٫٢٥×", "1.25×": a playback speed. */
+/** "٣ أبيات من ٥", "3 of 5 verses": how many abyat are picked for an image. */
+export function pickedOf(n: number, limit: number, lang: UiLang) {
+  if (lang === "en") return `${n} of ${limit} verses`;
+  return `${abyatCount(n, lang)} من ${digits(limit, lang)}`;
+}
 
 /** "٤٫٢ ميغابايت", "4.2 MB": a download's size. */
 export function sizeOf(bytes: number, lang: UiLang) {

@@ -7,11 +7,12 @@ import { Dir } from "../../components/ui/Dir";
 import { Half } from "../../components/ui/Measure";
 import { t } from "../../lib/i18n";
 import { ease } from "../../lib/motion";
-import { Only, useLayout } from "../../lib/responsive";
+import { isWide, Only, useLayout } from "../../lib/responsive";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { useReveal } from "./PanelScroll";
 import { RecordingLink } from "./RecordingLink";
+import { useShare } from "../share/state";
 import { useCurrentLine, useInterlude } from "./playback";
 import { useCurrentBayt, useListening, usePanel } from "./state";
 
@@ -36,6 +37,7 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
   const live = view === n && n === current && line >= 0 && !interlude;
   const liveHalf = live ? (playback.track.lines[line]?.half ?? null) : null;
   const focused = focus ? words.get(focus)?.address : undefined;
+  const share = useShare();
 
   const fade = useRef(new Animated.Value(1)).current;
   const key = `${view}|${source?.id ?? ""}|${lang}`;
@@ -66,6 +68,19 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
             <Nuqta />
             <Text style={[type.label, { color: palette.accentInk }]}>{t(lang, "nowPlaying")}</Text>
           </Pressable>
+        )}
+        {view !== "intro" && (
+          <IconButton
+            icon="share"
+            label={t(lang, "shareBayt")}
+            onPress={() => {
+              // On phones the sheet makes way for the verses, to pick more of them.
+              if (!isWide()) onCollapse?.();
+              share.start(view);
+            }}
+            size={36}
+            iconSize={20}
+          />
         )}
         {onCollapse && (
           <Only on="phone">

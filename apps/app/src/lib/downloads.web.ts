@@ -12,7 +12,7 @@ export const useDownloads = <S>(select: (state: Downloads) => S): S => select(em
 export const useDownload = (_key: string | undefined): { done: boolean; progress: number | null } => ({ done: false, progress: null });
 export const localAudio = (_key: string): string | null => null;
 export const artworkUrl = () => ARTWORK_URL;
-export const download = async (_poemId: string, _key: string, _langs: readonly string[]) => false;
+export const download = async (_poemId: string, _key: string) => false;
 export function cancel(_key: string) {}
 export function remove(_key: string) {}
 export async function refreshDownloads(_catalog: Catalog) {}

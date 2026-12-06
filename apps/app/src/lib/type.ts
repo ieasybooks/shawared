@@ -56,7 +56,17 @@ function roles(lang: UiLang) {
     // The wordmark.
     wordmark: textBox("display", 32, script),
     wordmarkSmall: textBox("display", 21, script),
+
+    // The foot of an image of abyat (features/share), drawn 540 wide for a 1080px picture.
+    shareTitle: en ? textBox("translation", 18, "latin", 1.3) : textBox("verseBold", 18, "ar", 1.7),
+    sharePoet: textBox("ui", 13, script),
+    shareSite: textBox("ui", 12, "latin"),
   };
+}
+
+/** The abyat of a shared image at `size`, the largest that fits it, and their translations at half. */
+export function shareVerseType(size: number) {
+  return { verse: textBox("verse", size, "ar", 2.05), translation: textBox("translation", Math.round(size / 2), "latin", 1.43) };
 }
 
 /** The font size of `verseLine`, for what is sized from it (lib/responsive's `scale`). */

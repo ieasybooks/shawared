@@ -1,4 +1,4 @@
 {
-  "ios": { "CFBundleDisplayName": "شوارد" },
+  "ios": { "CFBundleDisplayName": "شوارد", "NSPhotoLibraryAddUsageDescription": "لتحفظ صور الأبيات في مكتبة صورك." },
   "android": { "app_name": "شوارد" }
 }
