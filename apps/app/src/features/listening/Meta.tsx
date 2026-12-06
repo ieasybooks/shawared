@@ -3,7 +3,6 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Chip, IconButton, type PressState, TogglePill } from "../../components/ui/controls";
 import { Icon } from "../../components/ui/Icon";
 import { TextLink } from "../../components/ui/TextLink";
-import { catalogNow } from "../../lib/content";
 import { meterName, rhymeName, t } from "../../lib/i18n";
 import { Only, responsive, useLayout } from "../../lib/responsive";
 import { rhymeFor } from "../../lib/rhymes";
@@ -47,12 +46,7 @@ export function Meta() {
   const meter = meterName(poem.meter, lang);
   const rhyme = rhymeFor(poem.rawiy);
   const enTitle = lang === "en" ? sources.find((s) => s.title)?.title : undefined;
-  const download = {
-    id: poem.id,
-    title: poem.title,
-    audio: recitation.audio,
-    langs: catalogNow()?.poems.find((p) => p.id === poem.id)?.langs ?? ["ar", "en"],
-  };
+  const download = { id: poem.id, title: poem.title, audio: recitation.audio };
   return (
     <View style={layout.style(sized.meta)}>
       <View style={styles.head}>

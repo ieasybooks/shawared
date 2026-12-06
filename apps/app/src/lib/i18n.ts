@@ -152,10 +152,8 @@ const ar = {
   movedTo: "«{title}» في الموضع {n} من {count}",
   removeFromPlaylist: "أزل من القائمة",
   download: "نزّل للاستماع دون اتصال",
-  downloading: "جارٍ التنزيل",
-  downloadingPct: "جارٍ التنزيل، {p}٪",
   stopDownload: "أوقف التنزيل",
-  downloaded: "منزّلة للاستماع دون اتصال",
+  stopDownloadAt: "أوقف التنزيل ({p}٪)",
   removeDownload: "احذف التنزيل",
   removeDownloadAsk: "أتحذف تنزيل «{title}»؟ ستحتاج بعدها إلى اتصال لتسمعها.",
   libraryEmpty: "احفظ هنا ما تحب: اضغط القلب في صفحة قصيدة أو شاعر أو مُلقٍ، وأنشئ قوائم تسمع فيها القصائد بالترتيب الذي تريد.",
@@ -326,10 +324,8 @@ const en: Record<StringKey, string> = {
   movedTo: "“{title}” is {n} of {count}",
   removeFromPlaylist: "Remove from playlist",
   download: "Download for offline listening",
-  downloading: "Downloading",
-  downloadingPct: "Downloading, {p}%",
   stopDownload: "Stop downloading",
-  downloaded: "Downloaded for offline listening",
+  stopDownloadAt: "Stop downloading ({p}%)",
   removeDownload: "Remove download",
   removeDownloadAsk: "Remove the download of “{title}”? You'll need a connection to hear it again.",
   libraryEmpty:
@@ -375,8 +371,6 @@ export function abyatCount(n: number, lang: UiLang) {
   if (n <= 10) return `${digits(n, lang)} أبيات`;
   return `${digits(n, lang)} بيتًا`;
 }
-
-/** "١٫٢٥×", "1.25×": a playback speed. */
 
 /** "٤٫٢ ميغابايت", "4.2 MB": a download's size. */
 export function sizeOf(bytes: number, lang: UiLang) {

@@ -8,8 +8,7 @@ import { canDownload, cancel, download, remove, useDownload } from "../../lib/do
 import { t } from "../../lib/i18n";
 import { useSettings } from "../../lib/settings";
 
-/** A poem, its recording's audio key, and the languages its text comes in. */
-export type DownloadablePoem = { id: string; title: string; audio: string | undefined; langs: readonly string[] };
+export type DownloadablePoem = { id: string; title: string; audio: string | undefined };
 
 export type DownloadControl = {
   /** How far a download under way got (0 to 1, -1 before its size is known), or null. */
@@ -48,7 +47,7 @@ export function useDownloadControl(poem: DownloadablePoem): DownloadControl | nu
       progress,
       done,
       icon: "close",
-      label: progress >= 0 ? t(lang, "downloadingPct", { p: Math.round(progress * 100) }) : t(lang, "downloading"),
+      label: progress >= 0 ? t(lang, "stopDownloadAt", { p: Math.round(progress * 100) }) : t(lang, "stopDownload"),
       press: () => cancel(key),
       dialog,
     };
@@ -57,13 +56,13 @@ export function useDownloadControl(poem: DownloadablePoem): DownloadControl | nu
     done,
     icon: done ? "downloaded" : "download",
     label: t(lang, done ? "removeDownload" : "download"),
-    press: () => (done ? setAsking(true) : void download(poem.id, key, poem.langs)),
+    press: () => (done ? setAsking(true) : void download(poem.id, key)),
     dialog,
   };
 }
 
 /** The download control as a button, ringed with its progress while it downloads. */
-export function DownloadButton({ poem, size = 38, iconSize = 21 }: { poem: DownloadablePoem; size?: number; iconSize?: number }) {
+export function DownloadButton({ poem, size, iconSize }: { poem: DownloadablePoem; size: number; iconSize: number }) {
   const { palette } = useSettings();
   const control = useDownloadControl(poem);
   if (!control) return null;
@@ -79,15 +78,16 @@ export function DownloadButton({ poem, size = 38, iconSize = 21 }: { poem: Downl
         iconSize={downloading ? iconSize * 0.7 : iconSize}
         color={control.done ? palette.accent : palette.muted}
       />
-      {downloading && <ProgressRing size={size} progress={control.progress!} />}
+      <ProgressRing size={size} progress={control.progress} />
       {control.dialog}
     </View>
   );
 }
 
-/** A ring around a round button, filled as far as a download got; a quarter while its size is unknown. */
-export function ProgressRing({ size, progress }: { size: number; progress: number }) {
+/** A ring around a round button, filled as far as a download got; a quarter while its size is unknown; nothing without one. */
+export function ProgressRing({ size, progress }: { size: number; progress: number | null }) {
   const { palette } = useSettings();
+  if (progress === null) return null;
   const r = size / 2 - 3;
   const c = 2 * Math.PI * r;
   const shown = progress >= 0 ? progress : 0.25;
