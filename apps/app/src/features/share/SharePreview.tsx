@@ -78,7 +78,7 @@ function Preview({ picked }: { picked: number[] }) {
           style={[StyleSheet.absoluteFill, { backgroundColor: palette.shadow }]}
         />
         <View style={styles.offstage} pointerEvents="none">
-          <ShareCard ref={card} picked={picked} shape={share.shape} translated={share.translated} onReady={make} />
+          <ShareCard ref={card} picked={picked} shape={share.shape} onReady={make} />
         </View>
         <Dir
           dir={rtl ? "rtl" : "ltr"}

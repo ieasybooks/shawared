@@ -15,7 +15,7 @@ import { FavouriteButton, PlaylistMenu } from "../saved/SavedButtons";
 import { useShare } from "../share/state";
 import { usePlaying } from "./playback";
 import { PoemMenu } from "./PoemMenu";
-import { useListening } from "./state";
+import { translatedTitle, useListening } from "./state";
 
 const ACTION_SIZE = 44;
 
@@ -47,7 +47,7 @@ export function Meta() {
   const primary = poem.themes?.[0];
   const meter = meterName(poem.meter, lang);
   const rhyme = rhymeFor(poem.rawiy);
-  const enTitle = lang === "en" ? sources.find((s) => s.title)?.title : undefined;
+  const enTitle = translatedTitle(sources, lang);
   const download = { id: poem.id, title: poem.title, audio: recitation.audio };
   return (
     <View style={layout.style(sized.meta)}>

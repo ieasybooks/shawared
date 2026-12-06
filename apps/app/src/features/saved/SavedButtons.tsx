@@ -77,7 +77,13 @@ export function PlaylistMenu({ poemId, size, iconSize }: { poemId: string; size:
   const [naming, setNaming] = useState(false);
   return (
     <>
-      <MenuButton icon="listAdd" label={t(lang, "addToPlaylist")} size={size} iconSize={iconSize} color={inAny ? palette.accent : palette.muted}>
+      <MenuButton
+        icon="listAdd"
+        label={t(lang, "addToPlaylist")}
+        size={size}
+        iconSize={iconSize}
+        color={inAny ? palette.accent : palette.muted}
+      >
         <PlaylistChoices poemId={poemId} onNew={() => setNaming(true)} />
       </MenuButton>
       <NewPlaylistDialog open={naming} poems={[poemId]} onClose={() => setNaming(false)} />

@@ -5,8 +5,8 @@ import { inputAlign } from "../../lib/align";
 import { t } from "../../lib/i18n";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
+import { Button } from "./controls";
 import { Dir } from "./Dir";
-import type { PressState } from "./controls";
 
 /**
  * A question over the page: a title, a line of explanation or a name to type, and two
@@ -80,31 +80,12 @@ export function Dialog({
             />
           )}
           <View style={styles.buttons}>
-            <DialogButton label={t(lang, "cancel")} onPress={onClose} />
-            <DialogButton label={confirm} onPress={submit} strong />
+            <Button label={t(lang, "cancel")} onPress={onClose} />
+            <Button label={confirm} onPress={submit} strong />
           </View>
         </Dir>
       </View>
     </Modal>
-  );
-}
-
-function DialogButton({ label, onPress, strong }: { label: string; onPress: () => void; strong?: boolean }) {
-  const { palette } = useSettings();
-  const type = useType();
-  const fill = strong ? palette.fg : "transparent";
-  return (
-    <Pressable
-      accessibilityRole="button"
-      onPress={onPress}
-      style={(s: PressState) => [
-        styles.button,
-        { backgroundColor: fill, borderColor: strong ? fill : palette.line },
-        !strong && (s.hovered || s.pressed) && { backgroundColor: palette.fold },
-      ]}
-    >
-      <Text style={[strong ? type.controlStrong : type.control, { color: strong ? palette.bg : palette.fg }]}>{label}</Text>
-    </Pressable>
   );
 }
 
@@ -124,5 +105,4 @@ const styles = StyleSheet.create({
   },
   input: { borderWidth: 1, borderRadius: 12, paddingHorizontal: space.l, paddingVertical: space.m, outlineStyle: "none" } as object,
   buttons: { flexDirection: "row", justifyContent: "flex-end", gap: space.s, paddingTop: space.xs },
-  button: { minHeight: 40, justifyContent: "center", borderWidth: 1, borderRadius: 999, paddingHorizontal: space.l },
 });

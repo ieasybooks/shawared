@@ -1,4 +1,4 @@
-import type { PoemBundle, PublishedBayt, PublishedRecitation, PublishedSource } from "@shawared/contracts";
+import type { PoemBundle, PublishedBayt, PublishedRecitation, PublishedSource, UiLang } from "@shawared/contracts";
 import { startOfBayt, wordIndex, type WordHit } from "@shawared/listening";
 import { useFocusEffect } from "expo-router";
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from "react";
@@ -47,6 +47,17 @@ type ListeningValue = {
 };
 
 const Ctx = createContext<ListeningValue | null>(null);
+
+/** A bayt's translation, from the first source with one: half by half (`pair`), or one sentence. */
+export function translationOf(sources: readonly PublishedSource[], n: number) {
+  const tr = sources.find((s) => s.abyat[n]?.translation)?.abyat[n]?.translation;
+  return { pair: Array.isArray(tr) ? tr : null, sentence: typeof tr === "string" ? tr : null };
+}
+
+/** The poem's title translated into the reader's language, where it has one. Arabic needs none. */
+export function translatedTitle(sources: readonly PublishedSource[], lang: UiLang): string | undefined {
+  return lang === "ar" ? undefined : sources.find((s) => s.title)?.title;
+}
 
 export function ListeningProvider({
   bundle,

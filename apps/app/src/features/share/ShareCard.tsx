@@ -1,59 +1,54 @@
 import type { PoemBundle, UiLang } from "@shawared/contracts";
-import { palettes, tile } from "@shawared/design";
+import { palettes } from "@shawared/design";
 import { useRef, useState, type Ref } from "react";
 import { StyleSheet, Text, View, type HostInstance, type TextStyle } from "react-native";
 import { Nuqta } from "../../components/ui/controls";
 import { Dir } from "../../components/ui/Dir";
-import { CoverTile } from "../../components/ui/Girih";
-import { TilePattern } from "../../components/ui/girihPattern";
+import { CoverTile, GirihStrip } from "../../components/ui/Girih";
 import { Icon } from "../../components/ui/Icon";
-import { Measure, shownWords } from "../../components/ui/Measure";
+import { Half } from "../../components/ui/Measure";
 import { useSettings } from "../../lib/settings";
 import { shareVerseType, typeFor, useType } from "../../lib/type";
-import { useListening } from "../listening/state";
+import { translatedTitle, translationOf, useListening } from "../listening/state";
 import { ASPECT, withGaps, type Shape } from "./selection";
 
 /** The image is drawn this wide and saved at twice that, 1080 pixels, the width the apps share at. */
-export const CARD_WIDTH = 540;
-export const CARD_SCALE = 2;
+const CARD_WIDTH = 540;
+const CARD_SCALE = 2;
 /** 60 pixels in the image: a little larger than the poem page on a phone the image fills. */
 const VERSE_MAX = 30;
 const VERSE_MIN = 22;
+const NO_TRANSLATION = { pair: null, sentence: null };
 
-/** The poem's title as the image names it: its translation on English pages when it has one, else the Arabic in «». */
+/** The poem's title as the image names it: translated where the reader's language has it, else the Arabic in «». */
 export function imageTitle(bundle: PoemBundle, lang: UiLang): { text: string; arabic: boolean } {
-  const translated = lang === "en" ? bundle.sources.find((s) => s.title)?.title : undefined;
+  const translated = translatedTitle(bundle.sources, lang);
   return translated ? { text: translated, arabic: false } : { text: `«${bundle.poem.title}»`, arabic: true };
 }
 
-/** The card's size in pixels, by shape. */
 export const imageSize = (shape: Shape) => ({
   width: CARD_WIDTH * CARD_SCALE,
   height: Math.round(CARD_WIDTH * ASPECT[shape]) * CARD_SCALE,
 });
 
 /**
- * The picture of the picked abyat, always on the day's paper: each set to the poem's measure
- * with its kashida, as on the page, the sadr at the start and the ajuz at the end; a rhombus
- * between abyat that follow each other and ⋯ where some are left out; translations under the
- * halves when the page shows them. Under them the poem's title and poet, and the site with the
- * cover tile. The verses take the largest size up to VERSE_MAX that fits the shape; `onReady`
- * says when they have it.
+ * The picture of the picked abyat, drawn as the page draws them, with their translations when
+ * the page shows them, always on the day's paper and at its own size whatever the system's text
+ * size. The verses take the largest size up to VERSE_MAX that fits the shape; `onReady` says when
+ * they have it.
  */
 export function ShareCard({
   picked,
   shape,
-  translated,
   ref,
   onReady,
 }: {
-  picked: number[];
+  picked: readonly number[];
   shape: Shape;
-  translated: boolean;
   ref: Ref<HostInstance>;
   onReady: () => void;
 }) {
-  const { bundle, ordered } = useListening();
+  const { bundle, ordered, trOn } = useListening();
   const { lang, start } = useSettings();
   const type = useType();
   const [size, setSize] = useState(VERSE_MAX);
@@ -78,9 +73,14 @@ export function ShareCard({
   const trStyle: TextStyle = { ...translation, color: ink.muted, textAlign: "center", writingDirection: "ltr" };
 
   return (
-    <View ref={ref} collapsable={false} style={[styles.card, { height: imageSize(shape).height / CARD_SCALE, backgroundColor: ink.bg }]}>
+    <View
+      ref={ref}
+      testID="share-card"
+      collapsable={false}
+      style={[styles.card, { height: imageSize(shape).height / CARD_SCALE, backgroundColor: ink.bg }]}
+    >
       <View style={styles.band}>
-        <TilePattern cell={12} faded={false} />
+        <GirihStrip height={12} />
       </View>
       <View
         style={styles.room}
@@ -99,21 +99,22 @@ export function ShareCard({
         >
           {withGaps(picked).map(({ n, afterGap }, i) => {
             const bayt = poem.abyat.find((b) => b.n === n)!;
-            const tr = translated ? ordered.find((s) => s.abyat[n]?.translation)?.abyat[n]?.translation : undefined;
-            const pair = Array.isArray(tr) ? tr : null;
-            const sentence = typeof tr === "string" ? tr : null;
+            const { pair, sentence } = trOn ? translationOf(ordered, n) : NO_TRANSLATION;
             const half = (h: 1 | 2) => (
               <View style={{ gap: Math.round(size * 0.2) }}>
-                <View style={[styles.line, { justifyContent: pair || sentence ? "center" : h === 1 ? "flex-start" : "flex-end" }]}>
-                  <Measure measure={poem.measure} size={size}>
-                    {shownWords(h === 1 ? bayt.sadr : bayt.ajuz, poem.kashida[`${n}.${h}`]).map((w, k) => (
-                      <Text key={k} style={verseStyle}>
-                        {w}
-                      </Text>
-                    ))}
-                  </Measure>
-                </View>
-                {pair && <Text style={trStyle}>{pair[h - 1]}</Text>}
+                <Half
+                  text={h === 1 ? bayt.sadr : bayt.ajuz}
+                  kashida={poem.kashida[`${n}.${h}`]}
+                  measure={poem.measure}
+                  style={verseStyle}
+                  side={pair || sentence ? "center" : h === 1 ? "start" : "end"}
+                  fixed
+                />
+                {pair && (
+                  <Text allowFontScaling={false} style={trStyle}>
+                    {pair[h - 1]}
+                  </Text>
+                )}
               </View>
             );
             return (
@@ -129,7 +130,11 @@ export function ShareCard({
                 )}
                 {half(1)}
                 {half(2)}
-                {sentence && <Text style={trStyle}>{sentence}</Text>}
+                {sentence && (
+                  <Text allowFontScaling={false} style={trStyle}>
+                    {sentence}
+                  </Text>
+                )}
               </View>
             );
           })}
@@ -137,15 +142,21 @@ export function ShareCard({
       </View>
       <Dir dir={lang === "ar" ? "rtl" : "ltr"} style={[styles.foot, { borderTopColor: ink.line }]}>
         <View style={styles.who}>
-          <Text numberOfLines={2} style={[(title.arabic ? typeFor("ar") : type).shareTitle, { color: ink.fg, textAlign: start }]}>
+          <Text
+            numberOfLines={2}
+            allowFontScaling={false}
+            style={[(title.arabic ? typeFor("ar") : type).shareTitle, { color: ink.fg, textAlign: start }]}
+          >
             {title.text}
           </Text>
-          <Text numberOfLines={1} style={[type.sharePoet, { color: ink.muted, textAlign: start }]}>
+          <Text numberOfLines={1} allowFontScaling={false} style={[type.sharePoet, { color: ink.muted, textAlign: start }]}>
             {poet.name}
           </Text>
         </View>
         <Dir dir="ltr" style={styles.brand}>
-          <Text style={[type.shareSite, { color: ink.muted }]}>shawared.com</Text>
+          <Text allowFontScaling={false} style={[type.shareSite, { color: ink.muted }]}>
+            shawared.com
+          </Text>
           <CoverTile size={46} radius={10} />
         </Dir>
       </Dir>
@@ -155,9 +166,8 @@ export function ShareCard({
 
 const styles = StyleSheet.create({
   card: { width: CARD_WIDTH, paddingTop: 44, paddingHorizontal: 44, paddingBottom: 32, gap: 24, overflow: "hidden" },
-  band: { position: "absolute", top: 0, left: 0, right: 0, height: 12, backgroundColor: tile.bg, overflow: "hidden" },
+  band: { position: "absolute", top: 0, left: 0, right: 0 },
   room: { flex: 1, justifyContent: "center" },
-  line: { flexDirection: "row" },
   between: { alignItems: "center", justifyContent: "center" },
   foot: { flexDirection: "row", alignItems: "center", gap: 16, borderTopWidth: 1, paddingTop: 16 },
   who: { flex: 1, minWidth: 0, gap: 8 },
