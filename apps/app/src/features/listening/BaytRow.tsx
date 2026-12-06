@@ -65,7 +65,10 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
       ref={ref}
       onLayout={onLayout}
       onPress={() => (picking ? share.toggle(bayt.n) : openBayt(bayt.n))}
-      {...(web || picking ? {} : { onLongPress: () => share.start(bayt.n) })}
+      // A long press starts picking, and while picking it ticks like a tap. It stays a long press
+      // after it starts picking: React Native skips the press as the finger lifts only while the
+      // pressable still has onLongPress, and a press then would untick the bayt just ticked.
+      {...(web ? {} : { onLongPress: () => (picking ? share.toggle(bayt.n) : share.start(bayt.n)) })}
       onHoverIn={() => hover.bayt.set({ n: bayt.n })}
       onHoverOut={() => hover.bayt.get().n === bayt.n && hover.bayt.set({ n: null })}
       accessibilityLabel={t(lang, "verse", { n: bayt.n })}
@@ -224,6 +227,8 @@ function Words({
         accessibilityRole="button"
         accessibilityLabel={plain[i]}
         onPress={() => openWord(key, n)}
+        // Picking turns the words into plain text, so this pressable is gone by the time the
+        // finger lifts, and the lift presses nothing.
         {...(web ? {} : { onLongPress: () => share.start(n) })}
         onHoverIn={
           web
