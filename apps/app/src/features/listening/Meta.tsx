@@ -14,6 +14,7 @@ import { PHONE_BAR_BUTTON_SIZE, PHONE_BAR_INSET } from "../navigation/TopBar";
 import { DownloadButton } from "../saved/DownloadButton";
 import { FavouriteButton, PlaylistMenu } from "../saved/SavedButtons";
 import { usePlaying } from "./playback";
+import { PoemMenu } from "./PoemMenu";
 import { useListening } from "./state";
 
 const ACTION_SIZE = 44;
@@ -46,7 +47,12 @@ export function Meta() {
   const meter = meterName(poem.meter, lang);
   const rhyme = rhymeFor(poem.rawiy);
   const enTitle = lang === "en" ? sources.find((s) => s.title)?.title : undefined;
-  const translation = hasTranslation && <TogglePill label={t(lang, "translation")} on={trOn} onPress={() => setTrOn(!trOn)} />;
+  const download = {
+    id: poem.id,
+    title: poem.title,
+    audio: recitation.audio,
+    langs: catalogNow()?.poems.find((p) => p.id === poem.id)?.langs ?? ["ar", "en"],
+  };
   return (
     <View style={layout.style(sized.meta)}>
       <View style={styles.head}>
@@ -69,33 +75,30 @@ export function Meta() {
               {poem.title}
             </Text>
             <View style={[styles.actions, layout.style(sized.actions)]}>
-              {translation && <Only on="phone">{translation}</Only>}
-              {hasAbout && (
-                <IconButton
-                  icon="info"
-                  label={t(lang, "about")}
-                  onPress={showIntro}
-                  pressed={pinned === "intro"}
-                  showPressedMark={false}
-                  color={pinned === "intro" ? palette.fg : palette.muted}
-                  tip={{ title: t(lang, "about"), align: "end" }}
-                  size={ACTION_SIZE}
-                  iconSize={20}
-                />
-              )}
+              <Only on="wide">
+                {hasAbout && (
+                  <IconButton
+                    icon="info"
+                    label={t(lang, "about")}
+                    onPress={showIntro}
+                    pressed={pinned === "intro"}
+                    showPressedMark={false}
+                    color={pinned === "intro" ? palette.fg : palette.muted}
+                    tip={{ title: t(lang, "about"), align: "end" }}
+                    size={ACTION_SIZE}
+                    iconSize={20}
+                  />
+                )}
+              </Only>
               <FavouriteButton kind="poems" id={poem.id} size={ACTION_SIZE} iconSize={20} />
-              <PlaylistMenu poemId={poem.id} size={ACTION_SIZE} iconSize={20} />
-              <DownloadButton
-                poem={{
-                  id: poem.id,
-                  title: poem.title,
-                  audio: recitation.audio,
-                  langs: catalogNow()?.poems.find((p) => p.id === poem.id)?.langs ?? ["ar", "en"],
-                }}
-                size={ACTION_SIZE}
-                iconSize={20}
-              />
-              {translation && <Only on="wide">{translation}</Only>}
+              <Only on="phone">
+                <PoemMenu poem={download} size={ACTION_SIZE} iconSize={20} />
+              </Only>
+              <Only on="wide">
+                <PlaylistMenu poemId={poem.id} size={ACTION_SIZE} iconSize={20} />
+                <DownloadButton poem={download} size={ACTION_SIZE} iconSize={20} />
+                {hasTranslation && <TogglePill label={t(lang, "translation")} on={trOn} onPress={() => setTrOn(!trOn)} />}
+              </Only>
             </View>
           </View>
           {enTitle && <Text style={[type.subtitle, { color: palette.muted }]}>{enTitle}</Text>}

@@ -1,4 +1,5 @@
 import { waitForApp } from "./app-ready";
+import { poemAction } from "./poem-actions";
 import { hasHandler, press, sessionTitle, watchMediaSession } from "./media-session";
 // What the reader keeps (features/saved): favourite poems, poets and reciters, and playlists,
 // saved in the browser and shown in the library tab. Downloads are the apps' only.
@@ -124,14 +125,14 @@ test("a playlist is made from a poem's page, reordered, renamed, played and dele
 
   // Made from the first poem's page, with it in it.
   await open(page, `/poems/${a!.id}`);
-  await button(page, "أضف إلى قائمة").click();
+  await (await poemAction(page, "أضف إلى قائمة")).click();
   await live(page, page.getByRole("menuitem", { name: "قائمة جديدة" })).click();
   await live(page, page.getByRole("textbox", { name: "اسم القائمة" })).fill("  قصائد   المساء ");
   await button(page, "أنشئ").click();
 
   // The second poem joins it from the menu, which ticks it.
   await open(page, `/poems/${b!.id}`);
-  await button(page, "أضف إلى قائمة").click();
+  await (await poemAction(page, "أضف إلى قائمة")).click();
   const entry = live(page, page.getByRole("menuitem", { name: "قصائد المساء" }));
   await entry.click();
   await expect(entry).toHaveAttribute("aria-checked", "true");

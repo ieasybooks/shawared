@@ -43,7 +43,9 @@ export type IconName =
   | "clock"
   | "notes"
   | "chevron"
-  | "grip";
+  | "grip"
+  | "more"
+  | "translation";
 
 /** Icons that point along the reading direction. They are drawn for left-to-right and mirrored in Arabic. */
 const DIRECTIONAL = new Set<IconName>(["play", "prev", "next", "back", "chevron"]);
@@ -179,6 +181,19 @@ export function Icon({ name, size = 22, color }: { name: IconName; size?: number
               <Circle cx={15} cy={y} r={1.6} />
             </G>
           ))}
+        </G>
+      )}
+      {name === "more" && (
+        <G fill={color}>
+          {[5.5, 12, 18.5].map((x) => (
+            <Circle key={x} cx={x} cy={12} r={1.7} />
+          ))}
+        </G>
+      )}
+      {name === "translation" && (
+        <G {...stroke} strokeWidth={1.8}>
+          <Rect x={3.5} y={5} width={17} height={14} rx={2} />
+          <Path d="M7 10.5h4M13.5 10.5H17M7 14.5h7" />
         </G>
       )}
       {name === "check" && <Path {...stroke} strokeWidth={2} d="M5 12.5l4.5 4.5L19 7.5" />}

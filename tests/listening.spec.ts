@@ -1,4 +1,5 @@
 import { waitForApp } from "./app-ready";
+import { poemAction } from "./poem-actions";
 import { expect, test, type Page } from "@playwright/test";
 import { hasHandler, press, watchMediaSession } from "./media-session";
 import { scrollToRow } from "./scroll-to-row";
@@ -167,13 +168,13 @@ test("the poem badges fit closely between the title and the first verse and keep
   expect(gapBelow).toBeGreaterThanOrEqual(0);
   expect(gapBelow).toBeLessThanOrEqual(1);
   if (info.project.name === "phone") {
-    const [back, appearance, playlist, language, favourite, number] = await Promise.all(
-      ["رجوع", "المظهر الليلي", "أضف إلى قائمة", "اللغة", "أضف إلى المفضّلة", "شغّل من البيت ١"].map((name) =>
+    const [back, appearance, more, language, favourite, number] = await Promise.all(
+      ["رجوع", "المظهر الليلي", "المزيد", "اللغة", "أضف إلى المفضّلة", "شغّل من البيت ١"].map((name) =>
         page.getByRole("button", { name, exact: true }).boundingBox(),
       ),
     );
     expect(heading!.x + heading!.width).toBeCloseTo(back!.x + back!.width, 0);
-    expect(playlist!.x + playlist!.width / 2).toBeCloseTo(appearance!.x + appearance!.width / 2, 0);
+    expect(more!.x + more!.width / 2).toBeCloseTo(appearance!.x + appearance!.width / 2, 0);
     expect(favourite!.x + favourite!.width / 2).toBeCloseTo(language!.x + language!.width / 2, 0);
     expect(number!.x + number!.width / 2).toBeCloseTo(back!.x + back!.width / 2, 0);
     const poet = await page
@@ -244,13 +245,12 @@ test("translation layout changes keep the playing verse in view", async ({ page 
   await page.getByRole("button", { name: "Play from verse 9", exact: true }).click();
   await expect(row).toBeInViewport({ ratio: 1 });
   await page.getByRole("button", { name: "Pause", exact: true }).filter({ visible: true }).first().click();
-  const translation = page.getByRole("switch", { name: "Translation", exact: true });
   const translated = row.getByText("And you, like the marzuban's pearl,", { exact: true });
   await expect(translated).toBeVisible();
-  await translation.click();
+  await (await poemAction(page, "Translation", "switch")).click();
   await expect(translated).toHaveCount(0);
   await expect(row).toBeInViewport({ ratio: 1 });
-  await translation.click();
+  await (await poemAction(page, "Translation", "switch")).click();
   await expect(translated).toBeVisible();
   await expect(row).toBeInViewport({ ratio: 1 });
 });
@@ -284,7 +284,7 @@ test("English shows translations, and the switch hides them", async ({ page }) =
   const line = page.getByText("And you, like the marzuban's pearl,");
   await expect(line).toHaveCount(1);
   await expect(page.getByRole("menuitem")).toHaveCount(0);
-  await page.getByRole("switch", { name: "Translation" }).click();
+  await (await poemAction(page, "Translation", "switch")).click();
   await expect(line).toHaveCount(0);
 });
 

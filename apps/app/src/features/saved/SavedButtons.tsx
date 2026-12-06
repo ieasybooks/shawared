@@ -1,16 +1,15 @@
 import { space } from "@shawared/design";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Animated, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View, type HostInstance } from "react-native";
-import { IconButton, type PressState } from "../../components/ui/controls";
+import { Animated, Platform, Pressable, StyleSheet, Text, View, type HostInstance } from "react-native";
+import { IconButton } from "../../components/ui/controls";
 import { Dialog } from "../../components/ui/Dialog";
-import { Dir } from "../../components/ui/Dir";
 import { Icon } from "../../components/ui/Icon";
+import { Menu, MenuItem, MenuSeparator } from "../../components/ui/Menu";
 import { t } from "../../lib/i18n";
 import { ease } from "../../lib/motion";
 import { useSaved } from "./storage";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
-import { useWindowWidth } from "../../lib/viewport";
 import { newPlaylist, toggleFav, togglePoem } from "./actions";
 import { playlistName } from "./labels";
 import { isFavourite, NAME_MAX, type FavouriteKind, type Saved } from "./model";
@@ -80,20 +79,15 @@ export function FavouriteChip({ kind, id }: { kind: "poets" | "reciters"; id: st
   );
 }
 
-const MENU_W = 248;
 const selectPlaylists = (s: Saved) => s.playlists;
 
+/** The playlist button: a menu of the reader's playlists, ticking those the poem is in, and a new one. */
 export function PlaylistMenu({ poemId, size = 38, iconSize = 21 }: { poemId: string; size?: number; iconSize?: number }) {
-  const { palette, lang, rtl } = useSettings();
-  const type = useType();
-  const width = useWindowWidth();
+  const { palette, lang } = useSettings();
   const playlists = useSaved(selectPlaylists);
   const anchor = useRef<HostInstance>(null);
-  const [at, setAt] = useState<{ x: number; y: number; w: number; h: number } | null>(null);
+  const [open, setOpen] = useState(false);
   const [naming, setNaming] = useState(false);
-  const close = () => setAt(null);
-  const open = () => anchor.current?.measureInWindow((x, y, w, h) => setAt({ x, y, w, h }));
-  const left = at ? Math.max(8, Math.min(width - MENU_W - 8, rtl ? at.x : at.x + at.w - MENU_W)) : 0;
   const inAny = playlists.some((p) => p.poems.includes(poemId));
   return (
     <>
@@ -101,82 +95,61 @@ export function PlaylistMenu({ poemId, size = 38, iconSize = 21 }: { poemId: str
         <IconButton
           icon="listAdd"
           label={t(lang, "addToPlaylist")}
-          onPress={open}
-          pressed={at !== null}
+          onPress={() => setOpen(true)}
+          pressed={open}
           size={size}
           iconSize={iconSize}
           color={inAny ? palette.accent : palette.muted}
         />
       </View>
-      <Modal visible={at !== null} transparent animationType="fade" statusBarTranslucent onRequestClose={close}>
-        <Pressable accessibilityLabel={t(lang, "close")} style={StyleSheet.absoluteFill} onPress={close} />
-        {at && (
-          <Dir
-            dir={rtl ? "rtl" : "ltr"}
-            accessibilityRole="menu"
-            accessibilityLabel={t(lang, "addToPlaylist")}
-            style={[
-              styles.menu,
-              {
-                top: at.y + at.h + 6,
-                left,
-                width: MENU_W,
-                backgroundColor: palette.raise,
-                borderColor: palette.line,
-                shadowColor: palette.shadow,
-              },
-            ]}
-          >
-            <ScrollView style={styles.scroll}>
-              {playlists.map((p) => {
-                const on = p.poems.includes(poemId);
-                return (
-                  <Pressable
-                    key={p.id}
-                    accessibilityRole="menuitem"
-                    accessibilityState={{ checked: on }}
-                    aria-checked={on}
-                    onPress={() => void togglePoem(p.id, poemId)}
-                    style={(s: PressState) => [styles.item, (s.hovered || s.pressed) && { backgroundColor: palette.fold }]}
-                  >
-                    <Text
-                      numberOfLines={1}
-                      style={[on ? type.controlStrong : type.control, styles.name, { color: on ? palette.fg : palette.muted }]}
-                    >
-                      {playlistName(p, lang)}
-                    </Text>
-                    {on && <Icon name="check" size={18} color={palette.accent} />}
-                  </Pressable>
-                );
-              })}
-            </ScrollView>
-            <Pressable
-              accessibilityRole="menuitem"
-              onPress={() => {
-                close();
-                setNaming(true);
-              }}
-              style={(s: PressState) => [
-                styles.item,
-                playlists.length > 0 && { borderTopWidth: 1, borderTopColor: palette.line },
-                (s.hovered || s.pressed) && { backgroundColor: palette.fold },
-              ]}
-            >
-              <Text style={[type.controlStrong, styles.name, { color: palette.fg }]}>{t(lang, "newPlaylist")}</Text>
-              <Icon name="plus" size={18} color={palette.fg} />
-            </Pressable>
-          </Dir>
-        )}
-      </Modal>
-      <Dialog
-        open={naming}
-        title={t(lang, "newPlaylist")}
-        input={{ label: t(lang, "playlistName"), initial: "", maxLength: NAME_MAX }}
-        confirm={t(lang, "create")}
-        onConfirm={(name) => newPlaylist(name, [poemId])}
-        onClose={() => setNaming(false)}
-      />
+      {open && (
+        <Menu trigger={anchor} label={t(lang, "addToPlaylist")} onClose={() => setOpen(false)}>
+          <PlaylistChoices
+            poemId={poemId}
+            onNew={() => {
+              setOpen(false);
+              setNaming(true);
+            }}
+          />
+        </Menu>
+      )}
+      <NewPlaylistDialog open={naming} poemId={poemId} onClose={() => setNaming(false)} />
     </>
+  );
+}
+
+/** The reader's playlists as menu choices, ticked when the poem is in one, then "New playlist". */
+export function PlaylistChoices({ poemId, onNew }: { poemId: string; onNew: () => void }) {
+  const { palette, lang } = useSettings();
+  const playlists = useSaved(selectPlaylists);
+  return (
+    <>
+      {playlists.map((p) => (
+        <MenuItem
+          key={p.id}
+          label={playlistName(p, lang)}
+          checked={p.poems.includes(poemId)}
+          onPress={() => void togglePoem(p.id, poemId)}
+        />
+      ))}
+      {playlists.length > 0 && <MenuSeparator />}
+      <MenuItem label={t(lang, "newPlaylist")} onPress={onNew} end={<Icon name="plus" size={18} color={palette.fg} />} />
+    </>
+  );
+}
+
+/** Names a new playlist, which starts with the poem in it. */
+export function NewPlaylistDialog({ open, poemId, onClose }: { open: boolean; poemId: string; onClose: () => void }) {
+  const { lang } = useSettings();
+  return (
+    <Dialog
+      open={open}
+      title={t(lang, "newPlaylist")}
+      input={{ label: t(lang, "playlistName"), initial: "", maxLength: NAME_MAX }}
+      confirm={t(lang, "create")}
+      onConfirm={(name) => newPlaylist(name, [poemId])}
+      onClose={onClose}
+    />
   );
 }
 
@@ -190,25 +163,4 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     paddingHorizontal: 11,
   },
-  menu: {
-    position: "absolute",
-    borderWidth: 1,
-    borderRadius: 14,
-    padding: 6,
-    shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 1,
-    shadowRadius: 28,
-    elevation: 12,
-  },
-  scroll: { maxHeight: 280 },
-  item: {
-    minHeight: 42,
-    flexDirection: "row",
-    alignItems: "center",
-    gap: space.m,
-    borderRadius: 10,
-    paddingVertical: 10,
-    paddingHorizontal: 12,
-  },
-  name: { flex: 1, minWidth: 0 },
 });

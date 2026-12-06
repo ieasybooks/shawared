@@ -1,6 +1,7 @@
 // Every text box is trimmed to its ink (packages/design/src/type.ts), so two visible texts
 // must never overlap. This walks every screen and state and checks that, in both languages.
 import { expect, test, type Page } from "@playwright/test";
+import { poemAction } from "./poem-actions";
 
 type Box = { text: string; top: number; bottom: number; left: number; right: number };
 
@@ -125,7 +126,7 @@ for (const lang of ["ar", "en"] as const) {
       await page.waitForTimeout(500);
       await expectNoOverlap(page, "a word's meaning brought forward");
       if (isPhone(page)) await page.getByRole("button", { name: lang === "ar" ? "أغلق الشرح" : "Close the explanation" }).click();
-      await page.getByRole("button", { name: lang === "ar" ? "عن القصيدة" : "About the poem" }).click();
+      await (await poemAction(page, lang === "ar" ? "عن القصيدة" : "About the poem")).click();
       await expectNoOverlap(page, "the introduction, from its chip");
     });
 

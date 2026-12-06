@@ -1,4 +1,5 @@
 import { waitForApp } from "./app-ready";
+import { poemAction } from "./poem-actions";
 import { expect, test } from "@playwright/test";
 import type { Catalog, PoemBundle } from "@shawared/contracts";
 
@@ -66,7 +67,7 @@ test("only the primary theme gets a badge, and the meter badge opens the origina
   await waitForApp(page);
   await expect(page.getByRole("link", { name: "Theme: Love poetry", exact: true })).toHaveAttribute("href", "/en/themes/ghazal");
   await expect(page.locator('a[href="/en/themes/itab"]')).toHaveCount(0);
-  await page.getByRole("button", { name: "About the poem", exact: true }).click();
+  await (await poemAction(page, "About the poem")).click();
   await expect(page.getByText("The poem also touches on reproach.", { exact: true }).filter({ visible: true })).toBeVisible();
   await expect(page.getByText("Other subjects", { exact: true })).toHaveCount(0);
   await expect(page.getByText("Reproach", { exact: true })).toHaveCount(0);
