@@ -10,12 +10,11 @@ import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { useListening } from "../listening/state";
 import { copyImage, downloadImage, imageActions, makeImage, releaseImage, shareImage, type CardImage } from "./image";
-import { ASPECT } from "./selection";
 import { imageSize, imageTitle, ShareCard } from "./ShareCard";
 import { useShare } from "./state";
 
-/** Around the image: the sheet's head, its buttons and margins, so the image takes what's left. */
-const RESERVED = 220;
+/** The page left showing above the sheet on phones, around the dialog on wide windows. */
+const MARGIN = 48;
 const MAX_WIDTH = 420;
 
 /**
@@ -31,7 +30,7 @@ export function SharePreview() {
   return <Preview picked={share.picked} />;
 }
 
-function Preview({ picked }: { picked: number[] }) {
+function Preview({ picked }: { picked: readonly number[] }) {
   const share = useShare();
   const { bundle } = useListening();
   const { palette, lang, rtl, start } = useSettings();
@@ -41,30 +40,53 @@ function Preview({ picked }: { picked: number[] }) {
   const card = useRef<HostInstance>(null);
   const [image, setImage] = useState<CardImage | null>(null);
   const [failed, setFailed] = useState(false);
-  const [copied, setCopied] = useState(false);
+  // What a button just did, said on it for a moment: the image copied, or a share or copy that failed.
+  const [said, setSaid] = useState<"imageCopied" | "shareFailed" | "copyFailed" | null>(null);
   const [room, setRoom] = useState<{ w: number; h: number } | null>(null);
+  // The sheet without the image (its head, buttons and padding, however they wrap): the image takes what's left.
+  const [chrome, setChrome] = useState<number | null>(null);
   const size = imageSize(share.shape);
   const name = `shawared-${bundle.poem.id}-${picked.join("-")}.png`;
   const about = `${abyatCount(picked.length, lang)} · ${imageTitle(bundle, lang).text}`;
 
+  const open = useRef(true);
+  useEffect(
+    () => () => {
+      open.current = false;
+    },
+    [],
+  );
   const make = () => {
     setFailed(false);
     if (!card.current) return;
-    makeImage(card.current, size, name).then(setImage, () => setFailed(true));
+    makeImage(card.current, size, name).then(
+      (made) => (open.current ? setImage(made) : releaseImage(made)),
+      () => open.current && setFailed(true),
+    );
   };
   useEffect(() => () => void (image && releaseImage(image)), [image]);
   useEffect(() => {
-    if (!copied) return;
-    const id = setTimeout(() => setCopied(false), 2000);
+    if (!said) return;
+    const id = setTimeout(() => setSaid(null), 2000);
     return () => clearTimeout(id);
-  }, [copied]);
+  }, [said]);
 
-  const aspect = ASPECT[share.shape];
-  const shown = room && Math.max(0, Math.min(room.w - 2 * space.xl, MAX_WIDTH, (room.h - RESERVED - insets.bottom) / aspect));
+  const aspect = size.height / size.width;
+  const shown = room && chrome !== null ? Math.max(0, Math.min(room.w - 2 * space.xl, MAX_WIDTH, (room.h - MARGIN - chrome) / aspect)) : 0;
+  const frameH = Math.round(shown * aspect);
   const [can] = useState(imageActions);
-  const send = async () => {
-    if (image && (await shareImage(image, t(lang, "shareVerses")).catch(() => false))) share.stop();
-  };
+  const send = () =>
+    image &&
+    shareImage(image, t(lang, "shareVerses")).then(
+      (sent) => sent && share.stop(),
+      () => setSaid("shareFailed"),
+    );
+  const copy = () =>
+    image &&
+    copyImage(image).then(
+      () => setSaid("imageCopied"),
+      () => setSaid("copyFailed"),
+    );
 
   return (
     <Modal transparent animationType="fade" statusBarTranslucent onRequestClose={share.hide}>
@@ -85,6 +107,10 @@ function Preview({ picked }: { picked: number[] }) {
           role="dialog"
           aria-modal
           aria-label={t(lang, "imageOf")}
+          onLayout={({ nativeEvent: { layout: l } }: LayoutChangeEvent) => {
+            const without = Math.round(l.height) - frameH;
+            if (chrome === null || Math.abs(without - chrome) > 1) setChrome(without);
+          }}
           style={[
             styles.sheet,
             layout.style(frame.sheet),
@@ -103,8 +129,8 @@ function Preview({ picked }: { picked: number[] }) {
             </View>
             <IconButton icon="close" label={t(lang, "close")} onPress={share.hide} size={40} iconSize={18} />
           </View>
-          {shown !== null && (
-            <View style={[styles.frame, { width: shown, height: shown * aspect, borderColor: palette.line, backgroundColor: palette.bg }]}>
+          {
+            <View style={[styles.frame, { width: shown, height: frameH, borderColor: palette.line, backgroundColor: palette.bg }]}>
               {image ? (
                 <Image source={{ uri: image.uri }} accessibilityLabel={about} style={StyleSheet.absoluteFill} />
               ) : (
@@ -116,14 +142,22 @@ function Preview({ picked }: { picked: number[] }) {
                 </View>
               )}
             </View>
-          )}
+          }
           <View style={styles.actions}>
-            {can.share && <Button icon="share" label={t(lang, "share")} onPress={() => void send()} strong disabled={!image} />}
+            {can.share && (
+              <Button
+                icon="share"
+                label={t(lang, said === "shareFailed" ? said : "share")}
+                onPress={() => void send()}
+                strong
+                disabled={!image}
+              />
+            )}
             {can.copy && (
               <Button
-                icon={copied ? "check" : "copy"}
-                label={t(lang, copied ? "imageCopied" : "copyImage")}
-                onPress={() => image && void copyImage(image).then(() => setCopied(true))}
+                icon={said === "imageCopied" ? "check" : "copy"}
+                label={t(lang, said === "imageCopied" || said === "copyFailed" ? said : "copyImage")}
+                onPress={() => void copy()}
                 strong={!can.share}
                 disabled={!image}
               />

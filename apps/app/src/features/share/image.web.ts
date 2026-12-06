@@ -15,7 +15,6 @@ export function imageActions() {
   };
 }
 
-/** Draws the card into a PNG of `size` pixels, named `name`. */
 export async function makeImage(card: HostInstance, size: { width: number; height: number }, name: string): Promise<CardImage> {
   await document.fonts.ready;
   const blob = await snapdom.toBlob(card as unknown as HTMLElement, { format: "png", dpr: 1, ...size });
