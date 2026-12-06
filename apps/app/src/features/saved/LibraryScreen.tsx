@@ -20,10 +20,11 @@ import { ListPage, PageFrame, SectionHead } from "../library/Page";
 import { PoemRow } from "../library/PoemCard";
 import { listEdges, type ListEdges } from "../library/ListEdges";
 import { PersonRow } from "../people/PersonRow";
-import { moveFav, moveList, newPlaylist, playList, removeFav, removePlaylist } from "./actions";
+import { moveFav, moveList, playList, removeFav, removePlaylist } from "./actions";
 import { playlistFacts, playlistName } from "./labels";
 import { PlayAll } from "./PlayAll";
-import { NAME_MAX, playlistContent, type FavouriteKind, type Playlist, type Saved } from "./model";
+import { NewPlaylistDialog } from "./SavedButtons";
+import { playlistContent, type FavouriteKind, type Playlist, type Saved } from "./model";
 import { OrderPerson, OrderPlaylist, OrderPoem } from "./OrderRows";
 import { ReorderList } from "./Reorder";
 
@@ -102,12 +103,10 @@ export function LibraryScreen() {
         )}
         estimatedItemSize={72}
       />
-      <Dialog
+      <NewPlaylistDialog
         open={naming}
-        title={t(lang, "newPlaylist")}
-        input={{ label: t(lang, "playlistName"), initial: "", maxLength: NAME_MAX }}
-        confirm={t(lang, "create")}
-        onConfirm={async (name) => router.push(href(paths.playlist(await newPlaylist(name))))}
+        poems={[]}
+        onMade={(id) => router.push(href(paths.playlist(id)))}
         onClose={() => setNaming(false)}
       />
       <Dialog

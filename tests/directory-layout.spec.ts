@@ -1,5 +1,5 @@
 import { waitForApp } from "./app-ready";
-import { poemAction } from "./poem-actions";
+import { pressPoemAction } from "./poem-actions";
 import { expect, test } from "@playwright/test";
 
 for (const lang of ["ar", "en"] as const) {
@@ -73,7 +73,7 @@ for (const lang of ["ar", "en"] as const) {
   test(`${lang}: secondary subjects are a sentence in the introduction`, async ({ page }) => {
     await page.goto(`${prefix}/poems/taqulu-buthaynatu`);
     await waitForApp(page);
-    await (await poemAction(page, lang === "ar" ? "عن القصيدة" : "About the poem")).click();
+    await pressPoemAction(page, lang === "ar" ? "عن القصيدة" : "About the poem");
     const sentence = lang === "ar" ? "ومن موضوعاتها أيضًا العتاب." : "The poem also touches on reproach.";
     await expect(page.getByText(sentence, { exact: true }).filter({ visible: true })).toBeVisible();
     await expect(page.getByText(lang === "ar" ? "موضوعات أخرى" : "Other subjects", { exact: true })).toHaveCount(0);

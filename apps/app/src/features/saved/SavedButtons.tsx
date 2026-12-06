@@ -1,10 +1,10 @@
 import { space } from "@shawared/design";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Animated, Platform, Pressable, StyleSheet, Text, View, type HostInstance } from "react-native";
+import { Animated, Platform, Pressable, ScrollView, StyleSheet, Text } from "react-native";
 import { IconButton } from "../../components/ui/controls";
 import { Dialog } from "../../components/ui/Dialog";
 import { Icon } from "../../components/ui/Icon";
-import { Menu, MenuItem, MenuSeparator } from "../../components/ui/Menu";
+import { MenuButton, MenuItem, MenuSeparator } from "../../components/ui/Menu";
 import { t } from "../../lib/i18n";
 import { ease } from "../../lib/motion";
 import { useSaved } from "./storage";
@@ -19,17 +19,7 @@ export function useFavourite(kind: FavouriteKind, id: string): boolean {
   return useSaved(select);
 }
 
-export function FavouriteButton({
-  kind,
-  id,
-  size = 38,
-  iconSize = 21,
-}: {
-  kind: FavouriteKind;
-  id: string;
-  size?: number;
-  iconSize?: number;
-}) {
+export function FavouriteButton({ kind, id, size, iconSize }: { kind: FavouriteKind; id: string; size: number; iconSize: number }) {
   const { palette, lang } = useSettings();
   const on = useFavourite(kind, id);
   // A heart the reader fills grows into place, without a bounce; one that loads filled stays still.
@@ -81,65 +71,59 @@ export function FavouriteChip({ kind, id }: { kind: "poets" | "reciters"; id: st
 
 const selectPlaylists = (s: Saved) => s.playlists;
 
-/** The playlist button: a menu of the reader's playlists, ticking those the poem is in, and a new one. */
-export function PlaylistMenu({ poemId, size = 38, iconSize = 21 }: { poemId: string; size?: number; iconSize?: number }) {
+export function PlaylistMenu({ poemId, size, iconSize }: { poemId: string; size: number; iconSize: number }) {
   const { palette, lang } = useSettings();
-  const playlists = useSaved(selectPlaylists);
-  const anchor = useRef<HostInstance>(null);
-  const [open, setOpen] = useState(false);
+  const inAny = useSaved(useCallback((s: Saved) => s.playlists.some((p) => p.poems.includes(poemId)), [poemId]));
   const [naming, setNaming] = useState(false);
-  const inAny = playlists.some((p) => p.poems.includes(poemId));
   return (
     <>
-      <View ref={anchor} collapsable={false}>
-        <IconButton
-          icon="listAdd"
-          label={t(lang, "addToPlaylist")}
-          onPress={() => setOpen(true)}
-          pressed={open}
-          size={size}
-          iconSize={iconSize}
-          color={inAny ? palette.accent : palette.muted}
-        />
-      </View>
-      {open && (
-        <Menu trigger={anchor} label={t(lang, "addToPlaylist")} onClose={() => setOpen(false)}>
-          <PlaylistChoices
-            poemId={poemId}
-            onNew={() => {
-              setOpen(false);
-              setNaming(true);
-            }}
-          />
-        </Menu>
-      )}
-      <NewPlaylistDialog open={naming} poemId={poemId} onClose={() => setNaming(false)} />
+      <MenuButton icon="listAdd" label={t(lang, "addToPlaylist")} size={size} iconSize={iconSize} color={inAny ? palette.accent : palette.muted}>
+        <PlaylistChoices poemId={poemId} onNew={() => setNaming(true)} />
+      </MenuButton>
+      <NewPlaylistDialog open={naming} poems={[poemId]} onClose={() => setNaming(false)} />
     </>
   );
 }
 
-/** The reader's playlists as menu choices, ticked when the poem is in one, then "New playlist". */
+/** The reader's playlists, ticked when the poem is in one; "New playlist" stays below them as they scroll. */
 export function PlaylistChoices({ poemId, onNew }: { poemId: string; onNew: () => void }) {
   const { palette, lang } = useSettings();
   const playlists = useSaved(selectPlaylists);
   return (
     <>
-      {playlists.map((p) => (
-        <MenuItem
-          key={p.id}
-          label={playlistName(p, lang)}
-          checked={p.poems.includes(poemId)}
-          onPress={() => void togglePoem(p.id, poemId)}
-        />
-      ))}
-      {playlists.length > 0 && <MenuSeparator />}
+      {playlists.length > 0 && (
+        <>
+          <ScrollView style={styles.playlists} nestedScrollEnabled>
+            {playlists.map((p) => (
+              <MenuItem
+                key={p.id}
+                label={playlistName(p, lang)}
+                checked={p.poems.includes(poemId)}
+                onPress={() => void togglePoem(p.id, poemId)}
+                keepOpen
+              />
+            ))}
+          </ScrollView>
+          <MenuSeparator />
+        </>
+      )}
       <MenuItem label={t(lang, "newPlaylist")} onPress={onNew} end={<Icon name="plus" size={18} color={palette.fg} />} />
     </>
   );
 }
 
-/** Names a new playlist, which starts with the poem in it. */
-export function NewPlaylistDialog({ open, poemId, onClose }: { open: boolean; poemId: string; onClose: () => void }) {
+/** Names a new playlist, which starts with `poems` in it. */
+export function NewPlaylistDialog({
+  open,
+  poems,
+  onMade,
+  onClose,
+}: {
+  open: boolean;
+  poems: string[];
+  onMade?: (id: string) => void;
+  onClose: () => void;
+}) {
   const { lang } = useSettings();
   return (
     <Dialog
@@ -147,13 +131,17 @@ export function NewPlaylistDialog({ open, poemId, onClose }: { open: boolean; po
       title={t(lang, "newPlaylist")}
       input={{ label: t(lang, "playlistName"), initial: "", maxLength: NAME_MAX }}
       confirm={t(lang, "create")}
-      onConfirm={(name) => newPlaylist(name, [poemId])}
+      onConfirm={async (name) => {
+        const id = await newPlaylist(name, poems);
+        onMade?.(id);
+      }}
       onClose={onClose}
     />
   );
 }
 
 const styles = StyleSheet.create({
+  playlists: { maxHeight: 280 },
   chip: {
     minHeight: 28,
     flexDirection: "row",

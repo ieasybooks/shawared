@@ -19,6 +19,7 @@ export function IconButton({
   iconSize = 22,
   color,
   pressed: on,
+  expanded,
   showPressedMark = true,
   style,
   glass,
@@ -31,6 +32,8 @@ export function IconButton({
   iconSize?: number;
   color?: string;
   pressed?: boolean;
+  /** For a button that opens a menu: whether it's open. */
+  expanded?: boolean;
   showPressedMark?: boolean;
   style?: StyleProp<ViewStyle>;
   /** Frosted, for the top of a page over the girih band. */
@@ -44,8 +47,11 @@ export function IconButton({
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
-      // A toggle: selected to iOS and Android, pressed to the web (React Native Web drops accessibilityState).
-      {...(on === undefined ? {} : { accessibilityState: { selected: on }, "aria-pressed": on })}
+      // A toggle is selected to iOS and Android, pressed to the web; a menu's button expanded to
+      // all three. React Native Web drops accessibilityState.
+      accessibilityState={{ ...(on === undefined ? {} : { selected: on }), ...(expanded === undefined ? {} : { expanded }) }}
+      {...(on === undefined ? {} : { "aria-pressed": on })}
+      {...(expanded === undefined ? {} : { "aria-expanded": expanded, "aria-haspopup": "menu" })}
       {...hint.handlers}
       onPress={onPress}
       style={(s: PressState) => [
@@ -57,7 +63,7 @@ export function IconButton({
       ]}
     >
       <Icon name={icon} size={iconSize} color={color ?? palette.muted} />
-      {on && showPressedMark && <View style={[styles.onDot, { backgroundColor: palette.accent }]} />}
+      {(on || expanded) && showPressedMark && <View style={[styles.onDot, { backgroundColor: palette.accent }]} />}
       {tip && hint.shown && <Tip tip={tip} />}
     </Pressable>
   );
