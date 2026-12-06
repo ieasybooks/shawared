@@ -1,6 +1,7 @@
 // Every text box is trimmed to its ink (packages/design/src/type.ts), so two visible texts
 // must never overlap. This walks every screen and state and checks that, in both languages.
 import { expect, test, type Page } from "@playwright/test";
+import { pressPoemAction } from "./poem-actions";
 
 type Box = { text: string; top: number; bottom: number; left: number; right: number };
 
@@ -125,8 +126,19 @@ for (const lang of ["ar", "en"] as const) {
       await page.waitForTimeout(500);
       await expectNoOverlap(page, "a word's meaning brought forward");
       if (isPhone(page)) await page.getByRole("button", { name: lang === "ar" ? "أغلق الشرح" : "Close the explanation" }).click();
-      await page.getByRole("button", { name: lang === "ar" ? "عن القصيدة" : "About the poem" }).click();
+      await pressPoemAction(page, lang === "ar" ? "عن القصيدة" : "About the poem");
       await expectNoOverlap(page, "the introduction, from its chip");
+    });
+
+    test("picking abyat to share, and their image", async ({ page }) => {
+      await page.goto(at(lang, POEM));
+      await pressPoemAction(page, lang === "ar" ? "مشاركة الأبيات" : "Share verses");
+      for (const n of [1, 2])
+        await page.getByRole("checkbox", { name: lang === "ar" ? `البيت ${"٠١٢٣٤٥٦٧٨٩"[n]}` : `Verse ${n}`, exact: true }).click();
+      await expectNoOverlap(page, "two abyat picked");
+      await page.getByRole("button", { name: lang === "ar" ? "التالي" : "Next", exact: true }).click();
+      await expect(page.getByRole("dialog").locator("img").first()).toBeVisible({ timeout: 20_000 });
+      await expectNoOverlap(page, "the image of two abyat");
     });
 
     for (const path of [

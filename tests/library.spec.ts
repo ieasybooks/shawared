@@ -348,7 +348,7 @@ test("English pages live under /en, and switching language keeps the page", asyn
   await (await scrollToRow(page, "Jamil Buthayna")).click();
   await expect(page).toHaveURL(/\/en\/poets\/jamil-buthayna$/);
   await live(page, page.getByRole("button", { name: "Language" })).click();
-  await page.getByRole("menuitem", { name: "العربية" }).click();
+  await page.getByRole("radio", { name: "العربية" }).click();
   await expect.poll(() => new URL(page.url()).pathname).toBe("/poets/jamil-buthayna");
   await expect(page.locator("html")).toHaveAttribute("lang", "ar");
   await expect(shown(page, "ت ٨٢هـ")).toBeVisible();

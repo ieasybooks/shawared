@@ -25,7 +25,9 @@ export const shownWords = (text: string, kashida: Plan) => withKashida(text, kas
 
 /**
  * One half of a bayt on its own line, in a right-to-left box: the sadr at the start, the
- * ajuz at the end. `indent` keeps it off the other side, so the two halves step.
+ * ajuz at the end, or both in the middle over their translations. `indent` keeps a half off
+ * the other side, so the two halves step. `fixed` keeps the text at its size when the reader's
+ * system makes text larger, for a picture of the verses.
  */
 export function Half({
   text,
@@ -33,24 +35,28 @@ export function Half({
   measure,
   style,
   side,
-  indent,
+  indent = "0%",
+  fixed = false,
 }: {
   text: string;
   kashida: Plan;
   measure: number | undefined;
   /** A verse role and its colour. */
   style: StyleProp<TextStyle>;
-  side: "start" | "end";
-  indent: `${number}%`;
+  side: "start" | "end" | "center";
+  indent?: `${number}%`;
+  fixed?: boolean;
 }) {
   const size = StyleSheet.flatten(style)?.fontSize ?? 17;
   const line: ViewStyle =
-    side === "start" ? { justifyContent: "flex-start", paddingEnd: indent } : { justifyContent: "flex-end", paddingStart: indent };
+    side === "start"
+      ? { justifyContent: "flex-start", paddingEnd: indent }
+      : side === "end"
+        ? { justifyContent: "flex-end", paddingStart: indent }
+        : { justifyContent: "center" };
   if (measure === undefined)
     return (
-      <Text
-        style={[style, side === "start" ? styles.start : styles.end, side === "start" ? { paddingEnd: indent } : { paddingStart: indent }]}
-      >
+      <Text allowFontScaling={!fixed} style={[style, styles[side], line]}>
         {text}
       </Text>
     );
@@ -58,7 +64,7 @@ export function Half({
     <View style={[styles.line, line]}>
       <Measure measure={measure} size={size}>
         {shownWords(text, kashida).map((w, i) => (
-          <Text key={i} style={style}>
+          <Text key={i} allowFontScaling={!fixed} style={style}>
             {w}
           </Text>
         ))}
@@ -72,4 +78,5 @@ const styles = StyleSheet.create({
   line: { flexDirection: "row" },
   start: { textAlign: ARABIC.start },
   end: { textAlign: ARABIC.end },
+  center: { textAlign: "center" },
 });

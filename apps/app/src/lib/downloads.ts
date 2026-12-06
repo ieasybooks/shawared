@@ -8,7 +8,7 @@
 import type { Catalog } from "@shawared/contracts";
 import { Directory, File, Paths } from "expo-file-system";
 import { useCallback, useEffect } from "react";
-import { ARTWORK_URL, audioUrl, retainPoem } from "./content";
+import { ARTWORK_URL, audioUrl, catalogNow, loadCatalog, retainPoem } from "./content";
 import { createStore, useStore } from "./store";
 
 export const canDownload = true;
@@ -98,10 +98,11 @@ function setActive(key: string, progress: number | null) {
 const aborts = new Map<string, AbortController>();
 
 /**
- * Downloads a poem's recording, with its text in `langs`. Resolves to whether it's on the device.
- * Other recordings of the poem (an older cut) are removed once this one is here.
+ * Downloads a poem's recording, with its text in every language the catalog has it in. Resolves
+ * to whether it's on the device. Other recordings of the poem (an older cut) are removed once
+ * this one is here.
  */
-export async function download(poemId: string, key: string, langs: readonly string[]): Promise<boolean> {
+export async function download(poemId: string, key: string): Promise<boolean> {
   scanDownloads();
   const { done, active } = downloadsStore.get();
   if (done[key] !== undefined) return true;
@@ -113,6 +114,8 @@ export async function download(poemId: string, key: string, langs: readonly stri
   const part = new File(root, poemOf(key), `${target.name}${PART}`);
   try {
     new Directory(root, poemOf(key)).create({ intermediates: true, idempotent: true });
+    const langs = (catalogNow() ?? (await loadCatalog()))?.poems.find((p) => p.id === poemId)?.langs;
+    if (!langs) throw new Error("The poem isn't in the catalog");
     const texts = Promise.all(langs.map((lang) => retainPoem(poemId, lang)));
     await File.downloadFileAsync(audioUrl(key), part, {
       idempotent: true,
@@ -176,6 +179,6 @@ export async function refreshDownloads(catalog: Catalog) {
     const poem = current.get(poemOf(key));
     const now = poem?.recitations[0]?.audio;
     if (!poem) remove(key);
-    else if (now && now !== key) await download(poem.id, now, poem.langs);
+    else if (now && now !== key) await download(poem.id, now);
   }
 }

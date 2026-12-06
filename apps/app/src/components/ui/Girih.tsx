@@ -17,6 +17,15 @@ export function GirihBand({ height = 112, style }: { height?: number; style?: St
   );
 }
 
+/** A strip of the cover tile's night blue and girih, edge to edge without fading, such as the top of a shared image. */
+export function GirihStrip({ height }: { height: number }) {
+  return (
+    <View pointerEvents="none" style={[styles.strip, { height }]}>
+      <TilePattern cell={height} faded={false} />
+    </View>
+  );
+}
+
 /**
  * The cover tile: night blue with girih fading in toward its edges, and a name in the middle:
  * the wordmark (and the tagline under it), or with `name` a poet's, a reciter's or a playlist's.
@@ -44,11 +53,11 @@ export function CoverTile({
     <View style={[styles.tile, { width: size, height: size, borderRadius: r }]}>
       <TilePattern cell={cell} />
       <Dir dir="rtl" lang="ar" style={[styles.center, { gap: Math.round(size * 0.04) }]}>
-        <Text numberOfLines={name ? 3 : 1} style={[mark, styles.text, { color: tile.fg }]}>
+        <Text numberOfLines={name ? 3 : 1} allowFontScaling={false} style={[mark, styles.text, { color: tile.fg }]}>
           {name ?? "شوارد"}
         </Text>
         {tagline && !name && size >= 120 && (
-          <Text numberOfLines={1} style={[sub, styles.text, { color: "rgba(243,240,232,0.6)" }]}>
+          <Text numberOfLines={1} allowFontScaling={false} style={[sub, styles.text, { color: "rgba(243,240,232,0.6)" }]}>
             {tagline}
           </Text>
         )}
@@ -61,6 +70,7 @@ export function CoverTile({
 const styles = StyleSheet.create({
   band: { position: "absolute", top: 0, left: 0, right: 0 },
   tile: { backgroundColor: tile.bg, overflow: "hidden", flexShrink: 0 },
+  strip: { backgroundColor: tile.bg, overflow: "hidden" },
   center: {
     position: "absolute",
     top: 0,

@@ -34,7 +34,7 @@ const EMAIL = `[${CONTACT}](mailto:${CONTACT})`;
 
 // The App Store, Google Play and AppGallery link the support page and the privacy policy for
 // the apps. Change a page's date with it.
-export const PRIVACY_UPDATED: Record<UiLang, string> = { ar: "٢٠ نوفمبر ٢٠٢٦", en: "20 November 2026" };
+export const PRIVACY_UPDATED: Record<UiLang, string> = { ar: "٦ ديسمبر ٢٠٢٦", en: "6 December 2026" };
 export const TERMS_UPDATED: Record<UiLang, string> = { ar: "٢٠ نوفمبر ٢٠٢٦", en: "20 November 2026" };
 
 export const ABOUT: Record<UiLang, PageText> = {
@@ -104,6 +104,7 @@ export const PRIVACY: Record<UiLang, PageText> = {
         body: [
           "يحفظ شوارد على جهازك اختياراتك للغة والمظهر، وهل تُشغَّل القصيدة التالية تلقائيًا، والقصائد التي فتحتها، ومكتبتك من القصائد والشعراء والمُلقين المفضّلين وقوائم التشغيل. وتُحفظ عليه كذلك التسجيلات التي تنزّلها في التطبيق لتسمعها دون اتصال.",
           "ولا يُرسَل شيء من ذلك إلينا، ويمكنك حذفه بمسح بيانات التطبيق أو الموقع.",
+          "وحين تشارك أبياتًا في صورة، تُصنع الصورة على جهازك، ولا تذهب إلا حيث ترسلها.",
         ],
       },
       {
@@ -138,6 +139,7 @@ export const PRIVACY: Record<UiLang, PageText> = {
         body: [
           "Shawared saves on your device your language and appearance choices, whether the next poem plays by itself, the poems you've opened, and your library: favorite poems, poets and reciters, and playlists. Recordings you download in the apps are stored there too, so you can listen offline.",
           "None of this is sent to us, and you can remove it by clearing the app's or the site's data.",
+          "When you share verses as an image, the image is made on your device and goes only where you send it.",
         ],
       },
       {
