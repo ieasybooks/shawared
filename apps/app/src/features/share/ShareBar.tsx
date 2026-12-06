@@ -7,24 +7,17 @@ import { useType } from "../../lib/type";
 import { useShare } from "./state";
 
 /**
- * The bar while the reader picks abyat for an image: how many are picked, Cancel and Next. On
- * phones it takes the explanation strip's place above the player; on wide windows it floats over
- * the bottom of the verses (`floating`). Once the image is full it says so.
+ * The bar while the reader picks abyat for an image, above the player: how many are picked,
+ * Cancel and Next. On phones it takes the explanation strip's place. Once the image is full it
+ * says so.
  */
-export function ShareBar({ floating = false }: { floating?: boolean }) {
+export function ShareBar() {
   const share = useShare();
   const { palette, lang, start } = useSettings();
   const type = useType();
   const count = share.picked?.length ?? 0;
   return (
-    <View
-      style={[
-        styles.bar,
-        floating
-          ? [styles.floating, { backgroundColor: palette.raise, borderColor: palette.line, shadowColor: palette.shadow }]
-          : [styles.strip, { backgroundColor: palette.fold, borderTopColor: palette.line }],
-      ]}
-    >
+    <View style={[styles.bar, { backgroundColor: palette.fold, borderTopColor: palette.line }]}>
       <View style={styles.text}>
         <View style={styles.head}>
           <Nuqta />
@@ -43,22 +36,13 @@ export function ShareBar({ floating = false }: { floating?: boolean }) {
 }
 
 const styles = StyleSheet.create({
-  bar: { flexDirection: "row", alignItems: "center", gap: space.m },
-  strip: { borderTopWidth: 1, paddingVertical: space.l, paddingHorizontal: space.xl },
-  floating: {
-    position: "absolute",
-    bottom: space.xl,
-    alignSelf: "center",
-    minWidth: 440,
-    borderWidth: 1,
-    borderRadius: 18,
+  bar: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: space.m,
+    borderTopWidth: 1,
     paddingVertical: space.l,
-    paddingStart: 20,
-    paddingEnd: space.l,
-    shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 1,
-    shadowRadius: 28,
-    elevation: 12,
+    paddingHorizontal: space.xl,
   },
   text: { flex: 1, minWidth: 0, gap: space.s },
   head: { flexDirection: "row", alignItems: "center", gap: space.m },

@@ -70,15 +70,9 @@ export function ListeningLayout() {
               <WideToolbar back />
             </Only>
             <Meta />
-            <View style={styles.verses}>
-              <Verses />
-              {picking && (
-                <Only on="wide">
-                  <ShareBar floating />
-                </Only>
-              )}
-            </View>
+            <Verses />
             <Only on="wide">
+              {picking && <ShareBar />}
               <WidePlayer />
             </Only>
           </View>
@@ -231,7 +225,6 @@ const panel = {
 
 const styles = StyleSheet.create({
   outer: { flex: 1 },
-  verses: { flex: 1, minHeight: 0 },
   flex: { flex: 1 },
   from: { alignItems: "center", gap: space.xxs },
   side: { width: SIDEBAR_W, borderEndWidth: 1 },

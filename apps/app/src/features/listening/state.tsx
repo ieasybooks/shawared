@@ -48,7 +48,7 @@ type ListeningValue = {
 
 const Ctx = createContext<ListeningValue | null>(null);
 
-/** A bayt's translation, from the first source with one: half by half (`pair`), or one sentence. */
+/** A bayt's translation, from the first of `sources` with one: half by half (`pair`), or one sentence. None from none. */
 export function translationOf(sources: readonly PublishedSource[], n: number) {
   const tr = sources.find((s) => s.abyat[n]?.translation)?.abyat[n]?.translation;
   return { pair: Array.isArray(tr) ? tr : null, sentence: typeof tr === "string" ? tr : null };

@@ -1,3 +1,4 @@
+import { useFocusEffect } from "expo-router";
 import { createContext, use, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { BackHandler, Platform } from "react-native";
 import { useListening } from "../listening/state";
@@ -41,19 +42,22 @@ export function ShareProvider({ children }: { children: ReactNode }) {
   }, []);
   // Turning the translation on makes room for fewer.
   useEffect(() => setPicked((p) => (p && p.length > limit ? p.slice(0, limit) : p)), [limit]);
-  // While picking, Escape on the web and back on Android stop it; with the image open, its Modal
-  // takes them first and closes the image.
-  useEffect(() => {
-    if (picked === null || showing) return;
-    if (Platform.OS === "android") {
-      const sub = BackHandler.addEventListener("hardwareBackPress", () => (stop(), true));
-      return () => sub.remove();
-    }
-    if (Platform.OS !== "web") return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && stop();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [picked, showing, stop]);
+  // While picking, and while the poem's page is in front, Escape on the web and back on Android
+  // stop it. The image, a question or a menu over the page takes them first (components/ui/escape.ts).
+  const picking = picked !== null;
+  useFocusEffect(
+    useCallback(() => {
+      if (!picking || showing) return;
+      if (Platform.OS === "android") {
+        const sub = BackHandler.addEventListener("hardwareBackPress", () => (stop(), true));
+        return () => sub.remove();
+      }
+      if (Platform.OS !== "web") return;
+      const onKey = (e: KeyboardEvent) => e.key === "Escape" && stop();
+      window.addEventListener("keydown", onKey);
+      return () => window.removeEventListener("keydown", onKey);
+    }, [picking, showing, stop]),
+  );
   const value = useMemo<ShareValue>(
     () => ({
       picked,

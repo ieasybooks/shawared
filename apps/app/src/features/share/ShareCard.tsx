@@ -18,7 +18,6 @@ const CARD_SCALE = 2;
 /** 60 pixels in the image: a little larger than the poem page on a phone the image fills. */
 const VERSE_MAX = 30;
 const VERSE_MIN = 22;
-const NO_TRANSLATION = { pair: null, sentence: null };
 
 /** The poem's title as the image names it: translated where the reader's language has it, else the Arabic in «». */
 export function imageTitle(bundle: PoemBundle, lang: UiLang): { text: string; arabic: boolean } {
@@ -99,7 +98,7 @@ export function ShareCard({
         >
           {withGaps(picked).map(({ n, afterGap }, i) => {
             const bayt = poem.abyat.find((b) => b.n === n)!;
-            const { pair, sentence } = trOn ? translationOf(ordered, n) : NO_TRANSLATION;
+            const { pair, sentence } = translationOf(trOn ? ordered : [], n);
             const half = (h: 1 | 2) => (
               <View style={{ gap: Math.round(size * 0.2) }}>
                 <Half

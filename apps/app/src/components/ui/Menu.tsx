@@ -18,6 +18,7 @@ import { useSettings } from "../../lib/settings";
 import { typeFor, useType } from "../../lib/type";
 import { IconButton, type PressState } from "./controls";
 import { Dir } from "./Dir";
+import { useEscape } from "./escape";
 import { Icon, type IconName } from "./Icon";
 
 const PAD = 4;
@@ -63,17 +64,7 @@ export function Menu({
     if (Platform.OS === "ios") pending.current = action;
     else action();
   };
-  // React Native Web's Modal hears Escape only once it has faded in; a menu closes at once.
-  useEffect(() => {
-    if (Platform.OS !== "web" || !visible) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key !== "Escape") return;
-      e.stopPropagation();
-      onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [visible, onClose]);
+  useEscape(visible, onClose);
   // Each opening measures afresh.
   const [opening, setOpening] = useState(0);
   useEffect(() => {

@@ -139,7 +139,10 @@ test("a bayt is picked with Space too, without playing or pausing the recitation
   await bayt(page, 2).focus();
   await page.keyboard.press("Space");
   await expect(bayt(page, 2)).toBeChecked();
-  expect(await page.evaluate(() => navigator.mediaSession.playbackState)).not.toBe("playing");
+  // Space away from the abyat still plays: had the first Space played too, this one would pause.
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+  await page.keyboard.press("Space");
+  await expect.poll(() => page.evaluate(() => navigator.mediaSession.playbackState)).toBe("playing");
 });
 
 test("Escape puts the image away, then stops the picking", async ({ page }) => {
@@ -153,4 +156,22 @@ test("Escape puts the image away, then stops the picking", async ({ page }) => {
   await expect(bayt(page, 1)).toBeChecked();
   await page.keyboard.press("Escape");
   await expect(page.getByRole("checkbox")).toHaveCount(0);
+});
+
+test("Escape in a question asked while picking, or on a page opened over the poem, leaves the picking alone", async ({ page }) => {
+  await open(page);
+  await pressPoemAction(page, "مشاركة الأبيات");
+  await bayt(page, 1).click();
+  await pressPoemAction(page, "أضف إلى قائمة");
+  await page.getByRole("menuitem", { name: "قائمة جديدة", exact: true }).click();
+  await expect(page.getByRole("textbox", { name: "اسم القائمة" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("textbox", { name: "اسم القائمة" })).toHaveCount(0);
+  await expect(bayt(page, 1)).toBeChecked();
+
+  await page.locator('a[href="/poets/jamil-buthayna"]').filter({ visible: true }).first().click();
+  await expect(page).toHaveURL(/\/poets\/jamil-buthayna$/);
+  await page.keyboard.press("Escape");
+  await page.getByRole("button", { name: "رجوع", exact: true }).filter({ visible: true }).first().click();
+  await expect(bayt(page, 1)).toBeChecked();
 });

@@ -15,7 +15,6 @@ import { useShare } from "../share/state";
 import { translationOf, useListening } from "./state";
 
 const NUMBER_SIZE = 28;
-const NO_TRANSLATION = { pair: null, sentence: null };
 const web = Platform.OS === "web";
 
 type Props = {
@@ -44,7 +43,7 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
   const type = useType();
   const layout = useLayout();
   const ref = useCallback((node: HostInstance | null) => rowRef(bayt.n, node), [bayt.n, rowRef]);
-  const { pair, sentence } = trOn ? translationOf(ordered, bayt.n) : NO_TRANSLATION;
+  const { pair, sentence } = translationOf(trOn ? ordered : [], bayt.n);
 
   // The half being recited is saffron; a whole bayt timed at once lights both halves.
   const halfOn = (h: 1 | 2) => isCurrent && (currentHalf === null || currentHalf === h);

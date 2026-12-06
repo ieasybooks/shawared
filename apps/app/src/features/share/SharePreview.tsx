@@ -4,6 +4,7 @@ import { Image, Modal, Pressable, StyleSheet, Text, View, type HostInstance, typ
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Button, IconButton, Nuqta } from "../../components/ui/controls";
 import { Dir } from "../../components/ui/Dir";
+import { useEscape } from "../../components/ui/escape";
 import { abyatCount, t } from "../../lib/i18n";
 import { responsive, useLayout } from "../../lib/responsive";
 import { useSettings } from "../../lib/settings";
@@ -75,6 +76,7 @@ function Preview({ picked }: { picked: readonly number[] }) {
   const shown = room && chrome !== null ? Math.max(0, Math.min(room.w - 2 * space.xl, MAX_WIDTH, (room.h - MARGIN - chrome) / aspect)) : 0;
   const frameH = Math.round(shown * aspect);
   const [can] = useState(imageActions);
+  useEscape(true, share.hide);
   const send = () =>
     image &&
     shareImage(image, t(lang, "shareVerses")).then(
@@ -99,7 +101,7 @@ function Preview({ picked }: { picked: readonly number[] }) {
           onPress={share.hide}
           style={[StyleSheet.absoluteFill, { backgroundColor: palette.shadow }]}
         />
-        <View style={styles.offstage} pointerEvents="none">
+        <View style={styles.offstage} pointerEvents="none" aria-hidden>
           <ShareCard ref={card} picked={picked} shape={share.shape} onReady={make} />
         </View>
         <Dir

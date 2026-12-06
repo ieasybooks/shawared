@@ -7,6 +7,7 @@ import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { Button } from "./controls";
 import { Dir } from "./Dir";
+import { useEscape } from "./escape";
 
 /**
  * A question over the page: a title, a line of explanation or a name to type, and two
@@ -38,6 +39,7 @@ export function Dialog({
   useEffect(() => {
     if (open) setText(input?.initial ?? "");
   }, [open, input?.initial]);
+  useEscape(open, onClose);
   const submit = () => {
     onConfirm(text);
     onClose();
