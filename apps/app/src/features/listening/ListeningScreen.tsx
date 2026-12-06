@@ -9,7 +9,7 @@ import { usePoemBundle } from "../../lib/content";
 import { paths } from "../../lib/routes";
 import { useSettings } from "../../lib/settings";
 import { player } from "../player/player";
-import { ShareProvider } from "../share/state";
+import { ShareProvider, useShare } from "../share/state";
 import { ListeningLayout } from "./layouts";
 import { ListeningProvider, useListening } from "./state";
 
@@ -67,6 +67,12 @@ const poemOf = (r: StackRoute) => (r.params as { id?: string } | undefined)?.id;
 function FollowQueue({ id }: { id: string }) {
   const navigation = useNavigation();
   const { href } = useSettings();
+  // Not while the reader picks abyat to share, or looks at their image: the page stays theirs.
+  const picking = useShare().picked !== null;
+  const pickingRef = useRef(picking);
+  useEffect(() => {
+    pickingRef.current = picking;
+  });
   useEffect(() => {
     let last = player.now.get().item?.poemId;
     let followed = false;
@@ -76,7 +82,7 @@ function FollowQueue({ id }: { id: string }) {
       const { item, from } = player.now.get();
       const was = last;
       last = item?.poemId;
-      if (followed || !item || was !== id || item.poemId === id || from !== id || !navigation.isFocused()) return;
+      if (followed || pickingRef.current || !item || was !== id || item.poemId === id || from !== id || !navigation.isFocused()) return;
       followed = true;
       const { routes, index } = navigation.getState() as { routes: StackRoute[]; index: number };
       const beneath = routes[index - 1];
@@ -111,7 +117,7 @@ function SpaceKey() {
       if (Platform.OS !== "web") return;
       const onKey = (e: KeyboardEvent) => {
         const el = e.target as HTMLElement | null;
-        if (e.code !== "Space" || e.repeat || el?.closest("input, textarea, [contenteditable]")) return;
+        if (e.code !== "Space" || e.repeat || el?.closest('input, textarea, [contenteditable], [role="checkbox"]')) return;
         e.preventDefault();
         playback.toggle();
       };

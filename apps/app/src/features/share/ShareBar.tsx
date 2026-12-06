@@ -16,7 +16,6 @@ export function ShareBar({ floating = false }: { floating?: boolean }) {
   const { palette, lang, start } = useSettings();
   const type = useType();
   const count = share.picked?.length ?? 0;
-  const full = count >= share.limit;
   return (
     <View
       style={[
@@ -29,8 +28,8 @@ export function ShareBar({ floating = false }: { floating?: boolean }) {
       <View style={styles.text}>
         <View style={styles.head}>
           <Nuqta />
-          <Text style={[type.caption, { color: full ? palette.accentInk : palette.muted, textAlign: start }]}>
-            {t(lang, full ? "imageFull" : "shareVerses")}
+          <Text style={[type.caption, { color: share.full ? palette.accentInk : palette.muted, textAlign: start }]}>
+            {t(lang, share.full ? "imageFull" : "shareVerses")}
           </Text>
         </View>
         <Text accessibilityLiveRegion="polite" style={[type.controlStrong, { color: palette.fg, textAlign: start }]}>
@@ -38,7 +37,7 @@ export function ShareBar({ floating = false }: { floating?: boolean }) {
         </Text>
       </View>
       <Button label={t(lang, "cancel")} onPress={share.stop} />
-      <Button label={t(lang, "nextStep")} onPress={share.show} strong disabled={!count || count > share.limit} />
+      <Button label={t(lang, "nextStep")} onPress={share.show} strong disabled={!count} />
     </View>
   );
 }

@@ -12,9 +12,10 @@ import { useStore } from "../../lib/store";
 import { useSettings } from "../../lib/settings";
 import { useType, VERSE_LINE } from "../../lib/type";
 import { useShare } from "../share/state";
-import { useListening } from "./state";
+import { translationOf, useListening } from "./state";
 
 const NUMBER_SIZE = 28;
+const NO_TRANSLATION = { pair: null, sentence: null };
 const web = Platform.OS === "web";
 
 type Props = {
@@ -38,14 +39,12 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
   const share = useShare();
   const picking = share.picked !== null;
   const picked = !!share.picked?.includes(bayt.n);
-  const left = picking && !picked && share.picked!.length >= share.limit;
+  const left = picking && !picked && share.full;
   const { palette, lang } = useSettings();
   const type = useType();
   const layout = useLayout();
   const ref = useCallback((node: HostInstance | null) => rowRef(bayt.n, node), [bayt.n, rowRef]);
-  const translation = trOn ? ordered.find((s) => s.abyat[bayt.n]?.translation)?.abyat[bayt.n]?.translation : undefined;
-  const pair = Array.isArray(translation) ? translation : null;
-  const sentence = typeof translation === "string" ? translation : null;
+  const { pair, sentence } = trOn ? translationOf(ordered, bayt.n) : NO_TRANSLATION;
 
   // The half being recited is saffron; a whole bayt timed at once lights both halves.
   const halfOn = (h: 1 | 2) => isCurrent && (currentHalf === null || currentHalf === h);
@@ -56,7 +55,7 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
     const align = pair || sentence ? styles.center : h === 1 ? layout.style(sized.alignStart) : layout.style(sized.alignEnd);
     return (
       <View style={[layout.style(sized.half), pair && styles.withTr]}>
-        <Words n={bayt.n} half={h} text={text} color={halfColor(h)} on={halfOn(h)} align={align} inset={trOn ? 0 : h} />
+        <Words n={bayt.n} half={h} text={text} color={halfColor(h)} on={halfOn(h)} align={align} inset={trOn ? 0 : h} picking={picking} />
         {pair && <Text style={[type.verseTranslation, styles.tr, { color: halfOn(h) ? palette.fg : palette.muted }]}>{pair[h - 1]}</Text>}
       </View>
     );
@@ -72,14 +71,28 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
       onHoverOut={() => hover.bayt.get().n === bayt.n && hover.bayt.set({ n: null })}
       accessibilityLabel={t(lang, "verse", { n: bayt.n })}
       {...(picking
-        ? { accessibilityRole: "checkbox" as const, accessibilityState: { checked: picked }, "aria-checked": picked }
+        ? {
+            accessibilityRole: "checkbox" as const,
+            accessibilityState: { checked: picked, disabled: left },
+            "aria-checked": picked,
+            "aria-disabled": left,
+            // A checkbox takes Space, which React Native Web gives only to buttons.
+            ...(web && {
+              onKeyDown: (e: { nativeEvent: object; preventDefault: () => void }) => {
+                if ((e.nativeEvent as { key?: string }).key !== " ") return;
+                e.preventDefault();
+                share.toggle(bayt.n);
+              },
+            }),
+          }
         : { accessibilityHint: t(lang, "expand") })}
       style={[
         styles.bayt,
         layout.style(sized.bayt),
         (pair || sentence) && styles.baytTr,
-        isCurrent && { backgroundColor: palette.raise, borderColor: palette.line },
-        isPinned && !isCurrent && { backgroundColor: palette.fold, borderColor: palette.line },
+        // While picking, only the picked abyat stand out.
+        !picking && isCurrent && { backgroundColor: palette.raise, borderColor: palette.line },
+        !picking && isPinned && !isCurrent && { backgroundColor: palette.fold, borderColor: palette.line },
         picked && { backgroundColor: palette.fold, borderColor: palette.line },
         left && styles.left,
       ]}
@@ -93,8 +106,6 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
       {sentence && (
         <Text style={[type.verseTranslation, styles.tr, styles.trs, { color: isCurrent ? palette.fg : palette.muted }]}>{sentence}</Text>
       )}
-      {/* Over the words, so a tap on a word with a meaning picks the bayt too. */}
-      {picking && <View style={StyleSheet.absoluteFill} />}
     </Pressable>
   );
 });
@@ -173,6 +184,7 @@ function Words({
   on,
   align,
   inset,
+  picking,
 }: {
   n: number;
   half: 1 | 2;
@@ -182,8 +194,11 @@ function Words({
   align: StyleProp<ViewStyle>;
   /** Phones step the halves when there's no translation: the sadr keeps off the end, the ajuz off the start. */
   inset: 0 | 1 | 2;
+  /** While abyat are picked to share, the words are the bayt's, not buttons of their own. */
+  picking: boolean;
 }) {
   const { words, openWord, focus, bundle, hover } = useListening();
+  const share = useShare();
   const { palette } = useSettings();
   const type = useType();
   const layout = useLayout();
@@ -198,7 +213,7 @@ function Words({
   const focused = focus ? words.get(focus)?.address : undefined;
   const list = shown.map((w, i) => {
     const key = wordKey(n, half, i + 1);
-    if (!words.has(key))
+    if (picking || !words.has(key))
       return (
         <Text key={key} style={base}>
           {w}
@@ -210,6 +225,7 @@ function Words({
         accessibilityRole="button"
         accessibilityLabel={plain[i]}
         onPress={() => openWord(key, n)}
+        {...(web ? {} : { onLongPress: () => share.start(n) })}
         onHoverIn={
           web
             ? (e) => {

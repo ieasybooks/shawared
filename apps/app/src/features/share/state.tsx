@@ -1,17 +1,16 @@
 import { createContext, use, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
-import { Platform } from "react-native";
+import { BackHandler, Platform } from "react-native";
 import { useListening } from "../listening/state";
 import { limitFor, shapeFor, toggle as toggled, type Shape } from "./selection";
 
 type ShareValue = {
   /** The abyat picked for the image, in poem order; null while the reader isn't picking. */
-  picked: number[] | null;
-  /** How many the image holds. */
+  picked: readonly number[] | null;
+  /** How many the image holds, and whether it holds them. */
   limit: number;
-  /** Whether each half carries its translation, as on the page. */
-  translated: boolean;
+  full: boolean;
   shape: Shape;
-  /** Starts picking, with `n` already picked when it starts from a bayt. */
+  /** Starts picking; with `n`, picks it too, also when picking has started already. */
   start: (n?: number) => void;
   toggle: (n: number) => void;
   /** Stops picking and closes the image. */
@@ -28,18 +27,29 @@ const Ctx = createContext<ShareValue | null>(null);
 /** Sharing abyat as an image, on a poem's page: picking them, and the image made from them. */
 export function ShareProvider({ children }: { children: ReactNode }) {
   const { trOn } = useListening();
-  const [picked, setPicked] = useState<number[] | null>(null);
+  const [picked, setPicked] = useState<readonly number[] | null>(null);
   const [showing, setShowing] = useState(false);
   const limit = limitFor(trOn);
-  const start = useCallback((n?: number) => setPicked(n === undefined ? [] : [n]), []);
+  const start = useCallback(
+    (n?: number) => setPicked((p) => (n === undefined ? (p ?? []) : p?.includes(n) ? p : toggled(p ?? [], n, limit))),
+    [limit],
+  );
   const toggle = useCallback((n: number) => setPicked((p) => (p ? toggled(p, n, limit) : p)), [limit]);
   const stop = useCallback(() => {
     setShowing(false);
     setPicked(null);
   }, []);
-  // On the web Escape stops picking; with the image open, it closes the image first (its Modal).
+  // Turning the translation on makes room for fewer.
+  useEffect(() => setPicked((p) => (p && p.length > limit ? p.slice(0, limit) : p)), [limit]);
+  // While picking, Escape on the web and back on Android stop it; with the image open, its Modal
+  // takes them first and closes the image.
   useEffect(() => {
-    if (Platform.OS !== "web" || picked === null || showing) return;
+    if (picked === null || showing) return;
+    if (Platform.OS === "android") {
+      const sub = BackHandler.addEventListener("hardwareBackPress", () => (stop(), true));
+      return () => sub.remove();
+    }
+    if (Platform.OS !== "web") return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && stop();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -48,12 +58,12 @@ export function ShareProvider({ children }: { children: ReactNode }) {
     () => ({
       picked,
       limit,
-      translated: trOn,
+      full: (picked?.length ?? 0) >= limit,
       shape: shapeFor(picked?.length ?? 0, trOn),
       start,
       toggle,
       stop,
-      showing: showing && !!picked?.length,
+      showing,
       show: () => setShowing(true),
       hide: () => setShowing(false),
     }),
