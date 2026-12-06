@@ -3,7 +3,7 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "A Night Cloud Scouts for Land to Water",
+  "title": "A night cloud seeks land to water",
   "intro": "Ali ibn al-Jahm mourns the caliph al-Mutawakkil, killed at Samarra in 247 AH (861 CE). For nearly a third of the poem the eye follows a cloud that brings water to Iraq and dresses Baghdad in blossom. A glimpse of its departure brings back the standards of the troops that deserted the caliph. The poet names the man who stayed, reproaches those who fled and eventually addresses his former patron about the advice he chose to hear.",
   "abyat": {
     "1": {
@@ -11,7 +11,7 @@
         "Many a cloud has travelled by night seeking land to water.",
         "I have watched it with an eye that seldom sleeps."
       ],
-      "sharh": "The indefinite opening can evoke many such nights before the poet follows one cloud in particular. It already has two attributes that will matter in a court elegy, the ability to choose its ground and a gift to bestow."
+      "sharh": "His sleepless eye follows a cloud travelling by night, searching for land to water. The Arabic word for watering it lavishly also suggests a gift freely given."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "She sways along with her. If the girl flags,",
         "she never scolds. If she hurries, she never calls her back."
       ],
-      "sharh": "The guide keeps contact through a change of speed. Her two acts of restraint give the reader a precise sense of the breeze, strong enough to carry the cloud and gentle enough to leave it its own gait."
+      "sharh": "The old woman sways along with the girl. When the girl slows, she lets her keep her pace. When she hurries, she lets her go ahead. The wind is as gentle with the cloud."
     },
     "4": {
       "translation": [
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "Then its lightning began to hurt the eyes,",
-        "and its thunder nearly deafened those who heard it,"
+        "When its lightning hurt the eyes",
+        "and its thunder all but deafened those who heard it,"
       ],
       "sharh": "After the light touch of the guiding hand, the storm registers as a physical assault on two senses. The suspended “when” clause holds the listener inside it before any rain has reached the ground."
     },
@@ -60,7 +60,7 @@
         "Seeing how badly the provinces of Iraq needed it,",
         "it stayed in Iraq and gave them rain in plenty."
       ],
-      "sharh": "The cloud has inspected the soil like someone assessing a petition. Iraq is named twice, first as a place of need and then as the place a giver elects to remain. The stay acquires a moral purpose."
+      "sharh": "Seeing how much the provinces of Iraq need its rain, the cloud decides to stay. Iraq’s name returns in the second half as the place it has chosen to water."
     },
     "9": {
       "translation": [
@@ -95,7 +95,7 @@
         "And the Tigris is like mail of double weave,",
         "its rings now showing, now hiding their iron."
       ],
-      "sharh": "The ripple supplies the ring, and the shifting light makes the iron appear and disappear. This is the first piece of armour to enter a scene dressed until now in silk and jewellery."
+      "sharh": "Ripples on the Tigris look like interlocking rings of mail. A gleam on the water comes and goes like a flash of iron."
     },
     "14": {
       "translation": [
@@ -109,14 +109,14 @@
         "It sped away faster than sight, as though",
         "Ubayd Allah’s troops had turned their standards in flight."
       ],
-      "sharh": "The spectator’s eye loses the cloud and finds the standards of a retreating army in its place. Ibn Tabataba quotes the movement into this half-line. The comparison is the hinge on which a weather piece becomes a political elegy."
+      "sharh": "As the cloud races out of sight, the poet sees the standards of Ubayd Allah’s fleeing troops in its place. The sudden resemblance brings him to the night the caliph was killed."
     },
     "16": {
       "translation": [
-        "They left the Commander of the Faithful lying fallen,",
-        "a martyr. Among the best of kings are their martyrs."
+        "They left the Commander of the Faithful struck down,",
+        "a martyr, and their martyr one of the best of kings."
       ],
-      "sharh": "What looked like unencumbered speed now has a cost, a man left on the ground. The caliph receives his title and the name of martyr before he receives his personal name. The mourner is claiming how he should be remembered."
+      "sharh": "The troops left al-Mutawakkil struck down. The mourner calls their fallen caliph a martyr and counts him among the best of kings."
     },
     "17": {
       "translation": [
@@ -151,12 +151,12 @@
         "Yes, Fath ibn Khaqan took his stand.",
         "Hashim’s own long-established retainer did all he could."
       ],
-      "sharh": "“Yes” corrects the sweeping indictment. Fath stays by the caliph, turning a simple change of posture into proof that at least one member of the household understood his bond."
+      "sharh": "One man stayed. Fath ibn Khaqan stood by the caliph when others fled, honouring his long bond with the house of Hashim."
     },
     "22": {
       "translation": [
-        "He gave a free man’s life, and its nobility made it easy",
-        "to enter death where its approach fills men with fear."
+        "He gave his life. His noble soul made it easy",
+        "to go down to death where others dread to go."
       ],
       "sharh": "The man just called a retainer has a “free” soul. Freedom is measured by his choice to stay. The familiar action of going down to water gives death an approach one man is willing to take."
     },
@@ -207,7 +207,7 @@
         "Alas for troops neglected by their kings,",
         "and alas for kings abandoned by their troops."
       ],
-      "sharh": "The groups exchange their places in the sentence. Each has been let down by the one that it in turn let down. The compact reversal gathers together the accusation against the soldiers and the earlier criticism of their ruler."
+      "sharh": "Rulers failed their troops, and the troops deserted their rulers. The two names exchange places so that each party has its share of blame."
     },
     "30": {
       "translation": [
@@ -642,7 +642,7 @@
     },
     "27.2.1": {
       "word": "بِها",
-      "meaning": "“Through it”, referring back to the Tahirid company or the mainstays of the caliphate. The recording has biha. Mardam and the video card read bihim, “through them”, with the men as antecedent."
+      "meaning": "“Through it” may refer to the Tahirid company or to the supports of the caliphate. Mardam prints “through them”, pointing to the men."
     },
     "27.2.3": {
       "word": "أَطنابُها",
@@ -660,7 +660,7 @@
       "word": "لِجُنودٍ",
       "head": "جُند",
       "root": "ج ن د",
-      "meaning": "Troops. The reciter uses the same li- in the lament for the kings in the next half. Soldiers and kings exchange places as the ones who abandon and the ones abandoned."
+      "meaning": "The troops whose rulers failed them. The cry is repeated for the rulers whose troops deserted them."
     },
     "30.1.5": {
       "word": "جَعفَرٌ",

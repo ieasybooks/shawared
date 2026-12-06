@@ -39,3 +39,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 16.1 · 154.16 s | missing «الا» | Wider clip recovers the edited half. |
 | 16.2 · 159.32 s | «حرايرا» → «حرايره» | Full take recovers the edited half. |
 | 18.2 · 179.74 s | «البواكرا» → «البواكره» | Wider clip recovers the edited half. |
+
+### Reading the poem
+
+The headnote at p. 67 says «ذكر له أن النعمان عليل». P. 68 explicitly says the sick king was carried alive «ليستريح بذلك، وليعلم بمرضه، ويدعى له». His litter (4) is not a funeral procession. The same page explains «فهو يفرق ويرهب أن تقمره المنية» for their competing lots (6). At 19 p. 71 reads «الفلج: الظفر والغلبة على العدو». At 21 it explains the sea «يرمي بها بقوته واضطراب أمواجه»: the ferries are tossed by the waves. [Ibrahim, p. 67](https://archive.org/details/3409pdf_202001/page/n66/mode/1up) · [p. 68](https://archive.org/details/3409pdf_202001/page/n67/mode/1up) · [p. 71](https://archive.org/details/3409pdf_202001/page/n70/mode/1up)

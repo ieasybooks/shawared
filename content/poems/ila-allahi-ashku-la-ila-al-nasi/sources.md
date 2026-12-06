@@ -38,3 +38,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 3.2 | «له كبد حري عليك تصدع» → «لفضيله الدكتور محمد راتب النابلسي» | Cohere matches in the whole-track context. |
 | 4.1 | «بادكاركم مولع» → «بادكاركموله» | See the compared readings above. The isolated clip is inconclusive. |
 | 13.1 | missing «ال» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
+
+## Bilingual editorial review
+
+The diwan gives the love complaint and the closing prayer in this order. Ibn Aydamur attributes the opening to Kuthayyir, al-Suyuti gives several common verses to Jamil. The repeated «مولع» in the two performed halves plays the individual’s absorption in his beloved against any exile’s longing. At 11 «استأسرت» keeps the heart’s own act of surrender. At 12 Usama ibn Munqidh quotes this very verse and tells the traditional story of the judge requesting a signal when he erred, «اجعلوا لي أمارة أعرفها». The listener now knows why the staff is struck. [Diwan no. 62](https://dawawin.ir/ar/كثير-عزة/62/) · [Ibn Aydamur, IV, p. 203](https://shamela.ws/book/20762/1631) · [Al-Suyuti, II, p. 846](https://shamela.ws/book/17724/845) · [Usama, al-Asa, p. 187](https://shamela.ws/book/967/13)

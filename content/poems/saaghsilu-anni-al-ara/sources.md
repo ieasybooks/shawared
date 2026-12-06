@@ -34,3 +34,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 5.1 · 39.80 s | «اخو غمرات» → «اخوها مره» | The recording gives أخو غمرات. Al-Marzuqi explains غمرات as the perils and records عزمات as the other reading. See the scored comparison. |
 | 6.1 · 49.40 s | «تردع عزيمه» → «ترضع عزيمات» | Al-Marzuqi quotes this half with تردع عزيمة همّه and explains ردع as holding back. The apparent second verb «ترضع» does not fit the action. |
 | 8.2 · 74.66 s | «جانبا» → «جانبه» | The words are present in full Audar. |
+
+## Bilingual reading
+
+Al-Zirikli names Bilal and adds «وقيل: هدمها الحجاج». At 1 al-Marzuqi distinguishes the nominative reading, «القضاء بمعنى الحكم», from the recorded accusative, «الموت المحتوم والقدر المقدور». At 4 the owner is «يعني به نفسه» and «سمي ملكه ميراثاً وهو حيّ». At 5 the variants «غمرات ... وهي الشدائد»، «عزمات»، «مفظع الأمر» and «مقطع الأمر ... فصله» explain the two pairs of readings. Al-Jirawi also prints «من مفظع الأمر». [Al-Zirikli, III, p. 88](https://shamela.ws/book/12286/2187) · [continuation of p. 88](https://shamela.ws/book/12286/2188) · [Al-Marzuqi, p. 52](https://shamela.ws/book/26536/34) · [p. 54](https://shamela.ws/book/26536/36) · [p. 55](https://shamela.ws/book/26536/37) · [Al-Jirawi, I, p. 614](https://shamela.ws/book/6902/565)
+
+At 7 al-Marzuqi makes the troops the object, «مقتحماً الجيوش والشدائد», and explains the alternative «الكرائب وهي الشدائد». The different vowel of «مقدّم» can also mean he is put ahead to shield his people. At 8 he keeps his decision «بمرأى منه لا يغفل عنه». At 9 al-Baghdadi explicitly identifies the hilt, «قائم السيف: مقبضه». [Al-Marzuqi, p. 56](https://shamela.ws/book/26536/38) · [Al-Baghdadi, VIII, p. 144](https://shamela.ws/book/12732/3682)

@@ -42,3 +42,11 @@ Release `3d7c7da0eb028307` compares a fresh narrow Cohere cut at every occurrenc
 | 24 | 12.2 | 60.92–63.08 | (وَالدَّهْرِ إِذْ حَنَتْ بُخُوتُهُ) | ساد الدهر إذ حنت بخوت | The matched word-score is tied. The two editions read حانت, expressing the arrival of time’s misfortunes. The chanted vowel in the clips resembles حنّت. The bilingual note states the uncertainty. |
 | 28 | 14.2 | 71.26–73.40 | باطن سوف يفوته | وقالوا بطل سوف يفوت | Both editions of al-Barudi give باطل, describing the vision that is this passing world. The clip readings باطن and بطل lose the l or vowel found in the books. |
 | 30 | 15.2 | 75.92–79.26 | (وَلَا تَقَالُوا لَهِ قُوتُوا) | من فيها غير تقوى الله قوتهم | The last «غير تقوى الله قوت» makes piety his sole provision. The two transcribers drop or move the opening of the half. Both printed texts preserve its construction. |
+
+### Reading the poem
+
+Hindawi, p. 65, heads this poem «وقال في الزهد». The silent addressee of 4–6 speaks no reply. «وخلت تلك التخوت» at 8 makes the thrones the tangible trace of the kings, then «عمرت منهم قبور / وخلت منهم بيوت» gives the change of dwelling. The last provision is «تقوى الله».
+
+[Diwan, p. 65](https://downloads.hindawi.org/books/41969168.pdf#page=65)
+
+Hindawi p. 65 prints «إذ حانت بخوت». The bilingual card keeps the audible uncertainty about the vowel. The measurements are in the source record.

@@ -52,3 +52,7 @@ Every final half was transcribed separately and compared with its Arabic text. 3
 | 17.1 (87.00 s) | «بليه اني» → «بريه ان ليا» | The complete half matches Cohere and Audar in the continuous transcription. |
 
 At individual clip boundaries the recogniser additionally reports 6.1 starts with «هو», 17.2 starts with «اني». The performance order and repeated passages are accounted for in the cue sequence above.
+
+## The two uses of عِبَر
+
+Al-Khazraji no. 283, pp. 148–149, prints عِبَر both among the lessons of changing days at 8 and in the contrast between his own day and night at 15. Lisan al-Arab IV p. 532 gives «والجمع عَبَرات وعِبَر؛ الأخيرة عن ابن جنّي». The eyelids wet with pearls in 16 support weeping in 15. At 14 «مذاقه مرّ» fills the first half and the clear and clouded drink belongs to the second. At 3 the beloved is the only object of desire, not the condition for desiring other things. [Al-Khazraji pp. 148–149](https://archive.org/details/3368pdf_202001/page/n163/mode/1up) · [Lisan al-Arab IV p. 532](https://shamela.ws/book/1687/2492)

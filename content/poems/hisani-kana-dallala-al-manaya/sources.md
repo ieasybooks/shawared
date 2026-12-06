@@ -30,3 +30,7 @@ Wafir with ʿayn as the rhyme consonant and a released alif. The first sadr divi
 The final highlight for 6.2 ends at 67.67 s on the app master. The 5 half-lines whose end times changed were transcribed again. The final per-half check flags 3 halves.
 
 The revised 6.1 now gives «بأسي». In a continuous excerpt across 4.1 both systems still write «معجبان» as one word. The two words «مع جبان» give the companion to whom the speaker lends his spear. The separate word timings and the print variants are recorded above.
+
+## The market before the excerpt
+
+Beirut p. 52 puts «وصيّرنا النفوس لها متاعا» immediately before the horse as broker. Its dust («غبارها») differs from Tarad’s reading of depths, «غمارها», p. 90. The opening orientation quotes the omitted line so the listener knows what the horse buys and sells. The last line gives two possible measures with «أو». [Beirut, p. 52](https://archive.org/details/AAlexandrina-027929/page/n55/mode/1up) · [Tarad, p. 90](https://archive.org/details/3926pdf/page/n89/mode/1up)

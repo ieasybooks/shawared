@@ -26,3 +26,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 8.1 · 74.96 s | «درييه» → «دريت» | Cohere agrees after normalising stretched vowels and endings. |
 | 9.1 · 85.82 s | «نهدها» → «النهداها» | Audar agrees after normalising stretched vowels and endings. |
 | 9.2 · 91.14 s | «ابذعرت» → «ابذع الراتب» | Cohere agrees after normalising stretched vowels and endings. |
+
+## Editorial reading
+
+The annotated Asma'iyyat, pp. 135–137, explains «رهواً» as «سراعاً متتابعة», the morning raid as «أغرت عليهم صباحاً» and the horsemen's helmets as «قلانس الحديد». For the eyes at 2 Ibn Sida gives «وازمهرّتا: احمرّتا من الغضب». The gloss at 6 reads «لم تمنعني ختونتي من الإيقاع بهما نصرة لقومي». At 9 the account on p. 135 puts Jarm against Nahd, and the note at p. 137 gives both «لم تقاوم جرم نهداً» and «لم تكف جرم نهداً». The translation follows the first, with the other sense in both explanations. Ibn Ashur III, p. 1206, glosses the final verb «شق اللسان». [Asma'iyyat, p. 135](https://archive.org/details/asmaiyyat/page/n134/mode/1up) · [p. 136](https://archive.org/details/asmaiyyat/page/n135/mode/1up) · [p. 137](https://archive.org/details/asmaiyyat/page/n136/mode/1up) · [Ibn Sida IV, p. 480](https://shamela.ws/book/9757/2101) · [Ibn Ashur III, p. 1206](https://shamela.ws/book/147597/1170)
+
+Al-Tabrisi’s gloss at 9 belongs to his account «فعبّأ عمرو جرماً لنهد ... ففرّت جرم» on p. 135. Amr expected Jarm to deal with the opposing Nahd for him.

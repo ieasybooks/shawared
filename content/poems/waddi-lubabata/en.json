@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Bid Lubaba Farewell Before You Leave",
-  "intro": "Umar ibn Abi Rabi'a asks his companions for a chance to bid Lubaba farewell. One answers him directly, the watchers fall asleep, and the lovers at last come face to face. Her final movement towards him leaves open how much she means to grant.",
+  "intro": "Umar ibn Abi Rabi'a wants to see Lubaba before he leaves. A travelling companion agrees to wait. Umar watches for the people who might betray them to fall asleep. When Lubaba comes out, it is up to her how close they get.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "He said, “Decide as you like. We will not dispute",
         "what you desire, for we are in no hurry."
       ],
-      "sharh": "A second voice turns a solitary wish into an actual opportunity."
+      "sharh": "His companion tells him to choose for himself and assures him that the party will wait."
     },
     "4": {
       "translation": [
@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "When night finally drew its darkness about us",
-        "I watched for the enemy to forget to inform,"
+        "When the night drew its darkness about us",
+        "and I watched for the spiteful informer to drop his guard,"
       ],
-      "sharh": "The threat is a report, so the watch concerns other people’s attention."
+      "sharh": "Umar waits for darkness and for a chance to escape the notice of an enemy who might tell on them."
     },
     "7": {
       "translation": [
@@ -58,9 +58,9 @@
     "8": {
       "translation": [
         "she came out swaying in her clothes like",
-        "a snake gliding down a bank of loose sand."
+        "a snake gliding over a dune of loose sand."
       ],
-      "sharh": "The comparison describes a supple, nearly soundless emergence."
+      "sharh": "Lubaba sways as she comes out. Her body moves beneath her clothes like a snake gliding over loose sand."
     },
     "9": {
       "translation": [
@@ -78,17 +78,17 @@
     },
     "11": {
       "translation": [
-        "I stayed, working on her with words that,",
-        "cast like a charm on a wary creature, would bring it down."
+        "I stayed and charmed her with words that even a mountain goat,",
+        "under their spell, could never resist coming down for."
       ],
-      "sharh": "Words are the lover’s charm. The final line will measure their actual power."
+      "sharh": "He speaks to Lubaba as though his words were a charm. He boasts that even a wild goat safe on its mountain would have to come down if he spoke to it like this."
     },
     "12": {
       "translation": [
-        "She draws near and raises hope, then her own resolve",
-        "withholds the gift and will not let the bond come loose."
+        "She draws near and raises my hopes, then holds back her gift,",
+        "her heart unwilling to give it freely."
       ],
-      "sharh": "The hoped-for outcome remains hers to grant or withhold, even after the night’s obstacles have fallen away."
+      "sharh": "Lubaba comes close enough to raise his hopes, then holds back. How much to give is her decision."
     }
   },
   "words": {
@@ -136,7 +136,7 @@
       "word": "أَيمٌ",
       "head": "الأَيم",
       "root": "أ ي م",
-      "meaning": "Aym: a snake."
+      "meaning": "A snake gliding over a dune, as in the Basran Hamasa. The Dar al-Qalam edition has wind sweeping sand off the dune."
     },
     "8.2.4": {
       "word": "كَثيبٍ",

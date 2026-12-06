@@ -111,3 +111,8 @@ The drafter checked the draft first, when no second reader could be started (it 
 - **English:** 14.1 "Their swift trot" now "Their racing pace".
 - **Intro:** a sentence on why the poem is remembered, from the sources: al-Wahidi calls 24 a proverb, and al-Barquqi calls the last bayt «بيت القصيد».
 
+## Notes on the explanations
+
+Al-Wahidi opens «لما دخل الكوفة» and dates the poem to Rabiʿ I 351. The ransom of verse 1 favours the quick mount whose speed brings the traveller to safety at 3. The recording description above gives the nine omitted verses before the final maxim. [Al-Wahidi, p. 347](https://shamela.ws/book/754/347) · [Muʿjiz, p. 413](https://shamela.ws/book/753/413).
+
+At 16 Ibn Furraja’s «والهاء في جوزه لأعكش» distinguishes the middle of the land from what remains of the night. Ibn Jinni’s «صدر الليل» offers a second way to understand the time. At 25 Muʿjiz describes someone asleep «في حال يقظته». For 27, al-Wahidi writes «فاستحسن من نفسه ما يستقبحه غيره». [Al-Wahidi, p. 348](https://shamela.ws/book/754/348) · [Muʿjiz, p. 414](https://shamela.ws/book/753/414) · [Al-Wahidi, p. 349](https://shamela.ws/book/754/349).

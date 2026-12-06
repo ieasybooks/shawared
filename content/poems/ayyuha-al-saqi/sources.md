@@ -67,3 +67,7 @@ The seven intervals fall after closed musical phrases. Four Cohere outputs are t
 | 5.1 → 5.2 | 125.36–127.02 | `(موسيقى مبهجة)` | `الله أكبر` |
 | 5.2 → 6.1 | 139.20–141.00 | `(موسيقى مؤثرة)` | `الله أكبر` |
 | 6.2 → end | 170.26–171.81 | ∅ | ∅ |
+
+### Who speaks and who is pitied
+
+Ibn Dihya p. 205 introduces the song with «وقوله», in the account of the man he calls «شيخنا الوزير أبو بكر» on p. 206. P. 205 has «قد دعوناك» and «جذب الزق إليه واتكا», so the plural belongs to the callers and the man taking the wineskin is the companion. P. 206 «ما له يبكي لما لم يقع» retains the crucial unborn separation. The active complaint in the performed words is paired with the materially different printed passive, Ibn al-Khatib p. 204 «حقها أن تُشتكى … كمدُ اليأس وذلُّ الطمع». [Pp. 205–206](https://archive.org/details/02159654/page/n262/mode/1up) · [Ibn al-Khatib p. 204](https://shamela.ws/book/95575/193).

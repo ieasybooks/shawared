@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "I love you with two loves",
-  "intro": "Abu Talib al-Makki ascribes four verses about two loves to Rabi'a. Al-Kalabadhi records them without naming the poet. Muhammad Abbas sings three of the four, introducing them with two verses from the modern song associated with Tahir Abu Fasha. A heart closes at the beginning and a veil lifts just before the opening returns.",
+  "intro": "Muhammad Abbas opens with “I first knew love”, one of two verses from a later song associated with Tahir Abu Fasha. The older poem begins when he sings “I love you with two loves”. Abu Talib al-Makki attributes its four verses to Rabi'a, and al-Kalabadhi quotes them anonymously. Abbas sings the first three before returning to the opening words.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,28 +18,28 @@
         "I rose to speak privately to you, who see",
         "what hearts conceal, though we cannot see you."
       ],
-      "sharh": "The intimacy of speaking alone holds an asymmetry. God already sees the speaker's innermost thoughts, while the change to “we” makes the limits of human sight everyone's."
+      "sharh": "She begins with “I” and ends with “we”. The God she addresses in private can see into every heart."
     },
     "3": {
       "translation": [
-        "I love you with two loves, the love of desire",
-        "and a love you are worthy of."
+        "I love you with two loves, one born of longing",
+        "and one because you are worthy of love."
       ],
       "sharh": "Both loves have the same object. What distinguishes them is whether the speaker starts from her own desire or from the worth of the one she loves."
     },
     "4": {
       "translation": [
-        "As for the love that comes of desire,",
-        "remembering you absorbs me to the exclusion of all others."
+        "As for the love that comes of longing,",
+        "remembering you leaves me no thought for anyone else."
       ],
-      "sharh": "The first love is recognisable by what happens to her attention. Remembering the beloved leaves no room for anyone else."
+      "sharh": "She describes the first love by what it does to her attention. Whoever else might claim it falls from her thoughts."
     },
     "5": {
       "translation": [
         "As for the love you are worthy of,",
         "you draw back the veils until I see you."
       ],
-      "sharh": "In the first love she does the remembering. Here the beloved acts, removing what stands in the way of sight and answering the earlier admission that humans cannot see him."
+      "sharh": "In the first love she does the remembering. Here God draws back the veils. Al-Makki reads this final vision as a gift in the life to come."
     }
   },
   "words": {
@@ -48,29 +48,16 @@
       "root": "ه و ي",
       "meaning": "Desire or love felt as an inclination of the heart."
     },
-    "1.1.3": {
-      "word": "مُذ",
-      "meaning": "Ever since, marking when love first became known."
-    },
-    "1.2.4-5": {
-      "word": "مَن عَداكَ",
-      "meaning": "Everyone other than you."
-    },
     "2.1.2": {
       "word": "أُناجيكَ",
       "head": "ناجى",
       "root": "ن ج و",
       "meaning": "To speak to someone intimately. Here it is a private prayer."
     },
-    "2.2.1": {
-      "word": "خَفايا",
-      "root": "خ ف ي",
-      "meaning": "Hidden things, here the thoughts a person never speaks."
-    },
     "3.1.3-4": {
       "word": "حُبَّ الهَوى",
       "head": "حُبّ الهَوى",
-      "meaning": "“The love of desire” names love as the lover feels it."
+      "meaning": "“Love born of longing.” Hawa is the heart’s inclination towards someone."
     },
     "4.2.2": {
       "word": "بِذِكرِكَ",
@@ -82,7 +69,7 @@
       "word": "لِلحُجُبِ",
       "head": "حُجُب",
       "root": "ح ج ب",
-      "meaning": "Veils. In this prayer they are whatever stands between the worshipper and a vision of God."
+      "meaning": "Veils, things that screen someone from sight. The recording follows al-Makki’s “you draw back the veils”. Al-Kalabadhi gives a different line, “I do not see the world until I see you”."
     }
   }
 }

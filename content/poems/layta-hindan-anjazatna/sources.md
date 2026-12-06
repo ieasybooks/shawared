@@ -71,3 +71,11 @@ Release `13e6996cd942896d` has 36 timed half-occurrences, 158 timed words and 12
 | 18.2 | 151.44–155.70 | ضحكت هند وقالت بعد غد | ضحكات دون وقالت بعد غد | Narrow Cohere and all three printed endings identify Hind and her answer بعد غد. Audar’s دون is a poor segmentation of her name. A new numbered poem follows immediately in Fayiz Muhammad. |
 
 All twelve verifier flags are represented, together with the opening and closing controls. The gap proof found no intervening sung material. [Gap review](../../../media/work/zPckpepRPh0/gap-review/3c3285af4405363d/gaps.json)
+
+### Bilingual review, verses 1–18
+
+Fayiz Muhammad p. 106 marks the women’s proverb «حسن في كل عين من تود» before the poet’s own charge of envy. The statement at 3 is hearsay, «زعموها». At 11 the displayed first person «قلت لها» and at 17 «حدثوني» agree with al-Arabi p. 108. His n. 3 explains the tied knots. The opening wish also occurs in al-Jahiz, al-Bursan, p. 27.
+
+[Scan n105](https://archive.org/details/3551pdf_202001/page/n105/mode/1up) · [Scan n235](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n235/mode/1up) · [Leaf 114](https://sites.dlib.nyu.edu/viewer/books/columbia_aco001206/114) · [al-Jahiz p. 27](https://shamela.ws/book/10538/17)
+
+The epithet غادة at 7 describes the woman before the verse turns to her smile. Abd al-Hamid p. 321 n. 4 gives «الناعمة». [p. 321](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n234/mode/1up)

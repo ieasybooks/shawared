@@ -59,3 +59,9 @@ The lead compared every app half with isolated Cohere recognition, then widened 
 Full Audar compresses part of 20.1–20.2 into «الحقيقة» and inserts «أهل النار» across 44.2. Continuous Cohere and the joined local audio recover the hostility earned by defenders of truth and «في مصر عون الأمهات». Neither creates an extra half. The partial restart of 33.1 is described above.
 
 Working evidence is in `media/research/qum-lil-muallimi/` (reader drafts, images and collation) and `media/work/97I3oQmFT-0/` (cut, phones or word alignment, whole transcripts, final `verify.log` and `audited-flags/asr`). The timings and ASR strings document this performance. Where clipped or stretched sounds admit more than one reading, the discussion above gives the grounds for the editorial choice.
+
+### Reading the poem
+
+Dar al-Awda I, p. 180 gives the teachers’ club in its headnote. P. 181 prints «فسقى الحديث وناول التنزيلا» and glosses «التنزيل: القرآن». In 7 the Hadith is the drink offered, and the people are its recipients. P. 182 places «يتلو الرجال عليهم شهواتهم» after the young animals being coaxed. The audience hears its own desires in a speaker’s solemn voice. P. 183 has «فتـيان الحمى … كهولا», adulthood after youth, and dates «السبت العظيم» to the parliamentary opening. P. 184 n. 1 describes the unknown soldier as one who works without seeking a reward, «وفي غير انتظار مكافأة، أو جزاء».
+
+[Beirut I, p. 180](https://archive.org/details/BBib-Alex-02914/page/n183/mode/1up) · [Beirut I, p. 181](https://archive.org/details/BBib-Alex-02914/page/n184/mode/1up) · [Beirut I, p. 182](https://archive.org/details/BBib-Alex-02914/page/n185/mode/1up) · [Beirut I, p. 183](https://archive.org/details/BBib-Alex-02914/page/n186/mode/1up) · [Beirut I, p. 184](https://archive.org/details/BBib-Alex-02914/page/n187/mode/1up)

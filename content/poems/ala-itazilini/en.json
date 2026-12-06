@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Leave Me Today, Khawla, or Lower Your Eyes",
-  "intro": "The long recension gives these words to Tarafa ibn al-Abd after the king's letter has delivered him to his death. The speaker tells Khawla how to mourn him, recalls what he has done for his people, then calls the king to account for the letter he carried. Ali al-Jundi prints sixty verses and records early disagreement over their authorship. Abu Ali al-Qali transmits a substantial group of the verses on generosity and Abdal's counsel as a poem delivered by al-Hakam ibn Abdal before the Umayyad governor al-Hajjaj.",
+  "intro": "The speaker has carried a royal letter without knowing that it orders his death. He tells Khawla what he wants to be remembered for, then confronts the king about that letter. The long poem is attributed to Tarafa ibn al-Abd, though early scholars disputed the attribution. Al-Qali gives a group of its verses to al-Hakam ibn Abdal, who calls the man whose counsel he follows “my father”.",
   "abyat": {
     "1": {
       "translation": [
         "Leave me today, Khawla, or lower your eyes.",
         "A humped calamity has fastened its bite."
       ],
-      "sharh": "He gives Khawla the choice of leaving or looking away from his distress. Calamity has taken animal shape, its humped back and relentless bite visible before he tells us what has happened."
+      "sharh": "He asks Khawla to leave him or look away. Whatever has befallen him has its teeth so firmly in him that he cannot get free."
     },
     "2": {
       "translation": [
@@ -88,7 +88,7 @@
         "I value myself too highly to be seen cringing",
         "before a patron who gives little and wrings out sweat."
       ],
-      "sharh": "The smallness of the gift makes the supplicant's ordeal more pointed. He would have to sweat for the dubious privilege of owing such a patron."
+      "sharh": "He refuses to cringe before a patron whose meagre gift costs the recipient a sweat of shame."
     },
     "13": {
       "translation": [
@@ -116,7 +116,7 @@
         "I give judgement against myself when a claim reaches me.",
         "Some men receive judgements and never deliver one."
       ],
-      "sharh": "He will act as judge even when he is the losing party. Others settle what they owe only when somebody else has pronounced against them."
+      "sharh": "He can decide a claim in someone else’s favour even at his own expense. He contrasts himself with men who always have to be called to account."
     },
     "17": {
       "translation": [
@@ -158,7 +158,7 @@
         "I have carried out this part of Abdal's counsel,",
         "and as Abdal instructed, so I shall act."
       ],
-      "sharh": "Abdal's name makes the virtues just listed a charge handed down. In al-Qali's transmission under al-Hakam ibn Abdal, the second half explicitly names the counsellor as the speaker's father."
+      "sharh": "He has done as Abdal advised and intends to go on doing so. In al-Qali’s version al-Hakam ibn Abdal says “my father”. These are the virtues his father asked him to practise."
     },
     "23": {
       "translation": [
@@ -200,7 +200,7 @@
         "They know how intent I am on charging them,",
         "and how often I overlook their rancour."
       ],
-      "sharh": "The clansmen have seen him ready to charge them, yet he often lets their hostility pass. Al-Jundi understands the running as a rush to battle, which prepares for the gallop to protect his kin in the next verse."
+      "sharh": "His enemies know that he is ready to face them. They also know how often he has let their hostility pass."
     },
     "29": {
       "translation": [
@@ -256,7 +256,7 @@
         "As water-seekers look upon swift horses",
         "in fetters, gathering at saddlecloth and girth."
       ],
-      "sharh": "Al-Jundi reads the fast horses, fettered among pack gear, as an image of a noble creature put to the wrong use. They give the poet a figure for his own captivity."
+      "sharh": "Fine, fast horses stand tethered among the pack gear. Al-Jundi sees in them the captive rider’s own humiliation and suggests that the onlookers may be an army."
     },
     "37": {
       "translation": [
@@ -298,7 +298,7 @@
         "I perished. Caution saved the man of Yashkur.",
         "He swerved as a camel swerves from slippery ground."
       ],
-      "sharh": "The traditional companion is al-Mutalammis, who took precautions over his letter. The camel image returns, this time with an animal alert enough to avoid the place where it could slip."
+      "sharh": "Caution saved the man of Yashkur, who shied away like a camel from slippery ground. Al-Jundi suggests this is al-Mutalammis, the man who escaped the danger of his letter."
     },
     "43": {
       "translation": [
@@ -316,8 +316,8 @@
     },
     "45": {
       "translation": [
-        "We used to stand in strength among our people,",
-        "Duba'a, long accustomed to striking men from every side."
+        "Once we stood strong among our people,",
+        "Duba'a, striking whoever came our way."
       ],
       "sharh": "The name Duba'a identifies the people whose former strength he invokes. His solitary exposure on the trunk is measured against what it once meant to stand among them."
     },
@@ -326,7 +326,7 @@
         "Abu Mundhir, you have destroyed so many. Spare some of us.",
         "Mercy upon mercy. Some evils are easier than others."
       ],
-      "sharh": "The doubled form of “mercy” asks for compassion again and again. His plea is modest in its terrible arithmetic. Even now the king can choose a lesser evil."
+      "sharh": "He begs the king to spare the survivors. The Arabic plea asks for mercy again and again. Al-Jundi identifies Abu Mundhir here as Amr ibn Hind, though the poem earlier named al-Nu'man."
     },
     "47": {
       "translation": [
@@ -340,7 +340,7 @@
         "Abu Mundhir, who will meet the armoured fighters",
         "when horses wheel among broken spears?"
       ],
-      "sharh": "He invites the king to picture a moment when a champion is needed. The broken shafts on the field bear witness to the work the condemned man could have done."
+      "sharh": "He reminds the king what he stands to lose by killing him. When the horses wheel among shattered shafts, the king will need someone to face the armoured champions."
     },
     "49": {
       "translation": [
@@ -366,16 +366,16 @@
     "52": {
       "translation": [
         "You see people in crowds at his door,",
-        "each living man waiting to learn what he refuses or allows."
+        "waiting to learn what he refuses and what he grants."
       ],
-      "sharh": "At court a crowd waits on decisions that can take effect with a word. The scene makes the reach of his present authority visible before the speaker challenges it."
+      "sharh": "People gather at the king’s door to learn which requests he will grant and which he will refuse."
     },
     "53": {
       "translation": [
-        "You are no crowned ruler over all the living,",
+        "You were never made king over the living,",
         "nor over the dead in the hollows of the earth."
       ],
-      "sharh": "He imagines the king's realm stretched from the surface of the earth down to its graves. Naming the dead is enough to expose a limit to any living king's rule."
+      "sharh": "He challenges the king’s right to command. Al-Jundi hears him saying that the living never made him their king, and that he has no power over the dead in their graves."
     },
     "54": {
       "translation": [
@@ -442,7 +442,7 @@
       "word": "حَدباءُ",
       "head": "حَدباء",
       "root": "ح د ب",
-      "meaning": "Humpbacked. The calamity takes the shape of a she-camel with its teeth fast in him."
+      "meaning": "Humpbacked. Al-Jundi takes it to mean a terrible calamity. The Paris text reads “chameleon”."
     },
     "2.2.2": {
       "word": "جَناحي",
@@ -583,13 +583,13 @@
       "word": "الرَّحضِ",
       "head": "الرَّحض",
       "root": "ر ح ض",
-      "meaning": "Sweat drawn by embarrassment or effort."
+      "meaning": "Sweat, here drawn from the humiliated petitioner. Al-Qali’s version has nahd, which he glosses as “flesh”."
     },
     "13.2.4": {
       "word": "المُقارِضَ",
       "head": "المُقارِض",
       "root": "ق ر ض",
-      "meaning": "Someone who breaks off relations. Al-Jundi explains that the speaker answers the breach in kind."
+      "meaning": "Someone who breaks off relations."
     },
     "14.1.4": {
       "word": "خَليقَتي",
@@ -875,7 +875,7 @@
       "word": "يَنظُرُ",
       "head": "نَظَرَ",
       "root": "ن ظ ر",
-      "meaning": "Looks at the horses. The two continuous transcripts and the caption have ينذر, which the isolated clip renders as yandhuru, “vows”. Both diwan editions use the verb for looking."
+      "meaning": "Looks at the horses. The recited verb has also been read as “vows”. Both diwan texts give the verb for looking."
     },
     "36.1.3": {
       "word": "الوُرّادُ",
@@ -970,7 +970,7 @@
     "42.1.3": {
       "word": "اليَشكُرِيَّ",
       "head": "اليَشكُرِيّ",
-      "meaning": "Al-Yashkuri, a man of Yashkur identified in the commentary with al-Mutalammis, who escaped the danger of his letter."
+      "meaning": "A man of Yashkur, possibly al-Mutalammis in al-Jundi’s reading."
     },
     "43.1.4": {
       "word": "الفَتكَ",
@@ -1141,7 +1141,7 @@
       "word": "عَرضٌ",
       "head": "عَرض",
       "root": "ع ر ض",
-      "meaning": "Breadth or open space. The repeated word can also designate a great body of troops."
+      "meaning": "A tract of land or district. Nasir al-Din also gives “a great army” for this word."
     },
     "57.2.1": {
       "word": "شَآبيبَ",

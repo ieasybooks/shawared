@@ -39,3 +39,7 @@ Al-Qali’s note immediately after the poem discusses whether the verb meaning t
 The final highlight for 14.2 ends at 130.04 s on the app master. The 7 half-lines whose end times changed were transcribed again. The final per-half check flags 2 halves.
 
 With the sustained vowels included, the recogniser gives all the expected words at 4.2 and 14.2.
+
+## Reading notes
+
+Al-Qali I p. 280 introduces «وقرأت على أبي بكر بن دريد للمقنع الكندي». At the end of the poem, p. 281, Ibn Durayd allows kasabtuhu while al-Qali says «وهما عندي جائزان كسبته وأكسبته». Al-Bakri I p. 617 explains the horse at the door with «نصب عينيه وأكبر همّه». The horse has its own attendant, «ثم أخدمته عبداً». At 14 «لعبد الضيف» and «تشبه العبدا» repeat the same word; al-Hamasa al-Basriyya II p. 31 has the displayed «ثاوياً». [Al-Qali I, pp. 280–281](https://shamela.ws/book/9160/280) · [Al-Bakri I, p. 617](https://shamela.ws/book/1586/615) · [Basran anthology II, p. 31](https://shamela.ws/book/6901/314)

@@ -54,3 +54,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 3.2.3 · 25.66–26.20 | منها -7.78 · عنها -11.60 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Bilingual reading
+
+In the opening al-Tabrizi allows both «أنت مهاة النقا» and a vocative. At 4 «بالأمس يدل على أنه أراد السواك» concerns a possible literal polishing of the teeth, though the commentator prefers their natural polish. At 5 the displayed passive gives «أبدت له ما كانت تستره»; only the active reading makes the tear ducts themselves reveal «ما كان يستر من المودة». At 6 the leaking waterskin is «مزادة من أديمين» and the verse does not identify whose tears they are. [Al-Tabrizi II, p. 294](https://archive.org/details/3901pdf/page/n782/mode/1up) · [Al-Tabrizi II, p. 295](https://archive.org/details/3901pdf/page/n783/mode/1up) · [Al-Tabrizi II, p. 296](https://archive.org/details/3901pdf/page/n784/mode/1up) · [Al-Tabrizi II, p. 297](https://archive.org/details/3901pdf/page/n785/mode/1up) · [Al-Tabrizi II, p. 299](https://archive.org/details/3901pdf/page/n787/mode/1up) · [Al-Tabrizi II, p. 300](https://archive.org/details/3901pdf/page/n788/mode/1up)

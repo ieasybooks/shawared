@@ -55,3 +55,9 @@ Wafir, with mim as rawiy. In 1.1 the feet are مفاعلتن / مفاعلتن / 
 ## Final timing check
 
 The final highlight for 41.2 ends at 365.57 s on the app master. The 8 half-lines whose end times changed were transcribed again. The final per-half check flags 12 halves.
+
+## Notes on the explanations
+
+At 18 al-Wahidi explains the bed’s weariness by the time its former visitor now spends in it, «قد طال حتى مله الفراش». At 25 the visitor’s appointment is watched «خوفاً لا شوقاً». [Al-Wahidi, p. 336](https://shamela.ws/book/754/336) · [Al-Wahidi, p. 337](https://shamela.ws/book/754/337).
+
+The account of illness at 35 is voiced by the poet in answer to his doctor, «كالفرس الجواد يضر بجسمه طول قيامه». The explanation follows the comparison with the restless traveller. [Al-Wahidi, p. 337](https://shamela.ws/book/754/337).

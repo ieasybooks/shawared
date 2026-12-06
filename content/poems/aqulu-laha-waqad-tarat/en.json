@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "I Speak to My Soul as It Scatters",
-  "intro": "Qatari ibn al-Fuja'a makes his own frightened soul the other party in a conversation. He tests whether submission could buy one more day of life, and what such a day would be worth. The seven verses entered the Hamasa tradition as a study in speaking back to fear.",
+  "intro": "Facing the warriors, Qatari ibn al-Fuja'a feels his nerve go. He speaks to his own soul as he might speak to a frightened companion. Fear cannot buy it even one more day, so he turns to what makes the days he has worth living.",
   "abyat": {
     "1": {
       "translation": [
         "I tell my soul, scattered in terror",
         "at the champions, “Easy now, you shall not be afraid.”"
       ],
-      "sharh": "The addressee is his own frightened self. Courage enters as a conversation with fear."
+      "sharh": "At the sight of the warriors his nerve scatters. He calls his own soul back to him with the tenderness of someone quieting a frightened companion."
     },
     "2": {
       "translation": [
         "“Even if you asked for one day more",
         "than the span appointed you, it would be refused.”"
       ],
-      "sharh": "He asks what fear could obtain in exchange for submission. It cannot buy so much as one day."
+      "sharh": "Even if his soul asked for a single extra day, it would be refused. The fear he feels can do nothing to lengthen his life."
     },
     "3": {
       "translation": [
         "“Steadiness, then, where death comes and goes, steadiness.",
         "Immortality lies beyond our reach.”"
       ],
-      "sharh": "The repeated appeal to patience holds the first half together while the second supplies its reason."
+      "sharh": "He asks for steadiness twice in one breath. Living for ever is beyond her power, whatever happens here."
     },
     "4": {
       "translation": [
@@ -39,7 +39,7 @@
         "“Death's road is the end of every living thing.",
         "Its summoner calls to everyone on earth.”"
       ],
-      "sharh": "A solitary argument takes in every listener once death becomes a herald whose voice reaches everywhere."
+      "sharh": "Death has a herald who calls to everyone on earth. The frightened soul he is talking to is one among all the living."
     },
     "6": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "“What good is a man's life to him",
-        "once he is reckoned among discarded goods?”"
+        "“There is no good for a man in life",
+        "if he is counted among cast-off goods.”"
       ],
-      "sharh": "The discarded belongings give the closing judgement its sting. The question that began in fear ends in self-respect."
+      "sharh": "He pictures a person counted among things whose presence or absence goes unnoticed. A longer life at that price would hold no good for him."
     }
   },
   "words": {
@@ -90,6 +90,10 @@
       "head": "سَقَطُ المَتاع",
       "root": "س ق ط",
       "meaning": "“Discarded goods”, things too worthless to keep."
+    },
+    "2.2.5-6": {
+      "word": "لَم تُطاعي",
+      "meaning": "Your request would go unanswered. The Hamasa has “you will not be granted it,” looking ahead to the same refusal."
     }
   }
 }

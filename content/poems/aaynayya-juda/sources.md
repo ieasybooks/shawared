@@ -12,6 +12,8 @@ Al-Khansa's *Diwan* prints the eight bayts together. Its notes explain the sword
 
 The accusatives «طويلَ النجادِ رفيعَ العمادِ» continue the description of the young man whom the eyes are asked to mourn. At 4.1 both expanded clips begin with «إذا». At 6.1 the short clip suggests «عانهم», but the longer take and the diwan support the verb عال, which explains why Sakhr takes up the burden.
 
+The note on p. 30 identifies «النجاد» as the sword’s shoulder strap and calls the high tent a landmark for guests. On p. 146 Tha'lab explains that the others fell short of the honours they sought and Sakhr attained them. In the closing half-line the waist wrapper and the outer cloak follow each other in the same image. [Diwan, p. 30](https://archive.org/details/diwan-al-khansa/page/n29/mode/1up) · [Tha'lab, p. 146](https://archive.org/details/KnSSa_TH/page/n145/mode/1up)
+
 ## Readings against the recording
 
 Each pair was compared on the same sung half with a 0.28 s margin. A higher CTC score favours that reading. Small gaps and differences of vowel length need support from the editions and the clip in context.

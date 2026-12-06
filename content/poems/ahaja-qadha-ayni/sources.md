@@ -41,3 +41,13 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 22.2 · 249.04 s | «ثوي فيه» → «ثوافيه» | Audar recovers the edited words. |
 | 28.2 · 319.34 s | «كل ما» → «كلما» | Audar recovers the edited words. |
 | 31.1 · 347.10 s | «سراه» → «صراه» | Cohere recovers the edited words. |
+
+## Bilingual editorial review
+
+Harb introduces the traditional setting with «فدفنه وقام على قبره يرثيه». At 5 he tentatively takes البحار as «جمع البحرة وهي الروضة المتسعة … كأنها تضيء له وحده». At 6 he explains the horsemen raise enough dust to hide their mounts. [Harb, p. 31](https://archive.org/download/ar107diwan38/المهلهل%20بن%20ربيعة-ديوان%20المهلهل.pdf#page=31) · [Harb, p. 32](https://archive.org/download/ar107diwan38/المهلهل%20بن%20ربيعة-ديوان%20المهلهل.pdf#page=32)
+
+At 8 «لها مزار» is glossed «أي تجب زيارتها». Harb’s genealogy at 9 includes both Rabi‘a and Mudar. At 11 he glosses الشفار «أصول منبت شعر الأجفان» and القتاد «شجر صلب طويل الشوك»; at 15 «شعوب: المنية». These concern the listener’s image or an unfamiliar name. [Harb, p. 32](https://archive.org/download/ar107diwan38/المهلهل%20بن%20ربيعة-ديوان%20المهلهل.pdf#page=32)
+
+At 17 «قد يسلب الشيء المعار» has no adverb of speed. At 18–21 the disorientation precedes his question about the grave. The lines give «بسفح الحي» (the foot of the camp); al-Hashimi prints «بأقصى الحي». At 23 Harb glosses الأروع «الذكي الفؤاد، الشجاع». At 25 «يشحذها الشفار» makes blades the agent and the throats their object. At 26 he supplies «أي أثيروا الحرب». [Harb, p. 33](https://archive.org/download/ar107diwan38/المهلهل%20بن%20ربيعة-ديوان%20المهلهل.pdf#page=33) · [Al-Hashimi, II, p. 381](https://shamela.ws/book/21505/589)
+
+At 27 Harb offers «جمعاً للحاسر وهو من الجنود من لا درع له» or a connection with حسرة, grief. At 28 «عُمري» gives the extent of the pledge. At 29 «والجبة الدرع». At 30 the scan has «إلى أن يخلعَ الليلَ النهارُ» with day as subject and night as object. The pronoun in 31 «فلا يبقى لها أبداً أثار» returns to Bakr. [Harb, p. 34](https://archive.org/download/ar107diwan38/المهلهل%20بن%20ربيعة-ديوان%20المهلهل.pdf#page=34)

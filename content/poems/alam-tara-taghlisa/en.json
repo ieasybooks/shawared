@@ -29,10 +29,10 @@
     },
     "4": {
       "translation": [
-        "Raindrops falling there, when rain bends",
-        "towards it, are like pearls rolling down."
+        "When the rain sweeps back over Bityas,",
+        "its drops fall like rolling pearls."
       ],
-      "sharh": "The broad carpets resolve into individual bright drops. The pearls are in motion, seen at the moment of descent."
+      "sharh": "As the rain sweeps back over Bityas, he sees the drops come rolling down like pearls."
     },
     "5": {
       "translation": [
@@ -134,10 +134,10 @@
     },
     "19": {
       "translation": [
-        "When they crowd him with spears, their points shatter",
-        "in the breast of a full-grown lion."
+        "When they thrust their spears at him, the shafts snap",
+        "against the chest of a mighty lion."
       ],
-      "sharh": "The spearheads suffer the damage they were meant to inflict. Ahmad stays in place while the weapons break against him."
+      "sharh": "Ahmad stands like a full-grown lion. The spear shafts snap just behind their heads when they meet his chest."
     },
     "20": {
       "translation": [
@@ -148,17 +148,17 @@
     },
     "21": {
       "translation": [
-        "It showed its two flanks and passed, as though",
-        "it looked out from the neck of a famous stallion."
+        "It showed its flanks as it swept past,",
+        "craning its neck like a famous stallion."
       ],
-      "sharh": "The hull takes on flanks and the rising prow a horse's neck. The poet describes the ship in terms a rider would immediately recognise."
+      "sharh": "As the hull passes it shows both flanks. Its prow lifts like a stallion craning its neck to look."
     },
     "22": {
       "translation": [
         "When the sailor thunders from his raised station,",
         "you see a preacher at the summit of a pulpit."
       ],
-      "sharh": "The crew's attention gives the sailor something of a preacher's authority. His station provides the height, his command the carrying voice."
+      "sharh": "The sailor calls from high in the ship’s tower. The height and the sound of his voice make him look like a preacher addressing a congregation."
     },
     "23": {
       "translation": [
@@ -228,7 +228,7 @@
         "You bring the two advancing lines together, as though",
         "joining the necks of wild beasts in flight."
       ],
-      "sharh": "He commands the point of contact between two moving forces. The comparison gives some sense of their instinctive resistance to being pulled together."
+      "sharh": "Ahmad brings the two forces together. It is like trying to gather animals by the neck when fright sends them bolting in all directions."
     },
     "33": {
       "translation": [
@@ -511,7 +511,7 @@
       "word": "شَجَروهُ",
       "head": "شَجَرَ",
       "root": "ش ج ر",
-      "meaning": "To press someone with crossing spears."
+      "meaning": "They thrust at him with their spears."
     },
     "19.2.1": {
       "word": "عَوامِلُها",
@@ -556,7 +556,7 @@
       "word": "عَلاتِهِ",
       "head": "عَلاة",
       "root": "ع ل و",
-      "meaning": "An elevated station on the vessel, the word ordinarily denoting an anvil."
+      "meaning": "An anvil. Here it means the high tower where the ship’s captain stands."
     },
     "23.1.3": {
       "word": "الاِشتِيامِ",
@@ -670,7 +670,7 @@
       "word": "زَحفيهِمِ",
       "head": "زَحف",
       "root": "ز ح ف",
-      "meaning": "A force advancing to meet another."
+      "meaning": "The two forces moving to meet each other."
     },
     "32.2.5": {
       "word": "مُنَفَّرِ",

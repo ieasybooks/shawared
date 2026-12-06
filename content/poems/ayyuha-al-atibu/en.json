@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "You Who Find Fault and Are Never Pleased",
-  "intro": "Al-Sayrafi places this among al-Buhturi’s odes to the caliph al-Mutawakkil, whom the poet eventually calls by his name, Ja'far. It opens with a sleepless lover trying to collect on a promise as he might on a debt. A second appeal sends an exhausted traveller to a man who does give freely. Only then do we see the caliph at work and on horseback.",
+  "intro": "Al-Sayrafi tentatively dates this praise of al-Mutawakkil to around 237 AH. A lover lies awake waiting for a promise to be kept. Then a traveller who has worn out his camels is directed to the caliph’s pools, where there is enough for everyone. Only after describing the caliph’s generosity and his courage does the poet call him Ja'far.",
   "abyat": {
     "1": {
       "translation": [
         "You who find fault and are never pleased,",
-        "sleep well. I cannot taste a wink of sleep."
+        "sleep well. I cannot get a wink of sleep."
       ],
-      "sharh": "Wishing the other person a good night has a gentle edge. The speaker knows exactly what ease he is wishing someone else because he has none himself."
+      "sharh": "“Sleep well” carries a reproach. The person keeping him awake can close his own eyes in peace."
     },
     "2": {
       "translation": [
@@ -29,8 +29,8 @@
     },
     "4": {
       "translation": [
-        "How little fairness you show. How often I have called in",
-        "a promise of yours whose payment never comes."
+        "How little justice you do me. Time after time I ask",
+        "for the promise you owe me, and it goes unpaid."
       ],
       "sharh": "The language of collection makes the unkept promise sound enforceable. The disappointment is that he must keep asking for a payment that never falls due in practice."
     },
@@ -39,7 +39,7 @@
         "Pay me with a meeting if it is a debt.",
         "Return my love if it is a loan."
       ],
-      "sharh": "He supplies both the accounts and the currency. Whichever description the beloved accepts, it calls for an answering act of love."
+      "sharh": "He has given his love on credit. Let the beloved settle the debt with a meeting, or repay the loan with love."
     },
     "6": {
       "translation": [
@@ -81,7 +81,7 @@
         "You who sought a generous hand",
         "and wore the high-humped riding camels lean,"
       ],
-      "sharh": "A new “you” marks the turn into praise. The wasted flesh of the mounts measures how far the petitioner has already travelled."
+      "sharh": "He turns to a traveller who has ridden his camels lean in search of someone generous. In the next breath he tells him where to water them."
     },
     "12": {
       "translation": [
@@ -92,8 +92,8 @@
     },
     "13": {
       "translation": [
-        "There the gifts are ample for whoever seeks",
-        "ample giving, and there is generosity in its pure form."
+        "There, whoever asks for plenty finds plenty given,",
+        "generosity with nothing else mixed in."
       ],
       "sharh": "The petitioner’s own desire for abundance is answered in almost the same words. Purity adds a second measure to the sheer size of the gift."
     },
@@ -137,7 +137,7 @@
         "he falls on men in armour, blow after blow,",
         "with thrusts that strike fear into the horses."
       ],
-      "sharh": "The target is armoured, yet the blows keep coming. Al-Sayrafi explains the unusual word at the division between the halves as a call to cut, then cut again."
+      "sharh": "The repeated blows are audible in hadhadhayk (هذاذيك), “cut after cut.” The reciter’s verb makes the horses shy in fear. In al-Sayrafi’s text the thrusts check their advance."
     },
     "20": {
       "translation": [
@@ -236,12 +236,12 @@
       "word": "وَاِعتِلاقي",
       "head": "اِعتَلَقَ",
       "root": "ع ل ق",
-      "meaning": "To take hold of something with affection."
+      "meaning": "My fond attachment to them. His beloved’s cheeks become apples he draws to his lips."
     },
     "11.2.3-4": {
       "word": "كومَ المَطايا",
       "head": "كوم المَطايا",
-      "meaning": "High-humped riding camels."
+      "meaning": "High-humped riding camels. Al-Sayrafi takes kum (كوم) here to mean a herd of camels."
     },
     "11.2.5": {
       "word": "وَأَنضى",
@@ -305,7 +305,7 @@
       "word": "يُرَوِّعُ",
       "head": "رَوَّعَ",
       "root": "ر و ع",
-      "meaning": "To terrify. Both full transcriptions give this verb. Al-Sayrafi prints a different verb meaning to hold back, and records the performed spelling in other editions."
+      "meaning": "Makes the horses shy in fear. Al-Sayrafi reads yuwarri'u (يُوَرِّعُ), “checks them.”"
     },
     "19.2.5": {
       "word": "وَخضا",

@@ -57,3 +57,7 @@ The release-timing Cohere pass covered 24 halves. It flagged 5, comprising 8 of 
 | 5.1 | ولكنني كنت امرا لي جانبكم | ولكنني كنت امرأ لي جانب | The wider clip and both continuous transcripts end the half at جانب. An attached كم would make the phrase “I had your side”, breaking the syntax with من الأرض in the next half. |
 | 11.1 | ولست بمستبق اخلا تلمه | ولست بمستبق أخلا تلمه على | Nunnation before lām in أخاً لا coalesces with it. The printed words express keeping a brother and smoothing over his shortcomings. The widened clip includes the next half's opening على. The diwan gloss derives تلمّه from لَمَّ, to repair. |
 | 12.2 | وان تكدا عتبي فمثلك يعتب | وإن تكذى عتبة فمثلك يعتب | Both clip outputs run تك ذا together. The condition uses the shortened verb تك, followed by ذا and the noun عتبى. يعتب answers it and supplies the final rhyme. |
+
+### Reading the poem
+
+The p. 72 commentary identifies the sickroom visitors «الزائرات في المرض» and explains the thorns as mingled with the bedding. P. 73 gives the purpose of the tarred camel, «يتحاماه الناس ويطردونه عن إبلهم». At 11 p. 74 explains «تصلح من أمره وتجمعه», with forbearance towards a friend’s faults. [Ibrahim, pp. 72–73](https://archive.org/details/3409pdf_202001/page/n71/mode/1up) · [p. 74](https://archive.org/details/3409pdf_202001/page/n73/mode/1up)

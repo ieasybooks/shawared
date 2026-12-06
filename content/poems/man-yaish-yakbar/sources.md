@@ -8,7 +8,7 @@ The text contains 10 distinct verses from 10 numbered positions in the reference
 
 ## Text and commentary
 
-The performed version has ten bayts. Ibn Abd Rabbih’s *al-Iqd al-farid*, III, pp. 138–139, quotes five, including the opening and the injunction to speak well or keep silent. Ibn Hamil, p. 40, transmits nine by a named chain and rearranges some of the middle verses. Ibn Durayd also quotes from the poem. These witnesses establish its early circulation and explain the different order visible across collections. The edition follows the ten-verse sequence for the speaker’s turn from former generations to his own conduct. [Ibn Abd Rabbih, III, p. 138](https://shamela.ws/book/23789/871) · [P. 139](https://shamela.ws/book/23789/872) · [Ibn Hamil, p. 40](https://shamela.ws/book/26557/8) · [Ibn Durayd, p. 209](https://shamela.ws/book/26237/137)
+The performed version has ten bayts. Ibn Abd Rabbih’s *al-Iqd al-farid*, III, pp. 138–139, quotes five, including the opening and the injunction to speak well or keep silent. Ibn Hamil, p. 40, transmits nine by a named chain and rearranges some of the middle verses. Ibn Durayd, pp. 208–209, instead records a reply by Amr ibn al-As to Muawiya: «من يعش يكبر، ومن يكبر يقرمط». It shares the opening words but does not quote the verse. These witnesses establish its early circulation and explain the different order visible across collections. The edition follows the ten-verse sequence for the speaker’s turn from former generations to his own conduct. [Ibn Abd Rabbih, III, p. 138](https://shamela.ws/book/23789/871) · [P. 139](https://shamela.ws/book/23789/872) · [Ibn Hamil, p. 40](https://shamela.ws/book/26557/8) · [Ibn Durayd, p. 209](https://shamela.ws/book/26237/137)
 
 The electronic text used for collation is available at [دواوين](https://dawawin.ir/ar/ابو-العتاهية/708/).
 
@@ -22,3 +22,7 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 3.1 · 13.08 s | «ايها المغرور» → «والقوم», «هذا الصبا» → «المستقيم» | The words are present in full Cohere, full Audar. |
 | 4.1 · 19.90 s | «والبلي» → «والبلاد» | The words are present in full Audar. |
 | 6.2 · 36.08 s | extra «السلامه علي رسول الله صلي الله عليه», missing «الا قليلا ان ثبت» | The words are present in full Cohere, full Audar. |
+
+### Giving others their due
+
+Ibn Abd Rabbih, *al-Iqd*, III, pp. 138–139, attributes the opening and the conclusion to Abu al-Atahiya. P. 139 reads «أنصف من نفسه إذ قال خيراً أو سكت». For the sense of انصاف compare Ibn Manzur, *Lisan al-Arab*, IX, p. 332, «إعطاء الحق» and «أنصف الرجل صاحبه إنصافاً». Ibn Hamil p. 40 preserves a longer selection. Ibn Durayd p. 209 only parallels the opening three words. [Al-Iqd](https://shamela.ws/book/23789/872) · [Ibn Hamil](https://shamela.ws/book/26557/8) · [Ibn Durayd](https://shamela.ws/book/26237/137) · [Lisan](https://shamela.ws/book/1687/4639)

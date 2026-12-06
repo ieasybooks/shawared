@@ -23,3 +23,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 5.2 · 42.36 s | «نبا» → «نبات» | The words are present in expanded Audar, full Cohere, full Audar. |
 | 7.2 · 62.34 s | «مصونا» → «مصولا» | The words are present in expanded Audar, full Cohere. |
 | 12.2 · 111.30 s | «فتجنبا» → «فتجنبها» | The consonantal sequence is recovered in full Cohere after normalising vowel length and endings. |
+
+## Bilingual editorial review
+
+The Diwan, pp. 28–29, moves from the go-between’s visit to the dream visitor. Al-Safadi, p. 51, glosses the effect of «هزّني ... وأطربا» in his own surrounding prose as the joy his friend’s words brought him. No singing by the speaker is specified. The pronouns in «ودعه مصوناً بالجمال محجّبا» refer to the one named. For 10 the online diwan and displayed half explicitly give «مُذهَبا». Lisan al-Arab under ذهب, I, p. 395, gives «وكل ما موّه بالذهب فقد أُذهب، وهو مُذْهَب». The gilded book of love is written in tears. The earlier explanation took the unvowelled spelling as madhhab, a way for lovers to follow. Both layers and the tap now follow the vowelled text. P. 29 closes with «رآني قتيلاً في الدجى فتهيّبا». [Diwan, p. 28](https://archive.org/details/3303pdf_202001/page/n27/mode/1up) · [p. 29](https://archive.org/details/3303pdf_202001/page/n28/mode/1up) · [Al-Safadi, p. 51](https://shamela.ws/book/37494/48) · [online Diwan, verse 10](https://dawawin.ir/ar/بهاء-الدين-زهير/25/) · [Ibn Manzur, I, p. 395](https://shamela.ws/book/1687/395)
+
+The ending in «ستكفيك» at 7 addresses the messenger, who can allude to the beloved without naming her. At 8 «أشر لي» names the lover as the person receiving the hint. [Diwan, p. 28](https://archive.org/details/3303pdf_202001/page/n27/mode/1up)

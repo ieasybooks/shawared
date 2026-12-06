@@ -39,19 +39,19 @@
         "They laughed together and said to her,",
         "“Everyone looks lovely to the eye that loves them.”"
       ],
-      "sharh": "The friends give an answer that would fit any lover. It leaves Hind no closer to knowing what they themselves think of her looks."
+      "sharh": "Her neighbours laugh and tell her that everyone looks lovely to the one who loves them. Hind still has no answer about what they see."
     },
     "6": {
       "translation": [
         "Such was the envy they bore on her account.",
         "Envy has been among people long enough."
       ],
-      "sharh": "Umar supplies his own explanation for their evasiveness. By invoking the antiquity of envy, he can dismiss an answer that might have called his own judgement into question."
+      "sharh": "It is Umar who says the women envy Hind. He has his own reason for explaining away their laughter."
     },
     "7": {
       "translation": [
-        "A graceful woman, she parts her lips on bright teeth.",
-        "When she shows them, daisies or hailstones."
+        "A graceful young woman, she smiles and shows her bright teeth,",
+        "like daisies or hailstones when she bares them."
       ],
       "sharh": "The smile is a momentary unveiling. White daisy petals give one likeness for her teeth, and the small lustrous pieces of hail give another."
     },
@@ -81,7 +81,7 @@
         "I remember speaking to her",
         "with tears coursing down my cheek."
       ],
-      "sharh": "He now claims the authority of memory. The tear tracks introduce the speaker in this scene as clearly as a name would."
+      "sharh": "The neighbours’ conversation came to him at second hand. Now he remembers his own words to Hind and the tears running down his cheek."
     },
     "12": {
       "translation": [
@@ -120,10 +120,10 @@
     },
     "17": {
       "translation": [
-        "They tell me she has blown for me",
-        "on knots. How dear those knots are."
+        "They told me she had blown for my sake",
+        "on knots. How dear those knots are to me."
       ],
-      "sharh": "Blowing on knotted thread was associated with a binding spell. The purported victim welcomes the knots that keep him attached to her."
+      "sharh": "He has heard that Hind tied knots and blew on them to cast a spell on him. He is delighted at the thought of being bound to her."
     },
     "18": {
       "translation": [
@@ -180,13 +180,13 @@
     },
     "6.1.3-4": {
       "word": "مِن شَأنِها",
-      "meaning": "On Hind’s account. Fayiz Muhammad and Abd al-Hamid print the words sung here. Al-A’rabi and the channel’s written version have min ajlihā, “because of her”."
+      "meaning": "On Hind’s account. Fayiz Muhammad and Abd al-Hamid print the words sung here. Al-A'rabi and the channel’s written version have min ajliha (من أجلها), “because of her”."
     },
     "7.1.2": {
       "word": "تَفتَرُّ",
       "head": "اِفتَرَّ",
       "root": "ف ر ر",
-      "meaning": "She parts her lips in a smile. Fayiz Muhammad and Abd al-Hamid give the feminine verb heard here. Al-A’rabi prints the verb with a masculine prefix."
+      "meaning": "She parts her lips in a smile. Fayiz Muhammad and Abd al-Hamid give the feminine verb heard here. Al-A'rabi prints the verb with a masculine prefix."
     },
     "7.1.4": {
       "word": "أَشنَبِها",
@@ -238,7 +238,7 @@
       "word": "قُلتُ",
       "head": "قالَ",
       "root": "ق و ل",
-      "meaning": "“I said.” Al-A’rabi prints Umar’s first-person verb. Fayiz Muhammad and Abd al-Hamid give “she was asked”, leaving the speaker unnamed."
+      "meaning": "“I said.” Al-A'rabi prints Umar’s first-person verb. Fayiz Muhammad and Abd al-Hamid give “she was asked”, leaving the speaker unnamed."
     },
     "12.2.1": {
       "word": "شَفَّهُ",
@@ -266,13 +266,13 @@
       "word": "خُبِّلَ",
       "head": "خَبَّلَ",
       "root": "خ ب ل",
-      "meaning": "Was driven out of its wits. Al-A’rabi gives the same verb for what happened to Umar’s heart. Fayiz Muhammad and Abd al-Hamid use a verb meaning “to lead astray”."
+      "meaning": "Was driven out of its wits. Al-A'rabi gives the same verb for what happened to Umar’s heart. Fayiz Muhammad and Abd al-Hamid use a verb meaning “to lead astray”."
     },
     "15.1.4": {
       "word": "فَاجتَوى",
       "head": "اِجتَوى",
       "root": "ج و ي",
-      "meaning": "His heart pined away with love. Fayiz Muhammad and Abd al-Hamid print the jīm heard here. Al-A’rabi uses a verb meaning “to contain”."
+      "meaning": "His heart pined away with love. Fayiz Muhammad and Abd al-Hamid print the jim (ج) heard here. Al-A'rabi uses a verb meaning “to contain”."
     },
     "15.2.1": {
       "word": "صَعدَةً",
@@ -294,7 +294,7 @@
       "word": "حَدَّثوني",
       "head": "حَدَّثَ",
       "root": "ح د ث",
-      "meaning": "“They told me.” Al-A’rabi gives the singular object heard here. Fayiz Muhammad and Abd al-Hamid print “they told us”."
+      "meaning": "“They told me.” Al-A'rabi gives the singular object heard here. Fayiz Muhammad and Abd al-Hamid print “they told us”."
     },
     "17.1.4": {
       "word": "نَفَثَت",

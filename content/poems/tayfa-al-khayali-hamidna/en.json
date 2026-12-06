@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Phantom of our dreams, we thank you for your visit",
-  "intro": "Muslim ibn al-Walid praises Yazid ibn Mazyad al-Shaybani, Harun al-Rashid’s commander, for defeating al-Walid ibn Tarif, a man of his own tribe. The ode opens with a watchman who can keep two lovers apart while they are awake and still miss their meeting in a dream. In the praise that follows, money and enemies alike bring a grievance against Yazid’s hand. By the end even the owls in the desert might take up the travellers’ song about him.",
+  "intro": "A lover meets his beloved in a dream, beyond the informer’s reach. Muslim ibn al-Walid then praises Harun al-Rashid’s commander, Yazid ibn Mazyad al-Shaybani, who defeated al-Walid ibn Tarif, a man of his own tribe. By the close, travellers are singing Yazid’s praises and even the desert owls might learn their song.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,14 +18,14 @@
         "What a watch the tale-bearer kept over our visitor,",
         "if only he could keep dreams from us in sleep."
       ],
-      "sharh": "The speaker keeps the opening “we” as he imagines the informer trying to keep track of even this visitor. His vigilance would be impressive if he could keep dreams out of somebody else’s sleep."
+      "sharh": "The informer keeps watch for a meeting, but the visitor comes in a dream. His watch ends where the lovers’ sleep begins."
     },
     "3": {
       "translation": [
         "We lay asleep, and night kept watch over us",
         "until dawn rose over it and it too fell asleep."
       ],
-      "sharh": "As the reciter voices the line, night itself stands guard while the lovers sleep. In the diwan commentary it is the informer who watches all night and falls asleep at dawn."
+      "sharh": "Night itself keeps watch over the sleeping lovers and falls asleep at dawn. In the diwan it is the informer who stays awake all night, then sleeps."
     },
     "4": {
       "translation": [
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "Many blamed me for loving Arwa. For their benefit I tied",
-        "the outcast’s rope to the rope of pleasure when they scolded."
+        "For many a man who blamed me over Arwa I tied",
+        "the outcast’s rope to pleasure’s as he scolded."
       ],
       "sharh": "A man cast off by his people is free of their restraints. The lover’s answer to blame is to knot that freedom more firmly to the life of pleasure."
     },
@@ -88,7 +88,7 @@
         "You see petitioners gathered about his chamber,",
         "hoping for a splendid, open-handed man with a ready smile."
       ],
-      "sharh": "The waiting crowd brings his generosity into view before he appears. The smile matters because it tells us how the petitioner will be received."
+      "sharh": "The petitioners wait at Yazid’s door hoping for a gift. When he receives them, he does so with a smile."
     },
     "13": {
       "translation": [
@@ -99,10 +99,10 @@
     },
     "14": {
       "translation": [
-        "Death itself in Harun’s hands, he sends it",
-        "against his foes, whether vying for mastery or defending it."
+        "Yazid is death in Harun’s hands. The caliph sends him",
+        "against his enemies, to face a rival or defend his throne."
       ],
-      "sharh": "Yazid becomes death at the caliph’s disposal. Harun can send him out either in a contest for supremacy or to defend what he holds."
+      "sharh": "Yazid is like death in Harun’s hands. When someone challenges the caliph for his throne, Harun sends Yazid to confront him and defend his rule."
     },
     "15": {
       "translation": [
@@ -169,10 +169,10 @@
     },
     "24": {
       "translation": [
-        "I swear you never slept through the subduing of kings,",
-        "nor did the caliph sleep through the good you did him."
+        "I swear you never slept while there were kings to subdue,",
+        "and the caliph never slept through what you did for him."
       ],
-      "sharh": "The two men keep different watches. Yazid stays alert to dangers and the caliph stays alert to the service Yazid performs."
+      "sharh": "Yazid kept watch on the caliph’s enemies, and the caliph remembers his service. The commentary singles out his defeat of al-Walid, who had beaten other commanders."
     },
     "25": {
       "translation": [
@@ -214,7 +214,7 @@
         "Along with what he hopes for, a petitioner gains from you",
         "forbearance, knowledge, kindness and faith."
       ],
-      "sharh": "A petitioner comes for a gift and receives an education in character as well. The list moves from what Yazid gives to what a visitor might learn from him."
+      "sharh": "A visitor gets what he came for and learns from the man who gives it. Yazid offers him an example of restraint, learning, kindness and devotion."
     },
     "31": {
       "translation": [
@@ -249,7 +249,7 @@
         "One battle of yours gladdened the realm",
         "and brought the envious low enough to die."
       ],
-      "sharh": "The commentary identifies this battle as the one in which al-Walid ibn Tarif was killed. The kingdom rejoices over the same victory that the envious can scarcely bear."
+      "sharh": "The realm rejoices in Yazid’s victory over al-Walid. The poet imagines his envious rivals dying of the humiliation."
     },
     "36": {
       "translation": [
@@ -293,7 +293,7 @@
       "word": "هُجوداً",
       "head": "هُجود",
       "root": "ه ج د",
-      "meaning": "Sleeping. The lovers sleep through the informer’s watch."
+      "meaning": "Asleep. Both lovers are sleeping."
     },
     "3.2.3": {
       "word": "الفَلَقُ",
@@ -305,13 +305,13 @@
       "word": "غَيرُ",
       "head": "غَير",
       "root": "غ ي ر",
-      "meaning": "“Unwelcome in my eyes” expresses the lover’s judgement of dawn. De Goeje marks a u on the final r of ghayr. The vowel in the recording is compatible with that reading."
+      "meaning": "Dawn brings the lover no joy."
     },
     "4.1.6": {
       "word": "مُغتَبِطٍ",
       "head": "مُغتَبِط",
       "root": "غ ب ط",
-      "meaning": "The active form means someone who takes delight. De Goeje marks an i after the b, and the recording favours it. The commentary glosses the word as “dear”, the sense of passive مُغتَبَط. The lover takes no delight in a dawn that ends his dream."
+      "meaning": "Someone who takes delight. The commentary explains the passive reading as “dear”: dawn holds no pleasure for him."
     },
     "5.1.4": {
       "word": "أَروى",
@@ -543,7 +543,7 @@
     "33.1.4-5": {
       "word": "رَجعَ القَولِ",
       "head": "رَجع القَول",
-      "meaning": "“The returning sound of the words” is their echo. Both editions and full transcripts include رجع."
+      "meaning": "The echo of the travellers’ song."
     },
     "33.2.5": {
       "word": "الهاما",
@@ -581,11 +581,11 @@
       "word": "الدَّهرَ",
       "head": "الدَّهر",
       "root": "د ه ر",
-      "meaning": "All the time. Both editions mark the word as an accusative of duration, and the recorded vowel after the r supports that reading. Yazid keeps driving his horses into battle."
+      "meaning": "Year after year. Yazid keeps driving his horses into battle."
     },
     "3.1.4-5": {
       "word": "اللَّيلُ حارِسَنا",
-      "meaning": "“Night was our guard.” The reciter makes night the watcher. Both editions give الليلَ, “through the night”, and the commentary identifies the watcher as the informer."
+      "meaning": "Night acts as their guard. In the diwan the informer keeps watch “all night”."
     },
     "36.2.3": {
       "word": "بِها",

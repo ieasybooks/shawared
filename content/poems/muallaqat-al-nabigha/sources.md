@@ -66,3 +66,7 @@ At 32.2, al-Nahari’s own card at 4:45 prints «إِلى حَمامٍ شِرا�
 The final highlight for 49.2 ends at 434.05 s on the app master. The 58 half-lines whose end times changed were transcribed again. The final per-half check flags 10 halves.
 
 At 2.1 the short recogniser writes «قصيلانا». With the preceding and following halves, both transcriptions give «وقفت فيها أصيلاناً أسائلها». Al-Tibrizi discusses the diminutive in his opening commentary. At 34.2 the last word becomes «فقديم» in isolation. In context both transcriptions recover «فقد», with the prolonged kasra. [Al-Tibrizi, opening commentary](https://shamela.ws/book/37488/307)
+
+### Reading the poem
+
+At 18 the hound’s death carries the language of human blood claims, «لا سبيل إلى عقل ولا قود» (p. 314). At 35–36 p. 317 sets out the arithmetic «ستّة وستّين ... ونصف ما رأته ثلاثة وثلاثون». The young woman’s own dove makes the hundred. P. 321 explains how all the tributaries swell the Euphrates and the boatman holds on in fear. [Al-Tibrizi, pp. 309–310](https://shamela.ws/book/37488/308) · [pp. 314–315](https://shamela.ws/book/37488/313) · [p. 317](https://shamela.ws/book/37488/316) · [p. 321](https://shamela.ws/book/37488/320)

@@ -150,3 +150,9 @@ These are actual retained word-window scores; larger values fit better. They do 
 | 45.1 | الغاني | -19.17 | الغني | -19.38 | 0.21 |
 
 The phone traces remain in `phones-initial.json` and `phones.json`; the unchanged PCM makes those windows applicable to the final spelling. The scoped content and house-style checks pass, with only the pending batch audio upload warning.
+
+## Notes on the explanations
+
+Al-Wahidi dates the poem to Shawwal and Muʿjiz to «انسلاخ شهر رمضان». The former explains the undyed hair by the poet’s admiration for women who leave their looks alone, «فلم أموه أيضا شيبي». At 15 the card preserves «ماثلة» and the commentaries’ swaying «مائلة». [Al-Wahidi, p. 315](https://shamela.ws/book/754/315) · [Muʿjiz, p. 377](https://shamela.ws/book/753/377) · [Al-Wahidi, p. 316](https://shamela.ws/book/754/316).
+
+At 35 Muʿjiz glosses «الأحم الأسود والنقع الغبار». At 39 it gives «ليست همته المأكول والمشروب والملبوس». The cards distinguish the words a listener might hear and leave the acoustic comparisons in the recording notes. At 43 «له» thanks Kafur and «لها» the horses. At 46 «به» returns to the beloved, Kafur himself. [Muʿjiz, p. 380](https://shamela.ws/book/753/380) · [Muʿjiz, p. 381](https://shamela.ws/book/753/381) · [Al-Wahidi, p. 318](https://shamela.ws/book/754/318).

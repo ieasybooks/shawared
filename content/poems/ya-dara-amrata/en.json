@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Amra’s home, where she settled on the sands",
-  "intro": "Ibn al-Shajari relates that Laqit al-Iyadi sent this poem to warn his tribe that the Persian king intended to attack. A memory of Amra and her departing caravan gives way to the advancing army and the tribe’s dangerous complacency. The warning calls for prepared horses and weapons, solidarity, and an experienced leader free from private distractions. This performance follows Ibn al-Shajari’s 56-bayt recension; al-Tunji’s diwan collects 60 in a different arrangement. The circumstances and date of the reported letter remain matters of literary tradition.",
+  "intro": "Ibn al-Shajari relates that Laqit was a scribe at the Persian court. When he learnt that the king meant to attack his tribe, Iyad, he sent them a warning in verse. The letter opens with Amra’s departing caravan, just visible in the distance. Then Laqit calls to a passing rider to carry his message.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,14 +18,14 @@
         "A supple woman at the valley bend enslaved my heart,",
         "passing towards the churches at Dhat al-Adhba."
       ],
-      "sharh": "Her passing beauty captivates him. The final word means churches, as al-Zabidi confirms by quoting this verse; it does not mean buying or selling."
+      "sharh": "At a bend in the valley he caught sight of a young woman on her way to church. She only passed him, yet that glimpse has stayed with him."
     },
     "3": {
       "translation": [
         "Her eyes are a white wild cow’s, apart with her calf;",
         "the meadow yields its growth as she guides him through."
       ],
-      "sharh": "The woman has the large eyes of a wild cow feeding away from the herd with her calf. The peaceful grazing scene extends the comparison beyond the eyes themselves."
+      "sharh": "For Amra’s eyes he remembers a pale wild cow, away from the herd with her calf. The mother moves the calf through a meadow where she can graze."
     },
     "4": {
       "translation": [
@@ -60,7 +60,7 @@
         "Now I see them, now I cannot make them out;",
         "a curtained litter dips, then flashes into view."
       ],
-      "sharh": "The departing litters repeatedly vanish and reappear. The commentary also associates their flickering outline with distant mirage; the verse keeps the watcher straining after them."
+      "sharh": "The flash he spots in the distance is a curtained litter. It dips out of view and he has to look for it again."
     },
     "9": {
       "translation": [
@@ -179,7 +179,7 @@
         "Why do I see you sleeping in easy comfort",
         "when you see war’s firebrand already striking?"
       ],
-      "sharh": "The performance has saqa'a, which can mean struck, turning war’s firebrand into an active blow. Both written witnesses read sata'a, shone; the recorded consonant is retained and the more familiar printed image is explained in the note."
+      "sharh": "The tribe sleeps in comfort even as war’s firebrand strikes. That is a possible sense of saqa‘a. The Diwan and Ibn al-Shajari read sata‘a, making the flare of the fire a warning already visible to them."
     },
     "26": {
       "translation": [
@@ -214,7 +214,7 @@
         "Let none abandon another to calamity,",
         "as you left al-Nakha behind in upper Bisha."
       ],
-      "sharh": "A remembered abandonment warns against repeating the failure. The verse invokes the named group as an example; the details of that episode are not supplied here."
+      "sharh": "Iyad once left al-Nakha behind at upper Bisha. He fears that when trouble comes again, his people will abandon one another in the same way."
     },
     "31": {
       "translation": [
@@ -319,7 +319,7 @@
         "Entrust your cause, may good be yours,",
         "to a man broad in capacity, able to bear war."
       ],
-      "sharh": "The broad arm is an image of ample capability. The following verses define leadership through endurance, experience and attention to the community."
+      "sharh": "In the middle of asking them to entrust their affairs to someone capable, he pauses to bless the people he is addressing."
     },
     "46": {
       "translation": [
@@ -344,10 +344,10 @@
     },
     "49": {
       "translation": [
-        "He has milked this age from every quarter,",
+        "He has spent his life milking both sides of time’s udder,",
         "sometimes following, sometimes followed."
       ],
-      "sharh": "Milking all parts of the udder figures extracting varied experience from life. Alternating between follower and leader broadens his practical judgement."
+      "sharh": "Time is a she-camel whose udder he has milked on both sides. He knows both good times and hard ones, both following someone else and being followed in turn."
     },
     "50": {
       "translation": [
@@ -365,17 +365,17 @@
     },
     "52": {
       "translation": [
-        "Like Malik ibn Qanan, or his companion,",
-        "Amr of the Spears, when they met the two Hariths."
+        "Like Malik ibn Qanan or his companion,",
+        "Amr of the Spears, on the day of the encounter with the two Hariths."
       ],
-      "sharh": "The named warriors exemplify preparedness in an inherited story. Their identification is not secure: the performance and Ibn al-Shajari name Amr, while the diwan reads Zayd."
+      "sharh": "He invokes Malik ibn Qanan and a companion named Amr of the Spears in this telling. The Diwan calls the companion Zayd. Their identities remain uncertain."
     },
     "53": {
       "translation": [
         "When someone found fault with him, he replied,",
         "“Soften a bed for your side before night comes.”"
       ],
-      "sharh": "Preparing a resting place before darkness is a proverb for foresight. It answers criticism of precaution by showing why waiting is foolish."
+      "sharh": "The reply to his critic takes him from the battlefield to the bedside. Anyone who wants a soft place to sleep will see to it while it is still light."
     },
     "54": {
       "translation": [
@@ -389,7 +389,7 @@
         "I have offered you advice without deceit;",
         "wake up: the best knowledge is knowledge that helps."
       ],
-      "sharh": "The warning must become action. Sincerity alone does not complete the exchange; its recipients must use what they have learnt."
+      "sharh": "He has given his people the truth as he sees it. Only they can make that knowledge worth having by acting on it."
     },
     "56": {
       "translation": [
@@ -442,7 +442,7 @@
     "2.2.5": {
       "word": "البِيَعا",
       "head": "بيعَة",
-      "meaning": "Biya': churches, plural of bi'a. Taj al-Arus quotes this very verse for that sense, rather than commerce."
+      "meaning": "Biya’, churches. A single church is a bi’a."
     },
     "3.1.1": {
       "word": "بِمُقلَتَي",
@@ -466,13 +466,13 @@
       "word": "طاعَ",
       "head": "طاعَ",
       "root": "ط و ع",
-      "meaning": "Yielded to grazing. Both witnesses print ta'a, which fits the metre; the transcripts expand it to ata'a after adma', but the boundary is not acoustically decisive."
+      "meaning": "The grass yielded to her, easy to graze."
     },
     "3.2.5": {
       "word": "ذَرَعا",
       "head": "ذَرَع",
       "root": "ذ ر ع",
-      "meaning": "A young wild-cow calf. Both transcribers give a d-like initial, but the witnesses have dh, the word for the calf; that consonant is retained with audible uncertainty."
+      "meaning": "A wild cow’s calf. Here the mother guides it through the grass. The initial dh is hard to distinguish in the recitation."
     },
     "4.1.1": {
       "word": "وَواضِحٍ",
@@ -679,7 +679,7 @@
     "17.2.4": {
       "word": "ثَهلانَ",
       "head": "ثَهلان",
-      "meaning": "Thahlan: a mountain in Najd, evoked for its height and solidity. The isolated decoders weaken the initial th to t; the attested place name is retained."
+      "meaning": "Thahlan, a mountain in Najd whose high peaks give the comparison its scale."
     },
     "18.1.5": {
       "word": "الحِرابَ",
@@ -784,7 +784,7 @@
       "word": "سَقَعا",
       "head": "سَقَعَ",
       "root": "س ق ع",
-      "meaning": "Struck; dictionaries record forms with both sin and sad. Here the blow is that of war’s firebrand. Both transcriptions and the phone evidence support q; both written witnesses instead read sata'a, shone or flared up."
+      "meaning": "Struck. The other reading, sata‘a, means the firebrand shone."
     },
     "26.1.2": {
       "word": "غَليلي",
@@ -918,7 +918,7 @@
       "word": "ضِنٍّ",
       "head": "ضِنّ",
       "root": "ض ن ن",
-      "meaning": "Careful attachment to one’s home, not zann, supposition. Both clipped decoders write zann; the word comparison favours the attested dinn, though the consonant remains acoustically uncertain."
+      "meaning": "Attachment to home, a reluctance to part with it. The opening consonant can sound like the one in zann, “supposition”."
     },
     "35.2.3-5": {
       "word": "بِعَظمٍ مِنكُمُ قَرَعا",
@@ -1012,7 +1012,7 @@
       "word": "مُضطَلِعا",
       "head": "مُضطَلِع",
       "root": "ض ل ع",
-      "meaning": "Strong enough to bear a task and its demands. The clips give muttali'an, knowledgeable, but the adjacent emphatic consonants can merge in the sound. The witnesses’ reading is retained without claiming a distinct d is secure."
+      "meaning": "Able to shoulder the task. The adjacent consonants can sound like muttali‘, someone well informed."
     },
     "46.1.2": {
       "word": "مُترَفاً",
@@ -1052,7 +1052,7 @@
     "49.1.3-6": {
       "word": "يَحلُبُ هَذا الدَّهرَ أَشطُرَهُ",
       "head": "حَلَبَ الدَّهرَ أَشطُرَه",
-      "meaning": "“Milked every quarter of time”: experienced life’s varied good and bad, like milking both sides of a camel’s udder."
+      "meaning": "“He milks time’s udder on both sides.” He knows what life offers in good times and bad."
     },
     "49.2.2": {
       "word": "مُتَّبِعاً",

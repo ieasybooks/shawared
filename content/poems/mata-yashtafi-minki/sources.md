@@ -67,3 +67,9 @@ The gap audit examined these intervals for further words or repeated halves. The
 | 5.2 | End | 98.16–101.05 |
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/loL0fsqqBPE/releases/50d430754ba9a8b4/`.
+
+## Bilingual reading
+
+Farraj, poem 6, prints «فبعد ووجد واشتياق ورجفة» and explains «يزمّها» by «يربطها». The next line leaves the bird without the feathers to fly. Ibn al-Dawadari IV, p. 509 gives «بعاد وهجر واشتياق ووحشة», a change from heartache and trembling to estrangement and loneliness. [Farraj, p. 38 nn. 2–3](https://archive.org/details/20191019_20191019_2323/page/n37/mode/1up) · [Ibn al-Dawadari, IV, p. 509, no. 327](https://shamela.ws/book/18147/1954)
+
+The last line follows «فلو كان لي قلبان» under al-Khubz Aruzzi and is quoted by al-Suli under the name of al-Abbas ibn al-Ahnaf. That latter version prints «غير وجه» and records «ألف وجه» in the copy. These attributions concern the closing verse. [Al-Raghib, II, p. 94](https://shamela.ws/book/9078/916) · [Ibn al-Jawzi, XI, p. 307 n. 4](https://shamela.ws/book/12406/3753)

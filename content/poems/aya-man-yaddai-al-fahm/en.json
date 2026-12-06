@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "You Who Claim to Understand",
-  "intro": "This admonition comes from al-Hariri's eleventh maqama, set at Sawa. Its listener lights up at a coin yet barely registers the passing of a bier. The short lines carry him from the grave and the reckoning back to the everyday work of giving, listening and making amends.",
+  "intro": "In al-Hariri’s eleventh maqama, set at Sawa, mourners have just buried a man when an old man with his face covered addresses them. He speaks of someone who lights up at the glint of a coin and feigns grief when a bier goes by. Then he uncovers a sound arm bound in splints and collects the mourners’ gifts. Only when he turns does the narrator recognise his friend Abu Zayd.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,7 +32,7 @@
         "Its counsel admits no doubt,",
         "and your ear has not gone deaf."
       ],
-      "sharh": "The listener has neither an uncertain warning nor a failing sense to plead in his defence."
+      "sharh": "Grey hair has given him a clear warning, and he can hear perfectly well. He has run out of excuses."
     },
     "5": {
       "translation": [
@@ -67,7 +67,7 @@
         "How long this turning away",
         "and this slowness to make amends"
       ],
-      "sharh": "Delay adds a second failing to the original estrangement."
+      "sharh": "He takes the listener to task for turning away and for putting off the work of changing his habits."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "When you displease your Lord",
         "you feel no anxiety about it."
       ],
-      "sharh": "The first half of a comparison measures his indifference to his Lord's displeasure."
+      "sharh": "He can displease his Lord and still feel perfectly at ease. The next line shows what does keep him awake."
     },
     "12": {
       "translation": [
@@ -116,7 +116,7 @@
         "Yet you let yourself be led by a deceiver,",
         "a liar and a talebearer."
       ],
-      "sharh": "The headstrong man turns out to be perfectly willing to follow the wrong guide."
+      "sharh": "The man who would have none of a friend’s advice follows anyone ready to deceive him or spread tales."
     },
     "17": {
       "translation": [
@@ -149,16 +149,16 @@
     "21": {
       "translation": [
         "You will shed blood instead of tears",
-        "when you see that no hoard"
+        "when you see that no clan"
       ],
-      "sharh": "The sentence holds its breath after the hoard, until its inability to protect him becomes clear."
+      "sharh": "His remorse is so great that he weeps blood. Al-Sharishi takes the group he had counted on for protection to be his clan."
     },
     "22": {
       "translation": [
-        "can protect you on the plain of the Gathering,",
-        "nor a mother's brother nor a father's."
+        "can shield you on the plain of the Gathering,",
+        "nor your mother’s brother, nor your father’s."
       ],
-      "sharh": "One Arabic sound joins a collection of money to the gathering of humanity for judgement."
+      "sharh": "The clan in the previous line and the great gathering here share one Arabic word. When everyone assembles for judgement, even the men closest to him on either side of his family cannot defend him."
     },
     "23": {
       "translation": [
@@ -172,7 +172,7 @@
         "your people having given you up",
         "to a space narrower than a needle's eye."
       ],
-      "sharh": "The people who enclosed him in their protection leave him in a different, constricting enclosure."
+      "sharh": "His own people, the very ones he looked to for protection, leave him in that narrow grave."
     },
     "25": {
       "translation": [
@@ -183,24 +183,24 @@
     },
     "26": {
       "translation": [
-        "until its frame is eaten through",
-        "and the bones are dust."
+        "until the wooden coffin rots",
+        "and the bones crumble."
       ],
-      "sharh": "Decay reaches the supporting frame itself."
+      "sharh": "Al-Sharishi reads the wood as that of the coffin. Both wood and bone decay. He also records al-Fanjadihi’s reading, in which the wood is the once supple body, likened to a branch."
     },
     "27": {
       "translation": [
-        "Afterwards there is no escaping",
-        "the reckoning, once prepared"
+        "After that you must appear for judgement",
+        "when the path is made ready,"
       ],
       "sharh": "Burial is only one stage in the sequence. Judgement comes after it."
     },
     "28": {
       "translation": [
-        "is a path whose bridge is stretched",
-        "above the Fire for those who approach."
+        "its bridge stretched out",
+        "over the Fire for those who approach it."
       ],
-      "sharh": "The bridge gives the coming ordeal a location and a direction."
+      "sharh": "After the dark, cramped grave, he is to face a bridge laid out above the Fire."
     },
     "29": {
       "translation": [
@@ -221,7 +221,7 @@
         "Hasten, inexperienced man,",
         "to whatever sweetens bitterness."
       ],
-      "sharh": "The address reverses the listener's opening claim to understanding."
+      "sharh": "The man who claimed such understanding at the outset is addressed as a novice. What can sweeten the ordeal ahead is repentance and the good he can still do."
     },
     "32": {
       "translation": [
@@ -246,17 +246,17 @@
     },
     "35": {
       "translation": [
-        "Lower your lofty aspirations.",
+        "Climb down from your pride.",
         "Death is coming to meet you."
       ],
-      "sharh": "Human beings climb, while death advances to meet them."
+      "sharh": "The climb is the height of his own self-importance. Whatever position he has reached, death is coming towards him."
     },
     "36": {
       "translation": [
         "It travels in your very collarbones",
         "and never draws back once it intends to act."
       ],
-      "sharh": "The sound of climbing turns into the collarbones, where a dying person's breath catches."
+      "sharh": "The same sounds that meant climbing high now name the collarbones. Death has already made its way into his own chest."
     },
     "37": {
       "translation": [
@@ -305,7 +305,7 @@
         "Make an enemy of base character.",
         "Train your palm to give."
       ],
-      "sharh": "The hand can be educated. Generosity here is a practice."
+      "sharh": "He can practise generosity until giving comes naturally to his hand."
     },
     "44": {
       "translation": [
@@ -377,7 +377,7 @@
     "16.2.2": {
       "word": "مانَ",
       "root": "م ي ن",
-      "meaning": "Told lies, among the acts of those the listener obeys."
+      "meaning": "Lied."
     },
     "17.2.3": {
       "word": "الفَلسِ",
@@ -389,12 +389,6 @@
       "head": "رَمس",
       "root": "ر م س",
       "meaning": "A grave, from the act of covering with earth."
-    },
-    "21.1.4": {
-      "word": "الدَّمعَ",
-      "head": "دَمع",
-      "root": "د م ع",
-      "meaning": "Tears. The Maqamat preserves the article, which is hard to separate in sung liaison."
     },
     "22.1.3-4": {
       "word": "عَرصَةِ الجَمعِ",
@@ -442,7 +436,7 @@
       "word": "تَراقيكَ",
       "head": "تَراقٍ",
       "root": "ر ق ي",
-      "meaning": "Your upward climb. The next line uses the same sound for the collarbones."
+      "meaning": "Your upward climb, here your pride."
     },
     "37.1.2": {
       "word": "صَعَرَ",

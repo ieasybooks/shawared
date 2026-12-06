@@ -62,3 +62,9 @@ Before adjustments to the cue endings, the narrow check of the 96 halves flagged
 | 44.2 | فتطامن | Widened Audar restores the unprefixed verb. It answers «كنت إذا أشهدتها» with the consequence of the poet’s presence. |
 | 45.1 | وما لبك | Widened Audar restores «ومال بك الهوى». The subject of the verb is the caliph’s inclination. |
 | 46.1 | فشاع | The widened clip and the source card give «أشاع وزير السوء». The minister actively spreads the tales. |
+
+### Bilingual editorial review, verses 1–48
+
+Mardam pp. 56–59 follows the same cloud from «ترتاد أرضاً تجودها» through its stay above Baghdad to the departing standards in 15. At 3 the older woman guides the girl, as the wind guides the cloud. At 5 the initial «لمّا» opens a temporal clause that runs into the next verses. At 13 the repeated light on the ripples supplies the gleaming links of mail. At 16 Mardam p. 59 prints the singular «شهيدها», their martyr, the very caliph the soldiers have abandoned. At 21–22 Fath, the retainer, stays and gives his life. «نفس حرّة» describes a noble soul. At 27 the feminine «بها» may resume the company or the supports. Mardam p. 61 has masculine «بهم». At 29 the two lamented groups exchange grammatical roles. Ibn Tabataba, p. 195, preserves the transition from cloud to troops.
+
+[Mardam p. 56](https://archive.org/details/20201105_20201105_2037/page/n55/mode/1up) · [Mardam p. 57](https://archive.org/details/20201105_20201105_2037/page/n56/mode/1up) · [Mardam p. 58](https://archive.org/details/20201105_20201105_2037/page/n57/mode/1up) · [Mardam p. 59](https://archive.org/details/20201105_20201105_2037/page/n58/mode/1up) · [Mardam p. 60](https://archive.org/details/20201105_20201105_2037/page/n59/mode/1up) · [Mardam p. 61](https://archive.org/details/20201105_20201105_2037/page/n60/mode/1up) · [Mardam p. 62](https://archive.org/details/20201105_20201105_2037/page/n61/mode/1up) · [Ibn Tabataba](https://shamela.ws/book/6911/191)

@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Between the Battle of Eyes and Souls",
-  "intro": "Ibn al-Farid makes a battlefield out of the space between a glance and the soul it reaches. Mustafa Mahmud sings three passages that move from sleeplessness to consent to suffering, then to a journey in the beloved’s company. The last bayt draws together a full moon and the people of Badr.",
+  "intro": "Mustafa Mahmud sings three passages from Ibn al-Farid’s forty-four-verse poem. A glance kills the lover, who freely absolves the one who looked at him. He will accept any suffering except separation. When the beloved travels beside him, even a night on the road is bright as morning.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,7 +32,7 @@
         "Morning finds me grieving as evening did.",
         "I have never cried, “Distress, release me.”"
       ],
-      "sharh": "He makes no claim to happiness. Constancy consists in refusing to ask that a suffering associated with the beloved should cease."
+      "sharh": "He is as sad at daybreak as he was at nightfall. He takes that sorrow so willingly that he has never asked it to lift."
     },
     "5": {
       "translation": [
@@ -60,14 +60,14 @@
         "Torment me as you please, except by keeping away.",
         "You will find your truest lover glad of what pleases you."
       ],
-      "sharh": "The exception defines the offer. He can welcome almost any suffering so long as it still connects him to the beloved."
+      "sharh": "The lover makes one exception to his offer. He would take pleasure even in pain if it pleased the beloved and they could remain together."
     },
     "9": {
       "translation": [
-        "Take whatever breath you have left me.",
-        "What good is love if it spares souls?"
+        "Take the last breath you have left me.",
+        "There is no good in love if it spares our lives."
       ],
-      "sharh": "The offer of his last breath completes the image of the slain lover. Total surrender is the measure he applies to himself."
+      "sharh": "Even the breath still in his body is the beloved’s to take. To him a love that leaves the lover’s life intact has fallen short."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "The dwelling is mine while my love is there. Wherever",
         "he appears, the bend in the sandy valley is my bend."
       ],
-      "sharh": "A familiar landmark of love poetry becomes his own address wherever the beloved appears. Presence can rename a place."
+      "sharh": "The bend in a sandy valley becomes a meeting place for lovers. Wherever his beloved appears, he recognises that place as home."
     },
     "12": {
       "translation": [
@@ -95,7 +95,7 @@
         "Let the riders do what they will with themselves.",
         "They are people of Badr and need fear no blame."
       ],
-      "sharh": "Badr means a full moon and names the battle whose veterans were accorded special honour. The play on both senses leads back to the opening release from blame."
+      "sharh": "The beloved has lit up their night like a full moon, a badr. Calling the riders “the people of Badr” also recalls the promise of forgiveness to those who fought at Badr, which gives the last words about freedom from blame their force."
     }
   },
   "words": {
@@ -121,7 +121,7 @@
       "word": "أَجفانُ",
       "head": "جَفن",
       "root": "ج ف ن",
-      "meaning": "An eyelid; ajfān is the plural."
+      "meaning": "Eyelids, which stay open here through a night of longing."
     },
     "3.2.4": {
       "word": "بِالغَرامِ",

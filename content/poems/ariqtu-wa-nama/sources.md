@@ -32,3 +32,11 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 5.1 · 43.90 s | «الكلي واهي» → «الكلاوه» | The preceding bucket has leather fittings, its الكُلى and الأديم. The singer’s connected pronunciation runs الكلى واهي together. Both words appear separately in the anthology. |
 | 9.1 · 79.00 s | «امس ليله» → «امسليلتين» | The words are present in full Audar. |
 | 12.2 · 109.52 s | «سفوع» → «سفوح» | The clip yields سفوح. Safuʿ is the printed scorching wind and preserves the ʿayn rhyme. The word note records this audible discrepancy. See the scored comparison. |
+
+## Editorial readings
+
+Al-Akhfash on 1–3 glosses «الخليّ» as «الذي لا همّ له» and «ورّعتها» as «حبستها وكففتها». At 4 the anthology has «وزروع» where the performance gives «ونزوع». Both readings stay on the word card. The following bucket has «رقاع، تكون في عرى المزادة والدلو». Al-Akhfash explains «نزوع» here as «ركية قريبة القعر». Lyall describes the bend that holds the bag off the well wall, so «the water may drip freely». [Al-Akhfash, pp. 588–589](https://shamela.ws/book/136/569) · [Lyall, II, pp. 213–214](https://archive.org/details/in.ernet.dli.2015.102316/page/n247/mode/1up) · [Al-Mufaddaliyyat, p. 271](https://shamela.ws/book/6904/245)
+
+At 6 Lyall translates «the late-rising stars» while al-Akhfash expressly says «تالي النجوم يعني الشمس». At 7 al-Akhfash has «إذا كفّ دمعهما». At 10 «أحياء من الناس شتى» allows the camping groups themselves. At 12 «مهازيل، لأنها لا تجد كلأ، ولا مرعى» concerns the camels’ condition, and «تسود الوجوه» what the wind does to the people. [Lyall, II, pp. 213–214](https://archive.org/details/in.ernet.dli.2015.102316/page/n246/mode/1up) · [Al-Akhfash, p. 590](https://shamela.ws/book/136/570) · [p. 591](https://shamela.ws/book/136/571)
+
+At 13 the anthology prints «الضيف حلّ بمالك» followed by al-Anbari’s «تمت في رواية أبي عكرمة». He reports three additional verses from Abu Jaʿfar. The address to Malik and the guest belong to the sung ending. [Al-Mufaddaliyyat, pp. 272–273](https://shamela.ws/book/6904/246)

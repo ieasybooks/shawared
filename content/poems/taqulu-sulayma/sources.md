@@ -94,3 +94,9 @@ Final release **`223122453840153cd38afe2fad59f40310301cd5efe33e1dbf2207f07910761
 ## Editorial and display checks
 
 The edition has **18 Arabic and English explanations, 36 individual English half-translations and 54 exact-span paired lexical cards**, with a new sourced bilingual poet profile. The plan, recitation timeline and all 183 aligned words match the final text. All eight wide-spacing candidates were inspected in the mobile and desktop typesetting proofs: no half wraps or clips. The scoped content and house checks pass with the conventional بنُ notice and the expected pending audio-upload notice.
+
+## Editorial reading
+
+Al-Qali gives Harim’s request as «أن يرد عليه بعض ما أخذ منه», a request for some of the property, and preserves the warning by Sulayma and the closing «مجروم عليه وجارم». His narrative names the adviser «سلمى», while the verse names «سليمى». At 6 «على أمر الغواية حازم» puts resolve alongside the speaker’s own admission of waywardness. At 16 the man challenged is named in «أمستبطئ عمرو بن نعمان غارتي». The word card now identifies him at that moment. [Al-Amali II, pp. 121–122](https://shamela.ws/book/9160/405) · [verse text, p. 122](https://shamela.ws/book/9160/406)
+
+Al-Baghdadi glosses «قائم السيف: مقبضه» and «الهوادة ... الصلح». Al-Wahshiyyat has «مثرياً» at 12 and «أنفاً أبيّاً» in its treatment of the proud nose. The witness details on the d/r of «تقدع» and the grammatical ending of «الناس» already have their place in the dossier. [Al-Baghdadi II, p. 58](https://shamela.ws/book/150966/452) · [Al-Wahshiyyat, no. 40](https://shamela.ws/book/36082/27)

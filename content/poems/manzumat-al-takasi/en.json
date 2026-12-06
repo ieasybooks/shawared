@@ -60,7 +60,7 @@
         "Entitled “Provision for Reaching Harbour”,",
         "on the art of travelling by taxi."
       ],
-      "sharh": "The title turns a taxi journey into reaching a harbour with sufficient provisions. The published heading uses “Reaching Harbour”; the verse itself says “Provision for Reaching Harbour”, a distinction retained here."
+      "sharh": "He offers the passenger enough provisions to reach harbour. The grand title is for a set of tips that begins with hailing a cab and ends with getting out of it."
     },
     "9": {
       "translation": [
@@ -130,7 +130,7 @@
         "The experts settle one agreed principle:",
         "a person must not extend both hands together."
       ],
-      "sharh": "The gesture debate ends in supposed expert consensus: do not wave both hands. The grand language of agreement is the joke's culmination, rather than evidence of an actual formal rule."
+      "sharh": "The mock scholars have found room to disagree over which finger to extend. At last they can agree on something. One hand is enough to hail a cab."
     },
     "19": {
       "translation": [
@@ -263,7 +263,7 @@
         "Whatever price he settles on,",
         "accept it—but remove the zero."
       ],
-      "sharh": "The apparent acceptance conceals an enormous reduction: deleting a zero divides the price by ten. It is the bargaining section's clearest comic exaggeration."
+      "sharh": "After waiting for the driver to name a fare, the passenger gravely agrees, with one small change. Fifty would become five."
     },
     "38": {
       "translation": [
@@ -277,7 +277,7 @@
         "These streets, my friend, keep giving birth:",
         "stand firm and support my doctrine."
       ],
-      "sharh": "The streets “give birth” to fresh possibilities as more vehicles arrive. Calling this confidence a doctrine maintains the joke of treating passenger tactics as a learned system."
+      "sharh": "Let the driver take his high fare elsewhere. The street keeps “giving birth” to more cars, so the passenger can afford to wait."
     },
     "40": {
       "translation": [
@@ -375,14 +375,14 @@
         "Now beware, beware, and be—",
         "—ware, beware, beware: listen."
       ],
-      "sharh": "Five warnings pile up before the danger is named, with the third split across the midpoint. The feminine “listen” recalls the proverb “I mean you, but listen, neighbour”, rather than introducing a new female passenger."
+      "sharh": "Five warnings pile up before the danger is named, with the third split across the midpoint."
     },
     "54": {
       "translation": [
         "Beware of smashing the doors shut",
         "as you leave, spreading terror."
       ],
-      "sharh": "The heavily anticipated offence is simply slamming the car door. Calling the resulting noise “terror” makes the revelation deliberately excessive."
+      "sharh": "After all those cries of “beware”, the dreaded offence comes out. The passenger has slammed the door behind him."
     },
     "55": {
       "translation": [
@@ -396,7 +396,7 @@
         "There is no harm in closing the door",
         "gently, leaving you both on friendly terms."
       ],
-      "sharh": "Gentle closure allows both people to part amicably. The Arabic adds a metrical connecting vowel to the plural pronoun, a traditional poetic feature in this everyday conclusion."
+      "sharh": "Gentle closure allows both people to part amicably."
     },
     "57": {
       "translation": [
@@ -518,6 +518,12 @@
       "head": "بُلغَة المَراسي",
       "meaning": "“Provision for Reaching Harbour”: sufficient means to reach one's destination, with harbours standing for journey's ends. The verse's bulgha differs from bulugh, “reaching”, in the upload's heading."
     },
+    "8.2.1": {
+      "word": "بِفَنِّ",
+      "head": "فَنّ",
+      "root": "ف ن ن",
+      "meaning": "An art or practical discipline. The reciter says bi-fann, “on the art”, where the author writes fi fann, “in the art”; both fit the sense and metre."
+    },
     "8.2.3": {
       "word": "بِالتَّكاسي",
       "head": "التَّكاسي",
@@ -624,12 +630,12 @@
     "20.1.4": {
       "word": "الوانيتِ",
       "head": "الوانيت",
-      "meaning": "Wanit: a Gulf colloquial name for a pickup truck, spelled this way in the author's text and video card."
+      "meaning": "A Gulf term for a pickup truck with an open bed."
     },
     "21.1.3": {
       "word": "مُديلُها",
       "head": "مُديل",
-      "meaning": "Model: the vehicle's design or model year. The author's vowelled spelling omits the waw often used in Arabic for this loanword."
+      "meaning": "The car’s model or model year."
     },
     "21.2.2": {
       "word": "مُخَدَّشاً",
@@ -641,7 +647,7 @@
       "word": "عَديما",
       "head": "عَديم",
       "root": "ع د م",
-      "meaning": "Lacking or reduced to nothing; here contextually describing a battered, nearly worthless body. The author's text and card both have this word, not a second “old”."
+      "meaning": "So worn as to be almost worthless."
     },
     "22.2.3-4": {
       "word": "تَلبِيَةِ الحَجيجِ",
@@ -693,7 +699,7 @@
       "word": "فَظّاً",
       "head": "فَظّ",
       "root": "ف ظ ظ",
-      "meaning": "Harsh or rude. The upload description's spelling with dad is a dotting error; the card, context and performance support za'."
+      "meaning": "Harsh in speech or manner."
     },
     "27.2.5": {
       "word": "لَدِدا",
@@ -837,7 +843,7 @@
       "word": "مَبدا",
       "head": "مَبدا",
       "root": "ب د أ",
-      "meaning": "Beginning or origin; the author's text and card soften the hamza of mabda' in this verse."
+      "meaning": "The beginning or source. Its usual final hamza is softened here."
     },
     "44.1.3": {
       "word": "شَرَرِ",
@@ -928,7 +934,7 @@
       "word": "اِسمَعي",
       "head": "اِسمَعي",
       "root": "س م ع",
-      "meaning": "“Listen”, addressed to a woman: an echo of the proverb “I mean you, but listen, neighbour”. The author's feminine form is retained rather than silently changed to masculine."
+      "meaning": "“Listen”, addressed to a woman. It echoes the saying “I mean you, but listen, neighbour”."
     },
     "54.1.3-4": {
       "word": "تُحَطِّمَ الأَبوابا",
@@ -957,7 +963,7 @@
       "word": "وَكُنتُمو",
       "head": "كانَ",
       "root": "ك و ن",
-      "meaning": "“You were”, with the plural pronoun's final vowel lengthened for metre. The author's text and card explicitly write the connecting waw."
+      "meaning": "“You were”, addressed to more than one person. The last vowel is held for the metre."
     },
     "57.1.3": {
       "word": "سائِرَ",
@@ -1020,12 +1026,6 @@
       "head": "أَفضال",
       "root": "ف ض ل",
       "meaning": "His kindnesses and excellences, referring to the Prophet honoured in the closing blessing."
-    },
-    "8.2.1": {
-      "word": "بِفَنِّ",
-      "head": "فَنّ",
-      "root": "ف ن ن",
-      "meaning": "An art or practical discipline. The reciter says bi-fann, “on the art”, where the author writes fi fann, “in the art”; both fit the sense and metre."
     }
   }
 }

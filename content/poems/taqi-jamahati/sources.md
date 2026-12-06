@@ -62,3 +62,9 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 23.1.2 · 197.96–198.76 | مضّاء -16.49 · مشّاء -21.97 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Bilingual reading
+
+At 8 al-Tabrizi I p. 148 pairs the passive readings «ليكون موازياً لفتحها في مقتبل». His active alternatives make the eye rob the onlooker of reason and take the mouth as facing him. Al-Suli prints «بمختتل», beguiling. At 9 both «المُعطَيات» and «المُؤتَياته» receive beauty. The vowel in the word on the page and in the poem is fatḥa in both forms. At 14 the apparatus (I p. 151) takes east and west literally, as the next verse suggests. Al-Amidi instead explains «مشرق» by «استقام», keeping to sound judgement among «الأمور المشكلة». At 25 the text here uses «ذوون» and «محنّب». Al-Tabrizi I p. 154 and al-Suli I p. 247 print «بدور» and «مجبّب», whose white markings reach the knees. At 28 the commentary gives «مذهبي ألّا أسأل إلا كريماً». [Al-Tabrizi I, pp. 146-149](https://archive.org/details/3901pdf/page/n190/mode/1up) · [Al-Tabrizi I, p. 151](https://archive.org/details/3901pdf/page/n195/mode/1up) · [Al-Tabrizi I, pp. 154-155](https://archive.org/details/3901pdf/page/n198/mode/1up) · [Al-Suli I, p. 244](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%201/page/n244.jpg) · [Al-Suli I, p. 247](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%201/page/n247.jpg)
+
+At 9 the two participles «المُعطَيات الحسن والمؤتَياته» are passive (al-Tabrizi I p. 149). The English card at 9.1.4 now shows the same dictionary form مُؤتاة as the Arabic card. [Al-Tabrizi I, p. 149](https://archive.org/details/3901pdf/page/n193/mode/1up)

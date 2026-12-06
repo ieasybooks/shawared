@@ -33,3 +33,11 @@ At **28.2** Bissij drops «إلا» from «وهل هن إلا منجزات عد�
 - The initial **23.1** returned an unrelated lecture title in a narrow clip. The revised clip recovers the question «هل المرء في الدنيا الدنية ناظر». At **58.1** the first clip added a possessive to «حفرة» and the final one clears it. The final check has nine differences in 122 halves.
 
 The evidence used here consists of the full and widened transcripts, studio text, metrical and grammatical readings and candidate alignment against the sound file. The raw flags, original times, score windows and witnesses remain in the recording and poem research directories.
+
+### Bilingual review, verses 1–61
+
+The heading of Nassar I, no. 291, p. 374 names the son and says «عن والدته، وهي مما نحل الدمشقي». Al-Raghib quotes the sequence beginning at our 43 under «قال ابن الرومي». At 5 «لم يؤمن» is a statement. At 11 «أميري» is a title. At 32–33 roots before branches complete the sentence. Verses 40–42 give a specific reason for the consoling argument, «ودّت بقاءك بعدها». At 47 «فما فوجئت نفس» answers his imagined objection as a statement. At 60 the rain is named after the pause.
+
+[Scan n374](https://archive.org/details/ibn-al-rumi-1/page/n374/mode/1up) · [Scan n375](https://archive.org/details/ibn-al-rumi-1/page/n375/mode/1up) · [Scan n376](https://archive.org/details/ibn-al-rumi-1/page/n376/mode/1up) · [Scan n377](https://archive.org/details/ibn-al-rumi-1/page/n377/mode/1up) · [Al-Raghib II, p. 525](https://shamela.ws/book/9078/1307) · [Ibn Khallikan III, p. 120](https://shamela.ws/book/1000/1131)
+
+At 60 the water that reaches the mother’s grave comes from both «الدمع الذي بُكِيَت به» and «حيا الغيث». The independent reader identified an attachment ambiguity in the first English version. [Nassar I, p. 377](https://archive.org/details/ibn-al-rumi-1/page/n377/mode/1up)

@@ -23,3 +23,11 @@ Equal-word MMS scores use the aligned half and 0.30 s of context. At 3.1 تُع�
 | 4.2 | غال في الدهر سلك | ما غلا في الدهر السلك | The wide clip catches preceding ما and restores the article on السُّلَك, a young partridge. غال “snatched away” governs that object. غال and غلا tie at −24.78, but the diwan witnesses and the isolated Cohere support غال. |
 | 6.2 | لفتي لم يكلك | من لفة لم يك لك | The shared consonants belong to two words, the apocopated verb يك followed by لك. The continuous transcription gives لفتى لم يك لك, and لفتى scores −29.47 against للفتى −38.26. |
 | 8.2 | بغير كد املك | في غير كد أملك | The preposition في ends 8.1 and is audible in the wider clip. غير begins 8.2 as its complement. غير scores −13.91 against بغير −21.04. |
+
+## Bilingual reading
+
+Usaylan I, no. 312, pp. 447–448 gives «وقالت أم السليك ويقال إنها لأم تأبط شراً», «مِن هلاكٍ فهلك», «لم تُعَد» and «قِبَلَك». The apparatus on p. 448 gives «بَدَلَك» in other witnesses and al-Tabrizi. Al-Farisi also gives alternative speakers. At 1 al-Tabrizi glosses «الهلاك الفقر». [Usaylan p. 447](https://archive.org/download/WAQ120493/01_120493.pdf#page=447) · [Usaylan p. 448](https://archive.org/download/WAQ120493/01_120493.pdf#page=448) · [Al-Farisi II, p. 417](https://shamela.ws/book/16435/407) · [Al-Tabrizi I, p. 379](https://shamela.ws/book/6907/362)
+
+For 2 al-Marzuqi makes «ضَلّة» either the speaker’s bewilderment or the man’s disappearance, «غيبته وخفاء أمره». He reads 3 as the illness of a stranger with no one to visit, «فلا يعودك مشفق». Al-Tabrizi glosses the same question «أصدّك المرض عن العود إلينا». For 5 al-Marzuqi has death lying in wait whichever way he goes. [Al-Marzuqi pp. 646–647](https://shamela.ws/book/26536/625) · [p. 647](https://shamela.ws/book/26536/626) · [Al-Tabrizi I, p. 379](https://shamela.ws/book/6907/362)
+
+For 8–10 al-Marzuqi recalls how easily his hopes were fulfilled and his habit of «مباسطتي ومباثتي». She takes some consolation in «تشارك الناس في إمساكه عن إجابتهم». At 11–12 al-Tabrizi takes the heart as subject and glosses the alternate final wish «أن نفسي هي الهالكة دونك». [Al-Marzuqi p. 648](https://shamela.ws/book/26536/627) · [Al-Tabrizi I, p. 380](https://shamela.ws/book/6907/363) · [Usaylan’s final reading](https://archive.org/download/WAQ120493/01_120493.pdf#page=448)

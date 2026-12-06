@@ -31,3 +31,7 @@ The recogniser transcribed all 130 aligned halves again in isolation. Seven carr
 | 21.2, 48.2 | The isolated clips insert يا and أوه at their edges. The continuous pass joins عندنا معاشر and تقدّموا إلى without an added word. At 21 the last word in the first half ends at 162.76 and معاشر begins at 163.26. At 48 the last syllable of تقدّموا ends at 378.28 and إلى begins at 378.30. The transcript has misidentified a held vowel or a breath in the tight cut. |
 
 A separate wider Audar pass transcribed both sides of 21 and 48 without the two edge words and recovered the expected Qur'anic wording at 33. Both recognisers still had difficulty with the consonants of غرس at 56, though the next half's gardens of Eden were clear. The word is printed and glossed by both commentators.
+
+### Reading the poem with al-Wabisi
+
+Al-Wabisi, *al-Ta’uda fi al-ta‘liq ‘ala Manhaj al-haqq*, pp. 27–28, explains «يصمد» at 10 by «تفزع في حاجاتها ورغباتها وطلباتها». At 46, pp. 107–108, he writes «تجد الحليم وتجد الغضوب» and «بعضهم يحتاج إلى صبر، وبعضهم تأسره الكلمة الطيبة». For 52, pp. 114 and 122 quote and explain Muslim 2676, «الذاكرون الله كثيراً والذاكرات». For 56, pp. 128–129 gloss «الغرس» as «المغروس من الشجر» and quote al-Tirmidhi 3462 on the words that form the planting. These readings supply the examples in the explanations. Al-Badr’s manuscript account belongs above under the edition. [Al-Wabisi](https://saaid.org/book/22/18974.pdf#page=27) · [Al-Badr, introduction and poem](https://d1.islamhouse.com/data/ar/ih_books/single5/ar_Explain_the_right_approach.pdf#page=3)

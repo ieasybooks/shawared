@@ -45,3 +45,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 21.2 · 135.98 s | missing «ب» | The metrical break divides the word. The written halves preserve the verse division. |
 | 23.2 · 149.36 s | «كاس» → «كاسم» | Wider clip recovers the edited half. |
 | 25.2 · 162.42 s | «فقد طال» → «فقطل» | Full take recovers the edited half. |
+
+### Two meanings of the rhyme
+
+The Kilani–Khalifa diwan, p. 411, introduces a letter «من محبسه ذلك إلى أبي حفص بن برد». It places «والمحاذير سهام / والمقادير قياس» beside «وودادي لك نص / لم يخالفه القياس». The first plural belongs to arrows and bows, the second noun to a jurist's text and analogy. It also prints «ويفت المسك … فيوطا ويداس», a series of passive verbs, and «لا يكن عهدك وردا / إن عهدي لك آس». [Diwan, p. 411](https://archive.org/details/AAlexandrina-028596/page/n469/mode/1up) · [Kharida, p. 56](https://shamela.ws/book/12856/32)

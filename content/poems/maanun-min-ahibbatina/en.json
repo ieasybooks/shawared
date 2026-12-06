@@ -11,7 +11,7 @@
         "Ma'an is a dwelling of our loved ones.",
         "Singing girls there answer the neighing mares."
       ],
-      "sharh": "Ma'an is both the place-name and a word for a dwelling. Horses and singers make it audible before we see it."
+      "sharh": "The loved ones have made their home at Ma'an. He names the place twice, once by its name and once with an identical word for a dwelling. There the singers answer the horses’ neighing."
     },
     "2": {
       "translation": [
@@ -263,7 +263,7 @@
         "You bring scattered deaths into conjunction",
         "with a blow no conjunction could accomplish."
       ],
-      "sharh": "Conjunction is an astronomical term. He gathers things together more decisively than any meeting of planets."
+      "sharh": "Astrologers read the meeting of planets as a sign of upheaval. The patron can bring more kinds of death together in a single blow than the planets can in a conjunction."
     },
     "38": {
       "translation": [
@@ -274,10 +274,10 @@
     },
     "39": {
       "translation": [
-        "Fine horses trot beneath you, as though dark steeds",
-        "had purple spread across their chests."
+        "Fine horses trot beneath you. The dark blood",
+        "on their chests looks like crimson dye."
       ],
-      "sharh": "The colour is seen against the horses’ darker coats. The visual detail precedes an account of their breeding."
+      "sharh": "The horses take their wounds on the chest because they press forward. The dark blood running down their coats looks like crimson dye."
     },
     "40": {
       "translation": [
@@ -323,24 +323,24 @@
     },
     "46": {
       "translation": [
-        "where stars lie drowned, some floating, some sunk,",
-        "vanishing and returning to view."
+        "where stars lie drowned, some afloat,",
+        "others sunk, now hidden, now in sight."
       ],
-      "sharh": "Reflections at different depths explain the apparent drowning and reappearance of the stars."
+      "sharh": "The pool reflects the stars. The bright ones seem to float on the surface, the dim ones to have sunk almost out of sight."
     },
     "47": {
       "translation": [
         "The fair women of the jinn played there in earnest.",
-        "Dawn surprised them and left a bracelet in the pool,"
+        "Dawn hurried them away, leaving a bracelet in the pool,"
       ],
-      "sharh": "The commentators read jan as an ornament. Al-Tabrizi favours a bracelet left behind by the jinn, because the metal is visibly broken in the next line."
+      "sharh": "He imagines the women of the jinn fleeing at daybreak and forgetting a piece of jewellery. It can also be read as a necklace. Al-Tabrizi favours a bracelet for the shape that appears next."
     },
     "48": {
       "translation": [
         "a broken circlet, half visible in the water,",
         "half adorning the sky."
       ],
-      "sharh": "The reflected crescent and its original form the two pieces of the jinn’s lost bracelet. A single ornament seems to occupy sky and water."
+      "sharh": "One crescent hangs overhead and its reflection shines in the pool. Together they look like two halves of the same broken bracelet."
     },
     "49": {
       "translation": [
@@ -354,7 +354,7 @@
         "and from the mother of stars it has fashioned armour,",
         "fearing the thrusts might tear it apart."
       ],
-      "sharh": "Points of starlight become links in night’s coat of mail, continuing the crescent’s martial shape."
+      "sharh": "Night puts on the Milky Way as a coat of mail. Its stars seem linked together, yet night fears the horsemen’s spears could tear them apart."
     },
     "51": {
       "translation": [
@@ -662,7 +662,7 @@
       "word": "قِرانُ",
       "head": "قِران",
       "root": "ق ر ن",
-      "meaning": "A conjunction of two heavenly bodies, applied to two family lines."
+      "meaning": "A conjunction, when two heavenly bodies appear close together. Astrologers read such meetings as signs of political change."
     },
     "39.1.1": {
       "word": "تَخُبُّ",

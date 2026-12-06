@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "My Life in Love Is a Wasting Away",
-  "intro": "Mahmud Sami al-Barudi moves from a sleepless night to the image of a horseman who can make a battlefield open before him. The soldier’s courage gives him no advantage in a dispute with love. The poem closes with the predicament of seeking justice from a power that is also one’s opponent.",
+  "intro": "Al-Barudi spends the night awake, his heart racing, hoping a friend will take pity on him. On the battlefield he can hold his own. His trouble is finding someone who can judge between him and love when love itself is sovereign.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,30 +16,30 @@
     "2": {
       "translation": [
         "I spend the night dejected,",
-        "my heart trembling within my ribs."
+        "my heart trembling in my chest."
       ],
-      "sharh": "The verb gives dejection a nervous physical motion."
+      "sharh": "All night he feels his heart trembling in his chest."
     },
     "3": {
       "translation": [
         "All my sleep is wakefulness,",
         "all my living regret."
       ],
-      "sharh": "Two short sentences replace ordinary life with the emotions that have taken it over."
+      "sharh": "Sleeplessness fills the hours he should be resting, and sorrow fills the rest of his life."
     },
     "4": {
       "translation": [
         "The longing and sorrow I conceal",
         "are greater than all I can describe."
       ],
-      "sharh": "The description becomes evidence only of its own limits."
+      "sharh": "What he tells us of his grief is only a fraction of what he carries."
     },
     "5": {
       "translation": [
         "Is there a companion who will pity",
         "what I endure and turn to me?"
       ],
-      "sharh": "The appeal makes space for another person in what has been a solitary lament."
+      "sharh": "He wants a friend to hear him and come to his side."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "Grant that I am a horseman in battle,",
         "that I enter it and it parts before me."
       ],
-      "sharh": "The soldier’s confidence is granted in full before love puts it to the test."
+      "sharh": "Grant him all a horseman’s courage and let the battle part before him. It still leaves the question of what he can do against love."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "If love itself is my opponent,",
         "tell me how I am to obtain justice."
       ],
-      "sharh": "The last difficulty is judicial. Love is both sovereign and opponent, leaving him no court of appeal."
+      "sharh": "Love has wronged him, but love also sits in judgement. There is no one else to hear his case."
     }
   },
   "words": {

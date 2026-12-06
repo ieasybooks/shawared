@@ -61,3 +61,7 @@ Four of the 42 narrow clips differed. One further clip had an edge flag.
 | 19.2 | الجنات | The widened clip also hears this familiar spelling. The score, the card and the threat of being counted among offenders settle «الجناة». |
 
 The acoustic evidence above consists of transcriptions, alignment and candidate scoring.
+
+## Editorial reading
+
+Ibn Khallikan V p. 120 records «ثم صلبه عند داره بباب الطاق» and gives the disguises of the crowd and the hands: «وفود نداك», «قيام للصلاة», «كمدهما إليهم بالهبات». Al-Jurjani describes what the poem does as «قلب جملة ما يستنكر من أحوال المصلوب إلى خلافها». The explanations stay with the physical gestures that make that possible. Al-Tha'alibi gives «ونحت بها خلاف النائحات» for the poet’s own verse lament at 18. The last two verses in Ibn Khallikan p. 121 carry the blessing from the absent grave («وما لك تربة») to the man («عليك تحية الرحمن»). [Ibn Khallikan V, pp. 120–121](https://shamela.ws/book/1000/2118) · [last six verses](https://shamela.ws/book/1000/2119) · [Al-Jurjani, pp. 346–347](https://shamela.ws/book/8187/344) · [Al-Tha'alibi II, p. 440](https://shamela.ws/book/6743/942)

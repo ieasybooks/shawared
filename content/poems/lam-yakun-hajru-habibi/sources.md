@@ -60,3 +60,7 @@ Additional widened checks covered 6.2.
 The gap audit found no interval meeting its review threshold.
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/7ejGOrB4bNs/releases/ad7c970ff03fd32f/`.
+
+### What the beloved chooses
+
+On p. 166 the two halves meet in «يرضى به / لي», followed by the spoken «مت … لا». The two people in the test are distinguished in «سرّه شكري … غاية صبري فابتلى» and note 1 «ابتلى: اختبر». The final «لا بلّغت ذاك الأملا» is a wish the lover directs against himself. [Diwan, p. 165](https://archive.org/details/3263pdf_202001/page/n166/mode/1up) · [p. 166](https://archive.org/details/3263pdf_202001/page/n167/mode/1up)

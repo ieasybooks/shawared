@@ -194,3 +194,11 @@ Higher values fit better. Each candidate set uses the same listed actual interva
 | 34.1-final | 318.92–320.16 | بِالقِنِيِّ | -27.58 |
 
 The independent phone passes are preserved as `phones-initial.json` and `phones.json`, with their logs. The former covers textual variants; the latter checks the initial negation, opening departure, spear adjective, repeated closing negatives and المستماح. The initial consonant of ضفرن remains qualified. Scoped content and house checks pass with the conventional بن notice and the pending audio-upload warning.
+
+## Notes on the explanations
+
+At 3–4 al-Wahidi quotes Ibn Furraja on the parallel movements of tears and camels, then pictures the camels holding back the tears «ببروكها فوق جفني». The word describes the kneeling camels. At 7 Muʿjiz reads «الضفر: الفتل». The existing recording note on the initial consonant remains in the source record. [Al-Wahidi](https://shamela.ws/book/754/111) · [Muʿjiz Ahmad](https://shamela.ws/book/753/121).
+
+The same page explains the offer at 8 as «جسمي فداء المرأة التي برت جسمي» and the poet’s body turning in a pearl’s hole. The additional bayt at 11 plays on a lover’s unfair judgement and the balance of her figure. The verse is quoted in the editor’s note to Dalaʾil al-iʿjaz. [Muʿjiz, p. 121](https://shamela.ws/book/753/121) · [Dalaʾil, p. 197 n. 3](https://shamela.ws/book/37697/195).
+
+At 18 the moon was «بدراً كاملاً، ولم يكن هلالاً قط». At 21 «ابن رائق سيف الخليفة» distinguishes his service to the caliph from Badr’s service to him. At 41 al-Wahidi explains why receiving is itself a gift to the donor, «يفرح بأخذ عطائه». [Muʿjiz, pp. 122–123](https://shamela.ws/book/753/122) · [Ibn Raʾiq](https://shamela.ws/book/753/123) · [Al-Wahidi on the petitioner](https://shamela.ws/book/754/113).

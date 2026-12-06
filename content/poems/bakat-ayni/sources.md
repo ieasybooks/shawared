@@ -41,3 +41,9 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 15.1 · 153.46 s | «شمال» → «شماياله» | Wider clip recovers the edited half. |
 | 18.2 · 191.04 s | «صراها» → «صراط» | Full take recovers the edited half. |
 | 19.2 · 201.64 s | «رجاها» → «رجاء» | Wider clip recovers the edited half. |
+
+### Reading the poem
+
+On p. 139 «لم تعطف عليه في الجدب» makes drought the reason the old camel neglects her calf (2). On p. 140 the «خيفانة» is a locust, an image of the mare’s lean speed (11). The note on 14 specifies «إذا اختلفت الطعنات تضمنتها كلاها، والضمير عائد إلى الخيل». The wounds reach the horses’ kidneys. At 9 the chiefs are called to mourn «الخير صخراً». At 21 the subject of «يراها» is «فارسها» and the gloss names Talqa «فرس صخر». The final wish is his sister’s. [Dar Sadir, p. 139](https://archive.org/details/diwan-al-khansa/page/n138/mode/1up) · [p. 140](https://archive.org/details/diwan-al-khansa/page/n139/mode/1up) · [p. 141](https://archive.org/details/diwan-al-khansa/page/n140/mode/1up)
+
+At 2 and 5 the sharh now states what reassures the listener about Sakhr’s generosity and the clan’s grief. Dar Sadir p. 139, «لم تعطف عليه في الجدب» and «لقد رزئت بنو عمرو فتاها». [Page image](https://archive.org/details/diwan-al-khansa/page/n138/mode/1up)

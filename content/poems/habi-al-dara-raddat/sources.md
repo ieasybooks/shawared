@@ -44,3 +44,7 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 19.1 · 142.36 s | «الثري» → «السري» | Cohere, Audar recover the edited words. |
 | 19.2 · 146.52 s | «توالي» → «فتوالي» | Wider Cohere, Wider Audar, Cohere, Audar recover the edited words. See the scored readings above. |
 | 23.2 · 177.62 s | «عاذله» → «عادله» | Cohere, Audar recover the edited words. |
+
+## Listening edition review
+
+Al-Sayrafi no. 632, p. 1610, introduces al-Fath and «دخوله إليه وسلامه عليه». On 13 p. 1612 reads «الخابط: السافر في الليل على غير هدى» and «النوافل: العطايا». At 27–29 the movement runs «فسلمت»، «ببشر»، «فقبلت الندى». The final page explains «سبط اليدين وسبط البنان أي كريم». [p. 1610](https://archive.org/details/20230507_20230507_1209/page/n1674/mode/1up) · [p. 1611](https://archive.org/details/20230507_20230507_1209/page/n1675/mode/1up) · [p. 1612](https://archive.org/details/20230507_20230507_1209/page/n1676/mode/1up) · [p. 1614](https://archive.org/details/20230507_20230507_1209/page/n1678/mode/1up)

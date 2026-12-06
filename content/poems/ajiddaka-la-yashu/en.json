@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Will a Heart That Lives on Hopes Never Sober Up?",
-  "intro": "Jarir taunts his rival al-Akhtal after al-Jahhaf’s raid on Taghlib at al-Bishr. Ibn Habib connects the taunt with al-Akhtal’s own lament for his people. After an opening among deserted dwellings, the stars of a lover’s sleepless night give way to the lights of an approaching army. Jarir lays the dead at his rival’s door and ends by naming the Umayyad family whose protection keeps the survivors alive.",
+  "intro": "Jarir taunts his rival al-Akhtal after al-Jahhaf raided Taghlib, al-Akhtal’s people. Ibn Habib quotes the lament in which al-Akhtal says, “Al-Jahhaf struck a blow at al-Bishr.” Jarir opens with a lover watching the stars. When another night advances, its lights are the weapons of an army. He accuses al-Akhtal of provoking the raid and leaving his people to face it.",
   "abyat": {
     "1": {
       "translation": [
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "Let others watch Orion or spend a long night.",
-        "Mine at al-Majaza is longer."
+        "Whoever watches Orion, whoever finds his night long,",
+        "my night at al-Majaza is longer."
       ],
       "sharh": "Watching the stars travel measures the hours without a clock. He claims a still longer night at a named stopping place on the desert road."
     },
@@ -46,14 +46,14 @@
         "Dawbal wept. May God never dry his tears.",
         "It is humiliation that makes Dawbal weep."
       ],
-      "sharh": "The childhood nickname cuts the adult poet down to size. Jarir recasts his rival’s grief for his people as tears of humiliation, part of the taunt he is building."
+      "sharh": "Jarir calls his rival by his childhood nickname and prays that his tears will never dry. Al-Akhtal grieved for his people. Jarir taunts him for weeping out of shame."
     },
     "7": {
       "translation": [
-        "You lost heart, son of the woman with the cord, when",
-        "war’s fangs and heavy breast closed upon you."
+        "You lost heart, son of the woman with the cord,",
+        "when war’s fangs and heavy breast closed in on you."
       ],
-      "sharh": "The slur plays on a word for a heavy cord, understood by al-Baghdadi as a Christian girdle. War bites like a beast, then pins its victim under its chest."
+      "sharh": "Jarir mocks al-Akhtal through his mother’s girdle, a mark of her Christian faith in this taunt. War is a beast that bites and then pins him beneath its chest."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "A night advanced towards you, its stars like lamps",
         "with tightly twisted wicks."
       ],
-      "sharh": "Ibn Habib reads the moving night as the mass of the army and the stars as the glint of weapons. Lamps and their twisted wicks bring that vast sky within reach."
+      "sharh": "In Ibn Habib’s preferred reading the army itself is the night that advances, its weapons shining like lamplight. In another reading the army advances by night."
     },
     "10": {
       "translation": [
@@ -95,7 +95,7 @@
         "Al-Jahhaf killed the children of women",
         "whom Ibn Khallas and Azhal drive before them."
       ],
-      "sharh": "The recording makes the captives mothers bereaved of children. Ibn Habib’s reading makes them widows. Either way the naming of the two men driving them adds the indignity of captivity to bereavement."
+      "sharh": "Two men of Qays drive the women away after al-Jahhaf kills their children. In both printed accounts the women have lost their husbands."
     },
     "14": {
       "translation": [
@@ -128,7 +128,7 @@
     "18": {
       "translation": [
         "The blood of the dead kept flowing",
-        "in the Tigris, till the Tigris water itself ran red."
+        "in the Tigris until it tinged the river water red."
       ],
       "sharh": "The ford has just offered a possible way out. Now the blood reaches the water, and the second mention of the Tigris makes the river itself bear the mark of the battle."
     },
@@ -249,7 +249,7 @@
       "word": "القَلسِ",
       "head": "قَلس",
       "root": "ق ل س",
-      "meaning": "A stout cord, read here as a Christian girdle. Ibn Habib gives fals, a small coin."
+      "meaning": "A heavy cord, understood as a Christian girdle. Ibn Habib reads fals, a small coin, and hears a slur on the mother’s chastity. Another gloss connects the coin with the poll tax."
     },
     "7.2.5": {
       "word": "وَكَلكَلُ",
@@ -305,7 +305,7 @@
     "13.1.4": {
       "head": "وَلَد",
       "root": "و ل د",
-      "meaning": "Children. Ibn Habib and al-Baghdadi give “husbands of women”. The reciter and his verse card have “children”.",
+      "meaning": "The children of the women taken captive.",
       "word": "أَولادَ"
     },
     "13.2.2-3": {
@@ -372,7 +372,7 @@
       "word": "أَشكَلُ",
       "head": "أَشكَل",
       "root": "ش ك ل",
-      "meaning": "Tinged with red, as in the white of a bloodshot eye."
+      "meaning": "Tinged with red."
     },
     "19.1.5": {
       "word": "بِذِمَّةٍ",

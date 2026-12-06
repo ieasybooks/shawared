@@ -4,14 +4,14 @@
     "name": "Al-Buhturi's Diwan, al-Sayrafi and al-Barquqi editions"
   },
   "title": "A fragrance of Rayya, sweet in its scent",
-  "intro": "Al-Buhturi praises Sa'id ibn Makhlad (صاعد) and his son Abu Isa al-Ala' in a poem al-Sayrafi tentatively dates to 270 AH (883–884 CE). Rayya's dream-visit leads into chosen love and the lasting memory of happiness, then reflections on disappointment prepare the praise of the family's generosity and religious restraint. Osama al-Nahari performs all thirty-seven bayts in al-Sayrafi's order; the Cairo edition reverses the fourth and fifth. The notes record the variants, and the construction of bayt 31 remains insufficiently explained by the two inspected witnesses.",
+  "intro": "Rayya comes to her lover in a dream, bringing her scent with her. From the memory of their days together, al-Buhturi turns to Sa'id ibn Makhlad and his son Abu Isa al-Ala', whom he hopes will mend the harm that hardship has done him. Al-Sayrafi tentatively dates the poem to 270 AH (883–884 CE).",
   "abyat": {
     "1": {
       "translation": [
         "A fragrance of Rayya, sweet in its scent;",
         "may the dream that brought it never perish."
       ],
-      "sharh": "Rayya's dream-image brings her scent to the lover. Her name echoes the word for fragrance at the half's end, giving the imagined visit a sensory presence."
+      "sharh": "The lover recognises Rayya by the scent her dream brings him. Even the word for its fragrance, rayyahu, sounds like her name."
     },
     "2": {
       "translation": [
@@ -36,10 +36,10 @@
     },
     "5": {
       "translation": [
-        "His tears once resisted flowing; your eyes persisted",
-        "until his own eyes filled with tears."
+        "He used to hold back his tears, until your eyes",
+        "at last drew tears from his."
       ],
-      "sharh": "Her eyes overcome the restraint of his. The balanced wording makes the beloved's gaze the cause and the lover's tears its answer."
+      "sharh": "He used to hold back his tears. Her eyes finally bring tears to his."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "Look at the two judgements applied to me:",
         "I pay the debt, but it is never paid to me."
       ],
-      "sharh": "The lover fulfils his obligations but cannot collect what he is owed. The language of debts and judgements exposes the unfairness of the relationship."
+      "sharh": "She collects what he owes her in love. When he comes to collect on her promise, a different rule applies."
     },
     "8": {
       "translation": [
@@ -81,7 +81,7 @@
         "What you are denied may, through its loss,",
         "benefit you more than what you receive."
       ],
-      "sharh": "A denied desire can serve a person better than a granted one. The passive wording concerns what is withheld from the addressee, not what the addressee withholds from others."
+      "sharh": "Being denied something may do you more good than having it. That is the lesson he draws from what once frightened him."
     },
     "12": {
       "translation": [
@@ -99,10 +99,10 @@
     },
     "14": {
       "translation": [
-        "A man whose true nobility you hear reported",
-        "is not one whose nobility you test and see."
+        "Being told of a man's nobility",
+        "is different from seeing it for yourself."
       ],
-      "sharh": "Hearing of someone's nobility is different from experiencing it. The Arabic contrasts two closely sounding verbs: being told and finding out by trial."
+      "sharh": "You can be told that a man is generous, or you can find out for yourself. In Arabic, a change of vowel turns being told into knowing by experience."
     },
     "15": {
       "translation": [
@@ -123,7 +123,7 @@
         "His noble deeds have made the base their enemies;",
         "ignorant of a thing's clear merit is whoever hates it."
       ],
-      "sharh": "Opposition to his noble deeds exposes the opponents' baseness. The second half generalises the point: hatred may reveal ignorance of the merit being opposed."
+      "sharh": "His generous deeds are themselves enemies of the mean. Anyone who hates such goodness shows how little he understands it."
     },
     "18": {
       "translation": [
@@ -218,10 +218,10 @@
     },
     "31": {
       "translation": [
-        "He rejects base deeds whose report would stir",
-        "the devout man, sighing in prayer."
+        "He shuns a base deed at whose telling",
+        "a devout man might sigh."
       ],
-      "sharh": "The bayt continues the praise of his aversion to wrongdoing. The translation gives the probable general sense of a report provoking a devout person's response; the precise construction around “mu'aththiran” remains unclear in the inspected sources."
+      "sharh": "He shuns a base deed whose very mention might make a devout man sigh. The surrounding lines on piety suggest this reading, though the force of mu'aththiran is uncertain."
     },
     "32": {
       "translation": [
@@ -294,7 +294,7 @@
       "word": "يَبعَدِ",
       "head": "بَعِدَ",
       "root": "ب ع د",
-      "meaning": "Perish. The phrase wishes the dream's continued existence; the printed vowel and independent sound evidence support this sense."
+      "meaning": "To perish. He wishes long life to the dream that brought the scent."
     },
     "1.2.3": {
       "word": "الطَّيفُ",
@@ -335,7 +335,7 @@
       "word": "عَفواً",
       "head": "عَفو",
       "root": "ع ف و",
-      "meaning": "Spontaneously, without effort. Cairo prints “unjustly”; the independent transcripts support the printed critical text here, despite an inconclusive short-window comparison."
+      "meaning": "Of its own accord. Another reading gives “unjustly”."
     },
     "3.2.4": {
       "word": "السُّلُوَّ",
@@ -375,7 +375,7 @@
       "word": "الصَّبِّ",
       "head": "صَبّ",
       "root": "ص ب ب",
-      "meaning": "A passionate, longing lover. Cairo has “the heart”; the recording supports “the lover.”"
+      "meaning": "A longing lover. Another reading has “the heart”."
     },
     "6.1.5": {
       "word": "كَلِفٍ",
@@ -420,7 +420,7 @@
     "10.1.3-5": {
       "word": "أُعطي التَّجارِبَ حَقَّها",
       "head": "أَعطى التَّجارِب حَقَّها",
-      "meaning": "“Give experience its due”: learn fully from it. Cairo uses a different verb with the same sense; both full transcripts support the performed wording."
+      "meaning": "“Give experience its due” means taking its lessons to heart."
     },
     "11.1.2": {
       "word": "تُمنَعُهُ",
@@ -483,7 +483,7 @@
       "word": "الكاشِحينَ",
       "head": "كاشِح",
       "root": "ك ش ح",
-      "meaning": "Those concealing hostility. Cairo prints “the envious”; the transcripts and acoustic comparison support the critical reading retained here."
+      "meaning": "Those who harbour enmity. Another reading has “the envious”."
     },
     "15.1.4": {
       "word": "فَغَضَّها",
@@ -507,7 +507,7 @@
       "word": "طَولِهِ",
       "head": "طَول",
       "root": "ط و ل",
-      "meaning": "His bounty and ample means. The narrow transcript's r is not supported by the wider transcript or the editions; independent phone decoding recovers l."
+      "meaning": "His bounty, the means he has to give."
     },
     "16.2.4": {
       "word": "وَتُشاهُ",
@@ -577,7 +577,7 @@
       "word": "فَرَسَت",
       "head": "فَرَسَ",
       "root": "ف ر س",
-      "meaning": "Killed and seized prey. Cairo has a different consonant; the independent transcripts and phone decoding support s here."
+      "meaning": "Killed its prey, as a lion does."
     },
     "21.1.5": {
       "word": "أَخيذَةً",
@@ -607,7 +607,7 @@
       "word": "جارٌ",
       "head": "جار",
       "root": "ج و ر",
-      "meaning": "A neighbour under a group's protection. Cairo prints “guest”; the recording supports the critical text."
+      "meaning": "Someone living under the tribe’s protection. Another reading has “guest”."
     },
     "22.2.2": {
       "word": "لِمَذحِجَ",
@@ -645,13 +645,13 @@
     },
     "24.1.4": {
       "word": "بِهِ",
-      "meaning": "With what is right. Cairo has “for it”; the performed b is supported by the transcripts and the equal-window comparison."
+      "meaning": "With the just cause he brings before them."
     },
     "24.2.3": {
       "word": "تَغشاهُ",
       "head": "غَشِيَ",
       "root": "غ ش ي",
-      "meaning": "You visit or associate with. Cairo has the third person; the independent comparisons support the second person here."
+      "meaning": "You visit or spend time with. The other reading has “he visits”."
     },
     "25.2.1": {
       "word": "أَعراقُهُ",
@@ -709,7 +709,7 @@
       "word": "تَرى",
       "head": "رَأى",
       "root": "ر أ ي",
-      "meaning": "See or find. The printed page and studio card have the active vowel; a slight acoustic preference for the passive is inconclusive, so the performed vowel remains qualified."
+      "meaning": "To see. The vowel could also give the sense “to be shown his equal”."
     },
     "28.2.5": {
       "word": "شَرواهُ",
@@ -744,13 +744,13 @@
       "word": "مُؤَثِّراً",
       "head": "مُؤَثِّر",
       "root": "أ ث ر",
-      "meaning": "The photographed text has mu'aththir, with doubled th. Its construction here is unclear; the explanation follows the context of avoiding baseness, without treating either reporting or being affected as an established lexical gloss."
+      "meaning": "Possibly connected with the effect of the news on the worshipper, or with passing it on. The exact sense is uncertain."
     },
     "31.2.1": {
       "word": "بِسَماعِها",
       "head": "سَماع",
       "root": "س م ع",
-      "meaning": "On hearing of it. Cairo and the studio card use l; the transcripts and independent phone decoding support the performed b."
+      "meaning": "On hearing of the base deed. Another reading has “at the hearing of it”."
     },
     "31.2.3": {
       "word": "الأَوّاهُ",
@@ -762,7 +762,7 @@
       "word": "يُزَيِّنَ",
       "head": "زَيَّنَ",
       "root": "ز ي ن",
-      "meaning": "Adorns or improves. Cairo has “governs”; the recording supports the critical text's verb."
+      "meaning": "Adorns. Another reading has “governs”, so that faith directs a person's worldly affairs."
     },
     "33.1.3-4": {
       "word": "مُنقَطِعَ القَرينِ",
@@ -779,13 +779,13 @@
       "word": "التَّوَحُّدُ",
       "head": "تَوَحُّد",
       "root": "و ح د",
-      "meaning": "Standing alone without an equal. Cairo uses a synonym; the recording supports this word."
+      "meaning": "Standing alone as a leader."
     },
     "34.2.3": {
       "word": "الضُّرَباءُ",
       "head": "ضَريب",
       "root": "ض ر ب",
-      "meaning": "Equals, peers. The decoders alternate between d and z-like emphatic consonants; the editions and card support this word, while the precise articulation remains uncertain."
+      "meaning": "Peers or equals."
     },
     "35.1.2-3": {
       "word": "الطَّرفُ تَرجِعُهُ",
@@ -815,7 +815,7 @@
       "word": "يَطوعُ",
       "head": "طاعَ",
       "root": "ط و ع",
-      "meaning": "Comes readily, yields to their needs. The simple form is supported by the printed text and sound comparison."
+      "meaning": "Comes readily to those who need it."
     },
     "36.2.4": {
       "word": "وَطَوراً",
@@ -850,7 +850,7 @@
       "word": "وَتُجاهُ",
       "head": "تُجاه",
       "root": "و ج ه",
-      "meaning": "The region facing it. Both initial vowels are established; u is retained from the independent phone evidence, with only a small acoustic scoring margin."
+      "meaning": "The region facing it. Both pronunciations of the opening vowel have the same meaning."
     }
   }
 }

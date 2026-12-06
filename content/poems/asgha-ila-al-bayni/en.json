@@ -3,13 +3,13 @@
   "source": {
     "name": "Al-Tabrizi and al-Suli"
   },
-  "title": "He listened to parting, unsuspecting; no wonder",
-  "intro": "Abu Tammam praises Ishaq ibn Ibrahim al-Mus'abi, named in both commentaries' headings, for his campaigns in al-Jabal. A lover's shock at departure leads into praise when the poet wishes Ishaq's military force upon parting itself. Scenes of battle give way to security, justice and generosity, ending in thanks to the family of Mus'ab. Descriptions of the opponents and justifications of warfare belong to the poem's panegyric rhetoric rather than neutral historical testimony. Osama al-Nahari performs all fifty-three bayts in al-Tabrizi's order; the notes distinguish textual and performed variants.",
+  "title": "He listened to talk of parting, unsuspecting. No wonder",
+  "intro": "A lover overhears plans for departure and wishes Ishaq ibn Ibrahim al-Mus'abi would attack parting itself. With that wish Abu Tammam turns to Ishaq’s campaigns in al-Jabal and to the security and generosity he credits to him after the army has gone.",
   "abyat": {
     "1": {
       "translation": [
-        "He listened to parting, unsuspecting; no wonder",
-        "separation left madness in his heart."
+        "He listened to talk of parting, unsuspecting. No wonder",
+        "separation left a touch of madness in his heart."
       ],
       "sharh": "The lover had trusted that his companions would stay. Overhearing their plans to leave overturns that confidence; the opening presents his bewilderment as the consequence of being caught unprepared."
     },
@@ -18,21 +18,21 @@
         "Their whispers deafened me when they parted;",
         "did you ever know a secret that brought deafness?"
       ],
-      "sharh": "Their private discussion of departure strikes him like a deafening noise. The paradox makes emotional force replace volume: a whisper can do what a thunderclap does."
+      "sharh": "The secret should have been barely audible. Hearing what his companions were whispering has the force of a thunderclap."
     },
     "3": {
       "translation": [
         "They left; at the sudden parting his eye",
         "ran with blood, his body ran with sickness."
       ],
-      "sharh": "Parting produces two parallel flows: blood from the eye and sickness through the body. The bloody tears are an extravagant image of grief, not a medical description."
+      "sharh": "The same verb makes two things run like tears. His eye runs with blood and his body with sickness."
     },
     "4": {
       "translation": [
-        "Parting so bewildered him that he became a man",
-        "who, dying in its grip, would never know."
+        "Parting so bewildered him that if he died,",
+        "his mind still on parting, he would never know."
       ],
-      "sharh": "His absorption in separation is so complete that even his own death would escape him. The conditional claim extends bewilderment into an imagined loss of all self-awareness."
+      "sharh": "He is so taken up with their departure that even his own death would escape his notice."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "You saw the loveliest sight and the ugliest",
         "joined before me: farewell and red-tipped fingers."
       ],
-      "sharh": "The recited ‘you saw’ invites a witness into his experience; ‘before me’ keeps it personal. Her dyed fingertips are beautiful, but the farewell gesture is painful: the Arabic names the fingers after a red plant."
+      "sharh": "The hand he loves to look at is the hand waving goodbye. Its dyed fingertips give him the loveliest sight just when the gesture gives him the cruellest."
     },
     "8": {
       "translation": [
@@ -64,8 +64,8 @@
     },
     "9": {
       "translation": [
-        "Parting fell upon us; may it now face, close at hand,",
-        "Ishaq descending in vengeance on the day of battle."
+        "Parting was poured down on us. May Ishaq pour down",
+        "on it at close quarters, avenging us in battle."
       ],
       "sharh": "He wishes Ishaq's attack on parting itself, as revenge for the suffering it causes. This curse supplies the bridge from the love opening to military praise."
     },
@@ -78,8 +78,8 @@
     },
     "11": {
       "translation": [
-        "When the caliph struck, you served him",
-        "as death's deputy against oppression and injustice."
+        "When the caliph struck, you stood in for him",
+        "as death’s deputy among those who did wrong."
       ],
       "sharh": "The caliph acts through Ishaq, who in turn acts for death. Repeating the word for deputy links delegated political authority with the power to kill."
     },
@@ -130,7 +130,7 @@
         "His lips drew back with such protective fury",
         "that his fierce scowl was mistaken for a smile."
       ],
-      "sharh": "Rage pulls back his lips and exposes his teeth. The visible resemblance to smiling intensifies the threat because the expression means the reverse of pleasure."
+      "sharh": "Anger draws back his lips and bares his teeth. Someone catching sight of that fierce scowl might take it for a smile."
     },
     "19": {
       "translation": [
@@ -211,8 +211,8 @@
     },
     "30": {
       "translation": [
-        "At every age's forefront, a faction of theirs",
-        "is looked to as turmoil's mill, which has grieved nations."
+        "In the midst of every age a band of them",
+        "is expected to set turning the mill that grieves nations."
       ],
       "sharh": "Each age produces another faction expected to become a mill of turmoil. The passive ‘is looked to’ presents a continuing expectation of unrest; the grinding image makes its victims whole peoples."
     },
@@ -249,7 +249,7 @@
         "Could any army return before being sent,",
         "yours would have returned before its dispatch."
       ],
-      "sharh": "The army accomplishes its task so quickly that it seems capable of returning before departure. The impossible chronology is praise of speed, not a sequence of events."
+      "sharh": "The army was back so soon that he imagines it arriving home before anyone had sent it out."
     },
     "36": {
       "translation": [
@@ -277,7 +277,7 @@
         "Battle's vultures stripped their skulls white,",
         "leaving them to resemble the vultures themselves."
       ],
-      "sharh": "Scavenging vultures expose white bone, making the skulls resemble the birds. The commentary prefers this literal carrion scene over alternative interpretations involving warriors or helmets."
+      "sharh": "Vultures strip the skulls until the white bones look like the birds themselves. Al-Tabrizi also takes ‘battle’s vultures’ as a possible name for the fighters whose swords laid the bones bare."
     },
     "40": {
       "translation": [
@@ -298,7 +298,7 @@
         "If Islam's lands could have a second sanctuary,",
         "you would have made that place a sanctuary."
       ],
-      "sharh": "The region is imagined as another protected sanctuary. The hypothetical form praises security; it does not establish a new religious sanctuary or legal status."
+      "sharh": "The people of al-Jabal are as safe, in the poet’s imagining, as if Ishaq had made their land a second sanctuary after Mecca."
     },
     "43": {
       "translation": [
@@ -333,7 +333,7 @@
         "Take pride, sons of Mus'ab: through you noble deeds",
         "became mountain peaks, where before they were mere hills."
       ],
-      "sharh": "Their family raises the scale of noble action from hills to projecting mountain heights. The landscape measures a change in distinction, not a literal transformation."
+      "sharh": "He invites the family to take pride in how high they have raised the measure of noble deeds. What used to be hill country now has mountain peaks."
     },
     "48": {
       "translation": [
@@ -368,7 +368,7 @@
         "Whoever asks God to preserve your leading men",
         "asks Him only to preserve generosity."
       ],
-      "sharh": "To pray for the family's leaders is, in this final identification, to pray for generosity itself. The wish for long life is tied to the benefits others receive."
+      "sharh": "For Abu Tammam, praying that these men may live is praying that generosity may live."
     },
     "53": {
       "translation": [
@@ -472,7 +472,7 @@
       "word": "وَجِما",
       "head": "وَجِم",
       "root": "و ج م",
-      "meaning": "Silent and grief-stricken. The acoustic comparison supports wajim, an adjective; al-Tabrizi discusses wajam as a noun for the grief suppressed and allows other constructions."
+      "meaning": "Silent with grief. With a different vowel, wajam can mean the grief he swallows."
     },
     "7.2.4": {
       "word": "وَالعَنَما",
@@ -631,7 +631,7 @@
       "word": "قَلَّصَت",
       "head": "قَلَّص",
       "root": "ق ل ص",
-      "meaning": "Drew back, exposing the teeth. The card and phone trace support the doubled l; Lisan al-Arab allows this intransitive form alongside the undoubled form printed in both editions."
+      "meaning": "Drew back, exposing his teeth. Both editions have the shorter form of the verb with the same sense."
     },
     "18.1.5": {
       "word": "حَفيظَتِهِ",
@@ -810,7 +810,7 @@
       "word": "تُرجى",
       "head": "رَجا",
       "root": "ر ج و",
-      "meaning": "Is expected or looked to as a mill of unrest. The passive form is supported by the pages, studio card and the vowel recovered in the phone trace."
+      "meaning": "Is expected to stir up trouble."
     },
     "30.2.2-3": {
       "word": "رَحى فِتنَةٍ",
@@ -1048,7 +1048,7 @@
       "word": "مُسَلَّمَةً",
       "head": "مُسَلَّمَة",
       "root": "س ل م",
-      "meaning": "Handed over or submitted to their command, describing the quoted word no. The performance and card favour the passive vowel; both editions mark the active, “submitting”."
+      "meaning": "Handed over to their command. Both editions describe his spoken “no” as submitting to them."
     },
     "49.2.3-4": {
       "word": "بِسيما المَجدِ",
@@ -1105,19 +1105,19 @@
       "word": "رَأَيتَ",
       "head": "رَأى",
       "root": "ر ء ي",
-      "meaning": "“You saw”, addressing an imagined witness, as supported by the studio card and phone trace. Both editions mark “I saw”."
+      "meaning": "“You saw.” Both editions have “I saw”, with the lover speaking as the witness."
     },
     "24.2.3": {
       "word": "زُلتَ",
       "head": "زال",
       "root": "ز و ل",
-      "meaning": "Shifted from your position; the u vowel recovered in the phone trace matches zala–yazulu, “move away”, and answers the moving mountains."
+      "meaning": "Moved from your place. The mountains shift with fear, while Ishaq holds his ground."
     },
     "43.2.5": {
       "word": "مُغتَنَما",
       "head": "مُغتَنَم",
       "root": "غ ن م",
-      "meaning": "Spoils for petitioners to gain through his generosity, a passive participle. The card and acoustic comparison support the vowel that contrasts with the active participle in the first half."
+      "meaning": "Spoils for those who ask. In battle he takes, and in peacetime others gain from his wealth."
     },
     "44.2.5": {
       "word": "مُهتَضَما",
@@ -1129,7 +1129,7 @@
       "word": "سالَهُ",
       "head": "سال",
       "root": "س ء ل",
-      "meaning": "Asked Him, with the hamza eased to a long vowel. The editions, card and acoustic comparison support this form; the commentary also permits the hamzated form."
+      "meaning": "Asked Him. The long vowel replaces the glottal stop in the usual form of the verb."
     }
   }
 }

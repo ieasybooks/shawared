@@ -10,7 +10,7 @@ The text contains 24 distinct verses from 24 numbered positions in the reference
 
 The printed *Diwan Ibn Zaydun*, no. 18, pp. 37–39, gives the 24-verse poem. A supplement printed in the *Dhakhira*, I, pp. 424–425, introduces the poem as one Ibn Bassam omitted. Its version opens «لئن قهر اليأس فيك الأمل» and quotes the lovers’ argument and the language of disputation. The reciter sings «لئن قصّر اليأس منك الأمل». The translation and word notes retain the way the poet turns his beloved’s excuses into a theological disputation. [Printed diwan, p. 37](https://archive.org/details/20191018_20191018_2330/page/n36/mode/1up) · [P. 39](https://archive.org/details/20191018_20191018_2330/page/n38/mode/1up) · [Dhakhira, I, p. 424](https://shamela.ws/book/1035/420) · [P. 425](https://shamela.ws/book/1035/421)
 
-At 7.2 «وفيم» answers «علام» in the preceding half. At 15.1 the passive «عوفيت» is the grief-stricken speaker’s wish that his love never be spared injury if he betrays his pledge.
+At 7.2 «وفيم» answers «علام» in the preceding half. At 15 the parallel passives describe what her treatment has cost him. The page and the distinction from an imprecatory reading are given below.
 
 The electronic text used for collation is available at [دواوين](https://dawawin.ir/ar/ابن-زيدون/141/).
 
@@ -43,3 +43,7 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 24.2 · 162.34 s | «المقل» → «المقلده» | The words are present in full Cohere, full Audar. |
 
 With the 0.05 s clip margins, the verifier also reports the following edge words. 23.2 · 155.24 s begins with «يا», which is an extra word in the isolated transcription.
+
+### Haste, reproach and the lover’s answer
+
+The note to 6 gives the proverb «رب عجلة تهب ريثاً» (p. 37). Haste produces delay. The paired «علام» and «وفيم» in 7 ask why the beloved listened to the voices turning her away. Page 38 n. 5 glosses «مقتي: محبتي، وإخلاصي لك» and pairs «عوفيت» with «أعفيت». In the sequence «سعيتِ … فما عوفيت» the hurt and embarrassment follow her action. The line has no condition about the speaker breaking his pledge. Page 39 gives «النزوع: الترك والبعد», following the beloved’s example. [Diwan, p. 37](https://archive.org/details/20191018_20191018_2330/page/n36/mode/1up) · [p. 38](https://archive.org/details/20191018_20191018_2330/page/n37/mode/1up) · [p. 39](https://archive.org/details/20191018_20191018_2330/page/n38/mode/1up)

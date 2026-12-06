@@ -41,3 +41,9 @@ The four word alignments below 0.35 fall on the isolated س of البسوس (2.2
 The check on the reviewed timings still flags six of the thirty halves. It now counts thirteen differences in 147 words. At 4.1 the longer release restores «بدر الدجى». At 1.1 the final consonant is now correct and only the two ظ spellings differ. At 2.1 the isolated clip recognises the entire name «البسوس» across the cut, but gives «وحرض». The wider Audar clip and the unbroken recording both give حرب. At 2.2 the detached s remains absent from both transcripts, although its frication from 11.97 s is distinct. At 7.2 the padded clip preserves «لا بماء المزن». At 13.2 the short clip still misses the opening lam, but independently vocalizes the object قاصِدَهُ.
 
 The sixth flag is new at 12.1. Short Cohere appends a mim to «غَنوا». Two wider Audar cuts recover غنوا before taking in the b of the following «برؤياك». Both full-file transcripts and both print traditions give غنوا. Its complement «عن قول» in 12.2 accounts for the verb, meaning that once people see him they have no need to ask who his father is.
+
+## Notes on the explanations
+
+The reversing words of 6 lead to the remembered drink and, in Diyab’s text, the turn to Ahmad in the second half of 8. The alternative name in al-Maymani’s witnesses remains identified in the introduction and word note. [Diyab’s supplement, p. 471](https://shamela.ws/book/753/471) · [Al-Maymani, II, p. 127](https://shamela.ws/book/19234/600).
+
+Al-Maymani, note 7, explains the child’s invitation to a visitor as sharing «اللبن الذي هو غذاؤه», the milk he is fed. [Al-Maymani, II, p. 127](https://shamela.ws/book/19234/600).

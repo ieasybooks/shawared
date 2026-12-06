@@ -3,15 +3,15 @@
   "source": {
     "name": "Al-Buhturi's Diwan, al-Sayrafi and al-Barquqi editions"
   },
-  "title": "Tell me truly: does Zaynab's image never cease its night-journey",
-  "intro": "Al-Buhturi praises al-Fath ibn Khaqan and describes his encounter with a lion in a poem al-Sayrafi tentatively dates to 246 AH (860–861 CE). Zaynab's dream-visit and unfulfilled promises lead into the patron's generosity and resolve, followed by the lion's habitat and the successive movements of the fight. Al-Sayrafi places the encounter in al-Mutawakkil's animal enclosure; the poem ends in gratitude and a promise to spread praise across the lands. Osama al-Nahari performs forty-three of the forty-four printed bayts, omitting number nineteen in both editions; the notes explain the textual variants.",
+  "title": "Does Zaynab’s image really keep travelling by night?",
+  "intro": "Zaynab visits al-Buhturi in dreams. He leaves her to guide a band of travellers seeking gifts to al-Fath ibn Khaqan. Before he describes al-Fath facing a lion, we see it playing among flowers and bringing food to its cubs. Al-Sayrafi places their encounter in al-Mutawakkil’s animal enclosure and tentatively dates the poem to 246 AH (860–861 CE). This recitation includes forty-three of its forty-four verses.",
   "abyat": {
     "1": {
       "translation": [
-        "Tell me truly: does Zaynab's image never cease its night-journey,",
-        "returning whenever darkness returns?"
+        "Does Zaynab’s image really keep travelling by night,",
+        "coming back whenever darkness comes back?"
       ],
-      "sharh": "Zaynab returns as a dream whenever night returns. The repeated arrival makes sleep a dependable meeting-place for someone absent from waking life."
+      "sharh": "Darkness and Zaynab’s image return together. Sleep brings him the meeting he misses when awake."
     },
     "2": {
       "translation": [
@@ -32,14 +32,14 @@
         "That night at al-Jiz', it stayed, granting my wish,",
         "showing me a slow-stepping woman, tender in youth."
       ],
-      "sharh": "The image grants a view of the beloved's unhurried movement and youthful softness. A named place anchors the dream even while the woman herself remains an apparition."
+      "sharh": "That night at al-Jiz' the dream gives him what he wants. He sees Zaynab in her youth and can even watch her unhurried steps."
     },
     "5": {
       "translation": [
         "She dimmed the full moon while it shone,",
         "and took the moon's place when it disappeared."
       ],
-      "sharh": "She surpasses the moon while it is present and replaces it when it is gone. The paired moments turn a familiar comparison into a claim of constant radiance."
+      "sharh": "While the moon is up her face outshines it. Once it sets, she gives him light in its place."
     },
     "6": {
       "translation": [
@@ -81,14 +81,14 @@
         "I tell travellers seeking bounty, who hastily put on",
         "a dark piece of night as their armour:"
       ],
-      "sharh": "Travellers seek the generosity denied in the love opening. Night becomes clothing or armour around their hurried journey, preparing the direction named next."
+      "sharh": "He leaves Zaynab mid-thought to address travellers hurrying out in search of gifts, wrapped in darkness as in armour. Ibn al-Athir found the move from love to praise abrupt."
     },
     "12": {
       "translation": [
-        "“Take us to al-Fath ibn Khaqan: his bounty",
-        "reaches most widely among you, and is nearest to obtain.”"
+        "“Seek the bounty of al-Fath ibn Khaqan. Among you all",
+        "his gifts reach furthest, and he is easiest to approach.”"
       ],
-      "sharh": "He asks to be taken to the patron whose gifts are both extensive and accessible. The performed wording differs from the printed invitation to approach al-Fath's bounty, without changing the destination."
+      "sharh": "He sends the travellers to al-Fath, whose gifts reach widely among them and who is easy to approach."
     },
     "13": {
       "translation": [
@@ -148,10 +148,10 @@
     },
     "21": {
       "translation": [
-        "May you never lack merit that gains what you seek,",
-        "or judgement that reveals what is hidden."
+        "You have never lacked the merit to attain what you seek,",
+        "or the judgement to see what lies hidden."
       ],
-      "sharh": "The wish joins achievement to foresight. Merit reaches a goal, while sound judgement perceives the conditions and consequences that others overlook."
+      "sharh": "Al-Fath has always had the ability to achieve what he seeks and the judgement to see ahead."
     },
     "22": {
       "translation": [
@@ -186,7 +186,7 @@
         "It prowls a cave among the uplands, close by,",
         "and occupies a grassy meadow in the low valleys."
       ],
-      "sharh": "Cave and meadow give the lion shelter and abundance. Its range across high and low ground establishes the confidence of a creature at home in its domain."
+      "sharh": "The lion moves between its nearby cave on high ground and a grassy meadow on the gravel flats below."
     },
     "27": {
       "translation": [
@@ -197,10 +197,10 @@
     },
     "28": {
       "translation": [
-        "It raids a herd of wild asses at dawn, or attacks",
-        "the choicest herd-beasts, or hunts down wild cattle."
+        "If it likes, it visits wild asses at dawn, or falls upon",
+        "the finest of a herd, or hunts wild cattle."
       ],
-      "sharh": "The prey ranges across several kinds of game. Choice and repeated success make the lion a practiced hunter rather than an animal driven by one desperate attack."
+      "sharh": "The lion hunts as it pleases. Its morning prey may be wild asses, the finest beasts of another herd, or wild cattle."
     },
     "29": {
       "translation": [
@@ -221,7 +221,7 @@
         "I testify: you dealt fairly with it when you advanced,",
         "drawing a keen, cutting blade from among the bright swords."
       ],
-      "sharh": "The claim of fairness treats the lion's strength as a match for the armed man. The praise presents courage against a formidable opponent, rather than an easy victory over a helpless animal."
+      "sharh": "He calls it a fair meeting. Al-Fath comes forward with his sword drawn, and we have already seen the lion with its own weapons, its fang and claw."
     },
     "32": {
       "translation": [
@@ -246,10 +246,10 @@
     },
     "35": {
       "translation": [
-        "It held back when it found no hope in you,",
-        "and charged when it found no escape from you."
+        "It held back when it saw no hope of overcoming you,",
+        "and charged when it saw no escape from you."
       ],
-      "sharh": "Retreat and attack arise from the same trap. It cannot see a way to defeat the man or a way to get free of him."
+      "sharh": "The lion holds back because it sees no chance of overcoming al-Fath. It charges because it sees no way to escape him."
     },
     "36": {
       "translation": [
@@ -270,7 +270,7 @@
         "Whenever you gather your right hand for a stroke, you cleave",
         "the target, or leave the sword no place to strike again."
       ],
-      "sharh": "A full stroke destroys what it reaches. The Arabic carries the article of “the target” across the metrical midpoint; the edition preserves that division while the English follows the continuous sentence."
+      "sharh": "When al-Fath puts his strength into a blow it cuts through what it strikes, leaving nowhere for a second blow to land."
     },
     "39": {
       "translation": [
@@ -288,15 +288,15 @@
     },
     "41": {
       "translation": [
-        "May I gain no rest from bitter nights",
-        "if I do not wake exhausted by thanking you."
+        "May I find no rest as the nights go by",
+        "if I do not wake weary with thanking you."
       ],
-      "sharh": "He pledges to repay comfort with the labour of gratitude. The self-imposed curse makes thanks an enduring obligation rather than a passing compliment."
+      "sharh": "May the passing nights bring him no rest unless he wears himself out thanking al-Fath."
     },
     "42": {
       "translation": [
-        "Yet the fine-woven cloths of rhyme guarantee your thanks",
-        "for as long as night reveals a star:"
+        "Yet the fine-woven cloth of my rhymes pledges my thanks to you",
+        "as long as night’s darkness reveals a star,"
       ],
       "sharh": "The poems become finely woven fabric that can carry gratitude forward. Their endurance offers a lasting answer to the poet's fear of failing his benefactor."
     },
@@ -389,7 +389,7 @@
       "word": "وَلَاِفتَكَّت",
       "head": "اِفتَكَّ",
       "root": "ف ك ك",
-      "meaning": "Freed a captive. The preceding l marks the conditional result; it is not the negative la."
+      "meaning": "Would have set a captive free."
     },
     "7.2.1": {
       "word": "جَهاماً",
@@ -469,10 +469,8 @@
       "meaning": "Deeply dark or black."
     },
     "12.1.1-3": {
-      "word": "رُدّونا إِلى الفَتحِ",
-      "head": "رُدّونا",
-      "root": "ر د د",
-      "meaning": "“Take us to al-Fath.” Both main texts print “approach al-Fath's bounty”; al-Sayrafi also records the performed wording in his apparatus."
+      "word": "رِدوا نائِلَ الفَتحِ",
+      "meaning": "Come to al-Fath’s bounty as travellers come down to water."
     },
     "12.1.4-5": {
       "word": "بنِ خاقانَ",
@@ -507,7 +505,7 @@
       "word": "جَودُهُ",
       "head": "جَود",
       "root": "ج و د",
-      "meaning": "Abundant rain, as the edition explains. The recorded vowel approaches jud, generosity, but the acoustic comparison cannot settle the vowel distinction."
+      "meaning": "Jawd is heavy rain, jud generosity. The vowel is hard to distinguish here. Both senses suit a patron pictured as a rain cloud."
     },
     "13.2.2": {
       "word": "حَواشي",
@@ -561,7 +559,7 @@
       "word": "أَجلَبا",
       "head": "أَجلَبَ",
       "root": "ج ل ب",
-      "meaning": "Raised a clamour; the calamity is personified as a noisy intruder."
+      "meaning": "Menaced or raised a clamour."
     },
     "17.1.1": {
       "word": "حَرونٌ",
@@ -573,7 +571,7 @@
       "word": "عازَزتَهُ",
       "head": "عازَّ",
       "root": "ع ز ز",
-      "meaning": "Contended with him in strength. Both editions and the card have this reading; the transcriptions favour awaztahu, for which no suitable lexical sense was established here. The source reading is retained with this discrepancy disclosed."
+      "meaning": "Matched your strength against his."
     },
     "17.1.5": {
       "word": "مُلِمَّةٍ",
@@ -607,7 +605,7 @@
       "word": "تُبَجَّلُ",
       "head": "بَجَّلَ",
       "root": "ب ج ل",
-      "meaning": "Are honoured or revered, describing the lives offered in devotion. Short transcriptions give tubaddalu; the acoustic scores do not settle d against j. Both editions, the card and the second full transcript support the retained word."
+      "meaning": "Are held in honour. The middle consonant can also sound like d, giving “are exchanged”."
     },
     "20.2.2-3": {
       "word": "لا نَألوكَ",
@@ -915,7 +913,7 @@
       "word": "ضَريبَةَ",
       "head": "ضَريبَة",
       "root": "ض ر ب",
-      "meaning": "The object struck by the sword. Its Arabic article ends the preceding half: the word crosses the metrical midpoint."
+      "meaning": "Whatever the sword strikes. The word starts with al- at the end of the preceding half."
     },
     "38.2.6": {
       "word": "مَضرِبا",
@@ -927,7 +925,7 @@
       "word": "فَأَعتَبا",
       "head": "أَعتَبَ",
       "root": "ع ت ب",
-      "meaning": "Made amends after reproach: time corrects its ill treatment. Some transcriptions hear fa-ataba, “then reproached”; both editions and the card retain the verb for making amends. The initial sound remains uncertain."
+      "meaning": "Made amends after being reproached. The alternative sound gives “then reproached in turn”."
     },
     "40.1.2": {
       "word": "النُّعمى",
@@ -961,7 +959,7 @@
       "word": "تَقَصّى",
       "head": "تَقَصّى",
       "root": "ق ص ي",
-      "meaning": "Reached the farthest places or explored them thoroughly, following both printed main texts."
+      "meaning": "Reached the furthest places."
     },
     "43.1.4-5": {
       "word": "نَجداً وَغائِراً",

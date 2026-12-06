@@ -52,3 +52,9 @@ The first score comes from decoding the isolated word with 0.30 s of padding at 
 | 25.1.1 · بِحِباءِ | 226.18–226.94 | «بِحِباءِ» −15.91 · «بِحِذاءِ» −27.81 | — |
 
 At 1.2.4 neither form of the long vowel separates in this model. At 15.1.5 the isolated scores differ by less than one point, so the speaker’s possessive in the full transcription and the studio gloss decide the word.
+
+### Reading the poem
+
+At 84 seconds the studio prints «هل يُكذَبُ الدمُ والجروحُ مراجلُ؟». The passive sets up the blood as the witness whose truth is challenged. The card at 103 seconds addresses «يا أمّ أمي», his mother’s mother. At 140 seconds «بحشاشتي: بنفسي» locates the falling birds in his own person. The closing card has «قلبي قضى ما كنت فيه أجادل». His heart has already decided where he stands.
+
+[Author’s text](https://www.aldiwan.net/poem118681.html) · [Blood and wounds](https://www.youtube.com/watch?v=l24Zv6NF1N8&t=84s) · [The falling birds](https://www.youtube.com/watch?v=l24Zv6NF1N8&t=140s) · [Closing word](https://www.youtube.com/watch?v=l24Zv6NF1N8&t=238s)

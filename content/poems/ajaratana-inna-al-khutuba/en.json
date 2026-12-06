@@ -3,43 +3,43 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Neighbour, Calamities Come Round",
-  "intro": "Al-Suyuti records a story from al-Ziyadi that the dying Imru' al-Qays saw a woman's grave in Ankara. Told that she too was far from home, he called her his neighbour. Accounts differ, and the historian Jawad Ali regarded the story as part of the legend of the poet’s death. Osama al-Nahari recites the five verses found in al-Mustawi’s edition, in which the distance separating a traveller from home gives way to the separation of death.",
+  "title": "Neighbour, Misfortunes Befall Us",
+  "intro": "Al-Suyuti relates that, as Imru' al-Qays lay dying in Ankara, he asked about a grave. Told that the woman buried there was a stranger, he called her his neighbour. His source, al-Ziyadi, gives two verses. Al-Mustawi's edition prints five. The historian Jawad Ali thought the verses had been composed to complete the story of the poet's death.",
   "abyat": {
     "1": {
       "translation": [
-        "Neighbour, calamities come round,",
+        "Neighbour, misfortunes befall us,",
         "and I shall stay as long as Mount Asib stands."
       ],
-      "sharh": "He calls to the woman in the grave as though she could hear. Calamities come and go, yet his own stay will last as long as a mountain. That is how he tells his new neighbour he expects to be buried."
+      "sharh": "He calls to the woman in the grave as though she could hear. To tell her how long he expects to be her neighbour, he names something that will still be standing long after he is buried."
     },
     "2": {
       "translation": [
         "Neighbour, we are two strangers here,",
         "and every stranger is kin to another."
       ],
-      "sharh": "Far from their own people, the two have something that can stand in for descent from one family. Halfway through the verse he widens the claim from these two strangers to any two who meet away from home."
+      "sharh": "Their distance from home gives them something like a family tie. What begins with “we two” becomes a claim about any stranger who meets another far from home."
     },
     "3": {
       "translation": [
         "If you keep ties with us, we are kin.",
         "If you break them, a stranger stays a stranger."
       ],
-      "sharh": "He gives the dead woman the choice a living neighbour would have, to welcome him or turn him away. The second half repeats “stranger” where the previous verse offered “kin”. The silence of the grave leaves the offer unanswered."
+      "sharh": "He offers the dead woman the choice a living neighbour might have, to welcome him or turn him away. “Stranger” comes twice in the second half, where the previous verse had offered “kin”."
     },
     "4": {
       "translation": [
         "Neighbour, what has passed does not return,",
         "and whatever time will bring is near."
       ],
-      "sharh": "What is past lies beyond his reach. Whatever has yet to happen is close in the sense that time keeps bringing it nearer. Here, at a grave, the event most immediately in prospect is his own death."
+      "sharh": "He calls to his neighbour again. The past is beyond his reach, and what lies ahead comes closer with time. Here at the grave, the event he expects is his own death."
     },
     "5": {
       "translation": [
-        "The stranger is hardly the one whose home is far away.",
+        "Someone whose home is far away is no stranger.",
         "The stranger is the one the earth has covered."
       ],
-      "sharh": "At first, being away from home made the speaker a stranger. A traveller can still go home. Earth closing over a body gives the word a harsher sense, separation from all the living."
+      "sharh": "A traveller can still go home. When earth closes over a body, it separates that person from all the living. That is the exile the speaker now faces."
     }
   },
   "words": {
@@ -47,7 +47,7 @@
       "word": "الخُطوبَ",
       "head": "خَطب",
       "root": "خ ط ب",
-      "meaning": "Grave misfortunes. The singular is khatb."
+      "meaning": "Grave misfortunes. One two-verse version opens with “the visit is near”, as though he were about to join his neighbour."
     },
     "1.1.4": {
       "word": "تَنوبُ",
@@ -58,13 +58,13 @@
     "1.2.5": {
       "word": "عَسيبُ",
       "head": "عَسيب",
-      "meaning": "Asib, a mountain named in a proverbial expression for lasting for ever. Its mention alone cannot locate the grave."
+      "meaning": "Asib, a mountain whose endurance was proverbial. Al-Baghdadi takes its name here as a measure of how long the poet will stay."
     },
     "2.2.4": {
       "word": "نَسيبُ",
       "head": "نَسيب",
       "root": "ن س ب",
-      "meaning": "A blood relative. The two share the experience of exile in place of a common ancestry."
+      "meaning": "A blood relative, someone of the same family."
     },
     "3.2.2": {
       "word": "تَصرِمينا",
@@ -76,18 +76,18 @@
       "word": "يَؤوبُ",
       "head": "آبَ",
       "root": "أ و ب",
-      "meaning": "Returns. The past is spoken of like a traveller who will never come back."
+      "meaning": "Returns after an absence."
     },
     "5.1.4": {
       "word": "تَناءَت",
       "head": "تَناءى",
       "root": "ن أ ي",
-      "meaning": "Lie far away. It is still distance alone that separates the living traveller from home."
+      "meaning": "Lay far away, as the traveller’s home does."
     },
     "5.2.3": {
       "word": "وارى",
       "root": "و ر ي",
-      "meaning": "Covered or concealed. Here the earth does the covering and the dead person is covered."
+      "meaning": "Covered or concealed. Here the earth covers the dead. Al-Himyari reads “the one who visited the earth”, making the dead person the visitor."
     }
   }
 }

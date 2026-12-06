@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "and on a sturdy, well-bred horse I keep",
-        "as a shield for my house, with a servant of its own."
+        "and on a strong, well-bred horse I set",
+        "at my doorway, with a slave to tend it."
       ],
-      "sharh": "Keeping a fine horse in readiness costs him both the animal and its upkeep. Al-Bakri explains its place at the doorway as the mark of a horse its owner wants constantly in sight."
+      "sharh": "He pays both for the horse and for the man who tends it. Al-Bakri explains that its owner treasures it enough to want it always in sight."
     },
     "7": {
       "translation": [
@@ -67,7 +67,7 @@
         "If they eat my flesh, I leave theirs untouched,",
         "and if they tear down my honour, I build them honour."
       ],
-      "sharh": "Eating a person's flesh is the image of backbiting. He leaves their flesh untouched, then changes the picture to building work, restoring the very thing they pull down."
+      "sharh": "They tear his good name apart by speaking ill of him in his absence. He safeguards theirs. The second image turns reputations into something they can tear down and he can build up."
     },
     "10": {
       "translation": [
@@ -78,8 +78,8 @@
     },
     "11": {
       "translation": [
-        "If they start birds to send ill luck across my path,",
-        "the birds I start for them fly by with good fortune."
+        "If the birds they start cross my path with ill omens,",
+        "I start birds that cross theirs with good ones."
       ],
       "sharh": "This plays on the old practice of putting a bird to flight and reading an omen in its course. Even the imaginary birds carry different wishes in the two directions."
     },
@@ -99,8 +99,8 @@
     },
     "14": {
       "translation": [
-        "I am my guest's servant for as long as he stays,",
-        "and no other trait of mine resembles a slave's."
+        "I am my guest’s slave for as long as he stays.",
+        "No other habit of mine resembles a slave’s."
       ],
       "sharh": "His guest's arrival creates a temporary obligation that the freest man can choose to honour. The striking word “slave” returns at the end, where he draws the limit of the comparison."
     }
@@ -169,7 +169,7 @@
       "word": "هَووا",
       "head": "هَوِيَ",
       "root": "ه و ي",
-      "meaning": "They wished for it. Hawu comes from the verb for loving or desiring."
+      "meaning": "They wanted or wished for something."
     },
     "11.1.2-3": {
       "word": "زَجَروا طَيراً",
@@ -192,7 +192,7 @@
       "word": "تُكسِبُهُم",
       "head": "أَكسَبَ",
       "root": "ك س ب",
-      "meaning": "To earn something for someone else. Al-Qali singles out this verb after the poem. The poet incurs the debt, his relatives earn the praise."
+      "meaning": "Earn them something, here a good name."
     },
     "9.1.2-3": {
       "word": "يَأكُلوا لَحمي",

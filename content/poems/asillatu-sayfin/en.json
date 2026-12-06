@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "A Drawn Sword or a Flash of Lightning?",
-  "intro": "Al-Barudi sees something flash in the dark and cannot tell a drawn blade from lightning. Its light measures his distance from home before he turns to the accusation that he has rebelled. Anas Bouziga stops at the defence of his intentions and repeats the pivotal bayt. The diwan continues beyond it.",
+  "intro": "Al-Barudi, in exile in Sarandib, sees a flash that brings distant friends to mind. From the pain of separation he turns to the charge that brought him into exile. This selection ends with his answer to those who called him a rebel.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "The riders bent their necks towards it in humility,",
         "with a grieving man's sigh and a lover's look."
       ],
-      "sharh": "The whole party turns before the poet identifies his own particular grief."
+      "sharh": "At the first flash the travellers all turn. A sigh and a long look betray how much they miss the people they left."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "They unseal eyelids to let tears run",
         "and split breasts to disclose beating hearts."
       ],
-      "sharh": "Eyes and chests both open in the flash, exposing two signs of attachment."
+      "sharh": "The flash seems to prise open both eyelids and chests, laying bare tears and beating hearts."
     },
     "5": {
       "translation": [
@@ -43,17 +43,17 @@
     },
     "6": {
       "translation": [
-        "By love, ever since distance wasted me,",
-        "a sweeping tide of yearning has swept my senses away."
+        "By love, ever since separation wore me down,",
+        "I have been dazed by a surge of longing that sweeps all else away."
       ],
-      "sharh": "The passive wasting and the active surge are two effects of the same distance."
+      "sharh": "Separation has worn his body thin. Inside, the rush of longing leaves him dazed."
     },
     "7": {
       "translation": [
         "My stay in Sarandib is exile enough.",
         "There I stripped off the garments of attachment."
       ],
-      "sharh": "Naming his island of exile gives the lightning scene its autobiographical distance."
+      "sharh": "Sarandib is present-day Sri Lanka. He pictures the ties exile has cost him as clothes he has taken off."
     },
     "8": {
       "translation": [
@@ -74,14 +74,14 @@
         "no ordeal has changed my nature,",
         "and no trick has turned me from my ways."
       ],
-      "sharh": "The speaker claims continuity of character across a change in circumstances."
+      "sharh": "Exile can take away his old life. It cannot make him act against his nature."
     },
     "11": {
       "translation": [
         "I still hold to what pleases me,",
         "angers my enemies and satisfies my friends."
       ],
-      "sharh": "The reactions of others are offered as tests of a recognisable character."
+      "sharh": "Friends still have reason to be pleased with him and his enemies reason to be angry. To him that is proof he is still himself."
     },
     "12": {
       "translation": [
@@ -123,7 +123,7 @@
         "A man who will not rise to seek his honour",
         "dies a burden in the chambers of unmarried girls."
       ],
-      "sharh": "The domestic image draws on the gendered expectations of its historical speaker."
+      "sharh": "In the world of the poem, unmarried daughters usually depend on their families. The man who never stirs to seek honour ends up depending even on them."
     },
     "18": {
       "translation": [
@@ -144,14 +144,14 @@
         "People say I rose in revolt and cast off allegiance.",
         "Such conduct, I say, was foreign to my character."
       ],
-      "sharh": "The speaker has reached the specific accusation behind his account of himself."
+      "sharh": "His accusers say that by rising up he broke his allegiance. He denies that such treachery was in his nature."
     },
     "21": {
       "translation": [
         "I called for justice, seeking",
         "God's approval, and appealed to those who knew the truth."
       ],
-      "sharh": "His case now depends on the purpose he assigns to his own conduct."
+      "sharh": "He says what he wanted his rising to achieve. He called on others to stand for justice with him, hoping to please God."
     },
     "22": {
       "translation": [
@@ -165,7 +165,7 @@
         "If standing up was disobedience, then in disobeying",
         "what I intended was obedience to my Creator."
       ],
-      "sharh": "The two opposed words complete the singer's excerpt at the point where the exile states his own defence."
+      "sharh": "He lets his opponents have their word “disobedience”, then names the authority he meant to obey."
     }
   },
   "words": {
@@ -281,7 +281,7 @@
       "word": "الضَّيمَ",
       "head": "ضَيم",
       "root": "ض ي م",
-      "meaning": "Wrong, deprivation or oppressive difficulty."
+      "meaning": "Wrong or humiliation inflicted on someone."
     }
   }
 }

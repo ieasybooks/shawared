@@ -37,3 +37,7 @@ The table includes every flagged address, each widened repeat and the opening or
 | 13 · 6.2 | 78.70–83.26 | حَتّى جَرى الحُبُّ مَجرى الرّوحِ في الجَسَدِ | حَتَّىٰ جَرَىٰ الْحُبُّ مَجْرَىٰ الرُّوحِ فِي الْجَسَدِ | حتى جرى الحب مجرى الروح في الجسد | Second complete closing half. Both transcriptions reach في الجسد and no further recited half follows. |
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+## Fawz in Yathrib
+
+Al-Khazraji no. 183 pp. 96–97 and Dar Sadir p. 118 place her at Yathrib. «فلن يخشى من الرمد» in the third performed line imagines protection from sore eyes. At app 5 the active is legible in Dar Sadir «تَطْلُبُوا»; the incomplete recorded vowel evidence is tabulated above. The second-person plural refers to the people of Yathrib. At 6 the subject of تتبّع is الحبّ and the thing followed is روحي. [Al-Khazraji p. 97](https://archive.org/details/3368pdf_202001/page/n112/mode/1up) · [Dar Sadir p. 118](https://archive.org/details/3369pdf_202001/page/n117/mode/1up)

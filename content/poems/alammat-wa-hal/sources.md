@@ -234,3 +234,11 @@ Both backends independently transcribed these longer intervals. Neighbouring fra
 | 42 | إذا ذهبت شرقا وغربا فأمعنت تبينت من تزكو لديه الصنائع | إذا ذهبت شرقا وغربا فأمعنت تبينت من تزكول لديه الصنائع |
 
 There are forty-two individual explanations in each language, eighty-four English half-translations and 106 paired exact-span word notes. Scoped content and house-style checks pass with the two explained بن notices and the pending audio upload.
+
+## Editorial readings
+
+The heading names al-Fath. Ibn al-Athir says the opening halves both describe «زيارة المنام في الحالتين». At 6 «يزور يوماً ويمتنع يوماً» explains the absent interval in «ما يغبّ». At 8 the eye is «جاسوس» and at 9 «نازع ونزع: اشتاق» while «نزع عن: كفّ». At 11–12 the patron’s fertile domain claims the poet’s hopes. [Al-Sayrafi II, pp. 1302–1303](https://archive.org/details/20230507_20230507_1209/page/n1366/mode/2up) · [Ibn al-Athir III, p. 39](https://shamela.ws/book/10551/697)
+
+At 15 the comparison is with fingers «في اليدين». At 17 «النواكس: المنخفضة. الصور: المائلة». At 23 the tired and limping animals are distinguished by «الحسير: الكليل» and «الظالع: الذي يغمز في مشيه». At 25 a singular «بطعنة» is followed by «في إثرها متتابع». [Al-Sayrafi II, p. 1303](https://archive.org/details/20230507_20230507_1209/page/n1367/mode/1up) · [p. 1304](https://archive.org/details/20230507_20230507_1209/page/n1368/mode/1up)
+
+At 28 al-Sayrafi’s «على سرّه» is distinct from al-Amidi’s «على طرفه الرأي الذي هو تابع». At 33 his changed posture appears in «فلا القول مخفوض ولا الطرف خاشع». At 37–42 the deposited favour («والمعروف فيهم ودائع») returns in poems reaching as far as night, with «تزكو: تنمو وتطيب». [Al-Amidi III, p. 294](https://shamela.ws/book/26183/1225) · [Al-Sayrafi II, pp. 1305–1306](https://archive.org/details/20230507_20230507_1209/page/n1369/mode/2up)

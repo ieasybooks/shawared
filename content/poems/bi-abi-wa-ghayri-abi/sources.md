@@ -42,3 +42,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 30.2.1 · 289.10–289.84 | فَالدَّهرُ -22.64 · فَالمَوتُ -36.88 |
 
 Disputed sounds were compared through the full recordings’ transcriptions and the actual audio intervals. Direct listening was unavailable during this edit.
+
+## Bilingual reading
+
+The two headings give the uncertainty in the family: «ويسمى أيضاً قحطبة، ويقال قحطبة أخوه» (al-Tabrizi IV p. 101), echoed in al-Suli III p. 321. At 11 the main text has «إن طال يومك»; al-Tabrizi IV p. 102 also records «إن طال نومك» and explains it as the sleep from which he will not wake. At 17 both explanations of the masculine variant are explicit: «ليثاب عليها» and «ليتولى قبضها» (IV p. 103, al-Suli III p. 323). At 20 «اليراعة» is «القصبة» and marks the cowardice of the imagined lion. At 30 the displayed «فالدهر» puts time itself under sentence. The apparatus gives «فالموت», and it is that wording to which the account of death as a slaughtered ram belongs (IV pp. 105–106). [Al-Tabrizi IV, pp. 101-106](https://archive.org/details/3901pdf/page/n1417/mode/1up) · [Al-Suli III, p. 321](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%203/page/n321.jpg) · [Al-Suli III, p. 323](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%203/page/n323.jpg)

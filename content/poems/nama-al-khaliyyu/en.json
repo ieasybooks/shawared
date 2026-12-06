@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "The Carefree Man Sleeps, While Sleep Eludes Me",
-  "intro": "Al-Mufaddal chose this ode by al-Aswad ibn Ya'fur, an Iraqi poet who lost his sight in old age. From his sleepless bed the speaker looks out over the deserted homes of princes and over the misfortunes of his own people. Then his memories fill with bright wine, women’s voices and the pastures he used to ride out to at dawn. The last line asks what pleasure is left in remembering.",
+  "intro": "Al-Aswad ibn Ya'fur, a poet of Tamim who lost his sight in old age, begins this ode with a sleepless night. From his pillow he remembers the deserted homes of kings and of Iyad, then the wine, pastures and hunting grounds of his own youth. He can still name the places and picture their colours. What memory cannot give him back is their savour.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "Whatever you have told me, I know well",
         "that my path is the path of the man on the bier."
       ],
-      "sharh": "Her reassurance cannot give him another destination. One old reading sees the wood of the bier, another an aged chief who had to be carried on a litter."
+      "sharh": "In al-Akhfash’s account his companion has told him there is life in him yet. He knows all the same that his road ends where everyone’s does, on the wooden bier."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "What can I hope after Muharriq’s people",
         "left their homes, and after Iyad?"
       ],
-      "sharh": "Two names open the view out from a single sickbed. If a royal house and a great tribe could lose their places in the world, his own decline follows a familiar course."
+      "sharh": "From his sleepless bed he looks back on a royal house and a whole people. Even they had to leave their homes behind."
     },
     "9": {
       "translation": [
@@ -102,7 +102,7 @@
         "Then comfort, and everything that draws us into pleasure,",
         "comes one day to decay and an end."
       ],
-      "sharh": "The history of the settlements yields a judgement that can reach his own pleasures too. One day suffices to exhaust what once seemed inexhaustible."
+      "sharh": "The places remain after the people who enjoyed them have gone. However long such happiness lasts, a day comes when it is used up."
     },
     "15": {
       "translation": [
@@ -158,14 +158,14 @@
         "Wine from an earringed man, nasal-voiced and belted,",
         "who brought it for the silver coins of homage."
       ],
-      "sharh": "Earrings, voice and belt bring the seller into focus. One old explanation identifies the coins by the royal image on them, to which obeisance was paid."
+      "sharh": "The poet remembers the seller by his earrings, voice and belt, then the money he came to collect. Ibn al-A'rabi identifies it as silver bearing the Persian kings’ images."
     },
     "23": {
       "translation": [
         "A lad with two pearl drops hurries it round, sleeves tucked up,",
         "his fingertips deep red from mulberries."
       ],
-      "sharh": "The eye moves from the merchant to the server. The red on the boy’s fingers is likened to the stain left by handling mulberries."
+      "sharh": "The boy hurries round with the wine. Al-Akhfash explains the mulberries through the colour of his hands. Handling the wine has reddened his fingertips as though he had been handling berries."
     },
     "24": {
       "translation": [
@@ -193,7 +193,7 @@
         "They speak softly, confiding in whispers,",
         "and get what they want without calling aloud."
       ],
-      "sharh": "The memory preserves the volume of the voices as precisely as the colour of the wine. The women can make themselves understood without drawing the whole company in."
+      "sharh": "A whisper is enough for the women to get their way. Al-Asma'i hears in their lowered voices how little effort it takes them to obtain what they want from the men."
     },
     "28": {
       "translation": [
@@ -204,10 +204,10 @@
     },
     "29": {
       "translation": [
-        "Night clouds had poured rain on it. Its growth was thickened",
-        "by patches of safra and zubbad."
+        "Night rains poured down. Patches of safra and zubbad",
+        "have grown up level with its grass."
       ],
-      "sharh": "The dark green has a history in the rain of the night before. He distinguishes the thickening patches of individual plants the way someone familiar with grazing land would."
+      "sharh": "Rain that fell at night has fed the pasture. In al-Akhfash’s reading the separate patches of the named plants have grown level with the grass around them."
     },
     "30": {
       "translation": [
@@ -235,7 +235,7 @@
         "I have followed departing folk on a sturdy she-camel,",
         "powerful, keeping clear of calves, dry of milk."
       ],
-      "sharh": "He changes mounts as the purpose of the ride changes. The she-camel can carry him after the migrating households without a calf drawing on her strength."
+      "sharh": "After the hunting horse comes the camel on which he followed the departing households. Al-Akhfash explains that she has not calved. There is no young animal suckling her to draw on her strength."
     },
     "34": {
       "translation": [
@@ -249,7 +249,7 @@
         "And now there is no savour in recalling all that.",
         "Time follows what is good with ruin."
       ],
-      "sharh": "The wealth of remembered sensation ends on a word for lack of flavour or delight. Time has done to his pleasures what it did to the homes that stood beside the river."
+      "sharh": "He can still picture the things he loved in remarkable detail. What he cannot taste is the pleasure they once gave him. Time has done to his youth what it did to the homes beside the river."
     }
   },
   "words": {
@@ -533,13 +533,13 @@
     "22.2.3-4": {
       "word": "لِدَراهِمِ الإِسجادِ",
       "head": "دَراهِم الإِسجاد",
-      "meaning": "“Dirhams of homage”, explained as Persian coins bearing a royal image that received obeisance."
+      "meaning": "Ibn al-A'rabi understands these as dirhams bearing Persian royal portraits to which people bowed. Al-Akhfash also records a gloss, from someone other than al-Asma'i, that takes the word to mean Christians."
     },
     "23.1.4": {
       "word": "تومَتَينِ",
       "head": "تومَة",
       "root": "ت و م",
-      "meaning": "Two pearl-like ear ornaments, possibly silver beads."
+      "meaning": "Two pearl-like ear ornaments. Al-Akhfash describes the ornament as a silver bead made to look like a pearl."
     },
     "23.2.1": {
       "word": "قَنَأَت",
@@ -604,7 +604,7 @@
       "word": "مُتَناذَرٍ",
       "head": "مُتَناذَر",
       "root": "ن ذ ر",
-      "meaning": "A place people warn one another against visiting."
+      "meaning": "A place people warn one another against. Al-Akhfash reads mutahaffir (متحفّر), ground hollowed out by rain and floods."
     },
     "28.2.1-2": {
       "word": "أَحوى المَذانِبِ",
@@ -721,7 +721,7 @@
     "33.2.2-3": {
       "word": "مُهاجِرَةِ السِّقابِ",
       "head": "مُهاجِرَة السِّقاب",
-      "meaning": "Separated from suckling calves, with no young drawing off her strength."
+      "meaning": "No calves are suckling her. Al-Akhfash understands this to mean she has not calved."
     },
     "33.2.4": {
       "word": "جَمادِ",

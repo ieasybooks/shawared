@@ -4,7 +4,7 @@
     "name": "Abu al-Atahiya, Faisal and Al-Anwar al-zahiya, with Ibn Abd al-Barr's citation"
   },
   "title": "Ask the palace: its people are gone; where are they?",
-  "intro": "Faisal prints twenty-two bayts, as does Al-Anwar al-zahiya, without identifying the palace addressed at the opening. Abu al-Atahiya moves from its absent inhabitants to ageing and the faults of someone who reproaches others while overlooking himself. Reflection on wealth, descendants and mortality ends with a demand that good intentions become truthful speech and action. Ibn Abd al-Barr quotes several bayts in Al-Istidhkar as reflection on what happens in time, rather than assigning independent power to time itself. Abd al-Rahman al-Humayn performs all twenty-two bayts once.",
+  "intro": "Abu al-Atahiya invites his listener to ask a palace about its people. The building remains, but the people have scattered. He turns to his two friends, remembers his lost youth and considers what a man keeps of his wealth, the part he gives away. By the end he is looking for someone whose deeds bear out the good he says he means to do.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "Is there no bond left between me and any of them?",
         "When someone dies or turns away, his bond is broken."
       ],
-      "sharh": "The speaker enters a scene he first described from outside. The enduring building cannot preserve the living exchange between its former inhabitants and those left behind."
+      "sharh": "He misses the people he knew there. Their palace has outlasted the bond that linked him to them, as bonds give way when someone dies or departs."
     },
     "6": {
       "translation": [
@@ -148,10 +148,10 @@
     },
     "21": {
       "translation": [
-        "I have seen nothing like a person's long heedlessness,",
-        "nor time's upheavals, whose treachery he trusts."
+        "I have seen nothing like a man’s long heedlessness,",
+        "or the reversals of time, whose tricks he feels safe from."
       ],
-      "sharh": "Human inattention is set against the concealed approach of misfortune. Trusting those upheavals becomes the final paradox before the poem returns to practical conduct."
+      "sharh": "A man can go on heedlessly for so long that he feels safe from a reversal. What astonishes the poet is his confidence that nothing will take him by surprise."
     },
     "22": {
       "translation": [
@@ -189,7 +189,7 @@
       "word": "نَعلُهُ",
       "head": "نَعل",
       "root": "ن ع ل",
-      "meaning": "A sandal; its slipping pictures its wearer's loss of standing. The ayn consonant is weak in this recording; both editions and the wider transcript retain the noun."
+      "meaning": "A sandal. Its slipping pictures the wearer losing his footing in a place of honour."
     },
     "3.1.2": {
       "word": "فَضَّت",
@@ -231,7 +231,7 @@
       "word": "بانَ وَصلُهُ",
       "head": "بانَ",
       "root": "ب ي ن",
-      "meaning": "“His bond parted”: the relationship was severed. Beirut prints “his root died”, recording the present reading in its margin."
+      "meaning": "His bond has broken. In another reading, “its root died”, the relationship loses what sustained it."
     },
     "6.1.1": {
       "word": "خَليلَيَّ",

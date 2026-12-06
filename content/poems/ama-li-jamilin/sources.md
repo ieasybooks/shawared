@@ -113,3 +113,11 @@ These are local comparisons on the unchanged audio master, with equally sized ca
 | 46.1 | نِلتُ | -9.96 | صَحَّ | -19.15 | 9.19 |
 
 The independent phone traces are retained in `phones.json`; they are evidence of sound, not prompted transcriptions. Scoped content and house-diacritics checks pass. The only pending publication step for this edition is the batch audio upload.
+
+### Bilingual review, verses 1–47
+
+Al-Duwayhi p. 45 gives Ibn Khalawayh’s account, «إلا بفداء عام». Al-Tha’alibi I, p. 93 introduces the poem with «وكتب إلى سيف الدولة». The opening now names the cousins and the proposed exchange before the question of kinship at 29. Verses 1, 6–7, 12, 17 and 23 give the two requests, the departure, the buzzing fly and the open house their own short explanations. At 16 «فعّال» names the doer. At 25 «حبّي ثابت في صدورهم» means that they love him. At 43 «أثاب» occurs twice in the passive and the English question now agrees with its singular subject. Al-Duwayhi p. 46 nn. 5–7 glosses «المعتفون» as plural «طالبو المعروف» and «القواطع» as «السيوف القاطعة». The two cards at 20–21 retain the uncertain sounds alongside the written sense. At 45 the inhabited dwelling is what the poet wants to keep between himself and the prince.
+
+Page images in evidence/duwayhi-p45.jpg through p48.jpg and evidence/bencherifa-p123.jpg. The latter’s notes 574 and 576 distinguish the inserted verse from the alternative ending. The early selection is in evidence/thaalibi-yatimat-al-dahr.txt. [p. 45](https://archive.org/details/DiwanAbiFarasAlhmdany/page/n44/mode/1up) · [p. 46](https://archive.org/details/DiwanAbiFarasAlhmdany/page/n45/mode/1up) · [p. 47](https://archive.org/details/DiwanAbiFarasAlhmdany/page/n46/mode/1up) · [p. 48](https://archive.org/details/DiwanAbiFarasAlhmdany/page/n47/mode/1up) · [Bencherifa p. 123](https://archive.org/details/moharram1965_gmail_20180131_1540/page/n123/mode/1up) · [Al-Tha’alibi I, p. 93](https://shamela.ws/book/6743/70)
+
+Reread at 1, 12, 23 and 43. The questions are audible in the translations. The explanations state what the speaker asks or reproaches. «أنا الجار» identifies him as the neighbour who provides the food. Both introductions now call the people his neighbours. Al-Duwayhi pp. 45–46 and 48.

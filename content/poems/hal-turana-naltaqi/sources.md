@@ -90,3 +90,9 @@ The 28 comparisons use the signed alignment above and candidate set `1b520748272
 | 18.2.2 | 2 | 522.40–523.80 | تَلقاني -25.46 · تَلقانيَ -25.66 |
 | 15.2.4 | 1 | 434.08–435.66 | العَذابِ -27.73 · العُبابِ -31.63 |
 | 15.2.4 | 2 | 444.22–445.84 | العَذابِ -29.37 · العُبابِ -31.22 |
+
+## Bilingual reading
+
+Qutb addresses her husband in the dedication, p. 5, «إنها أول رسائل لن تراها ولن تقرأها». The poem’s own two-line heading on p. 82 places it three years on. The opening moves from «طيفك يرنو باسماً» to the voice the speaker thinks she hears. At 7–8 «ودفنّا الشوق» and the printed husband’s «ثم أعجلتُ مجيباً للذهاب» are on p. 83. In the established cassette comparison the two second-person endings fall at 188.34–189.38 and 198.26–199.32 s. [Dedication, p. 5](https://archive.org/details/mohammadsyr_hotmail/page/n2/mode/1up) · [pp. 82–83](https://archive.org/details/mohammadsyr_hotmail/page/n41/mode/1up) · [Cassette](https://www.youtube.com/watch?v=It06_DPwSZU&t=188s)
+
+P. 84 brings «فلقاء الخلد في تلك الرحاب» back to the gardens just mentioned and gives the author’s gloss «الخضمّ: البحر الواسع». It prints «أمواج العباب», beside the recorded «العذاب» at 434.08–435.66 and 444.22–445.84 s. P. 85 reads «وإذا خطوي وحيد حائر» with «يقطع» where the recording has the speaker walking (406.62–410.88 s, first pass). P. 85 juxtaposes the vanished meteor, her decision «غير أني سوف أمضي» and the fragrant blood that «أنارت كل فجّ». The book’s last verse, at the shore, lies outside the cassette selection. [pp. 84–85](https://archive.org/details/mohammadsyr_hotmail/page/n42/mode/1up) · [Cassette, sung sea passage](https://www.youtube.com/watch?v=It06_DPwSZU&t=429s)

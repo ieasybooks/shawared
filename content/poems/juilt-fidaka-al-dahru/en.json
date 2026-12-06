@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "May I be your ransom. Time is never free",
-  "intro": "Al-Sayrafi identifies the prisoner as Abu Sa'id Muhammad ibn Yusuf al-Thaghri. Al-Tanukhi relates that money was demanded of him and that he was handed over to a collector who tortured him. Al-Buhturi pictures adversity refining his friend as a furnace refines gold. He offers Joseph as his friend’s example, a prisoner who endured injustice and lived to rule.",
+  "intro": "Al-Buhturi wrote to Abu Sa'id Muhammad ibn Yusuf al-Thaghri in prison. According to al-Tanukhi, money had been demanded of him and he was tortured to extract it. The poet reminds him of Joseph, whose time in prison ended in a rise to power.",
   "abyat": {
     "1": {
       "translation": [
-        "May I be your ransom. Time is never free",
-        "of a calamity complained of or a blow that provokes complaint."
+        "I would give my life for you. There is always",
+        "trouble we lament or a new blow to make us cry out."
       ],
-      "sharh": "The affectionate opening lets the listener hear concern before the general reflection. The two words for affliction return in passive and active forms, one already complained of, another making someone complain."
+      "sharh": "He would give his life for his friend. Trouble is always with us, whether we are already lamenting it or have just been given cause to lament."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "Misfortunes have refined you, just as",
         "pure gold before your time was refined in the furnace."
       ],
-      "sharh": "Molten gold loses what is mixed with it. The ordeal is painful, yet the comparison asks the prisoner to recognise something in himself that can outlast it."
+      "sharh": "A goldsmith melts gold to separate it from what is mixed with it. The poet sees that same refining power in what his friend has endured."
     },
     "4": {
       "translation": [
@@ -39,19 +39,19 @@
         "Yet right guidance itself has suffered wrong in your confinement,",
         "and through you Islam lies in the grip of unbelief."
       ],
-      "sharh": "Al-Buhturi sees the imprisonment of his patron as an injury to faith itself. In the account transmitted by al-Tanukhi, a demand for money led to Abu Sa'id’s confinement and ill-treatment."
+      "sharh": "For al-Buhturi, imprisoning his friend is like taking the faith itself captive. Al-Sayrafi connects the phrase about unbelief with Abu al-Khayr, the Christian official into whose hands the prisoner was delivered."
     },
     "6": {
       "translation": [
         "Is there not in God’s prophet Joseph an example",
         "for one like you, imprisoned through injustice and slander?"
       ],
-      "sharh": "Joseph’s wrongful imprisonment gives the poet an example of endurance. Applying the words “injustice and slander” to Abu Sa’id is the poet’s defence of his patron."
+      "sharh": "Joseph’s wrongful imprisonment gives the poet an example of endurance. Applying the words “injustice and slander” to Abu Sa'id is the poet’s defence of his patron."
     },
     "7": {
       "translation": [
-        "He practised gracious patience in prison for a time,",
-        "and gracious patience brought him to power."
+        "For a time he bore his imprisonment with patience,",
+        "and that same gracious patience brought him to power."
       ],
       "sharh": "The order of “gracious” and “patience” reverses across the line. What stays the same in Joseph carries him from confinement into authority."
     }
@@ -126,7 +126,7 @@
     "6.1.5": {
       "word": "يوسُفَ",
       "head": "يوسُف",
-      "meaning": "Joseph, son of Jacob. The Qur’anic account takes him from prison to authority in Egypt."
+      "meaning": "Joseph, son of Jacob. The Qur'anic account takes him from prison to authority in Egypt."
     },
     "6.1.6": {
       "word": "أُسوَةٌ",

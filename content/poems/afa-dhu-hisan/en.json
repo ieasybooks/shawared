@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Dhu Husan, Where Fartana Lived, Has Faded, and So Have al-Fawari'",
-  "intro": "Al-Nabigha al-Dhubyani addresses al-Nu'man ibn al-Mundhir after word of the king's anger reaches him far from court. Faint traces of Fartana's camp give way to the sleeplessness of a snakebitten man, then to an oath sworn by the camels bearing pilgrims. Ibn Rashiq counts the odes in 'ayn and ba as two of al-Nabigha's apologies to the king. In Muhammad Abu al-Fadl Ibrahim's edition this ode has thirty-three verses, which Osama al-Nahari recites in order. The separate twelve-verse apology opens with words heard partway through this one, “Word reached me, may you be spared a curse.”",
+  "intro": "Far from the court at al-Hira, al-Nabigha hears that King al-Nu'man ibn al-Mundhir has believed his accusers and threatened him. At the traces of Fartana’s camp, fear interrupts his memories. He swears by the camels carrying pilgrims that the accusation is false.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "And where the watercourses meet, the traces have been changed",
         "by summers that passed after us, and springs."
       ],
-      "sharh": "At the meeting of the channels he can name what happened in their absence. More than one summer and more than one spring have acted on the marks of occupation."
+      "sharh": "At the meeting of the watercourses he can see what successive summers and springs have done to the camp since its people left."
     },
     "3": {
       "translation": [
@@ -53,21 +53,21 @@
         "I checked a tear and turned it back",
         "onto my breast, some streaming, some still welling."
       ],
-      "sharh": "Trying to master the tears divides them into two kinds. Some glisten in his eyes while others are already running down onto his chest."
+      "sharh": "He tries to hold back his tears. Some stand in his eyes and some have already run down onto his chest."
     },
     "8": {
       "translation": [
         "At the very time I reproached grey age for youthful longing",
         "and said, “Have I still not come to my senses, with grey hair a curb?”"
       ],
-      "sharh": "He talks to himself as someone old enough to know better. Grey hair ought to rein in his youthful yearning, just as a graver anxiety is about to displace it."
+      "sharh": "His longing for the old camp feels like a young man’s. He takes himself to task for it, with grey hair already telling him to stop."
     },
     "9": {
       "translation": [
         "But a consuming worry had come between me and all that,",
         "at the heart's covering, where searching fingers feel for it."
       ],
-      "sharh": "Anxiety lodges so deep in his chest that he imagines the probing fingers of someone trying to locate the hurt. What follows gives the pain its name."
+      "sharh": "Fear for his life cuts short the memory of Fartana. The anxiety feels like a pain near the heart, so deep that a doctor would have to feel for it."
     },
     "10": {
       "translation": [
@@ -79,16 +79,16 @@
     "11": {
       "translation": [
         "I spent the night as if a slender snake had sprung at me,",
-        "a speckled one with deadly venom in its fangs."
+        "a speckled one with venom lodged in its fangs."
       ],
-      "sharh": "The threat has the bodily effect of a venomous bite. In the old explanation a lean snake can be an old one whose venom has grown particularly potent."
+      "sharh": "He lies awake as though a slender, speckled viper had sprung at him. In the old gloss its slenderness suggests age, and the venom has settled in its fangs."
     },
     "12": {
       "translation": [
         "Through the longest night her bitten man is kept awake,",
         "women's jewellery clattering on his hands."
       ],
-      "sharh": "The “safe one” is the traditional hopeful name for a snakebite victim. An old custom described by the commentators put women's ornaments on him, their clatter helping keep him awake."
+      "sharh": "He imagines the longest of nights and the rattle of women’s ornaments on the bitten man’s hands. Commentators describe an old belief that the sound would keep him awake."
     },
     "13": {
       "translation": [
@@ -102,7 +102,7 @@
         "Word reached me, may you be spared a curse, that you blamed me,",
         "and that is the news that stops the ears."
       ],
-      "sharh": "The traditional royal greeting interrupts a frightening message. This line shares its opening with another apology, but here the news is so terrible that the very organs of hearing close up."
+      "sharh": "He keeps the customary greeting for a king even as he tells him how frightening it was to hear of his displeasure."
     },
     "15": {
       "translation": [
@@ -130,14 +130,14 @@
         "A man came to you nursing hatred for me,",
         "with another enemy like him to back him up."
       ],
-      "sharh": "Two voices in agreement might sound like corroboration at court. The poet supplies the missing connection between them. Both men want to injure him."
+      "sharh": "The man who brought the charge hates him. So does the man who backed it up."
     },
     "19": {
       "translation": [
         "He came with a lie of loosely woven cloth",
         "and never brought the truth, bright and clear."
       ],
-      "sharh": "A loose weave shows daylight through the cloth. He invites the king to examine the allegation closely enough to see how little holds it together."
+      "sharh": "The accuser’s story is as flimsy as a cloth with gaps between the threads. A close look will show how little holds it together."
     },
     "20": {
       "translation": [
@@ -158,7 +158,7 @@
         "By the camels travelling together from Lasaf and Thabra,",
         "bound for Ilal, pressing on together,"
       ],
-      "sharh": "The sentence reaches back to “I swore”. Its witnesses are pilgrimage camels streaming from two named places towards the hill at Arafat."
+      "sharh": "He swears by the pilgrims’ camels going together to Arafat. They may be pressing forward in haste, or straining to keep going through exhaustion."
     },
     "23": {
       "translation": [
@@ -176,10 +176,10 @@
     },
     "25": {
       "translation": [
-        "You have laid another man's sin on me and let him go,",
-        "like the mangy camel grazing while another is branded."
+        "You have laid another man’s offence on me and let him go,",
+        "like the ailing camel grazing while another takes the iron."
       ],
-      "sharh": "He pictures responsibility landing on the wrong back. In the old comparison the animal with the disease grazes undisturbed while a sound one takes the branding iron."
+      "sharh": "He is made to answer for another man’s offence. In the comparison, the sound camel gets the hot iron while the sick one grazes undisturbed."
     },
     "26": {
       "translation": [
@@ -198,16 +198,16 @@
     "28": {
       "translation": [
         "then you are like the night that overtakes me,",
-        "though I thought there was room to get far from you."
+        "even if I imagine there is room to get away from you."
       ],
-      "sharh": "Night does not need to pursue a traveller in order to reach him. The comparison makes the very extent of open country, his supposed escape route, part of the king's power."
+      "sharh": "The king can overtake him wherever he goes, as night overtakes a traveller. Another reading makes the denial stronger. He never thought distance would put him beyond the king’s reach."
     },
     "29": {
       "translation": [
         "Crooked hooks on strong ropes,",
         "drawn towards you by hands that haul,"
       ],
-      "sharh": "Imagine him down a well. The hooks and the hands winding in their ropes make the reach of royal power into something he can feel pulling on him."
+      "sharh": "He imagines himself at the bottom of a well. Even there the king’s hooks reach him, and hands pull him up by their ropes."
     },
     "30": {
       "translation": [
@@ -228,7 +228,7 @@
         "God wills only justice and good faith from him.",
         "Wrong wins no approval, and a good deed is never lost."
       ],
-      "sharh": "He bases his hope on a justice that recognises good service. The diwan's commentary also takes the pronouns as referring directly to God, whose justice the king is asked to honour."
+      "sharh": "He trusts the king’s justice to give faithful service its due. The commentary also reads the line as a declaration of God’s own justice and faithfulness."
     },
     "33": {
       "translation": [
@@ -425,7 +425,7 @@
       "word": "ناقِعُ",
       "head": "ناقِع",
       "root": "ن ق ع",
-      "meaning": "Deadly or virulent, of venom."
+      "meaning": "Settled or lodged in the fangs, suggesting the strength of the venom."
     },
     "12.1.3-4": {
       "word": "لَيلِ التَّمامِ",
@@ -614,7 +614,7 @@
       "word": "العُرِّ",
       "head": "العُرّ",
       "root": "ع ر ر",
-      "meaning": "A mange-like disease of camels."
+      "meaning": "A disease or sores affecting camels. Commentators differ on the origin of the saying. In the verse the harm falls on the healthy animal."
     },
     "25.2.6": {
       "word": "راتِعُ",

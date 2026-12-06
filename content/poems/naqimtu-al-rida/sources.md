@@ -34,3 +34,13 @@ At **29.2** both full transcripts, Beirut and the studio card at 270 seconds giv
 - The initial **44.1** added an article to «نزاهةً» and cleared with the revised boundaries. The edge tag at **43.1** adds «يا» before «يدٌ يدت الحسنى». The card and the two full texts give a hand and its cognate verb at the beginning of the verse. Their repeated yāʾ explains the recogniser’s extra syllable.
 
 The final run found ten flagged halves in 106. The evidence includes the full and widened transcriptions, original verse cards and alignment against the media. The primary scans and their collation are preserved in the poem research directory.
+
+## Notes on the explanations
+
+The Beirut rubric reads «يرثي أباه عبد الله بن سليمان». The father’s gifts and his grave supply the introduction’s other details, including the final reversal from pearl as burial place to father as «لؤلؤة المجد». [Beirut, pp. 13 and 17](https://archive.org/details/3487pdf_202001/page/n16/mode/1up) · [Rubric](https://archive.org/details/3487pdf_202001/page/n12/mode/1up)
+
+At 18 the English explanation retains the two possible companions. Al-Tabrizi says of the hour «لأنها تهدم عمره». At 35 al-Khwarazmi explains the restless heart-bird, «فكلّما همّ بالمطار بدا له أن يقع، وكلّما همّ بالوقوع بدا له أن يطير». The two impulses operate in both directions. [Cairo, *Shuruh*, II, p. 918](https://archive.org/details/4034pdf/page/n944/mode/1up) · [p. 931](https://archive.org/details/4034pdf/page/n957/mode/1up)
+
+At 37 al-Khwarazmi records the senses of «النصب» and the inevitability of both forms, «ومعنى وجوب النصبين أنّه لا بدّ منهما». At 39 he takes «ديانة» with the people praising the father. At 41 al-Batalyawsi on the following page includes bodily testimony, «وشهيد من أعضائها», as well as the attendant angel, «الملك الموكّل بالإنسان». Both readings allow the witness to speak freely. [Cairo, pp. 932–934, printed 38 for recorded 37](https://archive.org/details/4034pdf/page/n958/mode/1up)
+
+The one addressing the grave at 47 gives both cries, «واهٍ من ترابك ... وآهٍ من جنادلك». At 51 the Beirut note takes the second «اللحن» as «الخطأ بالإعراب», against the tune in the preceding phrase. [Beirut, pp. 17–18](https://archive.org/details/3487pdf_202001/page/n16/mode/1up)

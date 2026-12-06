@@ -102,3 +102,7 @@ Same word count and window within each comparison; closer to zero fits better. S
 - Scoped content and house-vowel checks pass; only the pending batch audio-upload warning remains.
 - Forty widely spaced halves were rendered at mobile and desktop sizes and inspected: no wrapping or collisions.
 - The existing poet and reciter profiles are reused. The repaired l at 2.2, uncertain initial consonant at 18.2 and b/l at 38.2 are disclosed in both language layers.
+
+### The abandoned building and the royal mourners
+
+Faisal no. 334, pp. 327–329, has «تنعى أعاليه أسافله», «غلائله», and «قليلاً ما نزايله». Beirut, pp. 363–365, also reads غلائله but gives نزاوله at 32. Al-Maqqari, *Nafh al-tib*, VI, p. 329, has «مسلّبة حلائله», with wives in mourning. The difference is retained in the main explanation. [Faisal](https://archive.org/details/0017pdf_202002/page/n367/mode/1up) · [Beirut](https://archive.org/details/3192pdf_202001/page/n362/mode/1up) · [Al-Maqqari](https://shamela.ws/book/1002/3501)

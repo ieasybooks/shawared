@@ -51,3 +51,7 @@ Every final half was transcribed separately and compared with its Arabic text. 5
 | 24.2 | «الحشا» → «الحشايش» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 25.2 | «رشا» → «رشدا» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 26.2 | «حرس» → «حرسه» | The complete half matches Cohere in the continuous transcription. |
+
+## Bilingual editorial review
+
+The diwan’s «حلّه عن مكنس» has the lover’s heart taking the place of the gazelle’s shelter. At 6–7 al-Maqqari gives «كلما أشكوه وجداً بسما» and «مأتما … في عرس». The hills flourish on the very rain that resembles the lover’s tears. At 17 both recensions place the two sura names beside the smile and the turning away. At 21 the diwan has «ينبت الورد بغرسي» and al-Maqqari «يطلع البدر عليه كلما». Both continue «ذلك الورد على المغترس». At 26–27 glances guarding the beloved lead into the plea to the one who took the heart as spoils. [Ibn Sahl, diwan, no. 132](https://dawawin.ir/ar/ابن-سهل-الأندلسي/132/) · [Nafh al-tib, VII, p. 61](https://shamela.ws/book/1002/3746) · [p. 62](https://shamela.ws/book/1002/3747)

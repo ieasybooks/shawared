@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Call on Afra', Your Companions Have Set Out",
-  "intro": "Umar ibn Abi Rabi'a sends a companion to ask after Afra' before the party leaves. The freshness of her smile occasions a sequence of comparisons drawn from rainwater, perfume and wine. At the point of parting Afra' gets the final word and addresses Umar by name.",
+  "title": "Call on Afra' If Your Companions Set Out Early",
+  "intro": "Umar ibn Abi Rabi'a asks a companion to call on Afra' if the party sets out early. He imagines wine, rainwater and spices on her lips. At the parting she calls him by name.",
   "abyat": {
     "1": {
       "translation": [
-        "Call on Afra' now your companions are up early.",
+        "Call on Afra' if your companions set out early.",
         "Ask them whether there is still hope of seeing her today."
       ],
-      "sharh": "The party’s early departure gives the enquiry a time limit. The whole poem grows from the wish for a visit."
+      "sharh": "If his companions leave early, he wants his friend to stop at her house and find out whether he can see her today."
     },
     "2": {
       "translation": [
@@ -39,14 +39,14 @@
         "She smiles to show fine-edged teeth, sweet as honey,",
         "set slightly apart, gleaming with delicate ridges."
       ],
-      "sharh": "The physical detail of the teeth supplies a bridge from visible beauty to imagined taste."
+      "sharh": "Her smile shows him the bright edges of her teeth and the little spaces between them. He imagines the sweetness of honey."
     },
     "6": {
       "translation": [
-        "When I visit after dark her mouth is like",
+        "When you come to her by night, her mouth is like",
         "wine from Baysan or a vintage aged at Jadar,"
       ],
-      "sharh": "The two place names give the imagined vintage a particular provenance."
+      "sharh": "Umar asks you to imagine coming to Afra' at night. To him her mouth tastes like wine from Baysan or wine aged at Jadar."
     },
     "7": {
       "translation": [
@@ -57,17 +57,17 @@
     },
     "8": {
       "translation": [
-        "Dark ambergris ground fine is mixed in,",
-        "with ginger and sweet boughs stirred at dawn."
+        "Dark, finely ground ambergris is mixed in,",
+        "with ginger and the scent of rand trees stirred before dawn."
       ],
-      "sharh": "Ambergris and spice deepen the sensation, then a tree releases its scent into the early air."
+      "sharh": "The imagined drink smells of ground ambergris, ginger and a fragrant tree whose scent rises before daybreak."
     },
     "9": {
       "translation": [
-        "Dark-eyed, round of calf, a full-grown beauty,",
-        "with no excess of height or shortness in her form."
+        "Dark-eyed, with rounded calves and a full, soft figure,",
+        "she is neither too tall nor too short."
       ],
-      "sharh": "After an elaborate imagined drink, the gaze returns to the proportion of the whole figure."
+      "sharh": "He pictures her dark eyes, rounded calves and full figure. To his eye she is just the right height."
     },
     "10": {
       "translation": [

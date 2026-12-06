@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Did Your Eyes Deceive You, or Did You See at Wasit",
-  "intro": "Al-Sukkari introduces this ode as al-Akhtal's praise of his own people and satire on Jarir. A glimpse of al-Rabab at daybreak sets off a series of doubts about love before the speaker appeals to what she knows of his clan's hospitality. The horses of Taghlib carry the account of tribal encounters, first in their scarred bodies and then in the traces they leave elsewhere. The closing attack puts Jarir's father on a balance against the great men of Darim.",
+  "intro": "In the last dark before dawn at Wasit, al-Akhtal thinks he sees al-Rabab. Her affection may be uncertain, but he can appeal to something she knows about his people, Taghlib. In winter they feed their guest before their own children. He follows their horses from one encounter to another until his taunt reaches Jarir. The scales in which he once weighed judgement against desire now weigh Jarir’s father against the men of Darim.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "She crossed your path at al-Abalikh after",
         "breaking off affection and all contact at Abraq."
       ],
-      "sharh": "The two place names hold two different moments. The woman ended the relationship in one place, and her image can still intercept him somewhere else."
+      "sharh": "He sees her beside the Balikh after the breach at Abraq. The Arabic plural evokes different reaches of the same river near al-Raqqa."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "From their passing fancies they stretch towards young desire",
         "a long cord with which to catch the wayward."
       ],
-      "sharh": "What begins as a passing inclination extends far enough to become a snare. The adjective “long” is held until the end, stretching the cord through the line."
+      "sharh": "The women’s heedless flirtation becomes a cord stretched towards men in the grip of desire. Its length comes last in the line, just when the lover is caught."
     },
     "5": {
       "translation": [
@@ -179,7 +179,7 @@
         "They entered Shaqiq's very house",
         "and saw the mole upon Nadra's leg."
       ],
-      "sharh": "A private bodily mark stands for the loss of a household's privacy. It is a taunt about what the invaders could see, offered in the impossible form of testimony from their horses."
+      "sharh": "Shaqiq belonged to Banu Kuz of Dabba. The horses enter his house and see a mole on Nadra’s leg. Even the animals, al-Akhtal boasts, can now see what the household kept private."
     },
     "26": {
       "translation": [
@@ -249,7 +249,7 @@
         "They pass over Kahil's corpse, stripped bare,",
         "and Ibn al-Muhazzam, whom they have left abased."
       ],
-      "sharh": "Two names replace the collective enemy. Returning to a stripped corpse makes humiliation outlast the fighting, as does the final term for the second man's condition."
+      "sharh": "Al-Akhtal names two men of Qays who died in the fighting. The note on Ibn al-Muhazzam finds a further humiliation in the failure of his people to avenge him."
     },
     "36": {
       "translation": [
@@ -333,14 +333,14 @@
         "while the Wallow's son holds back his donkeys,",
         "driven off like a stray she-camel, tasting no moisture."
       ],
-      "sharh": "Jarir cannot secure even a drink for his donkeys. His mother's insulting nickname evokes a place where animals roll, and his animals share the fate of a stranger's camel driven away from the herd."
+      "sharh": "Darim gets to share out the water. Jarir has so little standing, in the poet’s taunt, that he watches his donkeys go thirsty. They are chased off just as a strange she-camel is driven away from another herd’s water."
     }
   },
   "words": {
     "1.1.5": {
       "word": "بِواسِطٍ",
       "head": "واسِط",
-      "meaning": "Wasit, a place by the Euphrates in al-Akhtal's poetry where he sees the apparition."
+      "meaning": "Wasit, the village that al-Baghdadi places west of the Euphrates, opposite al-Raqqa. He glimpses al-Rabab there."
     },
     "1.2.1": {
       "word": "غَلَسَ",
@@ -356,7 +356,7 @@
     "2.1.3": {
       "word": "بِالأَبالِخِ",
       "head": "الأَبالِخ",
-      "meaning": "Al-Abalikh, the place of the renewed encounter in the love prelude."
+      "meaning": "Reaches of the Balikh near al-Raqqa. The plural names different stretches of the river."
     },
     "2.2.2": {
       "word": "بِأَبرَقَ",
@@ -379,7 +379,7 @@
       "word": "هَفَواتِهِنَّ",
       "head": "هَفوَة",
       "root": "ه ف و",
-      "meaning": "Passing lapses or inclinations."
+      "meaning": "Their lapses or follies. Al-Sukkari glosses the word as their foolishness."
     },
     "4.2.1": {
       "word": "سَبَباً",
@@ -664,12 +664,12 @@
     "25.1.4": {
       "word": "شَقيقٍ",
       "head": "شَقيق",
-      "meaning": "Shaqiq, identified in the diwan's notes with Banu Dabba."
+      "meaning": "Shaqiq, a man of Banu Kuz of Dabba. Al-Sukkari places this intrusion on the day of al-Huraym."
     },
     "25.2.4": {
       "word": "نَضرَةَ",
       "head": "نَضرَة",
-      "meaning": "Nadra, Shaqiq's wife in the commentary. The mole on her leg is invoked to claim access to a private space."
+      "meaning": "Al-Sukkari identifies Nadra as Mansura, Shaqiq’s wife. The editor also records an account in which she was his daughter and the sister of Amir ibn Shaqiq."
     },
     "26.1.1-2": {
       "word": "وَبَنو غُدانَةَ",
@@ -810,7 +810,7 @@
       "word": "مُذالا",
       "head": "مُذال",
       "root": "ذ ي ل",
-      "meaning": "Abased or treated with contempt."
+      "meaning": "Left in dishonour. The editor explains that his people had still to avenge him."
     },
     "36.2.2": {
       "word": "فَلَّهُمُ",
@@ -904,7 +904,7 @@
       "word": "عِفَواتِهِ",
       "head": "عَفوَة",
       "root": "ع ف و",
-      "meaning": "The first, clear draughts from the water supply."
+      "meaning": "The abundant, clear water. They claim first access to the best of it."
     },
     "46.2.3": {
       "word": "سِجالا",

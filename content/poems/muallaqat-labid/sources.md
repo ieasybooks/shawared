@@ -165,3 +165,35 @@ These are equal-token candidates scored within the same word interval. They cann
 | 78.2 | 730.89–731.89 | «جَسّامُها» -17.94; «جَشّامُها» -21.45 |
 | 79.2 | 737.03–737.83 | «وَمُغَدمِرٌ» -17.98; «وَمُغَذمِرٌ» -25.53 |
 | 86.1 | 802.23–802.89 | «أُفضِعَت» -24.75; «أُفظِعَت» -27.72 |
+
+### The empty camp in the rain, 1–11
+
+Al-Tabrizi p. 133 prints «فعلا فروع الأيهقان» and p. 134 explains how floods expose the old traces. P. 135 gives the renewed dark marks of the tattoo. The rain allows the listener to see two things at once, the abandoned home and the feeding and calving animals now at home there. [Edition, p. 133](https://shamela.ws/book/37488/132) · [Edition, p. 134](https://shamela.ws/book/37488/133) · [Edition, p. 135](https://shamela.ws/book/37488/134)
+
+### The departing women and the severed tie, 12–24
+
+On p. 137 the covers are «ثياب» in one reading of قطن, while others take the word as the company. P. 140 gives both «ولخير واصل خلة» and «ولشر واصل خلة». State how reclining litters protect the women and why the two judgements on breaking ties differ. [Edition, p. 137](https://shamela.ws/book/37488/136) · [Edition, p. 140](https://shamela.ws/book/37488/139) · [Edition, p. 141](https://shamela.ws/book/37488/140)
+
+Al-Tabrizi pp. 140–141 has «خير الواصلين من صرم من قطعه». The reciter sings «ولشرّ», as in al-Zawzani.
+
+### The two wild asses, 25–35
+
+Al-Tabrizi p. 145 quotes al-Asma’i «جعل الشتاء كله جمادى» and Abu Ubayda «جمادى تمام ستة». They have enough fresh growth to do without water, «اكتفيا بالرطب». On p. 149 the spring is surrounded by rushes «حُفّت بالقصب». The counting of the months stays on screen because it changes the span of the animals’ fast. The dust and smoke lead the listener towards the pool. [Edition, p. 145](https://shamela.ws/book/37488/144) · [Edition, p. 147](https://shamela.ws/book/37488/146) · [Edition, p. 149](https://shamela.ws/book/37488/148)
+
+### The wild cow and her calf, 36–52
+
+Al-Tabrizi p. 150 explains «بقرة وحشية مسبوعة أكل السبع ولدها». The p. 152 cow spends the night «بعد فقدها ولدها ممطورة». At p. 155 the drying udder belongs to a cow deprived of suckling her calf. Keep the mother, her lost calf, the wolves and the hunters’ two dogs separate as the scene changes. [Edition, p. 150](https://shamela.ws/book/37488/149) · [Edition, p. 152](https://shamela.ws/book/37488/151) · [Edition, p. 155](https://shamela.ws/book/37488/154) · [Edition, p. 157](https://shamela.ws/book/37488/156)
+
+Al-Tabrizi p. 159 «وسخام: اسم كلب» identifies the male hound. The cow turns to charge in 50.
+
+### The rider’s purpose, drink and watch, 53–69
+
+Al-Tabrizi follows the conclusion of the cow story with «فبتلك» and the resumption of his own journey. The watch ends when the sun puts «يداً في كافر», a hand into the darkness. Identify which rider and animal the speaker has returned to, then shorten the evening and morning actions. [Edition, p. 158](https://shamela.ws/book/37488/157) · [Edition, p. 161](https://shamela.ws/book/37488/160) · [Edition, p. 164](https://shamela.ws/book/37488/163) · [Edition, p. 166](https://shamela.ws/book/37488/165)
+
+### Counsel, guests and winter food, 70–77
+
+Al-Tabrizi at p. 170 gives «بذلت لجيران الجميع لحامها» and sets Tabala’s greenery beside the guests’ welcome. Pp. 171–172 explain that the great bowls are filled «في الشتاء ووقت الجهد». Restore people and food to the centre of the descriptions of abundance. [Edition, p. 168](https://shamela.ws/book/37488/167) · [Edition, p. 170](https://shamela.ws/book/37488/169) · [Edition, p. 171](https://shamela.ws/book/37488/170)
+
+### The claims of his people, 78–88
+
+Al-Tabrizi p. 172 calls the trusted arbiter «الذي ينقص قوماً ويعطي قوماً بتدبير». Ibn al-Anbari p. 592 attributes «يعطي العشيرة حقها وحقيقها» to al-Asma’i’s recension. Al-Tabrizi p. 175 retains the double interpretation of the envious man’s delay. The tribe can entrust its rights to a leader who makes concessions. A second explanation has him surrendering his own share. [Edition, p. 172](https://shamela.ws/book/37488/171) · [Edition, p. 175](https://shamela.ws/book/37488/174) · [Edition, p. Ibn al-Anbari, p. 592](https://shamela.ws/book/124335/583)

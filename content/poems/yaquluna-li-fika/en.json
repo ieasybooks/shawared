@@ -4,13 +4,13 @@
     "name": "Shawared"
   },
   "title": "They tell me I am withdrawn",
-  "intro": "Al-Qadi Abu al-Hasan al-Jurjani defends his refusal to accept humiliation, treating self-respect as part of his duty to learning. Lightning, water and cultivation test the promise of material gain before he turns to scholars who cheapen knowledge through greed. Abd al-Rahman al-Saeed performs ten bayts in the order found in Shadharat al-Dhahab; Tarikh Dimashq preserves a longer version in another order. This selection presents his argument for a scholar’s independence.",
+  "intro": "People reproach the judge Abu al-Hasan al-Jurjani for keeping his distance. He answers by asking what a scholar stands to lose if he spends his life courting favour. Abd al-Rahman al-Saeed recites ten verses in the order preserved in Shadharat al-Dhahab. A longer version appears in the History of Damascus.",
   "abyat": {
     "1": {
-      "sharh": "They call his reserve unsociable, but he understands it as refusal to submit to humiliation. The opening sets other people's judgement against his own account of his conduct.",
+      "sharh": "People take him for unsociable. What he avoids is having to stand before others on humiliating terms.",
       "translation": [
-        "They tell me, “You are withdrawn”; yet all they see",
-        "is a man who holds back from humiliation."
+        "They tell me, “You keep to yourself.” All they saw",
+        "was a man who drew back from humiliation."
       ]
     },
     "2": {
@@ -37,15 +37,15 @@
     "5": {
       "sharh": "Knowledge becomes a ladder to whatever advantage appears. He treats that use of learning as a failure to honour the thing he has studied.",
       "translation": [
-        "I have not honoured learning if, whenever",
-        "desire appears, I make it my ladder."
+        "I have not done learning justice if, whenever",
+        "some prize comes in sight, I make learning my ladder."
       ]
     },
     "6": {
       "sharh": "The watering place stands for an opportunity to gain support. He sees it clearly but would rather endure need than drink on humiliating terms.",
       "translation": [
-        "When told, “Here is water,” I answer, “I see it;",
-        "but a free person's soul can bear thirst.”"
+        "When they say, “Here is water,” I reply, “I see it.",
+        "A free spirit can bear thirst.”"
       ]
     },
     "7": {
@@ -56,7 +56,7 @@
       ]
     },
     "8": {
-      "sharh": "Learning is a crop planted with labour. If humiliation is its harvest, he argues, ignorance would have been the more prudent choice; the target is learning sold cheaply.",
+      "sharh": "After all the work of planting, humiliation would be a bitter harvest. On those terms he would have done better to remain ignorant.",
       "translation": [
         "Must I toil at planting it, then harvest humiliation?",
         "Then choosing ignorance would have been wiser."
@@ -70,10 +70,10 @@
       ]
     },
     "10": {
-      "sharh": "Learning is personified with a face, stained by greed until it grows grim. The ending turns the defence of personal independence into criticism of the scholarly community.",
+      "sharh": "He gives learning a face that greed has stained and made to scowl. It is the scholars themselves who brought it to this pass.",
       "translation": [
-        "But they debased it; it fell low, and they stained",
-        "its face with greed until it grew grim."
+        "But they debased it until it fell low. They stained",
+        "its face with greed until it scowled."
       ]
     }
   },
@@ -82,7 +82,7 @@
       "word": "اِنقِباضٌ",
       "head": "اِنقِباض",
       "root": "ق ب ض",
-      "meaning": "Reserve or reluctance to mix with people; not a medical diagnosis here."
+      "meaning": "Reserve, keeping one’s distance in company."
     },
     "1.2.6": {
       "word": "أَحجَما",

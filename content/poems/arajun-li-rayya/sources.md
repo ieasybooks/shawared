@@ -167,3 +167,7 @@ Higher scores fit better. Candidates use the same word count and interval, with 
 | 37 | كالغيث ما ينفك يعتقد الثرى *** خلف لمعظم مزنه وتجاهو | كالغيث ما ينفك يعتقد الثرى خلف لمعظم مزنه وتجاهه |
 
 The final edition has 37 individual explanations in each language, 74 English half-translations and 101 paired lexical notes with exact live-text spans. Scoped content and house-style checks pass; audio upload remains a batch publication step.
+
+## Listening edition review
+
+Al-Sayrafi’s heading names «صاعد بن مخلد» and Abu Isa and says «ويرجح تأريخها إلى سنة ٢٧٠». At 5 the note reads «استعبرت: جرت عبراتها». At 14 «تُخبَر» becomes «تَخبُر». The variants «عيون الحاسدين» (15), «ضيف لمذحج» (22) and «حتى يدبر دينه» (32) are in the apparatus. At 31 p. 2406 records «لسماعها» and glosses «الأواه» as one who sighs from pity and tenderness. It supplies no secure gloss for «مؤثّراً». [p. 2401](https://archive.org/details/20230507_20230507_1209/page/n2465/mode/1up) · [p. 2402](https://archive.org/details/20230507_20230507_1209/page/n2466/mode/1up) · [p. 2403](https://archive.org/details/20230507_20230507_1209/page/n2467/mode/1up) · [p. 2404](https://archive.org/details/20230507_20230507_1209/page/n2468/mode/1up) · [p. 2405](https://archive.org/details/20230507_20230507_1209/page/n2469/mode/1up) · [p. 2406](https://archive.org/details/20230507_20230507_1209/page/n2470/mode/1up)

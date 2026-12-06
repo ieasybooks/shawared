@@ -4,7 +4,7 @@
     "name": "Abd al-Razzaq al-Badr's commentary and the Sunna College text, collated with the recording"
   },
   "title": "The Hundred-Bayt Life of the Noblest of Creation",
-  "intro": "Ibn Abi al-Izz al-Hanafi recounts the Prophet's life in one hundred bayts of rajaz, from birth through the mission, migration and Medinan years to death and burial. Abd al-Razzaq al-Badr's commentary examines disputed dates and totals against hadith and biographical sources; this edition distinguishes the poem's choices from historical agreement. Khalid al-Sharafi performs all one hundred bayts, reversing the printed halves of bayt 68 in agreement with his recording card. The rhyme changes from couplet to couplet, and the concise narrative and numerical framework support memorisation.",
+  "intro": "Ibn Abi al-Izz tells the Prophet’s life in a hundred short rhyming couplets. In Mecca he dates events by the Prophet’s age. In Medina he counts the years from the migration. Sometimes he gives two accounts side by side, from the date of birth to the length of the final illness. Khalid al-Sharafi recites all hundred verses.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "His birth was on the tenth of the honoured month,",
         "Rabi' al-Awwal, in the Year of the Elephant."
       ],
-      "sharh": "This is the first of two dates the poem presents for the birth. The day within Rabi' al-Awwal is disputed in the biographical tradition; the next bayt gives the better-known alternative."
+      "sharh": "Ibn Abi al-Izz gives two dates for the birth. He starts with the tenth of Rabi al-Awwal and gives the better-known twelfth in the next verse."
     },
     "4": {
       "translation": [
@@ -134,17 +134,17 @@
     },
     "19": {
       "translation": [
-        "They all tasted death during his lifetime;",
-        "Fatima followed him by half a year."
+        "His children tasted death in his lifetime,",
+        "save Fatima, who followed him half a year later."
       ],
-      "sharh": "The second half qualifies the first: Fatima is the exception, surviving her father by about six months. Reading the halves together prevents the opening generalisation from becoming misleading."
+      "sharh": "Fatima is the exception to the opening words. She outlived her father by about six months."
     },
     "20": {
       "translation": [
         "At thirty-five he attended",
         "the rebuilding of God's House after its decay."
       ],
-      "sharh": "The rebuilding of the Ka'ba is placed before the prophetic mission. This prepares for the arbitration over the Black Stone described next."
+      "sharh": "At thirty-five he was present when the worn fabric of the Kaba was rebuilt. The next verse tells how the people turned to him over the placing of the Black Stone."
     },
     "21": {
       "translation": [
@@ -256,7 +256,7 @@
         "he was taken by night, and the prayers were prescribed:",
         "five for fifty, as the account preserves."
       ],
-      "sharh": "The five prayers retain the reward of fifty in the traditional account of their prescription. The preceding age gives one proposed date for the Night Journey, whose precise chronology is disputed."
+      "sharh": "The night journey brings the account to the five daily prayers. “Five for fifty” gives both the number performed and the reward ascribed to them."
     },
     "37": {
       "translation": [
@@ -291,14 +291,14 @@
         "on a Monday; he remained there",
         "ten full years, whose story we shall tell."
       ],
-      "sharh": "The account closes its arrival notice and announces ten years in Medina. From here the years normally refer to the Hijri sequence rather than the Prophet's age."
+      "sharh": "He arrived in Medina on a Monday at the age of fifty-three. The poet now has ten years to tell and begins numbering them from the migration."
     },
     "42": {
       "translation": [
         "In the first year he completed the resident's prayer,",
         "after leading Friday worship—hear my account."
       ],
-      "sharh": "The “completion” concerns the four-unit resident prayers. It does not turn every prayer into four units; the verse also recalls the early Friday gathering."
+      "sharh": "Here “completed” refers to the prayers that came to have four units for someone at home. The poet places the change after the first Friday prayer."
     },
     "43": {
       "translation": [
@@ -459,7 +459,7 @@
         "Then Banu Qurayza; there is disagreement",
         "over both; at Dhat al-Riqa' there became known—"
       ],
-      "sharh": "“Both” refers to the Confederates and Banu Qurayza. The account then turns to Dhat al-Riqa' and the form of prayer explained in the next bayt, another event with disputed dating."
+      "sharh": "“Both” means the Confederates and Banu Qurayza. The poet puts the events together and acknowledges disagreement about their date."
     },
     "66": {
       "translation": [
@@ -515,7 +515,7 @@
         "When pilgrimage became obligatory is disputed; hear it.",
         "Khaybar was conquered in the seventh year."
       ],
-      "sharh": "The first half explicitly acknowledges disagreement over the date of the pilgrimage obligation. The second moves to Khaybar in the seventh year."
+      "sharh": "The disputed date is when pilgrimage became obligatory. The poet then gives a separate date, the seventh year, for Khaybar."
     },
     "74": {
       "translation": [
@@ -529,7 +529,7 @@
         "Then he contracted marriage with Umm Habiba;",
         "the Negus paid her dower on his behalf."
       ],
-      "sharh": "Umm Habiba is in Abyssinia when the marriage is arranged. The Negus provides the dower on the Prophet's behalf, not as her prospective husband."
+      "sharh": "Umm Habiba was still in Abyssinia. The Negus, its ruler, paid the bride gift on the Prophet’s behalf."
     },
     "76": {
       "translation": [
@@ -613,7 +613,7 @@
         "Then he marched to Tabuk in the ninth year;",
         "he demolished the Mosque of Harm, removing its harm."
       ],
-      "sharh": "The demolition follows the return from Tabuk. Al-Badr explains “removing it” as removing the harm for which the building was established; the verse describes the Prophet ordering its demolition, not the building's founder demolishing his own work."
+      "sharh": "After Tabuk the poet recalls the demolition of the Mosque of Harm. The last word says that the Prophet removed the harm for which it had been built."
     },
     "88": {
       "translation": [
@@ -690,7 +690,7 @@
         "His illness lasted two fifths of a month;",
         "or, some say, a third plus a fifth—take note."
       ],
-      "sharh": "With a conventional thirty-day month, two fifths means twelve days, while a third plus a fifth means sixteen. These are alternative reports, not fractions to combine into one total."
+      "sharh": "Take a month of thirty days. Two fifths gives twelve days. A third and a fifth together give sixteen. The poet offers these as two accounts of the length of the illness."
     },
     "99": {
       "translation": [
@@ -931,7 +931,7 @@
       "word": "دَثَر",
       "head": "دَثَرَ",
       "root": "د ث ر",
-      "meaning": "Decayed or fell into ruin. Print and the card separate an dathara; the transcribers merge it as indathara. The connected sound does not settle the distinction."
+      "meaning": "Fell into ruin. The joined words can also sound like اندثر, which gives the same sense of a building fallen into decay."
     },
     "21.2.4-5": {
       "word": "الحَجَرِ الأَسوَدِ",
@@ -1072,7 +1072,246 @@
       "word": "كَمُلَت",
       "head": "كَمُلَ",
       "root": "ك م ل",
-      "meaning": "Were completed. Both transcribers and the recording card support the verb; both editions instead have an adjective meaning “complete”."
+      "meaning": "Were completed. Another version describes the ten years as “complete”."
+    },
+    "68.2.1": {
+      "word": "الإِفكُ",
+      "head": "الإِفك",
+      "root": "أ ف ك",
+      "meaning": "The slander against A'isha, answered by the verses declaring her innocence in Surat al-Nur."
+    },
+    "68.2.3": {
+      "word": "غَزوِ",
+      "head": "غَزو",
+      "root": "غ ز و",
+      "meaning": "A military expedition. The performance agrees with al-Badr's ghazw, while another reading has ghazwa. The reciter performs this half before the printed first half."
+    },
+    "68.2.4-5": {
+      "word": "بَني المُصطَلِقِ",
+      "head": "بَنو المُصطَلِق",
+      "meaning": "Banu al-Mustaliq: a branch of Khuza'a, associated with the expedition at al-Muraysi'."
+    },
+    "69.1.1-2": {
+      "word": "وَدومَةُ الجَندَلِ",
+      "head": "دومَة الجَندَل",
+      "meaning": "Dumat al-Jandal: a town in al-Jawf in northern Arabia."
+    },
+    "69.1.3": {
+      "word": "قيلَ",
+      "head": "قيلَ",
+      "root": "ق و ل",
+      "meaning": "It is said. The performance and its card have this wording; both editions have “before”, placing Dumat al-Jandal before Banu al-Mustaliq."
+    },
+    "69.2.2-3": {
+      "word": "اِبنَةِ الحارِثِ",
+      "head": "اِبنَة الحارِث",
+      "meaning": "Juwayriya bint al-Harith: the Prophet's wife from Banu al-Mustaliq."
+    },
+    "70.1.2": {
+      "word": "رَيحانَةَ",
+      "head": "رَيحانَة",
+      "meaning": "Rayhana bint Zayd. The poem follows an account of marriage; al-Badr also reports, and follows Ibn al-Qayyim in preferring, the account that she remained an enslaved concubine."
+    },
+    "70.2.2-3": {
+      "word": "بَنو لِحيانَ",
+      "head": "بَنو لِحيان",
+      "meaning": "Banu Lihyan: a tribe of Hudhayl, whose expedition is placed in the sixth year."
+    },
+    "71.1.2": {
+      "word": "اِستِسقاؤُهُ",
+      "head": "اِستِسقاء",
+      "root": "س ق ي",
+      "meaning": "Prayer asking for rain."
+    },
+    "71.1.3-4": {
+      "word": "وَذو قَرَد",
+      "head": "ذو قَرَد",
+      "meaning": "Dhu Qarad: the site of an expedition following a raid on the Prophet's camels near Medina."
+    },
+    "71.2.3": {
+      "word": "عُمرَتِهِ",
+      "head": "عُمرَة",
+      "root": "ع م ر",
+      "meaning": "The lesser pilgrimage sought at al-Hudaybiyya, when access to Mecca was prevented that year."
+    },
+    "72.1.1-2": {
+      "word": "وَبَيعَةُ الرِّضوانِ",
+      "head": "بَيعَة الرِّضوان",
+      "meaning": "The Pledge of Good Pleasure beneath the tree at al-Hudaybiyya, recalled in Surat al-Fath."
+    },
+    "72.1.3": {
+      "word": "أَوَّلُ",
+      "head": "أَوَّل",
+      "root": "أ و ل",
+      "meaning": "Before the conclusion of the al-Hudaybiyya settlement in al-Badr's explanation. The Sunna College text instead has “after”, changing the temporal link."
+    },
+    "73.1.3": {
+      "word": "بِخُلفٍ",
+      "head": "خُلف",
+      "root": "خ ل ف",
+      "meaning": "Scholars give different dates for the year pilgrimage became obligatory."
+    },
+    "73.2.3": {
+      "word": "خَيبَرٍ",
+      "head": "خَيبَر",
+      "meaning": "Khaybar: an oasis and fortified settlements north of Medina, conquered in the seventh year in this account."
+    },
+    "74.1.3-4": {
+      "word": "الحُمُرِ الأَهلِيَّة",
+      "head": "الحُمُر الأَهلِيَّة",
+      "meaning": "Domestic donkeys, distinguished from wild asses."
+    },
+    "74.2.2-3": {
+      "word": "وَمُتعَةِ النِّسا",
+      "head": "مُتعَة النِّساء",
+      "meaning": "Mut'a: a marriage contract for a fixed term. Nisa' is shortened by dropping its final hamza for the metre."
+    },
+    "74.2.4": {
+      "word": "الرَّدِيَّة",
+      "head": "الرَّدِيّ",
+      "root": "ر د أ",
+      "meaning": "Bad or corrupt, from رَدُؤَ. This is the poet’s description of temporary marriage. The d can sound like a w in the recitation."
+    },
+    "75.1.3-4": {
+      "word": "أُمِّ حَبيبَةَ",
+      "head": "أُمّ حَبيبَة",
+      "meaning": "Umm Habiba: Ramla bint Abi Sufyan, whose marriage was arranged while she was in Abyssinia."
+    },
+    "75.2.3": {
+      "word": "النَّجاشِيُّ",
+      "head": "النَّجاشِيّ",
+      "meaning": "The Negus: the title of the Abyssinian king who sheltered the emigrants and paid the dower on the Prophet's behalf."
+    },
+    "75.2.4": {
+      "word": "نَقَد",
+      "head": "نَقَدَ",
+      "root": "ن ق د",
+      "meaning": "Paid, here providing the dower."
+    },
+    "76.1.1": {
+      "word": "وَسُمَّ",
+      "head": "سُمَّ",
+      "root": "س م م",
+      "meaning": "Was poisoned through food, referring to the poisoned sheep at Khaybar."
+    },
+    "76.2.3": {
+      "word": "صَفِيَّةً",
+      "head": "صَفِيَّة",
+      "meaning": "Safiyya bint Huyayy, whom al-Badr describes as freed and married by the Prophet after Khaybar."
+    },
+    "76.2.4": {
+      "word": "صَفِيَّة",
+      "head": "صَفِيَّة",
+      "root": "ص ف و",
+      "meaning": "A chosen intimate, playing on the preceding personal name Safiyya."
+    },
+    "77.1.2": {
+      "word": "أَتَت",
+      "head": "أَتى",
+      "root": "أ ت ي",
+      "meaning": "She arrived: the pronoun returns to Umm Habiba coming from Abyssinia, rather than Safiyya."
+    },
+    "77.2.2": {
+      "word": "مَيمونَةَ",
+      "head": "مَيمونَة",
+      "meaning": "Maymuna bint al-Harith al-Hilaliyya, last in the poem's sequence of marriage contracts."
+    },
+    "78.1.3-4": {
+      "word": "أَبي هُرَيرَة",
+      "head": "أَبو هُرَيرَة",
+      "meaning": "Abu Hurayra: the companion known for transmitting hadith, who arrived around the time of Khaybar."
+    },
+    "78.2.2-3": {
+      "word": "عُمرَةُ القَضا",
+      "head": "عُمرَة القَضاء",
+      "meaning": "The lesser pilgrimage performed the year after al-Hudaybiyya. The final hamza of qada' is shortened for the metre."
+    },
+    "79.1.3-4": {
+      "word": "مُحَرَّمِ المُحَرَّمِ",
+      "head": "مُحَرَّم",
+      "root": "ح ر م",
+      "meaning": "Muharram, the first month of the Islamic year, is also one of its sacred months."
+    },
+    "79.2.3": {
+      "word": "المُلوكِ",
+      "head": "مَلِك",
+      "root": "م ل ك",
+      "meaning": "The rulers to whom the envoys carried letters of invitation."
+    },
+    "80.1.2-3": {
+      "word": "مارِيَةُ القِبطِيَّة",
+      "head": "مارِيَة القِبطِيَّة",
+      "meaning": "Mariya the Copt: Ibrahim's mother, sent from Egypt by al-Muqawqis as an enslaved woman in the biographical accounts."
+    },
+    "80.2.4": {
+      "word": "السَّرِيَّة",
+      "head": "السَّرِيَّة",
+      "root": "س ر ي",
+      "meaning": "Sariyya: a military detachment commanded by one of his companions; Mu'ta is named next."
+    },
+    "81.1.1": {
+      "word": "لِمُؤتَةٍ",
+      "head": "مُؤتَة",
+      "meaning": "Mu'ta, a place in southern Syria in the historical sense of the region. The expedition in the preceding verse went there."
+    },
+    "81.2.4-5": {
+      "word": "البَلَدِ الحَرامِ",
+      "head": "البَلَد الحَرام",
+      "meaning": "The Sacred City: Mecca."
+    },
+    "82.2.2": {
+      "word": "حُنَينٍ",
+      "head": "حُنَين",
+      "meaning": "Hunayn: the valley of the battle following the taking of Mecca in the eighth year."
+    },
+    "82.2.5": {
+      "word": "الطّائِفِ",
+      "head": "الطّائِف",
+      "meaning": "Al-Ta'if: the city besieged after Hunayn."
+    },
+    "83.1.3-4": {
+      "word": "ذي القَعدَةِ",
+      "head": "ذو القَعدَة",
+      "meaning": "Dhu al-Qa'da: the eleventh lunar month."
+    },
+    "83.2.2": {
+      "word": "الجِعِرّانَةِ",
+      "head": "الجِعِرّانَة",
+      "meaning": "Al-Ji'irrana: a place between Mecca and al-Ta'if where he stayed and began the lesser pilgrimage."
+    },
+    "85.1.2": {
+      "word": "نَوبَتَها",
+      "head": "نَوبَة",
+      "root": "ن و ب",
+      "meaning": "Her allotted turn or day in the division of time among the wives."
+    },
+    "85.1.3": {
+      "word": "لِعائِشَة",
+      "head": "عائِشَة",
+      "meaning": "A'isha bint Abi Bakr, to whom Sawda gave her allotted turn."
+    },
+    "85.2.5": {
+      "word": "عائِشَة",
+      "head": "عائِش",
+      "root": "ع ي ش",
+      "meaning": "Living, here describing Sawda. It repeats the sound of A'isha's name in the preceding half."
+    },
+    "86.1.2": {
+      "word": "المِنبَرُ",
+      "head": "المِنبَر",
+      "root": "ن ب ر",
+      "meaning": "Minbar: the raised pulpit used for sermons in the mosque."
+    },
+    "86.2.2": {
+      "word": "عَتّابٌ",
+      "head": "عَتّاب",
+      "meaning": "Attab ibn Asid: the governor of Mecca who led the pilgrimage in the year of the conquest, according to al-Badr."
+    },
+    "86.2.4": {
+      "word": "المَوقِفِ",
+      "head": "المَوقِف",
+      "root": "و ق ف",
+      "meaning": "The pilgrimage station of standing; its people are the pilgrims."
     },
     "42.1.4-5": {
       "word": "صَلاةَ الحَضَرِ",
@@ -1099,7 +1338,7 @@
     "44.2.6": {
       "word": "هَذي",
       "head": "هَذي",
-      "meaning": "This, a feminine demonstrative. Transcripts normalise it to hadhihi, while print and the card have hadhi; the compressed pronunciation is not decisive."
+      "meaning": "This year, the first year after the migration."
     },
     "46.1.2": {
       "word": "آخى",
@@ -1374,245 +1613,6 @@
       "head": "الحُسَين",
       "meaning": "Al-Husayn ibn Ali: Fatima's son and al-Hasan's brother."
     },
-    "68.2.1": {
-      "word": "الإِفكُ",
-      "head": "الإِفك",
-      "root": "أ ف ك",
-      "meaning": "The slander against A'isha, answered by the verses declaring her innocence in Surat al-Nur."
-    },
-    "68.2.3": {
-      "word": "غَزوِ",
-      "head": "غَزو",
-      "root": "غ ز و",
-      "meaning": "A military expedition. The performance agrees with al-Badr's ghazw, while another reading has ghazwa. The reciter performs this half before the printed first half."
-    },
-    "68.2.4-5": {
-      "word": "بَني المُصطَلِقِ",
-      "head": "بَنو المُصطَلِق",
-      "meaning": "Banu al-Mustaliq: a branch of Khuza'a, associated with the expedition at al-Muraysi'."
-    },
-    "69.1.1-2": {
-      "word": "وَدومَةُ الجَندَلِ",
-      "head": "دومَة الجَندَل",
-      "meaning": "Dumat al-Jandal: a town in al-Jawf in northern Arabia."
-    },
-    "69.1.3": {
-      "word": "قيلَ",
-      "head": "قيلَ",
-      "root": "ق و ل",
-      "meaning": "It is said. The performance and its card have this wording; both editions have “before”, placing Dumat al-Jandal before Banu al-Mustaliq."
-    },
-    "69.2.2-3": {
-      "word": "اِبنَةِ الحارِثِ",
-      "head": "اِبنَة الحارِث",
-      "meaning": "Juwayriya bint al-Harith: the Prophet's wife from Banu al-Mustaliq."
-    },
-    "70.1.2": {
-      "word": "رَيحانَةَ",
-      "head": "رَيحانَة",
-      "meaning": "Rayhana bint Zayd. The poem follows an account of marriage; al-Badr also reports, and follows Ibn al-Qayyim in preferring, the account that she remained an enslaved concubine."
-    },
-    "70.2.2-3": {
-      "word": "بَنو لِحيانَ",
-      "head": "بَنو لِحيان",
-      "meaning": "Banu Lihyan: a tribe of Hudhayl, whose expedition is placed in the sixth year."
-    },
-    "71.1.2": {
-      "word": "اِستِسقاؤُهُ",
-      "head": "اِستِسقاء",
-      "root": "س ق ي",
-      "meaning": "Prayer asking for rain."
-    },
-    "71.1.3-4": {
-      "word": "وَذو قَرَد",
-      "head": "ذو قَرَد",
-      "meaning": "Dhu Qarad: the site of an expedition following a raid on the Prophet's camels near Medina."
-    },
-    "71.2.3": {
-      "word": "عُمرَتِهِ",
-      "head": "عُمرَة",
-      "root": "ع م ر",
-      "meaning": "The lesser pilgrimage sought at al-Hudaybiyya, when access to Mecca was prevented that year."
-    },
-    "72.1.1-2": {
-      "word": "وَبَيعَةُ الرِّضوانِ",
-      "head": "بَيعَة الرِّضوان",
-      "meaning": "The Pledge of Good Pleasure beneath the tree at al-Hudaybiyya, recalled in Surat al-Fath."
-    },
-    "72.1.3": {
-      "word": "أَوَّلُ",
-      "head": "أَوَّل",
-      "root": "أ و ل",
-      "meaning": "Before the conclusion of the al-Hudaybiyya settlement in al-Badr's explanation. The Sunna College text instead has “after”, changing the temporal link."
-    },
-    "73.1.3": {
-      "word": "بِخُلفٍ",
-      "head": "خُلف",
-      "root": "خ ل ف",
-      "meaning": "With disagreement over the date of prescription. The card, independent phone trace and al-Badr's text support the initial b, despite the word scorer preferring its omission."
-    },
-    "73.2.3": {
-      "word": "خَيبَرٍ",
-      "head": "خَيبَر",
-      "meaning": "Khaybar: an oasis and fortified settlements north of Medina, conquered in the seventh year in this account."
-    },
-    "74.1.3-4": {
-      "word": "الحُمُرِ الأَهلِيَّة",
-      "head": "الحُمُر الأَهلِيَّة",
-      "meaning": "Domestic donkeys, distinguished from wild asses."
-    },
-    "74.2.2-3": {
-      "word": "وَمُتعَةِ النِّسا",
-      "head": "مُتعَة النِّساء",
-      "meaning": "Mut'a: a marriage contract for a fixed term. Nisa' is shortened by dropping its final hamza for the metre."
-    },
-    "74.2.4": {
-      "word": "الرَّدِيَّة",
-      "head": "الرَّدِيّ",
-      "root": "ر د ي",
-      "meaning": "Bad or corrupt. Both editions print d; the card appears to show w, and the transcripts and phone trace are unclear. The meaningful printed reading is retained with this uncertainty disclosed."
-    },
-    "75.1.3-4": {
-      "word": "أُمِّ حَبيبَةَ",
-      "head": "أُمّ حَبيبَة",
-      "meaning": "Umm Habiba: Ramla bint Abi Sufyan, whose marriage was arranged while she was in Abyssinia."
-    },
-    "75.2.3": {
-      "word": "النَّجاشِيُّ",
-      "head": "النَّجاشِيّ",
-      "meaning": "The Negus: the title of the Abyssinian king who sheltered the emigrants and paid the dower on the Prophet's behalf."
-    },
-    "75.2.4": {
-      "word": "نَقَد",
-      "head": "نَقَدَ",
-      "root": "ن ق د",
-      "meaning": "Paid, here providing the dower."
-    },
-    "76.1.1": {
-      "word": "وَسُمَّ",
-      "head": "سُمَّ",
-      "root": "س م م",
-      "meaning": "Was poisoned through food, referring to the poisoned sheep at Khaybar."
-    },
-    "76.2.3": {
-      "word": "صَفِيَّةً",
-      "head": "صَفِيَّة",
-      "meaning": "Safiyya bint Huyayy, whom al-Badr describes as freed and married by the Prophet after Khaybar."
-    },
-    "76.2.4": {
-      "word": "صَفِيَّة",
-      "head": "صَفِيَّة",
-      "root": "ص ف و",
-      "meaning": "A chosen intimate, playing on the preceding personal name Safiyya."
-    },
-    "77.1.2": {
-      "word": "أَتَت",
-      "head": "أَتى",
-      "root": "أ ت ي",
-      "meaning": "She arrived: the pronoun returns to Umm Habiba coming from Abyssinia, rather than Safiyya."
-    },
-    "77.2.2": {
-      "word": "مَيمونَةَ",
-      "head": "مَيمونَة",
-      "meaning": "Maymuna bint al-Harith al-Hilaliyya, last in the poem's sequence of marriage contracts."
-    },
-    "78.1.3-4": {
-      "word": "أَبي هُرَيرَة",
-      "head": "أَبو هُرَيرَة",
-      "meaning": "Abu Hurayra: the companion known for transmitting hadith, who arrived around the time of Khaybar."
-    },
-    "78.2.2-3": {
-      "word": "عُمرَةُ القَضا",
-      "head": "عُمرَة القَضاء",
-      "meaning": "The lesser pilgrimage performed the year after al-Hudaybiyya. The final hamza of qada' is shortened for the metre."
-    },
-    "79.1.3-4": {
-      "word": "مُحَرَّمِ المُحَرَّمِ",
-      "head": "مُحَرَّم",
-      "root": "ح ر م",
-      "meaning": "Muharram, the first month, described as sacred. The recording and card omit the first word's article, which both editions include."
-    },
-    "79.2.3": {
-      "word": "المُلوكِ",
-      "head": "مَلِك",
-      "root": "م ل ك",
-      "meaning": "The rulers to whom the envoys carried letters of invitation."
-    },
-    "80.1.2-3": {
-      "word": "مارِيَةُ القِبطِيَّة",
-      "head": "مارِيَة القِبطِيَّة",
-      "meaning": "Mariya the Copt: Ibrahim's mother, sent from Egypt by al-Muqawqis as an enslaved woman in the biographical accounts."
-    },
-    "80.2.4": {
-      "word": "السَّرِيَّة",
-      "head": "السَّرِيَّة",
-      "root": "س ر ي",
-      "meaning": "Sariyya: a military detachment commanded by one of his companions; Mu'ta is named next."
-    },
-    "81.1.1": {
-      "word": "لِمُؤتَةٍ",
-      "head": "مُؤتَة",
-      "meaning": "Mu'ta: the battlefield in southern al-Sham. The name takes tanwin as a poetic licence, supported by the narrow transcript and metre."
-    },
-    "81.2.4-5": {
-      "word": "البَلَدِ الحَرامِ",
-      "head": "البَلَد الحَرام",
-      "meaning": "The Sacred City: Mecca."
-    },
-    "82.2.2": {
-      "word": "حُنَينٍ",
-      "head": "حُنَين",
-      "meaning": "Hunayn: the valley of the battle following the taking of Mecca in the eighth year."
-    },
-    "82.2.5": {
-      "word": "الطّائِفِ",
-      "head": "الطّائِف",
-      "meaning": "Al-Ta'if: the city besieged after Hunayn."
-    },
-    "83.1.3-4": {
-      "word": "ذي القَعدَةِ",
-      "head": "ذو القَعدَة",
-      "meaning": "Dhu al-Qa'da: the eleventh lunar month."
-    },
-    "83.2.2": {
-      "word": "الجِعِرّانَةِ",
-      "head": "الجِعِرّانَة",
-      "meaning": "Al-Ji'irrana: a place between Mecca and al-Ta'if where he stayed and began the lesser pilgrimage."
-    },
-    "85.1.2": {
-      "word": "نَوبَتَها",
-      "head": "نَوبَة",
-      "root": "ن و ب",
-      "meaning": "Her allotted turn or day in the division of time among the wives."
-    },
-    "85.1.3": {
-      "word": "لِعائِشَة",
-      "head": "عائِشَة",
-      "meaning": "A'isha bint Abi Bakr, to whom Sawda gave her allotted turn."
-    },
-    "85.2.5": {
-      "word": "عائِشَة",
-      "head": "عائِش",
-      "root": "ع ي ش",
-      "meaning": "Living, here describing Sawda. It repeats the sound of A'isha's name in the preceding half."
-    },
-    "86.1.2": {
-      "word": "المِنبَرُ",
-      "head": "المِنبَر",
-      "root": "ن ب ر",
-      "meaning": "Minbar: the raised pulpit used for sermons in the mosque."
-    },
-    "86.2.2": {
-      "word": "عَتّابٌ",
-      "head": "عَتّاب",
-      "meaning": "Attab ibn Asid: the governor of Mecca who led the pilgrimage in the year of the conquest, according to al-Badr."
-    },
-    "86.2.4": {
-      "word": "المَوقِفِ",
-      "head": "المَوقِف",
-      "root": "و ق ف",
-      "meaning": "The pilgrimage station of standing; its people are the pilgrims."
-    },
     "87.1.2": {
       "word": "تَبوكَ",
       "head": "تَبوك",
@@ -1760,7 +1760,7 @@
       "word": "صِحابِهِ",
       "head": "صِحاب",
       "root": "ص ح ب",
-      "meaning": "His companions. The card has sihab, whereas both editions have ashab; transcripts alternate between ashab and sahb and do not settle vowel length alone."
+      "meaning": "His companions. Both صِحاب and أصحاب are plurals of the word for a companion."
     },
     "100.2.2": {
       "word": "وَآلِهِ",

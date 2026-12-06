@@ -43,3 +43,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 7.2 | missing «ه» | The half meets a short syllable or a divided word at its boundary. The edition supplies the division. |
 
 At the clip edges the isolated recogniser also reported 4.1 ends with «نا». At 4.1 the edge coincides with the final syllable of «كفينا», where the pronoun continues across the break. The full-track transcripts support the same phrase.
+
+## Reading the reversals
+
+Both the early printed diwan p. 198 and the critical edition’s zuhdiyyat p. 169 repeat ناعٍ / سيُنعى then باكٍ / سيُبكى. The first pair concerns the announcement, the second the mourning. The early printing gives the performed wording of 4, «إن شيئاً قد كفينا». The critical text names the subject of that assurance, «قد كفانا الرزق ربي». At 6 the person, as well as the secret, is within God’s sight. [Early diwan p. 198](https://archive.org/details/3215pdf1898/page/n199/mode/1up) · [Critical diwan pp. 169–170](https://archive.org/details/20211008_20211008_1501/page/n624/mode/1up)

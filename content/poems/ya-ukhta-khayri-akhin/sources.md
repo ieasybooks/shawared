@@ -73,3 +73,9 @@ The narrow column preserves the comparison-normalised transcript; the widened co
 | 41.2 | ولن تهي ارب الا الي ارب | ولن تها أرب إلا إلى أرب تخرم | The independent phones recover w-a-l-a-n-t-a-h-a before أرب, supporting ولا انتهى with elided wasl in connected speech. Full Cohere and both sources give that sequence. Neither the narrow distorted verb nor the widened extra closing word is retained. |
 
 Both language layers contain **44 individual explanations**, the English **88 half-translations**, and the paired word layers **98 exact, non-overlapping notes**. The integrity audit checks the current text and manifest signature, all **464 aligned words**, the eighty-eight timeline addresses, every note span, and byte equality for all eighty-eight narrow and twenty-eight widened clips. The house-style and scoped content checks pass with only the deferred upload warning. The mobile and desktop proofs of all sixteen wide-spaced halves were inspected and have no wraps. Research, full transcripts, candidate scores, phone traces, initial and final snapshots, and a complete `transcript.txt` are retained locally.
+
+## Notes on the explanations
+
+Muʿjiz dates Khawla’s death, the news reaching Iraq and the composition in Shaʿban. At 6 al-Wahidi describes the poet’s hope «أن يكون كذبا». At 31–32 Muʿjiz identifies both sisters, then specifies that time returned for the elder, «فعاد تاركها في طلب المتروكة». [Muʿjiz, p. 359](https://shamela.ws/book/753/359) · [Al-Wahidi, p. 303](https://shamela.ws/book/754/303) · [Muʿjiz, p. 361](https://shamela.ws/book/753/361).
+
+The two opinions at 42–43 concern whether the soul shares the body’s death. The commentaries attach different schools to these positions. The on-screen gloss gives the question as the poem states it. [Muʿjiz, p. 362](https://shamela.ws/book/753/362) · [Al-Wahidi, p. 305](https://shamela.ws/book/754/305).

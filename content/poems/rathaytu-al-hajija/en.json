@@ -11,7 +11,7 @@
         "I mourned the pilgrims, and my enemies said,",
         "“He reviled Ali and the Prophet’s household.”"
       ],
-      "sharh": "The pilgrims’ deaths occasioned an elegy. His opponents have given that poem a hostile reading."
+      "sharh": "His enemies heard his elegy for the pilgrims as an insult to Ali and the Prophet’s household. In al-Suli’s version they name the Prophet’s daughter, Fatima, alongside Ali."
     },
     "2": {
       "translation": [
@@ -51,9 +51,9 @@
     "7": {
       "translation": [
         "An ocean of knowledge, the vexation of opponents,",
-        "he wrestles down any fancy that challenges him."
+        "whenever he wrestles with them, he wins."
       ],
-      "sharh": "The wrestling image carries the portrait from physical courage into argument."
+      "sharh": "Ali’s learning is an ocean, to the vexation of his opponents. Whenever they wrestle with him, he wins."
     },
     "8": {
       "translation": [
@@ -64,8 +64,8 @@
     },
     "9": {
       "translation": [
-        "The first who stood in prayer",
-        "beside the pure and good one."
+        "He was the first to stand there",
+        "and pray beside the pure and good one."
       ],
       "sharh": "The Prophet is named here by his qualities. Precedence in worship stands beside precedence in battle."
     },
@@ -120,10 +120,10 @@
     },
     "17": {
       "translation": [
-        "His two grandsons have Ahmad for their grandfather.",
-        "What a grandfather and what a father are theirs."
+        "Ali and Fatima’s two sons have Ahmad for their grandfather.",
+        "What a grandfather they have, and what a father."
       ],
-      "sharh": "Hasan and Husayn link the Prophet to Ali through their mother."
+      "sharh": "Hasan and Husayn are the sons of Ali and Fatima. The poet praises their grandfather, the Prophet, whom he calls Ahmad, then their father Ali."
     },
     "18": {
       "translation": [
@@ -141,17 +141,17 @@
     },
     "20": {
       "translation": [
-        "His loss indeed struck terror into us",
-        "and came from where no one expected it."
+        "If the loss of Husayn struck terror into us",
+        "and caught us unawares,"
       ],
-      "sharh": "The first-person plural makes the family the speaker in the following lament."
+      "sharh": "Husayn’s death frightened his kin and took them by surprise. They tell how they answered that loss in the next verse."
     },
     "21": {
       "translation": [
-        "How often we wept blood for him",
+        "how often we have wept blood for him",
         "with straight brown spears."
       ],
-      "sharh": "The instruments of mourning unexpectedly turn out to be spears."
+      "sharh": "His kin say they wept blood for Husayn. Their tears were the blood their spears shed in battle."
     },
     "22": {
       "translation": [
@@ -177,9 +177,9 @@
     "25": {
       "translation": [
         "Our lament for him is horses neighing",
-        "and bridles ringing on a mountain road."
+        "and bridles ringing in a narrow mountain pass."
       ],
-      "sharh": "The listener hears a mounted company where a procession of mourners might have been."
+      "sharh": "Husayn’s kin count the whinnying of their horses and the ringing of their bridles in a narrow mountain pass as their lament for him."
     },
     "26": {
       "translation": [
@@ -250,7 +250,7 @@
     "15.2.5": {
       "word": "يَثرِبِ",
       "head": "يَثرِب",
-      "meaning": "Yathrib: the old name of Medina."
+      "meaning": "An old name for Medina."
     },
     "16.1.3": {
       "word": "خَيبَرَ",
@@ -303,10 +303,10 @@
       "meaning": "Bridles, including the iron bits held in horses’ mouths."
     },
     "25.2.4": {
-      "word": "مِقنَبِ",
-      "head": "مِقنَب",
-      "root": "ق ن ب",
-      "meaning": "A company of mounted warriors. Al-Suli writes miqnab (مقنب). The singer transposes the middle consonants and sings minqab (منقب)."
+      "word": "مَنقَبِ",
+      "head": "مَنقَب",
+      "root": "ن ق ب",
+      "meaning": "A narrow mountain pass. Ammar writes «مِنقَب» (minqab), close to the sung vowel. Al-Suli has «مِقنَب» (miqnab), a troop of horsemen."
     }
   }
 }

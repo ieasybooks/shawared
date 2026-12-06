@@ -54,3 +54,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 2.2.3 · 14.12–15.12 | وَمَضجَعي -20.51 · وَمَضجَعاً -26.19 |
 
 Disputed sounds were compared through the full recordings’ transcriptions and the actual audio intervals. Direct listening was unavailable during this edit.
+
+## Listening edition review
+
+Al-Sayrafi p. 1214 proposes «حوالي عام ٢٣٧ هـ» and prints the debt and loan in 5. P. 1215 n. 10 glosses «اعتلقه» as loving intensely, and n. 11 «الكوم: القطعة من الإبل». P. 1216 n. 19 records both the variant consonants and «يورع: يرد»; the note explains «هذاذيك» as repeated cuts. [p. 1214](https://archive.org/details/20230507_20230507_1209/page/n1278/mode/1up) · [p. 1215](https://archive.org/details/20230507_20230507_1209/page/n1279/mode/1up) · [p. 1216](https://archive.org/details/20230507_20230507_1209/page/n1280/mode/1up)

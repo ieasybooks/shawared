@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Al-Munfarija",
-  "intro": "Al-Munfarija, the poem of relief, is traditionally attributed to Ibn al-Nahwi. Zakariyya al-Ansari also records al-Subki’s attribution to Abu Abd Allah al-Qurashi. A crisis is told to tighten until it opens, and the poem searches darkness and clouds for the first signs of relief. Wahib al-Shaykh sings thirty-eight of the forty verses recorded by al-Subki, ending with blessings on the Prophet and the first four caliphs.",
+  "intro": "Al-Munfarija, the poem of relief, is traditionally attributed to Ibn al-Nahwi. Al-Subki names Abu Abd Allah al-Qurashi as its author, then quotes Ibn al-Misri, who gives it to Ibn al-Nahwi. The speaker addresses his trouble as if it could hear him. Stars in the night and the promise of rain lead into advice about recitation and night prayer. Wahib al-Shaykh sings thirty-eight of al-Subki’s forty verses, including the closing blessings.",
   "abyat": {
     "1": {
       "translation": [
@@ -46,7 +46,7 @@
         "How often that source of life overflows",
         "with seas of waves from the depths."
       ],
-      "sharh": "The source that was traced by a scent now has the volume of deep water. Al-Ansari reads the flood as knowledge and illumination spreading through a person."
+      "sharh": "What the seeker followed by its scent now floods over him. Al-Ansari pictures a valley overflowing its banks, an image for the light and knowledge that fill a person."
     },
     "7": {
       "translation": [
@@ -67,7 +67,7 @@
         "Their livelihoods and their final outcomes",
         "follow no crooked course."
       ],
-      "sharh": "What a person lives on now is paired with how that life will end. The sufferer is asked to judge a course longer than the stretch presently visible."
+      "sharh": "Food and clothing reach people in this life, and their ultimate fate awaits them in the next. The poet imagines both walking straight towards those for whom God has appointed them."
     },
     "10": {
       "translation": [
@@ -141,14 +141,14 @@
     },
     "20": {
       "translation": [
-        "Make yourself worthy of her through reverence",
+        "Be worthy of them through a piety",
         "you will welcome tomorrow, and you will be safe."
       ],
-      "sharh": "The pronoun points back to the maidens of paradise in a verse omitted here. Reverence makes the suitor worthy and gives him grounds for hope at the judgement."
+      "sharh": "An omitted verse pictures a man asking to marry the maidens of paradise. The poet tells him what would make him a worthy suitor. On the day of judgement he will rejoice to see his piety rewarded."
     },
     "21": {
       "translation": [
-        "Recite the Qur’an with a heart full",
+        "Recite the Qur'an with a heart full",
         "of burning feeling, in a voice tinged with sorrow."
       ],
       "sharh": "The break after “full” holds feeling over into the voice. Al-Ansari records both an inward burning and sadness as readings at this point."
@@ -172,7 +172,7 @@
         "Drink of Tasnim, the spring made to gush there,",
         "pure and mingled with another drink."
       ],
-      "sharh": "The Qur’an names Tasnim as the source from which the drink of the righteous is mixed. The poem imagines tasting its water in both forms."
+      "sharh": "Tasnim is a spring in paradise. Al-Ansari says those nearest to God drink its water pure, while the righteous have it mixed into their drink. The poet offers the listener a taste of both."
     },
     "25": {
       "translation": [
@@ -186,7 +186,7 @@
         "God’s book trains",
         "human minds along a clear path."
       ],
-      "sharh": "Examples, proofs and signs in the Qur’an teach the mind how to reason. Al-Ansari explains the last word as a clear way along which people can travel."
+      "sharh": "Examples, proofs and signs in the Qur'an teach the mind how to reason. Al-Ansari explains the last word as a clear way along which people can travel."
     },
     "27": {
       "translation": [
@@ -200,14 +200,14 @@
         "If you are the one who advances,",
         "do not flinch at the dust of battle."
       ],
-      "sharh": "Courage is tested by one sensation of a battlefield, the loss of a clear view. Al-Ansari also reads the ordeal as an image of perseverance in spiritual struggle."
+      "sharh": "Before the fighter can see whom he faces, he has the dust to contend with. Al-Ansari sees in it the doubts and temptations a person meets when struggling with his own desires."
     },
     "29": {
       "translation": [
         "If you see a beacon of guidance,",
         "rise alone above the crest."
       ],
-      "sharh": "A beacon marks the way from a distance. The traveller is asked to climb to its prominent height, even without the shelter of a group."
+      "sharh": "The traveller sees a landmark and climbs towards it alone. For al-Ansari the beacon can be a clear piece of evidence that shows someone how to act, or a teacher who shows the way."
     },
     "30": {
       "translation": [
@@ -221,14 +221,14 @@
         "A beautiful woman’s front teeth show in a smile.",
         "The space between them completes its beauty."
       ],
-      "sharh": "A slight gap between the front teeth is a mark of beauty here. Al-Ansari interprets the smile as an image for signs of guidance coming into view."
+      "sharh": "A slight gap shows between the woman’s front teeth when she smiles. Al-Ansari sees in the smile both the clarity of the signs of guidance and the delight of a maiden of paradise in her husband."
     },
     "32": {
       "translation": [
         "The bags that hold secrets are gathered,",
         "their trusts beneath the fastenings."
       ],
-      "sharh": "Leather bags are drawn shut over things entrusted to them. The image makes an unseen secret as tangible as something one could untie a fastening to uncover."
+      "sharh": "The leather bag is tied shut over something held in trust. Al-Ansari takes the contents to be secrets God discloses to whom he chooses, as if giving someone leave to undo the knots."
     },
     "33": {
       "translation": [
@@ -463,7 +463,7 @@
       "word": "نَجي",
       "head": "نَجِيّ",
       "root": "ن ج و",
-      "meaning": "Delivered from harm. Its final vowel is held in the rhyme."
+      "meaning": "Safe from what he fears."
     },
     "21.2.1": {
       "word": "حُرَقٍ",
@@ -491,7 +491,7 @@
     "24.1.2": {
       "word": "تَسنيمَ",
       "head": "تَسنيم",
-      "meaning": "Tasnim, a spring in paradise named in Qur’an 83.27–28."
+      "meaning": "Tasnim, a spring in paradise named in Qur'an 83.27–28."
     },
     "24.2.2": {
       "word": "مُمتَزِجاً",
@@ -515,13 +515,13 @@
       "word": "بِمُندَرَجِ",
       "head": "مُندَرَج",
       "root": "د ر ج",
-      "meaning": "A clear path along which people proceed, here through the proofs and examples in the Qur’an."
+      "meaning": "A clear path along which people proceed, here through the proofs and examples in the Qur'an."
     },
     "27.1.2": {
       "word": "النّاسِ",
       "head": "ناس",
       "root": "أ ن س",
-      "meaning": "People, whose best members are their guides. The printed texts of al-Subki and al-Ansari have “creation”."
+      "meaning": "People. Another reading calls the guides “the best of creation”."
     },
     "27.2.3-4": {
       "word": "هَمَجِ الهَمَجِ",
@@ -623,7 +623,7 @@
     "36.2.4": {
       "word": "الخُلُجِ",
       "head": "الخُلُج",
-      "meaning": "Al-Khuluj, the name of an Arab group in one explanation of the epithet."
+      "meaning": "Al-Khuluj, an Arab group in al-Ansari’s account. With different vowels, he says, the word can instead suggest Sariya’s weariness."
     },
     "37.1.1-2": {
       "word": "وَأَبي عَمرٍو",

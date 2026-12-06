@@ -48,3 +48,11 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 26.2 · 203.28 s | «غدر» → «غدا» | Full take recovers the edited half. |
 
 Single-word edge detections in the isolated clips were 4.2 starts with «ان». The timeline uses the continuous recording for these boundaries.
+
+## Bilingual editorial review
+
+In the printed *Diwan Umar ibn Abi Rabiʿa*, no. 155, pp. 129–130, «أرسلت هند إلينا ناصحا» and «حين تخفى العين عنه والبصر» are followed by «فتأهبت لها», «بينما أنظرها» and «غير ريح المسك منها والقطر». Hind sends word and visits. The waiting narrator dozes and recognises her perfume. [P. 129](https://archive.org/details/diwan_omar_ibn_abi_rabiaa_201711/page/n130/mode/1up) · [P. 130](https://archive.org/details/diwan_omar_ibn_abi_rabiaa_201711/page/n131/mode/1up)
+
+In 10–14 the page gives «كل يوم أنا منكم في عبر», the broken promise «توعدني تخلفني», then «لئن عُدتَ لها» with second-person *ta*. Hind calls the curse on her own eyes but addresses him as the one who may repeat the offence. His answer begins «ودموعي كالجمان المنحدر». [P. 130](https://archive.org/details/diwan_omar_ibn_abi_rabiaa_201711/page/n131/mode/1up)
+
+For 17–24 the same page has «ذوب نحل شيب بالماء الخصر», «مرة ألثمها», «ضامر الأحشاء», «طرّب الديك … قد بدا الصبح», and «كدمى الرهبان أو عين البقر». The genitive attaches the figures to the monks without specifying that the figures depict monks. At 26 «على ما كرهت» leaves the point of disagreement unnamed. [P. 130](https://archive.org/details/diwan_omar_ibn_abi_rabiaa_201711/page/n131/mode/1up)

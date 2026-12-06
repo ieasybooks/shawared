@@ -61,7 +61,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 16.1 · 273.08 s | «الحسن مختلفا» → «الحزن مختلفات» | Full take recovers the edited half. |
 | 16.2 · 281.68 s | «فرد» → «فارض» | Wider clip recovers the edited half. |
 | 17.1 · 290.28 s | «بيضاء» → «بيطا» «زينتا» → «زينه» | Full take recovers the edited half. |
-| 18.2 · 316.02 s | «الليث بالغنم» → «الليس بالعنم» | Wider clip gives «إذا أشرنا أسارنا اللايث بالعنم». The edition retains «إِذا أَشَرنَ أَسَرنَ اللَّيثَ بِالغَنَمِ». |
+| 18.2 · 316.02 s | «الليث بالغنم» → «الليس بالعنم» | Wider clip gives «إذا أشرنا أسارنا اللايث بالعنم». Both editions print «إذا أشرن أسرن الليث بالعنم»: al-Bishri 1910 p. 9 and Kalimat p. 260. |
 | 19.2 · 348.34 s | «كنس» → «اونس» | Full take recovers the edited half. |
 | 20.1 · 354.44 s | «اللبد» → «لبن» «جانبه» → «جانب» | Wider clip gives «يا بنت ذي البد المحمي جانبه». The edition retains «يا بِنتَ ذي اللَّبَدِ المُحَمّى جانِبُهُ». |
 | 21.1 · 367.22 s | «مسكنه» → «ما اسكانه» | Full take gives «ما كنت اعلم حتي عن ما اسكانه». The edition retains «ما كُنتُ أَعلَمُ حَتّى عَنَّ مَسكَنُهُ». |
@@ -258,3 +258,49 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 190.2 · 2719.00 s | «فتمم الفضل وامنح حسن مختتم» → «موسوعه النابلسي للعلوم الاسلاميه» | Full take gives «فاتمم الفضل وامنح حسنه واختاتم». The edition retains «فَتَمِّمِ الفَضلَ وَاِمنَح حُسنَ مُختَتَمِ». |
 
 Single-word edge detections in the isolated clips were 42.2 starts with «من», 70.2 starts with «يا». The timeline uses the continuous recording for these boundaries.
+
+### Reading verses 1–24
+
+The primary witness at 18.2 is the contemporary first edition of Shawqi’s poem with Salim al-Bishri’s وضح النهج (1910), p. 9: «إذا أشرن أسرن الليث بالعنم», explained as «بأطراف البنان المخضوبة». Kalimat p. 260 agrees and p. 274 n. 17 identifies the red fruit. The older recording-check table’s sentence that the edition prints بالغنم is incorrect. The narrow and widened transcriptions both contain «بالعنم» (316.02–323.18 s). The coordinator has approved بِالعَنَمِ. At 12 «العصم: القلائد» (al-Bishri p. 7, Kalimat p. 274) supplies necklaces. At 14 al-Bishri p. 7 describes «جمال المنظر وحسن المشية» and allows either a suggestion of a stumble caused by their swaying gait or a real trip on their long gowns. At 23 Kalimat p. 275 glosses «نسبة لقبيلة بني عذرة».
+
+[Kalimat, p. 259](https://archive.org/details/0602pdf_202002/page/n259/mode/1up) · [Kalimat, p. 260](https://archive.org/details/0602pdf_202002/page/n260/mode/1up) · [Kalimat, p. 274](https://archive.org/details/0602pdf_202002/page/n274/mode/1up) · [Kalimat, p. 275](https://archive.org/details/0602pdf_202002/page/n275/mode/1up) · [Al-Bishri, p. 7](https://archive.org/details/body7essam_gmail/page/n24/mode/1up) · [Al-Bishri, p. 9](https://archive.org/details/body7essam_gmail/page/n26/mode/1up)
+
+### Reading verses 25–46
+
+Salim al-Bishri, pp. 16–18, glosses «الأدم: الجلد», «الوصم ... الألم والمرض» and «يسم ... من سام يسوم أي يرعى». At 29 he compares the same fate «من دخن الفحم أو من أرج الزهر». Kalimat p. 276 n. 38 names the one approached at 40, «هو الرسول الأمين», and distinguishes his guidance here from his intercession at the Resurrection.
+
+[Kalimat, p. 261](https://archive.org/details/0602pdf_202002/page/n261/mode/1up) · [Kalimat, p. 262](https://archive.org/details/0602pdf_202002/page/n262/mode/1up) · [Kalimat, p. 275](https://archive.org/details/0602pdf_202002/page/n275/mode/1up) · [Kalimat, p. 276](https://archive.org/details/0602pdf_202002/page/n276/mode/1up) · [Al-Bishri, p. 16](https://archive.org/details/body7essam_gmail/page/n33/mode/1up) · [Al-Bishri, p. 17](https://archive.org/details/body7essam_gmail/page/n34/mode/1up) · [Al-Bishri, p. 18](https://archive.org/details/body7essam_gmail/page/n35/mode/1up)
+
+### Reading verses 47–82
+
+At 48–49 al-Bishri pp. 27–28 reads Gabriel's apparent thirst as concern for those who thirst and «العَلَم» here as «العالَم». At 58 the subject of «دعا» is «الصحبُ». Kalimat p. 277 n. 56 explicitly relates the water to the companions’ account. Note 58 defines «قعائد الدير» as «ملازموه من متنسكة النصارى». At 77 the word is the plural for adzes, «القدُم: جمع قدوم», in n. 67 on p. 278. At 78 the human worshipper comes first in «صنم قد هام في صنم».
+
+[Kalimat, p. 262](https://archive.org/details/0602pdf_202002/page/n262/mode/1up) · [Kalimat, p. 263](https://archive.org/details/0602pdf_202002/page/n263/mode/1up) · [Kalimat, p. 264](https://archive.org/details/0602pdf_202002/page/n264/mode/1up) · [Kalimat, p. 265](https://archive.org/details/0602pdf_202002/page/n265/mode/1up) · [Kalimat, p. 277](https://archive.org/details/0602pdf_202002/page/n277/mode/1up) · [Kalimat, p. 278](https://archive.org/details/0602pdf_202002/page/n278/mode/1up) · [Al-Bishri, p. 27](https://archive.org/details/body7essam_gmail/page/n44/mode/1up) · [Al-Bishri, p. 28](https://archive.org/details/body7essam_gmail/page/n45/mode/1up)
+
+### Reading verses 83–104
+
+Kalimat pp. 278–279, nn. 69, 71, 76, 78 and 80, has «بيت المقدس», identifies the mount as «البراق», explains «بهم» through meeting prophets in the heavens, and names «الحائمات الزغب: الحمام» and «الجاران: الرسول ... وأبو بكر». Note 83 identifies al-Busiri. At 92 the second-person address is retained on the card, with the recording's third-person possibility. At 103 the prior dossier's different adjective in performance is retained.
+
+[Kalimat, p. 265](https://archive.org/details/0602pdf_202002/page/n265/mode/1up) · [Kalimat, p. 266](https://archive.org/details/0602pdf_202002/page/n266/mode/1up) · [Kalimat, p. 278](https://archive.org/details/0602pdf_202002/page/n278/mode/1up) · [Kalimat, p. 279](https://archive.org/details/0602pdf_202002/page/n279/mode/1up) · [Kalimat, p. 280](https://archive.org/details/0602pdf_202002/page/n280/mode/1up)
+
+### Reading verses 105–141
+
+At 131 al-Bishri’s 1910 first edition, p. 94, marks «أو قرّ من دَعَمِ», with two short a vowels. Note 2 explains «دعم جمع دعامة وهي عماد البيت». Contemporary quotations in al-Zuhur I, p. 17 and al-Manar XIV, p. 148 also give the consonants دعم. Kalimat p. 268 prints دُهُم. Its own n. 106 on p. 281 instead explains دعم as what keeps the realm upright. In Lisan al-Arab, دهم, the wording «والدَّهْمُ: العدد الكثير» applies to دَهْم. It does not independently establish this sense for دُهُم.
+
+The examiner compared the verified app cue, 1927.50–1931.40 s. The earlier narrow transcript gives «دُهُمٍ», fresh Cohere «دُهْمٍ» and Audar «دهم». With the historical vocalisations compared directly, the full half favours دَعَمِ by 2.33 and the final word favours دُهُمِ by only 0.17. The examiner recorded no direct judgement by ear. On the coordinator’s decision the display provisionally retains ه. The translation flags the possible reading of people settling. Both main explanations and cards also give the architectural supports. See the parent packet’s listening-review-131.2.md and evidence/listening-131.2-measurements.json, listening-131.2-text-witnesses.txt, both print details and 131.2-1927.20-1931.70.wav.
+
+At 132 «في الأعصر الغر لا في الأعصر الدهم» expressly locates the examples in the so-called bright ages. P. 281 n. 105 defines the obligations of 129 as «العهد والأمان والحق».
+
+[Kalimat, p. 267](https://archive.org/details/0602pdf_202002/page/n267/mode/1up) · [Kalimat, p. 268](https://archive.org/details/0602pdf_202002/page/n268/mode/1up) · [Kalimat, p. 269](https://archive.org/details/0602pdf_202002/page/n269/mode/1up) · [Kalimat, p. 280](https://archive.org/details/0602pdf_202002/page/n280/mode/1up) · [Kalimat, p. 281](https://archive.org/details/0602pdf_202002/page/n281/mode/1up) · [Kalimat, p. 282](https://archive.org/details/0602pdf_202002/page/n282/mode/1up) · [Al-Bishri, p. 94](https://archive.org/details/body7essam_gmail/page/n111/mode/1up) · [Al-Zuhur I, p. 17](https://shamela.ws/book/36534/30) · [Al-Manar XIV, p. 148](https://shamela.ws/book/6947/2391) · [Ibn Manzur XII, p. 211](https://shamela.ws/book/1687/6126)
+
+### Reading verses 142–176
+
+Kalimat p. 283 n. 119 explicitly gives «شباب الدهر والهرم» for the printed variant at 145. At 156 the same page, n. 125, defines «الأيم: الدخان». At 167 and 169 pp. 284–285 name Ali and Uthman and explain «المآقي» and «الفطم»; n. 137 reads the codex alongside the death of Uthman, «وسال الدم عليه». N. 140 describes Umar’s response to Muhammad’s death. The architectural and legal comparisons in 155–163 are the poet’s claims.
+
+[Kalimat, p. 269](https://archive.org/details/0602pdf_202002/page/n269/mode/1up) · [Kalimat, p. 270](https://archive.org/details/0602pdf_202002/page/n270/mode/1up) · [Kalimat, p. 271](https://archive.org/details/0602pdf_202002/page/n271/mode/1up) · [Kalimat, p. 272](https://archive.org/details/0602pdf_202002/page/n272/mode/1up) · [Kalimat, p. 283](https://archive.org/details/0602pdf_202002/page/n283/mode/1up) · [Kalimat, p. 284](https://archive.org/details/0602pdf_202002/page/n284/mode/1up) · [Kalimat, p. 285](https://archive.org/details/0602pdf_202002/page/n285/mode/1up)
+
+### Reading verses 177–190
+
+The first-edition tradition divides the closing prayer after «مات الحبيب فضل الصب», as in Kalimat p. 272. P. 285 nn. 142–144 gives «كناية هنا عن الحمية وشرف النفس», «الأمر العظيم» and «الأمر الشاق». The last petition reads «فتمم الفضل وامنح حسن مختتم» at p. 273.
+
+[Kalimat, p. 272](https://archive.org/details/0602pdf_202002/page/n272/mode/1up) · [Kalimat, p. 273](https://archive.org/details/0602pdf_202002/page/n273/mode/1up) · [Kalimat, p. 285](https://archive.org/details/0602pdf_202002/page/n285/mode/1up)

@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Tell Hind to Hold Back and Fear the Sin",
-  "intro": "Umar ibn Abi Rabi'a begins by giving someone a message for Hind, then slips straight into addressing her himself. She accuses him of dividing his affections, yet gives him a look of welcome when they meet at a mountain pass. By the time they speak openly, each has a grievance about what the other has believed.",
+  "intro": "Umar ibn Abi Rabi'a swears to Hind that he has never loved another woman as he loves her. She accuses him of dividing his affections. When they meet at a mountain pass, Hind fears being watched, and he tries to read in her glance what she leaves unsaid.",
   "abyat": {
     "1": {
       "translation": [
@@ -23,16 +23,16 @@
     "3": {
       "translation": [
         "By God’s House, you are my care and my desire,",
-        "my dearest wish among Arabic speakers and all other peoples."
+        "the greatest of our hopes among all peoples."
       ],
-      "sharh": "He swears by the Kaaba, then names Arabic speakers and everyone who speaks another tongue. Putting the two groups together leaves no one outside his declaration."
+      "sharh": "When he swears by the Kaaba, it is Hind who fills his thoughts. Of all the people in the world, she is his dearest wish."
     },
     "4": {
       "translation": [
         "By God, no unwed woman have I loved as I love you,",
         "nor any man’s wife. Know that, little Hind."
       ],
-      "sharh": "He divides the whole field of possible rivals in two and excludes both groups. The affectionate diminutive of her name sounds more persuasive to him than it does to her."
+      "sharh": "Married or unmarried, no woman has had the love he feels for Hind. He calls her Hunayda, using a pet form of her name."
     },
     "5": {
       "translation": [
@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "Turning away, she said, “Always in love, aren’t you,",
-        "pining in Najd with your affections shared around.”"
+        "She turned away and said, “Always in love,",
+        "pining in Najd with your affections divided.”"
       ],
-      "sharh": "Her objection concerns his habit of falling in love. A place name suffices to conjure a rival without troubling to name another woman."
+      "sharh": "Hind turns away. In her telling he is forever falling in love, with affection to spare in Najd and elsewhere."
     },
     "7": {
       "translation": [
@@ -60,21 +60,21 @@
         "Afraid of her people, she signalled with her eye,",
         "a sorrowful person’s signal. She did not speak."
       ],
-      "sharh": "She controls who can hear her more easily than who can see her. The lover reports the sadness he reads in the gesture before giving it words."
+      "sharh": "Hind fears her family will see her. She gives him only a glance. He sees sadness in it, but hears no words."
     },
     "9": {
       "translation": [
         "I was certain her glance had said, “Welcome,",
         "a warm welcome to the captive of love.”"
       ],
-      "sharh": "Hind's warning glance grows into a full greeting in his account. His certainty is part of his character, since she has yet to say any of this aloud."
+      "sharh": "He is sure Hind has welcomed him. Every word of the greeting comes from his reading of that one glance."
     },
     "10": {
       "translation": [
         "I let her see my glance of greeting,",
         "and spoke as a man who had an answer ready."
       ],
-      "sharh": "She risked a glance, and he makes his own just visible enough to answer. The exchange of looks gives way to words he has ready for her."
+      "sharh": "He answers her glance with one of his own. In Abd al-Hamid’s reading he could put his feelings into words, but fear of the gossips makes him speak with his eyes."
     },
     "11": {
       "translation": [
@@ -88,12 +88,12 @@
         "I willingly yield to what is yours to ask,",
         "for all the harshness and the frowns you give me."
       ],
-      "sharh": "Her rebuff has been quite public. Calling his submission voluntary makes room for a measure of pride even as he accepts it."
+      "sharh": "He willingly gives Hind the devotion he feels she deserves, even when all he gets from her is a frown."
     },
     "13": {
       "translation": [
         "They blame me for loving as though I first made it a custom.",
-        "Love was in fashion long before Jurhum."
+        "Love was already a custom long before Jurhum."
       ],
       "sharh": "An ancient Meccan tribe provides his measure of antiquity. He borrows the language of instituting a custom to protest that loving was never his invention."
     },
@@ -109,7 +109,7 @@
         "You cut the cord of love with one who loved you,",
         "who gave you pure devotion, before you understood.”"
       ],
-      "sharh": "The lover first asked her to undo a binding spell. Hind describes the injury differently, as a bond he himself went ahead and cut."
+      "sharh": "In her account it was he who cut the bond. She had given him her whole affection, and he believed the gossip before finding out the truth."
     },
     "16": {
       "translation": [
@@ -123,14 +123,14 @@
         "My secret is buried, and my devotion holds.",
         "My lips have never opened on it, my love."
       ],
-      "sharh": "He is present and speaking, so the death of the secret means perfect concealment. His feelings, by contrast, are still very much alive."
+      "sharh": "He has kept their secret buried and his affection steady. He answers her charge that he broke the bond between them."
     },
     "18": {
       "translation": [
         "If you kill me for no offence, I shall say to you",
         "what a wronged, longing captive of love would say."
       ],
-      "sharh": "The sentence withholds the answer until the next bayt. The speaker is gathering the dignities of an injured man even while calling himself a captive."
+      "sharh": "Even if Hind wrongs him, he still longs for her. What this injured lover has to say to her comes in the next line."
     },
     "19": {
       "translation": [
@@ -197,7 +197,7 @@
       "word": "صَبوباً",
       "head": "صَبوب",
       "root": "ص ب ب",
-      "meaning": "Given to falling in love or longing for the beloved."
+      "meaning": "Carried away by longing, following wherever his desire leads."
     },
     "6.2.2": {
       "word": "بِنَجدٍ",

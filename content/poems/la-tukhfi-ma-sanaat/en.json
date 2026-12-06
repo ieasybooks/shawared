@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Do Not Hide What Longing Has Done to You",
-  "intro": "Al-Shabb al-Zarif offers a lover the company of other lovers, then speaks of his own sleepless nights. Language that first promises companionship begins to echo the sound of separation. The last of Nawaf’s twelve verses turns from eyes freely watching to eyes lowered under the beloved’s gaze.",
+  "intro": "Al-Shabb al-Zarif invites a lover to tell his secret to companions who might help him bear it. Then he tells his own, of nights lying awake and of friends who have had separation for company. Nawaf sings all twelve verses. In the last, the beloved finally raises his eyes, and every watcher looks down.",
   "abyat": {
     "1": {
       "translation": [
@@ -46,14 +46,14 @@
         "How many a night I lay with eyes wide open,",
         "thoughts gathering round me from every side."
       ],
-      "sharh": "The Arabic for eyes echoes the word for encirclement. The sleepless speaker lies surrounded by his thinking."
+      "sharh": "While other lovers have one another for company, the speaker lies awake with his thoughts closing in. The words for his open eyes and for being surrounded almost echo one another."
     },
     "7": {
       "translation": [
-        "Lord, the people I love are far from me.",
-        "Separation itself has grown used to parting companions."
+        "Lord, the people I love are far from me,",
+        "and parting has grown fond of their company."
       ],
-      "sharh": "Companions and separation sound strikingly alike in the Arabic. Separation has become a familiar visitor."
+      "sharh": "He misses the people he loves. Separation itself has grown fond of their company. Only a slight rearrangement of sounds divides rifaq (رِفاق), companions, from firaq (فِراق), parting."
     },
     "8": {
       "translation": [
@@ -71,17 +71,17 @@
     },
     "10": {
       "translation": [
-        "On the camels, inside the curtained canopies, is one who turns away,",
-        "ever shrinking back and dissembling."
+        "On the she-camels, in the curtained litters, a sight unfolds",
+        "of unceasing aversion and pretence."
       ],
-      "sharh": "The curtained litter makes physical withdrawal possible alongside the emotional one."
+      "sharh": "Through the litter curtains he catches sight of the beloved, who keeps drawing away and hides what he feels. In the next two lines we see him rise and turn his gaze."
     },
     "11": {
       "translation": [
-        "Whenever he rises, his heavy hips contend",
+        "Whenever he struggles to rise, his hips contend",
         "with a waist girdled by the eyes that follow it."
       ],
-      "sharh": "The onlookers’ eyes form the belt. Their attention outlines the narrow waist."
+      "sharh": "He rises with an effort. His full hips and slender waist seem to pull against each other, and the watchers’ eyes encircle that waist like a belt."
     },
     "12": {
       "translation": [
@@ -123,10 +123,16 @@
       "meaning": "A binding pledge, the object of the lover’s paradox."
     },
     "10.1.4": {
-      "word": "الأَكلَّةِ",
+      "word": "الأَكِلَّةِ",
       "head": "الأَكِلَّة",
       "root": "ك ل ل",
-      "meaning": "Curtains or netted canopies around a litter or bed."
+      "meaning": "The canopies on the riding litters. Shakir Hadi Shukr understands the poet to mean several killas, the fine curtains stretched over a frame."
+    },
+    "10.1.5": {
+      "word": "مَعرِضٌ",
+      "head": "مَعرِض",
+      "root": "ع ر ض",
+      "meaning": "A sight on display. The speaker’s eye picks out the beloved inside the curtained litter."
     },
     "12.1.1": {
       "word": "تَرنو",
@@ -144,6 +150,12 @@
       "head": "إِطراق",
       "root": "ط ر ق",
       "meaning": "Lowering one’s head and gaze."
+    },
+    "11.1.2": {
+      "word": "ناءَ",
+      "head": "ناءَ",
+      "root": "ن و أ",
+      "meaning": "Rose with difficulty, as though weighed down."
     }
   }
 }

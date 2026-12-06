@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "They Blame Me for a Fault I Never Committed",
-  "intro": "Abu Dahbal's diwan names Musa ibn Ya'qub as hearing the poet sing these verses of Amra, and the Book of Songs also quotes lines under his name. The singer follows the seven-verse version printed in Umar ibn Abi Rabi'a's diwan. This edition credits Abu Dahbal on the named witness's evidence and follows the performance, including the fifth verse's plea against abandonment.",
+  "intro": "Musa ibn Ya'qub recalls hearing Abu Dahbal recite verses about Amra. They also appear under Umar ibn Abi Rabi'a’s name, and his diwan has the seven verses sung here. The quarrel begins when people the lovers trust betray a confidence and add inventions of their own.",
   "abyat": {
     "1": {
       "translation": [
         "They blame me for a fault I never committed.",
         "Another bears far more blame for everything that happened."
       ],
-      "sharh": "The poet opens as someone answering a charge before its origin has been explained."
+      "sharh": "He begins by pleading innocence. Someone else, he insists, has far more to answer for."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "They put words in our mouths, spoke against us at length",
         "and made public what I had been keeping secret."
       ],
-      "sharh": "An invention can do damage even when mixed with an authentic secret."
+      "sharh": "Some of what they told was made up. The secret he had entrusted to them was real."
     },
     "4": {
       "translation": [
@@ -39,21 +39,21 @@
         "Do not cut me off when you see how I love you.",
         "I acknowledge my fault. I am more to blame."
       ],
-      "sharh": "The reversal from the opening shows what preserving contact is worth to him."
+      "sharh": "At first he said the blame lay elsewhere. Faced with losing her, he is willing to take it all."
     },
     "6": {
       "translation": [
         "So delicately reared, if ants crept over her body,",
         "their tiny tracks would nearly wound her skin."
       ],
-      "sharh": "The skin in the second half makes the almost imperceptible contact even more precise."
+      "sharh": "He imagines how little it would take to hurt her. Even the tread of tiny ants would nearly leave a wound."
     },
     "7": {
       "translation": [
-        "Is it not a great thing that we live in one town,",
-        "both stay here, and never speak?"
+        "Isn’t it hard enough that we live in one town,",
+        "both of us here, and never speak?"
       ],
-      "sharh": "The same small town contains both lovers. The silence is a social distance rather than a geographical one."
+      "sharh": "Both are still in the same town. Being so near makes the silence between them harder to bear."
     }
   },
   "words": {

@@ -41,3 +41,23 @@ Cohere transcribed all 161 occurrences on release `8de1a77bb94e121f`. Its 22 fla
 | 69.1 | Both continuous recognitions and the narrow clip give «انسبها», and the sound trace passes straight from b to h. The author writes the light emphatic n in «انسبنها». It gives the first rajaz foot the pattern ⏑ – ⏑ –. The shorter delivery gives ⏑ – – –. The Arabic and English word notes record the delivery. |
 | 76.2 | The narrow clip and full Cohere reading give the uncontracted jussive «تمنُنْ». The sound trace begins with the consonants and vowels of *tamnun*. The author’s assimilated «تمُنَّ» gives the first four syllables ⏑ – ⏑ –. The word card explains the sung form. |
 | 80.2, second delivery | The short clip inferred an initial l. The wider clip restores «وكلّ سالك سبيل سنته» and the original-file Cohere reading gives the same opening on both deliveries. |
+
+### A warning the poet addresses to himself, 1–12
+
+In 6 the poet is the first recipient of his own counsel. Verses 10–12 credit the prose behind the poem and direct the listener to al-Hilali. [Author’s sheet, p. 1](https://saaid.org/wahat/abdullah/44.pdf#page=1)
+
+### Causes, signs and harms of conceit, 13–29
+
+The author moves from causes to signs at 20 and to harms at 25. Verse 26 describes forgetting one’s own wrongdoing. [Author’s sheet, pp. 1–2](https://saaid.org/wahat/abdullah/44.pdf#page=1)
+
+### Remedies and the bridle of fear, 30–54
+
+Verse 42 distinguishes a man forgetting his own work from others ceasing to mention him. [Author’s sheet, p. 2](https://saaid.org/wahat/abdullah/44.pdf#page=2)
+
+Verse 53 makes fear the bridle with which the listener restrains the self. [Author’s sheet, p. 3](https://saaid.org/wahat/abdullah/44.pdf#page=3)
+
+### Humility toward others and what to say when praised, 55–80
+
+Verse 62 pairs accepting hospitality with meeting a need. The latter has no specified beneficiary. [Author’s sheet, p. 3](https://saaid.org/wahat/abdullah/44.pdf#page=3)
+
+At 72 the poet addresses his friend. The first person in 73 lets that friend answer the person who praised him. [Author’s sheet, p. 4](https://saaid.org/wahat/abdullah/44.pdf#page=4)

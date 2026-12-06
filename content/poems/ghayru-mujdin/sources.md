@@ -134,3 +134,13 @@ The primary check transcribed all 128 timed halves and flagged 75. The following
 ## Final timing check
 
 The final highlight for 64.2 ends at 465.13 s on the app master. That half-line was transcribed again. The final per-half check flags 75 halves.
+
+## Notes on the explanations
+
+In verses 1–3 the sounds are heard before they can be assigned to grief or joy. Al-Tabrizi says the dead man gains nothing from being wept for and points to life’s «سرعة زوالها». His next page gives the dove a single voice and its listeners different responses, «فيجعلها قوم مغنية». Al-Khwarazmi says neither weeping nor singing, neither grief nor joy, avails in this world. His words are «لا ينفع في هذه الدنيا البكاء ولا الغناء، ولا الحزن ولا السرور». [Cairo, *Shuruh Saqt al-zand*, III, pp. 971–972](https://archive.org/details/4035pdf/page/n1/mode/1up)
+
+At 35 al-Batalyawsi glosses «الأسف: التحسر والحزن». At 45 al-Tabrizi writes of those who nursed him, «فلما يئسوا منه هجدوا». The explanation now places their sleep at the loss of hope. [Cairo, p. 991](https://archive.org/details/4035pdf/page/n21/mode/1up) · [p. 995](https://archive.org/details/4035pdf/page/n25/mode/1up)
+
+In 49–53 al-Batalyawsi explains «الخدن: الصديق والصاحب», and al-Khwarazmi identifies the two addressed by «فاذهبا» as «الشباب والمرثي». He carries the syntax forward to «وحقيقين بمراث». The cards retain the transmitted friend-word and leave decoder guesses in the tables above. [Cairo, pp. 998–1000](https://archive.org/details/4035pdf/page/n28/mode/1up)
+
+At 55 time puts out even the fire of Mars, «مطفٍ وإن علت». At 57–58 al-Muhassin is «أخو الميت», and the sons are explicitly «أبناء أخيه». The opening now distinguishes the surviving brother from the dead man’s sons. «رغماً لآنف الحسّاد» gives the wish its edge. The English half carries the wish to frustrate the envious, and the card preserves the dust and noses of the idiom. [Cairo, pp. 1000–1001](https://archive.org/details/4035pdf/page/n30/mode/1up) · [Beirut, p. 12](https://archive.org/details/3487pdf_202001/page/n11/mode/1up)

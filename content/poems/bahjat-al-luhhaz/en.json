@@ -4,7 +4,7 @@
     "name": "Shawared, with Tuhfat al-Huffaz and the commentaries on Bahjat al-Lihaz"
   },
   "title": "Bahjat al-Lihaz on Hafs’s Reading in Rawdat al-Huffaz",
-  "intro": "Ibrahim al-Samannudi composed this Egyptian teaching poem to set out a particular transmission of Hafs preserved in Musa al-Mu'addil’s Rawdat al-Huffaz. After the opening prayer he moves from vowel length, pauses and consonant mergers to individual words in the Quran. He then ties combinations of readings to the two named transmitters who handed them down. His closing prayer returns to the opening words.",
+  "intro": "Ibrahim al-Samannudi wrote these verses to help readers remember how to recite the Quran as Hafs’s reading is transmitted in Musa al-Mu'addil’s Garden of the Memorisers. Some rules concern what can be heard, such as the length of a vowel or two consonants merging. One can only be seen, when the lips round silently. The closing verses name al-Fil and Zar'an, so that students can keep the readings each taught together.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,7 +32,7 @@
         "Now to what Mu'addil transmitted",
         "in his spacious Garden, among the riches of al-Nashr."
       ],
-      "sharh": "The Garden is Musa al-Mu'addil’s book on the readings. Its title supplies the garden image. Later scholars discussed which of its Hafs routes Ibn al-Jazari himself included in al-Nashr."
+      "sharh": "Musa al-Mu'addil called his book on readings a garden. The poet invites the reader into that spacious garden to learn how one reading of Hafs was handed down."
     },
     "5": {
       "translation": [
@@ -74,14 +74,14 @@
         "Round the lips in “ta'manna” and merge in “yalhath”",
         "and “irkab”. Complete the merger in “nakhluqkum”."
       ],
-      "sharh": "The lips silently indicate an underlying u in the word from Joseph’s story. The other three examples concern successive consonants that merge, completely in the last example."
+      "sharh": "In ta’manna the lips show the u even though the ear hears no vowel. In the other examples two consonants run together completely, as when the q of nakhluqkum gives way to a doubled k."
     },
     "11": {
       "translation": [
         "“Bal rana”, “man raqin”, “marqadina” and likewise",
         "“lahu iwajan” are the four familiar places to read without a pause."
       ],
-      "sharh": "The four cues come from different suras. This sung version joins without a breathless pause at all four. A different wording of the poem distinguishes the last two."
+      "sharh": "In the version Alafasy sings, the voice continues through all four places. In the other version it pauses briefly after bal and man, and continues without a break after marqadina and iwajan."
     },
     "12": {
       "translation": [
@@ -116,7 +116,7 @@
         "With distinct pronunciation use sad in “musaytir”,",
         "but sin in “bastatan” and the first “yabsutu”."
       ],
-      "sharh": "A reader keeping the final n clear at the two sura openings also takes a particular combination of s sounds in the three words. The options belong together in transmission."
+      "sharh": "Al-Fil’s pupils keep the n distinct before w at the openings of Ya Sin and al-Qalam. With that reading they use the emphatic s in musaytir and the plain s in the other two words."
     },
     "17": {
       "translation": [
@@ -260,7 +260,7 @@
     "11.2.6-7": {
       "word": "الأَربَعِ الغُرِّ",
       "head": "الأَربَع الغُرّ",
-      "meaning": "The four familiar places for a breathless pause in the reading of Hafs. Alafasy sings the earlier wording. A later text distinguishes the last pair."
+      "meaning": "The four familiar places for a brief pause without drawing breath. Al-Qatt’s text says “no pause in the last two”, those in Ya Sin and al-Kahf."
     },
     "12.1.5": {
       "word": "عَينٍ",

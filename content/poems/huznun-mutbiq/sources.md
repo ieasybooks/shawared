@@ -35,3 +35,9 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 9.2 · 125.36 s | «البيد» → «البيت» | Wider clip gives «في البيت لا كذبا ولا أتملق». The edition retains «في البيدِ لا كَذِباً وَلا أَتَمَلَّقُ». |
 | 14.1 · 190.02 s | «ان بعدت» → «انبعوت» | Full take gives «مذ انبعوت الحزن حط رحاله». The edition retains «مُذ أَن بَعُدتَ الحُزنُ حَطَّ رِحالَهُ». |
 | 16.2 · 226.04 s | «وصل» → «واصلم» | Wider clip recovers the edited half. |
+
+## Bilingual reading
+
+Hubaba’s release credits «إنشاد: زياد أيمن» and «الأبيات: خليل الصديق». At 1–7 the singer’s text moves from «ما انفك» to «سرق الغياب حضوره» and «الناس جمعاً حاضرون بجانبي». At 10 its paired wishes concern proximity and the friend’s gaze. At 13 the printed «يتأنّق» decorates the line, while the confirmed «يتألّق» makes it shine (app 182.96–187.88 s). The same text returns to «يجتاح صدري» at 20, followed by «لا عدت أنت ولا الفراق يصدّق». [Credits and lyric](https://www.youtube.com/watch?v=6Tj5S8x53bE) · [Verse 13](https://www.youtube.com/watch?v=6Tj5S8x53bE&t=183s)
+
+At 15 the source gives «إلفٌ وشوقٌ والمسافة بيننا». *Lisan al-Arab* 9:10–11 gives «ألفت فلاناً إذا أنست به» and «الإلف: الذي تألفه». The card’s companion is audible in both explanations, with remembered closeness as the other possible sense. [Lisan 9:10](https://shamela.ws/book/1687/4317) · [9:11](https://shamela.ws/book/1687/4318)

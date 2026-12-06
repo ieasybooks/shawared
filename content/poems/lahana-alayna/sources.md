@@ -76,3 +76,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 51.2.1 · 460.94–461.86 | إليك -11.92 · إليهم -20.51 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Bilingual reading
+
+The rubric has «يمدح محمد بن عبد الملك الزيات ويعاتبه». The second Ja'far is «النهر الكثير الماء», a play on the name in Abu Ja'far, rather than a river named after the minister. At 8 al-Tabrizi allows both feigned superiority and «أظهر أنه من أهل الطول أي الفضل». At 20 the crisis is first «مستعجم» then «مُعجَم» with points supplied, obscure then clear. At 28 «كلا ولا» measures the time to utter an emphatic no. At 51 the primary explanation is prolonged diffidence before the minister; a reported alternative takes «إليهم» as turning back to the family. [Al-Tabrizi III, p. 98](https://archive.org/details/3901pdf/page/n1054/mode/1up) · [Al-Tabrizi III, p. 100](https://archive.org/details/3901pdf/page/n1056/mode/1up) · [Al-Tabrizi III, p. 102](https://archive.org/details/3901pdf/page/n1058/mode/1up) · [Al-Tabrizi III, p. 104](https://archive.org/details/3901pdf/page/n1060/mode/1up) · [Al-Tabrizi III, p. 107](https://archive.org/details/3901pdf/page/n1063/mode/1up) · [Al-Tabrizi III, pp. 110-111](https://archive.org/details/3901pdf/page/n1066/mode/1up)

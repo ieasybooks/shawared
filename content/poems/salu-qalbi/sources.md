@@ -33,3 +33,9 @@ The source is an outdoor performance. With the collection’s usual single gain,
 The final highlight for 12.2 ends at 120.43 s on the app master. That half-line was transcribed again. The final per-half check flags 5 halves.
 
 At 12.2 the revised short clip writes «إهابه». The complete closing bayt gives «إهابا» in the Audar pass and «إهابة» in Cohere. The noun «إهاباً», a skin, is the object of «تبدّل» in both printed editions. The released alif carries the rhyme into the end of this outdoor take.
+
+### Reading the poem
+
+Al-Abyari II, p. 257 dates the ode «في ذكرى المولد النبوي سنة ثلاث وثلاثين وثلاثمائة وألف من الهجرة». At 5 its note gives «وصفّق: خفق وضرب ضرباً يسمع له صوت», and at 7 it describes the short life of the bubbles. P. 258 carries the snake’s skin into the fangs of printed 13. The recorded sequence stops at printed 12. Al-Abyari prints «وتابا» at 1 where the recited text has «وثابا». The existing cards distinguish them.
+
+[Al-Abyari II, p. 257](https://archive.org/details/2_20221126/2/page/n256/mode/1up) · [P. 258](https://archive.org/details/2_20221126/2/page/n257/mode/1up)

@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "You Are Stirred, as You Sometimes Are",
-  "intro": "Hudba ibn Khashram imagines news travelling between a prisoner and his family on the north and south winds. The poem remembers a life of receiving guests and facing hardship before the separation. Mubarak al-Muhaymid sings the first thirteen verses and the last two of the twenty-four-verse text.",
+  "intro": "In prison, far from his family, Hudba ibn Khashram imagines one wind bringing news of them and another taking news of him home. He offers comfort to Abu Numayr, whose sorrow keeps him awake. This excerpt joins the opening to the last two verses, where Hudba weighs his own endurance against the prospect of death.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,17 +15,17 @@
     },
     "2": {
       "translation": [
-        "Distance renews your memory in my heart",
-        "when other hearts forget what lies far away."
+        "Distance brings you back to mind",
+        "when distance makes other hearts forget."
       ],
-      "sharh": "Absence serves as a reminder in its own right."
+      "sharh": "Distance makes other hearts forget. In his, it makes the memory of the woman he addresses fresh again."
     },
     "3": {
       "translation": [
         "Abu Numayr’s sorrow keeps me awake.",
         "My heart is saddened by his sadness."
       ],
-      "sharh": "One man’s trouble has become a second man’s sleeplessness."
+      "sharh": "Abu Numayr’s grief keeps Hudba awake as though it were his own."
     },
     "4": {
       "translation": [
@@ -46,7 +46,7 @@
         "The frightened may feel safe, the captive be released,",
         "the distant stranger come home to his people."
       ],
-      "sharh": "Each verb puts a reversibly human condition in place of an abstract promise."
+      "sharh": "For a frightened man relief means safety, for a prisoner release, and for someone far away a journey home. Hudba knows the last two wishes for himself."
     },
     "7": {
       "translation": [
@@ -60,14 +60,14 @@
         "so the north wind might bring us news when it comes",
         "and the south wind carry news of us to our people."
       ],
-      "sharh": "Each wind has a separate direction and a separate errand."
+      "sharh": "The north wind would bring word from home. His family would hear from him in turn on the south wind."
     },
     "9": {
       "translation": [
         "We have come to dwell in a house of trial.",
         "Death may miss us here or strike."
       ],
-      "sharh": "The house has an address, but its inmates do not know their fate."
+      "sharh": "Death takes aim as though at a target. The prisoners have no way of knowing whether it will hit."
     },
     "10": {
       "translation": [
@@ -81,21 +81,21 @@
         "Sulayma knows the wood I am made of",
         "is strong and hard against misfortune,"
       ],
-      "sharh": "The grain of wood is a figure for character that pressure can reveal."
+      "sharh": "He calls on Sulayma as a witness. She knows his strength as one knows timber that has held up under strain."
     },
     "12": {
       "translation": [
-        "and that generosity is in my nature. When wars",
-        "bare their back teeth, I"
+        "and that I am generous by nature. When wars",
+        "bare their back teeth,"
       ],
-      "sharh": "War takes on a mouth. The suspended sentence holds the speaker at the instant of response."
+      "sharh": "Sulayma knows his generosity and what he does when war shows its teeth. His answer follows in the next verse."
     },
     "13": {
       "translation": [
         "I help my people to noble deeds and face",
         "their hard tasks when the timid turn back."
       ],
-      "sharh": "Turning back is the test of the two characters. The printed verb for shrinking away conveys much the same contrast."
+      "sharh": "He helps his people do what brings them honour and faces the hardships that make a timid man turn back."
     },
     "14": {
       "translation": [
@@ -109,7 +109,7 @@
         "though death may come",
         "at its appointed hour, and reverses take their turn."
       ],
-      "sharh": "Hope is possible precisely because neither the prisoner nor his fears set the hour."
+      "sharh": "For all his endurance, he knows death has its time and misfortunes can come round again."
     }
   },
   "words": {
@@ -134,7 +134,7 @@
       "word": "اللُّبِّ",
       "head": "اللُّبّ",
       "root": "ل ب ب",
-      "meaning": "Lubb: intelligence."
+      "meaning": "Intelligence or sound judgement."
     },
     "6.1.4": {
       "word": "عانٍ",
@@ -175,7 +175,7 @@
       "word": "الهَيوبُ",
       "head": "هَيوب",
       "root": "ه ي ب",
-      "meaning": "One easily daunted. The singer has raja'a, turned back, where the diwan text has ka'a, recoiled."
+      "meaning": "A timid person who hangs back at danger."
     },
     "14.2.4": {
       "word": "الخُطوبُ",

@@ -50,3 +50,7 @@ At 3.2.1 «ولا» leads Cohere’s «قال» by 6.40. The widened clip restor
 ## Local evidence
 
 The page extracts are in `media/research/idha-al-maru-la-yaraaka/scans/` and the recording credit is in `recording-metadata.json` beside that directory. The cut is in `media/work/JgiE4_n99S0/audio.json`. Under `media/work/JgiE4_n99S0/releases/96500c36c94e849d/`, `verify.log` lists the differences, `narrow-asr/` and `widened/asr/` supply the two clip readings, and `alignment.json` and `phone-audit.json` give the word and unprompted phone events. The full original-recording decodes are in `media/work/JgiE4_n99S0/asr/audio16k.json` (Cohere) and `media/work/approved-38-2026-11-30/full-audar/JgiE4_n99S0.json` (Audar).
+
+## The seven verses on companionship
+
+Sulaym, pp. 98–99, gives the seven verses and attributes the text he prints to al-Hashimi’s anthology. His comment reads «ليس كل من نهواه يهوانا، ولا كل من نصافيه الود يصافينا». This is the partial negative at 3. The electronic al-Hashimi, II, pp. 484–485, names al-Shafi'i and ends «صديق صدوق صادق الوعد منصفا». Bahjat places its opening in item 25 of the appendix headed «فهرس لما انفرد بنسبته صاحب الجوهر النفيس إلى الشافعي» (pp. 130, 132). These sources support a circulating attribution. [Sulaym, pp. 98–99](https://archive.org/details/20200921_20200921_1044/page/n97/mode/1up) · [Jawahir, II, p. 484](https://shamela.ws/book/21505/677) · [Bahjat, p. 132](https://archive.org/details/3344pdf_202001/page/n131/mode/1up)

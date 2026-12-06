@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Hind Came to Us After They Fell Asleep",
-  "intro": "Al-Mubarrad relates that al-Zibriqan ibn Badr offered al-Hutay’a shelter and that cousins from Banu Quray' then won the poet over with their own hospitality. Hind visits the travellers in a dream before the speaker turns to his new hosts, the house of Shammas. His challenge to their critics is one they can put to the test themselves. Let them take the family's place and see who comes to them in trouble.",
+  "intro": "Al-Mubarrad relates that al-Zibriqan ibn Badr sent al-Hutay'a to stay with his family. His cousins from Banu Quray' then offered the poet a home of their own. After a night visit from Hind in a dream, the poet praises his new hosts and challenges their critics to do as much.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,14 +32,14 @@
         "reached the house of Shammas ibn La'y.",
         "Their judgement and enduring honour brought it there."
       ],
-      "sharh": "The destination completes the sentence begun in the previous verse. Their judgement and standing drew him there. Their honour takes its epithet from a well whose water never gives out."
+      "sharh": "The she-camel, or the ode, reaches the house of Shammas. What drew the poet there was their sound judgement and a family honour as lasting as a well that never runs dry."
     },
     "5": {
       "translation": [
         "Unhappy the man their hearts turn against.",
         "Fortunate the man they treat gently and love."
       ],
-      "sharh": "His good fortune depends on more than their outward courtesy. The two halves take us from enmity in their hearts to the affection behind a gentle welcome."
+      "sharh": "He measures a man’s luck by how this family feels about him. To win their affection is good fortune."
     },
     "6": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "Go easy on them, you sons of fatherless men.",
-        "Lay off the blame, or fill the place they filled."
+        "Spare them, you sons of fatherless men,",
+        "some of your blame, or fill the place they filled."
       ],
-      "sharh": "He interrupts his challenge with a conventional rebuke. His critics have a practical way of proving their case, by taking on the responsibilities they find so easy to criticise."
+      "sharh": "The men he rebukes let him go. If they think his new hosts deserve blame, let them give him the same protection."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "When their kinsman, facing some great calamity, says,",
         "“Lend me your judgement,” they grant it."
       ],
-      "sharh": "Their kinsman asks for a share in their steadiness when his own fails. The same verb closes both the request and the answer, making their help sound immediate."
+      "sharh": "In a crisis their kinsman asks them to lend him some of their judgement. He has barely said “give” before they give."
     },
     "11": {
       "translation": [
@@ -88,7 +88,7 @@
         "Bold raiders and champions, they feed people in the dark.",
         "Their fathers built for them, and their grandsire built."
       ],
-      "sharh": "Night brings out a different kind of courage, generosity to a guest who arrives in the dark. The repeated verb of building gives their forebears a share in the family's present standing."
+      "sharh": "The raiders are also hosts who give people food in the dark. One gloss takes the darkness as famine, when food is hardest to come by. Their forebears had already built the family’s standing."
     },
     "13": {
       "translation": [
@@ -102,7 +102,7 @@
         "He saw a people's honour going to waste and urged them",
         "to win it back, seeing the time for earnest work."
       ],
-      "sharh": "Inherited honour can fall into disuse. What distinguishes Baghid here is recognising a loss the others have accepted and rousing them to repair it."
+      "sharh": "The commentary names al-Zibriqan and his people as those whose honour Baghid saw going to waste. He urges them to act while there is still time."
     },
     "15": {
       "translation": [
@@ -117,7 +117,7 @@
       "word": "طَرَقَتنا",
       "head": "طَرَقَ",
       "root": "ط ر ق",
-      "meaning": "Came at night. Hind's visitor here is her image in sleep."
+      "meaning": "Came to us by night. It is Hind’s image that visits the sleeping camp."
     },
     "1.1.4": {
       "word": "هَجَدوا",
@@ -196,7 +196,7 @@
     "7.2.6-7": {
       "word": "الَّذي سَدّوا",
       "head": "سَدَّ المَكان",
-      "meaning": "“Filled the place,” met the demands of the position. The held final vowel has a breathy release that can sound like an added h. The written rhyme ends in -du, as in the neighbouring verses."
+      "meaning": "“Filled the place.” His new hosts did what a guest could expect of them."
     },
     "8.1.6": {
       "word": "البُنى",
@@ -213,7 +213,7 @@
       "word": "كَدّوا",
       "head": "كَدَّ",
       "root": "ك د د",
-      "meaning": "Pressed a recipient to repay a favour."
+      "meaning": "Pressed the recipient for something in return."
     },
     "10.1.3": {
       "word": "مَولاهُم",

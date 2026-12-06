@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared commentary"
   },
-  "title": "Try it, both of you, and see",
-  "intro": "Al-Khayr Abd al-Baqi challenges two friends to experience his love before they judge him for it. Each group has three short members that rhyme together and a fourth that returns to the r sound. The love complaint eventually becomes a poem about losing the very words to make that complaint. Anas Bouziga sings the final group twice.",
+  "title": "Test his love, both of you, and bear it patiently",
+  "intro": "Al-Khayr Abd al-Baqi asks two friends to try loving someone before they blame him for what love has done to him. In each stanza three phrases rhyme and the fourth returns to the sound of r. News comes from the beloved, but when he tries to speak, his thoughts come readily and the words slip away.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,9 +16,9 @@
     "2": {
       "translation": [
         "A lovely eye between waking and sleep",
-        "offers no safety when it reveals itself and looks."
+        "offers no safety when it shows its languor."
       ],
-      "sharh": "A half-drowsing eye ought to look harmless. The danger comes the moment that eye opens enough to see and to be seen."
+      "sharh": "Its half-sleepy look seems gentle. The lover knows how dangerous that look is to his heart, even before the smile in the next stanza."
     },
     "3": {
       "translation": [
@@ -46,7 +46,7 @@
         "A stray breath has invaded a man’s kingdom,",
         "a breath of passion whose touch did him the utmost harm."
       ],
-      "sharh": "A kingdom should require an army to overrun it. A single escaped breath of longing can occupy this one."
+      "sharh": "The sleepless lover has a kingdom of his own. A stray breath of longing is enough to invade it and hurt him so deeply."
     },
     "7": {
       "translation": [
@@ -60,7 +60,7 @@
         "Maha, the messengers who stayed with you",
         "left us news when they came home."
       ],
-      "sharh": "He calls to Maha as if she were within earshot. In practice the people who stayed with her have to carry the news back."
+      "sharh": "He calls out to Maha, then recalls the messengers who stayed among those he addresses. We hear of their return two stanzas before we learn what they told him."
     },
     "9": {
       "translation": [
@@ -71,10 +71,10 @@
     },
     "10": {
       "translation": [
-        "They said a longing, a consuming love, had faded,",
-        "once on your side. It perished instead of being kept."
+        "They said the longing and consuming love you once felt",
+        "had faded and gone to waste instead of being cherished."
       ],
-      "sharh": "The content of the messengers’ news finally arrives. What used to exist on the beloved’s side has been lost when it might have been kept."
+      "sharh": "At last we hear the messengers’ news. Those he addresses once returned his longing, and that feeling has since died away."
     },
     "11": {
       "translation": [
@@ -95,14 +95,14 @@
         "The word left me and slipped away abashed.",
         "After thought and bewilderment it left no trace."
       ],
-      "sharh": "A word behaves like a shy visitor backing away. All the thought he gives to it fails even to mark where it has been."
+      "sharh": "The word turns away like an embarrassed visitor. For all his thinking and bewilderment, it leaves no trace."
     },
     "14": {
       "translation": [
         "Restless meanings have taken hold of the temper",
         "of a young man who, if he spoke, could find no short way to say it."
       ],
-      "sharh": "Meanings survive the loss of words and crowd the young man’s disposition. The singer repeats this group just as the poet admits he cannot be brief."
+      "sharh": "The word has deserted him, but his thoughts press on him as insistently as ever. If he spoke, he would have no short way to say what they mean."
     }
   },
   "words": {
@@ -128,6 +128,12 @@
       "word": "أَمَنَة",
       "root": "أ م ن",
       "meaning": "Safety or security, denied to anyone exposed to the look."
+    },
+    "2.2.7": {
+      "word": "فَتَرا",
+      "head": "فَتَر",
+      "root": "ف ت ر",
+      "meaning": "Languor, the softness of a half-drowsing gaze."
     },
     "3.1.2": {
       "word": "وَفَلَج",
@@ -174,6 +180,12 @@
       "head": "عَرا",
       "root": "ع ر و",
       "meaning": "To come upon or befall someone."
+    },
+    "6.2.6": {
+      "word": "تَناهَت",
+      "head": "تَناهى",
+      "root": "ن ه ي",
+      "meaning": "Reached the utmost in the harm it did. The poet makes the breath the subject. The feminine ending is hard to distinguish in the sung version."
     },
     "7.2.2": {
       "word": "الصَّبَّ",
@@ -241,12 +253,6 @@
       "head": "خُلُق",
       "root": "خ ل ق",
       "meaning": "Disposition or temper, taken over here by restless thoughts."
-    },
-    "6.2.6": {
-      "word": "تَناهَت",
-      "head": "تَناهى",
-      "root": "ن ه ي",
-      "meaning": "To reach the utmost. The singer’s caption makes the “breath” its feminine subject. The final t is indistinct in the recording."
     }
   }
 }

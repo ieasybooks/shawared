@@ -87,3 +87,31 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 104.2 · 932.46 s | «انفاد القرع» → «انفاذ القري» | Both al-Ashur and the anthology print إنفاد, exhausting provisions. The whole-half score favours د over the transcriptions’ ذ. See the scored comparison. |
 | 105.2 · 941.04 s | «القذع» → «القذر» | قوّال القذع is someone given to foul abuse. The ordinary word القذر suggested by the isolated clip loses the ʿayn rhyme. |
 | 108.2 · 969.36 s | «ثيدت» → «فيدت», «فانتجع» → «فانتجا» | The anthology and al-Ashur both read ثئدت, of land growing damp. The same uncommon verb is distorted in each machine transcript of the closing comparison. |
+
+### The cord, the apparition and the wakeful night
+
+Ibn Sallam, I, p. 153, says «برزت هذه على شعره» and quotes «فمددنا». The anthology gives «فوصلنا». Both lovers take hold of the cord. Lyall II p. 139 suggests that 45 may once have opened another ode and that Rabi'a and Salma might name the same woman. At 15 p. 146 identifies the white figure driving the stars as dawn. At 18 the inaccessible ibex comes down at the woman’s call. [Ibn Sallam](https://shamela.ws/book/6738/151) [Shakir and Harun, p. 191](https://shamela.ws/book/6904/165) · [Lyall II, p. 139](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n176/mode/1up) · [Lyall II, p. 140](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n177/mode/1up) · [Lyall II, p. 141](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n178/mode/1up) · [Lyall II, p. 146](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n183/mode/1up)
+
+### Crossing the desert on horseback
+
+At 20 Lyall p. 146 takes «نازح الغور» as the remote horizon. N. 23 (p. 147) compares the haze with scraps of cloud. N. 26 distinguishes the printed passive «مُسنَفات», with breast-girths on, from the active “pressing forward” that Lyall adopts because such girths ordinarily equip camels. The smith’s shoes at 27 and the night flight of sandgrouse at 28 belong to the same mounts. [Shakir and Harun, p. 193](https://shamela.ws/book/6904/167) · [Lyall II, p. 141](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n178/mode/1up) · [Lyall II, p. 147](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n184/mode/1up)
+
+### Bakr’s gifts, judgement and obligations
+
+Bakr at 30 is followed by a single change to «ما نعيا … ما فينا» at 33. Lyall p. 147 notes that Suwayd speaks as one of them there. The same page explains «القزع» at 40 as wisps of cloud standing for flighty men. At 43 Ahmad has «الشكّ», a crack in a leg bone, instead of «الشفّ», abundance of means. [Shakir and Harun, p. 194](https://shamela.ws/book/6904/168) · [Lyall II, p. 142](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n179/mode/1up) · [Lyall II, p. 147](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n184/mode/1up)
+
+### Sulayma’s visit and the wild bull
+
+Lyall p. 139 treats 45 as a possible incipit. His n. 46 contrasts the anthology’s «الحصن» with the commentary’s «الحضر» (Hatra). N. 48 sets the uncertain provenance of the pearl beside Bevan’s matching earring. Abu Ikrima omits 53, retained here with Shakir and Harun. On p. 143 the hounds run flat out while the bull has speed in reserve. At 60 Lyall renders “he pricks up his ears”, adopting a variant in n. 60. «آنَسَ الصَّوتَ اِمَّصَع» is the anthology’s wording here. [Shakir and Harun, p. 195](https://shamela.ws/book/6904/169) · [Lyall II, p. 139](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n176/mode/1up) · [Lyall II, p. 143](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n180/mode/1up) · [Lyall II, p. 147](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n184/mode/1up) · [Lyall II, p. 148](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n185/mode/1up)
+
+### Freedom to leave and the envious rival
+
+On «جرع الموت» at 65–66 Lyall p. 148 notes both the disordered sequence in the commentary and Bevan’s conjectural question, whether death might itself offer escape. At 75 «غايات المدى» suits a race or an archery target. Lyall’s notes on 77–78 take the stones as strokes of satire and the mounts as the poets in the contest. The well-bred mount needs no urging to outpace its inferior rivals. [Shakir and Harun, p. 197](https://shamela.ws/book/6904/171) · [Lyall II, p. 144](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n181/mode/1up) · [Lyall II, p. 148](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n185/mode/1up)
+
+### The rock above the attacker
+
+Lyall pp. 145 and 148 reads the slab as an impregnable refuge. The anthology’s «معقل يأمن من كان به» identifies those within, and «وإذا صاب بها المردى انجزع» identifies the projectile as what breaks. Lyall compares the passage with the mountain of al-Harith ibn Hilliza’s ode, a possible literary parallel. [Shakir and Harun, p. 200](https://shamela.ws/book/6904/174) · [Lyall II, p. 145](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n182/mode/1up) · [Lyall II, p. 148](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n185/mode/1up)
+
+### A contest before witnesses and the poet’s companion
+
+Lyall pp. 145–146 distinguishes the watching crowd’s judgement at 97, the routed rival’s spirit at 100 and Suwayd’s own answering companion at 104–105. The latter disdains “him that pours forth shameful speech in the sight of men”. The lion at 108 moves “in search of prey”. Al-Ashur numbers this last verse 109 and also prints «إنفاد» at our 104. [Al-Ashur, p. 35](https://shamela.ws/book/149485/20) [Shakir and Harun, p. 201](https://shamela.ws/book/6904/175) · [Lyall II, p. 145](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n182/mode/1up) · [Lyall II, p. 146](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n183/mode/1up) · [Lyall II, p. 148](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n185/mode/1up)

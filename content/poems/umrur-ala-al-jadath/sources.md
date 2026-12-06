@@ -42,3 +42,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 1.1 | «امرر» → «امر» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
 | 2.1 | «اني» → «انا» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
 | 9.2 | «عليه مطمع» → «عليا تمطمع» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
+
+## Editorial reading
+
+Al-Baghdadi quotes al-Tabrisi on the greeting, «وهذا توجّع وتلهّف», and Ibn Jinni on «فتجزع» as a fresh assertion, «أي هي تجزع». Al-Marzuqi’s explanation on the next page is explicit: «من صغرها لا تعرف المصيبة ... فهي على حالها تجزع». In 4–6 what the girl cannot name is already audible in her sleeplessness. The print of al-A'lam III p. 122 gives the second burial in note 5 («فحملتها وحفرت عندك قبرها») and the name Ulayya in note 3. Its main 7 reads «أن دعا داعٍ» where the app gives a calling angel. [Al-Baghdadi VIII, pp. 535–537](https://shamela.ws/book/12732/4072) · [greeting](https://shamela.ws/book/12732/4073) · [al-Marzuqi’s explanation](https://shamela.ws/book/12732/4074) · [Al-A'lam III, p. 122](https://www.khizanat.com/pdf/al-hmasa-t-am-al-qra/3#page=122)

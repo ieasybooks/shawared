@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Grey hair would warn him, if he would heed it",
-  "intro": "Al-Buhturi praises Ali ibn Murr of Tayy in a poem that his editor Hasan Kamil al-Sayrafi tentatively dates to 222 AH (836–837 CE). It opens with a woman’s rebuke over grey hair, desire and empty pockets, then reckons up twenty unprofitable months in Samarra. The poet who has struggled to find listeners ends by giving poetry itself a voice in choosing whom to praise.",
+  "intro": "A woman mocks his grey hair and empty pockets. He answers with a tree that bears no fruit but gives a bowmaker just the wood he needs. After twenty months of waiting in Samarra, he finds a patron in Ali ibn Murr of Tayy. Al-Sayrafi tentatively dates the poem to 222 AH (836–837 CE).",
   "abyat": {
     "1": {
       "translation": [
@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "The man you have so often taunted is scarcely poor.",
-        "It is the age that stands in need of free spirits."
+        "You have often taunted me with poverty,",
+        "yet it is the age that needs free spirits."
       ],
-      "sharh": "Her taunts measure poverty in money. In his account the age itself is the dependant, since it cannot supply for itself the dignity such people bring."
+      "sharh": "She thinks he needs the world's money. He says the world needs men of independent spirit."
     },
     "7": {
       "translation": [
@@ -102,7 +102,7 @@
         "After twenty months, no gift in sight",
         "to take home, no promise worth staying for."
       ],
-      "sharh": "Twenty months have produced neither of the things that could settle his plans, something in hand for the journey home or a reason to remain."
+      "sharh": "He has waited twenty months. He has nothing to take home and no promise to keep him in Samarra."
     },
     "15": {
       "translation": [
@@ -246,10 +246,10 @@
     },
     "35": {
       "translation": [
-        "He shuns his bed, ever amid a clamour",
-        "whose brilliance almost lends the moon its light."
+        "He shuns his bed, ever amid the clamour of fighting men,",
+        "and the moon almost takes its light from his gleam."
       ],
-      "sharh": "The noise of the host keeps him away from his bed. Its simultaneous blaze of light reverses the usual night scene, making the moon almost a borrower."
+      "sharh": "Ali leaves his bed for the din of battle. Al-Sayrafi takes the gleam to be his sword and his shining face, so bright that the moon almost borrows its light from them."
     },
     "36": {
       "translation": [
@@ -291,7 +291,7 @@
         "Another man may boast of verse that praises him",
         "in its folds. Poetry itself boasts of you."
       ],
-      "sharh": "The figure of the preceding verse makes a poem something with folds. Inside them the usual transaction is reversed, and the verse can claim the man as its distinction."
+      "sharh": "Most men boast of the verses written in their praise. Here the poems can boast that they were written for Ali."
     }
   },
   "words": {
@@ -390,7 +390,7 @@
     },
     "10.1.3": {
       "word": "الَّتي",
-      "meaning": "“Which”, referring to his qualities. Both editions give the plural «اللاتي», with a long vowel after the doubled l. The singer stretches the syllable, so the two forms are hard to distinguish."
+      "meaning": "Refers to his good qualities. The diwan has a plural form of “which”, with the same meaning."
     },
     "10.1.4": {
       "word": "أُدِلُّ",
@@ -520,7 +520,7 @@
     "22.1.1-2": {
       "word": "بَردُ الحَشا",
       "head": "بَرد الحَشا",
-      "meaning": "“Cool within”: inwardly steady in danger."
+      "meaning": "“Cool at heart” means steady in danger."
     },
     "22.1.3": {
       "word": "وَهَجيرُ",
@@ -534,8 +534,8 @@
       "root": "س ع ر",
       "meaning": "A stoker of fire, hence one who kindles battle."
     },
-    "24.2.3": {
-      "word": "الَّتي",
+    "24.2.4": {
+      "word": "تَعرو",
       "head": "عَرا",
       "root": "ع ر و",
       "meaning": "To befall or assail."
@@ -622,14 +622,14 @@
       "root": "ظ ف ر",
       "meaning": "Victory, echoing the Arabic word for a claw."
     },
-    "34.1.5": {
-      "word": "حَدِّ",
+    "34.1.6": {
+      "word": "سَخطَتِهِ",
       "head": "سَخطَة",
       "root": "س خ ط",
       "meaning": "Displeasure or anger."
     },
-    "35.1.5": {
-      "word": "في",
+    "35.1.6": {
+      "word": "لَجَبٍ",
       "head": "لَجَب",
       "root": "ل ج ب",
       "meaning": "The mingled clamour of many voices."

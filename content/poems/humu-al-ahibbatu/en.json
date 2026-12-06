@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "They are my loved ones, whether they wrong me or do right",
-  "intro": "The printed diwan says al-Bura‘i wrote this appeal for intercession when his son was close to death. He opens a longer poem of prophetic praise at the point when his companions leave. Ibrahim al-Jaki sings its first eight verses, before the caravan’s destination at Medina comes into view. He returns to the question about their former days, then gives the travellers something of his own to carry away.",
+  "intro": "The heading in Abd al-Rahim al-Bura'i’s diwan says his son was close to death and he sought the Prophet’s intercession. The poem begins with the companions he longs for. Only later does he name Medina as their destination and voice his plea. Ibrahim al-Jaki sings the first eight verses, returning to the question of whether their days together can come back. As the camels depart, the poet entrusts his heart to the travellers.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "For everything apart from them I find a substitute",
         "in them. For them I find no substitute in anyone else."
       ],
-      "sharh": "“In them” belongs to the thought begun before the pause. They can take the place of all the rest, while nothing else can take theirs."
+      "sharh": "Whatever else he loses, they can make up for it. If he loses them, no one else will do."
     },
     "3": {
       "translation": [
@@ -46,7 +46,7 @@
         "will the house be full of company again after our separation?",
         "Will those first days of ours come back?"
       ],
-      "sharh": "A house becomes companionable because of who is there. His second question asks for the harder restoration, the time they shared."
+      "sharh": "It was his companions who made the house a place of welcome. He wants them back there together, and he wants back the days they shared."
     },
     "7": {
       "translation": [
@@ -60,7 +60,7 @@
         "Be gentle with my heart in your howdahs.",
         "The camels bore it away the day they departed with my love."
       ],
-      "sharh": "He asks for the care due to something fragile packed in a litter. One departure carries away the people, the animals and his heart."
+      "sharh": "He asks the departing travellers to take care of his heart as they would something fragile in a camel litter. The same camels that bore his loved ones away carried his heart with them."
     }
   },
   "words": {
@@ -110,7 +110,7 @@
       "word": "مِن ظَمَإٍ",
       "head": "ظَمَأ",
       "root": "ظ م أ",
-      "meaning": "Thirst. The reciter and the digital diwan have “from thirst”. The photographed edition uses the preposition ʿan."
+      "meaning": "Thirst. The reciter and the digital diwan have “from thirst”. The photographed edition uses the preposition an (عن)."
     },
     "4.2.5-6": {
       "word": "العِلُّ وَالنَّهَلُ",

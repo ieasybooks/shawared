@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "My Beloved Did Not Leave Me Out of Hatred",
-  "intro": "Ibn Zaydun’s speaker tries to account for an abrupt withdrawal of affection. The beloved has seen his gratitude in good times, he reasons, and now wants to find out how much he can bear. An outpouring of names for the beloved leads to a remarkably short list of wishes.",
+  "intro": "Ibn Zaydun tries to make sense of his beloved’s withdrawal. Perhaps the man who knew how grateful he was for kindness wanted to see how much hardship he could bear. By the end the lover has just one wish.",
   "abyat": {
     "1": {
       "translation": [
         "My beloved did not leave me out of hatred,",
         "nor find fault with me out of weariness."
       ],
-      "sharh": "He rules out the two explanations that would hurt most. The insistence of the repeated “no” suggests how badly he needs another."
+      "sharh": "He refuses to believe his beloved has tired of him. He needs some other explanation for the separation and the unjust reproaches."
     },
     "2": {
       "translation": [
-        "My gratitude pleased him when he spared me. Uncertain",
-        "how far my patience went, he put it to the test."
+        "My gratitude pleased him when he spared me. He did not know",
+        "how far my patience went, so he put me to the test."
       ],
-      "sharh": "He recasts the change of treatment as an experiment. Kindness brought gratitude to light, hardship may reveal an equal talent for endurance."
+      "sharh": "The lover imagines a kinder motive for the separation. His beloved has seen how he responds to kindness and might now want to know how much he can bear."
     },
     "3": {
       "translation": [
         "I accept whatever he is pleased to choose",
         "for me. If he said “Die,” I would never say “No.”"
       ],
-      "sharh": "The first half runs straight into the words “for me”. He lets his beloved determine even his most personal choice and gives a spoken command as proof."
+      "sharh": "Whatever his beloved chooses for him, he accepts. He imagines the utmost demand, his own death, and still cannot bring himself to say no."
     },
     "4": {
       "translation": [
@@ -76,7 +76,7 @@
     },
     "3.1.5": {
       "word": "بِهِ",
-      "meaning": "The thing he chooses for me. The final h is so light in the singing that the word sounds like bi, “me”. The printed phrase continues over the line break into li, “for me”."
+      "meaning": "What the beloved chooses. Read on to the first word of the next half, “for me”."
     },
     "4.1.1": {
       "word": "مَثَلٌ",
@@ -105,7 +105,7 @@
       "word": "بُلِّغتُ",
       "head": "بَلَّغَ",
       "root": "ب ل غ",
-      "meaning": "To be brought to a desired end. Here the passive verb introduces a wish about the speaker himself."
+      "meaning": "Granted my wish. Here he asks never to be granted any other wish."
     }
   }
 }

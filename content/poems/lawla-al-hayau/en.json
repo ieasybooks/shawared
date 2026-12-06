@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Were it not for shame, weeping would overcome me",
-  "intro": "Jarir mourns his wife Khalida, known as Umm Hazra, recalling their life together and the young children left behind as he grows old. The grave, prayers for rain, and the deserted home lead to a defence of her character against al-Farazdaq. Abd al-Rahman al-Saeed selects twenty-four opening bayts, stopping before the extended satire that follows. This edition presents that performed selection, not the complete long poem.",
+  "intro": "Jarir mourns his wife Khalida, known as Umm Hazra. He has grown old while her children are still small. At her grave he wishes for rain and remembers her face in the firelight. Abd al-Rahman al-Saeed sings the opening twenty-four verses, through Jarir’s defence of her against al-Farazdaq.",
   "abyat": {
     "1": {
       "translation": [
@@ -29,24 +29,24 @@
     },
     "4": {
       "translation": [
-        "You left my heart distraught when age had overtaken me,",
-        "and the children wearing amulets are still young."
+        "You left my heart distraught when old age overtook me,",
+        "and your children who wear amulets are still small."
       ],
-      "sharh": "His old age coincides with the children's need for their mother. Their amulets mark their youth, making the bereavement a loss for the household as well as the husband."
+      "sharh": "Their children are still young enough to wear protective charms. Jarir must face their mother’s death in his own old age."
     },
     "5": {
       "translation": [
-        "I watch the stars as westward",
-        "their clustered herds pass out of sight."
+        "I watch the stars as they set in the west,",
+        "cluster after cluster, like herds of wild cattle."
       ],
-      "sharh": "He stays awake as the stars sink away in groups. Their movement as a herd contrasts with his unbroken vigil."
+      "sharh": "He remains awake as the stars sink in groups. He watches them pass like herds of wild cattle."
     },
     "6": {
       "translation": [
-        "What a fine companion—you were a cherished treasure—",
-        "the stones have hidden at Na'f Biliyya."
+        "What a companion you were, what a cherished treasure,",
+        "whom the stones now cover at Na'f Biliyya."
       ],
-      "sharh": "The stones that have hidden her arrive late in the sentence. Between them he recalls the companion as a treasure, setting personal worth against the bare material of the grave."
+      "sharh": "The stones at Biliyya cover his closest companion. He remembers how precious she was to him."
     },
     "7": {
       "translation": [
@@ -74,7 +74,7 @@
         "piled high and clamorous, its lightning flashing,",
         "like piebald mares with foals beneath their bellies."
       ],
-      "sharh": "The layered clouds become piebald mares with smaller cloud-fragments beneath them like foals. The comparison gathers colour, movement and unequal sizes in one image."
+      "sharh": "The dark and bright patches of piled cloud look like piebald mares. Small clouds cluster under them like foals."
     },
     "11": {
       "translation": [
@@ -106,8 +106,8 @@
     },
     "15": {
       "translation": [
-        "May the chosen angels pray for you,",
-        "and the righteous and the good,"
+        "May the angels who were chosen pray for you,",
+        "and may the righteous and the good pray for you too."
       ],
       "sharh": "His prayer rises from rain on the grave to the blessings of angels and good people. The widening company magnifies the honour he wishes her."
     },
@@ -123,7 +123,7 @@
         "What a sight was yours, when tears were stirred",
         "by Umm Hazra's dwelling at al-Numayra."
       ],
-      "sharh": "The former home awakens grief as the grave did. The dwelling that caused the tears is named only at the end of the sentence."
+      "sharh": "A glimpse of Umm Hazra’s home at al-Numayra brings tears to his eyes."
     },
     "18": {
       "translation": [
@@ -162,17 +162,17 @@
     },
     "23": {
       "translation": [
-        "Was it Umm Hazra you found fault with, Farazdaq?",
-        "May the sovereign, all-compelling Lord be angry with you."
+        "Was it Umm Hazra you and yours maligned, Farazdaq?",
+        "May God the sovereign, the all-compelling, be angry with you all."
       ],
-      "sharh": "He defends her against his poetic rival, answering reproach with a curse. The recited selection retains this direct address but stops before the extended satire that follows in the full poem."
+      "sharh": "He challenges al-Farazdaq and the others who spoke ill of his wife, and calls down God’s anger on them."
     },
     "24": {
       "translation": [
         "When her husband left her bed,",
         "words were guarded and intimacies kept chaste."
       ],
-      "sharh": "He praises discretion and fidelity even when her husband withdraws. Trust survives his absence or displeasure, making this an ethical close to the selected lament."
+      "sharh": "Even when her husband shunned her bed, she guarded her speech and was faithful to him."
     }
   },
   "words": {
@@ -281,7 +281,7 @@
       "word": "وارى",
       "head": "وارى",
       "root": "و ر ي",
-      "meaning": "Covered or buried; its delayed subject is “the stones”."
+      "meaning": "Covered. The grave stones covered Umm Hazra."
     },
     "6.2.2-3": {
       "word": "بِنَعفِ بِلِيَّةَ",
@@ -385,7 +385,7 @@
       "word": "سَرَيتُ",
       "head": "سَرى",
       "root": "س ر ي",
-      "meaning": "Travelled at night, as in the performance and both printed texts; Ibn Habib's note instead explains the uncovering of a face."
+      "meaning": "I travelled by night. The commentary also gives a reading in which the woman uncovers her face."
     },
     "14.2.2": {
       "word": "أَغَرَّ",
@@ -432,7 +432,7 @@
     "17.2.4": {
       "word": "بِالنُّمَيرَةِ",
       "head": "النُّمَيرَة",
-      "meaning": "Al-Numayra, the place of Umm Hazra's dwelling; the vocalization follows the studio card, while the apparatus records other place-names."
+      "meaning": "Al-Numayra, where Umm Hazra lived. Other readings give the place a different name."
     },
     "18.1.2": {
       "word": "الرَّوامِسُ",
@@ -513,7 +513,7 @@
       "word": "خُزِنَ الحَديثُ",
       "head": "خَزَنَ",
       "root": "خ ز ن",
-      "meaning": "Words were kept guarded; she did not spread compromising talk or complaint."
+      "meaning": "She guarded her tongue against compromising talk."
     },
     "24.2.4": {
       "word": "الأَسرارُ",

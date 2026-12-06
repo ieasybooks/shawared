@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Beauty is not a waistcloth",
-  "intro": "Amr ibn Ma'di Karib begins by denying that beauty lies in clothing, then locates worth in character and readiness for hardship. His armour and horse lead into a confrontation with the enemy leader when the women are in danger. He ends with the companions he has buried and the solitude of surviving them. Abd al-Rahman al-Saeed recites all seventeen bayts in Muta' al-Tarabishi's collected edition; several words run across the metrical half-line boundary.",
+  "intro": "Amr ibn Ma'di Karib finds a man's beauty in his origins and his deeds. He tells what he did when the women fled a raid, then remembers the companions he buried with his own hands. At the end he stands alone like a sword in its sheath.",
   "abyat": {
     "1": {
       "translation": [
         "Beauty is not a waistcloth—",
         "know this—even with a mantle round you."
       ],
-      "sharh": "He rejects clothing as the measure of a person's worth. The emphatic “know this” prepares for the positive account of beauty in the next bayt."
+      "sharh": "A man could wear one cloth at his waist and another over his shoulders. Even that full set of clothes cannot make him beautiful."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "For fortune's blows I have prepared mail",
         "that covers well, and a sturdy running horse,"
       ],
-      "sharh": "He moves from a general claim to his own preparations. Armour and a strong horse embody foresight: he equips himself before trouble arrives."
+      "sharh": "He has made ready for the blows of fortune with a full coat of mail and a powerfully built horse that can run."
     },
     "4": {
       "translation": [
@@ -46,42 +46,42 @@
         "men who, when they put on iron,",
         "turn to leopards in mail and hide."
       ],
-      "sharh": "His enemies become leopards when armed. Their iron rings and leather armour make them formidable; praising their strength also raises the stakes of his own challenge."
+      "sharh": "Ka'b and Nahd wear armour of iron rings and hide. He likens their fierceness in battle to leopards. Another explanation takes the resemblance to be in their colouring after so long in armour."
     },
     "7": {
       "translation": [
         "Each man comes running",
         "to battle with what he has prepared."
       ],
-      "sharh": "This maxim closes the account of his equipment. What a man has prepared beforehand is what he can bring to the crisis that follows."
+      "sharh": "When the day of battle comes, each man brings what he has made ready."
     },
     "8": {
       "translation": [
         "When I saw our women",
         "scrape the stony ground in flight,"
       ],
-      "sharh": "The women's frantic running marks even the hard ground. This begins the sentence whose answer is his challenge to the enemy leader in bayt 11."
+      "sharh": "The women run for fear of capture. Their feet leave marks even on the hard ground. It is this sight that sends Amr to face the raiders’ leader in verse 11."
     },
     "9": {
       "translation": [
         "and Lamis appeared",
         "like the full moon emerging in the sky,"
       ],
-      "sharh": "The familiar comparison to a full moon appears within the raid. Lamis's uncovered face is part of the scene of danger, rather than an unrelated love passage."
+      "sharh": "Lamis’s face appears like a full moon. The commentators say she may have uncovered it in terror, or made herself look like an enslaved woman in hopes of escaping capture."
     },
     "10": {
       "translation": [
-        "and her beauties showed that she",
-        "would hide—the matter now was grave—"
+        "and the beauty she would hide was showing,",
+        "and matters had turned grave,"
       ],
       "sharh": "What she normally conceals is now exposed. The closing words return attention from beauty to the urgency of the attack."
     },
     "11": {
       "translation": [
-        "I faced their ram, and saw",
-        "no way to shun the ram's encounter."
+        "I faced their ram. I saw",
+        "no way around facing him."
       ],
-      "sharh": "This answers “when I saw”: he responds by confronting their leader. Calling the man a ram combines force with command, and the speaker presents the encounter as unavoidable."
+      "sharh": "Seeing the women flee, Amr makes for the enemy commander, the man he calls the troop’s ram. He sees no way around meeting him."
     },
     "12": {
       "translation": [
@@ -102,28 +102,28 @@
         "I neither gave way nor despaired;",
         "my tears would bring no smallest thing back."
       ],
-      "sharh": "He claims restraint because tears cannot restore even the smallest loss. The final word is an image of something negligible, not the personal name Zayd found in another reading."
+      "sharh": "He says he bore the burials without giving way to grief. A firestick stands for a trifle. Tears would bring back nothing at all."
     },
     "15": {
       "translation": [
         "I clothed him in his garments;",
         "I was made enduring from the day I was made."
       ],
-      "sharh": "He completes the burial preparations, then calls endurance part of his original nature. The practical care of the dead gives substance to his claim of toughness."
+      "sharh": "He wrapped his companion in his shroud himself. He says he was born with the endurance it took to do that."
     },
     "16": {
       "translation": [
         "I serve in place of those departed;",
         "against the enemy, I count for many."
       ],
-      "sharh": "He makes up for the companions who are gone. The commentators take the counting image to mean that he stands for several fighters, combining pride with the burden of survival."
+      "sharh": "He fills the place of the men who are gone. Against the enemy his people count him as several horsemen. Al-Marzuqi also understands the verb to mean that they hold him ready for the enemy."
     },
     "17": {
       "translation": [
         "Those I love have gone;",
         "I remain alone, like a sword."
       ],
-      "sharh": "The solitary sword suggests both strength and isolation. Al-Marzuqi notes that two swords do not share one sheath: the ending leaves the survivor powerful but alone."
+      "sharh": "Those he loves are gone. He is alone as a sword is alone in its sheath. Al-Marzuqi also hears a likeness in the way Amr carries things through, as decisively as a sword cuts."
     }
   },
   "words": {
@@ -258,7 +258,7 @@
     "6.2.3-4": {
       "word": "حَلَقاً وَقَدّا",
       "head": "حَلَق وقَدّ",
-      "meaning": "The rings of mail and hide used for leather armour."
+      "meaning": "Rings of mail and armour of hide. Another reading makes them resemble leopards in temper and build."
     },
     "7.2.2": {
       "word": "الهِياجِ",
@@ -353,7 +353,7 @@
       "word": "زَندا",
       "head": "زَند",
       "root": "ز ن د",
-      "meaning": "A firestick, used here for the smallest thing tears cannot restore; another reading gives the name Zayd."
+      "meaning": "A stick for kindling fire. Some take it to mean a spark. Other copies give the name Zayd or a word meaning any return."
     },
     "15.2.4": {
       "word": "جَلدا",
@@ -371,7 +371,7 @@
       "word": "الذّاهِبي",
       "head": "ذاهِب",
       "root": "ذ ه ب",
-      "meaning": "The beginning of “those departed”, completed by n in the next half: the companions who are gone."
+      "meaning": "Those who are gone. The last consonant carries into the next half. They may be his dead kinsmen or men absent from battle."
     },
     "16.2.1": {
       "word": "نَ",
@@ -383,7 +383,7 @@
       "word": "أُعَدُّ",
       "head": "عُدَّ",
       "root": "ع د د",
-      "meaning": "Am counted against the enemy; the commentators explain that he stands for several fighters. Acoustic comparison does not securely distinguish uʿaddu from uʿiddu; the text retains the commentaries’ passive form, consistent with being counted."
+      "meaning": "I am counted as several horsemen. The vowel is hard to hear. Other readings give “I count” my past battles or the army’s needs, or “I prepare” what is needed."
     }
   }
 }

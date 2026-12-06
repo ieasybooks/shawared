@@ -3,71 +3,71 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "After My Hair Has Whitened",
-  "intro": "Sibt ibn al-Jawzi says Ibn Qudama recited verses of his own to him. Ibn Rajab preserves the nine heard in this performance. The jurist imagines the mourners at his own burial calling him by his familiar title before he commends himself to God's care.",
+  "title": "Now that my hair is white, should I build a home",
+  "intro": "Sibt ibn al-Jawzi says that Ibn Qudama recited these verses of his own to him. Ibn Rajab gives the nine verses heard here. Ibn Qudama imagines his own funeral so vividly that he can hear the mourners call him by his title, al-Muwaffaq. Then he asks God to keep him company when his family must leave him.",
   "abyat": {
     "1": {
       "translation": [
-        "After my hair has whitened, should I build a dwelling",
+        "Now that my hair is white, should I build a home",
         "other than my grave? What a fool I would be."
       ],
-      "sharh": "The change in his hair makes an ordinary building project a question about the use of his remaining time."
+      "sharh": "His hair has gone white, yet he can still picture himself building another home. The thought of the grave makes him question where he is putting his labour."
     },
     "2": {
       "translation": [
-        "My grey hair tells me I shall die",
-        "soon. It announces my death to me, and it speaks true."
+        "My grey hair tells me I shall soon be dead.",
+        "It announces my own death to me, and speaks the truth."
       ],
-      "sharh": "Grey hair is both a bodily sign and a bearer of news normally delivered to the survivors."
+      "sharh": "It is usually the living who hear a death announced. Here his own grey hair brings him the news of his death."
     },
     "3": {
       "translation": [
         "My life wears through by day and night.",
         "Can I mend what keeps on tearing?"
       ],
-      "sharh": "A lifetime becomes cloth that wears thin faster than it can be repaired. Three possible words for mending preserve the image."
+      "sharh": "He imagines his life as a garment. Every day and night wears another hole in it, and he can see no way to mend the time he has lost."
     },
     "4": {
       "translation": [
         "I seem to see my body stretched upon my bier,",
         "one person silent, another crying aloud in anguish."
       ],
-      "sharh": "He can describe the mourners because imagination lets him witness his own funeral."
+      "sharh": "He pictures his own body on the bier. One mourner stands silent while another cries out in grief."
     },
     "5": {
       "translation": [
         "When asked about me they answer and lament,",
         "their tears pouring down, “This is al-Muwaffaq.”"
       ],
-      "sharh": "His familiar title, spoken aloud by others, makes the imagined procession unmistakably his own."
+      "sharh": "In his mind he hears the mourners answer someone asking who is on the bier. They give the title people called him by in life."
     },
     "6": {
       "translation": [
-        "I disappear into a narrow cleft in the ground,",
-        "laid in a niche with stone closed over it."
+        "I am hidden in a narrow cleft in the earth",
+        "and laid in a grave recess with stone closing over it."
       ],
-      "sharh": "Each successive enclosure removes him further from the sight of those above ground."
+      "sharh": "He pictures the narrow opening in the earth, then the still smaller recess where his body is laid and the stone closes over it."
     },
     "7": {
       "translation": [
         "My most trusted friend scatters earth over me.",
         "The one who cares for me delivers me to the grave."
       ],
-      "sharh": "The burial hurts precisely because it is the faithful friend's last act of care."
+      "sharh": "The very friend he trusts most casts the earth over him. Someone who cares for him must still leave him in the grave."
     },
     "8": {
       "translation": [
         "My Lord, keep me company on my day of loneliness.",
         "I believe what You have sent down."
       ],
-      "sharh": "He has imagined the point at which human company ends and turns to another listener."
+      "sharh": "At the moment he imagines being left alone, he turns to God for company and affirms his trust in what God has revealed."
     },
     "9": {
       "translation": [
         "What harm is there in my returning to God,",
         "to One kinder and gentler to me than my own family?"
       ],
-      "sharh": "The family has just lost the power to accompany him. The repeated ending entrusts him to a still greater kindness."
+      "sharh": "The family he loves must leave him, but the One he is going to is gentler with him than they are. That thought answers the fear with which he pictured his burial."
     }
   },
   "words": {
@@ -81,7 +81,7 @@
       "word": "رَقعَ",
       "head": "رَقع",
       "root": "ر ق ع",
-      "meaning": "Mending a tear. The sung word is uncertain. Ibn Rajab gives ratq and Sibt ibn al-Jawzi gives rafw, both meaning repair."
+      "meaning": "Patching a tear. The exact word in the recitation is uncertain. Ibn Rajab has ratq, sewing a tear shut, and Sibt ibn al-Jawzi has rafw, darning it."
     },
     "4.2.4": {
       "word": "مُعوِلٍ",
@@ -102,7 +102,7 @@
     },
     "8.2.2": {
       "word": "لِما",
-      "meaning": "“In what You have sent down”. The two sources and the transcriptions divide over the opening preposition."
+      "meaning": "I believe what You have revealed. Ibn Rajab has li-ma and Sibt ibn al-Jawzi bi-ma. The preposition is indistinct in the recitation, and both readings express belief in revelation."
     }
   }
 }

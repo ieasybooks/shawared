@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Old dwellings and cattle pens stir my heart",
-  "intro": "Umar ibn Abi Rabi’a stands among abandoned dwellings and remembers the women who once walked near them. Just as they wish to see him, he rides into view. Ibrahim al-A’rabi’s Beirut edition (Maktabat Sadir, pp. 186–187) gives all sixteen bayts in the order sung here, with a speaking part for each of the three sisters. Fayiz Muhammad and Abd al-Hamid each print fifteen, with the women speaking together in one bayt. Ibn Asakir gives the eldest sister’s question in the words sung here, and Ibn Hijja also quotes the sisters’ dialogue.",
+  "intro": "Umar ibn Abi Rabi'a asks the empty dwellings for news of a woman who once lived there. He remembers her companions wishing he would come and his horse carrying him into view. Here each of three sisters speaks in turn. Another version gives the question and answer to the women together.",
   "abyat": {
     "1": {
       "translation": [
@@ -22,10 +22,10 @@
     },
     "3": {
       "translation": [
-        "I stood there one day on end,",
+        "One day I stood there for hours,",
         "asking the dwelling whether it had news"
       ],
-      "sharh": "He spends the day at a place that cannot answer him. The sentence reaches across the verse break for the woman whose news he wants."
+      "sharh": "Umar spends the day standing there. The house is empty, but it is the house he asks for news of the woman."
     },
     "4": {
       "translation": [
@@ -74,35 +74,35 @@
         "While they were speaking of me they saw me,",
         "less than a mile off, on my galloping blaze-faced horse."
       ],
-      "sharh": "The man just mentioned in the third person enters the story as “me”. Distance and the horse’s white blaze give the women something definite to see."
+      "sharh": "The women are still speaking of Umar when they see him less than a mile away. His horse has a white blaze on its forehead."
     },
     "11": {
       "translation": [
         "The eldest said, “Do you recognise the young man?”",
         "The middle sister said, “Yes, this is Umar.”"
       ],
-      "sharh": "The eldest asks for recognition. The middle sister promptly supplies his name, leaving their youngest companion to say how obvious it is."
+      "sharh": "The eldest asks whether her sisters recognise the rider. The middle sister names him."
     },
     "12": {
       "translation": [
         "The youngest, whose heart I had won, said,",
         "“We know him. Can the moon go unseen?”"
       ],
-      "sharh": "The youngest can dispense even with his name. Umar slips in his own claim to have captured her heart just before she makes his appearance as unmistakable as the moon."
+      "sharh": "The youngest says he is as easy to recognise as the moon. It is Umar who breaks in to say he has won her heart."
     },
     "13": {
       "translation": [
         "“Here is a lover who made no stop short of us.",
-        "Fate and the appointed hour have brought him here.”"
+        "Fate and destiny drove him to us.”"
       ],
-      "sharh": "The rider never turned aside on the way. The speaker gives his timely arrival a second cause in fortune and the hour appointed for it."
+      "sharh": "The rider never turned aside. She takes his arrival just as they wished to see him as the work of fate."
     },
     "14": {
       "translation": [
         "“He reached us as it lowered its breast,",
         "the camel of night, and stretched itself over him.”"
       ],
-      "sharh": "The image begins with a great breast descending. Only after the verse turns does the listener discover whose it is, the night figured as a camel settling down."
+      "sharh": "Darkness comes down like a camel lowering its breast to the ground, then stretching out over the rider."
     },
     "15": {
       "translation": [
@@ -151,7 +151,7 @@
     },
     "3.1.2": {
       "word": "فيهِ",
-      "meaning": "There, in that place. Al-A’rabi prints the masculine pronoun heard here. Fayiz Muhammad and Abd al-Hamid have a feminine pronoun referring to the dwellings."
+      "meaning": "There, in that place. Al-A'rabi prints the masculine pronoun heard here. Fayiz Muhammad and Abd al-Hamid have a feminine pronoun referring to the dwellings."
     },
     "4.1.3": {
       "word": "لِأَترابٍ",
@@ -202,7 +202,7 @@
     },
     "8.2.1-2": {
       "word": "وَحَبابُ الشَّوقِ",
-      "meaning": "“The height of longing”, as Abd al-Hamid explains it. Al-A’rabi sees an image of ripples and bubbles coming to the surface of water."
+      "meaning": "“The height of longing”, as Abd al-Hamid explains it. Al-A'rabi sees an image of ripples and bubbles coming to the surface of water."
     },
     "9.1.3": {
       "word": "مُنيَتُنا",
@@ -212,7 +212,7 @@
     },
     "10.1.1": {
       "word": "بَينَما",
-      "meaning": "While they were speaking of him. Al-A’rabi has the shorter baynā, also meaning “while”."
+      "meaning": "While they were speaking of him. Al-A'rabi has the shorter bayna (بينا), also meaning “while”."
     },
     "10.2.2-3": {
       "word": "قيدِ المَيلِ",
@@ -245,7 +245,7 @@
       "word": "الحَينُ",
       "head": "الحَين",
       "root": "ح ي ن",
-      "meaning": "Fate, as Fayiz Muhammad explains it. Al-A’rabi takes it to mean an ordeal."
+      "meaning": "Fate, as Fayiz Muhammad explains it. Al-A'rabi takes it to mean an ordeal."
     },
     "14.1.4": {
       "word": "بَركَهُ",
@@ -274,13 +274,13 @@
       "word": "الأَبرامُ",
       "head": "الأَبرام",
       "root": "ب ر م",
-      "meaning": "Men who hold back their share of a communal stake, in Fayiz Muhammad and Abd al-Hamid. Al-A’rabi connects the word with weariness and vexation."
+      "meaning": "Men who hold back their share of a communal stake, in Fayiz Muhammad and Abd al-Hamid. Al-A'rabi connects the word with weariness and vexation."
     },
     "16.2.4": {
       "word": "وَالقَذَر",
       "head": "القَذَر",
       "root": "ق ذ ر",
-      "meaning": "Ill company in Fayiz Muhammad’s reading, followed in the translation. Al-A’rabi understands the word as a woman’s reluctance to be near men."
+      "meaning": "Ill company in Fayiz Muhammad’s reading, followed in the translation. Al-A'rabi understands the word as a woman’s reluctance to be near men."
     }
   }
 }

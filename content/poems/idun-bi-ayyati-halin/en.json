@@ -3,22 +3,22 @@
   "source": {
     "name": "Shawared commentary"
   },
-  "title": "Eid, in what state have you returned?",
-  "intro": "Mu'jiz Ahmad dates this poem to the day of Arafat in 350 AH, the day before al-Mutanabbi left Egypt after his disappointed hopes at Kafur al-Ikhshidi’s court. The loneliness of a festival leads through failed pleasures and empty promises into an attack on the ruler and his entourage, and a declaration of departure. The satire turns Kafur’s colour, former enslavement and castration into instruments of abuse; the commentary identifies those prejudices and distinguishes the poem’s accusations from established history. Osama al-Nahari performs twenty-eight of the thirty bayts in the two commentaries consulted, omitting two and preserving several readings that differ from their texts.",
+  "title": "Eid, What Have You Brought This Time?",
+  "intro": "According to Mu'jiz Ahmad, al-Mutanabbi wrote this on the day before Eid al-Adha in 350 AH, one day before he left Egypt. His loved ones are beyond the desert, and all he has to show for his time with Kafur al-Ikhshidi is a treasury of promises. His complaint to the festival turns into an attack on Kafur. The poet accuses him of treachery and uses his Blackness, former enslavement and castration to insult him.",
   "abyat": {
     "1": {
       "translation": [
-        "Eid, in what state have you returned, O Eid—",
-        "with what has passed, or to renew some matter?"
+        "Eid, in what state have you come back to me?",
+        "With what has gone before, or with something new?"
       ],
-      "sharh": "The feast returns, but he doubts that his circumstances can change with it. Addressing the day itself turns a public celebration into a measure of personal disappointment."
+      "sharh": "He speaks to the festival as to a returning visitor, asking whether it brings back the same disappointments or something new this year."
     },
     "2": {
       "translation": [
         "The desert lies between me and those I love;",
         "would that deserts beyond deserts lay between me and you."
       ],
-      "sharh": "The second address is to Eid. He wishes the festival as far away as his loved ones, since its arrival only sharpens their absence."
+      "sharh": "A desert already separates him from the people he loves. If only he could put desert after desert between himself and this festival that brings their absence home."
     },
     "3": {
       "translation": [
@@ -67,14 +67,14 @@
         "What I have suffered from this world—and strangest of all,",
         "I am envied for the very thing I lament."
       ],
-      "sharh": "Others envy his apparent access to power. He presents the same position as an affliction, exposing the gap between public reputation and private experience."
+      "sharh": "Other poets envy him his place near Kafur. That very place is what he complains of."
     },
     "10": {
       "translation": [
         "I am the rich man whose hand and treasurer rest easiest;",
         "I am wealthy, and my wealth is promises."
       ],
-      "sharh": "An empty treasury requires no work. The boast of wealth reverses itself when he reveals that all his assets consist of unfulfilled assurances."
+      "sharh": "His fortune consists entirely of promises. Little wonder his own hand and his treasurer have so much rest. There is nothing to count or put away."
     },
     "11": {
       "translation": [
@@ -95,14 +95,14 @@
         "Death never takes a soul from among them",
         "without a stick in hand against its stench."
       ],
-      "sharh": "Death becomes a fastidious figure unwilling to touch them. The invented physical disgust intensifies the poet’s moral accusation."
+      "sharh": "He imagines Death so revolted by the souls of his hosts that it picks them up with a stick to keep its hands clean."
     },
     "14": {
       "translation": [
         "Whenever a wicked slave murders his master",
         "or betrays him, must Egypt secure his power?"
       ],
-      "sharh": "He alleges that betrayal is rewarded with authority in Egypt. The charge targets Kafur’s rise; it is an accusation within the satire, not evidence by itself that Kafur murdered his former master."
+      "sharh": "Al-Mutanabbi accuses Kafur of betraying his master to take power, then challenges the Egyptians who accepted him. The accusation of murder comes from his adversary."
     },
     "15": {
       "translation": [
@@ -130,7 +130,7 @@
         "Buy no slave unless a stick comes with him;",
         "slaves are filthy and ill-starred."
       ],
-      "sharh": "The attack expands from Kafur to enslaved people as a group. Its injunction to violence and language of impurity expose the cruelty of the poet’s status-based invective."
+      "sharh": "Al-Mutanabbi turns his quarrel with Kafur into abuse of enslaved people as a group. He tells a buyer to buy a stick along with a human being so that he can beat that person into submission."
     },
     "19": {
       "translation": [
@@ -247,7 +247,7 @@
       "word": "وَجناءُ",
       "head": "وَجناء",
       "root": "و ج ن",
-      "meaning": "A sturdy she-camel; also explained as one with broad cheekbones. Both full transcripts recover wajna, but the narrow clip and phone decoder give a z-like consonant. The edition retains the attested word with that uncertainty."
+      "meaning": "A strong, sturdy she-camel, also described as broad-cheeked. The first consonant is indistinct in the recitation. This is the word the commentaries give."
     },
     "3.2.2": {
       "word": "حَرفٌ",
@@ -344,7 +344,7 @@
     },
     "9.1.5": {
       "word": "وَأَعجَبُهُ",
-      "meaning": "The strangest of what he has encountered. Both continuous and both excerpt transcripts recover a masculine pronoun, though the acoustic scores and final vowel do not settle it independently; both commentaries have a feminine one, referring to the world or its wonders."
+      "meaning": "The strangest of what he has suffered. The commentaries give a feminine pronoun, making this the strangest thing about the world or its wonders."
     },
     "9.2.4": {
       "word": "شاكٍ",
@@ -488,7 +488,7 @@
       "word": "العَضاريطُ",
       "head": "عُضروط",
       "root": "ع ض ر ط",
-      "meaning": "Dependants who serve for their food, a contemptuous description of the entourage. The transcriptions misdivide this word and al-raadid; the phone trace does not settle every consonant. The edition retains the coherent pair explained by both commentaries."
+      "meaning": "Followers who serve for their food. The poet uses the word to belittle Kafur’s courtiers."
     },
     "21.2.4": {
       "word": "الرَّعاديدُ",

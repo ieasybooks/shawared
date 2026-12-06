@@ -54,3 +54,7 @@ Release `bb22c86becf1da0956007d2e863e7e054ab08b4b3bbf74c21e87b6df401eab2a`. The 
 ## Completion checks
 
 The scoped content check passes, with the documented formatter false positive and pending batch-upload notice. Every card repeats its exact Arabic span in both languages. The typesetting proof for 8.1 was inspected on mobile and desktop; neither wraps or collides. Working evidence is in `media/research/wa-qailatin-lamma/` and `media/work/LFdv6xJItm8/`, including original/full transcripts, tail clips, fits, phones, release snapshots, clip hashes and `integrity.json`. Publication is part of the complete fifty-poem batch.
+
+## Reading notes
+
+The two diwan pages give the woman’s prayer and the opening her fingers make in the curtain, «نقبته بيننا بالأصابع». At 4 Sadir has scattered pearls, «لؤلؤاً متناثراً», and al-Maarif prints falling pearls, «متساقطاً». At 6 both pages print the plural «المطالع». Al-Maarif p. 155 n. 3 reports «ل: للمطامع», with mim before the final ayn (hopes or objects of desire). This apparatus entry does not attest singular «المطلع». The singular remains an acoustic possibility in the existing listening record. At 8 «تبكي وأبكي … تركنا الأرض» gives the tears to both lovers. Sadir glosses the pool in 8 with «اجتمع فيه وطال مكثه». [Dar Sadir, p. 197](https://archive.org/details/3439pdf_202001/page/n196/mode/1up) · [Dar al-Maarif, p. 155](https://archive.org/details/3303pdf_202001/page/n154/mode/1up)

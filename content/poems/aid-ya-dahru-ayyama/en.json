@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Give me back the days of youth, O time",
-  "intro": "Mahmud Sami al-Barudi asks time to give back his youth. He rebuilds a whole day from the colour of the rising sun, the movement of trees and the bubbles on a cup, then measures what experience of other people has taught him. The diwan introduces this poem as a recollection of youth and expressly names Ceylon for the poem that follows. Anas Bouziga sings all thirty-two verses.",
+  "intro": "Mahmud Sami al-Barudi asks time to give him back his youth. A garden comes into view at sunrise, then a cup of red wine the colour of a chestnut horse. When the memory fades, the grey-haired man has something to say about keeping company with people whose faults he knows.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "A time whose outlines, whenever they cross my mind,",
         "make me weep at the sheer force of what I feel."
       ],
-      "sharh": "An outline glimpsed in thought is enough to make him weep. His recollection is beginning to take visible shape."
+      "sharh": "Even a glimpse of those days in his mind brings him to tears."
     },
     "3": {
       "translation": [
@@ -74,14 +74,14 @@
         "Morning outings and evening returns were all one to us,",
         "play upon play upon play."
       ],
-      "sharh": "The outings at either end of the day have the same use. Repeating the word for play makes the day sound as though it never changed."
+      "sharh": "They set out in the morning and come home in the evening. The same word, “play”, fills the interval three times over."
     },
     "11": {
       "translation": [
         "Many a meadow we turned aside to",
         "as the sun’s first edge wore a skin of gold."
       ],
-      "sharh": "The visible edge of the rising sun has a hide of raw gold. It is the first of many bodily details he gives the landscape."
+      "sharh": "He and his companions turn aside to a meadow just as the sun’s first light shows. The sun seems to wear a hide of unworked gold."
     },
     "12": {
       "translation": [
@@ -92,17 +92,17 @@
     },
     "13": {
       "translation": [
-        "The blossoms on its branches wore an open smile.",
-        "The water in its stream was sweet as a kiss."
+        "The blossoms on its branches smiled,",
+        "and the stream ran sweet as a lover’s lips."
       ],
-      "sharh": "The blossoms acquire a face and the stream the moisture of a lover’s lips. Sight and taste turn a garden into company."
+      "sharh": "The blossoms have smiling faces and the stream has lips. He tastes its sweet water as if it came from a lover’s mouth."
     },
     "14": {
       "translation": [
         "The branches seemed like slender women swaying past",
         "in garments of finely patterned flowers."
       ],
-      "sharh": "The branches supply the moving bodies, the patterned blossoms their clothes. The women he sees are still entirely made of trees and flowers."
+      "sharh": "The branches sway like women walking. The coloured blossoms on the branches dress them in patterned gowns."
     },
     "15": {
       "translation": [
@@ -123,14 +123,14 @@
         "Many a day, soft at both ends and moist with dew,",
         "had gentle air and a thin veil of cloud."
       ],
-      "sharh": "Both dawn and evening were mild. The cloud is a fine, loose covering through which the light can pass."
+      "sharh": "The day is mild at dawn and dusk, with a moist breeze and thin white clouds."
     },
     "18": {
       "translation": [
-        "That day I was out reliving my youth before sunrise,",
-        "up early, before the crow’s first call."
+        "That day I was out seeking pleasure before sunrise,",
+        "up early, before the crow called."
       ],
-      "sharh": "His outing beats two customary signals for morning, the rise of the sun and the crow’s call."
+      "sharh": "He is out enjoying himself before either the rising sun or the crow’s call announces morning."
     },
     "19": {
       "translation": [
@@ -144,14 +144,14 @@
         "Bridle her with water and she grows quiet,",
         "a breast strap of bubbles circling her neck."
       ],
-      "sharh": "Water tames the wine as a bridle tames a horse. Bubbles around the surface complete the image of harness against the animal’s neck."
+      "sharh": "Water checks the strength of the wine as a bridle checks a headstrong horse. The bubbles form a necklace where its breast strap would sit."
     },
     "21": {
       "translation": [
-        "Rose-red, she glowed when lifted in a hand",
-        "that showed her to the light as if stained with henna."
+        "Rose-red, the wine glows in the hand",
+        "that holds it to the light, as if the hand were hennaed."
       ],
-      "sharh": "Wine, hand and sunlight share one ruddy colour. Henna gives the living hand a way to take on the colour of the cup."
+      "sharh": "The red wine catches the light in someone’s hand. Its colour makes the hand itself look hennaed."
     },
     "22": {
       "translation": [
@@ -165,7 +165,7 @@
         "We proclaimed our love and cared nothing for the consequences.",
         "We spoke what was right and favoured no one."
       ],
-      "sharh": "The old freedom had an ethical face for him as well. He remembers speaking his mind as fondly as he remembers his loves."
+      "sharh": "They were as open about what they thought right as they were about whom they loved. Neither called for deference to anyone."
     },
     "24": {
       "translation": [
@@ -198,7 +198,7 @@
     "28": {
       "translation": [
         "Put no trust in time. Everything",
-        "you see in it is bound for disappearance."
+        "you see in it will pass away."
       ],
       "sharh": "His own experience becomes a warning to another person. A support that is itself passing cannot bear anyone for long."
     },
@@ -221,7 +221,7 @@
         "Yet among friends I have seen no man so worthy",
         "that he stands above all blame and reproach."
       ],
-      "sharh": "Even an excellent companion will sometimes give cause for complaint. That finding makes a rule for living with others necessary."
+      "sharh": "Even the worthiest of the friends he has known has sometimes given him cause for reproach."
     },
     "32": {
       "translation": [
@@ -306,7 +306,7 @@
     "11.2.1-2": {
       "word": "وَقَرنُ الشَّمسِ",
       "head": "قَرنُ الشَّمس",
-      "meaning": "“The sun’s horn”, the first rim of the disc to appear at sunrise."
+      "meaning": "“The sun’s horn”, the first glint of the rising sun."
     },
     "11.2.3": {
       "word": "تِبرِيُّ",
@@ -479,7 +479,7 @@
       "word": "عَجزٍ",
       "head": "عَجز",
       "root": "ع ج ز",
-      "meaning": "Inability. Both editions give the noun in “a turning away out of incapacity”. The sustained voice can suggest the adjective “incapable”."
+      "meaning": "Lack of strength. He still wants the pleasure he can no longer enjoy."
     }
   }
 }

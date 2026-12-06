@@ -4,7 +4,7 @@
     "name": "Al-Tabrizi and al-Suli"
   },
   "title": "Idolatry's affairs have come to their worst end",
-  "intro": "Abu Tammam praises al-Mu'tasim after the defeat and capture of Babak al-Khurrami, recounting al-Afshin's role in the campaign. The poem moves from Azerbaijan's recovery through battles and strongholds to captivity and execution, ending with praise of the caliph's judgement. Its portrayals of the enemy and his people belong to a court celebration of victory and are not treated here as neutral historical testimony. Osama al-Nahari performs all eighty-eight bayts in the order of al-Tabrizi's and al-Suli's commentaries; the notes distinguish variant readings and acoustic uncertainties.",
+  "intro": "Abu Tammam opens with news of Babak al-Khurrami’s defeat, then returns to Azerbaijan when Babak was at the height of his power. He praises the caliph al-Mu'tasim, who sent al-Afshin against him, and follows Babak from his mountain strongholds to his execution in Samarra. The story is told from the victors’ side, though the poet also sees fear in the faces of the captive women.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,14 +39,14 @@
         "It grew ugly; what showed us its ugliness",
         "was the freshness and beauty all around it."
       ],
-      "sharh": "Surrounding prosperity makes the region's misery more conspicuous. The contrast prepares the comparison with an unadorned woman in the next bayt."
+      "sharh": "What made Azerbaijan’s misery plain to him was the sight of the thriving, lovely country all around it."
     },
     "6": {
       "translation": [
         "So an unadorned woman's gloom does not grow extreme",
         "until time gives her an adorned neighbour."
       ],
-      "sharh": "An unadorned woman feels her deprivation more keenly beside someone wearing jewellery. The point is the force of comparison, rather than a claim that beauty depends on ornaments."
+      "sharh": "A woman may scarcely mind going without jewellery until she has a richly adorned neighbour. That is how he sees Azerbaijan beside the lands around it."
     },
     "7": {
       "translation": [
@@ -57,10 +57,10 @@
     },
     "8": {
       "translation": [
-        "A folly of the days raised his arm aloft",
-        "and gave to him without his asking."
+        "In a fit of folly the days took him by the arm,",
+        "raised him high and gave him what he never asked for."
       ],
-      "sharh": "Fortune's foolish generosity, rather than merit, is said to have raised Babak. Lifting his arm pictures the assistance that enabled his ascent."
+      "sharh": "Fortune took Babak by the arm and raised him to power unasked. Abu Tammam blames the rise on a lapse of judgement by the days themselves."
     },
     "9": {
       "translation": [
@@ -74,7 +74,7 @@
         "He filled men's ribs to overflowing with a fear",
         "before which the warriors' fury failed."
       ],
-      "sharh": "Fear fills the chest like liquid filling a vessel. It disables the aggressive energy on which a champion's courage depends."
+      "sharh": "Fear of Babak filled his enemies’ chests until even the bravest lost the spirit to fight."
     },
     "11": {
       "translation": [
@@ -99,10 +99,10 @@
     },
     "14": {
       "translation": [
-        "He gave the sword's blade every tender child,",
-        "before his blood had reddened."
+        "He gave the sword’s blade every boy just coming of age,",
+        "children whose blood had yet to redden."
       ],
-      "sharh": "The accusation extends his violence even to very young children. The old image of blood not yet reddened signifies immaturity; it is not a physiological statement."
+      "sharh": "Abu Tammam accuses Babak of putting boys just entering their youth to the sword. He pictures them as children whose blood had yet to redden. In another reading the victim is an infant still in the cradle."
     },
     "15": {
       "translation": [
@@ -116,14 +116,14 @@
         "Fear showed him that he had not killed the lions",
         "if he had spared their cubs."
       ],
-      "sharh": "The poet explains the killing of children as fear of future avengers. The fathers are lions and the sons their cubs; the Arabic word for lions runs across the caesura."
+      "sharh": "The poet says Babak feared that sons would grow up to avenge their fathers. Kill the lions and spare the cubs, and it will be as though the lions still lived."
     },
     "17": {
       "translation": [
         "Had the Dajjal seen some of his deeds,",
         "the one-eyed Dajjal's tears would have streamed."
       ],
-      "sharh": "Even the Dajjal, an emblem of evil in Islamic tradition, would weep at these deeds. This is the poem's hostile hyperbole, not a comparison offered as historical evidence."
+      "sharh": "He imagines the one-eyed Dajjal, himself a figure of great evil, watching Babak’s deeds. Even that single eye would run with tears."
     },
     "18": {
       "translation": [
@@ -137,14 +137,14 @@
         "Certain that killing him would wipe away",
         "what there had been of oversight and neglect,"
       ],
-      "sharh": "His death is imagined as making amends for earlier failures to suppress him. The claim belongs to the praise of the caliph and continues into the next bayt."
+      "sharh": "Abu Tammam pictures al-Mu'tasim certain that God will wipe away his earlier neglect once he has put an end to Babak."
     },
     "20": {
       "translation": [
         "like prayer, which when performed puts right",
         "all the deeds that came before it."
       ],
-      "sharh": "The comparison gives victory the restorative force of prayer. The performed “before it” follows al-Tabrizi; al-Suli's main text reads “after it.”"
+      "sharh": "In the comparison, a prayer duly performed puts earlier deeds right. Al-Suli reads “after it”, so that it is the deeds still to come that the prayer sets right."
     },
     "21": {
       "translation": [
@@ -158,7 +158,7 @@
         "He met his sickness with the harsh cauteriser,",
         "seeing that the salve had brought no cure."
       ],
-      "sharh": "Force follows the failure of gentler treatment, as cautery follows an ineffective ointment. Al-Tabrizi also allows al-Afshin as the subject: he offered peace before resorting to battle."
+      "sharh": "The caliph is like a man who has tried salve for Babak’s sickness and now sends al-Afshin to cauterise it. Or al-Afshin is the healer throughout, first offering peace and then fighting when Babak refuses it."
     },
     "23": {
       "translation": [
@@ -169,17 +169,17 @@
     },
     "24": {
       "translation": [
-        "The sons of Islam marched through its night",
-        "with lions' hearts in the breasts of men."
+        "The sons of Islam marched by night, setting out early,",
+        "with lions’ hearts in the breasts of men."
       ],
-      "sharh": "The army advances by night with a lion's courage inside human bodies. The image prepares the description of men readying themselves for battle."
+      "sharh": "The army rode through the night, with lions’ hearts beating in human chests. Al-Suli takes the second verb to mean they set out early in the night."
     },
     "25": {
       "translation": [
         "They drew their hems above their shins in an hour",
         "that ordered war's robe to trail."
       ],
-      "sharh": "The men lift their garments to act freely while war lets its robe trail in grandeur. Opposite movements express readiness amid a battle growing in scale."
+      "sharh": "The men hitch up their hems while war lets its own robe trail proudly at their courage. Al-Marzuqi takes their gesture as readiness for the encounter. In a fight, armour would normally cover their legs."
     },
     "26": {
       "translation": [
@@ -200,7 +200,7 @@
         "He took flight as a brother, convinced",
         "it was Abu Sammal's stubborn resolve."
       ],
-      "sharh": "Flight becomes his chosen kinsman, linked to the proverbial obstinacy of Abu Sammal. Al-Tabrizi also allows the comparison to concern the relentless action of Babak's conqueror rather than his own resolve to flee."
+      "sharh": "Babak clings to flight like a brother. Abu Sammal once lost his camel and vowed he would have her back. Either Babak is as set on getting away, or his conqueror is as set on driving him off."
     },
     "29": {
       "translation": [
@@ -233,9 +233,9 @@
     "33": {
       "translation": [
         "He mingled courage with modesty, and they became",
-        "beauty blended with a lover's coy delight."
+        "like beauty made lovelier, to a lover’s eyes, by coyness."
       ],
-      "sharh": "Modesty gives courage the added charm that coyness lends beauty in a lover's eyes. The warrior's strength is enhanced by restraint rather than boastfulness."
+      "sharh": "The warrior’s modesty lends his courage the charm that coyness adds to beauty in a lover’s eyes. Another reading pairs his courage with generosity."
     },
     "34": {
       "translation": [
@@ -256,7 +256,7 @@
         "How often it had suckled him with milk,",
         "if only the spears had let him feed, unweaned."
       ],
-      "sharh": "The milk stands for the land's resources and revenues. Spears forcibly wean him from the region that had nourished his power."
+      "sharh": "Babak lived on Muqan’s wealth as a child lives on its mother’s milk. The land had fed him for years when the spears weaned him."
     },
     "37": {
       "translation": [
@@ -270,7 +270,7 @@
         "They made their spears the steps to the Kadhajat,",
         "with their thickets, tangled woods and hidden hollows."
       ],
-      "sharh": "Spears become steps to wooded strongholds. Al-Suli takes this as Babak's men fleeing and climbing to their refuges; the preceding description of cavalry also allows an image of armed assault. The Arabic word for ‘possessing’ crosses the caesura."
+      "sharh": "Al-Suli sees Babak’s men fleeing to their wooded strongholds, climbing as though their spears were steps. Read straight on from the horsemen in the last verse, the men going up can instead be the attackers."
     },
     "39": {
       "translation": [
@@ -284,14 +284,14 @@
         "No tyranny has ever lasted long",
         "without its excess leaving lifetimes short."
       ],
-      "sharh": "The excess that seems to prolong a tyrant's power instead shortens lives. Long and short reverse their expected relationship."
+      "sharh": "Their tyranny lasted a long time and cut their own lives short. He makes their fate a judgement on anyone who uses power this way."
     },
     "41": {
       "translation": [
         "At the two heights of Abrashtuwim and Darudh,",
         "victory's she-camels conceived after barrenness."
       ],
-      "sharh": "Victory becomes a herd newly pregnant after a barren interval. The image expresses renewed success after hopes of defeating Babak had faltered."
+      "sharh": "Al-Mu'tasim’s men had given up hope of victory. On these two heights hope returns, like she-camels that have at last conceived after a barren season."
     },
     "42": {
       "translation": [
@@ -312,7 +312,7 @@
         "Let them thank night's shelter and Darudh:",
         "they are clients of Darudh and the dark."
       ],
-      "sharh": "The fugitives owe allegiance to the mountain and darkness that saved them. Calling them clients makes their protectors something other than their own courage."
+      "sharh": "Let the fugitives give thanks to the dark and to Darudh. The men owe these two protectors the allegiance they would owe a patron who saved their lives."
     },
     "45": {
       "translation": [
@@ -337,10 +337,10 @@
     },
     "48": {
       "translation": [
-        "The evening at the hill that revived guidance",
-        "stands as a mighty evening among evenings."
+        "That evening on the hill, when guidance found its feet again,",
+        "holds a place of honour among evenings."
       ],
-      "sharh": "That battle evening is ranked above other evenings because it restores the cause the poet calls guidance. Its importance lies in the change it brings, not merely the time of day."
+      "sharh": "To the poet, the cause he calls right guidance recovered its strength that evening on the hill. That gives the evening its distinction."
     },
     "49": {
       "translation": [
@@ -351,17 +351,17 @@
     },
     "50": {
       "translation": [
-        "No figure had yet put on its shadow",
-        "when noon struck their ease with its undoing."
+        "Before a man could clothe himself in his shadow,",
+        "the sun turned at noon and their good fortune passed away."
       ],
-      "sharh": "The defeat comes before a person's returning shadow can wrap him. The Arabic word for noon also means passing away, linking the hour with the loss of prosperity; the commentators differ over the exact shadow-length intended."
+      "sharh": "Their good fortune gives way as the sun turns at noon. Al-Tabrizi imagines a man clothed in a shadow as long as he is tall. Al-Suli sees the opposite end of its course, when it draws in under his feet."
     },
     "51": {
       "translation": [
         "Their leader's blunders brought them into the open;",
         "a camel driver's harshness can bring down his camels."
       ],
-      "sharh": "The leader's mistakes expose his followers. Like a driver ruining his camels through harsh handling, he destroys those entrusted to him."
+      "sharh": "Their strongholds had sheltered them until Babak’s mistakes brought them into the open. He bears the blame as a camel driver does when he drives his animals to ruin."
     },
     "52": {
       "translation": [
@@ -417,42 +417,42 @@
         "outstripping grey hair to rob him",
         "of wisdom's home, his crown and the back of his head."
       ],
-      "sharh": "The blade reaches his head before old age can turn it grey. The home of judgement is the head itself, taken away before the fighter grows old."
+      "sharh": "The sword reached the young man’s head before grey hair could. In taking his head, crown and nape, it took the place where his judgement lived."
     },
     "60": {
       "translation": [
-        "noble in death's midst alone,",
-        "ignoble in uncles on either side."
+        "Noble only in the face of death,",
+        "base in his uncles on his father’s side and his mother’s."
       ],
-      "sharh": "Nobility is conceded only to his conduct in danger, while both sides of his ancestry are insulted. The genealogical judgement is invective, not a sourced account of his family."
+      "sharh": "Courage in the face of death earns even this enemy the poet’s praise. In the same breath Abu Tammam insults the young man’s kin on both sides."
     },
     "61": {
       "translation": [
         "He endured a dog's life, yet",
         "died a captive with a lion's death."
       ],
-      "sharh": "The poet contrasts a contemptible life with courage at execution. The Arabic phrase for dying under restraint should not be mistaken for an unqualified death in open battle."
+      "sharh": "The poet despises the life this man led and likens it to a dog’s. Yet he credits him with a lion’s courage when, a prisoner, he faced execution."
     },
     "62": {
       "translation": [
-        "We returned with every secluded maiden in whom",
-        "time's promises came true after long delay."
+        "We came back with every sheltered maiden,",
+        "time’s promises fulfilled in her at last."
       ],
-      "sharh": "The victorious voice describes women taken captive as the fulfilment of long-delayed hopes. Their capture is celebrated from the conquerors' perspective, not presented as a willing journey."
+      "sharh": "The victors return with women they have taken captive. To the men who had long hoped for this, time itself seems to have kept a promise."
     },
     "63": {
       "translation": [
         "Fears waded through her beauty and left",
         "the water of youth and loveliness no longer clear."
       ],
-      "sharh": "Fear clouds the captive woman's freshness like feet muddying clear water. The image registers the distress inflicted by her capture."
+      "sharh": "The captive’s face had the freshness of clear water. Fear wades in and muddies it, draining the colour from her face."
     },
     "64": {
       "translation": [
         "They were hurried before fastening their waist-wraps,",
         "though used to walking without haste."
       ],
-      "sharh": "The captives are driven away before they can properly dress. Their forced haste reverses a former life of protected ease."
+      "sharh": "Their captors hurry them away before they can fasten their wraps. Once they could walk at their ease."
     },
     "65": {
       "translation": [
@@ -466,7 +466,7 @@
         "they received long abasement in exchange for protection,",
         "tent corners in exchange for curtained chambers."
       ],
-      "sharh": "Their former seclusion is exchanged for prolonged humiliation and makeshift quarters. The new condition comes first in the Arabic construction of exchange."
+      "sharh": "The women once lived in seclusion behind their own curtains. Captivity brings them lasting humiliation and a corner of a tent."
     },
     "67": {
       "translation": [
@@ -477,17 +477,17 @@
     },
     "68": {
       "translation": [
-        "He left his loved ones cast aside, not forgotten:",
-        "forgetfulness has an excuse unlike deliberate abandonment."
+        "He left his loved ones, his heart turned away, his memory intact.",
+        "Forgetting has one excuse, turning away another."
       ],
-      "sharh": "The poet refuses him the excuse of a lapse of memory. His abandonment of loved ones is represented as a conscious preference for his own survival."
+      "sharh": "Babak still remembers the people he abandons to save himself. The poet weighs that choice differently from a lapse of memory."
     },
     "69": {
       "translation": [
         "Spears tore his dust away, revealing a lover",
         "whom thrusts had taught a hater's conduct."
       ],
-      "sharh": "Battle strips away his protective dust and exposes the contradiction between affection and conduct. A man who loved his companions behaves as if he hated them."
+      "sharh": "The spears part the dust around Babak. Al-Tabrizi says that he loved his companions and deserted them in fear as if he hated them. In al-Suli’s reading the spears turned his love for the women he left behind into aversion."
     },
     "70": {
       "translation": [
@@ -508,28 +508,28 @@
         "He wandered on, his resolve already fettered,",
         "until he came to fetters and a chain."
       ],
-      "sharh": "Mental constraint precedes physical capture. The actual chains fulfil an image already applied to his failing will."
+      "sharh": "Babak keeps going with his will already in fetters. By the time he is captured, the chains are real."
     },
     "73": {
       "translation": [
-        "Yielding to violence a collar of blood",
-        "when he recognised the harshness of the anklet,"
+        "He yielded to the bloody collar of his punishment",
+        "when he felt the roughness of the anklet."
       ],
-      "sharh": "The iron “anklet” makes him expect a bloody “necklace.” Ornaments become instruments and signs of punishment."
+      "sharh": "The iron “anklet” tells Babak to expect a collar of blood, and he yields. In al-Suli’s reading he puts on the collar as one might put on a garment."
     },
     "74": {
       "translation": [
-        "he was not caught before fear of death had made him",
-        "fly every flight and range through every range."
+        "They did not catch him until, for fear of death, he fled",
+        "every way he could, roaming far and wide."
       ],
-      "sharh": "Capture follows exhaustive attempts to escape. Repetition stretches out the range of his flight before the narrative closes it."
+      "sharh": "Fear sends Babak in every direction before he is caught. Each verb of flight gets to run its course twice."
     },
     "75": {
       "translation": [
-        "Slaughter best suits a runaway; nothing healed their anger",
-        "like slaughter after so long a chase."
+        "A runaway camel is best slaughtered. Nothing so soothed them",
+        "as slaughtering him after that long, weary chase."
       ],
-      "sharh": "The poet likens him to a runaway animal and presents execution after a wearying chase as satisfaction for his enemies. The judgement expresses the victor's hostility."
+      "sharh": "The poet compares Babak to a runaway camel. For his enemies the long pursuit makes his death all the more satisfying."
     },
     "76": {
       "translation": [
@@ -543,7 +543,7 @@
         "His means of escape were cut when he looked",
         "from the elephant to its driver."
       ],
-      "sharh": "Looking at the elephant and its handler, he realises that escape is over. The former commander is now a captive conveyed at another's will."
+      "sharh": "Babak looks from the elephant to its driver and loses hope of escape. In another reading he has been looking at his troops until his eyes turn to the elephant and its driver."
     },
     "78": {
       "translation": [
@@ -571,7 +571,7 @@
         "Forever unoccupied, yet no man is truly at leisure",
         "when he has no way to occupy himself."
       ],
-      "sharh": "The dead man has no tasks, but this is not the freedom of someone enjoying leisure. Inability to act empties the apparent privilege of meaning."
+      "sharh": "Death has left Babak with nothing to do. To have time to spare, the poet says, a man must still be able to put it to use."
     },
     "82": {
       "translation": [
@@ -585,14 +585,14 @@
         "Through you Islam became a full moon, after",
         "its brightness had been effaced like a waning crescent."
       ],
-      "sharh": "Islam's renewed strength is a moon restored to fullness. The image presents the caliph as reversing an earlier decline."
+      "sharh": "The poet sees Islam shining at full strength again under al-Mu'tasim. Its light had all but vanished, like the last crescent of the month."
     },
     "84": {
       "translation": [
         "You restored to it, after loss, all",
         "that unbelief's hands had diminished after its fullness."
       ],
-      "sharh": "The caliph restores what hostile forces had taken away. Repeated contrasts of completeness and loss make restoration the central achievement."
+      "sharh": "The poet credits al-Mu'tasim with restoring all that hostile hands had taken from Islam. Fullness gives way to loss and then returns."
     },
     "85": {
       "translation": [
@@ -603,27 +603,80 @@
     },
     "86": {
       "translation": [
-        "and in Mu'tasimi resolves amid the terror,",
-        "blessed in both retreat and advance."
+        "and in resolves that bear your name in times of danger,",
+        "blessed in retreat and in advance."
       ],
-      "sharh": "His resolve is given a name formed from al-Mu'tasim's own. Advance and withdrawal cover the full range of decisions, all represented as fortunate."
+      "sharh": "The caliph clothes Islam in acts of resolve so distinctively his that they bear his name. Good fortune attends them in retreat and advance alike."
     },
     "87": {
       "translation": [
         "The ministers' subtle counsel floats above them",
         "like scum, as does the faultfinders' scrutiny."
       ],
-      "sharh": "Ministers' calculations and critics' objections are mere floating debris above the caliph's deeper resolve. The praise makes their counsel secondary to his own capacity."
+      "sharh": "The ministers seek the depths of the matter, yet their counsel floats like specks on water. So do the objections of those who thought the caliph wrong to go to war, including relatives anxious for him."
     },
     "88": {
       "translation": [
-        "Unless a sword holds polish in its temper,",
-        "no polishing will serve it."
+        "Unless a sword already holds a lustre",
+        "in its temper, no polishing will serve it."
       ],
-      "sharh": "External polish cannot supply good steel. Likewise, advisers can refine a ruler's judgement only when he already has the ability the poem attributes to al-Mu'tasim."
+      "sharh": "Good steel can take a polish. In this campaign, the poet says, the ministers’ advice could be of use only because al-Mu'tasim himself knew how to direct it."
     }
   },
   "words": {
+    "82.2.2": {
+      "word": "الإِمراعَ",
+      "head": "إِمراع",
+      "root": "م ر ع",
+      "meaning": "Abundance of pasture and prosperity."
+    },
+    "82.2.3": {
+      "word": "بِالإِمحالِ",
+      "head": "إِمحال",
+      "root": "م ح ل",
+      "meaning": "For barrenness and drought, the condition replaced by prosperity."
+    },
+    "83.2.3-4": {
+      "word": "مَحاقَ هِلالِ",
+      "head": "مَحاق هِلال",
+      "meaning": "The crescent's waning and disappearance at the end of a lunar month."
+    },
+    "85.1.3": {
+      "word": "الغُرَّ",
+      "head": "غُرّ",
+      "root": "غ ر ر",
+      "meaning": "Radiant or white, describing days of victory."
+    },
+    "86.1.4": {
+      "word": "مُعتَصِمِيَّةً",
+      "head": "مُعتَصِمِيّ",
+      "root": "ع ص م",
+      "meaning": "Mu'tasimi: formed from al-Mu'tasim's name to describe his resolves."
+    },
+    "87.2.2": {
+      "word": "القَذى",
+      "head": "قَذى",
+      "root": "ق ذ ي",
+      "meaning": "Small debris or scum floating on water."
+    },
+    "87.2.3": {
+      "word": "وَتَعَقُّبُ",
+      "head": "تَعَقُّب",
+      "root": "ع ق ب",
+      "meaning": "Scrutiny that pursues faults and objections."
+    },
+    "88.1.6": {
+      "word": "صَيقَلٌ",
+      "head": "صَيقَل",
+      "root": "ص ق ل",
+      "meaning": "Lustre. The steel must already be good enough to take a shine."
+    },
+    "88.2.2": {
+      "word": "طَبعِهِ",
+      "head": "طَبع",
+      "root": "ط ب ع",
+      "meaning": "In the nature of its metal. An alternative reading, min sinkhihi, also means “in its very substance”."
+    },
     "1.1.1": {
       "word": "آلَت",
       "head": "آلَ",
@@ -709,7 +762,7 @@
       "word": "خُرُقٌ",
       "head": "خُرُق",
       "root": "خ ر ق",
-      "meaning": "Folly or clumsy judgement, not “rags.” Lisan al-Arab permits both khurq and khuruq; the video card and phonetic trace support the latter here."
+      "meaning": "Folly or bad judgement. The Arabic noun can be pronounced khuruq or khurq."
     },
     "8.1.4-5": {
       "word": "مَدَّ بِضَبعِهِ",
@@ -720,7 +773,7 @@
       "word": "صُعُداً",
       "head": "صُعُد",
       "root": "ص ع د",
-      "meaning": "Upwards. Some automatic transcripts give “good fortune”; the card and both editions describe upward movement."
+      "meaning": "Upwards."
     },
     "9.2.1": {
       "word": "نَبَعاتُ",
@@ -749,13 +802,13 @@
       "word": "سَورَةُ",
       "head": "سَورَة",
       "root": "س و ر",
-      "meaning": "An onset of fury or impetuous energy. Both whole-bayt transcripts substitute thawra; the phonetic trace and acoustic fit support the s of sawra, printed in both editions and the card."
+      "meaning": "A surge of fury, here the champions’ fighting spirit."
     },
     "11.1.3": {
       "word": "يُزاحِفهُم",
       "head": "زاحَفَ",
       "root": "ز ح ف",
-      "meaning": "Marches against them. The performance and card have f; both printed main texts have “presses against them,” with m, in both occurrences."
+      "meaning": "Advances against them in battle."
     },
     "11.2.5": {
       "word": "الأَوجالِ",
@@ -779,11 +832,11 @@
       "word": "وَاِنثَنَت",
       "head": "اِنثَنى",
       "root": "ث ن ي",
-      "meaning": "Returned or became. The performed conjunction is “and,” as in al-Tabrizi; al-Suli prints “so.”"
+      "meaning": "Became or turned back. A reading with “so” makes what happens to the lamps follow from the loss of blessings."
     },
     "13.2.3": {
       "word": "فيهِ",
-      "meaning": "In his affairs or time. Al-Tabrizi agrees with the performance; al-Suli's main text reads “from him.”"
+      "meaning": "In his time or in his affairs. Al-Suli has “from him”, making him the cause."
     },
     "13.2.5": {
       "word": "ذُبالِ",
@@ -795,13 +848,13 @@
       "word": "نَصلَ",
       "head": "نَصل",
       "root": "ن ص ل",
-      "meaning": "A sword blade. Its accusative ending makes it the recipient to which Babak gives the children, not the subject of the verb; the page, card and phonetic trace agree."
+      "meaning": "The blade of the sword. The poet says Babak gave it free rein against the children."
     },
     "14.1.5": {
       "word": "مُرَشَّحٍ",
       "head": "مُرَشَّح",
       "root": "ر ش ح",
-      "meaning": "A young child being reared towards maturity."
+      "meaning": "A boy just entering his youth. The other reading, mumahhad, makes him a babe in the cradle."
     },
     "15.1.5-6": {
       "word": "فُواقَ بَكِيَّةٍ",
@@ -840,13 +893,13 @@
       "word": "المُقتالِ",
       "head": "مُقتال",
       "root": "ق و ل",
-      "meaning": "A judge whose word decides the matter. The narrow transcript substitutes “the arrogant”; the whole-bayt controls and editions support the retained form."
+      "meaning": "Someone with authority to issue a binding judgement."
     },
     "20.2.2": {
       "word": "قَبلَها",
       "head": "قَبل",
       "root": "ق ب ل",
-      "meaning": "Before the prayer. Both transcript backends and al-Tabrizi support this; al-Suli prints “after it.”"
+      "meaning": "Before the prayer. In the reading “after it”, the prayer sets later deeds right."
     },
     "21.1.2": {
       "word": "بِالأَفشينِ",
@@ -885,11 +938,11 @@
       "word": "وَأَدلَجوا",
       "head": "أَدلَجَ",
       "root": "د ل ج",
-      "meaning": "Travelled by night."
+      "meaning": "Set out early in the night, in al-Suli’s gloss."
     },
     "24.1.4": {
       "word": "فيهِ",
-      "meaning": "During that battle day and its night. The card and al-Tabrizi agree with the performance; al-Suli prints “with it.”"
+      "meaning": "The pronoun points back to the day of Arshaq. They marched that night."
     },
     "25.1.2-4": {
       "word": "شَمَّروا عَن سوقِهِم",
@@ -918,7 +971,7 @@
     "28.1.1": {
       "word": "تَخِذَ",
       "root": "ت خ ذ",
-      "meaning": "Took or adopted. This shorter Arabic verb is printed in both editions and the card; its onset is supported by the phonetic trace despite some transcripts expanding it."
+      "meaning": "Took for his own. He makes flight his brother."
     },
     "28.2.1-2": {
       "word": "صِرِّيُّ عَزمٍ",
@@ -928,7 +981,7 @@
     "28.2.4-5": {
       "word": "أَبي سَمّالِ",
       "head": "أَبو سَمّال",
-      "meaning": "Abu Sammal: a figure cited by the commentary for obstinate persistence, not an ancestor of Babak."
+      "meaning": "Abu Sammal al-Asadi, remembered here for the vow he made when his camel went missing."
     },
     "29.1.3": {
       "word": "حَزنُ",
@@ -997,7 +1050,7 @@
     "33.1.1": {
       "word": "خَلَطَ",
       "root": "خ ل ط",
-      "meaning": "Mingled. Both editions and the card have t, while clip transcriptions give khalaqa, “created.” The acoustic preference is small and the phoneme trace inconclusive; the witnessed reading is retained with that uncertainty."
+      "meaning": "Mingled. Both editions give khalata. The final sound can also be heard as q, giving khalaqa, “created”."
     },
     "33.2.2": {
       "word": "شيبَ",
@@ -1045,7 +1098,7 @@
       "word": "الرِّضاعَ",
       "head": "رِضاع",
       "root": "ر ض ع",
-      "meaning": "Suckling, here continuing to draw on Muqan's resources. Both initial vowels are legitimate; the kasra follows the card and phonetic trace."
+      "meaning": "Suckling. The word can begin with either i or a. Here Muqan is the mother whose resources sustain Babak."
     },
     "36.2.5": {
       "word": "فِصالِ",
@@ -1074,12 +1127,12 @@
     "38.1.4": {
       "word": "لِلكَذَجاتِ",
       "head": "الكَذَجات",
-      "meaning": "Al-Kadhajat: a fortified place in historical Azerbaijan. Both editions and the card have dh; some transcripts and the phonetic trace give d, while another gives dh. The performed consonant remains uncertain."
+      "meaning": "Strongholds in historical Azerbaijan. The name is written with dh, though the sound is hard to distinguish from d here."
     },
     "38.1.5": {
       "word": "ذا",
       "head": "ذات",
-      "meaning": "The beginning of dhat, “possessing,” whose final t opens the next half; no word is omitted from the recording."
+      "meaning": "The beginning of dhat, “possessing”. Its last consonant opens the next half, introducing the woods around the strongholds."
     },
     "38.2.2": {
       "word": "الغيلِ",
@@ -1120,12 +1173,12 @@
     "41.1.2": {
       "word": "أَبرَشتويمَ",
       "head": "أَبرَشتويم",
-      "meaning": "Abrashtuwim: a mountain place-name in the campaign; its foreign form is not consistently recovered by transcription."
+      "meaning": "A mountain in historical Azerbaijan where Babak took refuge. Yaqut spells the name Abrashtawim."
     },
     "41.1.3": {
       "word": "وَدَروذٍ",
       "head": "دَروذ",
-      "meaning": "Darudh: a place with a height used by the retreating forces as a refuge."
+      "meaning": "Yaqut quotes these verses to place Darudh on the Azerbaijan frontier. The last consonant is hard to distinguish from a d here."
     },
     "41.2.5": {
       "word": "حِيالِ",
@@ -1204,7 +1257,7 @@
       "word": "أُصُلٌ",
       "head": "أُصُل",
       "root": "أ ص ل",
-      "meaning": "Late afternoon or evening; the card and vowel trace support usul, not asl, “origin.”"
+      "meaning": "Late afternoons, the time towards the end of the day before sunset."
     },
     "49.2.4": {
       "word": "نَزالِ",
@@ -1215,7 +1268,7 @@
       "word": "فَيئَهُ",
       "head": "فَيء",
       "root": "ف ي أ",
-      "meaning": "His returning afternoon shadow; the commentators differ over the precise length intended."
+      "meaning": "The shadow that returns as the sun moves past its high point. It is pictured as clothing."
     },
     "50.2.1-2": {
       "word": "وَقتُ الزَّوالِ",
@@ -1307,7 +1360,7 @@
       "word": "سَوابِغَ الأَظلالِ",
       "head": "سابِغ",
       "root": "س ب غ",
-      "meaning": "“Ample in shade”: fully sheltering. The transcripts give a d-like consonant; the witnessed word for shadows is retained for its sense, with the precise sound unresolved."
+      "meaning": "Giving ample shade, like swords sheltering those they protect. The consonants in azlal and adlal are difficult to distinguish here."
     },
     "58.1.2-3": {
       "word": "صارِمٍ عَضبٍ",
@@ -1328,7 +1381,7 @@
     "59.2.1-2": {
       "word": "وَطَنَ النُّهى",
       "head": "وَطَن النُّهى",
-      "meaning": "“The home of judgement”: the head. The accusative ending makes it the object taken away, despite the nominative shown on the card."
+      "meaning": "The head, literally “the home of judgement”. It is what the sword takes from the young man."
     },
     "59.2.4-5": {
       "word": "مَفرِقٍ وَقَذالِ",
@@ -1339,13 +1392,13 @@
       "word": "كُرّامَةٍ",
       "head": "كُرّامَة",
       "root": "ك ر م",
-      "meaning": "Exceptionally noble in facing death, an intensive adjective qualifying the young man. The card and phonetic trace support the u vowel and doubled r."
+      "meaning": "Exceptionally noble, here of the young man’s courage in the face of death."
     },
     "60.2.1": {
       "word": "لُؤّامَةِ",
       "head": "لُؤّامَة",
       "root": "ل أ م",
-      "meaning": "Intensely ignoble in ancestry, in the poet's invective; not “often blaming,” despite the spelling without hamza on the card."
+      "meaning": "Deeply ignoble. The poet uses it to insult the young man’s ancestry on both sides."
     },
     "61.2.3": {
       "word": "صَبراً",
@@ -1363,7 +1416,7 @@
       "word": "أُبنا",
       "head": "آبَ",
       "root": "أ و ب",
-      "meaning": "We returned, from the verb aba, “return.” The initial u is supported by the card and phonetic trace."
+      "meaning": "We came back from the campaign, bringing the captives."
     },
     "62.1.3": {
       "word": "خَريدَةٍ",
@@ -1375,7 +1428,7 @@
       "word": "أَنجَزَت",
       "head": "أَنجَزَ",
       "root": "ن ج ز",
-      "meaning": "Fulfilled what it promised; the subject is “time's promises” in the next half. Page, card and audio evidence support the active form."
+      "meaning": "Came true or were fulfilled. The subject is “time’s promises” in the second half."
     },
     "62.2.2": {
       "word": "عِداتُ",
@@ -1463,7 +1516,7 @@
     "68.1.1": {
       "word": "خَلّى",
       "root": "خ ل و",
-      "meaning": "Left behind. The performance, card and al-Tabrizi agree; al-Suli prints the synonymous taraka."
+      "meaning": "Left his loved ones behind."
     },
     "68.1.3": {
       "word": "سالِياً",
@@ -1504,7 +1557,7 @@
       "word": "ذُراهُ",
       "head": "ذُروَة",
       "root": "ذ ر و",
-      "meaning": "Its heights. The editions and card have dh; the phone trace and one transcriber give d, while another gives dh. The consonant remains uncertain, and the scorer has a known weakness here."
+      "meaning": "Its heights. The opening consonant is hard to distinguish from a d here."
     },
     "71.2.1": {
       "word": "شالَت",
@@ -1522,7 +1575,7 @@
       "word": "مُستَسبِلاً",
       "head": "مُستَسبِل",
       "root": "س ب ل",
-      "meaning": "Yielding himself up. The card and al-Tabrizi match the performance; al-Suli's main text has “clothing himself,” with further variants in its apparatus."
+      "meaning": "Giving himself up to death. Al-Suli’s reading means “putting on” the collar of blood."
     },
     "73.2.4": {
       "word": "الخَلخالِ",
@@ -1580,59 +1633,6 @@
       "head": "سَفال",
       "root": "س ف ل",
       "meaning": "Lowness and abasement."
-    },
-    "82.2.2": {
-      "word": "الإِمراعَ",
-      "head": "إِمراع",
-      "root": "م ر ع",
-      "meaning": "Abundance of pasture and prosperity."
-    },
-    "82.2.3": {
-      "word": "بِالإِمحالِ",
-      "head": "إِمحال",
-      "root": "م ح ل",
-      "meaning": "For barrenness and drought, the condition replaced by prosperity."
-    },
-    "83.2.3-4": {
-      "word": "مَحاقَ هِلالِ",
-      "head": "مَحاق هِلال",
-      "meaning": "The crescent's waning and disappearance at the end of a lunar month."
-    },
-    "85.1.3": {
-      "word": "الغُرَّ",
-      "head": "غُرّ",
-      "root": "غ ر ر",
-      "meaning": "Radiant or white, describing days of victory."
-    },
-    "86.1.4": {
-      "word": "مُعتَصِمِيَّةً",
-      "head": "مُعتَصِمِيّ",
-      "root": "ع ص م",
-      "meaning": "Mu'tasimi: formed from al-Mu'tasim's name to describe his resolves."
-    },
-    "87.2.2": {
-      "word": "القَذى",
-      "head": "قَذى",
-      "root": "ق ذ ي",
-      "meaning": "Small debris or scum floating on water."
-    },
-    "87.2.3": {
-      "word": "وَتَعَقُّبُ",
-      "head": "تَعَقُّب",
-      "root": "ع ق ب",
-      "meaning": "Scrutiny that pursues faults and objections."
-    },
-    "88.1.6": {
-      "word": "صَيقَلٌ",
-      "head": "صَيقَل",
-      "root": "ص ق ل",
-      "meaning": "Polish or lustre, here the steel's inherent capacity to take a sheen, not a sword-polisher as a person."
-    },
-    "88.2.2": {
-      "word": "طَبعِهِ",
-      "head": "طَبع",
-      "root": "ط ب ع",
-      "meaning": "Its native quality or temper. The performance supports the editions and card, rather than the synonym sinkh supplied by one automatic reading."
     }
   }
 }

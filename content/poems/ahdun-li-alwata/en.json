@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "A Trace of Alwa at the Sand Bend Has Grown Indistinct",
-  "intro": "Al-Buhturi recalls Alwa and their days together at a bend in the sands before turning to al-Ghard, the palace his patron’s father al-Mutawakkil built on the Tigris at Samarra. The Cairo diwan names the caliph al-Mu'tazz as the patron, and al-Sayrafi tentatively dates the poem to 254 AH (868 CE). The smaller domes around the building suggest kings gathered about their sovereign. The poet closes by asking for a promised favour without further delay.",
+  "intro": "Al-Buhturi remembers his nights with Alwa at a bend in the sands. Then he takes us to al-Ghard, the Tigris palace built by al-Mutawakkil. The man he addresses is the builder’s son, the caliph al-Mu'tazz. The smaller domes around the palace make him think of kings bowing to their sovereign. By the end he has a request of his own for the caliph, who has promised him a gift.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,10 +15,10 @@
     },
     "2": {
       "translation": [
-        "Could I forget our nights there, when there passed",
-        "so much of our pleasure under their shade?"
+        "Could I forget our nights there",
+        "and all the pleasure we had in their shade?"
       ],
-      "sharh": "Al-Buhturi lets the question stand without an introductory question particle. All their shared pleasures belong to those nights, which makes forgetting them unthinkable."
+      "sharh": "Al-Buhturi can hardly forget the nights he spent with Alwa. Al-Sayrafi quotes al-Ma'arri’s two readings of the opening, “Could I forget?” and “I do not forget.”"
     },
     "3": {
       "translation": [
@@ -53,7 +53,7 @@
         "Hope revived and the onslaught of longing yielded",
         "when the one I love said “yes” after “no”."
       ],
-      "sharh": "He names the effects before the cause. The reversal of two short words can both revive his hopes and beat back a powerful affliction."
+      "sharh": "All it takes is a word from his beloved. A yes in place of a no gives him hope again and eases the pain of longing."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "We spent the night, and I had two moons, my companion’s face",
         "and the full moon as it attained its perfect round."
       ],
-      "sharh": "One moon is reflected in the face beside him, while the other reaches its full round in the sky. The bodily presence matters as much as the celestial likeness."
+      "sharh": "He sees two full moons that night, one in the sky and one in his companion’s face."
     },
     "11": {
       "translation": [
@@ -95,7 +95,7 @@
         "How fine the Tigris as a prospect and a camp,",
         "and al-Ghard as a lodging on the Tigris’s banks."
       ],
-      "sharh": "The wish to linger now has a definite address. Naming the palace by the river allows the love prelude to give way to the caliph’s building."
+      "sharh": "He admires the view of the Tigris and imagines staying on its bank. The palace he now describes was built by his patron’s father."
     },
     "14": {
       "translation": [
@@ -109,7 +109,7 @@
         "The waves gather for it the overflow of the lowlands",
         "and give its two waterwheels no time to slow."
       ],
-      "sharh": "Runoff collects on gently sloping low ground and reaches the two wheels in waves. The wheels seem like workers whom the water will never allow to pause."
+      "sharh": "Water collects in hollows and rushes in waves towards the palace. It sets both waterwheels spinning and gives them no time to rest."
     },
     "16": {
       "translation": [
@@ -137,7 +137,7 @@
         "Seeing it and them ranged beside it, you picture",
         "a king portrayed with other kings submitting to him."
       ],
-      "sharh": "A grouping of buildings becomes a portrait of political rank. What had looked like a difference in height now looks like allegiance."
+      "sharh": "The palace towers over the smaller domes like a king with other kings bowing before him."
     },
     "20": {
       "translation": [
@@ -228,7 +228,7 @@
         "If you wish, a favour comes to be received",
         "from him, and a request is eased and becomes easy."
       ],
-      "sharh": "The favour has only to be willed for a difficult request to become an easy one. The repeated verb for ease enacts that change."
+      "sharh": "The gift could be his as soon as the caliph wishes it. Even a difficult request becomes easy to grant."
     },
     "33": {
       "translation": [
@@ -239,10 +239,10 @@
     },
     "34": {
       "translation": [
-        "You have spoken. Do what you promised. It is",
-        "your generous habit to speak and then to act."
+        "You have spoken. Now do what you promised.",
+        "It is your generous custom to follow words with deeds."
       ],
-      "sharh": "He can press for action because the promise has been made. The reminder flatters the patron by treating performance as his established custom."
+      "sharh": "Al-Buhturi reminds the caliph al-Mu'tazz of the gift he promised. The request is also a compliment to a man known for keeping his word."
     },
     "35": {
       "translation": [
@@ -492,7 +492,7 @@
       "word": "وَأَيتَ",
       "head": "وَأى",
       "root": "و أ ي",
-      "meaning": "To promise a gift."
+      "meaning": "You promised a gift. It is the caliph who gave his word."
     },
     "35.1.4": {
       "word": "تُنيلُ",

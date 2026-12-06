@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Al-Shabrawi’s Grammar Poem with al-Hakami’s Additions",
-  "intro": "Abd Allah al-Shabrawi put Arabic grammar into verse, and Hafiz ibn Ahmad al-Hakami later inserted rules and worked examples. The marked arrangement heard here has fifty unmarked bayts and sixty-five additions, although the earlier poet’s own count describes fifty and a prayer. The two voices meet near the close when al-Shabrawi sends the reader to books for a list of prepositions and al-Hakami supplies the list himself.",
+  "intro": "Abd Allah al-Shabrawi put the rules of Arabic grammar into verse for a student to memorise. Hafiz al-Hakami added explanations and examples. Their two voices meet near the end, where al-Shabrawi refers the student to books for the prepositions and al-Hakami supplies the list himself.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "Speech, in their technical sense,",
         "is a combination making a predication, as in “Ali stood”."
       ],
-      "sharh": "Two words form an assertion because one tells something about the other."
+      "sharh": "«قام عليّ» means “Ali stood”. The verb says what Ali did. These two words together make a complete statement."
     },
     "6": {
       "translation": [
@@ -81,7 +81,7 @@
         "Give a noun a fixed form when it resembles a particle,",
         "like the pronouns in “I said” and “mine”, in their formation."
       ],
-      "sharh": "A whole pronoun can be a single letter, illustrated by the endings for “I” and “me”."
+      "sharh": "The ت in «قلتُ», “I said”, names the speaker. So does the ي in «لي», “mine”. Each pronoun is only one letter long, one reason grammarians compare its form to a particle."
     },
     "12": {
       "translation": [
@@ -116,7 +116,7 @@
         "Raf' and nasb apply outside the particles.",
         "Only a noun takes genitive. Keep to that."
       ],
-      "sharh": "The same Arabic labels cover nominative and accusative for nouns, indicative and subjunctive for verbs."
+      "sharh": "Raf' names the nominative for a noun and the indicative for an imperfect verb. Nasb names the accusative for a noun and the subjunctive for a verb. Genitive is confined to nouns."
     },
     "17": {
       "translation": [
@@ -277,7 +277,7 @@
         "With “he calls”, “he sees” or “he throws”, when making them jussive",
         "drop their last letters and you will avoid error."
       ],
-      "sharh": "The three examples differ in their long vowel but share the jussive operation."
+      "sharh": "Compare «يدعو، لم يدعُ» (calls), «يرى، لم يرَ» (sees) and «يرمي، لم يرمِ» (throws). After lam each verb loses its final long vowel. The short vowel that precedes it can still be heard."
     },
     "40": {
       "translation": [
@@ -298,7 +298,7 @@
         "In “young man” all case vowels are understood.",
         "Fatha is light on final ya and can be heard."
       ],
-      "sharh": "The defective noun can exhibit an audible accusative even when its other cases are hidden."
+      "sharh": "«الفتى», “the young man”, sounds the same in all three cases. In a noun ending in long i, an accusative a can still be heard, as in «رأيتُ القاضيَ», “I saw the judge”."
     },
     "43": {
       "translation": [
@@ -326,7 +326,7 @@
         "“their lad”, “Zayd’s son”, “this man’s son”, “the brother of him",
         "who came to us” and “the owner of the sheep and camels”."
       ],
-      "sharh": "Different types of definite noun can fill the second slot of the same construction."
+      "sharh": "A servant becomes identifiable when we say whose servant he is. «غلامهم» means “their servant”, and «ابن زيد» means “Zayd’s son”. The same connection makes each example definite."
     },
     "47": {
       "translation": [
@@ -354,7 +354,7 @@
         "as in “good was gained”, “the whole month was fasted”,",
         "“a saying was uttered” and “Zayd was tried by informers”."
       ],
-      "sharh": "The thing gained, the month fasted and the utterance supply three passive subjects. In the last example Zayd is the topic. The verb’s understood “he” refers to Zayd, while “by informers” describes his trial."
+      "sharh": "Good, the month and a saying each stand as the subject of a passive verb. In «زيدٌ بالوشاة بُلي», “Zayd was tried by informers”, the separate name Zayd begins the sentence. The verb itself has an understood “he” referring back to Zayd."
     },
     "51": {
       "translation": [
@@ -438,7 +438,7 @@
         "Inna does this the other way round,",
         "as in “your people are known for disputing”."
       ],
-      "sharh": "The emphatic particle reverses kana’s distribution of cases."
+      "sharh": "In «إنّ قومَك معروفون», “your people are well known”, qawmaka is accusative after inna. The ending -un on ma'rufun marks the predicate as nominative. The order of cases is the reverse of the example with kana."
     },
     "63": {
       "translation": [
@@ -466,7 +466,7 @@
         "For example, “Zayd thought Khalid trustworthy”,",
         "and “people judged Amr full of hope”."
       ],
-      "sharh": "Khalid and trustworthy are grammatically distinct but belong together as the content of the thought."
+      "sharh": "The judgment «خالدٌ ثقةٌ» means “Khalid is trustworthy”. When Zayd holds that opinion, the verb «ظنّ» takes both words as objects: «ظنّ زيدٌ خالداً ثقةً»."
     },
     "67": {
       "translation": [
@@ -529,7 +529,7 @@
         "“I struck Abu Amr a blow the morning he came”,",
         "and “I came along the Nile for fear you would reproach me”."
       ],
-      "sharh": "Across the two sentences the blow, the person struck, the morning, the Nile and fear supply all five examples."
+      "sharh": "The first sentence supplies the act, the person struck and the time. In the second, the Nile runs alongside the speaker’s route. Fear of reproach gives his reason for coming."
     },
     "76": {
       "translation": [
@@ -550,7 +550,7 @@
         "Fix a vocative on its nominative sign",
         "and say “Imam, be just and do not swerve”."
       ],
-      "sharh": "The call is addressed to one particular imam. Its form retains the ending normally associated with nominative."
+      "sharh": "In «يا إمامُ اعدلْ», “Imam, be just”, the speaker addresses one particular person. The name he calls ends in u even though the whole expression fills the place of the person addressed."
     },
     "79": {
       "translation": [
@@ -578,7 +578,7 @@
         "Make the exception after illa accusative, as in “all",
         "the tribes came except the camel rider”."
       ],
-      "sharh": "The general group is explicit and the sentence affirmative, giving the ordinary accusative exception."
+      "sharh": "All the tribes came. The words after «إلّا» then take one person out of that statement, «راكبَ الجمل», the camel rider. The short a on rakiba marks the exception."
     },
     "83": {
       "translation": [
@@ -634,7 +634,7 @@
         "After the lam of denial, concealment is required,",
         "as in “a sale could not be valid through tricks”."
       ],
-      "sharh": "The construction follows a negative form of “be”. The understood an accounts for its mood."
+      "sharh": "«لم يكن ليصحَّ البيع» means “the sale could never be valid”. The l comes after a negated form of “be”. The a ending on yasihha marks the subjunctive after an understood an."
     },
     "91": {
       "translation": [
@@ -718,7 +718,7 @@
         "When a command implies a condition, its answer",
         "may be jussive, as in “escape and you are safe”, “strive and you attain”."
       ],
-      "sharh": "“Strive and you attain” can be unpacked as “if you strive, you attain”."
+      "sharh": "«اجتهدْ تَنَلْ» means “Work hard and you will attain it”. The second verb ends on the consonant l. The speaker makes attainment the result of following the first command."
     },
     "103": {
       "translation": [
@@ -746,7 +746,7 @@
         "“Zayd’s lad came in a fine guise.",
         "Look at him, and beware the arrows of wide eyes.”"
       ],
-      "sharh": "Zayd is a possessor, guise follows “in”, and fine agrees with guise. The arrows change the tone of the example."
+      "sharh": "«غلامُ زيدٍ» gives Zayd a genitive ending because the servant is his. «في منظرٍ حسنٍ» gives manzar the genitive after fi, and hasan follows the noun it describes. One sentence lets the reader hear all three endings."
     },
     "107": {
       "translation": [
@@ -767,7 +767,7 @@
         "The prepositions have already been listed",
         "in books. Consult them and dispense with more from me."
       ],
-      "sharh": "The older text sends readers elsewhere. The addition immediately following supplies a list."
+      "sharh": "Al-Shabrawi sends his student to the books for the prepositions. In the next verse al-Hakami answers «وجدتُها», “I found them”, and gives the missing list."
     },
     "110": {
       "translation": [
@@ -795,7 +795,7 @@
         "The genitive there can mean “belonging to”, as in “my",
         "lad”, or “made of”, as in “a robe of silk among garments”,"
       ],
-      "sharh": "The same Arabic construction can express possession or material."
+      "sharh": "The same pairing of nouns tells two different things. «غلامي» identifies the person whose servant this is. «ثوب الخزّ» tells what material the garment is made of."
     },
     "114": {
       "translation": [

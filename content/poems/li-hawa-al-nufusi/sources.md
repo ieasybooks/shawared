@@ -127,3 +127,9 @@ Checked by the drafter, then read again independently on 2026-11-18: every recit
 - **Notes:** 23.1.2, *Lisan*'s gloss of «أهان» had been garbled into a circular one; English 3.2.1-2 read «ولو أنها» as "even if", where it is "and if"; English 9.2.5 and the English sharh of 24 no longer repeat each other; English 21.1.3-4 "Atuuraha" corrected to "Aturaha".
 - **Intro:** both now say that the recording leaves out nine abyat, among them the one that names Ibn Kayghalagh, as the intro of «مقصورة المتنبي» does; the English run-on sentence split.
 - **Heads:** checked and left as they are. writing.md writes a head "without the final case ending", so a head that differs from its word only by that ending is right; this poem, «بما التعلل» and «مقصورة المتنبي» follow it, and «على قدر أهل العزم» is the one that leaves such heads out.
+
+## Notes on the explanations
+
+The Tripoli detention, the pretext of exercising the horse and the escape are in the rubric, «خرج كأنه يسيّر فرسه وسار إلى دمشق». The published sequence omits the verse naming Ibn Kayghalagh. On the glance the commentary gives «نظرت من غير قصد». Al-Wahidi explains the imagined reversal of the hair colours at 3, and the thought of consequences at 7. The ring of blood at 10 belongs to the poet’s conception of defending honour. [Mu'jiz Ahmad, p. 193](https://shamela.ws/book/753/193) · [Al-Wahidi, p. 172](https://shamela.ws/book/754/172).
+
+At 16 and 19 the descriptions are the satirist's. The long gloss on Safra' is reduced to the sexual insult and the competing identifications, «اسم أم المهجو، أو اسم امرأته». The final «الأعاجم / أعجم» links origin with inarticulacy. Al-Wahidi defines the group as «من لم يتكلم بلغتهم» and the poem uses that distinction to disparage the adversary. [Mu'jiz Ahmad, p. 195](https://shamela.ws/book/753/195) · [Al-Wahidi, pp. 173–174](https://shamela.ws/book/754/173) · [Final verse and gloss](https://shamela.ws/book/754/174).

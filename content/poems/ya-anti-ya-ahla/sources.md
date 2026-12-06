@@ -37,3 +37,7 @@ The first score comes from decoding the isolated word with 0.30 s of padding at 
 | 11.1.2 · أَضلُعي | 119.02–119.88 | «أَضلُعي» −25.52 · «أَضلُعَلي» −29.36 | — |
 
 The final kasra in 3.1.1 and the lām in the upload’s spelling at 11.1.2 are the two points tested here.
+
+## Editorial reading
+
+The official release credits «شعر: أ. حذيفة العرجي» and «أداء وألحان: زياد أيمن». Its attached description supplies the lyrics. At 3 the pointed «وفُتنتِ بي» tells her that she has fallen for him, while at 7 «ومُقصّرٌ ... يحلو له التقصير» is his admission about himself. At 9 «بين ألف قصيدة / وإذا التقينا خانني التعبير» gives the contrast between his nights and the meeting. The close «لكن أمثّل أنّني مسرور» specifies a performance of happiness and leaves the gesture he uses open. At 11 the dossier records the surplus lām in the upload description and the shorter reading on screen. [Ziad Ayman’s release and lyrics, verses 1–13](https://www.youtube.com/watch?v=S9LZh2yiS54)

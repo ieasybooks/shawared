@@ -3,22 +3,22 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Today We Meet. Where Shall We Meet Again?",
+  "title": "Today We Part. Where Shall We Meet Again?",
   "intro": "Al-Wahidi places these verses at the head of a poem for Shuja' ibn Muhammad al-Ta'i of Manbij. At the moment of parting the lover recalls an exchange in which his pallor gave away his love and her face in turn changed colour. Al-Waaedh stops after ten bayts, just before the poet names the family whose patronage he seeks.",
   "abyat": {
     "1": {
       "translation": [
-        "Today we meet. Where shall we meet again?",
-        "Far off indeed. The day we meet has no tomorrow."
+        "Today is our farewell. Where shall we meet again?",
+        "How far away. This farewell has no tomorrow."
       ],
-      "sharh": "He asks them to name a meeting place, then realises he can set no date. If parting kills him, the day of their last meeting has no tomorrow for him."
+      "sharh": "At their farewell he asks where they will meet again. By the end of the verse he cannot imagine living to see the next day."
     },
     "2": {
       "translation": [
         "Death’s claw is nearer than your parting.",
         "Life is further from me than you are. May you live long."
       ],
-      "sharh": "He fears death will seize him before his loved ones leave. They will still be alive far away, while he expects parting to end his life. His last words ask that theirs be spared."
+      "sharh": "Death is a beast whose claw can reach him before his loved ones leave. The last words can be a prayer that they live, or a plea for them to stay near him."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "She saw my pallor and asked, “Who did this to him?”",
         "She sighed. I answered, “The one who sighed.”"
       ],
-      "sharh": "She speaks of him in the third person though he is there to answer. He identifies the culprit by the single thing she has just done, a sigh of concern for her own victim."
+      "sharh": "She sees his face drain of colour and sighs as she asks who did this to him. He can now answer her simply by naming the sigh."
     },
     "5": {
       "translation": [
@@ -74,7 +74,7 @@
         "Languid eyes, how you torment a sick man.",
         "His doctor fell ill for him. Even his visitors had to be visited."
       ],
-      "sharh": "The slight languor that makes her eyes attractive produces a much graver illness in him. Ibn Furraja takes the patient to be the lover, whose suffering even reverses the roles at his bedside."
+      "sharh": "Her languid eyes make the lover ill. In Ibn Furraja’s reading his distress makes his doctor sick with worry, and even his visitors need visiting. Ibn Jinni takes the “patient” in the first half to be her languid eyelid itself."
     }
   },
   "words": {
@@ -92,7 +92,7 @@
     "2.1.3": {
       "word": "مِخلَباً",
       "root": "خ ل ب",
-      "meaning": "The claw or talon with which a predator seizes its prey.",
+      "meaning": "A claw or talon. Another reading makes death the thing he would choose if offered the choice between death and parting.",
       "head": "مِخلَب"
     },
     "2.1.5": {
@@ -157,7 +157,7 @@
     "8.1.1": {
       "word": "وَهَواجِلٌ",
       "root": "ه ج ل",
-      "meaning": "Wide expanses of open desert.",
+      "meaning": "Wide stretches of desert. Al-Ukbari also allows camels, which would pair them with the horses that follow.",
       "head": "هَواجِل"
     },
     "8.1.3": {

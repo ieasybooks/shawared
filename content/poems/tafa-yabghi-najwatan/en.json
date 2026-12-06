@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "He Roamed in Search of Safety",
-  "intro": "A mother tries to learn from her absent son's silence how he died. Al-Tabrizi favours the attribution to al-Sulaka, mother of the famous runner al-Sulayk, while al-Farisi records other names. She speaks of him at first, then addresses him directly until the questions give way to a wish that she had died before him.",
+  "intro": "A mother asks her absent son how he died and finally wishes she had died before him. Al-Tabrizi takes her to be al-Sulaka, mother of the runner al-Sulayk. Another tradition names the mother of Ta'abbata Sharran.",
   "abyat": {
     "1": {
       "translation": [
         "He roamed in search of safety",
-        "from destruction, and perished."
+        "from death, and died."
       ],
-      "sharh": "He keeps moving in search of a way out. “Safety” can suggest ground high enough to escape a flood. Al-Tabrizi understands the danger that drove him out as poverty."
+      "sharh": "He roams in search of safety and dies in the attempt. Al-Tabrizi takes poverty to be the danger that sent him out."
     },
     "2": {
       "translation": [
         "If only I knew, lost as I am,",
         "what it was that killed you."
       ],
-      "sharh": "She changes from “he” to “you”. His death is certain enough for lament, yet the circumstances are so obscure that she still addresses him as her best witness."
+      "sharh": "She turns from speaking about him to asking him what killed him. Al-Marzuqi hears the bewilderment as hers, or takes the word to mean that he was lost to her and she had no news of him."
     },
     "3": {
       "translation": [
         "Were you ill, with no one to visit you,",
         "or did an enemy take you unawares?"
       ],
-      "sharh": "She imagines two kinds of loneliness. In one he sickens with no visitor at his bedside. In the other someone has watched for the chance to catch him off guard."
+      "sharh": "Did he fall ill far from home with no one to visit him, or did an enemy catch him off guard? Al-Tabrizi takes the first question to ask whether illness kept him from coming home."
     },
     "4": {
       "translation": [
@@ -36,10 +36,10 @@
     },
     "5": {
       "translation": [
-        "Deaths lie in wait",
+        "Death lies in wait",
         "for a young man wherever he goes."
       ],
-      "sharh": "Death waits along every route he might take. Her son's roaming in the opening now looks like movement between places where the same pursuer is already waiting."
+      "sharh": "Death lies in wait up ahead whichever road he takes. Where could her son have gone to escape it?"
     },
     "6": {
       "translation": [
@@ -60,35 +60,35 @@
         "How often you won",
         "your heart's desire without a struggle."
       ],
-      "sharh": "He used to reach the thing he set his heart on with such ease. That memory makes his failure to come back from this journey harder for her to grasp."
+      "sharh": "She remembers how often what he wanted once came easily to him."
     },
     "9": {
       "translation": [
         "Something terrible indeed",
         "kept you from answering me."
       ],
-      "sharh": "She treats his silence as an interruption, almost as if he might still speak once the terrible business is over. The understatement lets the listener hear the loss."
+      "sharh": "He used to talk freely with her. She speaks as though only something terrible could keep him from answering now."
     },
     "10": {
       "translation": [
         "I will try to console myself, since",
         "you give the one who asks no answer."
       ],
-      "sharh": "She takes his failure to answer as her cue to attempt consolation. The future tense leaves room for the wishes that follow."
+      "sharh": "She tries to steady herself. Al-Marzuqi hears a small comfort in her words. Whoever asks him a question meets the same silence."
     },
     "11": {
       "translation": [
-        "If only for one hour my heart",
-        "could command its patience at losing you."
+        "If only, for a single hour,",
+        "my heart could bear the loss of you."
       ],
-      "sharh": "She asks for control of her grief for a single hour. Even that small interval of composure feels beyond her power."
+      "sharh": "She wishes her heart could bear the loss of him for even a little while."
     },
     "12": {
       "translation": [
         "If only my own life had been sent",
         "to meet death ahead of you."
       ],
-      "sharh": "Her last wish rewinds the order of their deaths. The reciter's “before you” makes the unbearable fact that she has survived her son the last thing we hear."
+      "sharh": "She wishes she had died first and been spared the loss of him. In the other reading, “in your stead”, she wishes she had died in his place and he had lived."
     }
   },
   "words": {
@@ -112,13 +112,13 @@
       "word": "ضَلَّةً",
       "head": "ضَلَّة",
       "root": "ض ل ل",
-      "meaning": "Bewilderment, being at a loss for an explanation."
+      "meaning": "Bewilderment. It can also describe the absent man, lost to those at home."
     },
     "3.1.3": {
       "word": "تُعَد",
       "head": "عادَ",
       "root": "ع و د",
-      "meaning": "Be visited in sickness. She imagines an illness borne alone."
+      "meaning": "Be visited in sickness."
     },
     "3.2.3": {
       "word": "خَتَلَك",
@@ -182,7 +182,7 @@
       "word": "قِبَلَك",
       "head": "قِبَل",
       "root": "ق ب ل",
-      "meaning": "Ahead of you. Usaylan prints the word recited here. His apparatus and al-Tabrizi also give badalak, “in your stead”."
+      "meaning": "Before you. Al-Tabrizi has “in your stead”."
     }
   }
 }

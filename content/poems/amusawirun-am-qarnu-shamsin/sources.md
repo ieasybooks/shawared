@@ -26,3 +26,7 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 14.1 · 127.82 s | «القنا» → «القناع» | The words are present in full Cohere. |
 | 16.2 · 152.74 s | «لاذا» → «لا ذا» | The words are present in full Cohere. |
 | 17.2 · 162.54 s | missing «ان» | The phonetic result «ألا» joins أن and لا. The text keeps the negative as a separate word before تكون. |
+
+## Notes on the explanations
+
+At 1 al-Wahidi identifies «الأستاذ» as the vizier and puts Musawir in front of him. At 9 he makes the novice the captive, «يعني بالغر ابن يزداذ». The following verses contrast his frontier ambitions with the date-growing country where he grew up. [Al-Wahidi, p. 59](https://shamela.ws/book/754/59) · [Al-Wahidi, p. 60](https://shamela.ws/book/754/60).

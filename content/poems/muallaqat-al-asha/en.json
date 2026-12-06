@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Al-A'sha’s Muallaqa",
-  "intro": "Al-A'sha’s Muallaqa begins with farewell to Hurayra and a chain of unreturned affections. Rain travelling towards her distant dwellings, a desert crossing and a drinking party lead into a warning to Yazid of Shayban and a declaration of tribal strength. Muhammad Muhammad Husayn notes the differing transmitted orders; Osama al-Nahari performs all 66 verses in the order of his edition. This text follows the performed wording while explaining departures from the witnesses, including the combination of variants in verse 62.",
+  "title": "The Mu'allaqa of al-A'sha",
+  "intro": "Al-A'sha tells himself to say goodbye to Hurayra, then wonders whether he can bear it. She loves someone else. Later he watches lightning with his drinking companions, tracing the rain to her distant home. Memories of wine and music give way to a warning for Yazid of Shayban, whom he accuses of sending other men to fight and staying behind.",
   "abyat": {
     "1": {
       "sharh": "He tells himself to say goodbye as Hurayra departs, then doubts whether he can endure it. The practical command immediately gives way to the pain it conceals.",
@@ -14,7 +14,7 @@
       ]
     },
     "2": {
-      "sharh": "Her bright face, long hair and gleaming teeth lead into a description of her measured walk. The comparison with sore feet and mud conveys its deliberate pace; it does not say that she is injured.",
+      "sharh": "Her face is bright, and her teeth flash when she smiles. She places each foot with the care of someone walking through mud on sore feet.",
       "translation": [
         "Radiant, long-haired, her smiling teeth gleaming,",
         "she walks slowly, like someone sore-footed in mud."
@@ -35,7 +35,7 @@
       ]
     },
     "5": {
-      "sharh": "Her appearance is welcome because she is also a considerate neighbour. The praise moves from physical beauty to discretion: she does not pry into other households.",
+      "sharh": "Her neighbours are glad to see her, and she never pries into their private affairs.",
       "translation": [
         "Neighbours do not dislike the sight of her;",
         "you never find her spying out a neighbour’s secret."
@@ -56,7 +56,7 @@
       ]
     },
     "8": {
-      "sharh": "The loose sash and filled gown contrast a narrow waist with a full figure. The suggestion that her waist might break is an exaggeration of that contrast.",
+      "sharh": "Her gown is full, yet the sash hangs loose at her waist. When she sways, he imagines that slender waist might break.",
       "translation": [
         "Her sash hangs loose; her gown is filled, her body soft.",
         "When she moves gently, her waist seems about to break."
@@ -70,7 +70,7 @@
       ]
     },
     "10": {
-      "sharh": "He suspects that age and failing sight have made him unattractive to her. The self-confident complaint gives way to a more vulnerable explanation of her rejection.",
+      "sharh": "He begins to wonder what Hurayra sees when she looks at him. Perhaps it is a man with failing eyes, worn down by age.",
       "translation": [
         "Is it because she sees a dim-sighted man, worn down",
         "by the blows of fate and a ruinous, enfeebling age?"
@@ -119,14 +119,14 @@
       ]
     },
     "17": {
-      "sharh": "Affection moves in a chain rather than returning to its source. He loves Hurayra, she loves another man, and that man loves someone else.",
+      "sharh": "He fell for Hurayra by chance. She loves another man, who in turn loves another woman. Each looks to someone looking elsewhere.",
       "translation": [
         "I loved her by chance; she loved another man,",
         "and that man loved a woman other than her."
       ]
     },
     "18": {
-      "sharh": "The chain expands to a girl whose own kinsman cannot win her. This follows al-Tabrizi’s explanation of Ibn Habib’s wording; the kinsman is figuratively dying and delirious with love.",
+      "sharh": "A girl loves that same man. One of her own kin cannot win her and is half out of his mind with longing. Another version says that the man she loves has no interest in her.",
       "translation": [
         "A girl loves him, herself beyond the reach",
         "of a kinsman dying, delirious, babbling her name."
@@ -175,7 +175,7 @@
       ]
     },
     "25": {
-      "sharh": "He asks his companions to read the lightning and locate the coming rain. Their drunkenness undercuts the usefulness of their help, introducing humour into the cloud-watching scene.",
+      "sharh": "He asks his friends to read the lightning and tell him where the rain will fall. A moment later he remembers how much they have had to drink.",
       "translation": [
         "I told the drinking company at Durna, already drunk,",
         "“Watch the lightning”—but how can a drunkard watch?"
@@ -210,7 +210,7 @@
       ]
     },
     "30": {
-      "sharh": "The rain reaches the beloved’s remote dwellings, beyond the usual movement of horses and herds. The landscape passage thus returns to the separation that opened the poem.",
+      "sharh": "This is where the rain was going all along. It waters Hurayra’s home, far off even the routes taken by horses and herds.",
       "translation": [
         "It waters her dwellings, now remote,",
         "set aside from the paths of horses and herds."
@@ -266,7 +266,7 @@
       ]
     },
     "38": {
-      "sharh": "His companions combine the keenness of swords with an awareness of mortality. Their enjoyment follows from knowing that resourcefulness cannot postpone the appointed end.",
+      "sharh": "His companions are keen as blades. They enjoy the day they have, knowing that cleverness cannot put off death.",
       "translation": [
         "Among young men like Indian swords, who know",
         "that death cannot be kept from the cunning man."
@@ -280,7 +280,7 @@
       ]
     },
     "40": {
-      "sharh": "Their only apparent return to awareness is a demand for more wine. Mentioning first and repeated draughts stresses the continuity of the drinking.",
+      "sharh": "The drinking goes on and on. If the wine is slow to come, they rouse themselves just enough to ask for more.",
       "translation": [
         "They never sober while it remains before them,",
         "except to say “Bring more,” first draught or second."
@@ -294,7 +294,7 @@
       ]
     },
     "42": {
-      "sharh": "The lute seems to answer the other instrument, while the singer ornaments her voice. Music gives the gathering a further layer of movement and response.",
+      "sharh": "The lute sounds as if the other instrument had called and it were answering. The singer’s trilling voice joins the exchange.",
       "translation": [
         "And an answering lute, as though the harp called it,",
         "when the lightly dressed singer trills to its sound."
@@ -308,7 +308,7 @@
       ]
     },
     "44": {
-      "sharh": "This follows the explanation that serving women carry small wine-skins at their hips. Another classical interpretation compares their full hips to skins; both connect the image with the wine gathering.",
+      "sharh": "Women trail their silk hems as they pass, carrying wine-skins at their hips. Another commentator heard the skins as a comparison for the fullness of the women’s hips.",
       "translation": [
         "And women trailing silk-blend hems at times,",
         "swaying, with wine-skins borne upon their hips."
@@ -343,7 +343,7 @@
       ]
     },
     "49": {
-      "sharh": "The attempted attack injures its own instrument. The rock’s immunity turns the opponent’s hostility into evidence of his weakness and poor judgement.",
+      "sharh": "Yazid is like an ibex determined to split a rock with his horns. The rock holds. It is his horn that gives way.",
       "translation": [
         "Like an ibex butting a rock one day to split it,",
         "he leaves it unharmed and weakens his own horn."
@@ -364,7 +364,7 @@
       ]
     },
     "52": {
-      "sharh": "War is a fire that the opponent has deliberately fed. His later wish for safety exposes the inconsistency of creating a danger and expecting exemption from it.",
+      "sharh": "Yazid wants shelter from a war he helped start. Al-A'sha reminds him whose hands put the wood on the fire.",
       "translation": [
         "Do not sit back after feeding it firewood,",
         "seeking refuge from its harm and pleading for protection."
@@ -406,7 +406,7 @@
       ]
     },
     "58": {
-      "sharh": "The enemy chief is reduced to dependence on women protecting him with bare hands. The image implies that the armed defenders who should have guarded him are gone.",
+      "sharh": "He imagines the opposing chief struck down. Only the women are left to fend people off with their bare hands.",
       "translation": [
         "Until the people’s chief lies propped up,",
         "bereaved women warding others from him with their palms."
@@ -434,7 +434,7 @@
       ]
     },
     "62": {
-      "sharh": "The oath follows al-Baghdadi’s explanation of the camels approaching God’s House. The performed wording can describe cattle hurrying after them, but the close classical variant has departing pilgrims instead of cattle; the origin of this combination remains uncertain.",
+      "sharh": "He swears by the God to whose House the camels hurry. In this version cattle seem to press on behind them. In a close early reading it is the pilgrims leaving Mina who hurry. The origin of the sung combination is uncertain.",
       "translation": [
         "I swear by Him for whom their hooves score paths,",
         "hurrying, with swift cattle pressing on behind them,"
@@ -455,14 +455,14 @@
       ]
     },
     "65": {
-      "sharh": "The daylight encounter is offered as a visible test of steadiness and equipment. This transmission names al-Ayn; another names al-Hinw, and the difference should not be silently collapsed.",
+      "sharh": "His riders held firm in daylight on either side of Futayma. Here the encounter is at al-Ayn. Another version names al-Hinw.",
       "translation": [
         "We were the horsemen at al-Ayn in broad daylight,",
         "on Futayma’s two sides, neither wavering nor unarmed."
       ]
     },
     "66": {
-      "sharh": "The opponents may choose mounted fighting or combat on foot. Either suits his side, making the final boast one of readiness rather than dependence on a particular advantage.",
+      "sharh": "He leaves the choice to his opponents. His people are used to fighting in the saddle, and if the others dismount they will meet them on foot.",
       "translation": [
         "They said, “Mounted combat”; we said, “That is our custom.",
         "Or dismount: we are men who fight on foot.”"
@@ -554,7 +554,7 @@
       "word": "قَرناً",
       "head": "قَرن",
       "root": "ق ر ن",
-      "meaning": "A braid of hair in the reading “works at”. The qarn/qirn vowel remains acoustically uncertain; the photographed diwan supports qarn. Al-Tabrizi also transmits “plays with a companion”, with a different verb and context."
+      "meaning": "A braid in the reading “works at”. The sung vowel is unclear. Al-Tabrizi’s main text has her playing with a companion."
     },
     "7.1.5": {
       "word": "فَتَرَت",
@@ -812,13 +812,13 @@
       "word": "يَهذي",
       "head": "هَذى",
       "root": "ه ذ ي",
-      "meaning": "To babble about someone in a distracted, obsessive state. The text retains the witnesses’ dh; both transcribers and the independent phones suggest a d-like consonant in this recording."
+      "meaning": "Babbles about the beloved. The consonant sounds more like d in the singing. Both the diwan and the commentary have «يهذي», with dh."
     },
     "20.2.3": {
       "word": "وَمَحبولٌ",
       "head": "مَحبول",
       "root": "ح ب ل",
-      "meaning": "Caught in a snare. Al-Tabrizi reports al-Asma‘i’s support for the word with h, from the vocabulary of trapping."
+      "meaning": "Caught in a snare."
     },
     "20.2.4": {
       "word": "وَمُحتَبِلُ",
@@ -988,7 +988,7 @@
       "word": "الغَينَةِ",
       "head": "الغَينَة",
       "root": "غ ي ن",
-      "meaning": "A wooded place, or the name of that locality. The transcripts vary; the edition retains the spelling of both witnesses and Husayn’s vocalisation."
+      "meaning": "Wooded ground, possibly the name of this particular place."
     },
     "29.2.5": {
       "word": "السَّهِلُ",
@@ -1376,7 +1376,7 @@
       "word": "تَحتَمِلُ",
       "head": "اِحتَمَلَ",
       "root": "ح م ل",
-      "meaning": "To pack up and leave one’s people. The active vocalisation follows the recording evidence; some witnesses print the passive, “be carried away”."
+      "meaning": "You pack up and leave your people, as the reciter sings it. A passive reading would mean “are carried away”."
     },
     "51.1.3-4": {
       "word": "ذي الجَدَّينِ",
@@ -1511,7 +1511,7 @@
       "word": "تَخضِبُ",
       "head": "خَضَبَ",
       "root": "خ ض ب",
-      "meaning": "To stain with blood. The recording’s transcripts give “you stain”; both inspected witnesses print “we stain”."
+      "meaning": "You stain with blood, as the reciter sings it. The diwan and al-Tabrizi have “we stain”."
     },
     "60.1.3": {
       "word": "العَيرَ",
@@ -1551,7 +1551,7 @@
       "word": "خَطَّت",
       "head": "خَطَّ",
       "root": "خ ط ط",
-      "meaning": "To score the earth with hooves, al-Asma‘i’s reading. Another reading, hattat, means to bear down in travel. The phoneme evidence leans towards kh without removing all doubt."
+      "meaning": "Scored the earth with their hooves. Another reading has «حطّت», bearing down as they travel. The difference is hard to hear."
     },
     "62.1.5": {
       "word": "مَناسِمُها",
@@ -1581,7 +1581,7 @@
       "word": "العُجُلُ",
       "head": "العُجُل",
       "root": "ع ج ل",
-      "meaning": "Swift or hurrying in this reading. Husayn prints ghuyul, “numerous”; the transcripts and phoneme evidence support the recorded ‘ayn and j."
+      "meaning": "Swift. The diwan has a word meaning “numerous”."
     },
     "63.1.6": {
       "word": "صَدَداً",
@@ -1663,7 +1663,7 @@
       "word": "يُدفَعُ",
       "head": "دَفَعَ",
       "root": "د ف ع",
-      "meaning": "Be repelled or averted. The passive is printed with “death” as its grammatical subject. The recording leans towards an active initial vowel; this is an explicit editorial vocalisation correction."
+      "meaning": "Can be averted, referring to death. The opening vowel sounds closer to the active “averts” in the singing."
     },
     "2.2.3-4": {
       "word": "كَما يَمشي",

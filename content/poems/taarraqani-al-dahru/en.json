@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "Time has gnawed me bare, biting and cutting",
-  "intro": "Al-Khansa blames time for taking the men on whom she depended, then recalls her people’s strength, generosity and protection of others. Ibn al-Shajari introduces the poem as mourning members of her people while taking pride in them; its opening does not name a single dead man. Personal grief gives way to battle and then to hospitality, reputation and readiness for hardship. The recording follows Dar Sadir’s thirteen-verse sequence, repeating the opening half; Abu Suwaylim’s critical text differs in its selection and readings.",
+  "intro": "Al-Khansa mourns men of her people who had been a refuge for the frightened and the poor. As she recalls them riding out, she begins to speak as one of them, sharing their pride in battle and in the welcome they owed a guest.",
   "abyat": {
     "1": {
       "translation": [
         "Time has gnawed me bare, biting and cutting,",
         "and hurt me with blows and pinches."
       ],
-      "sharh": "Time becomes an assailant stripping flesh from a bone. The repeated name joins large calamities to smaller torments, as Ibn al-Shajari explains the paired blows and pinches."
+      "sharh": "Time has stripped her like a bone gnawed bare. As one hurt passes, another blow falls."
     },
     "2": {
       "translation": [
         "It destroyed my men, and they all passed away,",
         "leaving my heart shaken by their loss."
       ],
-      "sharh": "The men’s disappearance leaves the survivor unsettled. “All” gathers the losses together; it need not mean that every man died on the same day."
+      "sharh": "The men she relied on are gone. She is left with a heart that will not settle."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "They were the leading men of Banu Malik,",
         "their clan’s adornment in giving and in might."
       ],
-      "sharh": "Generosity and strength together make the dead men a source of honour. The performance’s “giving” differs from the critical edition’s main reading “glory,” and is among its recorded variants."
+      "sharh": "These were the men Banu Malik took pride in, for what they gave and the strength they lent the clan."
     },
     "5": {
       "translation": [
@@ -46,7 +46,7 @@
         "They defended their neighbour, while the women",
         "felt fear driving hard against their hearts."
       ],
-      "sharh": "The women’s fear describes the danger surrounding that protection. They are the subject of a new clause, not a second object of “defended.” The Arabic word for women crosses the metrical division."
+      "sharh": "They kept the man under their protection safe even when the women could feel fear clutch at their insides."
     },
     "7": {
       "translation": [
@@ -74,21 +74,21 @@
         "We cut the forelocks of their horsemen,",
         "who had thought those locks would never be cut."
       ],
-      "sharh": "The diwan commentary describes cutting a captive’s forelock and then releasing him. It is a sign of defeat and humiliation, not an assertion that the prisoners were beheaded."
+      "sharh": "She now joins her people in saying “we”. Riders who thought themselves safe were taken captive, their forelocks cut before they were set free."
     },
     "11": {
       "translation": [
         "Whoever faces war and thinks",
         "he cannot be hurt has judged foolishly."
       ],
-      "sharh": "The warning answers the defeated horsemen’s confidence in the previous verse. It exposes unrealistic expectations rather than claiming that every soldier must be wounded."
+      "sharh": "The captured riders had counted on coming through unharmed. No one who goes to war can count on that."
     },
     "12": {
       "translation": [
         "We practise restraint and honour the guest’s due,",
         "and store good repute as provision and treasure."
       ],
-      "sharh": "Hospitality and restraint accompany military strength. The praise they earn becomes something to save for the future, a moral counterpart to accumulated wealth."
+      "sharh": "They keep themselves from dishonour and feed their guests. A good name is the treasure they lay by."
     },
     "13": {
       "translation": [
@@ -135,12 +135,6 @@
       "head": "بادَ",
       "root": "ب ي د"
     },
-    "2.2.1": {
-      "word": "فَغودِرَ",
-      "meaning": "Left behind, in the passive: it is her heart that remains. The recording follows Dar Sadir; the critical main text instead says “became.”",
-      "head": "غادَرَ",
-      "root": "غ د ر"
-    },
     "2.2.4": {
       "word": "مُستَفَزّا",
       "meaning": "Shaken, restless and unable to settle; not merely deliberately annoyed, a common modern sense.",
@@ -176,7 +170,7 @@
     },
     "4.2.3": {
       "word": "بَذلاً",
-      "meaning": "Generous giving. The performance has this reading, printed by Dar Sadir and recorded among the critical variants; the main critical text has “glory.”",
+      "meaning": "Generosity. Another reading praises their glory.",
       "head": "بَذل",
       "root": "ب ذ ل"
     },
@@ -216,7 +210,7 @@
     },
     "6.2.4": {
       "word": "الخَوفُ",
-      "meaning": "Fear of danger. The recording agrees with Dar Sadir and an apparatus reading; the main critical text has “death.”",
+      "meaning": "Fear. Another reading has death.",
       "head": "الخَوف",
       "root": "خ و ف"
     },
@@ -228,13 +222,13 @@
     },
     "7.2.1": {
       "word": "رَداحٍ",
-      "meaning": "Large and weighty, with many horsemen. The critical main text has “crushing,” while its apparatus records the performed reading.",
+      "meaning": "A large, weighty force. Another reading calls the army crushing.",
       "head": "رَداح",
       "root": "ر د ح"
     },
     "7.2.5": {
       "word": "رِكزا",
-      "meaning": "A low sound; the diwan commentary connects it with the hooves. It differs from wakz, striking or pushing, found in the critical main reading.",
+      "meaning": "A low sound, such as the beat of hooves. Another reading means a blow or shove.",
       "head": "رِكز",
       "root": "ر ك ز"
     },
@@ -278,17 +272,6 @@
       "head": "جَمَزَ",
       "root": "ج م ز"
     },
-    "10.1.1-2": {
-      "word": "جَزَزنا نَواصِيَ",
-      "meaning": "“Cut the forelocks”: cropped the captives’ front hair as a sign of defeat, not beheaded them. The commentary describes cutting the lock before releasing the captive.",
-      "head": "جَزَّ النَّواصي"
-    },
-    "10.2.5": {
-      "word": "تُجَزّا",
-      "meaning": "Was cut or shorn. The passive refers to the forelocks; the closing long a belongs to the rhyme.",
-      "head": "جَزَّ",
-      "root": "ج ز ز"
-    },
     "11.1.4": {
       "word": "يُلاقي",
       "meaning": "Faced or engaged in, here taking part in war.",
@@ -309,7 +292,7 @@
     },
     "12.1.3-4": {
       "word": "حَقَّ القِرى",
-      "meaning": "The guest’s due: hospitality and food. Ibn al-Shajari’s version has the duty of protecting neighbours; the recording has hospitality.",
+      "meaning": "The guest’s due of food and welcome. Another reading names the protection owed to a neighbour.",
       "head": "حَقّ القِرى"
     },
     "12.2.3": {
@@ -325,7 +308,7 @@
     },
     "13.2.1": {
       "word": "وَنَسحَبُ",
-      "meaning": "Trailed a garment’s hem while walking, suggesting prosperity and fine dress. The recording follows Dar Sadir; the critical main text has “wear.”",
+      "meaning": "We trail the hems of our clothes as we walk.",
       "head": "سَحَبَ",
       "root": "س ح ب"
     },

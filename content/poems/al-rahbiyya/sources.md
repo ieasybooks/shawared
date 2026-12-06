@@ -53,3 +53,45 @@ Each comparison uses equal word counts on the same PCM excerpt. [Candidate input
 | 172.1.1 | 1084.411–1085.711 | أسأله −16.20 · نسأله −19.29 | أَسأَلُهُ |
 | 173.2.3 | 1094.291–1095.311 | شان −12.92 · كان −14.38 | شانَ |
 | 176.1.2 | 1110.031–1111.551 | الأماجد −15.44 · الأفاضل −22.17 | الأَماجِدِ |
+
+### The fixed shares and the mother’s fraction of a remainder, 27–50
+
+Al-Rawi works both cases. The surviving spouse is assigned a share first. The mother takes one-third of what remains. [Al-Rawi, Ilm al-faraid, printed p. 20](https://www.syrian-lawyer.club/wp-content/uploads/2020/08/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%8A%D8%AB-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A.pdf#page=21)
+
+At 50 the written authority is the scriptural ruling on maternal siblings. The word card retains the similar-sounding alternative without technical transcription details. [Al-Rawi, Ilm al-faraid, printed p. 116](https://www.syrian-lawyer.club/wp-content/uploads/2020/08/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%8A%D8%AB-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A.pdf#page=117)
+
+### The sixth and grandmothers on different sides, 51–72
+
+Verses 67–69 reverse the sides of the family. The poet marks the survival of the remoter maternal grandmother’s claim as the view he prefers. [Combined Rahbiyya, p. 18](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=18)
+
+### Residue and the third shared by siblings, 73–100
+
+Al-Rawi’s shared case gives the husband a half and the mother a sixth. Full siblings join the maternal siblings in the remaining third under the method taught here. [Al-Rawi, Ilm al-faraid, printed p. 84](https://www.syrian-lawyer.club/wp-content/uploads/2020/08/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%8A%D8%AB-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A.pdf#page=85)
+
+### The grandfather and the Akdariyya, 101–119
+
+The worked Akdariyya table gives the initial claims, the rise to nine and the final division into 27 units. [Al-Rawi, Ilm al-faraid, printed p. 90](https://www.syrian-lawyer.club/wp-content/uploads/2020/08/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%8A%D8%AB-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A.pdf#page=91)
+
+### Who can inherit and through what relationship, 1–26
+
+Verses 14–15 distinguish the three grounds of inheritance from later calculations of an heir’s share. [Al-Rawi, Ilm al-faraid, printed p. 114](https://www.syrian-lawyer.club/wp-content/uploads/2020/08/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%8A%D8%AB-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A.pdf#page=115)
+
+The combined edition names the later contributor above the chapter on returning the surplus. [Combined Rahbiyya, p. 38](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=38)
+
+### Finding a denominator and dividing a group share, 120–153
+
+The two fractions in 125 can both be expressed in twelfths. [Combined Rahbiyya, p. 27](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=27)
+
+The six-heir example at 139 illustrates the reduced multiplier. The collective entitlement and the overall fractions stay the same. [Combined Rahbiyya, p. 30](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=30)
+
+### Two deaths, uncertain survival and al-Rahbi’s close, 154–176
+
+Al-Rawi defines successive estates through a second death before the first estate has been distributed. [Al-Rawi, Ilm al-faraid, printed p. 66](https://www.syrian-lawyer.club/wp-content/uploads/2020/08/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%8A%D8%AB-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A.pdf#page=67)
+
+Verse 167 concerns people who died in the same event, with no known order of survival. [Combined Rahbiyya, p. 36](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=36)
+
+### Al-Khulayfi on surplus and distant kin, 177–187
+
+The heading identifies al-Khulayfi and begins his account of returning a surplus. [Combined Rahbiyya, p. 38](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=38)
+
+The distant-kindred chapter follows the method of putting the claimant in the place of the connecting relative. Verse 185 supplies the daughter’s daughter. [Combined Rahbiyya, p. 39](https://index.taimiah.org/download?link=books%2FrSIlBKElaAjwMgkt.pdf#page=39)

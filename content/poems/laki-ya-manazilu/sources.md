@@ -55,3 +55,9 @@ Every final half was transcribed separately and compared with its Arabic text. 8
 | 37.2 | «الهزبر» → «اله زبر» | The wider Audar clip matches the half. |
 | 38.2 | extra «يا» | The complete half matches Cohere in the continuous transcription. |
 | 41.2 | «للحق» → «لا الحق» | The complete half matches Audar in the continuous transcription. |
+
+## Notes on the explanations
+
+The houses in the heart «يعلمن إقفارك», know that the real ones have emptied. The lovers at 11 are «واقفين متدانيين ناحلين», drawn like the two neighbouring strokes of a doubled fatha. At 31 discreet giving becomes as visible as a downpour. [Al-Wahidi, p. 134](https://shamela.ws/book/754/134) · [Al-Wahidi, p. 136](https://shamela.ws/book/754/136).
+
+At 39 a base man's own criticism testifies to merit. At 40 the people of the age make the claim («أهل عصر يدعون أن باقلا كان يعلم حساب الهند»). The story on the same page gives the eleven dirhams and escaping gazelle. At 42 the judge actively scents perfume and washes the water, «أنت الغاسل له إذا اغتسلت». [Al-Wahidi, p. 136](https://shamela.ws/book/754/136) · [Al-Wahidi, p. 137](https://shamela.ws/book/754/137).

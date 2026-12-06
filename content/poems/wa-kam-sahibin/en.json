@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Many a Friend Is a Spear with Crooked Joints",
-  "intro": "Al-Sharif al-Radi describes a friend whose smile gives no hint of what he harbours. He begins with a spear that resists straightening and ends up considering whether he could bear to part with his own hand. Usama ibn Munqidh included a selection in his anthology Lubab al-adab alongside other poems on difficult friendships. The full poem follows the cost of keeping the friend all the way to the cost of losing him.",
+  "intro": "Al-Sharif al-Radi sees the warmth in his friend’s face and knows the scowl it hides. At first he likens the man to a spear he has tried in vain to straighten. Then he imagines him as his own aching hand, and has to consider what losing him would cost.",
   "abyat": {
     "1": {
       "translation": [
         "Many a friend is a spear with crooked joints",
         "that will not straighten, however long I press it."
       ],
-      "sharh": "A spear shaft has joints that must line up. The time spent pressing it straight stands for the years of trying to bring a friend round."
+      "sharh": "The friend’s faults are as stubborn as the crooked joints of a cane shaft. The hand pressing it straight has been at work a long time."
     },
     "2": {
       "translation": [
@@ -32,12 +32,12 @@
         "Had I laid his secret heart bare,",
         "I would be holding a wake today for our friendship."
       ],
-      "sharh": "Finding out the whole truth would give him the office of mourner. What dies in that imagined scene is the bond between two people who are still alive."
+      "sharh": "If he forced his friend to say what he really felt, there would be a death to mourn. Both men would still be alive."
     },
     "5": {
       "translation": [
-        "No hand of mine goes out to hurt him if he hurts me,",
-        "no mouth opens to revile him if he gives me cause."
+        "If he hurts me, no hand of mine will hurt him.",
+        "If he makes me doubt him, I will not open my mouth against him."
       ],
       "sharh": "The two restraints have different occasions, an actual injury and grounds for suspicion. Hand and open mouth make visible the replies he withholds."
     },
@@ -51,9 +51,9 @@
     "7": {
       "translation": [
         "When the wise physician orders it cut off,",
-        "I treasure it and say, “Perhaps”, and “Maybe yet”."
+        "unwilling to lose it, I say, “Perhaps. Maybe yet.”"
       ],
-      "sharh": "The physician can make a definite recommendation. The patient cannot finish either of his hopeful phrases, but their hesitation is enough to put off the operation."
+      "sharh": "The doctor has a definite answer. The patient, unwilling to lose his limb, trails off into two unfinished hopes."
     },
     "8": {
       "translation": [
@@ -67,28 +67,28 @@
         "It is my hand. To keep it diseased is agony.",
         "Cut off, it disfigures the forearm and the wrist."
       ],
-      "sharh": "Only now do we see which limb he has in mind. Removing the source of pain would alter the shape even of the sound arm attached to it."
+      "sharh": "Only now does he name the limb. Keeping his hand means pain. Losing it would mark even the healthy arm."
     },
     "10": {
       "translation": [
         "Though you defy me, I hold you dearer",
         "than my own obedient heart, and in higher honour."
       ],
-      "sharh": "He finally turns to “you”. The heart that does the valuing is itself put in the balance against its troublesome friend and comes off second best."
+      "sharh": "He turns to his friend and says “you” at last. Even his own heart, which has never defied him, comes second."
     },
     "11": {
       "translation": [
-        "I bear you as an eye bears a stubborn speck,",
+        "I bear with you as with an eye plagued by grit,",
         "never clearing for a day, never quite going blind."
       ],
-      "sharh": "A speck can command all one's attention without destroying sight. That middle condition, short of cure and short of blindness, is what makes endurance possible."
+      "sharh": "An eye with a speck in it still sees. He bears with his friend as he lives with the eye, always irritated and still too precious to lose."
     },
     "12": {
       "translation": [
         "Leave a man folded round the fault you found in him.",
         "Do not lay the deep-seated illness open and regret it."
       ],
-      "sharh": "The friend can be left folded like a cloth. To spread the fault for inspection also spreads the illness, a danger that disclosure itself brings about."
+      "sharh": "He would leave a man’s faults folded away. Once he has spread them out for all to see, he may regret it."
     },
     "13": {
       "translation": [
@@ -187,7 +187,7 @@
       "word": "الطِّبُّ",
       "head": "الطِّبّ",
       "root": "ط ب ب",
-      "meaning": "A skilled physician, the person whose judgement the patient evades."
+      "meaning": "A skilled physician."
     },
     "7.2.3": {
       "word": "ضَنّاً",

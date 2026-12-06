@@ -53,3 +53,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 20.2.4 · 171.20–171.96 | شَعوبا -13.69 · شُعوبا -18.11 |
 
 Disputed sounds were compared through the full recordings’ transcriptions and the actual audio intervals. Direct listening was unavailable during this edit.
+
+## Listening edition review
+
+On the opening al-Sayrafi p. 149 quotes al-Amidi «أومأ إليها بالسلام فردت عليه», an interpretation of the turn of her fingers. The same page draws the proposed dating from 9. At 19 p. 152 pairs «يريبني» with «أن أستريبا». On 25 the editor glosses السوام as «المبايعة» and describes the seller exhibiting the article and naming its price. The poet says «حبيباً حبيبا». The final wait for affection is on p. 153. [p. 149](https://archive.org/details/20230507_20230507_1209/page/n213/mode/1up) · [p. 152](https://archive.org/details/20230507_20230507_1209/page/n216/mode/1up) · [p. 153](https://archive.org/details/20230507_20230507_1209/page/n217/mode/1up)

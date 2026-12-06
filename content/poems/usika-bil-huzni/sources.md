@@ -36,3 +36,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 5.2 · 42.04 s | «هي المواساه في قرب وفي بعد» → «والانسان الا ما يومن ان يومن» | The words are present in expanded Audar, full Audar. |
 | 8.1 · 64.08 s | «اسوغ نفسي» → «اسوي غنفسي» | The consonantal sequence is recovered in expanded Audar, full Audar after normalising vowel length and endings. |
 | 8.2 · 68.52 s | «من كمد» → «منك مدين» | The consonantal sequence is recovered in full Cohere after normalising vowel length and endings. |
+
+### Bilingual review, verses 1–11
+
+Ibn Aydamur II, p. 99 introduces a letter «إلى سيف الدولة من القسطنطينية وهو بها أسير يعزّيه بأخيه». At 1 the verb of counsel is personal and addressed to the mourner. At 2 the printed «مُفْتَقَد … مُفْتَقِد» distinguishes the brother who died from the brother who mourns. At 4 the recording says «مثل ما بك», although the selection has «بعض ما بك». At 8 the exhibited «الذي تلقاه» addresses the mourner and «أبداً» sustains the promise of the first half.
+
+The early selection is in evidence/durr-ibn-aydamur.txt. [Ibn Aydamur II, p. 99](https://shamela.ws/book/20762/592) · [p. 100](https://shamela.ws/book/20762/593)

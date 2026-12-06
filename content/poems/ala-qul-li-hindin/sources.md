@@ -75,3 +75,11 @@ Signed run `50cec439a6f5a024` covered 38 halves. Its narrow Cohere pass reported
 The gap audit found no interval meeting its review threshold.
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/knb7JN5Pxfk/releases/50cec439a6f5a024/`.
+
+## Bilingual reading
+
+At 1–6 Abd al-Hamid reads injury through abandonment («قتلي بالهجر والصدود»), the two opposed terms in 3 as «من الناس كلهم», and the oath in 4 as «لم يحب مثل حبها امرأة قط». His gloss of «صبُوب» is «منقاداً مع الصبابة ودواعي النفس». The woman’s charge is his divided affection. [Sharh Diwan Umar, p. 203 nn. 3, 5, 6, 8](https://archive.org/details/ibnabirbea3h/page/n116/mode/1up)
+
+At 7–10 the editor explains «إشارة سريعة خفية كأنها التماع البرق» and gives the point of «غير مفحم» as «لم يعمد إلى حديث العين لعيّ عن الكلام أو عجز، ولكن دعاه إلى ذلك خوف الوشاة والرقباء». The card keeps «فأبردت» and the courier in the printed text, alongside the packet’s established «فأبرزت». Verse 12 says «أنقاد طوعاً … على غلظة» without saying that her rebuff took place in public. At 13 «سننته» / «سُنّ» is the same verb, «شرعته» in the note. [P. 204 nn. 1, 3, 5](https://archive.org/details/ibnabirbea3h/page/n117/mode/1up)
+
+At 15 «مِن وُدّك» means the person who loved him («صاحب ودّك»), «حبـاك» is «أعطاك ومنحك», and the cutting comes «قبل التفهّم». At 17 «لم ينبسط في الحديث عنها» explains his discretion, followed at 18–19 by the injured lover’s declaration and «سيط … أي خلط». Abd al-Hamid’s n. 3 suggests «صغو مودتي» as a conjecture only and expressly says his witnesses give «صفو مودتي». [P. 205 nn. 1–3](https://archive.org/details/ibnabirbea3h/page/n118/mode/1up)

@@ -4,10 +4,10 @@
     "name": "Shawared"
   },
   "title": "Grant the people redress",
-  "intro": "The Hamasa tradition connects this poem with the Basus war between Bakr and Taghlib. Al-Find al-Zimmani explains the move from restraint to battle after peace is refused, combining memories of kinship with violent images and reflections on forbearance. Abd al-Rahman al-Saeed performs twenty of the twenty-one bayts in Hatim al-Damin’s collection, omitting one that the editor places in brackets. He follows the reading “the sons of Hind”, discussed in his own study of genealogy and poetic variants. Al-Damin also reports the longer passage under Abd Allah ibn Sabbah’s name, while its familiar core is transmitted as al-Find’s in the Hamasa.",
+  "intro": "Al-Tabrizi relates that in the Basus war Bakr asked Banu Hanifa for help, and Hanifa sent al-Find al-Zimmani and his people. Al-Find recalls the kinship that held them back from fighting Taghlib, then tells what the fighting cost the families on the other side. The poem calls his opponents the sons of Hind.",
   "abyat": {
     "1": {
-      "sharh": "He demands redress before describing battle. The opening invokes a power that judges wrongdoing, making retaliation a response to an injustice rather than an end in itself.",
+      "sharh": "He opens with a demand that those who have been wronged receive redress. The Judge before whom people answer for their deeds cannot approve the wrong.",
       "translation": [
         "Grant the people redress: injustice",
         "finds no favour with the Judge."
@@ -21,7 +21,7 @@
       ]
     },
     "3": {
-      "sharh": "He argues that answering aggression with force can weaken and subdue it. Calling both acts aggression makes the reply mirror the original wrong.",
+      "sharh": "He calls the blow and the answering blow by the same name. He thinks the reply will bring the aggressor to heel. Another reading stresses the ability to resist him.",
       "translation": [
         "In answering aggression lies",
         "its weakening and submission."
@@ -42,7 +42,7 @@
       ]
     },
     "6": {
-      "sharh": "They held back because kinship still bound the two sides. The appeal to brotherhood establishes that they first tried to preserve their relationship.",
+      "sharh": "They held back because Taghlib were their kin. The people they called brothers are the ones they are about to fight.",
       "translation": [
         "We held back from the sons of Hind,",
         "saying, “These people are our brothers.”"
@@ -84,21 +84,21 @@
       ]
     },
     "12": {
-      "sharh": "The passive wording leaves the rejection of peace at the centre. The sentence prepares the charge described in the next bayt.",
+      "sharh": "Their hope of making peace came to nothing. The refusal leaves them facing the kinsmen they had once fought beside.",
       "translation": [
-        "When peace was refused—",
-        "and that was a failure of support—"
+        "When peace was refused",
+        "and hope of help failed,"
       ]
     },
     "13": {
-      "sharh": "Their attack follows the rejection of peace. The charging, angry lion turns their accumulated anger into a physical image.",
+      "sharh": "Once peace was refused they charged. He says “lion” twice, giving their onrush the weight of the angry animal’s own.",
       "translation": [
         "we charged with the charge of a lion,",
         "running in its anger."
       ]
     },
     "14": {
-      "sharh": "The blows leave widows, bereaved families and cries of grief. The verse carries the consequences of fighting beyond the battlefield.",
+      "sharh": "He follows the blow from the battlefield into the homes it leaves grieving. A wife loses her husband, a family its loved one, and the sound that carries is mourning.",
       "translation": [
         "With blows that left women widowed,",
         "brought bereavement and raised cries of grief."
@@ -119,7 +119,7 @@
       ]
     },
     "17": {
-      "sharh": "The spear wound resembles the open mouth of a full skin. The comparison brings together the size of the wound and the flow of blood.",
+      "sharh": "The opening left by the spear is like the open mouth of a full skin. A trickle would give little idea of what he sees.",
       "translation": [
         "With spear wounds like a skin’s mouth,",
         "pouring while the skin is full."
@@ -133,9 +133,9 @@
       ]
     },
     "19": {
-      "sharh": "He presents force as a last means of escape when kindness no longer protects its giver. The maxim follows the failed efforts at peace.",
+      "sharh": "Kindness did not save them, and he calls the course they took next “evil.” It is his judgement on this quarrel after peace was refused.",
       "translation": [
-        "In force there is escape",
+        "In evil there is escape",
         "when kindness cannot save you."
       ]
     },
@@ -229,7 +229,7 @@
     "6.1.3-4": {
       "word": "بَني هِندٍ",
       "head": "بَنو هِند",
-      "meaning": "Banu Hind: Bakr and Taghlib traced to their mother Hind bint Murr in the genealogical tradition; here the opposing Taghlib. The reciter and al-Damin’s collection have Hind, where other Hamasa witnesses give Dhuhl. Al-Saeed discusses the variant in his published study."
+      "meaning": "Banu Hind, the sons of Hind bint Murr, remembered as the mother of Bakr and Taghlib. Here he means Taghlib. Another Hamasa reading names the sons of Dhuhl, a clan of Bakr. Abu Riyash preferred Hind because al-Find had no quarrel with Dhuhl."
     },
     "8.1.2": {
       "word": "صَرَّحَ",
@@ -335,7 +335,7 @@
       "word": "غَذا",
       "head": "غَذا",
       "root": "غ ذ و",
-      "meaning": "Flowed or poured. The commentaries specify gh and dh. Clip transcriptions render a d-like consonant, so the recorded distinction is not certain."
+      "meaning": "Flowed, as liquid pours from a full skin when its mouth is opened."
     },
     "18.1.2": {
       "word": "بادِرَةٌ",

@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "The Gilded Ode of Qays ibn al-Khatim",
-  "intro": "Ibn Sallam associates the opening with the day of Bu'ath, fought between Aws and Khazraj, and names the woman who lived here as Amra bint Rawaha. The diwan places the ode in the war of Hatib. From a glimpse of Amra at Mina, Qays turns to the people of Awf and the peace they refused. His account of courage comes down to small visible movements, a cheek turning aside and feet that hold their ground.",
+  "intro": "Qays ibn al-Khatim of Aws stops at the remains of Amra bint Rawaha’s camp and remembers catching sight of her at Mina. Then he turns to Banu Awf, the people who refused his offer of peace. Ibn Sallam quotes the opening in connection with Bu'ath, a battle between Aws and Khazraj. The diwan places the ode in the war of Hatib.",
   "abyat": {
     "1": {
       "translation": [
         "Do you know the traces, like lines of gilding,",
         "Amra's, deserted save where one rider stops?"
       ],
-      "sharh": "The lines left by the camp catch his eye like gilt stripes on leather. Ibn al-Sikkit takes the solitary rider who breaks the emptiness to be the speaker himself."
+      "sharh": "The lines of Amra’s camp look like stripes of gold on leather. In Ibn al-Sikkit’s reading Qays himself is the only rider to stop there. In another reading a rider sees the ruined camp from afar, takes fright and rides on."
     },
     "2": {
       "translation": [
         "The home of her who, when we were at Mina,",
         "would have made us halt, but for our swift mounts."
       ],
-      "sharh": "Recognition takes him back to Mina. Her presence exerted a pull strong enough to stop a caravan, but its mounts carried the travellers past."
+      "sharh": "Their camels carried them on through Mina, though Qays would have stayed with Amra. Al-Tusi hears a second sense in the verb. A glimpse of her might have drawn the pilgrims out of their state of consecration."
     },
     "3": {
       "translation": [
@@ -36,17 +36,17 @@
     },
     "5": {
       "translation": [
-        "I've won the heart of a woman like you, no kinswoman by marriage,",
+        "I’ve won a woman like you, no kinswoman by marriage,",
         "no neighbour, no wife of a friend."
       ],
-      "sharh": "He claims experience in love, then marks out the relationships to which that boast cannot extend. Marriage into the household, proximity and friendship each carry obligations."
+      "sharh": "He boasts that he has won a woman like Amra. Even in making the boast, he exempts a woman married into his family, a neighbour and a friend’s wife."
     },
     "6": {
       "translation": [
         "I called on the sons of Awf to spare their blood.",
         "When they refused, I joined in Hatib's war."
       ],
-      "sharh": "He presents peace as something he offered the other side. The diwan names Hatib as an ally whose killing gave the conflict its name."
+      "sharh": "He offered Banu Awf peace to spare their lives and joined the fighting when they refused. The diwan’s editor identifies them as a Khazraj group, the people Qays addresses as his enemies later in the ode."
     },
     "7": {
       "translation": [
@@ -60,21 +60,21 @@
         "I set my heart on keeping war away, until I saw",
         "that every effort to hold it off brought it closer."
       ],
-      "sharh": "The harder he presses against war, the nearer it seems to come. The turn in the sentence lets us hear the moment his hopes change."
+      "sharh": "Qays wanted to keep war from his people, yet with every effort it came closer. Ibn Faris gives the verb a further sense. Qays had been skilful at holding war off."
     },
     "9": {
       "translation": [
         "If there is no warding off what war brings,",
         "then welcome to her while there is room to welcome her."
       ],
-      "sharh": "He uses a host's greeting to welcome war. The underlying word for roomy quarters gives the greeting a second sense, the space still open before things close in."
+      "sharh": "When war seems inescapable, he greets it like a guest, offering it room while room remains. The main diwan text has “death” in the first half. If death is inescapable, he may as well welcome war."
     },
     "10": {
       "translation": [
         "When I saw war stripped down to war itself,",
         "over my two cloaks I put the warrior's garment."
       ],
-      "sharh": "War sheds its covering just as he adds another garment to his own. The warrior's garment will take shape in the next verse as a particular coat of mail."
+      "sharh": "War strips off its covering, and Qays puts on his mail over his two cloaks. Another commentary takes the two cloaks to be his courage and his youth."
     },
     "11": {
       "translation": [
@@ -88,7 +88,7 @@
         "Bands of Aws came striding with their spears,",
         "like lions walking in the spray of heavy rain."
       ],
-      "sharh": "He sees groups of Aws moving like lions through rain. A version in the Jamhara has this image, while the corresponding verse in the diwan's main text names particular contingents."
+      "sharh": "The bands of Aws stride with their spears like lions walking through the spray of a downpour. At this point the diwan names the Kahinayn, Malik and Tha'laba among the contingents."
     },
     "13": {
       "translation": [
@@ -99,17 +99,17 @@
     },
     "14": {
       "translation": [
-        "Roused to alarm, they send a cry into the night,",
+        "At the alarm they go out into the night to give aid,",
         "like waves of a flash flood, foaming, climbing one another."
       ],
-      "sharh": "A shout sent into the dark swells like floodwater arriving from rain that fell elsewhere. The successive crests give the sound both height and force."
+      "sharh": "At the alarm the men go out into the night to give aid. They move like a torrent surging in from far away, one foaming wave mounting another. The diwan takes sarikh (صارخ) as the one who brings aid. The word can also mean someone crying for it."
     },
     "15": {
       "translation": [
         "You see splinters of spearwood fall like",
         "strips measured off in the hands of women splitting fronds."
       ],
-      "sharh": "To describe the falling lengths of broken wood he remembers women preparing palm strips for mats. Their forearms supply a familiar measure for the pieces."
+      "sharh": "Spear shafts break and fall in lengths like palm strips in the hands of women making mats. Abu Ubayda understands each broken length to be about a forearm long."
     },
     "16": {
       "translation": [
@@ -144,7 +144,7 @@
         "When our swords fell short, what lengthened them",
         "was our stride toward the enemy to exchange blows."
       ],
-      "sharh": "The blade's length seems to change. What supplies the missing reach is the movement of the person holding it."
+      "sharh": "When their swords fall short, the men step forward. Their own strides give the blades what they lack in reach."
     },
     "21": {
       "translation": [
@@ -172,7 +172,7 @@
         "The sons of Awf obeyed a leader who forbade them",
         "to make peace, until he was the first to fall."
       ],
-      "sharh": "The chief who ruled out peace is its first lost beneficiary. His fall recalls the offer made to his people earlier in the ode."
+      "sharh": "Banu Awf obeyed the chief who forbade them to make peace. He was the first man killed. The diwan’s editor identifies him as Amr ibn al-Nu'man al-Bayadi."
     },
     "25": {
       "translation": [
@@ -200,21 +200,21 @@
         "One of our men took an oath for thirty nights",
         "to forswear wine until he came to you with his battalions."
       ],
-      "sharh": "The visit that ends the abstinence is an army's arrival. The old gloss names Abu Qays ibn al-Aslat. Al-Asad argues that Hudayr al-Kata'ib made the vow."
+      "sharh": "A man of Aws swore off wine for thirty nights, until he could pay his enemies a visit with an army. The old commentary names Abu Qays ibn al-Aslat. Al-Asad argues for Hudayr al-Kata'ib. The Jamhara makes the term thirty years."
     },
     "29": {
       "translation": [
         "I am content to leave them there. They never stir from its depths",
         "to their outlying herds without a companion."
       ],
-      "sharh": "Even an errand to distant pasture now requires an escort. Al-Asad suggests that “its depths” anticipates the forts about to be named, and questions the transmitted position of the verse."
+      "sharh": "Qays is content to have frightened his enemies so thoroughly that no man dares visit his distant herd alone. Al-Asad suggests that the place they dare not leave is the shelter of the forts named in the next verse."
     },
     "30": {
       "translation": [
-        "Without your hilltop forts, as you well know,",
+        "Without the tops of your forts, as you well know,",
         "and your leaving the open ground, others would claim your young women."
       ],
-      "sharh": "He makes the safety of the young women depend on the walls. The threat is of capture and possession viewed through the victor's assumptions."
+      "sharh": "Qays reminds his enemies that they left the open ground for the tops of their forts. He threatens that otherwise their young women would have fallen captive."
     },
     "31": {
       "translation": [
@@ -240,9 +240,9 @@
     "34": {
       "translation": [
         "When we went down to al-Harth, our chief said,",
-        "“Wine is forbidden us until we have fought.”"
+        "“No wine for us until we have fought.”"
       ],
-      "sharh": "We now hear the vow as the chief pronounces it at al-Harth. Speaking in the plural invites his men to bind themselves too."
+      "sharh": "At al-Harth the chief names the condition for drinking again. By saying “us” he includes his men in the vow. Al-Asad identifies this commander as Hudayr al-Kata'ib."
     },
     "35": {
       "translation": [
@@ -263,7 +263,7 @@
         "We came back to our children and our wives.",
         "Those we left at Bu'ath did not come home."
       ],
-      "sharh": "One side of the verse has children and wives waiting at home. The other measures loss by exactly the same journey, the one that will never be made."
+      "sharh": "His people came home to wives and children. Those they left at Bu'ath would never make that journey. The other reading, “those whom we left,” spells out who will never return."
     },
     "38": {
       "translation": [
@@ -293,6 +293,12 @@
     "2.1.6": {
       "word": "مِنىً",
       "meaning": "Mina, outside Mecca, where he saw Amra."
+    },
+    "2.2.1-2": {
+      "word": "تَحُلُّ بِنا",
+      "head": "حَلَّ",
+      "root": "ح ل ل",
+      "meaning": "Make us halt with her. Al-Tusi understands the words as bringing them out of the pilgrim’s consecrated state."
     },
     "2.2.4-5": {
       "word": "نَجاءُ الرَّكائِبِ",
@@ -326,18 +332,18 @@
     "6.1.2-3": {
       "word": "بَني عَوفٍ",
       "head": "بَنو عَوف",
-      "meaning": "Banu Awf, identified by the editor from the context as a group of Khazraj."
+      "meaning": "Banu Awf, whom al-Asad identifies here as Khazraj. The old gloss assigns them to Aws."
     },
     "6.2.6": {
       "word": "حاطِبِ",
       "head": "حاطِب",
-      "meaning": "Hatib, the slain ally after whom the war was named."
+      "meaning": "Hatib ibn Qays of Aws. The old gloss calls him a slain ally. The diwan’s fuller account says that he gave a man his protection and was himself killed in the ensuing feud."
     },
     "8.1.1": {
       "word": "أَرِبتُ",
       "head": "أَرِبَ",
       "root": "أ ر ب",
-      "meaning": "I had set my desire on keeping the war away."
+      "meaning": "I wanted to keep it away. Ibn Faris takes the verb to mean that he was skilled at doing so."
     },
     "9.2.7": {
       "word": "المَراحِبِ",
@@ -349,7 +355,7 @@
       "word": "البُردَينِ",
       "head": "بُرد",
       "root": "ب ر د",
-      "meaning": "Two outer wraps over which he puts the mail."
+      "meaning": "Two cloaks. Another gloss makes them his courage and youth."
     },
     "11.1.1": {
       "word": "مُضاعَفَةً",
@@ -379,7 +385,7 @@
       "word": "الأَهاضِبِ",
       "head": "هَضبَة",
       "root": "ه ض ب",
-      "meaning": "Heavy bursts of rain."
+      "meaning": "Heavy showers. Rashash (رشاش) is the light spray falling from them."
     },
     "13.1.6": {
       "word": "يُرقِلوا",
@@ -392,6 +398,12 @@
       "head": "مُصعَب",
       "root": "ص ع ب",
       "meaning": "Unbroken male camels."
+    },
+    "14.1.6": {
+      "word": "صارِخاً",
+      "head": "صارِخ",
+      "root": "ص ر خ",
+      "meaning": "Someone answering a call for help in the diwan’s gloss. The word can also mean the person calling for help."
     },
     "14.2.2": {
       "word": "الأَتِيِّ",
@@ -407,7 +419,7 @@
     "15.2.1-2": {
       "word": "تَذَرُّعُ خِرصانٍ",
       "head": "تَذَرُّع خِرصان",
-      "meaning": "Measuring strips by the forearm as rods or fronds are split."
+      "meaning": "Pieces of rod or palm frond, each about a forearm long in Abu Ubayda’s reading."
     },
     "15.2.4": {
       "word": "الشَّواطِبِ",
@@ -476,7 +488,7 @@
       "word": "وَأَضرِبُهُم",
       "head": "ضَرَبَ",
       "root": "ض ر ب",
-      "meaning": "He strikes them with his sword. The diwan has “I traded blows with them.” The Jamhara reads “I met them on the Day of the Trenches”. The Amiri printing addresses the enemy directly, “I met you”."
+      "meaning": "I strike them with my sword. The diwan has “I trade blows with them.” The Jamhara reads “I met them,” with “I met you” as a variant."
     },
     "21.2.4": {
       "word": "مِخراقُ",
@@ -531,7 +543,7 @@
     "28.1.3": {
       "word": "آلى",
       "root": "أ ل ي",
-      "meaning": "Swore an oath. The diwan commentary and its editor differ on who swore it."
+      "meaning": "Swore off wine for thirty nights. The Jamhara reads “thirty pilgrimages,” meaning thirty years."
     },
     "29.1.4-5": {
       "word": "لا يَريمونَ",

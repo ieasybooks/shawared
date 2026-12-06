@@ -50,3 +50,7 @@ The table includes every flagged address, each widened repeat and the opening or
 | 10 · 2.2 | 92.28–102.48 | أَنتَ الحَياةُ فَأَينَ مِنكَ المَهرَبُ | أَنْتَ الْحَيَاةُ فَأَيْنَ مِنْكَ الْمَهْرَبُ | أنت الحياة فين منك المقرب | The final full take. Narrow Cohere recovers المهرب. Widened Audar substitutes المقرب. The signed word score favours المهرب. |
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+## Bilingual editorial review
+
+Al-Qali’s item 596 introduces the pair with «وأنشدني نفطويه لنفسه» and ends «فأين عنك المذهب». Yaqut gives «منك المذهب», distinguishes the two he had from al-Marzubani and says that a friend followed the first with verses of uncertain authorship. The card keeps the printed variants beside the displayed «منك المهرب». The explanation follows the lover’s question straight through, leaving repeat timings in the recording dossier. [Al-Amali, p. 196, no. 596](https://archive.org/details/20221207_20221207_1522/page/n195/mode/1up) · [Yaqut, I, p. 117](https://shamela.ws/book/9788/117)

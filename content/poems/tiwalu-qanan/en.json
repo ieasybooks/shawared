@@ -3,8 +3,8 @@
   "source": {
     "name": "Al-Wahidi and Mu'jiz Ahmad"
   },
-  "title": "Long spears grow short when you fight them",
-  "intro": "Mu'jiz Ahmad connects this poem with Sayf al-Dawla’s campaign against tribes of Amir in 344 AH (955–956 CE), saying that al-Mutanabbi described its route after the ruler explained a battle he had not witnessed. Praise of strength and restraint develops into a pursuit through dust and exhausted watering places, before turning to intercession for the survivors. A bracelet that both wounds and adorns its hand expresses their painful kinship, followed by the hope that the defeated tribes’ sons may serve the ruler’s sons. Osama al-Nahari performs all sixty-six bayts; the explanations distinguish courtly praise and exaggeration from independently established judgements about warfare and its victims.",
+  "title": "Long Spears Grow Short Against You",
+  "intro": "Al-Mutanabbi was absent when Sayf al-Dawla campaigned against tribes of Amir in 344 AH (955–956 CE). According to Mu'jiz Ahmad, the prince described what had happened and asked him to put it into verse. The poem follows riders enveloped in dust, herds crying out on the road and children falling in the flight. When the poet asks the prince to spare Ka'b, he reminds him that they are his kin. The hand that wears a bracelet can also be cut by it.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "When an offender offends, you show a patience",
         "mistaken for honour, though it is contempt."
       ],
-      "sharh": "His delay in punishing wrongdoing is mistaken for favour towards the offender. The poem instead makes it an expression of superiority, preparing its account of misplaced confidence."
+      "sharh": "An offender who escapes immediate punishment mistakes the prince’s patience for a sign of favour. The poet says the prince simply thinks him beneath his notice."
     },
     "3": {
       "translation": [
@@ -95,7 +95,7 @@
         "Kilab had stood where Ka'b stood;",
         "they feared ending where Ka'b ended."
       ],
-      "sharh": "The repeated “where” moves from political alignment to military fate. One group abandons the common cause before sharing the other’s defeat."
+      "sharh": "Kilab had joined Ka'b in rebellion. Fearing that they would meet the same fate, the men of Kilab join the prince on his march in the following verse."
     },
     "14": {
       "translation": [
@@ -211,17 +211,17 @@
     },
     "30": {
       "translation": [
-        "Young women are strained, riding behind the men;",
+        "The young women are worn out riding pillion,",
         "the little children are trampled."
       ],
-      "sharh": "Women ride pillion during the desperate escape, while small children fall under the animals. The passive verbs record the harm without identifying particular perpetrators."
+      "sharh": "The young women endure the flight on horseback behind the riders. The little children cannot keep their seats. They fall and are trampled by the horses."
     },
     "31": {
       "translation": [
         "Al-Ghuwayr is drained: no Ghuwayr remains,",
         "nor Nihya, al-Buyayda, or al-Jifar."
       ],
-      "sharh": "Successive watering places are exhausted by the fleeing multitude. Saying that a place no longer exists means that the water giving it value has gone."
+      "sharh": "The fugitives reach al-Ghuwayr so thirsty that they drain it. Nihya, al-Buyayda and al-Jifar suffer the same fate. Each place still has its name, but the water is gone."
     },
     "32": {
       "translation": [
@@ -242,21 +242,21 @@
         "And an army: where they lose themselves in a land,",
         "it arrives, and the land loses itself among them."
       ],
-      "sharh": "The bewilderment changes sides. A landscape too vast for the fugitives becomes itself bewildered by the size of the pursuing army."
+      "sharh": "The fugitives had lost their bearings in the vastness of the land. When the prince’s army appears, it is the land itself that is bewildered by the sheer number of men."
     },
     "35": {
       "translation": [
         "It surrounds a radiant lord owing no retaliation,",
         "no blood-money to be paid, no apology."
       ],
-      "sharh": "The army encloses an apparently unanswerable ruler. The exemptions belong to the poem’s exaltation of his power; they should not be read as a general legal ruling about killing."
+      "sharh": "The army surrounds the prince. The poet pictures him so powerful that nobody can demand a life for a life, blood money or even an apology for a killing."
     },
     "36": {
       "translation": [
         "His swords pour out his enemies’ lifeblood;",
         "every blood they spill goes unavenged."
       ],
-      "sharh": "“Unavenged” continues the claim that his force cannot be challenged. The verse asserts victorious power rather than establishing the guilt of individual casualties."
+      "sharh": "The swords spill the blood of his enemies. In the poet’s account the families of the dead have no power to avenge them."
     },
     "37": {
       "translation": [
@@ -424,7 +424,7 @@
         "Ka'b, with all the hurt you dealt them,",
         "are a hand wounded only by its bracelet."
       ],
-      "sharh": "The bracelet both adorns and injures the hand. This conciliatory metaphor acknowledges suffering while insisting that the ruler remains part of the tribe’s dignity."
+      "sharh": "Ka'b are the hand, and Sayf al-Dawla is the bracelet. He has wounded his own kin, yet they still take pride in belonging to him. With this image the poet begins to plead for their lives."
     },
     "61": {
       "translation": [
@@ -539,7 +539,7 @@
       "word": "فَقَرَّحَتِ",
       "head": "قَرَّحَ",
       "root": "ق ر ح",
-      "meaning": "Chafed or caused sores. The performance and card give faqarrahat; the commentaries also have fa-aqrahat, while al-Wahidi prints wa-afrahat and explains it as burdening."
+      "meaning": "Chafed the skin raw. Another reading means “weighed down”."
     },
     "6.1.2": {
       "word": "المَقاوِدُ",
@@ -597,7 +597,7 @@
       "word": "الأَرسانُ",
       "head": "الأَرسان",
       "root": "ر س ن",
-      "meaning": "Halters or head ropes. Some automatic transcripts confuse the final n with l; the retained reading names the horses’ restraints."
+      "meaning": "Halters, the ropes used to lead the horses."
     },
     "10.1.4": {
       "word": "رَداها",
@@ -613,7 +613,7 @@
     },
     "11.1.4": {
       "word": "إِلَيهِم",
-      "meaning": "“To them”, referring to the tribes. The performance agrees with al-Wahidi; Mu'jiz Ahmad has “to it”, treating the tribe as a singular collective."
+      "meaning": "“Towards them”, the tribesmen. Another reading has “towards it”, meaning the tribe."
     },
     "11.2.4": {
       "word": "وَالغِرارُ",
@@ -669,7 +669,7 @@
       "word": "هِزالٌ",
       "head": "هِزال",
       "root": "ه ز ل",
-      "meaning": "Emaciated horses, the plural of hazil. The scanned edition supports the plural’s initial i; the acoustic comparison does not conclusively establish this short vowel."
+      "meaning": "Horses wasted and weak from lack of flesh. The prince’s horses are lean from training."
     },
     "15.2.5": {
       "word": "شِيارُ",
@@ -680,7 +680,7 @@
     "16.1.3": {
       "word": "سَلَمِيَّةَ",
       "head": "سَلَمِيَّة",
-      "meaning": "Salamiyya, east of Hama, whose meadows were a tribal assembly point. The scan, card and performance support the name; al-Wahidi’s electronic text corrupts it to Sulayma."
+      "meaning": "Salamiyya, a town east of Hama. The tribes had gathered in its meadows."
     },
     "16.1.4": {
       "word": "مُسبَطِرّاً",
@@ -809,13 +809,13 @@
     "25.2.2": {
       "word": "المَشرَفِيَّةُ",
       "head": "المَشرَفِيَّة",
-      "meaning": "Mashrafi swords, associated with the Masharif of Syria. The narrow decoder and phone trace give a th-like consonant; the wider decoder gives f. The attested sword-name is retained, with the precise performed consonant uncertain."
+      "meaning": "Mashrafi swords, named for the Masharif on the fringes of Syria. The f in the name is indistinct in the recitation."
     },
     "26.1.1": {
       "word": "وَيَبكي",
       "head": "بَكى",
       "root": "ب ك ي",
-      "meaning": "Wept; the animals’ cries become mourning. The performance and card have wa-yabki, while the commentaries print forms without the initial conjunction, including yubakki."
+      "meaning": "“And it weeps.” The cries of the herds sound like weeping. A commentary gives a form with a doubled consonant and hears the same animal cries."
     },
     "26.1.3": {
       "word": "دَثرٌ",
@@ -850,7 +850,7 @@
       "word": "بِالعِثيَرِ",
       "head": "العِثيَر",
       "root": "ع ث ر",
-      "meaning": "Dust. The clips support this reading; Mu'jiz Ahmad instead gives al-Ghanthar, the name of a watering place."
+      "meaning": "With dust. Another version names a watering place here, al-Ghanthar."
     },
     "27.2.1": {
       "word": "تَحَيَّرَتِ",
@@ -919,7 +919,7 @@
     "31.1.3": {
       "word": "الغُوَيرُ",
       "head": "الغُوَير",
-      "meaning": "Al-Ghuwayr: a watering place. Al-Wahidi prints al-Uwayr but records al-Ghuwayr too; the latter matches the performance and card."
+      "meaning": "Al-Ghuwayr, a watering place. Al-Wahidi also gives the name as al-Uwayr."
     },
     "31.2.1": {
       "word": "وَنِهيا",
@@ -929,7 +929,7 @@
     "31.2.2": {
       "word": "وَالبُيَيضَةُ",
       "head": "البُيَيضَة",
-      "meaning": "Al-Buyayda: a watering place, a diminutive of “the white”. The printed witnesses and card preserve the two y sounds; automatic transcripts simplify the name, while the word comparison favours y over w."
+      "meaning": "Al-Buyayda, a watering place on the escape route. Its name is a diminutive of “the white one”."
     },
     "31.2.3": {
       "word": "وَالجِفارُ",
@@ -955,7 +955,7 @@
     },
     "34.2.3": {
       "word": "فيهِم",
-      "meaning": "“Among them”, referring to the soldiers. The clips and phonetic trace support the final m; the two commentaries and card have fihi, referring to the army as a singular noun."
+      "meaning": "“At them”, the soldiers whose numbers bewilder the land. Both commentaries give “at it”, meaning the army as a whole."
     },
     "35.1.1": {
       "word": "يَحُفُّ",
@@ -1014,7 +1014,7 @@
     "40.1.3": {
       "word": "السَّماوَةَ",
       "head": "السَّماوَة",
-      "meaning": "Al-Samawa: the broad desert between Iraq and Syria. It is a singular place-name; some transcripts misdivide its connected ending as the plural “heavens”."
+      "meaning": "Al-Samawa, the broad stretch of desert between Iraq and Syria."
     },
     "40.2.3": {
       "word": "مَنارُ",
@@ -1134,7 +1134,7 @@
       "word": "اِغتِفارُ",
       "head": "اِغتِفار",
       "root": "غ ف ر",
-      "meaning": "Forgiveness or pardon. The clip transcripts substitute th for f, while the word’s form, sense and video card support f."
+      "meaning": "Pardon, the one gift the delegations ask of the prince."
     },
     "50.1.3": {
       "word": "البيضِ",
@@ -1192,7 +1192,7 @@
       "word": "قُطرٍ",
       "head": "قُطر",
       "root": "ق ط ر",
-      "meaning": "A region or country. The performance, both full transcripts and independent phones support qutr; the commentaries and card print ard, “land”."
+      "meaning": "A country or region. The commentaries give “in every land”."
     },
     "53.2.5": {
       "word": "العُقارُ",
@@ -1214,7 +1214,7 @@
     },
     "55.2.3": {
       "word": "مِنهُ",
-      "meaning": "“Because of him”, his radiance and authority. The performance and card have minhu; the commentaries have anhu, conveying eyes turning away from him."
+      "meaning": "“Because of him”, as his presence dazzles them. The commentaries give “away from him”, describing the direction of their gaze."
     },
     "56.1.5": {
       "word": "عَلِيٌّ",
@@ -1249,7 +1249,7 @@
       "word": "الطّالِبينَ",
       "head": "الطّالِبون",
       "root": "ط ل ب",
-      "meaning": "Challengers or opponents pursued. The performance agrees with Mu'jiz Ahmad; al-Wahidi prints al-ta'inin, “those who thrust with spears”."
+      "meaning": "Challengers, the opponents who seek battle. Al-Wahidi gives another reading, “those who fight with lances”."
     },
     "59.1.1": {
       "word": "تَصاهَلُ",
@@ -1344,7 +1344,7 @@
       "word": "لِفارِسِهِ",
       "head": "فارِس",
       "root": "ف ر س",
-      "meaning": "The horse’s rider, who controls whom to pursue. Audar gives an initial b where the two Cohere readings, card and commentaries have l. The fit and phone trace do not settle the consonant; the syntactically clear l reading is retained."
+      "meaning": "“For its rider.” A man on a horse this fast can choose whom to overtake. Both commentaries give this reading. The opening consonant is indistinct in the recitation."
     }
   }
 }

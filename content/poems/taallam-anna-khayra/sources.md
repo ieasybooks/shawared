@@ -26,3 +26,7 @@ Wafir, with mim as rawiy. The first sadr falls into «تَعَلَّمْ أَن�
 | 8.2 | The studio gives النَّصَف, fair treatment. Abu Ubayda and a note in al-Aghani give النِّصْف. Both forms scan. The shorter clip gives the studio reading a modest 2.37 lead. The two vowels are explained on the word card. |
 
 The two clipped transcription flags concern 5.1 and 8.1. Numerical comparisons use one half at a time and equal word counts. The local research includes the nine-verse collation against al-Aghani and the scores. The review used the source cards, transcriptions and acoustic comparisons.
+
+## Bilingual editorial review
+
+Al-Marzuqi, pp. 309–310, names Hamal at the well, discusses «ميتٌ» alongside other constructions and connects «ظلمه» with «إنكاره السبق». He glosses «يستجهل» as a patient man being pressed until he does what would normally be foreign to his nature. Ibn Abd Rabbih, VI, p. 23, has «وقد يستضعف الرجل الحليم». The choice changes the picture from provoking rashness to taking someone for weak. Abu Ubayda, I, p. 264, explains 8 with «إذا لم ينصفك خصمك فأدخل عليه عرقوباً ينسخ حجته». [Al-Marzuqi, p. 309](https://shamela.ws/book/26536/291) · [p. 310](https://shamela.ws/book/26536/292) · [Ibn Abd Rabbih, VI, p. 23](https://shamela.ws/book/23789/1834) · [Abu Ubayda, I, p. 264](https://shamela.ws/book/13609/109)

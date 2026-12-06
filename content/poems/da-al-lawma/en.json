@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Spare Me Your Blame, It Only Helps My Troubles",
-  "intro": "Ibn al-Rumi addresses Abu al-Abbas Ahmad ibn Muhammad ibn Thawaba, arguing that a patron can send his reward to a poet at home. His case passes through a leaking inn, the treachery of the Tigris, helpful dolphins and the difference between an accountant’s work and a poet’s. Two quotations from al-Nabigha al-Dhubyani become evidence in the argument. Ammar Muhsin sings all 182 verses.",
+  "title": "Spare Me Your Blame, for Blame Only Helps My Troubles",
+  "intro": "Abu al-Abbas Ahmad ibn Muhammad ibn Thawaba invites Ibn al-Rumi to receive a reward, but the poet dreads the journey. He tells a reproachful friend about a leaking inn and a boat tossed about on the Tigris. Then he asks the patron to send the gift to his home. He has already worked hard to make the poem.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "There is shrewdness in seeking a living, but lives are precious.",
         "Selling them for the things we desire is hardly shrewd."
       ],
-      "sharh": "The language of good business is turned against a reckless bargain."
+      "sharh": "Working for a living makes sense to him. Risking his life would be too high a price for what he might earn."
     },
     "4": {
       "translation": [
@@ -36,10 +36,10 @@
     },
     "5": {
       "translation": [
-        "You urged me to gather fuel for my fire. Be good enough",
-        "to warn me also of dangers where the wood is cut."
+        "You urged me to gather wood for my fire. Do not leave off,",
+        "God bless you, warning me of the dangers where the wood grows."
       ],
-      "sharh": "The place that supplies an essential need may itself be dangerous."
+      "sharh": "His friend urges him to gather wood for his fire. The poet wants that same friend to tell him what dangers to expect where the wood grows."
     },
     "6": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "Anyone who found in every gathering place the thorns I found",
-        "would lose his taste for the most delicious fruit."
+        "Anyone who found what I found in every place I went to pick fruit,",
+        "the thorns, would lose his taste for even the sweetest fruit."
       ],
-      "sharh": "The pleasures of harvest are judged by the hand that must collect it."
+      "sharh": "Every time he reached for fruit, thorns caught his hand. Someone who had felt those pricks would happily forgo even the sweetest fruit."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "I became the man least eager to grow rich,",
         "though no one wants riches more than I."
       ],
-      "sharh": "The apparent contradiction distinguishes the end from the means."
+      "sharh": "He longs for wealth. The moment he remembers what it cost him to go in search of it, he loses all desire for it."
     },
     "10": {
       "translation": [
@@ -88,7 +88,7 @@
         "When a lord invited me to a reward,",
         "one who thinks praise shameful before giving rewards,"
       ],
-      "sharh": "The patron’s scruple makes this a genuinely attractive invitation."
+      "sharh": "The man inviting him thinks it shameful to receive praise before rewarding the poet. That gives him reason to take the invitation seriously."
     },
     "13": {
       "translation": [
@@ -102,12 +102,12 @@
         "I put one foot forward in desire for a prize",
         "and drew one back in fear of disaster."
       ],
-      "sharh": "The body performs the debate between desire and fear."
+      "sharh": "One foot goes forward for the reward. Fear draws the other back."
     },
     "15": {
       "translation": [
-        "I fear for my life and hope for its success.",
-        "God’s veils of the unseen hide the outcomes."
+        "I fear for my life and hope to escape unharmed.",
+        "What will come of it lies behind God’s veils of the unseen."
       ],
       "sharh": "Hope of success and fear of death share an object, the speaker’s life."
     },
@@ -130,14 +130,14 @@
         "Bearing hardship on a scant living is easier for me",
         "than risking my life after such experience."
       ],
-      "sharh": "The real choice is between burdens, each with a known cost."
+      "sharh": "He would sooner make do with little. He has travelled often enough to know what he would be risking."
     },
     "19": {
       "translation": [
         "The land brought me agonies after",
         "the sea had already turned my locks white."
       ],
-      "sharh": "He cannot escape the sea’s dangers simply by proposing to travel overland."
+      "sharh": "The sea has already turned his hair white. Travelling by land gave him a fresh set of ordeals."
     },
     "20": {
       "translation": [
@@ -148,10 +148,10 @@
     },
     "21": {
       "translation": [
-        "I was not just watered. Time drove them to ensnare me,",
-        "playing the fool and pursuing its game in earnest."
+        "It was no watering. Those rains were driven there to trap me",
+        "by time playing the fool, hurting me in earnest as if in jest."
       ],
-      "sharh": "The correction shifts agency from the weather to an ill-disposed time."
+      "sharh": "He takes back the thought that the rain came to water him. Time drove it his way on purpose, like someone doing real harm under cover of a joke."
     },
     "22": {
       "translation": [
@@ -165,7 +165,7 @@
         "It refused rain to the land until the very moment",
         "my baggage hit the road. Then came torrents."
       ],
-      "sharh": "The traveller interprets the coincidence as a personal grievance."
+      "sharh": "As he tells it, time kept the rain back until he was on the road. Then it sent torrents."
     },
     "24": {
       "translation": [
@@ -176,17 +176,17 @@
     },
     "25": {
       "translation": [
-        "It meant to delay me, to make my mount slip,",
-        "and to enrich some man who turns away from honour."
+        "All to delay me or make my mount slip,",
+        "and bring fertile fields to someone who turns his back on honour."
       ],
       "sharh": "Rain can impede one person’s livelihood and increase another’s."
     },
     "26": {
       "translation": [
-        "I turned off to an inn whose building was worn out,",
-        "bent over, clothes sodden, weary and dismayed."
+        "I turned aside to a ramshackle inn,",
+        "the way a man in sodden clothes turns, desperate and spent."
       ],
-      "sharh": "The supposed refuge looks as exhausted as its guest."
+      "sharh": "He turns off the road to find shelter from the rain. Repeating the idea of turning brings him into view as he reaches the inn, soaked through, distressed and exhausted."
     },
     "27": {
       "translation": [
@@ -200,7 +200,7 @@
         "I remained in fear, hunger and loneliness,",
         "with an unremitting wakefulness that took up the night."
       ],
-      "sharh": "Reaching shelter has left all the conditions of the journey intact."
+      "sharh": "Inside the inn he is still hungry, frightened and alone. He lies awake all night."
     },
     "29": {
       "translation": [
@@ -214,7 +214,7 @@
         "When mud weighs upon its back",
         "you hear its sides creak like locusts."
       ],
-      "sharh": "The threatening noise is small and incessant before it becomes catastrophic."
+      "sharh": "Wet mud weighs the roof down. He can hear its edges creaking like chirping insects."
     },
     "31": {
       "translation": [
@@ -232,10 +232,10 @@
     },
     "33": {
       "translation": [
-        "In the open land two lashes keep falling",
-        "on travellers, frozen after liquid."
+        "The open country keeps beating those who cross it",
+        "with two cruel whips, first liquid, then frozen."
       ],
-      "sharh": "The same substance finds two ways to strike him."
+      "sharh": "Rain lashes the travellers, then snow. The open country has two whips to beat them with."
     },
     "34": {
       "translation": [
@@ -249,7 +249,7 @@
         "That is the land’s winter as I know it.",
         "I can tell of summers there with faults enough."
       ],
-      "sharh": "The change of season is the next move in an argument built from experience."
+      "sharh": "That was the road in winter. His summers on it gave him just as much to complain of."
     },
     "36": {
       "translation": [
@@ -263,14 +263,14 @@
         "The hills of the wilderness seem to float",
         "and sink again in a failing flood of mirage."
       ],
-      "sharh": "The land borrows the frightening motions of water long before he reaches a boat."
+      "sharh": "The hills seem to rise and sink in the heat haze, like land glimpsed through a flood as the water recedes."
     },
     "38": {
       "translation": [
         "Leave talk of the land. I have found it",
         "the most dreadful place of all for someone who fears the sea."
       ],
-      "sharh": "Anyone hoping to escape the sea by land faces another source of dread. The river comes next in his reckoning."
+      "sharh": "Anyone who takes to land for fear of the sea will find it, in his experience, the most frightening place of all."
     },
     "39": {
       "translation": [
@@ -316,10 +316,10 @@
     },
     "45": {
       "translation": [
-        "Until God in His might guarded me",
-        "against the harm I feared. God prevails over all."
+        "At last God protected me from the harm I feared",
+        "by his might. God prevails over all."
       ],
-      "sharh": "His survival closes the land narrative without making the land itself any safer."
+      "sharh": "He credits God with bringing him safely away from the dangers he feared."
     },
     "46": {
       "translation": [
@@ -330,10 +330,10 @@
     },
     "47": {
       "translation": [
-        "As for the sea and the affliction I know there,",
-        "it enfolded me in terror lodged deep in my soul."
+        "As for what the sea has put me through,",
+        "it left me carrying a terror lodged deep with my very soul."
       ],
-      "sharh": "The sea passage begins inside the traveller before it describes any waves."
+      "sharh": "The fear the sea gave him has settled so deep he carries it about with his very soul."
     },
     "48": {
       "translation": [
@@ -351,24 +351,24 @@
     },
     "50": {
       "translation": [
-        "From a swimmer I have learned only how to sink.",
-        "An overmatched man is in no position to fight."
+        "I never learned a thing from anyone who could swim",
+        "except how to go under. A weak man cannot fight the water."
       ],
-      "sharh": "Sinking is his one accomplishment in what ought to be the art of staying afloat."
+      "sharh": "Of everything a swimmer could teach him, he has mastered only going under."
     },
     "51": {
       "translation": [
         "The least sign of my fear of water is this,",
         "I give even water in a jug a wide berth."
       ],
-      "sharh": "The scale shrinks while the apprehension stays the same."
+      "sharh": "He gives even a jug of water the wide berth he would give someone he wanted to avoid."
     },
     "52": {
       "translation": [
         "I fear it may kill anyone who drinks.",
         "How can I trust it with the life of a passenger?"
       ],
-      "sharh": "The playful logic enlarges the jug back into a waterway."
+      "sharh": "He claims to fear for anyone who merely drinks water. Trusting his whole life to it in a boat feels worse."
     },
     "53": {
       "translation": [
@@ -386,15 +386,15 @@
     },
     "55": {
       "translation": [
-        "Suppose you say people sail a sea in flood",
-        "and beside that sea the Tigris is a mere channel,"
+        "Suppose you tell me, “People sail the sea when it runs high,",
+        "and the Tigris beside the sea is only a channel."
       ],
-      "sharh": "A new voice proposes that scale should determine the degree of fear."
+      "sharh": "He imagines his friend objecting that people venture out on a swollen sea. Beside it, the Tigris is hardly more than a little channel."
     },
     "56": {
       "translation": [
-        "so a man has no excuse for fearing the river",
-        "though a man may well fear the green depths."
+        "A man has no excuse for fearing such a river,",
+        "though fear of the green depths is excusable.”"
       ],
       "sharh": "He gives the opponent both halves of an orderly argument."
     },
@@ -428,17 +428,17 @@
     },
     "61": {
       "translation": [
-        "When the wind stirs the river",
-        "our little boats shake in the middle of its pools."
+        "You should see us when the wind whips up the river,",
+        "shaken in our little boats in midstream."
       ],
-      "sharh": "A small vessel makes a slight change in weather consequential."
+      "sharh": "When the wind gets up, the people in the boats feel as if an earthquake were shaking them in midstream."
     },
     "62": {
       "translation": [
         "We seek shelter from its shaking at a place that caves in.",
         "Neither its middle nor its sides have any good in them."
       ],
-      "sharh": "The alternative to a shaking boat is ground that gives way."
+      "sharh": "They flee the shaking in midstream only to reach banks that can cave in beneath their feet."
     },
     "63": {
       "translation": [
@@ -477,22 +477,22 @@
     },
     "68": {
       "translation": [
-        "It keeps its drowning men going until it helps them",
-        "by a gentle contrivance, the kindest companion."
+        "It keeps its drowning men alive until help reaches them",
+        "through a gentle kindness from the best of companions."
       ],
-      "sharh": "The gentle intervention prepares for the arrival of living helpers."
+      "sharh": "The sea keeps the shipwrecked men alive until help reaches them. He calls the one who shows them this kindness “the best of companions”. The dolphins appear in the next verse."
     },
     "69": {
       "translation": [
-        "There at moments of disaster you find",
-        "dolphins of generous nature coming in companies,"
+        "You find the dolphins, generous by nature,",
+        "there in schools when disaster strikes,"
       ],
-      "sharh": "The old story of helpful dolphins gives the sea a rescuing community."
+      "sharh": "He asks his friend to picture schools of dolphins coming up in the disaster. In the next verse they carry the men."
     },
     "70": {
       "translation": [
-        "mounts for men thrown down by their own mounts.",
-        "They are shipwrecked in its midst, yet still mounted."
+        "mounts for the men whose own mounts threw them.",
+        "Shipwrecked in the middle of the sea, and still they ride."
       ],
       "sharh": "A paradox lets a shipwrecked man still count as a passenger."
     },
@@ -508,7 +508,7 @@
         "I am hardly pleased with the sea as a mount.",
         "I was answering the wrangling of a wrangler."
       ],
-      "sharh": "The distinction explains how a man terrified of the sea can have argued so long in its favour."
+      "sharh": "He has made the best case he can for the sea to answer his friend’s point about the Tigris. He still has no wish to sail on it."
     },
     "73": {
       "translation": [
@@ -557,14 +557,14 @@
         "Of all the ailments of wasting men, furthest from cure",
         "is the illness of a patient who lies to his physician."
       ],
-      "sharh": "A misleading account can defeat the best possible doctor."
+      "sharh": "Someone who hides the truth when asking advice is like a sick man who lies to his physician. Either makes the cure harder to find."
     },
     "80": {
       "translation": [
         "Do not declare war on me by blaming me.",
         "You are my weapon in my wars with adversity."
       ],
-      "sharh": "The opening appeal returns with a sharper image of a friend fighting on the wrong side."
+      "sharh": "His friend is the weapon he counts on against misfortune. When the friend blames him, he feels that weapon turned against him."
     },
     "81": {
       "translation": [
@@ -599,7 +599,7 @@
         "His gift is always seeking a seeker,",
         "searching for one who searches, courting one who courts."
       ],
-      "sharh": "The mirroring of each verb makes generosity travel halfway, or further."
+      "sharh": "The gift goes looking for the person who needs it. That is how the poet hopes the patron’s bounty will reach his home."
     },
     "86": {
       "translation": [
@@ -620,14 +620,14 @@
         "His kindness travels towards me and pays me a welcome visit",
         "without my boarding any troublesome conveyance."
       ],
-      "sharh": "Everything depends on which of the parties makes the journey."
+      "sharh": "He imagines Abu al-Abbas’s kindness making the journey to visit him. Then he can enjoy the gift without boarding anything he fears."
     },
     "89": {
       "translation": [
-        "He goes to the one drawing on his bounty and supplies him,",
-        "sparing the drought-stricken man the bridling of his mounts."
+        "It makes its way to the man drawing water and pours down on him,",
+        "sparing a man in drought the trouble of bridling his camels."
       ],
-      "sharh": "The petitioner fits the rain image as someone waiting in a dry place."
+      "sharh": "The gift is rain that travels to the man who needs water. In his parched country he can leave his camels standing."
     },
     "90": {
       "translation": [
@@ -673,29 +673,29 @@
     },
     "96": {
       "translation": [
-        "They strike out with their hands when war brings to work",
-        "Surayj’s blades after Zaib’s spears."
+        "They strike with their own hands when war puts to work",
+        "Surayj’s blades after the spears of Za'ib."
       ],
       "sharh": "Recognisable names of weapons place the family claim in an older language of martial pride."
     },
     "97": {
       "translation": [
-        "Yet a man must sometimes sink to meanness, tending",
-        "towards the dark clay, the clinging mud of his origin."
+        "A man is bound to show some baseness, drawn back",
+        "to the dark clay of his making. There is no escaping it."
       ],
-      "sharh": "The material of human creation gives him a broader genealogy than his tribal one."
+      "sharh": "However proud his ancestry, he too was made of clay. In his telling, a lapse into meanness is bound to happen."
     },
     "98": {
       "translation": [
-        "Say to Abu al-Abbas, may you see his face,",
-        "and take that as a friend’s sufficient blessing from me,"
+        "Carry this to Abu al-Abbas, and may you see his face.",
+        "Count that as blessing enough from a friend."
       ],
-      "sharh": "The debate partner becomes a messenger and the patron becomes the addressee."
+      "sharh": "He asks his friend to carry a message to Abu al-Abbas. The wish that his friend may see the patron’s face is a blessing in itself."
     },
     "99": {
       "translation": [
-        "“Is it not the due of one who guards a reputation like yours",
-        "to have support and ease considered his strongest claim?"
+        "Does the man who guards the honour of someone like you",
+        "not have the strongest claim to help and an easy life?"
       ],
       "sharh": "The praise poet defines a service for which support would be an appropriate return."
     },
@@ -722,17 +722,17 @@
     },
     "103": {
       "translation": [
-        "knowing how hard a departure is",
-        "and how bitter the profit on goods brought from afar,"
+        "knowing how hard it is to leave home",
+        "and that the bitterest profit is on goods brought from afar,"
       ],
-      "sharh": "Costs borne on the road can empty profit of its pleasure."
+      "sharh": "He asks the patron to remember what a merchant spends in bringing goods from afar. Hard travel can make even the profit taste bitter."
     },
     "104": {
       "translation": [
-        "will you charge me with the terror and treachery of journeys,",
-        "companion to a winter that stiffens the finger joints,"
+        "would you charge me with the terror and treachery of travel,",
+        "with winter for company and my knuckles stiff with cold,"
       ],
-      "sharh": "A bodily detail makes the proposed departure immediately uninviting."
+      "sharh": "This patron has sent gifts to others. Now the poet faces the prospect of travelling in winter, his finger joints stiff with cold."
     },
     "105": {
       "translation": [
@@ -774,7 +774,7 @@
         "Spare me the judgement of the secretariat.",
         "It is at odds with the judgement of poetry."
       ],
-      "sharh": "The two professions have different conventions for recognising labour."
+      "sharh": "He asks the secretary to put his official accounts aside when he prices a poem. Staying home has spared the poet a journey without making his verse worth less."
     },
     "111": {
       "translation": [
@@ -820,10 +820,10 @@
     },
     "117": {
       "translation": [
-        "For men in drought and in bewilderment, you have always shone",
-        "like a rain star, till people called you one of the stars."
+        "You have always been a light and a star of rain for those in drought",
+        "and those who have lost their way, till people called you a star yourself."
       ],
-      "sharh": "A rain-associated star meets two distinct needs through its light and its promise."
+      "sharh": "His patron is like a star that guides lost travellers by its light and promises rain to people whose land has dried up."
     },
     "118": {
       "translation": [
@@ -834,36 +834,36 @@
     },
     "119": {
       "translation": [
-        "The best-placed favour is the one my hand receives",
-        "while my raven has yet to croak of separation."
+        "The favour I like best is the one that reaches",
+        "my hand before my raven croaks of parting."
       ],
-      "sharh": "Silencing the conventional raven means receiving the gift without leaving home."
+      "sharh": "He wants the gift to reach his hand at home, before the raven can croak its warning that he must leave."
     },
     "120": {
       "translation": [
-        "Reward me while I live in ease and I shall see you",
-        "bringing me kingship in a procession of battalions."
+        "Whenever you reward me in comfort, it seems to me",
+        "you bring me a kingdom escorted by battalions."
       ],
       "sharh": "The conditions of giving can make an ordinary reward seem regal."
     },
     "121": {
       "translation": [
-        "Reward me through hardship and I shall see in you",
-        "a punisher in the person of a giver."
+        "Whenever your reward costs me hardship,",
+        "I see the man rewarding me turn into the man who punishes me."
       ],
       "sharh": "The same payment can have the emotional effect of a penalty."
     },
     "122": {
       "translation": [
-        "Were kindness never pure and welcome",
-        "or clouded, though its waters have many tastes,"
+        "If some kindness were not like clear, welcome water",
+        "and some like clouded water, each with its own taste,"
       ],
       "sharh": "The taste of water introduces an older poetic authority on the quality of gifts."
     },
     "123": {
       "translation": [
-        "the highest-ranking of the Nabighas would never have said",
-        "to a lord of Ghassan’s kings,"
+        "the greatest of the poets called al-Nabigha would never have said",
+        "to a lord of Ghassan, that mixed company of kings,"
       ],
       "sharh": "The Nabigha is al-Dhubyani. The next line is explicitly introduced as his."
     },
@@ -872,21 +872,21 @@
         "“I owe Amr a favour following a favour",
         "from his father, a favour with no scorpions in it.”"
       ],
-      "sharh": "The quoted scorpions are what a benefaction should never carry in its folds."
+      "sharh": "Al-Nabigha thanks Amr and his father for kindness with no hurt hidden in it. The hand that takes their gift need fear no scorpion’s sting."
     },
     "125": {
       "translation": [
-        "What scorpion is worse than separation? Its sting",
-        "falls between the inward parts and the ribs."
+        "No scorpion is more terrible than parting.",
+        "Its sting goes deep between the heart and the ribs."
       ],
-      "sharh": "Ibn al-Rumi turns the image from the quotation into an argument for remaining home."
+      "sharh": "Ibn al-Rumi names the sting he dreads in his own gift. If he must leave home to claim it, the pain of parting will strike him in the chest."
     },
     "126": {
       "translation": [
         "It was his regard for separation too that made him say,",
         "“Leave me, Umayma, to a wearying care.”"
       ],
-      "sharh": "The familiar opening is a quotation inside this longer poem. Its named listener belongs to the earlier work."
+      "sharh": "He goes back to the opening of that same ode. It is al-Nabigha who asks Umayma to leave him alone with the care that keeps him awake."
     },
     "127": {
       "translation": [
@@ -904,10 +904,10 @@
     },
     "129": {
       "translation": [
-        "Bear with being loaded with all the weight,",
-        "hard though loading the proud, unbroken stallions is."
+        "Bear with me for loading all the weight on you,",
+        "hard though it is to lay a load on proud, unbroken stud camels."
       ],
-      "sharh": "A beast normally spared the pack makes a flattering image for an exceptional demand."
+      "sharh": "He asks the patron to bear the cost of getting the gift to him. He likens the great man to a proud breeding camel that is hard to load."
     },
     "130": {
       "translation": [
@@ -932,10 +932,10 @@
     },
     "133": {
       "translation": [
-        "Do you not see how I wear out my mind polishing",
-        "your poem so I shall be spared other labours?"
+        "Did you not see how I wore out my mind polishing",
+        "these verses for you, so I might be spared other hardships?"
       ],
-      "sharh": "Remaining at home has allowed rather than prevented the poet’s own form of labour."
+      "sharh": "The poet has worn his mind out revising these lines for his patron. He counts that as his share of the work and asks to be spared the journey."
     },
     "134": {
       "translation": [
@@ -946,17 +946,17 @@
     },
     "135": {
       "translation": [
-        "elegant, deserving cases of pearl,",
-        "or better, the breasts of young women."
+        "jewellery so elegant that its cases should be made",
+        "of pearls, or better still, of young women’s breasts."
       ],
-      "sharh": "The jewel deserves a living setting even more than a costly box."
+      "sharh": "He looks for a fitting case for his jewellery of praise. First he imagines a box of pearls, then the breasts of young women wearing it."
     },
     "136": {
       "translation": [
-        "You deserve it. Reward me for it and I shall add more.",
-        "Withhold, and I shall stop without reproach."
+        "You deserve it. If you reward me for it,",
+        "I shall give you more. If you hold back, I shall stop without reproach."
       ],
-      "sharh": "The promise of more verse is distinct from any threat of satire."
+      "sharh": "If the patron rewards these verses, more will follow. If he holds back the gift, the poet will stop writing without a word of blame."
     },
     "137": {
       "translation": [
@@ -967,10 +967,10 @@
     },
     "138": {
       "translation": [
-        "I shall say, “He invited me to his bounty and I came.",
-        "He withheld it? No, he scattered it for the taking.”"
+        "I shall say, “He invited me to his bounty and I went.",
+        "He held it back. No, he scattered it for all to take.”"
       ],
-      "sharh": "The apparent accusation is corrected almost before it can be heard."
+      "sharh": "He rehearses what he might one day tell the people who ask. He starts to say the patron held his gift back, then corrects himself. The gift was there for anyone to take."
     },
     "139": {
       "translation": [
@@ -984,7 +984,7 @@
         "They presented themselves. I turned aside through my ill luck.",
         "They returned without wrong to the best of givers."
       ],
-      "sharh": "Agency shifts to the man who failed to receive a gift already offered."
+      "sharh": "In his imagined account the gifts came towards him. His own ill luck made him turn aside, and back they went to the giver."
     },
     "141": {
       "translation": [
@@ -1026,7 +1026,7 @@
         "then complains of others in his poetry, combining",
         "the plaint of one robbed with the power of the robber."
       ],
-      "sharh": "Closely related forms for victim and aggressor make the discrepancy audible."
+      "sharh": "A poet who attacks those who refuse him speaks as if he had been robbed. His verse gives him the power to do the robbing himself."
     },
     "147": {
       "translation": [
@@ -1040,14 +1040,14 @@
         "Do not diminish my portion because I stayed home.",
         "I ask you by those who pray between the mountains of Mecca."
       ],
-      "sharh": "The reference to Mecca lends solemnity to an otherwise conversational appeal."
+      "sharh": "He appeals to the people praying among the hills of Mecca as he asks Abu al-Abbas for his full share, even though he has stayed home."
     },
     "149": {
       "translation": [
-        "No desire for someone else chained me away from you.",
-        "What held me was fear, and what fear it was."
+        "What held me back was no desire that turned",
+        "to someone else. It was fear, and what a fear it was."
       ],
-      "sharh": "The echoes of desire and dread return to the poem’s early debate."
+      "sharh": "It was fear of the journey that kept him home. He assures Abu al-Abbas that he has taken his praise to no one else."
     },
     "150": {
       "translation": [
@@ -1058,10 +1058,10 @@
     },
     "151": {
       "translation": [
-        "I do not deserve disappointment for being timid.",
-        "I was never made to be a warrior’s equipment."
+        "I do not deserve to go away empty-handed because",
+        "I lost my nerve. I was never made for a warrior’s kit."
       ],
-      "sharh": "He admits the fear while disputing its relevance to the value of his work."
+      "sharh": "He owns up to his fear. He wants his poetry to earn its reward and would leave the test of courage to a fighter."
     },
     "152": {
       "translation": [
@@ -1072,10 +1072,10 @@
     },
     "153": {
       "translation": [
-        "who never travels a span without flocks of birds",
-        "above him, one company following another."
+        "who, whenever he went so much as a handspan, had overhead",
+        "flocks of birds, one flock following another."
       ],
-      "sharh": "Carrion birds overhead are a traditional sign of an army’s victorious advance."
+      "sharh": "Flock follows flock above the warrior, drawn by the prospect of food after battle. The second half comes word for word from the same ode by al-Nabigha that Ibn al-Rumi quoted earlier."
     },
     "154": {
       "translation": [
@@ -1107,10 +1107,10 @@
     },
     "158": {
       "translation": [
-        "Asking for a gift one can enjoy is no invention.",
-        "The delight of its seekers is no wonder."
+        "There is nothing new about asking for a gift one can enjoy,",
+        "and nothing astonishing in the wonder of those who ask for it."
       ],
-      "sharh": "He normalises a request that might have sounded like an extraordinary privilege."
+      "sharh": "Asking for a gift one can enjoy is nothing new. The poet plays on the word for wonder, saying even the petitioners’ wonder is no cause for astonishment."
     },
     "159": {
       "translation": [
@@ -1135,17 +1135,17 @@
     },
     "162": {
       "translation": [
-        "The hopes of your delegations are weighed out in wealth.",
+        "His visitors’ hopes are weighed out in money.",
         "Other people’s aid comes in the shape of false expectations."
       ],
-      "sharh": "At this court an expectation has an actual counterweight on the scales."
+      "sharh": "When this patron’s visitors go home, real money has been weighed out to match their hopes. Other givers can send a man home with nothing but false hopes."
     },
     "163": {
       "translation": [
-        "I remained so your favour could gain one favour more",
-        "and so you might enrich a face still fresh, not pale,"
+        "I stayed home so that your kindness might gain one kindness more",
+        "and you might be content with a face still bright, unwearied by the road,"
       ],
-      "sharh": "Sparing him the journey becomes another gift the patron can claim."
+      "sharh": "Sparing him the journey would be another favour to the patron’s credit. The face he imagines is still bright, untouched by the strain of the road."
     },
     "164": {
       "translation": [
@@ -1187,7 +1187,7 @@
         "Facing all creation you seem",
         "the rising places of a sun shining towards every west."
       ],
-      "sharh": "Multiple points of sunrise give his influence a reach beyond one horizon."
+      "sharh": "He imagines all creation facing the patron. The light of the man’s face reaches as far as sunlight travelling west."
     },
     "170": {
       "translation": [
@@ -1205,24 +1205,24 @@
     },
     "172": {
       "translation": [
-        "I can see myself saying, if your generosity helps me",
-        "against the reversals of these fearsome troubles,"
+        "I can almost hear myself saying, if I receive help",
+        "from your generosity against these terrifying turns of fortune,"
       ],
-      "sharh": "The poet offers a preview of praise conditional on the patron’s help."
+      "sharh": "He imagines what he will say to Abu al-Abbas if the gift comes and helps him through his troubles."
     },
     "173": {
       "translation": [
-        "“May high honour reward the rescuer who answered me,",
-        "an answer like smiling lightning with rain hanging low.”"
+        "“May you be rewarded with high honour, you who answered my cry",
+        "like a cloud smiling with lightning, rain hanging low.”"
       ],
-      "sharh": "Lightning accompanied by low rain promises an answer about to arrive."
+      "sharh": "In his imagined words of thanks, he asks that the patron be rewarded with honour. The answer to his cry is like a cloud flashing with lightning, rain hanging within reach."
     },
     "174": {
       "translation": [
         "Among those asked for favours are lightning without rain,",
         "shimmering mirage and the tiny sparks called Hubahib’s fire."
       ],
-      "sharh": "Three beautiful lights share the defect of giving a petitioner nothing he can use."
+      "sharh": "Other men who are asked for help can look like lightning that brings no rain, a mirage, or a tiny flash of fire. A petitioner sees the light and goes away empty-handed."
     },
     "175": {
       "translation": [
@@ -1236,7 +1236,7 @@
         "It is little wonder that the generosity",
         "which nourished you should stand in for an absent petitioner."
       ],
-      "sharh": "Generosity can represent the man who does not present himself in person."
+      "sharh": "He would have the patron’s own generosity put in a word for him while he is away."
     },
     "177": {
       "translation": [
@@ -1250,12 +1250,12 @@
         "It is my claim you honour, not a ship’s,",
         "my right, not that of swift, lean she-camels."
       ],
-      "sharh": "The two forms of transport have no independent claim on the patron’s esteem."
+      "sharh": "It is the poet who has a claim on the patron. A ship or riding camel could carry him to court without adding anything to that claim."
     },
     "179": {
       "translation": [
-        "There are men alert to every noble act",
-        "like eagles high upon the lookouts."
+        "Among men are some who watch for every chance to do good",
+        "like eagles on high lookouts."
       ],
       "sharh": "The lookout image now belongs to benefactors searching for people to help."
     },
@@ -1268,17 +1268,17 @@
     },
     "181": {
       "translation": [
-        "To God I complain of a darkness whose morning",
-        "does not brighten and which no passer clears away."
+        "To God I complain of distress whose morning",
+        "never grows light, which no one clears away from me,"
       ],
-      "sharh": "The hoped-for thank-you poem gives way to his present, still unsettled condition."
+      "sharh": "The imagined thank-you is over. For now he is still in distress, telling God of a darkness that lasts even into morning."
     },
     "182": {
       "translation": [
-        "A bone lodged in the throat, neither swallowed",
-        "nor spat out. Such is everything that sticks."
+        "like a bone caught in the throat. It can neither go down",
+        "nor be spat out. Such is anything that sticks."
       ],
-      "sharh": "The lodged bone gives a last, exact bodily form to the hesitation with which the poem began."
+      "sharh": "His trouble has caught like a bone in the throat. He can neither swallow it nor spit it out."
     }
   },
   "words": {
@@ -1370,6 +1370,12 @@
       "word": "خانٍ",
       "head": "خان",
       "meaning": "Khan, an inn for travellers."
+    },
+    "26.2.1": {
+      "word": "مَميلَ",
+      "head": "مَميل",
+      "root": "م ي ل",
+      "meaning": "A turning towards something. The word echoes “I turned aside” and tells how he turned to the inn, like a man whose clothes are soaked."
     },
     "26.2.5": {
       "word": "لاغِبِ",
@@ -1681,7 +1687,13 @@
     "123.2.2": {
       "word": "غَسّانَ",
       "head": "غَسّان",
-      "meaning": "Ghassan, the Azdi people whose royal house was established in Syria."
+      "meaning": "Ghassan is the people of Amr, the king praised by al-Nabigha. Ibn al-Rumi echoes the earlier poem’s account of Ghassan’s troops."
+    },
+    "123.2.4": {
+      "word": "الأَشايِبِ",
+      "head": "أَشايِب",
+      "root": "أ ش ب",
+      "meaning": "A mixed company. Al-Nabigha called the troops of Ghassan an unmixed company. Ibn al-Rumi drops the negative."
     },
     "125.2.5": {
       "word": "وَالتَّرائِبِ",
@@ -1693,7 +1705,7 @@
       "word": "كِليني",
       "head": "كِلي",
       "root": "و ك ل",
-      "meaning": "“Leave me to it”, the opening address in al-Nabigha’s poem to Umayma."
+      "meaning": "Leave me be. Al-Nabigha addresses Umayma at the start of the same ode that supplied the verse about scorpions."
     },
     "128.2.3": {
       "word": "طَودِ",

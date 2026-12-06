@@ -175,3 +175,9 @@ Higher scores fit better. Each set uses the actual interval listed, with identic
 | 23.2-armour | 181.76–182.14 | زُغُفٌ | -16.03 |
 
 The three unprompted phone passes and their timings are preserved in `phones-variants.json`, `phones-boundaries.json` and `phones.json`. The fragment audit preserves twelve initial word endpoints and their corrected ends, including the entire r-i-n sequence at 41.2. All contextual probes above are byte-verified against the final master. Scoped content and house-style checks pass; the only content warning is the pending audio upload.
+
+## Notes on the explanations
+
+The prefatory notices describe repeated gifts to Iraq and give two dates a year apart. In 3 the messengers’ own reason fails to hold them to their trust when they see her eyes. [Al-Wahidi, p. 305](https://shamela.ws/book/754/305) · [Muʿjiz, p. 363](https://shamela.ws/book/753/363) · [Al-Wahidi, p. 306](https://shamela.ws/book/754/306).
+
+The reproach at 21 is for giving lavishly. The word at 23 describes the gleam of the sword. At 39 al-Wahidi compares the poet to one who grazes «في مكان مخصب وهو مع ذلك مهزول», receiving gifts without enjoying the giver’s company. [Muʿjiz, p. 364](https://shamela.ws/book/753/364) · [Al-Wahidi, p. 308](https://shamela.ws/book/754/308).

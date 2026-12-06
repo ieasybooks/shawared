@@ -36,10 +36,10 @@
     },
     "5": {
       "translation": [
-        "They graze on level ground and rough, protected",
-        "by two sharp edges, talons and claws."
+        "They graze the level ground and the rough, sheltered there",
+        "from a beast’s sharp claws and a bird’s talons."
       ],
-      "sharh": "The animals can go wherever pasture takes them, equipped with their own defences."
+      "sharh": "The ground itself gives the grazing animals cover from two dangers, a beast’s claws and a bird’s talons."
     },
     "6": {
       "translation": [
@@ -134,8 +134,8 @@
     },
     "19": {
       "translation": [
-        "They rise into the long, full night",
-        "towards Iraq’s piercing star."
+        "They rise like stars on the year’s longest night",
+        "towards the piercing star of Iraq."
       ],
       "sharh": "The riding camels become rising stars and the patron becomes the bright point by which they travel."
     },
@@ -148,8 +148,8 @@
     },
     "21": {
       "translation": [
-        "When you see Abu Ali, you see high honour",
-        "wherever his bounty rises or sets."
+        "When I see Abu Ali, I see honour everywhere",
+        "his bounty rises and sets."
       ],
       "sharh": "Abu Ali is the patron already named. East and west mark the reach of his gifts."
     },
@@ -162,17 +162,17 @@
     },
     "23": {
       "translation": [
-        "His ways resemble their ways, his character theirs,",
-        "his native disposition their disposition."
+        "His ways like upright pillars, his character like rain clouds,",
+        "his native temper like a sword’s edge."
       ],
-      "sharh": "The repeated terms sound like a son answering a father. Each generation reproduces the other’s habits."
+      "sharh": "He recognises the fathers in the son. Each repeated Arabic word also changes sense. His ways stand straight as pillars, his character is generous as rain clouds, and his temper has a sword’s edge."
     },
     "24": {
       "translation": [
         "Gifts worthy of Ka'b, gifts worthy of Wahb,",
         "binding him to give beyond what is owed."
       ],
-      "sharh": "Family names lead into the language of giving. An inherited standard makes even the extra gift feel obligatory."
+      "sharh": "Ka'b is an ancestor and Wahb his father. Their example makes even the gifts he gives beyond his duty feel like a family obligation."
     },
     "25": {
       "translation": [
@@ -305,7 +305,7 @@
         "In thanking you I have done my utmost in one duty",
         "and still fallen short of a duty I owe."
       ],
-      "sharh": "The poem itself pays part of the debt. Its closing admission leaves a balance no poem could discharge."
+      "sharh": "He has done what he can to thank al-Hasan and still owes him more. The word for offering an excuse can also imply a poor excuse, making the close an even fuller admission that his thanks fall short."
     }
   },
   "words": {
@@ -410,7 +410,7 @@
       "word": "هِمَّةً",
       "head": "هِمَّة",
       "root": "ه م م",
-      "meaning": "The traveller’s resolve. The printed edition and singing correct a corrupt digital reading."
+      "meaning": "The traveller’s resolve, pictured as a load heavy enough to wear out both riders and mounts."
     },
     "18.2.2": {
       "word": "عَزائِمَ",
@@ -422,7 +422,7 @@
       "word": "التَّمامِ",
       "head": "التَّمام",
       "root": "ت م م",
-      "meaning": "The long, full night of winter."
+      "meaning": "The longest night of the year. The expression can also mean the night of the full moon."
     },
     "21.2.3": {
       "word": "سَيبِهِ",

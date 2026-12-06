@@ -48,3 +48,11 @@ Mardam’s notes on pp. 81–82 gloss «غِيَر الليالي» as changes o
 Ibn Manzur’s _Lisan al-Arab_ supplies «غِيَر» as a change of state, «كَلَمَ» as wounding and «أسا الجرح» as treating a wound. The two acts give verse 6 its image. The same dictionary glosses «حلب الدهر أشطره» as experiencing good and ill and explains the camel’s four teats, two to each half of the udder. It defines «العزاء» as bearing a loss patiently. [غير, 5, p. 40](https://shamela.ws/book/1687/2624) · [كلم, 12, pp. 524–525](https://shamela.ws/book/1687/6437) · [أسا, 14, p. 34](https://shamela.ws/book/1687/7158) · [The saying, 4, p. 199](https://shamela.ws/book/1687/2159) · [The udder, 4, p. 407](https://shamela.ws/book/1687/2367) · [عزاء, 15, p. 52](https://shamela.ws/book/1687/7664)
 
 For «يُجدي» in 8 the verb belongs to ج د و. The _Aghani_’s «محظور العطاء» makes explicit the withheld gift, which in Mardam’s «محظور الثراء» is left for the following bayt to name. [Ahmad Mukhtar Umar, _Mu'jam al-Lugha al-Arabiyya al-Mu'asira_, vol. 1, p. 352](https://shamela.ws/book/29511/3904)
+
+### Bilingual editorial review, verses 1–14
+
+At 1–2 the verbs and «نفوساً» are plural. Mardam p. 81 gives «غِيَر الليالي» and the alternate «غدر الليالي». The cards explain the different pictures without an acoustic comparison. At 6 the same days dress the wounds they inflicted. At 8, p. 82, «الثراء … محظور الثراء» repeats the word for wealth to expose the miser’s predicament. Mardam p. 83 prints singular «فلم آسف» beside plural «لم نسبق» and suggests a plural in n. 1. The card helps the listener follow the person change.
+
+[Mardam p. 81](https://archive.org/details/20201105_20201105_2037/page/n80/mode/1up) · [Mardam p. 82](https://archive.org/details/20201105_20201105_2037/page/n81/mode/1up) · [Mardam p. 83](https://archive.org/details/20201105_20201105_2037/page/n82/mode/1up) · [al-Tabari on Quran 12:86](https://shamela.ws/book/43/8977)
+
+At 12.1.2 the alternative in Mardam p. 83 n. 1 retains the negation: «فلم نأسف», “we did not grieve”. Both cards now give the whole construction.

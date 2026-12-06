@@ -11,7 +11,7 @@
 
 - **الشوقيات، شعر المرحوم أحمد شوقي**, Dar al-Awda, Beirut, 1988, volume 1 (parts 1 and 2), part 2, pp. 74–77: archive.org `elshandawily2617`, leaves 372–375 (the title page of part 2 is leaf 300, the imprint leaf 2). Headed «نكبة دمشق: قيلت في حفلة أقيمت لإعانة منكوبي سوريا بتياترو حديقة الأزبكية في يناير سنة ١٩٢٦». 55 abyat, lightly voweled, in five sections divided by asterisks, with glosses at the foot of each page. A second scan of the same printing, `BBib-Alex-02914`, leaf 377, has the same page 74. This is the edition the text follows and `abyat_in_full` counts.
 - **مجلة المنار**, vol. 26, issue of Rajab 1344 (January–February 1926), p. 634: shamela 6947/3589 (`manar.txt`), under «جمعية منكوبي الإعانة السورية». Rashid Rida prints the whole poem, 55 abyat in the diwan's order, and says it and a poem by Khayr al-Din al-Zirikli «أنشدتا في حفلة حافلة لجمعية الإعانة». Lightly voweled; it has a few misprints the diwan doesn't (ليلٌ for بليل in 27.1, «على من راع» for «سلي من راع» in 29.1, «غير عطف» for «غير مختلف» in 42.2, يسفي in 45.1).
-- **Quotations:** Ali al-Tantawi, *Dhikrayat*, vol. 1, pp. 292–295 (shamela 17076/278–281, `tantawi.txt`), voweled, abyat 1, 2, 22, 24–30 and 40–48; al-Risala no. 491, pp. 11–12 (shamela 29674/36701–36702, `risala-491*.txt`), abyat 12–16, 25–28, 37–39, 41–43, 45 and 47–48; مجلة الجامعة الإسلامية vol. 20, pp. 232–233 (shamela 4473/9728–9729, `jamia.txt`), 45 abyat (it leaves out 33–36, 39 and the last five).
+- **Quotations:** Ali al-Tantawi, *Dhikrayat*, vol. 1, pp. 292–296 (shamela 17076/278–282, `tantawi.txt`), voweled, abyat 1, 2, 22, 24–30 and 40–48; al-Risala no. 491, pp. 11–12 (shamela 29674/36701–36702, `risala-491*.txt`), abyat 12–16, 25–28, 37–39, 41–43, 45 and 47–48; مجلة الجامعة الإسلامية vol. 20, pp. 232–233 (shamela 4473/9728–9729, `jamia.txt`), 45 abyat (it leaves out 33–36, 39 and the last five).
 - **Starting text:** none; the description has no verses. The text was set from the Dar al-Awda scan, read as page images (`crops` in `/tmp/shw-nd`), and given full harakat in the house style.
 
 `abyat_in_full` is 55, the count in al-Shawqiyyat and al-Manar.
@@ -84,3 +84,11 @@ A second reader checked the text against the Dar al-Awda page images and al-Mana
 - **Intro:** al-Tantawi's verdict on «وللحرّية الحمراء بابٌ» given as he wrote it, in both languages.
 - **Poet:** the 1927 crowning, with Hafiz Ibrahim's bayt, and the Andalusian poems of his years in Spain, from Shawqi Dayf.
 - **sources.md:** the readings table and the 17.1, 35.2 and 43.2 entries rewritten with the new evidence; the month of the bombardment sourced to Miller (IJMES, 1977); the occupation of 1920 cited to al-A'lam vol. 5, p. 128, which has it.
+
+### Reading the poem
+
+The Beirut headnote on p. 74 puts the relief performance «بتياترو حديقة الأزبكية في يناير سنة ١٩٢٦». On p. 75 the repeated «وقيل» marks reports heard at a distance. P. 76 sets «أفراخ تزقّ» behind the burning grove and contrasts a single escape route with many roads to death. P. 77 puts «نصرتم يوم محنته أخاكم» immediately before «وما كان الدروز قبيل شرّ». That sequence supplies the brother’s identity at the recorded ending. Reception by Ali al-Tantawi remains documented in the earlier commentary section.
+
+[Beirut II, p. 74](https://archive.org/details/elshandawily2617/page/n372/mode/1up) · [Beirut II, p. 75](https://archive.org/details/elshandawily2617/page/n373/mode/1up) · [Beirut II, p. 76](https://archive.org/details/elshandawily2617/page/n374/mode/1up) · [Beirut II, p. 77](https://archive.org/details/elshandawily2617/page/n375/mode/1up)
+
+Shawqi’s image on Beirut II p. 76 ends with «قلوب كالحجارة لا ترق». The silk is Ali al-Tantawi’s later comment, «يُلبِسون الحجارةَ ثوباً من ناعم الحرير», in Dhikrayat I, p. 296. [Al-Tantawi, p. 296](https://shamela.ws/book/17076/282) · [Printed page](https://s2.ketabonline.com/uploads/2020/04/2460920467077182240.pdf#page=296)

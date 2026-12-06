@@ -67,3 +67,7 @@ The earlier gap after its supposed second setting, 108.42–117.39, recovered th
 | 6.2 → 7.1 | 91.82–94.04 | `(موسيقى مبهجة)` | `(موسيقى)` |
 | 7.1 → 7.2 | 99.76–102.22 | `آ` | `(موسيقى)` |
 | 7.2 → 7.2 | 108.42–110.66 | `(تحذير حرق)` | `(موسيقى)` |
+
+## Reading notes
+
+Al-Salimi introduces the poem with «ومما ينسب إليه من الشعر قوله متغزلاً». On the same page «غصن مثله» gives a branch without the possessive at 3. The roadside verse has «في زيّ مظلوم», unlike the direct speech of the app text at 6. It is the following poem that he addressed to his brother, «وكتب إلى أخيه سلطان بقوله». The volume-specific scan is essential; the bare item link at leaf 165 defaults to the first volume and a different passage. [Al-Salimi, II, p. 166](https://archive.org/details/tohfata3yansao/tasao2/page/n165/mode/1up) · [Al-Khusaybi, II, p. 227](https://ablibrary.net/book_content/b/14053/237?lang=ar)

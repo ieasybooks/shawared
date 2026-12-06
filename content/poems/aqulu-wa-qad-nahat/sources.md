@@ -55,7 +55,7 @@ Yes, and the sources say so; it is not an inference from its theme:
 - Al-Taftazani, as al-Kashkul quotes him, gives it as one of the Rumiyyat: «فازدادت رومياته رقة ولطافة. فمنها ما قال وقد سمع حمامة…».
 - The poem itself: «أَيَضحَكُ مَأسورٌ وَتَبكي طَليقَةٌ» (6.1).
 
-No source dates it within the captivity or says where he was held when he wrote it (al-Tha'alibi has him held at Kharshana and then Constantinople, p. 85). The intro gives al-Dahhan's span.
+No source dates it within the captivity or says where he was held when he wrote it (al-Tha'alibi has him held at Kharshana and then Constantinople, p. 85). Al-Dahhan gives the span of the captivity on p. 76.
 
 ## Readings settled by ear
 
@@ -132,13 +132,13 @@ Scores come from `scripts/variants.py`'s scoring, run in one batch with `…/b4/
   - 5: «ضعف الروح: عجز حواسها عن الإدراك»; «تردد» for «تتردد»; «بالي» is «نحيل»;
   - 6: the captive and the grieving are the poet, the free one and the carefree the dove; «الندبة: رفع الصوت بالبكاء، والمراد به النوح السابق»; «والسالى: الصابر وقليل الهموم»;
   - 7: «مقلة» an accusative of specification; «غالى» is «مرتفع وممتنع لتجلد الشامتين».
-- **Bayt 3:** the commentators are silent. The footnote's text lacks the bayt, al-Duwayhi glosses only «القوادم» and «النائي», al-Tibi quotes only 4–6, and the editor of *Uns al-Masjun* glosses only «القوادم» (from al-Qamus). The sharh now says so in both languages. The sharh's reading, that a bird borne up to so high and far a branch cannot be grieving, is ours. It follows from 2 and 4 and from the grammar («مَحزونَ الفُؤادِ» object, «قَوادِمٌ» subject). Another reading is possible: he, the sad-hearted one, could not be carried up to her branch. It fits the denial in 2 and 4 less well.
+The question in bayt 3 leaves the grieving figure unnamed. Al-Duwayhi glosses the wing feathers and the distant perch. The comment in al-Kashshaf quotes other verses and passes over this one. Read with 2 and 4, the prisoner seems to take the dove’s high perch as proof of her light heart. A second reading makes the prisoner himself the one whose heavy heart would have to be carried up. Both are editorial readings of the question. [Al-Duwayhi, p. 282](https://archive.org/details/DiwanAbiFarasAlhmdany/page/n281/mode/1up) · [Al-Kashshaf, I, p. 526](https://shamela.ws/book/23627/529)
 - **Glosses**, checked against the lexicons:
   - al-Duwayhi's (above);
   - *Lisan al-Arab* (shamela 1687, pages in `media/research/aqulu-wa-qad-nahat/lisan/`): عوذ «ومعاذَ اللهِ أي عياذاً بالله» (vol. 3, p. 498); قدم «القوادم أربع ريشات في مقدَّم الجناح، الواحدة قادمة» (vol. 12, p. 469); النوى «الوجه الذي تقصده» (vol. 15, p. 348) and «مسير الحيّ متحوّلين من دار إلى أخرى» (p. 349); بال «القلب … والبال: الخاطر» (vol. 11, p. 74); خطر «خطر ببالي وعلى بالي كذا … إذا وقع ذلك في بالك» (vol. 4, p. 249); نأي «النأي: البعد» (vol. 15, p. 300); نصف «النَّصَفة والإنصاف: إعطاء الحق» and «أن تعطيه من نفسك النَّصَف أي تعطيه من الحق كالذي تستحق لنفسك» (vol. 9, p. 332); بلي «بَلِيَ الثوبُ يبلى بِلىً» (vol. 14, p. 85); طلق «الطليق: الأسير يُطلَق، فعيل بمعنى مفعول» (vol. 10, p. 227); ندب «ندب الميت أي بكى عليه، وعدّد محاسنه» (vol. 1, p. 754); سلا «سلاه وسلا عنه … نسيه» (vol. 14, p. 394); مقل «المقلة: شحمة العين التي تجمع السواد والبياض … وقيل: هي العين كلها» (vol. 11, p. 627); غلا «الغلاء: نقيض الرخص … فهو غالٍ» (vol. 15, p. 131); نوح «والمناحة والنوح: النساء يجتمعن للحزن» and «ونوح الحمامة: ما تبديه من سجعها على شكل النوح» (vol. 2, p. 627; the «على الاستعارة» on that page is said of cows, not doves), with al-Tha'alibi's «العرب تجعل صوت الحمام مرة سجعا ومرة غناء وأخرى نوحا» (*Thimar al-Qulub*, p. 467);
   - طارق: Ibn Qutayba, *Adab al-Katib*, p. 90 (shamela 26349/86, `adab_al_katib_90.txt`), «وكلُّ من أتاك ليلاً فقد طَرَقَك».
-- **The grammar of «تعالي»** (intro and the 4.2 note): Ibn Hisham, al-Zamakhshari and al-Baghdadi, as above.
-- **The poet's life** is in his own files (`content/poets/abu-firas-al-hamdani/`), unchanged. The intro's dates are al-Dahhan's (p. 76).
+- The word note at 4.2 follows al-Zamakhshari’s explicit account of Meccan usage. The two forms occur a verse apart in this performance. [Al-Kashshaf, I, pp. 525–526](https://shamela.ws/book/23627/528)
+- Al-Dahhan places the poem in the Byzantine captivity (French introduction, p. 76). Al-Tha'alibi gives the call to the dove among the prison poems. [Al-Tha'alibi, I, pp. 92–93](https://shamela.ws/book/6743/69)
 
 ## Review
 

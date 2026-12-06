@@ -72,9 +72,17 @@ Every final half was transcribed separately and compared with its Arabic text. 9
 | 40.2 | «الله» → «بالله» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 41.2 | «انا» → «ان» | The isolated transcript is inconclusive. The displayed wording is retained from the cited text. |
 | 42.1 | «مذبو» → «مذبوح» | The isolated transcript is inconclusive. The displayed wording is retained from the cited text. |
-| 42.2 | «حا» → «صبحا» | The isolated transcript is inconclusive. The displayed wording is retained from the cited text. |
+| 42.2 | «حا» → «صبحا» | The word crosses the verse break, «مذبو / حاً». The 292 s caption and Nasr p. 343 both preserve it. |
 | 43.1 | «انت ذكيته» → «ان تزكيته» | The wider Audar clip matches the half. |
 | 43.2 | «حسنا» → «حسنه» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 49.2 | «ه» → «انه» | The wider Audar clip matches the half. |
 
 At individual clip boundaries the recogniser additionally reports 8.1 starts with «ان», 14.2 ends with «ان». The performance order and repeated passages are accounted for in the cue sequence above.
+
+## Editorial readings
+
+The rubric in Ibn Wasil is «يهنئه بالفتوح، ويذكر وقعة حطين، وقتل البرنس». The complete printed diwan places the composition in 583 AH. At 3–4 Hamza explains the two congratulations as the conquests in this world and «الفوز في الآخرة». At 19 both the diwan and Ibn Wasil have «صحّفوه أو صار غصناً», two possibilities joined by “or”. At 21 the diwan’s note identifies the echo of «وتكون الجبال كالعهن المنفوش». At 25 compare «وأنه هو أغنى وأقنى». [Complete diwan, pp. 340–341](https://archive.org/details/AAlexandrina-077936/page/n385/mode/2up) · [Ibn Wasil, II, pp. 234–235](https://shamela.ws/book/16362/576) · [Hamza, pp. 133–134](https://mc.dlib.nyu.edu/files/books/auc_aco001152/auc_aco001152_lo.pdf#page=132) · [Qurʾan 101:5](https://quran.com/101/5) · [53:48](https://quran.com/53/48)
+
+At 28 the printed diwan has «عادت تلك الشجاعة جبنا». At 34 note 34 identifies «الصليب … بعد كسرة حطين». This grounds the address to Saladin and the polemical questions that follow. At 44 the printed diwan gives «ثمار الأموال» where Ibn Wasil quotes «ثمار الآمال». [Diwan, pp. 342–343](https://archive.org/details/AAlexandrina-077936/page/n387/mode/2up) · [Ibn Wasil, II, p. 236](https://shamela.ws/book/16362/578)
+
+At 42 the singer’s caption at 292 s and Muhammad Ibrahim Nasr’s edition, p. 343, both divide «مذبو / حاً» between the halves and continue «تمنى لم يعدم اليوم يمنا». It is Raynald who wishes that day had brought him good fortune. Both acoustic word comparisons in the coordinator’s recording check favoured the displayed half (289.58–292.94 s). Nasr n. 42 separately records «يتمنى لم يعدم الدين يمنا». Ibn Wasil and Hamza have «بيمين لم يعدم الدين يمنا», a play on Saladin’s right hand and the good fortune it brought the faith. [Singer’s caption at 292 s](https://www.youtube.com/watch?v=e1UZEgRqNTw&t=292s) · [Complete diwan, p. 343, n. 42](https://archive.org/details/AAlexandrina-077936/page/n388/mode/1up) · [Ibn Wasil, II, p. 236](https://shamela.ws/book/16362/578) · [Hamza, p. 134](https://mc.dlib.nyu.edu/files/books/auc_aco001152/auc_aco001152_lo.pdf#page=132)

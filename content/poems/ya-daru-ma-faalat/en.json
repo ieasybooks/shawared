@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "House, What Have the Days Done to You?",
-  "intro": "Abu Nuwas praises Muhammad al-Amin, son of Harun al-Rashid and Zubayda. An account printed in Ewald Wagner’s edition relates that al-Amin heard the poem in person and awarded the poet a thousand dinars. The poet goes from a house emptied by time, through the deserts of the camel journey, to a hall lit by the young ruler. The days that wrong the house in the opening line return in the last, where the poet asks them to stand back from al-Amin’s appointed day.",
+  "intro": "Abu Nuwas asks an empty house what the days have done to it. Remembering his youth there, he sets out on a camel that outruns the caravan to the palace of Muhammad al-Amin. The curtain rises and he sees the caliph’s face like a moon. A report in the diwan says al-Amin heard the poem and gave him a thousand dinars.",
   "abyat": {
     "1": {
       "translation": [
         "House, what have the days done to you?",
         "They wronged you, and the days suffer no wrong."
       ],
-      "sharh": "He gives the abandoned house someone to speak for it. The same verb changes from active to passive, as time can inflict an injury which nobody can inflict on time."
+      "sharh": "He asks the house what the days have done to it and answers for it. Time has wronged the house and no one can do the same to time."
     },
     "2": {
       "translation": [
@@ -46,7 +46,7 @@
         "She bore me through the terror of every desert,",
         "a headlong she-camel, all daring and resolve."
       ],
-      "sharh": "The new subject only arrives in the second half. The alarming stretch of country is already before us when the headlong animal that carries him comes into view."
+      "sharh": "His daring she-camel carries him through country he would have feared to cross."
     },
     "7": {
       "translation": [
@@ -88,7 +88,7 @@
         "A king alone in noble deeds and high rank,",
         "unique, without a peer in this, a man of great resolve."
       ],
-      "sharh": "The same claim is heard three times, in a verb, an adjective and a phrase that does away with any rival. The final word adds the energy to act on those qualities."
+      "sharh": "In generosity and rank the poet can find the caliph no equal. He praises his resolve as well."
     },
     "13": {
       "translation": [
@@ -116,14 +116,14 @@
         "He whose conduct pleases God",
         "is a king who put on kingship as a boy."
       ],
-      "sharh": "The ruler’s conduct is presented as meeting with divine approval. The clothing image returns with its terms reversed, as the young man now puts on royal power."
+      "sharh": "In the poet’s eyes al-Amin leads a life pleasing to God. He pictures the young ruler slipping on kingship like a cloak."
     },
     "17": {
       "translation": [
         "A king who, grappling with stubborn affairs, goes forward",
         "on a judgement that blunts even a keen sword."
       ],
-      "sharh": "His judgement carries him through a matter that resists other men. Its edge is measured against a sword which it can nick even when that sword is at its sharpest."
+      "sharh": "Al-Amin takes a hard matter in hand. His judgement has an edge keen enough, the poet says, to nick a sword."
     },
     "18": {
       "translation": [
@@ -245,7 +245,7 @@
     "7.2.2": {
       "word": "تَقَدَّمُهُنَّ",
       "root": "ق د م",
-      "meaning": "She moves ahead of them. The recording sounds closer to taqaddamahunna. The vowelled quotations read taqaddamuhunna, a present-tense verb whose subject is the she-camel.",
+      "meaning": "She leads the other camels. The recited vowel may instead give a past-tense form.",
       "head": "تَقَدَّمَ"
     },
     "8.1.5": {
@@ -386,7 +386,7 @@
     },
     "19.1.4-6": {
       "word": "زُبَيدَةَ اِبنَةِ جَعفَرٍ",
-      "meaning": "Zubayda bint Ja'far, al-Amin’s mother, wife of Harun al-Rashid and granddaughter of al-Mansur. The longer word for “daughter” loses its opening vowel after her name.",
+      "meaning": "Al-Amin’s mother, the wife of Harun al-Rashid and granddaughter of al-Mansur.",
       "head": "زُبَيدَة بِنت جَعفَر"
     },
     "19.2.4": {

@@ -51,3 +51,9 @@ The figures are MMS forced-alignment log scores on the same stretches of the mas
 | 15.1 | 109.94–110.82 | الهَنءَ -9.13 | المالَ -21.48 |
 | 16.1 | 118.70–119.28 | طَيِّبُ -8.24 | طَيِّبَ -12.53 |
 | 16.2 | 121.14–121.74 | تَلَفَ -7.91 | عَطَبَ -27.31 |
+
+## The joined poem and its praise of Khalid
+
+Al-Anbari in Lyall’s edition I, p. 588, n. y, quotes al-Marzuqi’s «هذه الأبيات الستة … للهجهج العبدي» and the five verses for al-Muthaqqib. On p. 590 the commentary says the Tusi transmission ends the advice there and opens the praise at «إنما جاد بشأس خالد». Al-Sayrafi, pp. 216–217, identifies the captive, the poet’s sister’s son, and transmits two tellings of the intercession. Khalid ibn al-Harith is the name in the telling followed here. P. 227 gives both openings for the advice. [Al-Anbari, I, p. 588](https://archive.org/details/mufaddaliyatant01mufauoft/page/n346/mode/1up) · [Al-Sayrafi, p. 216](https://archive.org/details/3397pdf_202001/page/n260/mode/1up)
+
+At 13 al-Anbari p. 591 gives the odd-and-even game, «الزكا الزوج والخسا الفرد», alongside the gloss «واحدة بعد واحدة». At 14 p. 592 reads «الربعي ههنا المتقدم» and explains the esteem of an early-born camel, as well as al-Tusi’s «لا يتلاطم في مجلسه». For 15–16 p. 593 gives «الأمم القصد» and glosses «طيب النفس» with «رضا وطيبا». Shakir and Harun print the accusative at p. 295. [Al-Anbari, pp. 591–593](https://archive.org/details/mufaddaliyatant01mufauoft/page/n343/mode/1up) · [Mufaddaliyyat, p. 295](https://shamela.ws/book/6904/269)

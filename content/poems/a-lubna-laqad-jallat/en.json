@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Lubna, how heavily my loss will fall on you",
-  "intro": "In the account in the Book of Songs, Qays ibn Dhurayh falls ill on the journey home from the pilgrimage and looks in vain for Lubna’s messenger. One visitor says he is dead, another that she left him dying. He imagines what Lubna’s tears will be worth once he is carried away. The diwan gives all ten bayts together. The Book of Songs names a separate transmitter for the last two.",
+  "intro": "In the Book of Songs, Qays ibn Dhurayh falls ill on the way home from the pilgrimage. Lubna’s messenger stays away after her people spot him. From his sickbed Qays hears his visitors mourn him. He longs for a tear from Lubna while he is still alive to see it.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,35 +18,35 @@
         "You make me hope for a favour, then put me off.",
         "Every day my soul tears itself apart with longing."
       ],
-      "sharh": "Hope keeps him waiting for something she appears ready to grant. Each postponement repeats the injury instead of bringing the matter to an end."
+      "sharh": "Each day she holds out the hope of seeing her, and each day he has to bear the longing again."
     },
     "3": {
       "translation": [
         "Your heart never softens at what it sees.",
-        "O my liver, how long this pleading lasts."
+        "O my liver, how long I’ve pleaded."
       ],
-      "sharh": "He sets her unyielding heart beside his own aching liver, another bodily seat of feeling in the poem’s idiom. His pleading has lasted long enough to become a pain in itself."
+      "sharh": "He sets her unyielding heart beside his own aching liver. His cry gives the pain of pleading a place in his body."
     },
     "4": {
       "translation": [
         "I blame you for my plight, and you deserve blame,",
         "by my life, so cold and quick to cut a lover off."
       ],
-      "sharh": "He puts his accusation directly to her and swears to it. Coldness becomes an action in the second half, a tie she can deliberately sever."
+      "sharh": "He blames Lubna to her face and swears she has earned the reproach by cutting him off."
     },
     "5": {
       "translation": [
         "Were you told that grief for you was killing me,",
         "yet neither eye shed one tear of longing?"
       ],
-      "sharh": "He tests the report of his death by looking for a tear. One small bodily sign would tell him more about her feelings than the promises did."
+      "sharh": "He asks whether she has heard that he is dying for love of her. He had hoped the news would move her to tears."
     },
     "6": {
       "translation": [
-        "Yet by my life I weep for you with all my strength,",
-        "although my illness comes entirely from you."
+        "Yet by my life I wept for you with all my strength,",
+        "though all my sickness comes from you."
       ],
-      "sharh": "His own tears come readily, even for the person he holds responsible for his suffering. Repeating that the illness comes wholly from her shuts out every other excuse."
+      "sharh": "He has wept over the very woman he blames for his illness."
     },
     "7": {
       "translation": [
@@ -60,21 +60,21 @@
         "One says, “We came to him when he was already dead.”",
         "Another says, “No, we left him drawing his last breath.”"
       ],
-      "sharh": "The visitors disagree only about whether death has happened yet. By giving their reports in direct speech he lets Lubna stand outside the room and hear them."
+      "sharh": "One visitor thinks they arrived too late. The other could still see him breathing when they left."
     },
     "9": {
       "translation": [
-        "Yet no tear for that has clouded your eyes.",
-        "In my distress, remembering you makes mine run."
+        "Yet none of that brought a tear to your eyes.",
+        "Sick as I am, I weep at the thought of you."
       ],
-      "sharh": "News from a deathbed leaves her eyes clear. His own eye fills at the much smaller prompting of her name in memory."
+      "sharh": "Qays imagines that even the news that he is dying leaves Lubna dry-eyed. He has only to think of her for his own eyes to fill."
     },
     "10": {
       "translation": [
-        "If you do not weep over my body while it lies with you,",
-        "do not weep tomorrow when they carry me away."
+        "If you won’t weep over me as I lie dying beside you,",
+        "don’t weep tomorrow when they lift me up."
       ],
-      "sharh": "He gives her two moments of farewell, the body still nearby and the bier being lifted. The second will be too late for the tenderness he has been asking for."
+      "sharh": "He pictures himself lying beside her like a dead man. He wants to see her tears today, before they carry him away tomorrow."
     }
   },
   "words": {
@@ -99,7 +99,7 @@
       "word": "وَتَلوينَني",
       "head": "لَوى",
       "root": "ل و ي",
-      "meaning": "Puts someone off, delays granting a promise."
+      "meaning": "Puts someone off, delays keeping a promise."
     },
     "3.2.1": {
       "word": "فَواكَبِدي",
@@ -128,13 +128,13 @@
       "word": "العائِداتُ",
       "head": "العائِدات",
       "root": "ع و د",
-      "meaning": "Women making a sick call."
+      "meaning": "Women visiting someone who is ill."
     },
     "7.2.4": {
       "word": "تَفَجَّعُ",
       "head": "تَفَجَّعَ",
       "root": "ف ج ع",
-      "meaning": "Lamented aloud in distress."
+      "meaning": "Expressed grief for someone in distress."
     },
     "8.2.5": {
       "word": "يَنزِعُ",
@@ -152,7 +152,7 @@
       "word": "جِنازَةً",
       "head": "جِنازَة",
       "root": "ج ن ز",
-      "meaning": "A body laid out to be carried to burial."
+      "meaning": "A dead body. The note in the Book of Songs takes it here to mean someone at the point of death."
     }
   }
 }

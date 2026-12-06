@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "A Horseman Plunged in the Thick of Death",
-  "intro": "Abu Tammam includes these three verses by Bal'a ibn Qays in the martial section of his Hamasa. The rider's account opens with a tribute to his opponent's courage and closes with a claim about his own composure. Abd al-Rahman Ibrahim sings the entire selection twice.",
+  "intro": "Abu Tammam selected these three verses by Bal'a ibn Qays for his Hamasa. Bal'a begins his boast by praising the man he faced. Only after telling us what his opponent was made of does he describe their encounter.",
   "abyat": {
     "1": {
       "translation": [
         "A horseman plunged in the thick of death,",
         "true to his oath when he swore to face a fearful thing."
       ],
-      "sharh": "The adversary receives a character and a reputation before the speaker claims the encounter."
+      "sharh": "We hear of the opponent’s courage before we hear what Bal'a did. He was a man who kept his word even when it meant facing death."
     },
     "2": {
       "translation": [
-        "I came upon him amid a dark, dread host",
-        "with a keen blade that struck the middle of his head."
+        "I struck him amid a dark and fearsome host",
+        "with a blade that split his head down the middle."
       ],
-      "sharh": "The mass of the host narrows to one encounter. The verse belongs to the martial selection in Abu Tammam's anthology."
+      "sharh": "The rider is surrounded by a host dark with armour. The last word gives the result of the blow, the head splitting open."
     },
     "3": {
       "translation": [
         "My blow was no furtive stroke,",
         "nor did I hurry it out of cowardice or fear."
       ],
-      "sharh": "His final claim concerns composure. The singer then returns to the opening and sings the three verses again."
+      "sharh": "He wants credit for his composure as well as the outcome. He says he neither stole a blow nor rushed it in fear."
     }
   },
   "words": {
@@ -56,7 +56,7 @@
       "word": "سَواءَ الرَّأسِ",
       "head": "سَواء الرَّأس",
       "root": "س و ي",
-      "meaning": "The very middle of the head."
+      "meaning": "The middle of the head."
     },
     "3.1.5": {
       "word": "مُخالَسَةً",

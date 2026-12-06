@@ -38,3 +38,31 @@ Each comparison uses equal word counts on the same PCM excerpt. [Candidate input
 | 76.1.4 | 496.88–498.08 | وَجَدتَ −17.76 · وَجَدَتِ −21.49 · وُجِدَتِ −26.93 | وَجَدتَ |
 | 76.2.1 | 498.36–499.70 | تُوجِبُهُ −24.06 · موجِبَةً −27.31 | توجِبُهُ |
 | 99.2.3 (first delivery) | 649.92–651.88 | المصابح −17.91 · المصابيح −18.24 | المَصابيحِ |
+
+### Commands and the scope of words, 24–49
+
+Verse 26 attributes continuance of an established state to most jurists of the author’s school. [Ibn Mutayr, standalone matn, p. 81](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=4)
+
+Verse 44 requires that the exception leave a remainder. The example with ten people illustrates that requirement. [Ibn Mutayr, standalone matn, p. 82](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=5)
+
+### Evidence for interpretation and transmission, 50–68
+
+The definition in 54 requires a later text, and the next verse supplies the prayer-direction example. [Ibn Mutayr, standalone matn, p. 83](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=6)
+
+Verses 67–68 give traced, connected routes as the poet’s reason for his exception regarding Sa’id’s reports. [Ibn Mutayr, standalone matn, p. 84](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=7)
+
+### Agreement, analogy and competing evidence, 69–90
+
+Verse 75 makes a shared relevant cause the basis for comparison. [Ibn Mutayr, standalone matn, p. 84](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=7)
+
+Verse 84 gives reconciliation priority when two indications appear to conflict. [Ibn Mutayr, standalone matn, p. 85](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=8)
+
+### The science behind a legal ruling, 1–23
+
+Verse 9 recalls the ninety-nine divine names as its count. [Ibn Mutayr, standalone matn, p. 79](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=2)
+
+Verse 12 gives general sources of evidence, the condition of the person reasoning from them and the manner of reasoning. [Ibn Mutayr, standalone matn, p. 80](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=3)
+
+### The jurist’s effort and the closing blessing, 91–99
+
+Verse 96 distinguishes a reward for effort from correctness. On the same page the closing blessing describes the family as lamps and pearls. [Ibn Mutayr, standalone matn, p. 86](https://archive.org/download/shaydzmi489/Sollam_Al-Wosoul.pdf#page=9)

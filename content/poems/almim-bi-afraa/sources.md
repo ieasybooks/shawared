@@ -35,3 +35,11 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 6.2 · 39.22 s | «ما عتقت» → «معتقت» | The words are present in expanded Audar. |
 | 7.1 · 43.06 s | «زل» → «ذل», «رصف» → «رصافير» | The consonantal sequence is recovered in expanded Audar, full Cohere, full Audar after normalising vowel length and endings. See the scored comparison. |
 | 8.1 · 50.16 s | «المسحوق» → «المسحوك» | The words are present in expanded Audar, full Cohere. |
+
+### Bilingual review, verses 1–11
+
+The diwan no. 135, p. 76 prints «إذا ما جئت طارقها». The displayed جئتَ invites the listener into the scene. The dawn in «هاجه السحر» belongs to the scent of rand. At 9 the old “full-grown” lost the physical sense of «بهكنة». Lisan al-Arab XIII, p. 60 gives «تارة غضة». The English now agrees with both cards.
+
+[Scan n74](https://archive.org/details/3550pdf_202001/page/n74/mode/1up) · [Scan n75](https://archive.org/details/3550pdf_202001/page/n75/mode/1up) · [Lisan al-Arab XIII, p. 60](https://shamela.ws/book/1687/6623)
+
+At 1 «إن أصحابك ابتكروا» makes the visit conditional on the party setting out early. This governs the title, the introductions, the first half and both explanations. Dar al-Qalam p. 75 and Schwarz p. 14 have the same condition.

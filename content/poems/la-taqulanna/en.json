@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Never Say Yes Unless You Mean It",
-  "intro": "The Mufaddaliyyat transmits counsels on keeping one’s word together with verses for Khalid, who secured the release of the poet’s nephew Sha’s. Al-Marzuqi records a tradition assigning the opening to another poet of Abd al-Qays and the praise of Khalid to al-Muthaqqib. In this performance, ordinary exchanges of yes and no lead to the question of what a man will spend to keep faith.",
+  "intro": "The Mufaddaliyyat gives these verses under al-Muthaqqib’s name. They start with the promise a man makes when he says “yes”, then name a man whose generosity rescued a captive. Khalid interceded for Sha’s, the poet’s nephew. Al-Marzuqi records another tradition in which the advice belongs to al-Hajhaj of Abd al-Qays and the praise of Khalid to al-Muthaqqib.",
   "abyat": {
     "1": {
       "translation": [
         "Never say, when you have no intention",
         "of keeping a promise in some matter, “Yes.”"
       ],
-      "sharh": "The word being forbidden arrives last. By the time “yes” is heard, the speaker has made the listener consider everything that one syllable undertakes."
+      "sharh": "The little word “yes” comes last. By the time he says it, we have heard what he is committing himself to."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "To say “no” after “yes” is an outrage.",
         "Begin with “no” if you fear regret."
       ],
-      "sharh": "His test is practical. Someone who already foresees regret can spare the petitioner both a wait and a second, more painful answer."
+      "sharh": "If he already fears he may regret the promise, he can spare the petitioner a wait and a second, more painful answer."
     },
     "4": {
       "translation": [
@@ -60,7 +60,7 @@
         "The worst of men bares his teeth in a smile",
         "when he meets me, and reviles me when I leave."
       ],
-      "sharh": "Bared teeth now pass for a friendly smile. The movement links this man to the feeding animal of the previous verse before the abuse behind the smile is disclosed."
+      "sharh": "The bared teeth from the last line reappear in a smile. As soon as the speaker leaves, the smiling man starts insulting him."
     },
     "9": {
       "translation": [
@@ -74,7 +74,7 @@
         "I held myself in, for fear a fool might think",
         "I really was the man he claimed I was."
       ],
-      "sharh": "An angry reply might supply the fool with the very likeness his slander invented. The speaker refuses to perform the character someone else has written for him."
+      "sharh": "He holds his temper. An angry reply might convince the fool that his slander had been true all along."
     },
     "11": {
       "translation": [
@@ -85,24 +85,24 @@
     },
     "12": {
       "translation": [
-        "Khalid was generous indeed in the matter of Sha’s",
-        "after one of the dark calamities had closed around him,"
+        "Khalid gave us Sha’s back",
+        "when a dark calamity had closed around him,"
       ],
-      "sharh": "Sha’s is the captive whose release Khalid obtained. The poem measures the gift from the captive’s position, when he could see no way to extricate himself."
+      "sharh": "Here the praise of Khalid begins. Sha’s was a king’s captive. Khalid spoke up for him and obtained his release, a gift the poet remembers."
     },
     "13": {
       "translation": [
         "one of the deaths that played odd and even with him,",
         "each racing for this body of flesh and blood."
       ],
-      "sharh": "The deaths gamble over him as children guess odd or even. The ordinary materials of a living body make the stake in their game uncomfortably tangible."
+      "sharh": "Deaths race to claim the captive and play odd and even for him. The stake is a living man of flesh and blood. An early gloss also takes the deaths to be coming at him one after another."
     },
     "14": {
       "translation": [
-        "His serving bowl is brimful, his bounty strong as spring growth.",
+        "His serving bowl is brimful, his generosity long-standing.",
         "His gatherings are gracious, with no striking of faces."
       ],
-      "sharh": "The spring image evokes a calf born while its dam still has abundant pasture. The generous host also attends to the weaker visitor’s dignity once he is seated."
+      "sharh": "Khalid has food ready and his guest is safe from humiliation. His generosity shows early, like a calf born ahead of the others."
     },
     "15": {
       "translation": [
@@ -116,7 +116,7 @@
         "His heart is easy. It costs him no concern",
         "to lose his property when his honour is safe."
       ],
-      "sharh": "At the close, the loss has actually taken place. Khalid’s contentment makes good the opening promise that the worth of a word is known when the bill comes due."
+      "sharh": "Khalid can readily bear to lose his wealth through giving. What matters to him is that his honour is safe."
     }
   },
   "words": {
@@ -200,7 +200,7 @@
     "14.1.3-4": {
       "word": "رِبعِيُّ النَّدى",
       "head": "رِبعِيّ النَّدى",
-      "meaning": "Bounteous like the early spring yield, originally of a calf born early in the season."
+      "meaning": "Early to show generosity. The comparison is to a calf born early in the season."
     },
     "14.2.4": {
       "word": "لُطَم",
@@ -224,12 +224,6 @@
       "root": "ع ر ض",
       "meaning": "The honour and good name exposed to praise or blame."
     },
-    "5.1.1": {
-      "word": "وَاعلَمَ",
-      "head": "اِعلَم",
-      "root": "ع ل م",
-      "meaning": "Know. In connected speech the vowel of the following particle can move back onto the final consonant of the imperative."
-    },
     "12.2.3": {
       "word": "حاقَت",
       "head": "حاقَ",
@@ -239,7 +233,7 @@
     "16.1.3-4": {
       "word": "طَيِّبُ النَّفسِ",
       "head": "طَيِّب النَّفس",
-      "meaning": "“At ease in his mind” about the expenditure. The card gives a nominative description and also records the accusative, “being content”, printed by Shakir and Harun."
+      "meaning": "“Content at heart” describes him. Another reading puts his contentment at the moment he gives his wealth away."
     }
   }
 }

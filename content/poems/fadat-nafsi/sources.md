@@ -24,3 +24,7 @@ The first pass flagged 2.2, 5.1 and 6.1. After the half boundaries were adjusted
 | 6.1 | عنهمود راي | عنه مودر | Both fragment the transition between عنهمُ and درء. The full first transcript gives both words. Al-Marzuqi expressly explains الدرء and its role as the object of نكّب. |
 
 Editorial review complete.
+
+## Bilingual editorial review
+
+Al-Farisi prints all seven verses under Abu al-Ghul and explains the reply to kindness or harshness. Al-Marzuqi explains the kicking camel and the turning millstone separately. At 5 he explicitly allows both «أمكنة متغايرة، وأزمنة متفاوتة» and «أن أسباب الموت مختلفة». The main explanation now lets a listener hear both readings. [Al-Farisi, II, pp. 83–84](https://shamela.ws/book/16435/74) · [Al-Marzuqi, p. 33](https://shamela.ws/book/26536/15) · [p. 35](https://shamela.ws/book/26536/17)

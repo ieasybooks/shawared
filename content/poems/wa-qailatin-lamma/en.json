@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "A woman said, as I meant to bid her farewell",
-  "intro": "Baha al-Din Zuhayr presents a farewell between two lovers, beginning with the woman's hope that the news of departure is false. Al-Umari quotes the nine bayts in Masalik al-Absar, and both consulted diwans give them in the same order, without identifying a particular historical occasion in these passages. A curtain, tears and a waving hand lead to the final fancy of ground made fertile by weeping. Osama al-Waaedh reads the complete poem; the recording repeats the final bayt as the sound gradually fades.",
+  "intro": "A woman has heard that her lover is leaving and stops him, hoping the news is false. Baha al-Din Zuhayr follows her from behind a curtain into the open, where his tears mingle with hers.",
   "abyat": {
     "1": {
       "translation": [
-        "A woman said, as I meant to bid her farewell:",
-        "“My love, will you truly wound me by leaving?"
+        "A woman spoke as I was about to say goodbye.",
+        "“My love, will you really break my heart by leaving?"
       ],
-      "sharh": "The beloved interrupts his farewell with an anxious question. Calling him “my love” makes the threatened separation feel especially painful."
+      "sharh": "As he prepares to leave, she calls him “my love” and asks whether he really means to bring her such grief."
     },
     "2": {
       "translation": [
-        "“Lord, let the news I heard prove false;",
-        "what reached my ears has frightened my heart.”"
+        "Lord, let the news I heard prove false.",
+        "What reached my ears has frightened my heart.”"
       ],
-      "sharh": "She prays that the report of his departure is untrue. Her speech continues from the previous bayt; the lover then resumes his account."
+      "sharh": "It is still the woman speaking. What she heard was enough to frighten her, and she prays it will prove untrue."
     },
     "3": {
       "translation": [
@@ -29,29 +29,29 @@
     },
     "4": {
       "translation": [
-        "She wept, showing me scattered pearls;",
-        "they fell, and she caught them in her trailing veils."
+        "She wept and showed me scattered pearls.",
+        "They fell, and she caught them in the folds of her veil."
       ],
-      "sharh": "Her tears become falling pearls, caught in the loose ends of her veils. The precious drops will become pools of water in the closing image."
+      "sharh": "He sees pearls fall where she feels tears. The loose ends of her veil catch them."
     },
     "5": {
       "translation": [
         "When she saw that separation was certain,",
         "and I was forced to leave, against my will,"
       ],
-      "sharh": "She accepts that the departure is unavoidable and unwilling on his part. The sentence leads into her appearance in the next bayt."
+      "sharh": "She sees that he really is leaving, and that he has no more choice in the matter than she does."
     },
     "6": {
       "translation": [
-        "she appeared; by God, the sun cannot match her,",
-        "when its rays shine out where it rises."
+        "she stepped into view. By God, the sun cannot match her",
+        "even when its light breaks across the horizon."
       ],
-      "sharh": "She steps into view, and he ranks her radiance above sunrise. Her appearance answers the concealed figure of bayt 3 without ending the farewell."
+      "sharh": "She steps out from behind the curtain. Even the sun rising in all its brightness seems to him less beautiful."
     },
     "7": {
       "translation": [
-        "Her right hand waves me farewell;",
-        "her left wipes the paths her tears have taken."
+        "With her right hand she waves me farewell.",
+        "With her left she wipes the tracks of her tears."
       ],
       "sharh": "The two hands perform different tasks at once. Her farewell gesture continues while she tries to wipe away the tears."
     },
@@ -60,14 +60,14 @@
         "She kept weeping, and I wept with longing,",
         "until we left the ground full of pools."
       ],
-      "sharh": "Their shared tears supposedly pool on the ground. This deliberate exaggeration prepares the surprising image of growth in the final bayt."
+      "sharh": "Their tears seem enough to leave pools at their feet."
     },
     "9": {
       "translation": [
         "Our tears will make that ground",
         "richly fertile, with lovely, flourishing growth."
       ],
-      "sharh": "The tears become irrigation for beautiful growth. The ending finds fertility in sorrow without promising that the lovers will be reunited."
+      "sharh": "He looks ahead to what will grow on the very ground where they wept. Their tears have watered it."
     }
   },
   "words": {
@@ -110,7 +110,7 @@
       "word": "مُتَناثِراً",
       "head": "مُتَناثِر",
       "root": "ن ث ر",
-      "meaning": "Scattered and falling. Dar Sadir prints this; Dar al-Ma'arif has “falling” in its main text and records this reading from Palmer."
+      "meaning": "Scattered, like loose pearls. A variant says “falling”."
     },
     "4.2.1": {
       "word": "هَوى",
@@ -122,7 +122,7 @@
       "word": "فَالتَقَتهُ",
       "head": "اِلتَقى",
       "root": "ل ق ي",
-      "meaning": "Caught it: she gathers the falling tears in her clothing. The t is not doubled; the initial alif and lam belong to the verb."
+      "meaning": "She caught them in her veil."
     },
     "4.2.4-5": {
       "word": "فُضولِ المَقانِعِ",
@@ -168,7 +168,7 @@
       "word": "نَقائِعِ",
       "head": "نَقائِع",
       "root": "ن ق ع",
-      "meaning": "Pools of collected water, or the hollows holding it. Their tears supposedly leave pools on the ground."
+      "meaning": "Pools of water collected in hollows."
     },
     "9.1.5": {
       "word": "عَبَراتِنا",
@@ -185,19 +185,19 @@
     "9.2.3-5": {
       "word": "رائِقِ النَّبتِ رائِعِ",
       "head": "رائِق النَّبت رائِع",
-      "meaning": "With lovely growth, delightful to behold; these words describe the fertility of the ground, not something frightening."
+      "meaning": "With fresh growth that delights the eye."
     },
     "6.2.5": {
       "word": "المَطالِعِ",
       "head": "مَطالِع",
       "root": "ط ل ع",
-      "meaning": "The places of sunrise. Both diwans print the plural, supported by the separate half-line transcription; the acoustic comparison alone cannot distinguish it securely from the singular."
+      "meaning": "The places where the sun rises. The word in the recording could also be singular, “the place of sunrise”."
     },
     "9.2.1": {
       "word": "كَثيرَةَ",
       "head": "كَثيرَة",
       "root": "ك ث ر",
-      "meaning": "Abundant, describing the earth together with “fertility”. The sustained vowel before t makes the transcripts write a plural; both printed editions have the feminine singular agreeing with “earth”."
+      "meaning": "Abundant, here describing how fertile the ground will be."
     }
   }
 }

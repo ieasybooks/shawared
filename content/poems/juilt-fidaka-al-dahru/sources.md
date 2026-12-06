@@ -44,3 +44,7 @@ At 3.1.3 «النائبات» leads Hindiyya’s «الحادثات» by 11.61. 
 ## Local evidence
 
 The page extracts are in `media/research/juilt-fidaka-al-dahru/scans/` and the recording credit is in `recording-metadata.json` beside that directory. The cut is in `media/work/UqEzaz2GBuY/audio.json`. Under `media/work/UqEzaz2GBuY/releases/eafc104f3f19c8ba/`, `verify.log` lists the differences, `narrow-asr/` and `widened/asr/` supply the two clip readings, and `alignment.json` and `phone-audit.json` give the word and unprompted phone events. The full original-recording decodes are in `media/work/UqEzaz2GBuY/asr/audio16k.json` (Cohere) and `media/work/approved-38-2026-11-30/full-audar/UqEzaz2GBuY.json` (Audar).
+
+## Listening edition review
+
+Al-Sayrafi no. 612 begins «وقال في أبي سعيد، وقد حبس» (p. 1567). At 3 «صفا الذهب الإبريز … بالسبك» supplies the refining image. At 5 the editor explains «يشير إلى أنه سُلّم إلى أبي الخير النصراني فجعل يعذبه» (p. 1568). The earlier report about the demand for money is separately located above at p. 2035 and in al-Tanukhi, II, p. 16. [p. 1567](https://archive.org/details/20230507_20230507_1209/page/n1631/mode/1up) · [p. 1568](https://archive.org/details/20230507_20230507_1209/page/n1632/mode/1up)

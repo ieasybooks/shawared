@@ -98,3 +98,11 @@ The checks below use signed release `ced9af2ea9717fa6`. Cohere transcribed all 1
 | 46.2 | omits «فدونك بينها» · «تعصين» → «تعلمنا من» | «فدونك بينها ولا تعصين أمري» | The wide excerpt gives «فدونك بينها ولا تعصين أمري». The phone trace has n at 550.813 before the opening vowel of أمري at 551.033. Those details support the emphatic nun in تعصين despite the incomplete narrow result and the two full models’ vowel spelling. |
 | 50.2 | «يعلمه الخير الدعاء لدي الفجر» → «موسوعه النابلسي للعلوم الاسلاميه» | «على الذي يعلمه الخير الدعاء لد الفجر» | The broad excerpt begins with الذي from the preceding half and ends with الفجر. Both originals give the complete petition for the teacher at dawn. The signed comparison favours الفجر over الفخر by 9.61 points. |
 | 51.1 | «اجابك فيها ربنا واجابنا» → «لفضيله الدكتور محمد راتب النابلسي» | «أجابك فيها ربنا وأجابنا» | The wider excerpt and both originals give the complete «أجابك فيها ربنا وأجابنا». The word comparison favours فيها as well. All four written witnesses have فينا. The separate word card records that difference. |
+
+### Al-Khaqani on learning to read aloud, 1–51
+
+Verse 9 locates the readers of Mecca, Medina and Basra in that order. [Al-Hamad, Abhath fi ilm al-tajwid, PDF leaf 31](https://files.quranpedia.net/attachments/documents/BOOK_25789_1.pdf#page=31)
+
+Verse 27 gives the teacher a maximum of ten for a pupil’s recitation. [Al-Hamad, PDF leaf 33](https://files.quranpedia.net/attachments/documents/BOOK_25789_1.pdf#page=33)
+
+The example in 42 is the last word of the Fatiha. Verses 44–47 name the six throat letters in order and illustrate the clear n before kh. [Al-Hamad, PDF leaves 35–36](https://files.quranpedia.net/attachments/documents/BOOK_25789_1.pdf#page=35)

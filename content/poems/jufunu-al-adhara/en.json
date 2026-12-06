@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Girls’ Eyelids Glimpsed Through Veils",
-  "intro": "The received Diwan of Antara gives Ablah a voice in the farewell. Once the lovers exchange promises, the departing rider asks wind, lightning and birds to carry what he cannot say in person. The blade of the opening returns in several guises as love and martial renown pull on him together.",
+  "intro": "In this farewell attributed to Antara, Abla fears that the rider will never come back. They exchange promises before he goes. On the road he entrusts his messages to the wind and lightning.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "May my uncle drink a draught from death's hand.",
         "May his hands wither after his fingers are cut."
       ],
-      "sharh": "The sudden curse signals that the departure was forced upon him by his own family."
+      "sharh": "He calls down death and disablement on his uncle. The next line gives the reason for his anger."
     },
     "4": {
       "translation": [
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "Ablah bade me farewell the day she left,",
-        "certain as she did that I would never return."
+        "Abla said goodbye on the day we parted,",
+        "certain that I would never come back."
       ],
       "sharh": "She says goodbye as someone who has already lost him."
     },
@@ -46,7 +46,7 @@
         "She wept aloud and said, “How will you fare without us",
         "when you are gone into those far-flung deserts?"
       ],
-      "sharh": "The parting gives Ablah a voice of her own. She pictures the vast country that will keep news from her."
+      "sharh": "Abla is afraid for him. She imagines him alone in the empty country with no one from home."
     },
     "7": {
       "translation": [
@@ -60,12 +60,12 @@
         "Trust in my lasting affection.",
         "Live at ease, happy and unafraid.”"
       ],
-      "sharh": "Her promise is the one protection she can send into the wilderness with him."
+      "sharh": "Abla promises he can count on her love and wishes him happiness and peace of mind."
     },
     "9": {
       "translation": [
-        "I told her, “Ablah, I am leaving,",
-        "even if drawn blades bar my way."
+        "I told her, “Abla, I am leaving,",
+        "even if sharp blades bar my way."
       ],
       "sharh": "The blades now blocking his road recall the eyelids of the opening."
     },
@@ -78,10 +78,10 @@
     },
     "11": {
       "translation": [
-        "Landmark of al-Sa'di, shall I ever return",
-        "to see the flowers on either side of your watercourses?"
+        "Mountain of al-Sa'di, will I come back",
+        "and see the spring flowers on either side of you?"
       ],
-      "sharh": "A landmark takes over from Ablah as his listener. Seeing a flower there would mean he had made it back."
+      "sharh": "He addresses a familiar mountain. A glimpse of spring flowers on its slopes would mean he had made it home."
     },
     "12": {
       "translation": [
@@ -99,8 +99,8 @@
     },
     "14": {
       "translation": [
-        "Breezes of the ben trees, tell little Ablah, I beg you,",
-        "wherever my saddle comes to rest."
+        "Breezes of the ban trees, I beg you, tell dear Abla",
+        "where I have set down my saddle."
       ],
       "sharh": "The affectionate form of her name softens a message entrusted to the wind."
     },
@@ -144,7 +144,7 @@
         "I shall not weep if death comes for me.",
         "It is longing that stirs me and starts my tears."
       ],
-      "sharh": "His tears measure attachment to the living rather than fear for himself."
+      "sharh": "Longing can bring him to tears where the prospect of death cannot. Tarad also understands the verb as a lapse, as though the tears escape him."
     },
     "21": {
       "translation": [
@@ -165,7 +165,7 @@
         "How can I endure separation from the one I love",
         "when love's fire has been kindled inside my ribs?"
       ],
-      "sharh": "The fire travels with him. Distance from Ablah cannot cool what burns within his own body."
+      "sharh": "The fire travels with him. Distance from Abla cannot cool what burns within his own body."
     }
   },
   "words": {
@@ -179,7 +179,7 @@
       "word": "البيضِ",
       "head": "أَبيَض",
       "root": "ب ي ض",
-      "meaning": "Bright steel blades, the objects against which he measures the force of a glance."
+      "meaning": "Bright steel swords."
     },
     "4.1.6": {
       "word": "الرَّدى",
@@ -212,7 +212,7 @@
       "word": "عَلَمَ",
       "head": "عَلَم",
       "root": "ع ل م",
-      "meaning": "A conspicuous landmark by which travellers find their way."
+      "meaning": "A mountain, a landmark by which travellers find their way."
     },
     "12.2.3": {
       "word": "الجِزعِ",
@@ -240,7 +240,7 @@
     "14.2.1": {
       "word": "عُبَيلَةَ",
       "head": "عُبَيلَة",
-      "meaning": "Ubayla, an affectionate diminutive of Ablah."
+      "meaning": "Ubayla, an affectionate form of Abla."
     },
     "15.2.4": {
       "word": "الحِمى",

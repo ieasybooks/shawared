@@ -27,3 +27,9 @@ All 20 timeline halves were checked. The final narrow pass flags three. The wide
 | 4.1 | أنا تجشمت | أنا تجشمتي | Mardam has interrogative «أنّى», followed by the feminine verb addressing Layla. The two candidate spellings score exactly −7.85, and the phone output cannot decide doubled n here. Her answer and the preceding «فقلت لها» support the question. The printed interrogative is retained. |
 
 Editorial review complete.
+
+### Bilingual editorial review, verses 1–10
+
+Mardam p. 50, n. 4 places this poem in prison, «مما قاله من الشعر وهو في السجن». The introductions now credit that evidence and keep the visit in the poem. At 1 the English explanation now follows the two actual addressees and the two occurrences of the root for newness. At 3 and 6 the dark curtains, alert guards and repeated neck clarify what the listeners can picture. At 5 Mardam p. 51 has Layla say «أطعنا الشوق بعد تجلّد» in the first-person plural. The direct English speech retains her “we” without adding a companion.
+
+[Mardam p. 50](https://archive.org/details/20201105_20201105_2037/page/n49/mode/1up) · [Mardam p. 51](https://archive.org/details/20201105_20201105_2037/page/n50/mode/1up) · [Ibn Aydamur II, pp. 450–451](https://shamela.ws/book/20762/943)

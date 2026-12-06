@@ -68,3 +68,7 @@ At 10.1.5 the singular has a 1.14-point advantage. At 10.2.3, 15.2.3, 18.1.1 and
 ## Local evidence
 
 The page extracts are in `media/research/shawqun-ilayka/scans/` and the recording credit is in `recording-metadata.json` beside that directory. The cut is in `media/work/C4QTY702PNg/audio.json`. Under `media/work/C4QTY702PNg/releases/19fff62206dcb1e2/`, `verify.log` lists the differences, `narrow-asr/` and `widened/asr/` supply the two clip readings, and `alignment.json` and `phone-audit.json` give the word and unprompted phone events. The full original-recording decodes are in `media/work/C4QTY702PNg/asr/audio16k.json` (Cohere) and `media/work/approved-38-2026-11-30/full-audar/C4QTY702PNg.json` (Audar).
+
+## Listening edition review
+
+Al-Sayrafi p. 1310 has «يمدح المتوكل ويذكر المتوكلية». On p. 1311 the poet pairs «حوض محمد» with «سقاية العباس». P. 1312 explains «الأولياء» as the three sons designated heirs, and «دار الضرب» as a mint. The same page reports of Ibn al-Athir «أن هذه الأبيات في معاتبة الفتح بن خاقان». The conditional ending at p. 1313 offers justice or pardon. [p. 1310](https://archive.org/details/20230507_20230507_1209/page/n1374/mode/1up) · [p. 1311](https://archive.org/details/20230507_20230507_1209/page/n1375/mode/1up) · [p. 1312](https://archive.org/details/20230507_20230507_1209/page/n1376/mode/1up) · [p. 1313](https://archive.org/details/20230507_20230507_1209/page/n1377/mode/1up)

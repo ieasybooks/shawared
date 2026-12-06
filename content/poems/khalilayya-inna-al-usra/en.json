@@ -3,29 +3,29 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "My Two Friends, Hardship Will Come Round",
-  "intro": "Bashshar invites two friends to outwait a spell of hardship, then speaks to Adma about what he can afford to give her. Wealth becomes a question of friendship as much as purchasing power. Abu Tammam quotes the opening in al-Wahshiyyat, and a longer passage appears in Kitab al-Aghani.",
+  "title": "My Two Friends, This Hardship Will Pass",
+  "intro": "Bashshar tells two friends that his money troubles will pass. When he turns to Adma, we learn what he would buy for her if he could afford it. By the time he turns back to his friends, the worth of money depends on who gets to share it.",
   "abyat": {
     "1": {
       "translation": [
-        "My two friends, hardship will come round,",
-        "and tomorrow may well bring ease."
+        "My two friends, this hardship will pass,",
+        "and tomorrow may well find us better off."
       ],
-      "sharh": "Hard times seem to recover their senses like someone emerging from a fit. Tomorrow need not resemble today."
+      "sharh": "He puts just one night between his present hardship and the plenty he hopes for."
     },
     "2": {
       "translation": [
         "Let me mingle wine with my sorrow.",
         "I see both openings and narrow straits in time."
       ],
-      "sharh": "His sorrow is one ingredient in the cup. Fortune can open out as readily as it closes in."
+      "sharh": "He makes sorrow something he can mix into a cup of wine. He has seen his fortunes open out as well as close in."
     },
     "3": {
       "translation": [
         "I have only ever been like time. When it is sober",
         "I am sober. When time acts the fool, so do I."
       ],
-      "sharh": "Sobriety belongs to both the drinker's world and the vocabulary of sound judgement."
+      "sharh": "After the wine, even Time can sober up. Bashshar follows its example whether it comes to its senses or plays the fool."
     },
     "4": {
       "translation": [
@@ -39,11 +39,11 @@
         "Take what little my hand offers. Our times",
         "are skittish, and men's kindness is wearing thin."
       ],
-      "sharh": "The hand offers something solid amid two uncertainties, a restive world and dwindling help from others."
+      "sharh": "He pictures the times as a skittish animal he cannot bring to heel. The small gift in his hand is what he can offer Adma now."
     },
     "6": {
       "translation": [
-        "Once I would settle for no mean livelihood,",
+        "I once expected more than a meagre living,",
         "and no companion had cause to call me stingy."
       ],
       "sharh": "A companion's testimony matters more to him than the size of his present gift."
@@ -53,7 +53,7 @@
         "My friends, wealth does no good",
         "unless a brother and a friend get a share."
       ],
-      "sharh": "A fortune acquires value by changing hands inside a circle of friendship."
+      "sharh": "He turns back to his two friends. What makes his money worth having is their share in it."
     },
     "8": {
       "translation": [
@@ -64,10 +64,10 @@
     },
     "9": {
       "translation": [
-        "No one who works goes unrewarded before God and people",
-        "if piety or honourable deeds find a market in him."
+        "No one’s work goes for nothing before God or other people",
+        "if their piety or good deeds find a market."
       ],
-      "sharh": "He turns the language of trade towards things whose value can outlast a shortage of money."
+      "sharh": "Even piety and a good deed have a market in his image. The return comes from God or from the esteem of other people."
     },
     "10": {
       "translation": [
@@ -78,6 +78,12 @@
     }
   },
   "words": {
+    "1.1.5": {
+      "word": "يَفيقُ",
+      "head": "فاقَ",
+      "root": "ف ي ق",
+      "meaning": "Hardship will pass. The recording sounds like يَفيقُ (yafiqu). Al-Wahshiyyat and the Beirut anthology print يُفيقُ (yufiqu), which the anthology explains as plenty coming after hardship."
+    },
     "1.2.5": {
       "word": "لَخَليقُ",
       "head": "خَليق",
@@ -90,11 +96,17 @@
       "root": "و ذ ر",
       "meaning": "“Leave me”, addressed to two people together."
     },
+    "2.1.2": {
+      "word": "أَشُب",
+      "head": "شابَ",
+      "root": "ش و ب",
+      "meaning": "I mix or mingle, from shaba, “to mix”. The Arabic verb takes its short form after “let me”."
+    },
     "2.1.4": {
       "word": "بِراحٍ",
       "head": "راح",
       "root": "ر و ح",
-      "meaning": "Wine, imagined here as fuel on the fire of his cares."
+      "meaning": "Rah, a name for wine."
     },
     "3.2.3": {
       "word": "ماقَ",

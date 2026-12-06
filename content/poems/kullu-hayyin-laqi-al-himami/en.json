@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Every Living Thing Meets Death and Passes Away",
-  "intro": "Ibn Munadhir mourns his friend Abd al-Majid ibn Abd al-Wahhab al-Thaqafi, who al-Mubarrad says died at about twenty. Abu al-Faraj relates that the poet cared for his friend during a serious illness in Basra and that Abd al-Majid recovered and lived for a long time before a fatal fall from a roof. In a second account in the same book, al-Jammaz places the fall during a month of wedding feasts, as Abd al-Majid bent to retie a loose awning rope. The elegy moves from mountains worn away and kings betrayed by their fortresses to the young man whose bier the speaker follows. When the friend he calls can no longer answer, he bids his eyes begin weeping again.",
+  "intro": "Ibn Munadhir was deeply attached to Abd al-Majid ibn Abd al-Wahhab al-Thaqafi. Al-Mubarrad says the young man died at twenty. Abu al-Faraj relates that the poet nursed him through an illness from which he recovered, and that he later died in a fall from a roof. The elegy begins far from Basra, with mountains that time can wear down and kings whom no fortress could protect. Then the poet names Abd al-Majid. He remembers how his friend brightened when called, and calls to him again. This time there is no answer.",
   "abyat": {
     "1": {
       "translation": [
@@ -79,9 +79,9 @@
     "11": {
       "translation": [
         "Behind him you would see great bands of horses,",
-        "sweeping past with lions on their backs."
+        "racing with men like lions on their backs."
       ],
-      "sharh": "We first see the mass of animals, then the riders they carry. Lions on horseback lend the guard a second, imagined kind of strength."
+      "sharh": "The horses stream past in companies. The men riding them look as fierce as lions, one more reason the king might have thought himself safe."
     },
     "12": {
       "translation": [
@@ -128,9 +128,9 @@
     "18": {
       "translation": [
         "Neither his bier nor the men who bore him knew",
-        "what weight of goodness and generosity that bier carried."
+        "what self-restraint and generosity lay on the bier."
       ],
-      "sharh": "A burden can be weighed without its value being known. He imagines the unknowing bier and its living bearers alike as instruments carrying more than a body."
+      "sharh": "The men can feel the weight on their shoulders. What escapes them, as it escapes the bier itself, is the worth of the young man’s self-restraint and generosity."
     },
     "19": {
       "translation": [
@@ -163,7 +163,7 @@
     "23": {
       "translation": [
         "With Abd al-Majid went the lifeblood of my soul.",
-        "My fortunes stumbled after they had risen."
+        "My fortunes, once on their feet again, stumbled and brought me down."
       ],
       "sharh": "Blood deep inside the heart stands for the friend's value. The second image gives good fortune legs that once recovered their footing and have now stumbled under him."
     },
@@ -247,7 +247,7 @@
     "35": {
       "translation": [
         "Against my will you went ahead of me.",
-        "Against my will you were lowered into a side-niched grave."
+        "Against my will you were lowered into the niche in the grave."
       ],
       "sharh": "He had no say in which friend went first and none in the lowering of the body. Identical expressions of unwillingness accompany two very different movements away from him."
     },
@@ -302,8 +302,8 @@
     },
     "43": {
       "translation": [
-        "women in pain, weeping for a liver burning",
-        "over him and for a heartsick heart,"
+        "women in pain, weeping for a liver ablaze",
+        "with grief for him and for a heart worn sick,"
       ],
       "sharh": "The liver is a conventional seat of passionate feeling in Arabic poetry. Its heat and the stricken heart give the women a bodily measure of the suffering they lament."
     },
@@ -326,7 +326,7 @@
         "for a young man it is fitting to weep for,",
         "a young man fit for the praise of odes."
       ],
-      "sharh": "The close pairs tears for the dead with the praise a living man merits. The poem has supplied both, so the right to mourn rests on a life whose particular worth the listener has now seen."
+      "sharh": "Al-Mubarrad says Abd al-Majid deserved to be praised in life for his restraint, beauty, manners and youth. For the same qualities the poet asks his eye to weep now."
     }
   },
   "words": {
@@ -540,7 +540,7 @@
       "word": "وَلِزازَ",
       "head": "لِزاز",
       "root": "ل ز ز",
-      "meaning": "A close match for a rival, one who will stand his ground in a dispute."
+      "meaning": "A match for an opponent, able to stand his ground even in a bitter dispute."
     },
     "19.2.3": {
       "word": "الأَلَدِّ",
@@ -719,7 +719,7 @@
       "word": "وَتَجزي",
       "head": "جَزى",
       "root": "ج ز ي",
-      "meaning": "You repay a friend with twice the affection he shows. Both the reciter and Abd al-Aziz Ibrahim omit the opening wa. Ibn al-Mu'tazz preserves the short syllable the metre requires."
+      "meaning": "You return twice the love you receive. The singer and Abd al-Aziz Ibrahim have tajzi (تجزي). Ibn al-Mu'tazz has wa-tajzi (وتجزي), “and you return”, which supplies the syllable required by the metre."
     },
     "38.1.4": {
       "word": "رُزءاً",

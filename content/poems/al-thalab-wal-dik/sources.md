@@ -49,3 +49,7 @@ The verifier transcribed 26 performed halves separately with Cohere. Its final r
 | 12.2 | 539.26–541.18 | «والقول قول العارفين» / «ويسر القول قول العارفين» | The clips agree on «القول قول العارفين». Their extra opening sounds come from the end of «وخير القول» at the join. Both texts print the break between the article and the noun, and both instances of «قول» belong in the verse. |
 
 The separate edge report records 11.2 starts with «ان». The nasal at the end of «مِمَّن» in 11.1 carries into «دخل». The full 11th bayt and both printed lines have one relative expression, «ممن دخل».
+
+## Bilingual reading
+
+The narrator’s «يهذي» precedes the fox’s «ويسبّ الماكرينا». The titles and speakers follow «فأتى الديك رسول من إمام الناسكينا» and «فأجاب الديك عذراً». The cock identifies his witnesses in «عن جدودي الصالحينا» and «ممن دخل البطن اللعينا». Both printings have «كهف التائبينا» at 4. The established studio passage gives «مأوى» at 505.68–507.62 s. [Dar al-Awda IV, p. 150](https://archive.org/details/BBib-Alex-02915/page/n345/mode/1up) · [Hindawi, p. 884](https://archive.org/details/alshawkeyat/page/n884/mode/1up) · [Recording at verse 4](https://www.youtube.com/watch?v=r6VpT0Lid0E&t=505s)

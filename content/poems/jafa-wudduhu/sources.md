@@ -55,3 +55,31 @@ All 172 app halves were transcribed individually. On the final text 46 had word 
 | 54.2, 55.1, 60.2, 62.2, 64.2 | The clips redivide إنّا ردى من, وما زال, لم يجر ذائبه and لاذ بالبحر; one inserts a pronoun in بمدينة. At 62 the decoder gives انتهى وكواكب. The connected words, studio text and the discussion of تهاوى كواكبه in both the diwan and the rhetorical tradition establish the line. |
 | 67.1, 71.1, 72.1, 75.1, 79.1, 80.1, 82.1 | At 67 it supplies a final consonant on الوغى but gets the contracted خمس. It rebrackets منّا بتدمر, سعي ابن and الحبلى, changes تعود to تعوذ, expands the end of نساءها to هؤلاء, and mistakes بكين for فكين. The continuous performance supports the words on the screen. See the separately scored reading of the feminine suffix at 80. |
 | 7.2 (edge) | The isolated clip begins with an extra إن. In the full track the phrase is قال إنما أربت وإن. The last إنما ends at 53.36, and أربت begins at 53.94 seconds of the app audio. The independent wider Audar pass preserves the transition without adding a word. |
+
+### Bilingual review, verses 1–10
+
+The heading in Ibn Ashur I, p. 305 names Marwan and Qays. Al-Abbasi and al-Aghani identify Ibn Hubayra, and Ibn Ashur supplies Yazid ibn Umar in his note. The former introduction credited the full name to al-Abbasi alone. At 7 Ibn Ashur p. 308 explains «إن رأى منك ما يريبه … ينسب الريبة إلى نفسه». The friend is the one given cause for doubt, then takes the blame. At 10 «على القذى» compares living with faults to drinking water with a speck in it.
+
+[Leaf 313](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/313) · [Leaf 315](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/315) · [Leaf 316](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/316) · [Leaf 317](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/317) · [Al-Abbasi II, p. 28](https://shamela.ws/book/6951/410)
+
+The introduction names the patron on the authority of Ibn Ashur I, p. 305, «يزيد بن عمر بن هبيرة، فإنه كان قائد جيش قيس». The night ride follows the opening address without specifying who accompanied Bashshar.
+
+### Bilingual review, verses 40–64
+
+At 44 «إذا … ضمت حباله حبائلهم» describes what happens when Qays’s cords embrace a needy man’s. At 51 Arabic and English both distinguish the great host from the rash man preferred by Ibn Ashur p. 317. At 62 the swords appear in 62.2, after the dust over their heads. Ibn Ashur pp. 318–319 quotes al-Jurjani on the one changing picture of dust, blades, night and stars. At 64 p. 320 takes البحر as «نهر الفرات».
+
+[Leaf 324](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/324) · [Leaf 325](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/325) · [Leaf 326](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/326) · [Leaf 327](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/327) · [Leaf 328](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/328) · [al-Abbasi II, pp. 28–30](https://shamela.ws/book/6951/410)
+
+### Bilingual review, verses 11–39
+
+Ibn Ashur p. 310 distinguishes the camel carrying the saddle from the wild ass that suggests its speed. «مثلث» leads into the account of the male and his three mares. At 19 p. 311 explains the sons leaving when they rival the male. At 25 the body language is «تشكو بأبصارها الصدى». At 32 and 37–38 the unseen observer becomes the hunter. He shoots and the animal turns away, «فانصاع».
+
+[Leaf 318](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/318) · [Leaf 319](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/319) · [Leaf 320](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/320) · [Leaf 321](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/321) · [Leaf 322](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/322) · [Leaf 323](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/323)
+
+Ibn Ashur I, p. 310 n. 3 gives both ways of counting «مثلث», including «له أتانان صار بهما ثلاثاً». At 37–38 the burning thirst blinds the jack to the waiting hunter, whose shot completes «فلمّا». On p. 315 n. 3 the editor explains the plural «ولبّاته», «جعلوا كل جزء منها لبّة ثم جمعوا». [p. 310](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/318) · [p. 315](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/323)
+
+### Bilingual review, verses 65–86
+
+At 70 the waterless pelting wind in «حاصبه» corresponds to the gloss «والحاصب: الرامي بشيء كالبرد والحجارة» on p. 321 n. 3. The Arabic and English main readings now match the tap. At 73 «جهاراً» arrives in the second half. At 75 «ابن أغنم» remains unidentified. At 81 «أيامى وزوجات» includes unmarried women as well as widows. At 86 the editor explains «أي تدعوه إلى المأدبة».
+
+[Leaf 329](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/329) · [Leaf 330](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/330) · [Leaf 331](https://sites.dlib.nyu.edu/viewer/books/columbia_aco002511/331)

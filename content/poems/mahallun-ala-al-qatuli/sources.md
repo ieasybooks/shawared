@@ -138,3 +138,7 @@ These controls were cut on the original clock before the title-sequence trim; th
 | 33 | مقلب آراء تخاف أناته إذا الأخرق العجلان خيفت بوادره | مقلب آراء تخاف أناته إذا الأخرق العجلان خفت بوادره |
 
 The edition has 33 individual explanations in each language, 66 separately translated English halves and 104 paired word cards with exact live-text spans. Scoped content and house-style checks pass; audio upload remains a batch publication step.
+
+## Listening edition review
+
+Al-Sayrafi no. 413, pp. 1045–46, dates the killing to 247 AH and reads «ناضره» at 3. On p. 1047 he prefers «المعتز ابن المتوكل» to reading the word as «صفة كما يرى بعض الشراح». At 26–27 p. 1048 expressly frames the grievance around the victim’s son, expected to avenge him but accused of instigating the killing. P. 1049 glosses «وليه» as the claimant of his blood. [p. 1045](https://archive.org/details/20230507_20230507_1209/page/n1109/mode/1up) · [p. 1046](https://archive.org/details/20230507_20230507_1209/page/n1110/mode/1up) · [p. 1047](https://archive.org/details/20230507_20230507_1209/page/n1111/mode/1up) · [p. 1048](https://archive.org/details/20230507_20230507_1209/page/n1112/mode/1up) · [p. 1049](https://archive.org/details/20230507_20230507_1209/page/n1113/mode/1up)

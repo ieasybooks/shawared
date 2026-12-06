@@ -24,7 +24,7 @@ Direct playback was unavailable. Review used full and per-half transcriptions, w
 - **8.2 شَهد:** both prints have شُهد. The audio fit favours a, −14.04 versus −17.98, gap 3.94, with independent phones s-j-a-d. Both forms mean honey. The text follows the evidence of the recording, and both cards state the printed u alternative.
 - **10.1 اركباني نأتها:** two birds are addressed. Full Audar, the isolated and widened checks, and the independent n-a-t-i-h-a sequence support the printed invitation. A truncated ASR suffix does not justify singular اركبا or a change to نأتيها in the verse.
 - **Metre:** shortened rajaz, two feet per half. At 1.1 عُصفورَتا / نِ فِل حِجا gives **– – ⏑ – / ⏑ – ⏑ –** (مستفعلن / متفعلن); 1.2 زِ حَللَتا / عَلا فَنَن gives **⏑ – ⏑ – / ⏑ – ⏑ –**. At 8.1 الحَبُّ في / ها سُكَّرُن gives **– – ⏑ – / – – ⏑ –**; 8.2 وَلماءُ شَه / دُن وَلَبَن gives **– – ⏑ – / – ⏑ ⏑ –**. Rawiy **ن**, paused without a following vowel. The internal splits follow metre, even though the voice connects the words.
-- The notes on Sanaa, Aden and Dhu Yazan follow the two editions' footnotes; the last evokes ancient Yemeni royalty without claiming a specific surviving garden. Sharh explains the wind's flattering comparison, food, transport and the bird's answer. Yemen's beauty is conceded, not dismissed, and هب means “suppose”, not “give”.
+- The notes on Sanaa, Aden and Dhu Yazan follow the two footnotes in the Dar al-Awda edition, IV, p. 190; the last evokes ancient Yemeni royalty without claiming a specific surviving garden. Sharh explains the wind's flattering comparison, food, transport and the bird's answer. Yemen's beauty is conceded, not dismissed, and هب means “suppose”, not “give”.
 
 ## Final verification
 
@@ -56,3 +56,7 @@ Release `4fc19b1d341f8b26827038cd56bb242038c55c626508c47b57b5d8bbf39f2e97`. All 
 | 025_13.2 | لَا شَيْءَ يَعْدِلُ الْوَطَنَّ | من لا شيء يعدل الوطن | Extra closing check: the previous اليمن supplies the leading remnant من. The full moral is intact. |
 
 All thirteen bayts have individual bilingual sharh, twenty-six English half translations and thirty-three paired lexical addresses. Scoped content and harakat checks pass, with only the pending batch-upload notice. Mobile and desktop typesetting proofs of all seven flagged spacious halves were inspected: no wraps or collisions. Local evidence is in `media/research/al-watan/` and `media/work/iOTOQG1RVpE/`, including two collations, full and narrow transcripts, widened clips, phones, fit results and the signed integrity digest.
+
+## Bilingual reading
+
+At 2 «في خامل من الرياض، لا ندٍ ولا حسن» describes the sparrows’ garden. At 4 the wind «سرى من اليمن», travelling by night. It offers to carry both birds in «اركباني نأتها». Dar al-Awda’s note 2 calls Dhu Yazan «من ألقاب ملوك اليمن في التاريخ القديم». The wind sees groves «كأنّها بقيّة» of that realm. The answer turns on «ما عرفت ما السكن» and the concession «هب جنة الخلد اليمن». The page headed «ديوان الأطفال» carries the last two verses in Hindawi. [Dar al-Awda IV, p. 190](https://archive.org/details/BBib-Alex-02915/page/n385/mode/1up) · [Hindawi, p. 904](https://archive.org/details/alshawkeyat/page/n904/mode/1up) · [P. 905](https://archive.org/details/alshawkeyat/page/n905/mode/1up)

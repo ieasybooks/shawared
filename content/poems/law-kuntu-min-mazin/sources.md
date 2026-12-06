@@ -28,3 +28,9 @@ At 1.2 the initial بَنُشْشَقيـ gives the shortened opening foot. The 
 ## Recording verification
 
 All 16 halves were checked by the repository verifier. **2.2** was its only differing half. It returned «من ذو لوثة لا نام», also listing «نام» as an extra word at the end. The widened Audar clip restores «إن» and draws the long cadence back into «لانا». The full take, the conditional construction in both commentaries, and the uploader’s card agree on «إن ذو لوثة لانا». The score for إن is −10.03 against −12.42 for من. There is one verb ending in the rhyme, with no further word before «قوم». The onset of the next half is separately aligned. This review uses the full-take and widened transcripts, the original card and the word alignment.
+
+## Bilingual reading
+
+Abu Ubayda's account says «فاستنجد قومه فلم ينجدوه ... مائة بعير فدفعوها إليه». Al-Marzuqi explains that the contrast with Mazin should rouse the speaker's own people, and says «ولو أرادوا الانتقام لقدروا». Al-Tabrizi records «شدّوا الإغارة ويروى شنّوا الإغارة أي فرّقوها». [Al-Tabrizi, I, pp. 3–5](https://shamela.ws/book/6907/2) · [Al-Marzuqi, pp. 25–26](https://shamela.ws/book/26536/7)
+
+At 2 al-Marzuqi takes «إذا الضعيف لان» and records «إن القوي لان» as another reading, preferring the first with a damma. Ibn Manzur reports «اللُّوثة واللَّوثة ... الضعف» from Ibn al-A'rabi, then gives the alternative distinction «بالضم الضعف، وبالفتح القوة والشدة». The displayed fatha can thus accompany the usual explanation as well as the alternative on the card. [Al-Marzuqi, p. 23](https://shamela.ws/book/26536/5) · [Lisan al-Arab, II, p. 186](https://shamela.ws/book/1687/990)

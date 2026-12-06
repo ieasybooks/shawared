@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "A grief has invaded heart and innards",
+  "title": "Grief forced its way into gut and heart",
   "intro": "Abu Tammam mourns al-Qasim ibn Tawq of Taghlib, whom he calls Abu Muhammad. Grief makes itself felt in the body before the loss spreads outward through the branches of his tribe. At the close the poet speaks to one of al-Qasim’s sons and finds an image for the work the three brothers can still do together.",
   "abyat": {
     "1": {
       "translation": [
-        "A grief has invaded heart and innards,",
-        "and streaming tears do violence to eye and lid."
+        "Grief forced its way into gut and heart,",
+        "and the streaming tears do violence to eye and lid."
       ],
-      "sharh": "Grief breaks in like an intruder. The tears give that inward assault a visible mark on the eyelid."
+      "sharh": "Grief has forced its way inside him. The tears show on the outside what that assault has done."
     },
     "2": {
       "translation": [
@@ -134,8 +134,8 @@
     },
     "19": {
       "translation": [
-        "A king of kings, whose guests themselves give hospitality,",
-        "whose hopeful petitioner brings hope, whose suppliant receives requests."
+        "A king among kings. His guests become hosts,",
+        "those who hope in him give hope, and beggars at his door are begged of."
       ],
       "sharh": "His gifts change the recipient’s position. Someone who came dependent on al-Qasim can go home able to support someone else."
     },
@@ -179,7 +179,7 @@
         "But I praise a keen sword when it cuts true,",
         "even if someone else bears it on the day of terror."
       ],
-      "sharh": "A sword’s skill is visible in another man’s hand. The poet can honour al-Qasim without claiming to have profited personally."
+      "sharh": "He praises a good blade whoever wields it. Abu Tammam may mean that he mourns a man of another tribe, or that he honours al-Qasim’s generosity although he never received a gift himself."
     },
     "26": {
       "translation": [
@@ -214,7 +214,7 @@
         "A cooking pot requires all three of its stones,",
         "a spear its two iron ends and its upper shaft."
       ],
-      "sharh": "Three hearthstones keep a pot level. Al-Tabrizi takes the spear’s two irons as its head and butt-spike. Each comparison gives the brothers a reason to stand together."
+      "sharh": "A pot tips without its three hearthstones. On one reading the spear needs both its head and its butt-spike as well as its shaft. The three brothers have work they can do only together."
     }
   },
   "words": {
@@ -379,8 +379,8 @@
       "root": "ر ج ل",
       "meaning": "A large pot for boiling food."
     },
-    "19.1.3": {
-      "word": "تُضيفُ",
+    "19.1.2": {
+      "word": "لِأَملاكٍ",
       "head": "أَملاك",
       "root": "م ل ك",
       "meaning": "Kings. The plural gives his guests exceptionally high standing."

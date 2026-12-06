@@ -4,84 +4,84 @@
     "name": "Shawared"
   },
   "title": "Your Pleasure Is the Pleasure I Choose",
-  "intro": "Ibn al-Iflili recounts that Sayf al-Dawla sent al-Mutanabbi two verses about keeping a confidence. The poet's answer makes silence a more exacting test of mastery than speech. The messenger would receive verse in peacetime and the help of horse and sword in battle.",
+  "intro": "Ibn al-Iflili relates that Sayf al-Dawla sent al-Mutanabbi two verses and asked him to continue in the same metre and rhyme. Al-Wahidi attributes them to al-Abbas ibn al-Ahnaf. They begin with the question “Do you fear I’ll spread the story?” The speaker has his own good name to lose if he tells a friend's secret. Al-Mutanabbi answers that the prince's secret is his own, then imagines the same messenger calling him to battle, where his sword and horse would answer.",
   "abyat": {
     "1": {
       "translation": [
         "Your pleasure is the pleasure I choose.",
-        "Your secret is mine. What could I divulge?"
+        "Your secret is my secret. What could I reveal?"
       ],
-      "sharh": "There is no separate confidence for him to give away once the prince's secret is his own."
+      "sharh": "Twice the poet pairs what is the prince's with what is his own. By the time he asks what he could reveal, giving away the prince's secret would mean giving away his own."
     },
     "2": {
       "translation": [
         "My sense of honour spares you what you fear.",
-        "Affection keeps you safe from what you dread."
+        "My affection keeps you safe from what you dread."
       ],
-      "sharh": "Honour would suffice for anyone. Affection adds a personal guarantee."
+      "sharh": "His honour binds him to keep anyone's secret. The prince can count on his affection as well."
     },
     "3": {
       "translation": [
         "Your secret lies dead in my breast.",
         "When secrets are raised, it will not rise."
       ],
-      "sharh": "He borrows resurrection to imagine the one secret that will never be brought back to light."
+      "sharh": "Even if other secrets rise from the dead, the prince's stays buried. The Arabic for “raised” shares a root with “spread” in the prince's question."
     },
     "4": {
       "translation": [
-        "It is as though my own eye disobeyed me for you",
-        "and kept from my heart whatever it saw."
+        "Where you are concerned, even my eye seems to rebel",
+        "and keep what it sees from my own heart."
       ],
-      "sharh": "The boundary of confidentiality runs inside his own body, between sight and awareness."
+      "sharh": "He imagines his own eye keeping a secret from his heart. If the news cannot travel even that far, it will never reach anyone else."
     },
     "5": {
       "translation": [
         "To reveal what is entrusted to me",
-        "is betrayal, and a free man does not betray."
+        "is betrayal, and a man of honour does not betray."
       ],
-      "sharh": "Calling a secret a deposit makes disclosure a breach of trust."
+      "sharh": "A secret has an owner, just as something left for safekeeping does. To give it away would betray the person who trusted him with it."
     },
     "6": {
       "translation": [
         "If I have the power to utter a word,",
         "I have more power still to leave it unsaid."
       ],
-      "sharh": "The poet claims mastery in the more difficult use of eloquence, choosing silence."
+      "sharh": "He could speak and chooses to hold his tongue. Keeping the secret is easier for him because he only has to leave the word unsaid."
     },
     "7": {
       "translation": [
-        "I direct myself as I please",
-        "and keep command even when the lances run red."
+        "I choose my own course",
+        "and keep my nerve when the spears run red."
       ],
-      "sharh": "Self-command in battle serves as a guarantee of self-command in conversation."
+      "sharh": "The spears are red with blood. If he can hold his nerve there, he can hold his tongue when the prince confides in him."
     },
     "8": {
       "translation": [
-        "At your service again, Sword of the Dynasty.",
-        "Yours to command, best of commanders."
+        "May victory follow victory, Sword of the Dynasty.",
+        "Give the word, best of commanders."
       ],
-      "sharh": "The address unfolds the ruler's title Sayf al-Dawla into its literal image, a dynasty's sword."
+      "sharh": "The wish plays on dawla, which can mean a turn of fortune in battle as well as the dynasty in the prince's title. Ibn al-Iflili reads the opening as a call to take charge of the affairs of state."
     },
     "9": {
       "translation": [
         "Your messenger came to me in haste.",
-        "The poetry I hold in store answered him."
+        "The verse I keep in store answered him."
       ],
-      "sharh": "The poem we are reading is the answer its own verse describes."
+      "sharh": "The poem we are reading is the answer the messenger came for."
     },
     "10": {
       "translation": [
-        "Had it been a dark day of battle,",
+        "Had you called on a day dark with battle dust,",
         "my sword and my chestnut horse would have answered."
       ],
       "sharh": "The prince can call on a poet or a rider and find the same man ready."
     },
     "11": {
       "translation": [
-        "May time never overlook its people,",
+        "May time never lose sight of its people,",
         "for you are the eye through which it sees."
       ],
-      "sharh": "The patron who sees to his people is imagined as the organ of sight of time itself."
+      "sharh": "Time can see its people only while the prince, its eye, is alive. The poet closes with a wish for the prince's long life."
     }
   },
   "words": {
@@ -91,28 +91,71 @@
       "root": "أ ث ر",
       "meaning": "I choose or prefer."
     },
+    "2.1.2": {
+      "word": "المُروءَةُ",
+      "head": "مُروءَة",
+      "root": "م ر أ",
+      "meaning": "Muru'a is the sense of honour that makes a person worthy of trust."
+    },
     "3.1.3": {
       "word": "الحَشا",
       "head": "حَشا",
       "root": "ح ش و",
-      "meaning": "The body’s inner parts, imagined as the seat of emotion."
+      "meaning": "The parts deep inside the body, here imagined as the hiding place of a secret."
     },
     "3.2.2": {
       "word": "أُنشِرَ",
+      "head": "أَنشَرَ",
       "root": "ن ش ر",
-      "meaning": "Raised from the dead. He imagines even secrets undergoing resurrection."
+      "meaning": "Raised from the dead."
+    },
+    "4.1.3": {
+      "word": "مُقلَتي",
+      "head": "مُقلَة",
+      "root": "م ق ل",
+      "meaning": "The eye itself, including its dark centre and its white."
+    },
+    "5.1.4": {
+      "word": "مُستَودَعٌ",
+      "head": "مُستَودَع",
+      "root": "و د ع",
+      "meaning": "Someone entrusted with something for safekeeping."
+    },
+    "5.2.3": {
+      "word": "وَالحُرُّ",
+      "head": "حُرّ",
+      "root": "ح ر ر",
+      "meaning": "Literally a free man. Here the word describes a man of honour who keeps faith."
+    },
+    "6.1.5": {
+      "word": "نَطقَةٍ",
+      "head": "نَطقَة",
+      "root": "ن ط ق",
+      "meaning": "A single utterance, even one word."
     },
     "7.2.2": {
       "word": "وَالقَنا",
       "head": "القَنا",
       "root": "ق ن و",
-      "meaning": "Spears made from cane shafts."
+      "meaning": "Spears, named for the cane used for their shafts."
     },
     "8.1.1": {
       "word": "دَواليكَ",
       "head": "دَوالَيك",
       "root": "د و ل",
-      "meaning": "One turn of fortune after another, echoing the title Sayf al-Dawla."
+      "meaning": "“Turn after turn.” The Arabic form for a pair is used here to express repetition."
+    },
+    "8.1.4": {
+      "word": "دَولَةً",
+      "head": "دَولَة",
+      "root": "د و ل",
+      "meaning": "Dawla can mean the turn in a battle when one side gains the upper hand."
+    },
+    "9.2.4": {
+      "word": "أَذخَرُ",
+      "head": "ذَخَرَ",
+      "root": "ذ خ ر",
+      "meaning": "I keep something in reserve until it is needed."
     },
     "10.1.4": {
       "word": "وَغىً",
@@ -120,11 +163,17 @@
       "root": "و غ ي",
       "meaning": "The clamour of battle, and hence battle itself."
     },
+    "10.1.5": {
+      "word": "قاتِماً",
+      "head": "قاتِم",
+      "root": "ق ت م",
+      "meaning": "Darkened. Here the dust of battle blocks the daylight."
+    },
     "10.2.3": {
       "word": "وَالأَشقَرُ",
       "head": "أَشقَر",
       "root": "ش ق ر",
-      "meaning": "His chestnut horse, paired with his sword in answering the prince."
+      "meaning": "A chestnut horse. The poet names his mount by its reddish coat."
     }
   }
 }

@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Al-Rahbi’s Poem on Inheritance",
-  "intro": "Muhammad ibn Ali al-Rahbi set out the rules of inheritance according to the approach of Zayd ibn Thabit followed by al-Shafi'i. He moves from the six prescribed fractions to worked problems, including what happens when shares exceed the estate or another heir dies before distribution. Badr al-Turki recites al-Rahbi’s 176 bayts and an eleven-bayt supplement by Abd Allah ibn Salih al-Khulayfi on returning a surplus and inheriting through more distant kin.",
+  "intro": "One estate must be divided among a spouse and two parents. In another, an heir dies before receiving a share. Muhammad ibn Ali al-Rahbi works from the family relationships to the fractions and then to each person’s share, following the method of Zayd ibn Thabit as received in the Shafi'i school. After al-Rahbi’s closing prayer in verse 176, Badr al-Turki recites eleven verses by Abd Allah al-Khulayfi on a surplus and on more distant relatives.",
   "abyat": {
     "1": {
       "translation": [
@@ -102,14 +102,14 @@
         "People inherit on three grounds.",
         "Each gives its holder a title to inherit,"
       ],
-      "sharh": "A ground for inheritance establishes a relationship from which a share may follow."
+      "sharh": "Al-Rahbi starts with the relationship to the deceased. A person may qualify through marriage, kinship or manumission. The share, if any, has still to be worked out."
     },
     "15": {
       "translation": [
         "marriage, the bond of manumission and blood kinship.",
         "Beyond them there is no other ground in this scheme."
       ],
-      "sharh": "Marriage, kinship and the legal tie arising from freeing an enslaved person are the three relationships listed."
+      "sharh": "Two relationships are familiar here, marriage and blood kinship. The third, wala' (ولاء), is the legal tie created when someone freed an enslaved person."
     },
     "16": {
       "translation": [
@@ -326,14 +326,14 @@
         "Where there are a husband, mother and father,",
         "one-third of the remainder is assigned to her."
       ],
-      "sharh": "Of six units the husband takes three, the mother one and the father two. The mother’s third is applied after the spouse."
+      "sharh": "A woman leaves a husband and both parents. Divide the estate into six units. The husband takes three. Of the three left, the mother takes one and the father two."
     },
     "47": {
       "translation": [
         "The same holds with a wife or more than one.",
         "Do not sit back from learning."
       ],
-      "sharh": "Of four units the widow takes one, the mother one and the father two. Several widows divide the first unit."
+      "sharh": "When a man leaves a wife and both parents, the wife takes one unit out of four. The mother takes one of the three remaining units and the father takes two."
     },
     "48": {
       "translation": [
@@ -473,7 +473,7 @@
         "If the nearer is on the mother’s side she bars",
         "the more remote paternal grandmother from the sixth."
       ],
-      "sharh": "A nearer maternal grandmother excludes a remoter paternal grandmother in this arrangement."
+      "sharh": "If the nearer grandmother is on the mother’s side and the more remote one on the father’s, the nearer grandmother takes the sixth. The more remote one receives none of it."
     },
     "68": {
       "translation": [
@@ -487,7 +487,7 @@
         "The more remote one is not excluded on the sounder view.",
         "Most have affirmed that assessment."
       ],
-      "sharh": "Al-Rahbi prefers the view that the more remote maternal grandmother still shares the sixth with the nearer paternal one."
+      "sharh": "Now the nearer grandmother is on the father’s side. Al-Rahbi favours the view that the more remote maternal grandmother also inherits. They divide the sixth between them."
     },
     "70": {
       "translation": [
@@ -683,7 +683,7 @@
         "Suppose a husband and mother inherit",
         "and maternal siblings have secured one-third,"
       ],
-      "sharh": "Half, a sixth and a third add to the whole estate before the full siblings enter the calculation."
+      "sharh": "The husband’s half, the mother’s sixth and the maternal siblings’ third account for the entire estate. The full siblings enter the next verse with no residue left."
     },
     "98": {
       "translation": [
@@ -704,7 +704,7 @@
         "Divide one-third of the estate among the siblings.",
         "This is the shared case."
       ],
-      "sharh": "The shared third is divided head by head, including the full siblings, without doubling a male’s portion."
+      "sharh": "In this case the full siblings join the maternal siblings in one third of the estate. Each receives an equal part of that third through their shared mother."
     },
     "101": {
       "translation": [
@@ -830,14 +830,14 @@
         "assign her half and the grandfather one-sixth,",
         "until the case rises with all its fixed shares,"
       ],
-      "sharh": "The initial claims are three, two, three and one units against a base of six. Their sum raises the base to nine."
+      "sharh": "The Akdariyya has four heirs. Start with six units. The husband claims three, the mother two, the sister three and the grandfather one. The claims total nine, raising the denominator from six to nine."
     },
     "119": {
       "translation": [
         "then bring the two back to sharing",
         "as before. Remember it and thank the one who versified it."
       ],
-      "sharh": "The grandfather and sister pool their four ninths in a two-to-one division. Out of 27 the husband gets 9, mother 6, grandfather 8 and sister 4."
+      "sharh": "The grandfather and sister pool their four ninths and divide that portion two to one. With the whole estate expressed in twenty-seven units, the husband gets nine, the mother six, the grandfather eight and the sister four."
     },
     "120": {
       "translation": [
@@ -879,7 +879,7 @@
         "A sixth is one unit out of six,",
         "and a third and a quarter can both be reckoned in twelfths."
       ],
-      "sharh": "Twelve gives four units for a third and three for a quarter."
+      "sharh": "In six units, a sixth is one. To show both a third and a quarter in whole units, use twelve. A third then takes four and a quarter takes three."
     },
     "126": {
       "translation": [
@@ -977,7 +977,7 @@
         "seek the shorter calculation",
         "using the reduced factor and multiplication to avoid error,"
       ],
-      "sharh": "Divide the number of heirs in the group by its greatest common divisor with their allotted units. The quotient is the smallest multiplier that gives each heir a whole number of units."
+      "sharh": "Suppose six people share four units equally. Six and four have a common factor of two, so divide six by two to get the multiplier, three. Multiply the base and every share by three. The group now has twelve units, two apiece."
     },
     "140": {
       "translation": [
@@ -1082,7 +1082,7 @@
         "and if another heir dies before division,",
         "correct the first calculation and find that person’s share,"
       ],
-      "sharh": "The second deceased person survived the first and inherited, even though the estate had not yet been distributed."
+      "sharh": "The heir outlived the first person but died before the estate was divided. Work out what that heir was owed first. That share now belongs to a second estate with its own heirs."
     },
     "155": {
       "translation": [
@@ -1173,7 +1173,7 @@
         "and no one knows who died first,",
         "do not have one dead person inherit from another,"
       ],
-      "sharh": "No survivor among the victims can be established. Their shares must not be transferred back and forth on a guess."
+      "sharh": "If the order of death is unknown, neither victim inherits from the other. Each estate goes to heirs known to have survived its owner."
     },
     "168": {
       "translation": [
@@ -1243,7 +1243,7 @@
         "If the assigned fractions leave part of the estate",
         "and there is no residuary entitled to it,"
       ],
-      "sharh": "Al-Khulayfi begins with an estate in which collective fixed claims leave a surplus and there is no residuary heir."
+      "sharh": "Al-Khulayfi begins his supplement with a surplus. The fixed shares have been paid, yet part of the estate remains and there is no residuary heir to take it. The next verse names the people who can receive it."
     },
     "178": {
       "translation": [
@@ -1292,7 +1292,7 @@
         "put them in the place of those through whom they connect,",
         "in inheritance and exclusion. Thus these jurists rule."
       ],
-      "sharh": "The appendix follows the jurists who use representation. Each relative stands in the place of the person through whom they are related. If a spouse survives with distant kindred alone, the spouse receives the fixed share and the kindred divide the rest by representation. Al-Rawi also describes the school that gives priority according to degree of kinship."
+      "sharh": "Under the method al-Khulayfi teaches, trace the relative’s connection to the deceased. A daughter’s daughter, for instance, stands in her mother’s place. That relationship determines her claim and whom she can exclude."
     },
     "185": {
       "translation": [
@@ -1317,40 +1317,39 @@
     }
   },
   "words": {
-    "6.1.4": {
-      "word": "زَيدِ",
-      "head": "زَيد",
-      "meaning": "Zayd ibn Thabit, a Companion known for his knowledge of inheritance and for writing down revelation."
+    "177.2.3": {
+      "word": "عاصِبٌ",
+      "head": "عاصِب",
+      "root": "ع ص ب",
+      "meaning": "Asib, a residuary heir. The reciter uses the masculine form. The combined print on p. 38 has asiba."
     },
-    "11.2.1": {
-      "word": "أَفرَضُكُم",
-      "head": "أَفرَض",
-      "root": "ف ر ض",
-      "meaning": "Most knowledgeable about prescribed inheritance shares. The poet says “among you”, whereas al-Tirmidhi’s report says “among them”."
+    "178.1.1": {
+      "word": "فَرُدَّهُ",
+      "head": "رُدَّ",
+      "root": "ر د د",
+      "meaning": "Return the surplus proportionately to eligible fixed-share relatives when there is no residuary heir."
     },
-    "15.1.3": {
-      "word": "وَولاءٌ",
-      "head": "وَلاء",
-      "root": "و ل ي",
-      "meaning": "Wala', the historical tie of inheritance arising when a person freed another from slavery."
+    "183.2.2-3": {
+      "word": "ذَوي الأَرحامِ",
+      "head": "ذَوو الأَرحام",
+      "meaning": "Dhawi al-arham, blood relatives outside the usual fixed-share and residuary classes."
     },
-    "17.1.1": {
-      "word": "رِقٌّ",
-      "head": "رِقّ",
-      "root": "ر ق ق",
-      "meaning": "Riqq, the historical legal status of enslavement listed here among impediments to inheritance."
+    "184.1.1": {
+      "word": "نَزِّلهُمُ",
+      "head": "نَزِّل",
+      "root": "ن ز ل",
+      "meaning": "Treat each relative as standing in the place of the person through whom they connect to the deceased."
     },
-    "21.1.3": {
-      "word": "المُدلي",
-      "head": "مُدلٍ",
-      "root": "د ل و",
-      "meaning": "Connected through an intervening relative. Here the nephew’s father is a full or paternal brother."
+    "185.1.4-6": {
+      "word": "بِنتَ اِبنِ أُمٍّ",
+      "head": "بِنت اِبن أُمّ",
+      "meaning": "The daughter of a maternal half-brother. In the sung reading she represents her father. The combined print omits the second “daughter” and names the maternal brother himself as the excluded party."
     },
-    "22.1.1": {
-      "word": "وَالعَمُّ",
-      "head": "العَمّ",
+    "185.2.1": {
+      "word": "وَعَمَّةٍ",
+      "head": "عَمَّة",
       "root": "ع م م",
-      "meaning": "Paternal uncle here means the deceased’s father’s full brother or paternal half-brother."
+      "meaning": "A paternal aunt. Under representation she stands for the father. The paternal uncle’s daughter stands for that uncle, whom the father excludes."
     },
     "27.2.1": {
       "word": "فَرضٌ",
@@ -1395,7 +1394,7 @@
       "word": "المَسطورُ",
       "head": "مَسطور",
       "root": "س ط ر",
-      "meaning": "Written or recorded. Here the reference is to the rule set down in scripture. Both continuous transcripts spell it mastur, “hidden”. The short acoustic comparison ties the two readings, and the reader follows the print."
+      "meaning": "What is written, here the ruling in the Quran. The word sounds close to المستور, “what is hidden”."
     },
     "52.1.2-3": {
       "word": "بِنتُ الأَبِ",
@@ -1472,6 +1471,41 @@
       "head": "المُقاسَمَة",
       "root": "ق س م",
       "meaning": "Muqasama, sharing a pool. Here the grandfather’s and sister’s adjusted portions are pooled and redistributed two to one."
+    },
+    "6.1.4": {
+      "word": "زَيدِ",
+      "head": "زَيد",
+      "meaning": "Zayd ibn Thabit, a Companion known for his knowledge of inheritance and for writing down revelation."
+    },
+    "11.2.1": {
+      "word": "أَفرَضُكُم",
+      "head": "أَفرَض",
+      "root": "ف ر ض",
+      "meaning": "Most knowledgeable about prescribed inheritance shares. The poet says “among you”, whereas al-Tirmidhi’s report says “among them”."
+    },
+    "15.1.3": {
+      "word": "وَولاءٌ",
+      "head": "وَلاء",
+      "root": "و ل ي",
+      "meaning": "Wala', the historical tie of inheritance arising when a person freed another from slavery."
+    },
+    "17.1.1": {
+      "word": "رِقٌّ",
+      "head": "رِقّ",
+      "root": "ر ق ق",
+      "meaning": "Riqq, the historical legal status of enslavement listed here among impediments to inheritance."
+    },
+    "21.1.3": {
+      "word": "المُدلي",
+      "head": "مُدلٍ",
+      "root": "د ل و",
+      "meaning": "Connected through an intervening relative. Here the nephew’s father is a full or paternal brother."
+    },
+    "22.1.1": {
+      "word": "وَالعَمُّ",
+      "head": "العَمّ",
+      "root": "ع م م",
+      "meaning": "Paternal uncle here means the deceased’s father’s full brother or paternal half-brother."
     },
     "121.2.2": {
       "word": "التَّصحيحَ",
@@ -1592,40 +1626,6 @@
       "word": "الصَّفوةِ الأَكابِرِ الأَخيارِ",
       "head": "الصَّفوَة الأَكابِر الأَخيار",
       "meaning": "“The elect, the great, the good.” Al-Rawi’s appendix instead gives “the elect, the distinguished, the upright”."
-    },
-    "177.2.3": {
-      "word": "عاصِبٌ",
-      "head": "عاصِب",
-      "root": "ع ص ب",
-      "meaning": "Asib, a residuary heir. The reciter uses the masculine form. The combined print on p. 38 has asiba."
-    },
-    "178.1.1": {
-      "word": "فَرُدَّهُ",
-      "head": "رُدَّ",
-      "root": "ر د د",
-      "meaning": "Return the surplus proportionately to eligible fixed-share relatives when there is no residuary heir."
-    },
-    "183.2.2-3": {
-      "word": "ذَوي الأَرحامِ",
-      "head": "ذَوو الأَرحام",
-      "meaning": "Dhawi al-arham, blood relatives outside the usual fixed-share and residuary classes."
-    },
-    "184.1.1": {
-      "word": "نَزِّلهُمُ",
-      "head": "نَزِّل",
-      "root": "ن ز ل",
-      "meaning": "Treat each relative as standing in the place of the person through whom they connect to the deceased."
-    },
-    "185.1.4-6": {
-      "word": "بِنتَ اِبنِ أُمٍّ",
-      "head": "بِنت اِبن أُمّ",
-      "meaning": "The daughter of a maternal half-brother. In the sung reading she represents her father. The combined print omits the second “daughter” and names the maternal brother himself as the excluded party."
-    },
-    "185.2.1": {
-      "word": "وَعَمَّةٍ",
-      "head": "عَمَّة",
-      "root": "ع م م",
-      "meaning": "A paternal aunt. Under representation she stands for the father. The paternal uncle’s daughter stands for that uncle, whom the father excludes."
     }
   }
 }

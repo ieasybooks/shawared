@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Whose is this ruin that I question?",
-  "intro": "Abu al-Atahiya begins at deserted homes, then follows a powerful king through death and burial. A catalogue of lost relationships leads to a call for good words joined to good actions. Osama al-Waaedh recites the thirty-nine bayts in Shukri Faisal's edition consecutively and then repeats the last. Several words cross the metrical division between halves; the notes identify their complete forms.",
+  "intro": "Abu al-Atahiya questions an abandoned dwelling. Its lower walls still stand, as though mourning what has fallen from above. Then he follows a king from the ranks of his troops to his grave. In the cemetery he remembers former rivals, people he ate with and friends he could scarcely bear to leave.",
   "abyat": {
     "1": {
       "translation": [
@@ -130,7 +130,7 @@
         "his mourning women with scratched faces,",
         "his tunics stripped away."
       ],
-      "sharh": "The mourners’ scratched faces stand beside the dead man’s removed clothing. The text reads “tunics”; another transmission reads “wives”, producing an image of women dressed for mourning instead."
+      "sharh": "The women mourning the king have scratched their faces. His tunics have been stripped away. Another reading keeps the women in view, with his wives dressed for mourning."
     },
     "19": {
       "translation": [
@@ -277,7 +277,7 @@
         "The quickest to gain the good",
         "is one who speaks it and does it."
       ],
-      "sharh": "The conclusion joins good speech to good action. The reciter repeats the entire bayt, giving the practical lesson the final emphasis."
+      "sharh": "The winner is the person who both speaks for what is good and does it. The last two words put speaking and acting side by side."
     }
   },
   "words": {
@@ -303,7 +303,7 @@
       "word": "مَنازِلُهُ",
       "head": "مَنزِل",
       "root": "ن ز ل",
-      "meaning": "Its dwellings. A variant has manahil, watering places; the recording follows the dwellings reading printed in both diwans."
+      "meaning": "Its dwellings. Another reading gives the watering places its people once used."
     },
     "2.1.1": {
       "word": "غَداةَ",
@@ -319,7 +319,7 @@
     },
     "2.2.1-2": {
       "word": "أَعالِيَهُ أَسافِلُهُ",
-      "meaning": "The upper parts are what is mourned; the lower parts do the mourning. Arabic places the object before the subject here. The printed and on-screen l in asafiluhu is retained: clip analysis gives an n-like sound, which would not yield the required word and sense."
+      "meaning": "The lower walls do the mourning. Arabic names last the part of the building that survives."
     },
     "3.1.3": {
       "word": "مَأهولاً",
@@ -536,7 +536,7 @@
     "18.2.1-2": {
       "word": "مُسَلَّبَةً غَلائِلُهُ",
       "head": "مُسَلَّبة غَلائِلُه",
-      "meaning": "His tunics stripped away; ghala'il are garments worn beneath others. Both diwans and full transcriptions support this word, although its initial consonant remains acoustically uncertain. Nafh al-tib has hala'il, wives, giving women dressed in mourning clothes."
+      "meaning": "Ghala’il are garments worn under other clothes. Hala’il, the other reading, means wives."
     },
     "19.2.3": {
       "word": "آمِلُهُ",
@@ -674,7 +674,7 @@
       "word": "نُزايِلُهُ",
       "head": "زايَلَ",
       "root": "ز ي ل",
-      "meaning": "Parted from him. Beirut prints nuzawiluhu, associate or engage with him; the recitation follows Faisal’s y reading, “leave him”."
+      "meaning": "Part from him. The Beirut reading gives the other sense, to associate with him."
     },
     "33.1.3-4": {
       "word": "بِلا مَينٍ",
@@ -750,10 +750,6 @@
       "head": "الخَير",
       "root": "خ ي ر",
       "meaning": "The first part of “in the good”; the final r begins the next half."
-    },
-    "38.2.1": {
-      "word": "بِأَنَّ",
-      "meaning": "That God will question him, completing “let him know”. Both clipped transcribers hear an initial l, whereas the full transcripts and both editions have b. The acoustic comparison is inconclusive."
     }
   }
 }

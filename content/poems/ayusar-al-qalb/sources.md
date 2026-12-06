@@ -27,3 +27,11 @@ The first Cohere pass flagged 19 of 66 halves (35 of 360 words). After «تَذ�
 - **29.2, 30.2, 32.2.** Cohere substituted an unrelated broadcaster’s name for 29.2. Audar recovers «إلا الدعاء … بالله من نقم» and the studio gives the intervening «فعُذ». The studio’s contrasts between sufficiency and want, then pride and perishing, confirm «تغني» and «الزَّهو» in the other two halves. Wide Audar also recovers «الزهو».
 
 The poet’s full name and field of medicine come from his credited diabetes recitation. [Studio credits](https://www.youtube.com/watch?v=cnpSc1a5hfg)
+
+## Editorial readings
+
+At 6 the studio gives «وما حداقي أداري بل عرى الهمم». The radiance is the woman’s and the thing he guards is his resolve. At 10 «قم» sets up the reply «نم» in 11. At 12 the drinker sips with a basmala, and the following printed studio gloss explicitly calls a nughma «الجرعة». [Studio, 0:55](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=55s) · [1:32](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=92s) · [1:50](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=110s) · [2:00](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=120s)
+
+At 17 the blazing of grey hair echoes «واشتعل الرأس شيباً». The question runs into the past-tense «دعاك داعي الهوى» in 18, followed by the warning «فاحذر تلوّنه». [Qur’an 19:4](https://quran.com/19/4) · [Studio, 2:47](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=167s)
+
+At 26 the studio glosses «بنات الدهر» as «شدائده». The poet then pictures all events recorded, invokes prayer in terms found in the report «لا يرد القضاء إلا الدعاء», calls contentment the gift for «كل مقتسم», and ends “hold fast” with the Qur’anic «واعتصموا بحبل الله». [Studio, 4:00](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=240s) · [al-Suyuti on al-Tirmidhi 2139, I, p. 500](https://shamela.ws/book/7562/1058) · [Studio, 4:35](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=275s) · [5:01](https://www.youtube.com/watch?v=4Dx5drB4zq0&t=301s) · [Qur’an 3:103](https://quran.com/3/103)

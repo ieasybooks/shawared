@@ -150,3 +150,9 @@ Each comparison uses an actual aligned word window with a 0.3 s margin and equal
 | 30.2.pronouns | 255.12–256.20 | بِقَصديهِ | -17.31 | بِقَصدَيهِ | -19.45 | 2.14 |
 
 Phone evidence is saved in `phones-initial-variants.json`, `phones-flags.json` and `phones.json` (duration controls). Content and house-style checks pass; audio publication is part of the batch upload.
+
+## Notes on the explanations
+
+Muʿjiz introduces the gift with «فأنفذ إليه مهراً أدهم». At 3 «مليحة» means apprehensive, and al-Wahidi explains that the speaker takes to the road to escape humiliation. At 36 the colt has the patron’s name on its thigh. [Muʿjiz, p. 385](https://shamela.ws/book/753/385) · [Al-Wahidi, p. 323](https://shamela.ws/book/754/323) · [Muʿjiz, p. 387](https://shamela.ws/book/753/387).
+
+The horses raise their eyes at 18. At 22 al-Wahidi allows the alternative opening vowel that makes «الطرف» the rider’s steady eye. At 41 Kafur’s heart speaks on the poet’s behalf, «فيتكلم عني في حاجتي». [Al-Wahidi, p. 324](https://shamela.ws/book/754/324) · [Muʿjiz, p. 388](https://shamela.ws/book/753/388).

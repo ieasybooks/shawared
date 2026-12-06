@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Men Take Pride in Chains and Fetters",
-  "intro": "The Beirut printing of Antara’s diwan tells of a war between Arabs and Persians in which the knight was taken prisoner and Abla was among the captives. The poem belongs to the expanded collection attributed to Antara. Its opening is absent from the rhyme index of the early recension edited by Muhammad Sa’id Mawlawi. The captive boasts of his chains, calls to Abla, and recalls the armies he once scattered before his own luck turned.",
+  "intro": "In the Beirut collection attributed to Antara, the story goes that he was captured fighting the Persians and that Abla was among the captives. He boasts of his chains until he imagines Abla calling to him from captivity, beyond his help.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,9 +16,9 @@
     "2": {
       "translation": [
         "When the dust of horses spreads its canopy,",
-        "that makes me drunk, not the yield of the grape."
+        "it is the dust that makes me drunk, not wine."
       ],
-      "sharh": "Dust thrown up by the horses stretches overhead like the cloth of a tent. The rider is already drunk on the sight before the grape cluster brings wine to mind."
+      "sharh": "The horses kick up a canopy of dust. The sight goes to his head like wine."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "To be killed now, parted from Abla, would be a relief.",
         "Life is bitter once she is gone from me."
       ],
-      "sharh": "Death at another’s hands is the relief he had in mind. Being parted from Abla has changed what captivity and the prospect of release mean to him."
+      "sharh": "Separation from Abla has made life so bitter that being killed would come as a relief."
     },
     "5": {
       "translation": [
@@ -46,14 +46,14 @@
         "Abla, if you weep for me, I have already been mourned",
         "by fickle fortune itself, for all its envy."
       ],
-      "sharh": "He imagines that even the reversals of fortune have wept for him. Fortune has played the part of a jealous enemy, which makes its tears a tribute."
+      "sharh": "Even fortune, the jealous enemy that brought him here, has wept for him. Abla would be joining it in mourning."
     },
     "7": {
       "translation": [
         "Abla, if they shed my blood, my deeds",
         "are fresh in memory every day."
       ],
-      "sharh": "He leaves his captors the power to kill him. His deeds have a different lifetime, renewed each day that someone speaks of them."
+      "sharh": "His captors can kill him. Each time someone tells of his deeds, they live again."
     },
     "8": {
       "translation": [
@@ -81,7 +81,7 @@
         "They wronged us. We made the swords our judges,",
         "and they gave judgement, with the spearpoints as witnesses."
       ],
-      "sharh": "The fight takes the shape of a hearing. The swords give the judgement, and the spearheads that were there to see it take the witnesses’ place."
+      "sharh": "He pictures the battle as a hearing. The swords deliver the verdict and the spearpoints stand witness."
     },
     "12": {
       "translation": [
@@ -99,34 +99,16 @@
     }
   },
   "words": {
-    "1.1.3": {
-      "word": "سَلاسِلٌ",
-      "head": "سَلاسِل",
-      "root": "س ل س ل",
-      "meaning": "Chains of linked metal rings used to bind a captive."
-    },
-    "1.1.4": {
-      "word": "وَقُيودُ",
-      "head": "قُيود",
-      "root": "ق ي د",
-      "meaning": "Fetters, the restraints fastened to a prisoner’s limbs."
-    },
     "1.2.3": {
       "word": "بَخانِقٌ",
       "head": "بَخانِق",
       "meaning": "Bakhaniq are headcloths that cover the neck and chest. The singular is bukhnuq."
     },
-    "1.2.4": {
-      "word": "وَعُقودُ",
-      "head": "عُقود",
-      "root": "ع ق د",
-      "meaning": "Necklaces. Their position at the rhyme matches the captive’s fetters."
-    },
     "2.1.5": {
       "word": "رُواقَهُ",
       "head": "رُواق",
       "root": "ر و ق",
-      "meaning": "A tent canopy. The dust is so thick that it seems to hang over the field like cloth."
+      "meaning": "A canopy of tent cloth."
     },
     "2.2.4-6": {
       "word": "ما جَنى العُنقودُ",
@@ -137,7 +119,7 @@
       "word": "لا تُبقِ عَلَيَّ",
       "head": "أَبقى عَلَيهِ",
       "root": "ب ق ي",
-      "meaning": "To spare someone. He releases time from any obligation to spare his life."
+      "meaning": "To spare someone."
     },
     "4.1.5": {
       "word": "عَبلَةَ",
@@ -155,34 +137,17 @@
       "head": "عَبلَة",
       "meaning": "Abla: the poet shortens her name to Abl when calling to her, a form of direct address in classical Arabic."
     },
-    "5.1.5": {
-      "word": "المَنِيَّةُ",
-      "head": "مَنِيَّة",
-      "root": "م ن ي",
-      "meaning": "One’s appointed death, already close enough for him to ask for mourning."
-    },
     "5.1.6": {
       "word": "فَاندُبي",
       "head": "اُندُبي",
       "root": "ن د ب",
       "meaning": "Lament a dead person, weeping and recalling their merits."
     },
-    "6.2.4": {
-      "word": "وَهوَ",
-      "head": "هُوَ",
-      "meaning": "The metre shortens wa-huwa (“and he”) to wahwa here and in verse 8. There is a brief vocal sound at the transition in the first occurrence."
-    },
     "6.2.1-2": {
       "word": "صَرفُ الزَّمانِ",
       "head": "صَرف الزَّمان",
       "root": "ص ر ف",
       "meaning": "“The turns of time”: changes of fortune, especially the troubles they bring."
-    },
-    "7.1.4": {
-      "word": "سَفَكوا",
-      "head": "سَفَكَ",
-      "root": "س ف ك",
-      "meaning": "To spill blood, here to kill him."
     },
     "7.1.6": {
       "word": "فَفَعائِلي",
@@ -218,12 +183,6 @@
       "root": "ب ي د",
       "meaning": "Wide stretches of open desert."
     },
-    "10.2.2": {
-      "word": "أُسوداً",
-      "head": "أُسود",
-      "root": "أ س د",
-      "meaning": "Lions, a name for the warriors for their courage."
-    },
     "10.2.4": {
       "word": "حَديدُ",
       "head": "حَديد",
@@ -242,12 +201,6 @@
       "root": "ص ر م",
       "meaning": "Sharp swords, appointed here to arbitrate between the two sides."
     },
-    "11.2.4": {
-      "word": "شُهودُ",
-      "head": "شُهود",
-      "root": "ش ه د",
-      "meaning": "Witnesses. The initial consonant sounds close to s in the short clip. All three printings give sh, completing the image of a court hearing."
-    },
     "12.1.5": {
       "word": "جَحفَلٍ",
       "head": "جَحفَل",
@@ -258,25 +211,13 @@
       "word": "تَميدُ",
       "head": "مادَ",
       "root": "م ي د",
-      "meaning": "To sway or rock. Even the mountains move in his account of the battle."
+      "meaning": "To rock or sway."
     },
     "13.1.1": {
       "word": "فَسَطا",
       "head": "سَطا",
       "root": "س ط و",
       "meaning": "To spring upon someone. The middle consonant is indistinct in the isolated clip. The printed verb has emphatic t, repeated in the noun later in this half."
-    },
-    "13.2.2": {
-      "word": "يَبخَلُ",
-      "head": "بَخِلَ",
-      "root": "ب خ ل",
-      "meaning": "To withhold what one has. The singer uses yabkhalu. Tarad prints yabkhulu, another attested form."
-    },
-    "13.2.3": {
-      "word": "تارَةً",
-      "head": "تارَة",
-      "root": "ت و ر",
-      "meaning": "On one occasion, at one time. It marks the alternation between fortune’s extremes."
     }
   }
 }

@@ -4,7 +4,7 @@
     "name": "Al-Tabrizi and al-Suli"
   },
   "title": "Keep your tears from my resolve to leave",
-  "intro": "Abu Tammam praises Mahdi ibn Asram, opening with a woman who weeps at his departure and fears for his frail body. Resolve and breadth of character become the resources needed for travel and adversity, before the poem turns to the patron's generosity and courage. Pastures, a torrent and a sword connect his gifts with determination and judgement. Osama al-Nahari performs all thirty bayts in the order of both editions; the notes explain differences between the performance and the printed readings.",
+  "intro": "As Abu Tammam prepares to leave, his companion weeps at the sight of his thin frame. He tells her that winning honour is hardly a wrestling match. When he names Mahdi ibn Asram, he pictures what the man’s generosity has done for him as a bare branch coming into leaf.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,7 +32,7 @@
         "The joy of homecomings belongs only",
         "to one acquainted with the grief of farewell."
       ],
-      "sharh": "Only someone who has suffered a farewell can fully appreciate coming home. The phrase translated “acquainted” means being made aware, rather than standing at a particular place."
+      "sharh": "Coming home has a sweetness known to someone who has had to say goodbye."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "He raises a dust-cloud at every frontier,",
         "such as Adi ibn al-Riqa would lose himself in."
       ],
-      "sharh": "His fighting raises dust worthy of a master poet's attention. Al-Tabrizi explains the allusion through Adi's descriptions of dust-clouds; it does not put that earlier poet on this battlefield."
+      "sharh": "The battle dust would hold the poet Adi ibn al-Riqa spellbound. The commentary suggests a particular scene Adi described, a pair of wild asses raising dust as they run."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "Answer prudence, if one day you attempt",
         "to achieve what seems beyond your power."
       ],
-      "sharh": "He urges disciplined judgement as the means to achieve apparently impossible aims. Al-Tabrizi prefers this encouraging hyperbole; an alternative explanation makes prudence advise abandoning the impossible."
+      "sharh": "Good judgement can help him do what looks impossible. It could also tell him when a task is beyond him. The next verse, where resolve becomes his mount, favours encouragement."
     },
     "10": {
       "translation": [
@@ -137,7 +137,7 @@
         "Often the spearheads stir his longing;",
         "his desire is for blood pouring from wounds."
       ],
-      "sharh": "Spears excite his appetite for combat and the blood shed there. The closing phrase means blood expelled by a wound, not precious possessions; the violence belongs to the poem's martial praise."
+      "sharh": "The sight of spears makes Mahdi long for battle. What he wants to see is the blood they draw."
     },
     "20": {
       "translation": [
@@ -169,10 +169,10 @@
     },
     "24": {
       "translation": [
-        "Nothing on earth resists a refusal",
-        "that brings blame like generosity obeyed."
+        "Nothing on earth stands up to a blameworthy refusal",
+        "like generosity when a man obeys it."
       ],
-      "sharh": "When a man obeys generosity, it resists the refusal that would expose him to blame. The apparently tangled wording sets two rival commands against each other."
+      "sharh": "A refusal would bring him blame. By obeying the impulse to give, he finds the strength to resist the impulse to refuse."
     },
     "25": {
       "translation": [
@@ -214,7 +214,7 @@
         "Had you fashioned yourself, you could add nothing",
         "to the nobility already in your nature."
       ],
-      "sharh": "Even complete freedom to design himself could not improve his nature. The closing hyperbole makes his innate character exceed the highest model he could choose."
+      "sharh": "Even given the chance to fashion his own character, Mahdi could add nothing to the nobility he already has."
     }
   },
   "words": {
@@ -274,7 +274,7 @@
     "3.2.1": {
       "word": "أَظَلَّ",
       "root": "ظ ل ل",
-      "meaning": "To approach or draw near. Both transcribers give a d-like emphatic consonant, but the short-window score is inconclusive. Al-Tabrizi prints this; al-Suli's main text has ajadda, “became imminent or serious”, with azalla recorded as a variant."
+      "meaning": "Drew near. Al-Suli also transmits a different verb meaning the prospect of separation became serious."
     },
     "3.2.3": {
       "word": "داعِيَةَ",
@@ -334,7 +334,7 @@
       "word": "وَساعِ",
       "head": "وَساع",
       "root": "و س ع",
-      "meaning": "Broad or ample: a character capable of accommodating adversity. The recording and card have wa-, whereas al-Suli vowels it wi-."
+      "meaning": "Ample enough to bear whatever hardship comes his way."
     },
     "7.1.2": {
       "word": "عَجاجَةً",
@@ -357,7 +357,7 @@
     "7.2.3-5": {
       "word": "عَدِيُّ بنُ الرِّقاعِ",
       "head": "عَدِيّ بن الرِّقاع",
-      "meaning": "Adi ibn al-Riqa: an Umayyad poet of Amila, invoked here for his descriptions of dust-clouds. The allusion does not make him a contemporary participant in the fighting."
+      "meaning": "Adi ibn al-Riqa, an Umayyad poet of Amila known here for his description of dust."
     },
     "8.1.1": {
       "word": "أَبَنَّ",
@@ -502,7 +502,7 @@
       "word": "اِقتِداراً",
       "head": "اِقتِدار",
       "root": "ق د ر",
-      "meaning": "Power or mastery. Both main texts have iqtisaran, “by force”; al-Tabrizi records the performed iqtidāran in its apparatus."
+      "meaning": "Power or mastery. Both main texts have iqtisaran (اقتساراً), “by force”. Al-Tabrizi records the performed iqtidaran (اقتداراً) in its apparatus."
     },
     "15.2.5": {
       "word": "المَساعي",

@@ -1,10 +1,10 @@
 {
   "lang": "en",
   "source": {
-    "name": "Shawared, with Jamal al-Qurra’ and commentaries on al-Sakhawi’s Nuniyya"
+    "name": "Shawared, with Jamal al-Qurra' and commentaries on al-Sakhawi’s Nuniyya"
   },
   "title": "Al-Sakhawi’s Nuniyya on Quranic Recitation",
-  "intro": "Alam al-Din al-Sakhawi, a pupil of al-Shatibi who taught in Damascus, included this poem in his Jamal al-Qurra’. He begins with sounds a listener can recognise, from an overlong vowel to a strained hamza, before working through Quranic words whose neighbouring consonants are easily confused. A ten-letter mnemonic and a warning about tunes conclude the lesson. He then presents the poem as a necklace and names the earlier teacher al-Khaqani as his literary rival.",
+  "intro": "Alam al-Din al-Sakhawi, a pupil of al-Shatibi who taught in Damascus, included this poem in his Jamal al-Qurra'. He begins with sounds a listener can recognise, from an overlong vowel to a strained hamza, before working through Quranic words whose neighbouring consonants are easily confused. A ten-letter mnemonic and a warning about tunes conclude the lesson. He then presents the poem as a necklace and names the earlier teacher al-Khaqani as his literary rival.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "A letter has its measure. Do not exceed it",
         "or give short weight on the scale."
       ],
-      "sharh": "The balance evokes the Quranic injunction to give full measure. A letter can be distorted by too much force or too little time."
+      "sharh": "He imagines weighing a letter on a scale. A reader can give it too much length or force, or cut it so short that part of its sound is lost."
     },
     "6": {
       "translation": [
@@ -389,7 +389,7 @@
         "But before ba the choice between showing it clearly",
         "and concealing it has two different accounts."
       ],
-      "sharh": "With b as the neighbour, early authorities described the treatment differently. The lips and the nasal part of m are central to the distinction."
+      "sharh": "Before b, al-Sakhawi reports two ways readers describe the preceding m. One keeps it distinct. The other conceals it while its nasal sound remains."
     },
     "56": {
       "translation": [
@@ -403,7 +403,7 @@
         "As in “al-yammi ma”, “al-haqqu qul” and the example “zal-",
         "lalna”, so the two brothers both appear."
       ],
-      "sharh": "The “brothers” are matching consonants. Two examples cross a word boundary. The third word crosses the poem’s own metrical break."
+      "sharh": "The “brothers” are two sounds of the same kind. In al-yammi ma, the first word ends in a doubled m and the next begins with another m. Joining the words should leave both audible."
     },
     "58": {
       "translation": [
@@ -417,7 +417,7 @@
         "The ten with breath make up “fa-shakhsun haththahu",
         "sakt”. The voicing of the rest is manifest."
       ],
-      "sharh": "The mnemonic collects f, sh, kh, s emphatic, h of the throat, th, ordinary h, s, k and t, each once. The remaining letters belong to the other traditional class."
+      "sharh": "The phrase فشخص حثه سكت uses each of the ten letters once. You can hear the breath escaping with sounds such as f, sh and s."
     },
     "60": {
       "translation": [

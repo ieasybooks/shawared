@@ -42,7 +42,7 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 14.2 · 96.16 s | «امن المخوف» → «طعام للمخوف» | Cohere recovers the edited words. |
 | 16.1 · 106.80 s | «نمي» → «ما» | Cohere agrees after normalising stretched vowels and endings. |
 | 17.1 · 113.46 s | «الحمي» → «الحمار» | Cohere recovers the edited words. |
-| 17.2 · 117.04 s | «ضافي» → «طافي» | Cohere gives «صافي اديم العرض طافي التبع». Retained «صافي أَديمِ العِرضِ ضافي التُّبَعِ». |
+| 17.2 · 117.04 s | «ضافي» → «طافي» | Cohere gives «صافي اديم العرض طافي التبع». The initial pass retained the unmarked bāʾ. The staged text now reads «صافي أَديمِ العِرضِ ضافي التُّبَّعِ», on the evidence below. |
 | 18.1 · 120.58 s | «فالمن» → «المن», «غي» → «غير» | Cohere gives «فالمن غير مكدر والشرب». Retained «فَالمَنُّ غَيرُ مُكَدَّرٍ وَالشِّربُ غَي». |
 | 18.2 · 123.90 s | «ر مصرد» → «غير مسرد» | Cohere gives «غير مصرد والسرب غير مروع». Retained «رُ مُصَرَّدٍ وَالسِّربُ غَيرُ مَرَوَّعِ». |
 | 19.1 · 127.62 s | «علت» → «الت» | Cohere gives «الت الدسوت به وقدما شرفت». Retained «عَلَتِ الدُّسوتُ بِهِ وَقِدماً شُرِّفَت». |
@@ -69,3 +69,13 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 55.2 · 386.80 s | «بمارن» → «بمال» | Cohere recovers the edited words. |
 
 The 0.05 s clip margins produced the following edge words. 16.2 · 109.98 s begins with «من» in the isolated transcript. The timeline follows the aligned words of the verse.
+
+## Editorial readings
+
+The heading «يمدح الشريف فخر الدولة» names the patron. Verse 10 bids farewell to «أهل الشام», and verse 15 gives the standard by which the rival is judged, «سبق السؤال ندى». In verse 17 the editor glosses «التبع: الظل». Lisān al-ʿArab independently gives «التُّبَّعُ: الظِّلُّ». The card on «ضافي» now describes the reach of his shelter. The diwan marks fatḥa on bāʾ without printing a shadda. The coordinator adopted «التُّبَّعِ». Tāj al-ʿarūs gives both a doubled, ḍamma form and «التُّبَّع، كسُكّر: الظلّ». The ordinary kāmil foot and the examiner’s same-singer consonant-duration controls favour the doubled bāʾ. Duration alone is inconclusive. The word, printed note, recording and measurements are in evidence/. [Tāj, XX, p. 374](https://shamela.ws/book/7030/10743) [Diwan, pp. 312–313](https://archive.org/details/a1097n/page/n380/mode/1up) · [Lisān, VIII, p. 30](https://shamela.ws/book/1687/3878)
+
+On p. 314 the rival is «مؤمّلٌ سبق المديح نواله». Hopes are placed in him, and praise precedes what he gives. The print continues «ما جاد لو لم يُخدع» where the display has «ما جَدَّ». The coordinator retained the latter. An unprompted vowelled transcription gives «جَدَّ» and the vowel-length comparisons did not distinguish the two. The translation follows the displayed verb, and the paired cards give the printed verb and its sense. The same page puts the guide on «الطريق المُسبِع», a road frequented by wild beasts. [Diwan, p. 314](https://archive.org/details/a1097n/page/n381/mode/1up)
+
+Verse 52 distinguishes «فصِفاتُه» and «وصَفاتُه». In 53 the page reads «أنا قائلٌ بِفِناءِ عزّك قائلٌ», and note 5 reports «ماثل» for the first «قائل». Al-ʿAyni explains «فناء الدار بالكسر أمامها». Lisān defines the midday rest as «الاستراحة نصف النهار» and its participant as «قائل». The speaker can defy calamity from his patron’s court. The original display’s fatḥa gives the opposite sense, extinction. The coordinator adopted «بِفِناءِ». At 369.42–372.84 s an independent vowelled transcription and comparisons of the whole half (+3.91) and of the word (+4.14) favour the kasra. The staged poem contains this exact spelling. [Diwan, p. 316](https://archive.org/details/a1097n/page/n383/mode/1up) · [Al-ʿAyni, III, p. 342](https://shamela.ws/book/13667/1421) · [Lisān, XI, p. 578](https://shamela.ws/book/1687/5756)
+
+The following page ties that court to «من كان جارك لا يخاف» and «في ذا الحمى». At 55 the soft tip is uncut, «بمارن لم يُجدع». Lisān calls it «ما دون القصبة». At 56 «إن كان يغني مُمعِرٌ عن مُمرِع» makes barren ground a possible substitute for fertile land only in an impossible condition. [Diwan, p. 317](https://archive.org/details/a1097n/page/n384/mode/1up) · [Lisān, XIII, p. 404](https://shamela.ws/book/1687/6965)

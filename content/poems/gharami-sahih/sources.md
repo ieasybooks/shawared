@@ -58,3 +58,9 @@ Cohere transcribed the 40 half-line clips with 0.05 s of padding. The comparison
 | 20.2 (039) | 191.81–196.61 / 191.01–197.41 | «أهيم وقلبي بالصبابات مشعال» | أهيم وقلبي بالصابات مشعال | The three texts have بالصّبابةِ, “with longing”. Its feminine ending supplies t before the final word مشعل. Both clip transcriptions distort the stressed word, while the continuous Cohere transcript recovers it. Al-Zahrani discusses this burning love on p. 114. |
 
 The underlying PCM windows, per-cue transcripts, isolated scores and hash record are archived under `media/work/7VIqVWwaBpA/releases/08d83d9f0fc60cce/`.
+
+### A love poem in the language of hadith, 1–20
+
+The vocalised text supplies the four opening terms and the two successive sets of terms about narrators’ names in 10–11. [Ibn Hayman, al-Qasida al-gharamiyya, pp. 1–2](https://drive.usercontent.google.com/download?id=1nPbKK2-SxPecqv0s3Zum78SdZdAXuyln&export=download&confirm=t#page=1)
+
+The commentary instructs the reader to take the two opening words of the final verse and identifies the name they conceal. [Al-Zahrani, al-Gharamiyya, pp. 113–114](https://archive.org/download/fp126070_202503/126070.pdf#page=113)

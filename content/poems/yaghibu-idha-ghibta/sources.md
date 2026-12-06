@@ -32,3 +32,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | Half at time | Isolated difference | Context or editorial decision |
 |---|---|---|
 | 3.2 · 38.66 s | «سبيلا» → «سبينا» | Full take recovers the edited half. |
+
+## Reading notes
+
+Dar Sadir p. 180 gives «لو وجدنا إليه سبيلاً مشينا على الأرؤس» and records «له» in note 1, the preposition in the app. The plural «وجدنا … مشينا» extends the longing to the company. The close returns from them to «مني السلام … مؤنسي». [Diwan, p. 180](https://archive.org/details/3439pdf_202001/page/n179/mode/1up)

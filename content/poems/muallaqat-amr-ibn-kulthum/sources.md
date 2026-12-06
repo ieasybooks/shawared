@@ -285,3 +285,35 @@ Checked by the drafter, then read again independently on 2026-11-18: the text ag
 - **Meaning and credits:** 15, the comment that he has given his heart to "this woman" is the Jamhara's own commentary, not its editor's, and in the Jamhara the bayt comes before the farewell, not after it (English rewritten); 59, Ibn Qutayba quotes this bayt with 61, not with 60; 55 and sources.md, Abu Ziyad in Yaqut quotes three abyat (73, 55, 61), not two; 10 and 22, the Jamhara readings belong to one print (Bajawi's has «قد روينا» and «بلنط»); 67.2 «زهير», al-Tibrizi says outright that he is the poet's forefather on his father's side, so the note no longer offers it as a guess; 69, the curl of hair on the nose is Abu Ja'far's explanation, quoted by Ibn al-Anbari.
 - **Notes:** 8.1 «بِبَعلَبَكٍّ», the tanwin is not "for the meter" (the half scans without it); it follows the prints and the recitation. 2.1 «الحُصَّ» in English no longer reads "wars" as an English word.
 - **Sharh:** 4, 32, 41, 56, 64, 66, 83, 92 and 107 repeated their own word notes; rewritten to carry the meaning instead (55 in English too). Depth after: Arabic median 123.5 letters, English 34.5 words, 2.57 Arabic notes a bayt.
+
+### The morning cup, 1–11
+
+Al-Tabrizi p. 218 explains «الحص: الورس» and mentions saffron as another identification, pointing to its yellow colour. He also gives «إذا شربناها سخينا» beside the heated water of the winter reading. At 11 he takes the death appointed to the drinkers back to the opening call. Ibn al-Anbari’s account of the hearing before the king and the separate account in the Aghani are distinguished in the existing source dossier.  [Edition, p. 217](https://shamela.ws/book/37488/216) · [Edition, p. 218](https://shamela.ws/book/37488/217) · [Edition, p. 219](https://shamela.ws/book/37488/218) · [Edition, p. 220](https://shamela.ws/book/37488/219)
+
+### The woman in the litter, 12–26
+
+Al-Tabrizi p. 224 takes «جنين» in the sense «قد أجنته الأرض تحتها». She has buried nine. Page 223 identifies the lost calf as male, and p. 224 relates the uncertainty about tomorrow to the beloved, «لا أدري ما يكون من أمرها».  [Edition, p. 220](https://shamela.ws/book/37488/219) · [Edition, p. 221](https://shamela.ws/book/37488/220) · [Edition, p. 223](https://shamela.ws/book/37488/222) · [Edition, p. 224](https://shamela.ws/book/37488/223)
+
+### The king, the banners and the mill, 27–42
+
+Al-Tabrizi p. 226 distinguishes «نزل الرجال عن الخيل … يأخذون السلب» from the dead man’s companions who cannot protect him. P. 227 continues the mill image from «جلدة أو خرقة تجعل تحت الرحا» to the «قبضة» of grain fed into it. The commentary also records east of Salma alongside eastern Najd.  [Edition, p. 225](https://shamela.ws/book/37488/224) · [Edition, p. 226](https://shamela.ws/book/37488/225) · [Edition, p. 227](https://shamela.ws/book/37488/226) · [Edition, p. 229](https://shamela.ws/book/37488/228) · [Edition, p. 230](https://shamela.ws/book/37488/229)
+
+### The fighting and the children at home, 43–57
+
+Al-Tabrizi p. 231 allows the swords at play to belong to both sides or Taghlib alone. Pp. 233–234 set out the different ordering of riding out and sitting in safety. At 57 p. 249 explains «نعاقبه بما هو أعظم من جهله».  [Edition, p. 228](https://shamela.ws/book/37488/227) · [Edition, p. 231](https://shamela.ws/book/37488/230) · [Edition, p. 232](https://shamela.ws/book/37488/231) · [Edition, p. 233](https://shamela.ws/book/37488/232) · [Edition, p. 234](https://shamela.ws/book/37488/233) · [Edition, p. 249](https://shamela.ws/book/37488/248)
+
+### A king confronted and the ancestors named, 58–72
+
+Al-Tabrizi calls the service in 61 «خدمة الملوك خاصة» (p. 236). In 62–64 the spear represents the tribe’s refusal to yield («نحن لا نلين لأحد»). The same page says «صوّتت وشجّت قفا من يثقفها». Page 238 distinguishes the two sides of the poet’s descent.  [Edition, p. 235](https://shamela.ws/book/37488/234) · [Edition, p. 236](https://shamela.ws/book/37488/235) · [Edition, p. 237](https://shamela.ws/book/37488/236) · [Edition, p. 238](https://shamela.ws/book/37488/237) · [Edition, p. 239](https://shamela.ws/book/37488/238)
+
+### From Khazaza to the horses, 73–89
+
+Al-Tabrizi compares the darkened skin to «صدأ الحديد» and records both the brightness of a pool and the wind-made lines («إذا ضربته الرياح فصارت له طرائق») at p. 243. P. 244 gives recovered mounts and also «المختارة» for the horses called naqāʾidh.  [Edition, p. 240](https://shamela.ws/book/37488/239) · [Edition, p. 241](https://shamela.ws/book/37488/240) · [Edition, p. 242](https://shamela.ws/book/37488/241) · [Edition, p. 243](https://shamela.ws/book/37488/242) · [Edition, p. 244](https://shamela.ws/book/37488/243)
+
+### The women behind the riders, 90–100
+
+Al-Tabrizi p. 247 preserves «ليستلبن أبداناً وبيضاً» and explains «الأبدان: الدروع». His text speaks about the men, while the women here address them. He also records al-Mufaddal’s reservation about the verse. P. 248 defines the short sticks in 98 as the small pieces struck with a longer stick in a children’s game.  [Edition, p. 246](https://shamela.ws/book/37488/245) · [Edition, p. 247](https://shamela.ws/book/37488/246) · [Edition, p. 248](https://shamela.ws/book/37488/247)
+
+### The claims of Taghlib, 101–118
+
+Al-Tabrizi p. 245 takes a different line at 103 («ننعم على من أسرنا بالتخلية»). Pp. 248–249 record «نُسمّى ظالمين» beside «بغاة ظالمين». Ibn Hisham, II, p. 582 gives «فإن نغلب فغلابون قدماً» to Farwa ibn Musayk in verses on al-Radm.  [Edition, p. 244](https://shamela.ws/book/37488/243) · [Edition, p. 245](https://shamela.ws/book/37488/244) · [Edition, p. 248](https://shamela.ws/book/37488/247) · [Edition, p. 249](https://shamela.ws/book/37488/248) · [Edition, p. Ibn Hisham, II, 582](https://shamela.ws/book/23833/1319)

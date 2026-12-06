@@ -48,3 +48,9 @@ Release `5115845386f521d0` compares a fresh narrow Cohere cut at every occurrenc
 | 25 | 8.2 | 179.40–186.90 | راحت به يوم راحت بالهوى الإبل | راحت به يوم راحت بالهوى الإبل | Both outputs recover the departing camels «راحت به يوم راحت بالهوى الإبل». The continuation of the printed ode starts after this closing half. |
 
 Earlier verification snapshots are preserved locally. Release `664e822cdf7caa7e` flagged or marked the boundary of 1.2, 4.2, 5.2, 6.2, 7.1, 8.1.
+
+## Editorial readings
+
+The rubric reads «وكان ولده قد أشرف على الموت متشفعاً». The printed opening has «هم الأحبة إن جاروا وإن عدلوا» and later «وهل تعود لنا أيامنا الأول». On the following page he names their destination «فطاب من طيبة السهل والجبل», then asks «نرجو شفاعتك العظمى». These words give the religious setting for the eight verses of parting. [Diwan, p. 87](https://archive.org/details/0722pdf1404/page/n79/mode/1up) · [p. 88](https://archive.org/details/0722pdf1404/page/n78/mode/1up)
+
+At 7–8 «ظاعنين بقلبي … ونازلين بقلبي» leads to the heart in their litters. The repeated «راحت … يوم راحت … الإبل» gives the camels the action both times. The print has «بفؤاد» and the possessive selected for the performance remains on the card. [Diwan, p. 87, lower half](https://archive.org/details/0722pdf1404/page/n79/mode/1up) · [Digital diwan, opening](https://usul.ai/ar/t/diwan-137/230)

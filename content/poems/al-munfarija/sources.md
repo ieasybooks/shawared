@@ -79,3 +79,11 @@ Release `f3d8f6e4532f15db` had 19 flagged occurrences in the same 76 cues and th
 ## Intervals between cues
 
 The independent review found no candidate intervals. The full recordings pass directly from printed 19 to printed 22, and the closing prayer ends with the clouds of printed 40. [Gap windows and both transcripts](../../../media/work/GtJkXRHlDxg/gap-review/50a4e627acc89fbf/gaps.json)
+
+## Bilingual editorial review
+
+Al-Subki names al-Qurashi («وهو صاحب القصيدة»), then quotes Ibn al-Misri attributing it to Ibn al-Nahwi. Al-Ansari reports both. The existing close and the thirty-eight-verse count stand. [Al-Subki VIII, p. 56](https://shamela.ws/book/6739/2734) · [p. 60](https://shamela.ws/book/6739/2738) · [Al-Ansari, p. 39](https://shamela.ws/book/6167/1)
+
+At 6 al-Ansari compares the flood to «واد فيه ماء ملأه وارتفع على جوانبه». At 9 his contrast is «معايشهم في الدنيا ... وعواقبهم في الآخرة» and he pictures each walking towards its recipient. At 20 the omitted verse begins «من يخطب حور الخلد بها». Al-Ansari explains «ترضاه» with «بأن تراه مقبولاً أي مثاباً عليه», with tomorrow as judgement day. At 24 he sets «وهذا للمقربين» beside «وهو للأبرار», then says the addressee enjoys both. [Al-Ansari, p. 55](https://shamela.ws/book/6167/16) · [p. 61](https://shamela.ws/book/6167/22) · [Al-Subki VIII, p. 58](https://shamela.ws/book/6739/2736) · [Al-Ansari, p. 89](https://shamela.ws/book/6167/50) · [p. 96](https://shamela.ws/book/6167/57)
+
+At 27 al-Ansari prints «خيار الخلق وفي نسخة الناس». At 28 he identifies the dust with «وسوسة الشيطان وهوى النفس». At 29 the landmark stands for «الدليل الواضح المفيد للعلم والعمل أو للشيخ المفيد لذلك». At 31 he gives both «أدلة العلم وأسباب العمل» and «الحوراء راضية مسرورة بزوجها». At 32 «إلا من أذن له في حل عراها» explains who may look inside the bag. At 36 he gives a tribal name with the printed vowels, then a different vocalisation for weariness after walking or work. [Al-Ansari, p. 104](https://shamela.ws/book/6167/65) · [p. 107](https://shamela.ws/book/6167/68) · [p. 109](https://shamela.ws/book/6167/70) · [p. 114](https://shamela.ws/book/6167/75) · [p. 116](https://shamela.ws/book/6167/77) · [pp. 127–128](https://shamela.ws/book/6167/89)

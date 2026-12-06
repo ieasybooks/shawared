@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "My Eye, Let Your Tears Stream Down",
-  "intro": "Ibn Sa'd transmits this lament for Muhammad under Hassan ibn Thabit’s name on the authority of Abu Amr al-Shaybani. The collected diwan also preserves al-Adawi’s verdict that the poem was fabricated. The speaker begs his eyes for tears until he imagines men hauling water from a well. Only then does he name the man he mourns and recall what a hungry person or a captive could expect from him.",
+  "intro": "The mourner calls for tears until he can picture water drawers handing each other a brimming bucket. Then he names the Prophet Muhammad and remembers him feeding people in famine and setting captives free. Ibn Sa'd transmits the elegy under Hassan ibn Thabit’s name. Hassan’s diwan also records al-Adawi’s judgement that it was falsely attributed.",
   "abyat": {
     "1": {
       "translation": [
         "My eye, let your tears stream down.",
         "Never tire of pouring them out or crying aloud."
       ],
-      "sharh": "He asks the eye to be generous with something it could withhold. Mourning is audible as well as visible in the two things he asks it to sustain."
+      "sharh": "He asks his eye to give freely. He wants both the stream of tears and the cry that goes with it."
     },
     "2": {
       "translation": [
-        "You two, give me more than promises of tears from today.",
-        "I am bereaved. I have no heart to forget."
+        "You two, do not promise me tears after today.",
+        "I am bereaved, and grief has not left me."
       ],
-      "sharh": "The address changes from one eye to both. The two are treated as people whose promise to help is of little use until they actually give."
+      "sharh": "Now he speaks to both eyes. A promise of tears will hardly do for someone still in the grip of grief."
     },
     "3": {
       "translation": [
@@ -32,70 +32,70 @@
         "Pour down my chest in four streams.",
         "Here inside my ribs a burning thought keeps stirring."
       ],
-      "sharh": "He imagines four streams running down his chest. Their number conveys the flood he needs against a grief he feels as heat inside his ribs."
+      "sharh": "He calls for four streams on his chest, as if that much water could cool the grief burning under his ribs."
     },
     "5": {
       "translation": [
         "Pour like a waterskin, like water from a great bucket",
         "passed from one water drawer to the next."
       ],
-      "sharh": "The imagined supply of tears now takes the labour of a well. One water carrier hands the load on to another so the stream keeps coming."
+      "sharh": "The supply of tears he wants would take the work of a well. One man passes the water to another to keep it pouring."
     },
     "6": {
       "translation": [
         "For our Messenger, pure at the springs of his being,",
         "generous by nature, chaste, never rash."
       ],
-      "sharh": "The long appeal to the eyes finally names its object. The image of pure sources passes into the daily qualities by which people knew the Messenger."
+      "sharh": "Only now does he say whom the tears are for. The clean spring in his praise of the Messenger gives way to the qualities people knew in him."
     },
     "7": {
       "translation": [
         "He defended what he held dear, strode through the noonday heat, freed",
         "the captives. Generous, noble, exalted."
       ],
-      "sharh": "Each virtue involves doing something for someone else. The Arabic word for a man who repeatedly sets captives free runs across the division between the halves."
+      "sharh": "The mourner remembers the Prophet taking up obligations in person, enduring the noonday heat and setting prisoners free."
     },
     "8": {
       "translation": [
         "He won honour, gave people food in famine,",
         "gave away powerful, swift camels of the Idi stock."
       ],
-      "sharh": "Feeding others shows its worth in a food shortage. The second gift is a valuable riding camel, an animal the giver himself would have every reason to keep."
+      "sharh": "A meal is a gift anyone would value in a famine. The she-camel he gives away is valuable in her own right, strong and fast."
     },
     "9": {
       "translation": [
         "Clean in what he earned, unstinting in his gifts,",
         "best of creation, open-handed, never hanging back."
       ],
-      "sharh": "The two halves of his dealings with wealth meet here, how he came by it and how freely it left his hands. Generosity is paired with readiness to act."
+      "sharh": "His earnings were honourable and his gifts unstinting. The mourner remembers someone as ready to act as to give."
     },
     "10": {
       "translation": [
         "His firesticks struck sparks. He led the horses",
         "on the day of pursuit, when great logs fed the flames."
       ],
-      "sharh": "A firestick that readily yields a spark suggests a man who answers hopes placed in him. By the second half the fire is war itself, fed with whole logs."
+      "sharh": "First comes a firestick that gives a spark to whoever needs it. Then the fire is the blaze of war, and he leads the horses towards it."
     },
     "11": {
       "translation": [
         "I claim no right to commend any mortal before the Merciful.",
         "The knowledge of you lies with the One on high."
       ],
-      "sharh": "Having praised the dead man in public terms, he draws a limit around his own judgement. For a moment he addresses the Messenger directly."
+      "sharh": "For the first time he speaks to the Messenger himself. He can tell what people knew of him and leaves the final judgement to God."
     },
     "12": {
       "translation": [
         "I see time and its passing days bereave me",
         "of good people, and I am left to live at ease."
       ],
-      "sharh": "The sting lies in the survivor’s apparent good fortune. Ordinary ease feels out of place when time keeps taking away the people who made life good."
+      "sharh": "He watches good people die and finds his own continuing ease almost unbearable. The diwan puts that unease in the form of a question."
     },
     "13": {
       "translation": [
-        "My eye, weep for God’s Messenger when God himself",
-        "is named. How faithfully he stood watch and took charge."
+        "My eye, weep for God’s Messenger whenever God himself",
+        "is named. How well he discharged his trust."
       ],
-      "sharh": "The address to the eye returns. Each mention of God gives the listener a fresh occasion to remember the Messenger and the charge he carried out."
+      "sharh": "He returns to the eye he called on at the outset. Each mention of God brings back the Messenger and the charge he fulfilled."
     }
   },
   "words": {
@@ -121,7 +121,7 @@
       "word": "تَعِدانِيَ",
       "head": "وَعَدَ",
       "root": "و ع د",
-      "meaning": "A request to the two eyes to do more than promise tears. Ibn Sa'd transmits a plea that their tears never run out."
+      "meaning": "Do not merely promise me tears. In Ibn Sa'd’s version he asks that their tears never run dry."
     },
     "2.2.5": {
       "word": "بِالسّالي",
@@ -195,7 +195,7 @@
       "word": "العُناةِ",
       "head": "عانٍ",
       "root": "ع ن و",
-      "meaning": "A captive. The preceding word for someone who repeatedly frees captives is divided between the two halves."
+      "meaning": "Captives. The word before it describes someone who repeatedly secures their freedom."
     },
     "8.1.4": {
       "word": "مَسغَبَةٍ",
@@ -206,7 +206,7 @@
     "8.2.2": {
       "word": "عيدِيَّةٍ",
       "head": "عيدِيَّة",
-      "meaning": "An Idi camel, of a much-prized stock. Ibn Sa'd transmits a different word."
+      "meaning": "Idi, a prized breed of camel. Ibn Sa'd prints the alternative word «عانية»."
     },
     "8.2.3": {
       "word": "وَجَناءَ",
@@ -259,13 +259,17 @@
       "word": "القائِمُ",
       "head": "قائِم",
       "root": "ق و م",
-      "meaning": "Someone who takes up a responsibility and fulfils it. Ibn Sa'd reads “the leader”."
+      "meaning": "One who fulfils the charge given him. Ibn Sa'd reads “the leader”."
     },
     "1.2.2": {
       "word": "تَمَلِّنَّ",
       "head": "مَلَّ",
       "root": "م ل ل",
-      "meaning": "Grow weary. The singer is still addressing one eye. The feminine ending is heard here only as a short vowel before the emphatic suffix."
+      "meaning": "Never grow weary. He is speaking to one eye."
+    },
+    "12.1.1": {
+      "word": "إِنّي",
+      "meaning": "Ibn Sa'd also has the mourner say what he sees. The diwan begins “How can I”, making his unease a question."
     }
   }
 }

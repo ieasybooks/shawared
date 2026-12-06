@@ -52,3 +52,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 23.2 · 429.68 s | «عل امرا» → «علمر ام» «تلقاه» → «تلقاهم» | Wider clip recovers the edited half. |
 | 25.2 · 463.62 s | «مصلاه» → «مصلاهم» | Wider clip recovers the edited half. |
 | 27.1 · 491.76 s | «لاهم» → «اللهم» | See the scored readings above. |
+
+## Reading notes
+
+Ghunaym’s heading dates the poem to 15 April 1935. His note says «أنشئت في استقبال العام الهجري». On p. 78 «والذكرى مؤرقة» makes memory the cause of wakefulness. On p. 79 n. 3 he calls Islamic civilisation «حلقة الاتصال بين الحضارة اليونانية القديمة وبين الحضارة الأوربية الحديثة». The line «إذا رأى ولد الموتور آخاه» names a wronged man’s son. On p. 80 n. 4 the poet identifies Damascus’s mosque, «يريد بالمسجد المسجد الأموي». P. 82 prints «راع … يرعى بنيه وعين الله ترعاه». [Author’s collection, pp. 78–82](https://mc.dlib.nyu.edu/files/books/aub_aco002001/aub_aco002001_lo.pdf#page=82)

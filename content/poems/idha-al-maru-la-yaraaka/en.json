@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "If someone only makes a show of caring for you",
-  "intro": "These seven bayts circulate under al-Shafi'i’s name. Ahmad al-Hashimi includes them in the section on companionship in his literary anthology Jawahir al-adab. They begin with the everyday difficulty of caring for someone whose affection is all for show. By the close the test is what a friend does with old promises and private confidences once the warmth has gone.",
+  "intro": "These verses circulate under al-Shafi'i’s name. Ahmad al-Hashimi includes them in the chapter on companionship in his literary anthology Jawahir al-adab. They begin with someone who has to force himself to show affection and end with a friend who keeps his promises and treats you fairly. In between comes a betrayal anyone can recognise, when a friend disowns years of closeness and gives away yesterday’s secret.",
   "abyat": {
     "1": {
       "translation": [
         "If someone only makes a show of caring for you,",
         "let him go, and do not spend long regretting him."
       ],
-      "sharh": "A friend goes through the motions of caring. The speaker advises the person on the receiving end to let him go and spare himself a long regret."
+      "sharh": "When every sign of affection from a friend seems forced, the speaker advises letting him go and sparing yourself a long regret."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "Not everyone you love loves you back.",
         "Nor is everyone you have befriended sincere towards you."
       ],
-      "sharh": "Love does not oblige the other person to feel it. The second half applies the same observation to sincerity between friends."
+      "sharh": "Some friends return the affection you offer and some do not. In the second half the same root for being sincere is heard on both sides of the friendship."
     },
     "4": {
       "translation": [
@@ -39,7 +39,7 @@
         "There is no good in an intimate who betrays his friend",
         "and meets him coldly after their days of affection."
       ],
-      "sharh": "The wrongdoing now concerns an established bond. Meeting again is the painful test, since an encounter that once expressed affection now displays coldness."
+      "sharh": "The hurt lies in meeting him again. The same friend who once greeted him warmly now greets him coldly."
     },
     "6": {
       "translation": [
@@ -50,8 +50,8 @@
     },
     "7": {
       "translation": [
-        "Farewell to the world, if it has no",
-        "true friend, faithful to a promise and fair."
+        "Farewell to the world, if it holds no",
+        "truthful friend who keeps his word and deals fairly."
       ],
       "sharh": "The farewell is conditional. The nearly repeated sounds of the words for friend, truthful and true to a promise bind the closing list of qualities together."
     }
@@ -68,12 +68,6 @@
       "head": "تَكَلُّف",
       "root": "ك ل ف",
       "meaning": "Straining to display a feeling that does not come naturally."
-    },
-    "1.2.1": {
-      "word": "فَدَعهُ",
-      "head": "دَع",
-      "root": "و د ع",
-      "meaning": "Let him go. The pronoun refers to the reluctant friend."
     },
     "2.1.3": {
       "word": "أَبدالٌ",
@@ -106,11 +100,6 @@
     "6.1.4-5": {
       "word": "تَقادَمَ عَهدُهُ",
       "meaning": "“Whose time has grown old” means the shared life lies far in the past."
-    },
-    "6.2.6": {
-      "word": "خَفا",
-      "root": "خ ف ي",
-      "meaning": "To remain hidden, here of a confidence."
     },
     "7.1.1-3": {
       "word": "سَلامٌ عَلى الدُّنيا",

@@ -69,3 +69,11 @@ The gap audit examined these intervals for further words or repeated halves. The
 | 5.1 | 5.2 | 50.28–51.70 |
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/2jy7e7okb04/releases/ac7e024139f2ec88/`.
+
+### Bilingual review, verses 1–16
+
+Abd al-Hamid pp. 208–209 explains «لم تضرب على البهم» as the wrist’s freedom from herding work, and «بنت» as «بعدت وفارقت». At 15 the two feminine endings «بنتِ كدّرتِ» make Hind the agent in both verbs. Verse 16 changes back to reported speech in the plural «زعمت … بنا … لنا». At 6 al-Jahiz p. 501 independently quotes the earring as the sign of her long neck.
+
+[Scan n121](https://archive.org/details/ibnabirbea3h/page/n121/mode/1up) · [Scan n122](https://archive.org/details/ibnabirbea3h/page/n122/mode/1up) · [Scan n314](https://archive.org/details/3551pdf_202001/page/n314/mode/1up) · [al-Jahiz p. 501](https://shamela.ws/book/10538/491)
+
+At 4 the brightness of Hind’s face under the curtain gives rise to both comparisons. Abd al-Hamid p. 208 n. 1 explains the church and the curtain.

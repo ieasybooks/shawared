@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Lamiyyat al-Arab",
-  "intro": "Lamiyyat al-Arab is traditionally attributed to al-Shanfara, although Abu Ali al-Qali reports Ibn Durayd's attribution to Khalaf al-Ahmar; this edition leaves that dispute open. Its speaker breaks with his kin, finds companions among wild animals, and defines himself through hunger, solitude and exposure to cold and heat. Discretion and self-restraint coexist with a raid that leaves women widowed and children orphaned. Osama al-Nahari recites all 68 bayts in the commentaries' order, with notes identifying differences between his reading and theirs.",
+  "intro": "The poem is traditionally attributed to al-Shanfara. Abu Ali al-Qali reports that Ibn Durayd ascribed it to Khalaf al-Ahmar. Its speaker tells his kinsmen he has found another family in the wilderness, a wolf, a leopard and a hyena. He knows the hunger of wolves, beats sandgrouse to the water and returns from a raid that leaves widows and orphans. At dusk the mountain goats settle around him as if he were one of their own.",
   "abyat": {
     "1": {
       "translation": [
@@ -29,8 +29,8 @@
     },
     "4": {
       "translation": [
-        "By your life, the earth is never too narrow",
-        "for one travelling in hope or fear, with sense."
+        "By your life, the earth has room enough",
+        "for someone with sense who travels by night in hope or fear."
       ],
       "sharh": "An intelligent traveller can find a route whether pursuing something desirable or escaping danger. Hope and fear name the two motives for setting out."
     },
@@ -95,7 +95,7 @@
         "When the arrow slips from her, she moans",
         "like a bereaved mother, keening and wailing."
       ],
-      "sharh": "The departing arrow draws a mourning cry from the bow. The recording's “bereaved mother” makes explicit the loss suggested by the commentaries' alternative reading."
+      "sharh": "As the arrow leaves, the bow sounds like a mother crying for her lost child. Even the variant word in the commentaries suggested a bereaved mother to Ibn Zakur."
     },
     "14": {
       "translation": [
@@ -144,7 +144,7 @@
         "When flinty ground meets my hoof-like feet,",
         "sparks and splintered stones fly from it."
       ],
-      "sharh": "His feet acquire the toughness of hooves. The boast reverses ordinary vulnerability: stones break under him rather than breaking his stride."
+      "sharh": "He imagines his own feet so tough that the flint they strike throws off sparks and splinters. Ibn Zakur reads this as a boast about his camel’s feet."
     },
     "21": {
       "translation": [
@@ -249,21 +249,21 @@
         "It turns back; they hurry back, each",
         "restrained despite the hardship it conceals."
       ],
-      "sharh": "They disperse without advertising the full intensity of their hunger. Their restraint mirrors the speaker's own ideal of suffering without surrendering composure."
+      "sharh": "The wolf turns back and the others hurry off too. Each conceals its hunger and shows restraint in searching for food."
     },
     "36": {
       "translation": [
         "The dusky sandgrouse drink what I leave, after",
         "their night journey to water, their sides rattling."
       ],
-      "sharh": "He reaches water before the sandgrouse, birds associated with finding it swiftly. Their rattling flight sharpens the contrast between their haste and his effortless lead."
+      "sharh": "The sandgrouse had flown by night to reach the water in the morning. He got there first, so the birds drink what he left behind."
     },
     "37": {
       "translation": [
         "I resolved; so did they; we raced; they lowered their wings,",
         "and I pressed ahead without haste."
       ],
-      "sharh": "The birds lower their wings as he moves ahead without apparent haste. The translation follows the recording's “one drawing apart”; the commentaries instead name a forerunner to the water."
+      "sharh": "They race for the water. As the birds lower their wings to land, he pulls ahead at what he claims is an unhurried pace."
     },
     "38": {
       "translation": [
@@ -319,7 +319,7 @@
         "A fugitive: his offences gamble for his flesh;",
         "his slain body goes to whichever is destined first."
       ],
-      "sharh": "His offences stand for the avengers pursuing him, imagined as gamblers for his carcass. The edited reading means “is destined”; the note identifies the recording's apparent consonant error."
+      "sharh": "Those who want his blood have rival claims on him. He pictures them casting lots for his flesh as if he were already a slaughtered animal."
     },
     "46": {
       "translation": [
@@ -354,7 +354,7 @@
         "I am patience's ally, wearing its garment",
         "over a sim'-like heart, and acting with resolve."
       ],
-      "sharh": "Patience clothes a fierce heart, while resolution directs action. The combination answers the previous verse's apparently vulnerable figure."
+      "sharh": "He wears patience like a coat over the heart of a fierce creature from Arab lore. His courage, he tells the woman, goes with sound judgement."
     },
     "51": {
       "translation": [
@@ -389,7 +389,7 @@
         "I press through darkness and drizzle; my companions are",
         "hunger's fire, bitter cold, rancour and trembling."
       ],
-      "sharh": "His companions are now bodily distress and hostile feeling. The recording gives “rancour”; the commentaries have “fear”, an alternative identified in the word note."
+      "sharh": "In the darkness and drizzle his only companions are burning hunger, cold, anger and a fit of shivering. The commentaries give him fear in place of anger."
     },
     "56": {
       "translation": [
@@ -424,7 +424,7 @@
         "“If you are jinn, what a terrible night visitor;",
         "if human, humans do not act like this.”"
       ],
-      "sharh": "Their final words address the unknown attacker as something almost beyond human explanation. The recorded second-person verbs make this an imagined address, rather than a settled identification."
+      "sharh": "They imagine speaking to the visitor himself. They can scarcely credit a human with what he did, and even among the jinn he would be formidable."
     },
     "61": {
       "translation": [
@@ -442,8 +442,8 @@
     },
     "63": {
       "translation": [
-        "and abundant hair: when the wind blows upon it,",
-        "it lifts matted locks from uncombed shoulders."
+        "and my long hair. When the wind blows on it,",
+        "matted locks lift away from my sides, uncombed."
       ],
       "sharh": "His long hair becomes another scant covering. Wind lifts its matted locks, recalling his earlier rejection of carefully groomed comfort."
     },
@@ -550,7 +550,7 @@
     },
     "4.1.2-4": {
       "word": "ما في الأَرضِ",
-      "meaning": "The recording and al-Zamakhshari's appendix use “in the earth”; the other two texts use an alternative preposition with the same sense."
+      "meaning": "There is room in the world for the traveller. A variant uses another preposition with the same sense."
     },
     "4.2.1": {
       "word": "سَرى",
@@ -602,7 +602,7 @@
     "6.1.2": {
       "word": "الأَهلُ",
       "root": "أ ه ل",
-      "meaning": "Kin or trusted companions. The recording follows al-Ukbari and the printed appendix in both this noun and “divulged”, against Ibn Zakur's alternatives."
+      "meaning": "Kin, the companions he treats as family. Ibn Zakur has “the clan”."
     },
     "6.1.4-5": {
       "word": "مُستَودَعُ السِّرِّ",
@@ -648,7 +648,7 @@
     },
     "7.2.3-4": {
       "word": "أولى الطَّرائِدِ",
-      "meaning": "The first quarry to appear. The word “first” is supported by alignment and independent transcription despite its omission in one full transcript."
+      "meaning": "The first quarry to come into sight."
     },
     "7.2.5": {
       "word": "أَبسَلُ",
@@ -772,7 +772,7 @@
       "word": "ثَكلى",
       "head": "ثَكلى",
       "root": "ث ك ل",
-      "meaning": "A mother bereaved of her child. Both full transcripts and the acoustic comparison support this reading; the three commentaries have “hurried”, describing her lament."
+      "meaning": "A mother who has lost her child. The commentaries read ajla. Al-Ukbari takes it as “hurrying”, Ibn Zakur as “distraught at the loss of her child”."
     },
     "13.2.3": {
       "word": "تَرِنُّ",
@@ -826,7 +826,7 @@
       "word": "جُبَّإٍ",
       "head": "جُبَّأ",
       "root": "ج ب أ",
-      "meaning": "A coward. The recording supports the short form explained by Ibn Zakur; the other texts write a form with a long vowel."
+      "meaning": "A coward. The word also occurs with a long final vowel."
     },
     "15.1.3": {
       "word": "أَكهى",
@@ -914,7 +914,7 @@
       "word": "أَلَفٍّ",
       "head": "أَلَفّ",
       "root": "ل ف ف",
-      "meaning": "Clumsy and incapable of meeting his obligations. Ibn Zakur specifies the doubled final consonant; the vowel evidence supports the form printed here."
+      "meaning": "Clumsy and incapable of doing what falls to him."
     },
     "18.2.4": {
       "word": "رُعتَهُ",
@@ -1022,7 +1022,7 @@
       "word": "يَرى",
       "head": "رَأى",
       "root": "ر أ ي",
-      "meaning": "Regards or reckons. It is active, with “a man” in the next half as its subject, supported by al-Ukbari's syntax and the vowel evidence."
+      "meaning": "Believes, here of a man who thinks his generosity gives him a claim on someone."
     },
     "22.2.3": {
       "word": "الطَّولِ",
@@ -1040,7 +1040,7 @@
       "word": "الذّامِ",
       "head": "ذام",
       "root": "ذ ي م",
-      "meaning": "Disgrace or reproach. The retained form has a long vowel in the witnesses; the acoustic scorer cannot reliably distinguish it from the shorter alternative."
+      "meaning": "Disgrace or blame. A shorter form of the word has much the same sense."
     },
     "23.1.5": {
       "word": "يُلفَ",
@@ -1234,7 +1234,7 @@
       "word": "أَرساهُنَّ",
       "head": "أَرسى",
       "root": "ر س و",
-      "meaning": "Planted or fixed the sticks. The recording agrees with Ibn Zakur against the other witnesses' verb meaning “cast down”."
+      "meaning": "Planted the sticks. Another reading means “cast them down”."
     },
     "30.2.3": {
       "word": "سامٍ",
@@ -1360,7 +1360,7 @@
       "word": "نَكَظٍ",
       "head": "نَكَظ",
       "root": "ن ك ظ",
-      "meaning": "Hardship and exhaustion. The commentaries' consonant is retained; transcriptions prefer a different emphatic consonant, and the independent trace remains unclear."
+      "meaning": "Hardship and exhaustion, here the strain of hunger."
     },
     "35.2.4": {
       "word": "يُكاتِمُ",
@@ -1378,7 +1378,7 @@
       "word": "أَسآري",
       "head": "أَسآر",
       "root": "س أ ر",
-      "meaning": "What remains after I drink. The possessive ending is supported by alignment and phonemes and establishes his precedence; Ibn Zakur ultimately corrects his earlier alternative explanation to this one."
+      "meaning": "What I left of the water after drinking. The sandgrouse arrive after him."
     },
     "36.1.3": {
       "word": "القَطا",
@@ -1432,7 +1432,7 @@
       "word": "فارِقٌ",
       "head": "فارِق",
       "root": "ف ر ق",
-      "meaning": "One drawing apart, understood here as pulling ahead. The transcripts and phoneme trace support the recording's q; all three commentaries have farit, “a forerunner to water”."
+      "meaning": "One who draws away, here pulling ahead of the birds. The commentaries have farit, someone sent on ahead to water."
     },
     "37.2.4": {
       "word": "مُتَمَهِّلُ",
@@ -1534,12 +1534,12 @@
       "word": "مَرَّت",
       "head": "مَرَّ",
       "root": "م ر ر",
-      "meaning": "Passed on. The recording agrees with al-Ukbari and the printed appendix; Ibn Zakur's text has “turned away”."
+      "meaning": "Passed on after drinking. Ibn Zakur reads “turned away”."
     },
     "41.2.5": {
       "word": "أُحاظَةَ",
       "head": "أُحاظَة",
-      "meaning": "Uhaza: a place in Yemen. The wider transcript recovers the commentaries' name; other acoustic evidence does not clearly separate its emphatic consonant from d."
+      "meaning": "Uhaza, a place in Yemen from which the riders come."
     },
     "41.2.6": {
       "word": "مُجفِلُ",
@@ -1557,7 +1557,7 @@
       "word": "تُنبيهِ",
       "head": "أَنبى",
       "root": "ن ب و",
-      "meaning": "Lift or keep it from lying flush with the ground. The phoneme trace supports b, as in al-Ukbari and the scan, against Ibn Zakur's alternative verb."
+      "meaning": "Lift it clear of the ground. Another reading means “hold it away”."
     },
     "42.2.3": {
       "word": "سَناسِنُ",
@@ -1657,7 +1657,7 @@
       "word": "حِثاثاً",
       "head": "حِثاث",
       "root": "ح ث ث",
-      "meaning": "Swiftly in al-Ukbari's explanation; Ibn Zakur takes it as a brief closing of the eyes. The recorded vowel supports the form printed here."
+      "meaning": "Swiftly, in al-Ukbari’s reading. Ibn Zakur understands a brief closing of the eyes."
     },
     "46.2.4": {
       "word": "تَتَغَلغَلُ",
@@ -1675,7 +1675,7 @@
       "word": "عِياداً",
       "head": "عِياد",
       "root": "ع و د",
-      "meaning": "Repeated visiting. The recording agrees with al-Zamakhshari's appendix; the other texts use a different grammatical construction for the same fever image."
+      "meaning": "Repeated visits, as a recurring fever comes back to the sufferer."
     },
     "47.2.2-3": {
       "word": "كَحُمّى الرِّبعِ",
@@ -1746,7 +1746,7 @@
     "50.2.4": {
       "word": "السِّمعِ",
       "head": "سِمع",
-      "meaning": "Sim': a fierce, swift animal described in the old lexicons as a wolf–hyena offspring. This is traditional lore, not a zoological claim."
+      "meaning": "Sim’, a creature of Arab lore famed for daring and speed, described as the offspring of a wolf and a hyena."
     },
     "50.2.5": {
       "word": "وَالحَزمَ",
@@ -1816,7 +1816,7 @@
       "word": "أَنمُلُ",
       "head": "نَمَلَ",
       "root": "ن م ل",
-      "meaning": "I carry tales, spreading words to cause discord. The u vowel is supported by the independent phonemes, Ibn Zakur's vocalisation and the lexicon's three-letter verb."
+      "meaning": "I carry tales from one person to another to set them at odds."
     },
     "54.1.2": {
       "word": "نَحسٍ",
@@ -1838,7 +1838,7 @@
     },
     "54.2.2": {
       "word": "اللّاتي",
-      "meaning": "“Which”: the recorded plural relative form agrees with Ibn Zakur against the other witnesses' alternative form."
+      "meaning": "Which, referring to the arrows. A variant uses another form of the same relative pronoun."
     },
     "54.2.4": {
       "word": "يَتَنَبَّلُ",
@@ -1880,7 +1880,7 @@
       "word": "وَوَحرٌ",
       "head": "وَحر",
       "root": "و ح ر",
-      "meaning": "Rancour or pent-up anger, a dictionary-attested form. The transcripts consistently give this reading, against the commentaries' wajr, “fear”; the independent consonant trace is less decisive."
+      "meaning": "Rancour or pent-up anger. The commentaries read wajr, meaning fear."
     },
     "55.2.4": {
       "word": "وَأَفكَلُ",
@@ -1898,13 +1898,13 @@
       "word": "وِلدَةً",
       "head": "وِلدَة",
       "root": "و ل د",
-      "meaning": "Children. The recording uses w, while the written texts have a recognised form beginning with a glottal stop; al-Ukbari explains both."
+      "meaning": "Children. Another form of the same plural begins with a glottal stop."
     },
     "56.2.3": {
       "word": "أَبدأتُ",
       "head": "أَبدأَ",
       "root": "ب د أ",
-      "meaning": "Set out or began, from the four-letter verb abda'a. He returns as safely as he began; the consonant cluster is regular."
+      "meaning": "I set out. He returns as he left earlier that night."
     },
     "56.2.5": {
       "word": "أَليَلُ",
@@ -1958,7 +1958,7 @@
       "word": "تَكُ",
       "head": "كانَ",
       "root": "ك و ن",
-      "meaning": "A shortened form of “you are”. The recording and printed appendix use second person; the other two commentaries have “he is”."
+      "meaning": "You are. They speak as though the visitor could hear them. A variant has “he is”."
     },
     "60.1.5": {
       "word": "لَأَبرَحَ",
@@ -2156,7 +2156,7 @@
       "word": "وَيَركُدنَ",
       "head": "رَكَدَ",
       "root": "ر ك د",
-      "meaning": "Settle and rest. The wider transcript and phonemes support d; one full transcript instead gives “run”, a different action."
+      "meaning": "Settle down to rest, here around him in the evening."
     },
     "68.1.2": {
       "word": "بِالآصالِ",

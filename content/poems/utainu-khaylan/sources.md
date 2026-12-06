@@ -45,3 +45,9 @@ The final narrow Cohere pass reports 12 differences among 82 halves. Each row co
 | 40.1 | وإن التسماء | وإني إلتسما | The full Cohere pass separates «وإن نلت السماء». At 370.28–370.88 s the original preserves l-t-a followed by the two s sounds of the next word. The conditional variant is documented above. |
 
 The narrow edge pass adds «لو» before 41.1. The end of 40.2 is «يوجب القدر», and both full passes continue directly «أزالت بك الأيام». The source caption and the aligned opening of the last bayt confirm that transition. There is no extra conditional clause or repeated half at this point. [Closing verse](https://www.youtube.com/watch?v=9rn8KLl9EF8&t=378s) · [Al-Wahidi, p. 147](https://shamela.ws/book/754/147)
+
+## Notes on the explanations
+
+The two neighbours at 5 are soul and body, whose shared home is the span of a life. At 8 Muʿjiz likens the resounding noise to «صوت البحار» heard when a finger closes the ear. [Muʿjiz, p. 162](https://shamela.ws/book/753/162) · [Al-Wahidi, p. 144](https://shamela.ws/book/754/144).
+
+At 29 the poet sees a gift purse in the swollen sting, «فشبه ورم اللسعة بصرة». At 33 Muʿjiz transmits «قلت على الخطاب» and «على الإخبار عن النفس», preferring the first person. [Muʿjiz, p. 164](https://shamela.ws/book/753/164) · [Muʿjiz, p. 165](https://shamela.ws/book/753/165).

@@ -45,3 +45,9 @@ Both performances of the cloud-prayer favour مَثواكَ (by 1.69 and 2.78) a
 On the re-cut halves, the independent Cohere transcript supplies the vowels on أَنَّكَ مُتَّ at 14.1 and وَزُلْتَ وَلَمْ تَرَى at 15.1. It gives masculine مَثْوَاكَ on the first closing bayt and masculine كَفِّكَ on both performances, although it lengthens the first vowel of كفك on the repeat. It also gives ذِكْرُنَاهُ explicitly at 12.2. The complete transcripts agree on the underlying words, while the re-cut clips and the local acoustic measurements distinguish the vowels.
 
 The final comparison flags five of the 34 clips, with eight differences across 153 words. The extended cuts now pass at 2.1, 12.2, 13.1, 14.2, 15.2 and on the first performance of 16.1. On the remaining flags the wider Audar pass still hears «اللالي» at 2.2, restores «تكسرت» at 6.2 and gives the initial «أطاب» at 14.1. At 5.1 it recovers الدهر and حتّى but substitutes الأرزاق for الأرزاء. The complete Cohere transcript preserves the printed opening. On the repeat of 16.1 both short models misdivide «سقى مثواك». The first take and both occurrences in the complete Cohere transcript preserve the distinct words.
+
+## Notes on the explanations
+
+Ibn al-Iflili reads «لمنازلة الأعداء» at 1, the preparation for an opponent that death never offers. On the arrowheads at 5–6 he writes «لتزاحمها فيه وتكاثرها عليه», and at 7 the poet has found no benefit in distress. [Ibn al-Iflili, I, pp. 184–186](https://shamela.ws/book/37065/28) · [Arrowheads and verse 7](https://shamela.ws/book/37065/30).
+
+At 12 the pronoun of remembrance attaches to the grammatically masculine person, the mother whose face was blessed at 10. Her body wears away but «ذِكر كرمه جديد». The cloud at the recording's close is asked to match «نوال كفك في العطاء». [Ibn al-Iflili, I, p. 187](https://shamela.ws/book/37065/31) · [Ibn al-Iflili, I, p. 188](https://shamela.ws/book/37065/32).

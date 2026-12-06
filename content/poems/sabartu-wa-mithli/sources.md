@@ -49,3 +49,11 @@ The table gives the raw CTC scores of the equal-word alternatives. It uses the m
 | 9.2.4–5 | 88.28–90.96 | والقنا تتكسّر −25.85 · والقناة تكسّر −34.68 · والقنا تكسّر −23.43 | The full written form is 8.83 ahead of the transcribers’ «القناة تكسّر». Shortening the two consecutive tāʾs gives only 2.42 over the full form. Both witnesses and the caption give plural lances breaking, «القنا تتكسّر». |
 | 10.1.5 | 93.38–94.88 | الكريهة −14.66 · الكريهات −14.66 | The singular, “battle”, receives exactly the plural’s score in liaison. |
 | 13.2.3 | 127.84–129.48 | والأسنّة −25.97 · والأسنّات −25.97 · والأسنان −27.32 | The first two are acoustically tied, and the “teeth” candidate is 1.35 lower. The bleeding spearheads in the full witnesses establish the word. |
+
+### Bilingual editorial review, verses 1–17
+
+Mardam p. 131 gives the attack at Khusaf, «فهرب من كان في القافلة … وثبت هو», then the completion of the long “when” sentence in 7. At 4 the poem supplies dust and encirclement. At 8, p. 132, «المنايا حواسر» gives deaths bare heads and «تسعر» gives the swords the work of feeding the fire. The card explains the collective singular. At 14 «سجايانا» broadens the speaker to his people. At 16 the family’s ability to restore or injure is pictured in the same bone, «يجبر العظم الكسير ويكسر».
+
+[Mardam p. 131](https://archive.org/details/20201105_20201105_2037/page/n130/mode/1up) · [Mardam p. 132](https://archive.org/details/20201105_20201105_2037/page/n131/mode/1up) · [Ibn Waki’, p. 646](https://shamela.ws/book/31373/526)
+
+At 7 «فقلّل» is the answer to the temporal condition introduced by «ولمّا رأيت» at 3. The Arabic now distinguishes the answer from the opening clause.

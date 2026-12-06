@@ -3,14 +3,14 @@
   "source": {
     "name": "Shawared commentary"
   },
-  "intro": "The Mufaddaliyyat commentary connects this ode with the battle of Darat Mawdu', where al-Husayn ibn al-Humam and his allies fought relatives who had abandoned or opposed him. An accusation against the tribe leads into horses, weapons and close combat, then returns to broken alliances and failed leadership. The ending rejects survival bought with disgrace while acknowledging the courage of an enemy he killed. This performance combines the Mufaddaliyyat’s 42-bayt sequence with two bayts also transmitted in the Hamasa, making 44; the notes distinguish the additions and differing readings.",
+  "intro": "At Darat Mawdu', al-Husayn ibn al-Humam had counted on the help of his kin. Instead he found himself fighting men he still held dear. He tells how his companions stood their ground, then names those who failed him and reminds them of their oaths. The recitation includes the forty-two verses of the Mufaddaliyyat and two more found in the Hamasa.",
   "abyat": {
     "1": {
       "translation": [
         "May God repay every branch of the tribe",
         "for the betrayal and wrongdoing at Darat Mawdu'."
       ],
-      "sharh": "He calls for his relatives to be repaid for their betrayal at the battle. The opening is an accusation: kinship has failed to bring the support it should command."
+      "sharh": "He calls on God to repay his own kinsmen for abandoning him at Darat Mawdu', where he had counted on their help."
     },
     "2": {
       "translation": [
@@ -31,21 +31,21 @@
         "When I saw that affection would not help me,",
         "and the day was dark, a day of stars,"
       ],
-      "sharh": "Old affection offers no protection, and battle makes the day seem dark enough for stars. This recognition leads into the next bayt’s answer: standing firm with swords."
+      "sharh": "The affection he counted on is of no help. So terrible is the day of battle that he imagines the sky dark enough for stars."
     },
     "5": {
       "translation": [
         "we stood firm, as steadfastness was our nature,",
         "with swords cutting hands and wrists."
       ],
-      "sharh": "They hold their ground with the endurance they claim as habitual. Severed hands and wrists make the fighting immediate and physical, completing the preceding bayt’s turn from affection to force."
+      "sharh": "He and his men stand their ground as they have always done, their swords striking hands and wrists."
     },
     "6": {
       "translation": [
         "They split the skulls of men dear to us,",
         "who had been more faithless and unjust."
       ],
-      "sharh": "The swords strike men who were dear to them. The admission of attachment makes this a bitter family conflict; he justifies the violence by saying the other side first broke faith."
+      "sharh": "It pains him that their swords strike men of their own blood. Those kinsmen, he says, were the first to break faith and do wrong."
     },
     "7": {
       "translation": [
@@ -59,7 +59,7 @@
         "If only Abu Shibl had seen our horses charge,",
         "and theirs, between al-Sitar and Azlam."
       ],
-      "sharh": "He wishes an absent man could witness the opposing cavalry charges. The named landmarks anchor the boast in a particular encounter rather than a general claim of bravery."
+      "sharh": "If only Abu Shibl had been there to see the two sides’ horses charge between al-Sitar and Azlam."
     },
     "9": {
       "translation": [
@@ -73,7 +73,7 @@
         "Our wounds do not bleed down upon our heels;",
         "they drip blood upon the fronts of our feet."
       ],
-      "sharh": "Blood falls forward because their wounds are received while facing the enemy, not fleeing. The performance inserts here a bayt also transmitted in the Hamasa, outside the main Mufaddaliyyat sequence."
+      "sharh": "Their blood drips onto their toes. That is where it falls when men take their wounds facing the enemy."
     },
     "11": {
       "translation": [
@@ -101,7 +101,7 @@
         "They tread a broken field of corpses and splintered spears,",
         "running only with painful effort."
       ],
-      "sharh": "Corpses and shattered shafts make the ground as difficult as soft, pitted earth. Their laborious progress reflects the battlefield’s obstacles, not inferior horses."
+      "sharh": "Bodies and splintered shafts make the horses stumble as though their hooves were sinking into soft, pitted ground."
     },
     "15": {
       "translation": [
@@ -122,7 +122,7 @@
         "They brandish dark shafts, Rudayna’s spears;",
         "when shaken, their points ooze blood."
       ],
-      "sharh": "The warriors carry hard, dark shafts whose working ends run with blood. The image makes every movement of a spear seem inseparable from a successful thrust."
+      "sharh": "Each time the riders shake their spears, blood seeps from the tips."
     },
     "18": {
       "translation": [
@@ -134,9 +134,9 @@
     "19": {
       "translation": [
         "But for men of Rizam ibn Malik,",
-        "and the house of Subay', or hurting you, Alqama,"
+        "and the house of Subay', and for fear of hurting you, Alqama,"
       ],
-      "sharh": "Personal ties restrain the threat that follows: he would otherwise pursue the enemy without respite. The performed genealogy is preserved, but the notes explain the commentators’ correction of Malik to Mazin."
+      "sharh": "He holds back for the sake of the men of Rizam and the house of Subay', and because he has no wish to hurt Alqama. The threat against Muharib in the next verse depends on those ties."
     },
     "20": {
       "translation": [
@@ -171,14 +171,14 @@
         "Haribat al-Baq'a’s force took its place",
         "ahead of the other hosts, at the front,"
       ],
-      "sharh": "A named clan takes the foremost position among the assembled forces. Hariba is part of its name here, not a statement that these men are running away."
+      "sharh": "Haribat al-Baq'a is the clan's name. Its men take their place at the very front of the assembled forces."
     },
     "25": {
       "translation": [
         "in a narrow battlefield strewn with broken shafts;",
         "we stood firm there, our horses drenched in blood."
       ],
-      "sharh": "The battlefield is cramped and littered with spear fragments, yet they remain. Blood soaking the horses makes the density of the fighting visible."
+      "sharh": "They hold their ground on a cramped field strewn with broken shafts, the horses beneath them drenched in blood."
     },
     "26": {
       "translation": [
@@ -199,7 +199,7 @@
         "Tell Unays, chief of the clan,",
         "he follows a course when another would be wiser."
       ],
-      "sharh": "He challenges the chief’s judgement, saying a different course would have shown greater prudence. Leadership is measured by the consequences of its decisions for the group."
+      "sharh": "He sends word to Unays, the chief, that a different decision would have served his people better."
     },
     "29": {
       "translation": [
@@ -290,7 +290,7 @@
         "I held back to preserve my life, but found",
         "no life for myself like advancing."
       ],
-      "sharh": "He finds that retreat offers less life than advancing: courage may deter an enemy, or secure a life in honourable memory. The Hamasa transmits this bayt separately; the recording places it here before the rejection of shameful survival."
+      "sharh": "He held back to save his life, then found life in going forward. The commentators offer two senses. An enemy may shrink from facing a brave man, or a brave man's good name may outlive him."
     },
     "42": {
       "translation": [
@@ -311,7 +311,7 @@
         "The proof is that I bereaved you of a horseman",
         "who advanced, conspicuous, when other men fled."
       ],
-      "sharh": "He ends by reminding the enemy of a brave horseman he killed. Acknowledging the victim’s courage strengthens his boast and explains the enemy’s desire for revenge; he is causing bereavement, not mourning his own loss."
+      "sharh": "He reminds them of the horseman he killed, who rode forward marked for all to see while others fled. With the other reading, it was al-Husayn who lost the rider."
     }
   },
   "words": {
@@ -319,7 +319,7 @@
       "word": "أَفناءَ",
       "head": "أَفناء",
       "root": "ف ن و",
-      "meaning": "Scattered groups or branches; here the different divisions of the tribe."
+      "meaning": "The tribe's various branches. Al-Baghdadi takes the word as a term of contempt for people of uncertain descent."
     },
     "1.2.1-2": {
       "word": "بِدارَةِ مَوضوعٍ",
@@ -421,7 +421,7 @@
     "8.1.2-3": {
       "word": "أَبا شِبلٍ",
       "head": "أَبو شِبل",
-      "meaning": "Abu Shibl: Malat ibn Ka'b al-Murri in the commentary. The written name and both continuous transcripts support Shibl; one short transcription confuses the final l with r."
+      "meaning": "Abu Shibl is the byname of Malat ibn Ka'b al-Murri in the Mufaddaliyyat commentary."
     },
     "8.1.5": {
       "word": "كَرَّ",
@@ -637,7 +637,7 @@
     "19.1.4-6": {
       "word": "رِزامِ بنِ مالِكٍ",
       "head": "رِزام بن مالِك",
-      "meaning": "Rizam ibn Malik: the performed genealogy, also present in Ibn al-Anbari’s main text. His commentary and Shakir–Harun correct it to Rizam ibn Mazin; the recited form is not treated as reliable genealogical proof."
+      "meaning": "The verse calls him Rizam ibn Malik. Ibn al-Anbari gives his descent as Rizam ibn Mazin, the name printed by Shakir and Harun."
     },
     "19.2.2": {
       "word": "سُبَيعٍ",
@@ -844,7 +844,7 @@
       "word": "وَحَيَّ",
       "head": "حَيّ",
       "root": "ح ي ي",
-      "meaning": "A clan or tribal group, continuing the list of those blamed. Manuscript readings cited in the commentary support this noun; another printed reading has hayyi, an imperative."
+      "meaning": "A clan. Another reading, hayyi, can be understood as a command to greet Manaf."
     },
     "35.1.2": {
       "word": "مَنافٍ",
@@ -925,7 +925,7 @@
       "word": "أَستَبقي",
       "head": "اِستَبقى",
       "root": "ب ق ي",
-      "meaning": "Seek to preserve. This bayt is transmitted in the Hamasa but is outside the 42-bayt main text of the Mufaddaliyyat."
+      "meaning": "I seek to keep myself alive."
     },
     "42.1.2": {
       "word": "بِمُبتاعِ",

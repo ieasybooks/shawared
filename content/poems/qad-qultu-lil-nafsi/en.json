@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "I Said to My Scattered Self, Gathering It In",
-  "intro": "The diwan dates these verses to 395 AH (1004–05 CE), when al-Sharif al-Radi set out for Wasit to meet his father returning from Fars. His thoughts on the road turn to people whose friendship and protection proved illusory. Doors refuse to open, water dissolves into mirage and a trusted shield reveals where its bearer can be hurt. He vows to leave these people behind, but his verses will still make the journey back to them.",
+  "intro": "The diwan says al-Sharif al-Radi wrote this in 395 AH (1004–05 CE), on his way to Wasit to meet his father returning from Fars. He rebukes the people he had hoped would help him. He vows never to go back to them, yet the verses he sends will find their way there.",
   "abyat": {
     "1": {
       "translation": [
         "I said to my scattered self, gathering it in,",
         "“How long this knocking at every sealed door?”"
       ],
-      "sharh": "The speaker has to gather his own scattered purposes before he can address himself. Knocking at one closed door after another gives that dispersal a physical history."
+      "sharh": "His hopes have pulled him in every direction. He gathers himself enough to ask how long he will keep knocking at doors that stay shut."
     },
     "2": {
       "translation": [
@@ -29,31 +29,31 @@
     },
     "4": {
       "translation": [
-        "Tell the people I tested and found",
-        "a mirage: something other than a mirage slakes my thirst."
+        "Tell those I tested and found to be",
+        "a mirage. It takes more than a mirage to quench my thirst."
       ],
-      "sharh": "The mirage is discovered by travelling to it. His test of these people has cost a similar expenditure of hope and effort."
+      "sharh": "He has put these people to the test. Their promise of help was water seen from afar that turns out to be a mirage."
     },
     "5": {
       "translation": [
-        "I prepared you to fend off every calamity",
+        "I counted on you to fend off every calamity",
         "from me, and you aided every calamity."
       ],
-      "sharh": "The calamity stays in exactly the same verbal position at the end of each half. What changes sides is the help he had counted on."
+      "sharh": "He counted on them to help him against calamity. They helped calamity against him. Both halves end with the same word."
     },
     "6": {
       "translation": [
         "I took you for my shield. It was as though",
         "the enemy saw my vulnerable places through my shield."
       ],
-      "sharh": "A shield ought to hide the body’s vulnerable places. People entrusted with his safety knew enough about him to show an enemy precisely where to strike."
+      "sharh": "He trusted these people to shield him. It is as though the shield itself lets the enemy see where he is most vulnerable."
     },
     "7": {
       "translation": [
         "Reports that let the envious cool his burning thirst,",
         "and, whenever unearthed before an enemy, make him gloat."
       ],
-      "sharh": "News of the humiliation travels beyond the original gathering. Thirst is at last quenched, but it belongs to the envious listener who relishes the story."
+      "sharh": "Word of his humiliation gets around. It satisfies the envious man’s thirst and gives an enemy something to gloat over whenever it comes up."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "I stood before you like a man pulled apart,",
         "fearing death, hoping for his wish."
       ],
-      "sharh": "Death and desire sound almost alike in Arabic. In that small space between the two words he has to decide whether to advance."
+      "sharh": "Worry holds him there, torn between fear for his life and hope of getting what he wants. The Arabic words for death and a wish sound almost alike."
     },
     "11": {
       "translation": [
@@ -141,24 +141,24 @@
     },
     "20": {
       "translation": [
-        "Can I shake what will not bend or turn someone",
-        "who will not desist, or blame someone deaf to shame?"
+        "Can I move someone who will not bend, turn someone",
+        "who will not desist, or reproach someone who feels no shame?"
       ],
-      "sharh": "The three efforts move inwards, from bending a body to turning a will and finally touching a conscience. Blame does no good when the capacity for shame is absent."
+      "sharh": "He sees little point in trying to move someone who will not bend, turn aside or feel shame at a rebuke. The diwan also understands the last verb as being brought low enough to submit."
     },
     "21": {
       "translation": [
         "What a waste of the hope I directed",
-        "in greed towards those people. What a waste of me."
+        "in hope towards those people. No, what a waste of me."
       ],
-      "sharh": "One brief correction in the middle of the second half changes the object of lament. What he squandered was himself."
+      "sharh": "He starts by lamenting the hope he wasted on these people. Then he corrects himself. It was himself he wasted."
     },
     "22": {
       "translation": [
-        "And those ships travelling by night, at whose bows there curls",
-        "a wave like the humps of full-grown camels."
+        "And the ships’ night passages, waves curling at their bows",
+        "like the humps of old camels."
       ],
-      "sharh": "The night passage evokes the journeys spent in pursuit of these men. Camel humps give the rolling sea a contour familiar to someone accustomed to travelling overland."
+      "sharh": "He laments the nights spent travelling by ship as well. The waves curling at the bows rise like the humps of old camels."
     },
     "23": {
       "translation": [
@@ -258,7 +258,7 @@
       "word": "سُمَعٌ",
       "head": "سُمَع",
       "root": "س م ع",
-      "meaning": "Reports that go about and make a person known, sometimes to their cost."
+      "meaning": "Reputation, what is said and repeated about someone."
     },
     "7.2.2": {
       "word": "نُبِثنَ",
@@ -288,7 +288,7 @@
       "word": "مُقَسَّمٍ",
       "head": "مُقَسَّم",
       "root": "ق س م",
-      "meaning": "Torn or divided in mind."
+      "meaning": "Troubled, torn here between fear and hope."
     },
     "10.2.2": {
       "word": "المَنِيَّةِ",
@@ -312,7 +312,7 @@
       "word": "وَيَقرَحُ",
       "head": "قَرَحَ",
       "root": "ق ر ح",
-      "meaning": "A young horse reaches an age recognised by its teeth. Both editions give this verb. The reciter appears to say yatrah, “casts off”."
+      "meaning": "The young horse grows a tooth that marks its maturity. The reciter appears to say “casts off”."
     },
     "12.2.4": {
       "word": "الجَذَعُ",
@@ -380,7 +380,7 @@
       "word": "يَختَتي",
       "head": "اِختَتى",
       "root": "خ ت و",
-      "meaning": "Shrinks back in shame, the gloss recorded by Ibn Aydamir."
+      "meaning": "Shrinks back in shame according to Ibn Aydamir. The diwan’s gloss has the sense of being humbled into submission."
     },
     "22.1.1": {
       "word": "وَسُرى",

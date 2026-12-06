@@ -55,3 +55,9 @@ Every final half was transcribed separately and compared with its Arabic text. 2
 | 9.2 (118.56 s) | missing «هو» / «اهلي ابر» → «اهلها من رضوا» | Closing repetition. The separate clips and the preceding statements identify the verse. Word-level recognition at this occurrence is weak. |
 
 At individual clip boundaries the recogniser additionally reports 1.2 starts with «ما». The performance order and repeated passages are accounted for in the cue sequence above.
+
+## Bilingual editorial review
+
+Sibt ibn al-Jawzi writes «وأنشدني لنفسه» and records the opening and the funeral scene. Ibn Rajab quotes that report and transmits all nine verses. The Arabic and English introductions distinguish the first-person report from the later transmission. In 5 both texts have «هذا الموفق», so the bystanders use his familiar title as they identify the body. Sibt’s printed page 267 also uses *al-Muwaffaq* for him in prose. In 6 the displayed «الصخر مطبق» follows Ibn Rajab. Sibt has «الترب مطبق». In 7 Ibn Rajab’s «أوثق صاحب» and «من هو مشفق» make the burial the act of someone who cares for him. The last comparison in Ibn Rajab is «من أهلي أبر وأرفق». [Ibn Rajab III, p. 296](https://shamela.ws/book/31366/1441) · [Sibt XXII, p. 267](https://shamela.ws/book/23644/10605) · [p. 268](https://shamela.ws/book/23644/10606)
+
+In 3 Ibn Rajab has «رتق ... ما يتخرق» and Sibt «رفو ما يتخرق». The displayed «رقع» gives the same garment image. The prior acoustic evidence does not decide which of these mending words is performed. In 8 Ibn Rajab prints «لما أنزلته» and Sibt «بما أنزلته». Sibt’s «لمصدِّق» supports the active sense in the displayed text and translation. The two prepositions both allow the confession of belief in revelation. The preposition remains unresolved in the performance. [Ibn Rajab III, p. 296](https://shamela.ws/book/31366/1441) · [Sibt XXII, p. 268](https://shamela.ws/book/23644/10606)

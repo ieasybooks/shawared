@@ -4,7 +4,7 @@
     "name": "Abu al-Atahiya, Shukri Faisal's edition and Al-Anwar al-zahiya"
   },
   "title": "Where are those who went before?",
-  "intro": "Abu al-Atahiya confronts the heedless listener with the cemetery, then addresses the world and lists its injuries and reversals. The dead become an army; the passer-by imagines his own burial; worldly power becomes a ball tossed between hands. Abd al-Rahman al-Humayn performs all twenty-three bayts collected by Shukri Faisal, while the older Beirut print contains twenty-two. Several Arabic words run across the metrical half-line boundary without a break in meaning.",
+  "intro": "A man walks past a cemetery unmoved. Abu al-Atahiya puts him in the grave and makes him watch his own mourners leave. Then the poet turns to the world itself, tossed between its rulers like a ball. Abd al-Rahman al-Humayn recites all twenty-three verses in Shukri Faisal’s edition.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,21 +39,21 @@
         "Their cord of hope is severed;",
         "they are neglected and forsaken."
       ],
-      "sharh": "The cord joining the dead to worldly hopes has broken, and others leave them behind. The Arabic word for hope crosses the metrical break; its meaning remains continuous."
+      "sharh": "The cord that tied the dead to their hopes has snapped. The living leave them behind."
     },
     "6": {
       "translation": [
         "You pass the army of the dead,",
         "but your heart does not tremble at it."
       ],
-      "sharh": "The cemetery becomes an army, numerous and assembled. The rebuke is that so imposing a reminder fails to stir the passer-by's heart."
+      "sharh": "The dead are numerous enough to form an army, yet the man walking past their graves feels no tremor of fear."
     },
     "7": {
       "translation": [
         "It is as though your funeral escort already",
         "had cast you there and gone."
       ],
-      "sharh": "The observer becomes the person being buried. An implied imminent scene turns other people's funerals into his own."
+      "sharh": "The passer-by is suddenly the man being buried. He can almost see his own mourners leaving him there."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "You are the dwelling that holds oppression,",
         "hatred and rancour."
       ],
-      "sharh": "Oppressive acts are paired with the hostile feelings behind them. This performed bayt is present in Faisal's text but absent from the older Beirut printing."
+      "sharh": "In this dwelling people oppress one another and nurse the hatred that goes with it."
     },
     "11": {
       "translation": [
@@ -102,7 +102,7 @@
         "For those who dwell in you there are death,",
         "afflictions and destruction."
       ],
-      "sharh": "Dwelling in the world exposes its inhabitants to death, calamity and loss. The catalogue returns to the mortality of the opening."
+      "sharh": "Death is one of the dangers facing the world’s inhabitants. The Beirut edition gives a different danger here, being cheated of one’s due."
     },
     "15": {
       "translation": [
@@ -127,10 +127,10 @@
     },
     "18": {
       "translation": [
-        "For earth's people neither might",
-        "shall remain, nor high standing."
+        "For the people of the earth,",
+        "neither power nor honour will last."
       ],
-      "sharh": "The negation runs through both halves. Social distinction and power alike fail to confer permanence."
+      "sharh": "The power people wield and the honour others pay them both come to an end."
     },
     "19": {
       "translation": [
@@ -151,14 +151,14 @@
         "God's creatures resemble one another,",
         "but people's endeavours differ."
       ],
-      "sharh": "Shared created nature does not make human conduct identical. The line leaves room for moral differences within the common condition of mortality."
+      "sharh": "People share a human form and a common end. They differ in what they do with the life between."
     },
     "22": {
       "translation": [
         "The world will not endure;",
         "it will be emptied, then swept away."
       ],
-      "sharh": "The end extends beyond individual lives to the dwelling itself. Emptying and sweeping away complete the poem's movement towards universal impermanence."
+      "sharh": "The people who inhabit the world will pass, and so will their dwelling. It will be emptied and then swept away."
     },
     "23": {
       "translation": [
@@ -362,7 +362,7 @@
       "word": "تُرامى",
       "head": "رامى",
       "root": "ر م ي",
-      "meaning": "Is tossed from one hand to another; a passive verb. Print and the card have an initial u, while the acoustic comparison favours a; that short vowel remains uncertain."
+      "meaning": "Is tossed from hand to hand. The first vowel is uncertain. With an a the ball itself goes flying between the players."
     },
     "16.2.3": {
       "word": "تُلتَقَفُ",
@@ -386,7 +386,7 @@
       "word": "سَتُنزَحُ",
       "head": "نَزَح",
       "root": "ن ز ح",
-      "meaning": "Will be emptied, as water is drained from a well. Some transcriptions give “torn away”; print, the card and a complete-bayt control support this form, but the final consonant remains acoustically uncertain."
+      "meaning": "Will be emptied like a well drained of its water. The last consonant is unclear and could give “will be torn away”."
     },
     "22.2.3": {
       "word": "تُنتَسَفُ",
@@ -404,7 +404,7 @@
       "word": "يُنظِر",
       "head": "أَنظَر",
       "root": "ن ظ ر",
-      "meaning": "Gives respite; the feminine plural ending begins the next half. The printed page and card mark an i-vowel, also supported by an independent phone trace; active and passive scores are nearly tied."
+      "meaning": "The days give no one respite. The vowel is hard to distinguish from the reading in which the days themselves are given no respite."
     }
   }
 }

@@ -3,36 +3,36 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "A Heart Still Quick to Stir at Beauty",
-  "intro": "Al-Mufaddal’s account brings Alqama to the Ghassanid king al-Harith after the battle of Ayn Ubagh to plead for the captive Sha's. The speaker starts with Layla and his own grey hair, then takes us across the desert on the camel that carried him to court. Only after describing the battle does he name the man he wants released. The diwan and the Mufaddaliyyat preserve different arrangements of the journey and the plea.",
+  "title": "A Heart Quick to Stir at Beauty Has Carried You Away",
+  "intro": "Alqama comes to the Ghassanid king al-Harith to ask for his brother Sha's to be freed. He speaks first of Layla, of the camel that carried him to court, and of the king in battle. Only then does he name his brother and claim a bucketful for him from the bounty every tribe has shared.",
   "abyat": {
     "1": {
       "translation": [
         "A heart still quick to stir at beauty has swept you away,",
         "just past your youth, as your hair begins to grey."
       ],
-      "sharh": "He addresses himself as someone swept along by his own heart. Its readiness to fall in love has outlasted the youth of his body."
+      "sharh": "He talks to himself as if his heart had carried him off without consulting him."
     },
     "2": {
       "translation": [
-        "It burdens me with Layla, though her dwelling is far",
+        "My heart demands I go to Layla, though her home is far away,",
         "and troubles and misfortunes have come between us."
       ],
-      "sharh": "The same heart now sets its owner an impossible task. The distance to Layla has to be measured both in miles and in everything that has happened between them."
+      "sharh": "His heart would have him reach Layla. The road is long, and misfortunes keep them apart."
     },
     "3": {
       "translation": [
         "She lives in luxury. No one can speak with her.",
         "At her door a guard keeps visitors away."
       ],
-      "sharh": "The smallest intimacy, a conversation, is already out of reach. The guard at the door gives the obstacles in the previous line a human face."
+      "sharh": "Even a word with Layla is beyond him. A guard stands at her door."
     },
     "4": {
       "translation": [
         "When her husband is away she keeps his secret,",
         "and when he comes back she makes his homecoming pleasant."
       ],
-      "sharh": "He admires the discretion with which she keeps her husband’s confidence. Her welcome home completes a portrait of a household from which the speaker is excluded."
+      "sharh": "He admires her both for keeping her husband’s confidence and for the welcome she gives him at home."
     },
     "5": {
       "translation": [
@@ -53,21 +53,21 @@
         "What business have you remembering a woman of Rabi'a",
         "who has a well dug for her in Tharmada?"
       ],
-      "sharh": "He interrupts his own daydream. A well is being dug where she lives, a more lasting commitment to a place than a passing encampment."
+      "sharh": "The well going into the ground at Tharmada makes him doubt that Layla’s people will be moving any closer."
     },
     "8": {
       "translation": [
-        "Ask me about women, if you will.",
-        "I know their maladies as a physician does."
+        "If you ask me about women,",
+        "I know their ailments. I am their physician."
       ],
-      "sharh": "Having called himself experienced, he claims a physician’s eye for what governs affection. The judgements that follow are this disappointed lover’s diagnosis."
+      "sharh": "He claims to know what attracts or repels women as well as a physician knows an illness."
     },
     "9": {
       "translation": [
         "Once a man’s head turns grey or his wealth runs low,",
         "he has no portion of their love."
       ],
-      "sharh": "The speaker describes love as something of which a man may be allotted a share. His generalisation quietly returns to the grey hair of his first line."
+      "sharh": "He names the grey hair he sees on his own head as one reason a man might lose a woman’s love."
     },
     "10": {
       "translation": [
@@ -95,21 +95,21 @@
         "At dawn after a night’s march she is like",
         "a streaked wild cow in her prime, alert to hunters."
       ],
-      "sharh": "After a whole night on the road the camel has the liveliness of a mature oryx. The comparison gives us an instant to watch that other animal in its own surroundings."
+      "sharh": "The camel has travelled all night, yet at dawn she is as alert as an oryx that knows to watch for hunters."
     },
     "14": {
       "translation": [
-        "Men took cover in the arta scrub to catch her,",
-        "but she outstripped their arrows and the hounds."
+        "A hunter lay in wait for her in the arta scrub. Men gave chase,",
+        "and hounds too, but she outstripped the men’s arrows."
       ],
-      "sharh": "The scrub gives the hunters cover and the dogs give chase. The escape supplies the point of comparing a travel-worn camel to a wild cow."
+      "sharh": "A hunter hides in the scrub. The men and their hounds want the oryx, but even the arrows cannot catch her."
     },
     "15": {
       "translation": [
         "For Harith the giver I have driven my camel hard.",
         "Her breast and short ribs throb."
       ],
-      "sharh": "The patron’s name comes into view for the first time. The camel’s pounding chest is evidence of what it has taken the petitioner to reach him."
+      "sharh": "Now he names his destination. The camel’s breast and ribs are still pounding from the journey."
     },
     "16": {
       "translation": [
@@ -144,7 +144,7 @@
         "Along it lie the carcases of spent mounts, their bones",
         "bleached white, their hides dried hard."
       ],
-      "sharh": "He can read the length of exposure from the bones and the hide. The dead mounts make a grim comparison with the camel still carrying him."
+      "sharh": "Other mounts have died on this same road. Their bleached bones and dried hides have been lying there for some time."
     },
     "21": {
       "translation": [
@@ -193,7 +193,7 @@
         "You wear two iron shirts, one over the other.",
         "Over them lie two choice swords, Mikhdham and Rasub."
       ],
-      "sharh": "The king’s “shirts” are mail coats. Both swords have names that suggest what an edge can do in the traditional portrait of a warrior."
+      "sharh": "The king wears one coat of mail over another, with both prized swords on top. The names evoke a blade that cuts and one that sinks deep."
     },
     "28": {
       "translation": [
@@ -212,7 +212,7 @@
     "30": {
       "translation": [
         "Iron coats rattle on their bodies",
-        "as a south wind rattles the dry harvest."
+        "as a south wind rattles dry stalks."
       ],
       "sharh": "The comparison reaches the ear before the eye. The same rattling consonants carry the sound of armour and of dry stalks in the wind."
     },
@@ -235,12 +235,12 @@
         "had heard the sky’s camel calf cry over them. One kicks",
         "in his armour, still unstripped, another lies plundered."
       ],
-      "sharh": "A cry from above announces disaster. Commentators hear an echo of Thamud’s doomed camel, though the image can also suggest thunder. On the ground the men lie at different stages of defeat."
+      "sharh": "The cry recalls the calf of Thamud’s she-camel and the people’s destruction. It may also be thunder. One dying man kicks with his armour still on, another has already been stripped."
     },
     "34": {
       "translation": [
         "It was as though a cloud had burst over them,",
-        "its thunderbolts leaving its birds to creep."
+        "its thunderbolts leaving birds to creep along the ground."
       ],
       "sharh": "The cloud recalls the welcome rain of the love prelude. Here its bolts drive even birds to the ground, where they can only crawl."
     },
@@ -249,19 +249,19 @@
         "Only a long-limbed mare escaped, bridle and all,",
         "or a swift noble steed slender as a spear shaft,"
       ],
-      "sharh": "The horses are still in their bridles as they break free. A straight spear shaft supplies the outline of the lean, well-bred mount."
+      "sharh": "A mare escapes with her bridle still on. The other horse is lean and tough as a spear shaft."
     },
     "36": {
       "translation": [
         "or an armoured man who held his ground, looking",
         "dyed with what had wetted the edges of blades."
       ],
-      "sharh": "The list of survivors ends with a man. The liquid on the sword edges colours him so thoroughly that it looks like dye."
+      "sharh": "An armoured warrior also survives. The blood that wet the blades stains his body like dye."
     },
     "37": {
       "translation": [
         "You have showered every tribe with favours.",
-        "Let Sha's have a bucketful of your bounty."
+        "A bucketful of your bounty is Sha's’s due."
       ],
       "sharh": "At last the captive is named. A bucketful is one person’s share of the water at a common well, and the gift sought for Sha's is his liberty."
     },
@@ -303,7 +303,7 @@
       "word": "وَليُها",
       "head": "وَلي",
       "root": "و ل ي",
-      "meaning": "Her nearness or neighbourhood. Even the prospect of being near her is distant."
+      "meaning": "Her home or nearness to her. With “far away”, the phrase puts her beyond reach."
     },
     "2.2.2": {
       "word": "عَوادٍ",
@@ -750,7 +750,7 @@
     "33.1.3-4": {
       "word": "سَقبُ السَّماءِ",
       "head": "سَقب السَّماء",
-      "meaning": "“The sky’s camel calf”, whose cry portends collective disaster."
+      "meaning": "“The sky’s camel calf”. Its cry may recall the calf of Thamud’s she-camel, or the sound of thunder."
     },
     "33.1.5": {
       "word": "فَداحِصٌ",
@@ -774,7 +774,7 @@
       "word": "شَطبَةٌ",
       "head": "شَطبَة",
       "root": "ش ط ب",
-      "meaning": "A long, slender mare. The recitation has shatba. The Mufaddaliyyat vowels it shitba."
+      "meaning": "A long, slender mare."
     },
     "35.2.2": {
       "word": "طِمِرٌّ",

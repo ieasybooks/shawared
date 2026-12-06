@@ -9,7 +9,7 @@ The sequence in the recording, in app numbers, is 1–23, 23. A decimal specifie
 
 ## Text and commentary
 
-The diwan places al-Barudi in exile in Sarandib when he wrote the poem. The question about a sword or lightning lets the beloved’s smile open a retrospective on politics, poetry and reputation. The diwan prints the longer work under qaf, beginning on p. 204. [Diwan, pp. 204–206](https://archive.org/details/DewanAlbarody/page/n204/mode/1up) · [Second printing](https://archive.org/details/20191210_20191210_1135/page/n386/mode/1up)
+The diwan places al-Barudi in exile in Sarandib when he wrote the poem. The question about a sword or lightning leads into the riders’ longing for those far away and the speaker’s defence of his political conduct. The diwan prints the longer work under qaf, beginning on p. 204. [Diwan, pp. 204–206](https://archive.org/details/DewanAlbarody/page/n204/mode/1up) · [Second printing](https://archive.org/details/20191210_20191210_1135/page/n386/mode/1up)
 
 The singer performs an unbroken opening selection and repeats material at its end. App 9.2 has ثلمن. The blows of misfortune chip a blade, continuing the image in حدّي; a reading with س would lose the force of that verb.
 
@@ -41,3 +41,9 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 23.1 · 169.60 s | «قيامي» → «القيام» | Wider clip recovers the edited half. |
 
 Single-word edge detections in the isolated clips were 16.2 starts with «هو». The timeline uses the continuous recording for these boundaries.
+
+### Reading the poem
+
+The diwan p. 204 labels the poem «وقال وهو بسرنديب», sets «لوى الركب أعناقا إليها» immediately after the flash at Bariq, and gives the political accusation «يقول أناس إنني ثرت خالعاً». The recorded ending is the first line on p. 205, «أردت بعصياني إطاعة خالقي». The full poem next asks «وهل دعوة الشورى عليّ غضاضة». The opening flash is lightning or steel. There is no smile or woman’s teeth in these verses.
+
+[Diwan, p. 204](https://archive.org/details/DewanAlbarody/page/n204/mode/1up) · [Diwan, p. 205](https://archive.org/details/DewanAlbarody/page/n205/mode/1up)

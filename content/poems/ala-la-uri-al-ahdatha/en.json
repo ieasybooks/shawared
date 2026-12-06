@@ -18,14 +18,14 @@
         "A young man returns to what he was.",
         "As he began, he returns. As he grew, he dwindles."
       ],
-      "sharh": "The two uncommon verbs at the end make a matched pair, to diminish and to increase. The line traverses a whole life in the opposite direction to its growth."
+      "sharh": "He thinks of how a life ends where it began, in absence. The two verbs at the rhyme run its course backwards, dwindling after growing."
     },
     "3": {
       "translation": [
         "God be with you, bereaved of the one you loved,",
         "killed by a longing that brings you no shame."
       ],
-      "sharh": "For a moment it is the dead woman who is bereaved. Her absent grandson had seemed lost to her, and death from longing takes on a different sense when the loved one is her child."
+      "sharh": "He addresses his dead grandmother as the bereaved one. She suffered the loss of her grandson while he was still alive, and there is no shame, he says, in dying of such longing."
     },
     "4": {
       "translation": [
@@ -60,7 +60,7 @@
         "The nights gain by spoiling what profits another.",
         "They eat and drink their fill when you hunger and thirst."
       ],
-      "sharh": "Al-Wahidi takes the nights as the subject. They feed on human deprivation. Ibn Furja hears a portrait of the grandmother here, finding sustenance in going hungry so that others can eat."
+      "sharh": "For al-Wahidi, the nights eat and drink their fill when a person goes hungry and thirsty. Ibn Jinni makes the hunger belong to events themselves, as if death could never have enough. Ibn Furja instead sees the grandmother going hungry to feed others and finding her own sustenance in doing so."
     },
     "9": {
       "translation": [
@@ -102,14 +102,14 @@
         "Only death consoled her for my absence.",
         "What cured her sickness was worse than the sickness."
       ],
-      "sharh": "The supposed cure is the bereavement he has just described. The line turns a conventional consolation for the end of suffering back on the people who offer it."
+      "sharh": "What finally relieved her was her own death. Illness had taken away her health, and the cure took away her life."
     },
     "15": {
       "translation": [
         "I sought good fortune for her. I lost them both.",
         "She was content with me, had I been content with her."
       ],
-      "sharh": "The two losses share a verb. He had thought the journey a service to her, only to realise that his presence was precisely the share of fortune she wanted."
+      "sharh": "He lost his grandmother and the good he meant to secure for her. The commentary gives two possibilities for that good, the reunion he had written to propose, or the worldly fortune he had left home to seek. Having him beside her would have been enough."
     },
     "16": {
       "translation": [
@@ -204,10 +204,10 @@
     },
     "29": {
       "translation": [
-        "Still I shall seek victory with its edge",
-        "and use it to take by force whatever comes."
+        "Still, I look to its edge for victory,",
+        "ready in any case to wield it unjustly."
       ],
-      "sharh": "“Its” has no named antecedent. The listener has to supply the sword from its cutting edge. It is the answer he imagines giving to fortune's refusal to help."
+      "sharh": "He names the cutting edge and leaves the listener to supply the sword. He admits what he is prepared to do with it. If fortune fails him, he will take what he wants unjustly."
     },
     "30": {
       "translation": [
@@ -221,19 +221,19 @@
         "If fear of distance blunts my resolve for a goal,",
         "nothing is further than the possible left unattempted."
       ],
-      "sharh": "The verb for blunting can be used of a sword. What goes blunt here is the will, and that can put an ordinary possibility further away than any distant goal."
+      "sharh": "Even an easy thing is out of reach if he never sets his mind to it. One commentator also hears him calling down a penalty on himself. If distance makes him give up, may he never achieve anything harder."
     },
     "32": {
       "translation": [
         "I belong to a people whose souls seem",
         "too proud to dwell in flesh and bone."
       ],
-      "sharh": "His people court danger so readily that their souls seem impatient of their material lodging. The recording speaks of “their souls”, keeping the people for a moment in the third person."
+      "sharh": "The body becomes a dwelling his people are almost too proud to inhabit. He imagines their eagerness to court danger as the soul’s eagerness to move out."
     },
     "33": {
       "translation": [
         "That is how I am, world. Go if you wish.",
-        "My soul, press further into what the world dreads."
+        "My soul, press on through the hardships it holds."
       ],
       "sharh": "Two direct addresses replace the earlier questions from strangers. He dismisses the world, then summons his own soul in the opposite direction, further into difficulty."
     },
@@ -445,7 +445,7 @@
       "word": "حَظّاً",
       "head": "حَظّ",
       "root": "ح ظ ظ",
-      "meaning": "A share of worldly fortune, what he went away to seek for her."
+      "meaning": "A share of good fortune. This can be their hoped-for reunion or the worldly good he went away to seek for her."
     },
     "15.2.7": {
       "word": "قِسما",

@@ -21,3 +21,39 @@ Each comparison uses equal word counts on the same PCM excerpt. [Candidate input
 | Verse address | App window (s) | Candidates and scores | Reader text |
 | --- | --- | --- | --- |
 | 73.1.2 | 539.02–540.26 | قِفهُ −9.96 · أَوقِفهُ −17.52 | أَوقِفهُ |
+
+### Verses 19–38
+
+The author, p. 2, moves from «الكتاب السنة الإجماع» to the evidentiary status of a reading transmitted below the threshold of tawatur. At 24 he includes «مسند ومرسل» from an upright, accurate transmitter. Page 3 separates abrogation, which requires an earlier and a later directive, from the conditions for juristic consensus.
+
+[Author’s booklet, p. 2](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=3) · [Author’s booklet, p. 3](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=4) · [Ruled impression, p. 3](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=3) · [Ruled impression, p. 4](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=4)
+
+### Verses 56–82
+
+Author p. 5 and ruled p. 6 both print «ومن وما وأل وأي فاسمعوا». The signed half-review ends the sung 66.2 after وأي (app 493.54 s), before نكرة in 67. The printed word stays identified on its own card. Both copies print «أوقفه» at 73, an instruction to wait for clarification. The underlying release retains the spelling and acoustic comparison. At 82 p. 6 gives two examples of identifying someone with definite expressions.
+
+[Author’s booklet, p. 4](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=5) · [Author’s booklet, p. 5](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=6) · [Author’s booklet, p. 6](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=7) · [Ruled impression, p. 6](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=6) · [Ruled impression, p. 7](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=7)
+
+### Verses 1–18 and framing
+
+In the author’s copy, p. 1, «منه لخصت بلا تبويب» explains the absence of prose headings. The four divisions are stated within the verse at 4. The printed imperative «فاحرص على طلابه» in 9 refers to obtaining the indispensable means of an obligation. The author’s cover names the Hanbali school.
+
+[Author’s booklet, p. 1](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=2) · [Author’s booklet, p. 2](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=3) · [Ruled impression, p. 2](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=2)
+
+The author pairs «عدم الشرط» with «وجود مانع» on p. 1, as does the ruled impression on p. 2. Verse 15 gives both grounds for the absence of a legal effect.
+
+### Verses 39–55
+
+The four parts of an analogy are «فرع وأصل حكمه والعلة» (author p. 3). On p. 4 the disputed standing of an independent public interest is explicit, «ليست بحجة وقيل معمله». The same page gives both initial freedom from liability and the error of carrying prior consensus into a new dispute.
+
+[Author’s booklet, p. 3](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=4) · [Author’s booklet, p. 4](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=5) · [Ruled impression, p. 4](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=4) · [Ruled impression, p. 5](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=5)
+
+At 40 the author’s p. 3 and the ruled p. 4 list «فرع وأصل حكمه والعلة». The ruling belongs to the precedent and extends to the new case through their common cause.
+
+### Verses 83–90
+
+P. 6 sets «مباحث المجتهد» against the muqallid. The capacity can be acquired «في باب أو مسألة» (86). At 87 the imperatives order the options, «اجمع / فانسخ فرجح ثم قف». The poem ends with the Messenger named again.
+
+[Author’s booklet, p. 6](https://drive.usercontent.google.com/download?id=1WsQUapWe2QmVGUdwjm-NJ5KADieKUgPv&export=download&confirm=t#page=7) · [Ruled impression, p. 7](https://archive.org/download/N_S_Mokhtasar_Tahrir/N_S_Mokhtasar_Tahrir.pdf#page=7)
+
+Both impressions end the second half of 87 with «ثم قف لا تدّعِ» (author p. 6, ruled p. 7). The English restores the warning against making a claim when the proofs have left the issue open.

@@ -42,3 +42,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 9.1 · 237.66 s | «هوانه» → «هوانا» | Full take recovers the edited half. |
 
 Single-word edge detections in the isolated clips were 9.1 starts with «هو». The timeline uses the continuous recording for these boundaries.
+
+## Bilingual editorial review
+
+The author’s first page heads the poem «الفردوس الموعود». It opens «يا أرض أندلس الحبيبة كلّمي» followed by «ناديتني فصمتّ». At 3–5 «قروناً», «حضارة وتقدّم» and «أنهار الدم» give the centuries, progress and blood at stake in his account of the loss. At 8–9 «حرائر … بعد الأنجم» gives way to «واليوم ذقن الأسر ذقن هوانه». Taj al-arus gives the two identifications «دَمُ الأخَوَيْنِ، أَو البَقَمُ». The second page has «بالله إن زرت المغاني» and the colophon names Abd Allah al-Shahri and Ramadan 1411. [Author’s first page](https://t.me/amshehri/346) · [Second page](https://t.me/amshehri/347) · [Taj al-arus, XXXIII, p. 153](https://shamela.ws/book/7030/17314)

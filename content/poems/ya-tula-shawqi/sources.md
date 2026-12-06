@@ -36,3 +36,9 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | Half | Isolated recognition difference | Basis for the displayed text |
 | --- | --- | --- |
 | 1.2 | «فيما» → «في ما» | Both whole-track transcripts match. |
+
+### Bilingual review, verses 1–11
+
+Ibn Aydamur IV, p. 369 names the recipient «مخاطباً للقاضي أبي الحصين علي بن عبد الملك» beside «يا من أصافيه». The matched text on p. 370 quotes the exchange of poems. The introductions now identify the judge. In 1 «إن قالوا» makes tomorrow’s departure conditional. The English title now carries the whole first half. At 8 «فأعذر الناس من أعطاك ما وجدا» excuses the person who gave as much as he could.
+
+The two adjacent pages are in evidence/ibn-aydamur-opening.txt and evidence/durr-ibn-aydamur.txt. [Ibn Aydamur IV, p. 369](https://shamela.ws/book/20762/1797) · [p. 370](https://shamela.ws/book/20762/1798)

@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "To God I Complain, for He Is Where Complaints Belong",
-  "intro": "Al-Murtada attributes seven of these prison verses to Salih ibn Abd al-Quddus. Ibn Qutayba quotes some anonymously, and other accounts assign shorter passages to Abd Allah ibn Mu'awiya or to a son of Salih. Al-Mas'udi has al-Fadl ibn Yahya say three of the verses in prison, while Ibn al-Imad says he was reciting Abu al-Atahiya's words. Abd Allah al-Khatib gathers the nine heard here in his edition of Salih's poetry. To these prisoners, even a visit from the gaoler brings news of another world.",
+  "title": "To God I Bring My Complaint",
+  "intro": "The prisoners get so little news that even the gaoler seems a marvel when he comes through the door. Abd Allah al-Khatib collected these nine verses under Salih ibn Abd al-Quddus. Al-Murtada gives him seven of them. Shorter passages have other attributions, among them two verses al-Ma'arri gives to a son of Salih.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "We have left the world while we still belong to it.",
         "Here we are neither among the living nor the dead."
       ],
-      "sharh": "The “I” of prayer becomes the “we” of the cell. The prisoners still belong to the living, yet no longer share in the transactions that usually prove one is alive."
+      "sharh": "The prayer began with one man’s voice. Now all the men in the cell speak together. They are still alive, but the life they shared with everyone outside has gone on without them."
     },
     "3": {
       "translation": [
@@ -53,7 +53,7 @@
         "Entombed without burial, we live apart",
         "from people. None fears us enough to call. Nor can we call."
       ],
-      "sharh": "“Visited” and “visit” differ here by a vowel. On the reading followed here nobody has cause to court the prisoners, and they cannot go out. Al-Murtada also takes the middle phrase independently, allowing visitors to come."
+      "sharh": "The cell has buried them alive. On one reading nobody visits and they cannot go out to see anyone. Al-Murtada takes the middle verb separately. Visitors can come in, but the prisoners cannot return the visit."
     },
     "8": {
       "translation": [
@@ -131,7 +131,7 @@
       "word": "فَنُغشى",
       "head": "غُشِيَ",
       "root": "غ ش ي",
-      "meaning": "Receive a visit. Its dependence on the preceding negative is disputed in the commentary."
+      "meaning": "We receive visitors. It can fall under the earlier negative, or begin a fresh statement saying that visitors do come."
     },
     "7.2.6-7": {
       "word": "وَلا نَغشى",

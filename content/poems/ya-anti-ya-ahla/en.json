@@ -4,98 +4,98 @@
     "name": "Shawared"
   },
   "title": "You, Loveliest of Women in My Eyes",
-  "intro": "Hudhayfa al-Arji addresses a woman he can barely put into words. He calls two celebrated poets to witness before admitting that all his own nights spent writing have left him speechless in her presence. Ziad Ayman composed the tune and sings the thirteen verses, including the final scene in which the lover puts on a happy face.",
+  "intro": "Hudhayfa al-Arji spends his nights among poems, yet when he meets the woman he loves, words fail him. He imagines that Qays and Jarir would have found her just as hard to put into verse. Ziad Ayman set these thirteen verses to music and sings them.",
   "abyat": {
     "1": {
       "translation": [
         "You, loveliest of women in my eyes",
         "and in the eyes of the world, loving you is dangerous."
       ],
-      "sharh": "What begins as one man’s judgement fills the world with eyes that see her as he does. He feels the danger of that attraction himself."
+      "sharh": "He speaks first of the way she looks to him. When the whole world’s eyes come into view, he admits how dangerous it is to love her."
     },
     "2": {
       "translation": [
         "Even Layla’s Qays cannot, with his poetry,",
         "encompass you, and Jarir cannot either."
       ],
-      "sharh": "Qays is proverbial for loving Layla. To put him and Jarir at the limits of their art gives the speaker distinguished company in his own failure."
+      "sharh": "He imagines trying to fit the woman he loves into a poem. Even Qays and Jarir, two poets he looks up to, would run out of room."
     },
     "3": {
       "translation": [
         "You fell for me. What shall I write, I wonder,",
         "when even the letters stir my jealousy over you?"
       ],
-      "sharh": "Her answering love makes the act of writing more intimate. The very letters that could bring her to the page become rivals for her company."
+      "sharh": "She has fallen for him too. The very letters he would need to write about her feel like rivals."
     },
     "4": {
       "translation": [
         "Let silence be my way of loving you.",
         "However high it rises, verse about you falls short."
       ],
-      "sharh": "Silence becomes a deliberate choice. The Arabic pictures even an accomplished poem as something cut short when measured against its subject."
+      "sharh": "He chooses silence. However fine the poem, it would still seem unfinished beside her."
     },
     "5": {
       "translation": [
         "My heart loves you, all its women in one.",
         "It sees, but is blind to everything beyond you."
       ],
-      "sharh": "He gives his heart eyes and then limits what they can see. All its other possible loves have collapsed into this single person."
+      "sharh": "She fills the place of every woman his heart might love. Its eyes are open, yet she is all they see."
     },
     "6": {
       "translation": [
         "For love to be complete, do not grow cold.",
         "Love at its cruellest is love gone tepid."
       ],
-      "sharh": "The temperature of a relationship matters as much to him as its survival. He fears the chill of a love that keeps its name."
+      "sharh": "He begs her to keep their love warm. Of all the hurts love brings, he fears its cooling most."
     },
     "7": {
       "translation": [
         "I am a flame in love, and you are its sparks,",
         "and I fall short and find it sweet to do so."
       ],
-      "sharh": "His heat comes from her. He accepts the strange pleasure of knowing that even at full blaze he cannot give her all she deserves."
+      "sharh": "She is the spark for his blaze, yet he calls himself the one who falls short. There is a sweetness for him even in that."
     },
     "8": {
       "translation": [
         "I have little patience in anything I seek,",
         "yet with you, as you have seen, I am patient."
       ],
-      "sharh": "She has seen him wait in a way he scarcely can for any other purpose. The aside briefly gives her the authority to confirm his account."
+      "sharh": "In anything else he wants, his patience soon runs out. With her it lasts, as she has seen for herself."
     },
     "9": {
       "translation": [
         "I spend my nights among a thousand poems.",
         "When we meet, words fail me."
       ],
-      "sharh": "Alone, he has more verse than he can count. In her presence, expression itself behaves like a friend who lets him down."
+      "sharh": "He has a thousand poems to keep him company at night. Face to face with her, he cannot find the words."
     },
     "10": {
       "translation": [
         "I am alone here. Night chokes on my solitude.",
         "I rise and walk towards nothing."
       ],
-      "sharh": "His loneliness crowds what ought to be empty space. Getting to his feet gives him movement without giving him anywhere to go."
+      "sharh": "His loneliness fills the night till even the night seems to choke. He gets up and walks with nowhere to go."
     },
     "11": {
       "translation": [
         "Inside my burning ribs lies a cold longing,",
         "and my polar ocean holds a blaze."
       ],
-      "sharh": "The cold thing sits inside heat, then the hot thing inside ice. The reversal lets two incompatible feelings occupy the same body."
+      "sharh": "There is cold inside his burning ribs and fire inside his ocean of ice. Each image puts him at odds with himself."
     },
     "12": {
       "translation": [
         "I am the knight of dreams. My own dream is lost.",
         "I am captive in a world made of tears."
       ],
-      "sharh": "The Arabic expression for an ideal suitor literally makes him a knight. His lost dream and his captivity undo the promise of rescue in that title."
+      "sharh": "A “knight of dreams” is the man someone hopes to find. This knight has lost his own dream and wakes to find himself a prisoner of his tears."
     },
     "13": {
       "translation": [
         "Nothing around me gives a hint of happiness,",
         "yet I act as though I am glad."
       ],
-      "sharh": "His smile is the one piece of evidence an observer might have for happiness. The last line tells us how deliberately he produces it."
+      "sharh": "Nothing around him hints at happiness. Any joy another person might see in him is something he puts on."
     }
   },
   "words": {
@@ -124,7 +124,7 @@
       "word": "ضَريرُ",
       "head": "ضَرير",
       "root": "ض ر ر",
-      "meaning": "Blind. He transfers a condition of the eyes to his heart."
+      "meaning": "Blind. His heart can see her alone."
     },
     "6.2.6": {
       "word": "فُتورُ",
@@ -141,7 +141,7 @@
     "9.2.3-4": {
       "word": "خانَني التَّعبيرُ",
       "root": "خ و ن",
-      "meaning": "“Expression betrayed me.” The words he needs desert him."
+      "meaning": "“Words betrayed me.” I could not say what I meant."
     },
     "10.1.4": {
       "word": "غَصَّ",

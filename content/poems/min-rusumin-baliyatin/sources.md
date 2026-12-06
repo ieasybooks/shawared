@@ -56,3 +56,9 @@ Release `fd0e8e7c44422d18` has 20 timed half-occurrences, 94 timed words and 5 f
 | 10.2 | 69.48–73.08 | وإذا رعت إلى الدار سكنت | وإذا رعت إلى الدار سكا | Cohere supplies a final t and Audar loses the last consonant. The phone sequence at 72.55–73.11 is s–vowel–k–vowel–n. Sadir prints سكن, the word-window score favours it, and the paired conditions distinguish her return from his heart coming to rest. |
 
 All five flags and the separate opening control are accounted for. The gap scan detected no interval that would add a bayt to the ten. [Gap review](../../../media/work/TpRIv3XQMVQ/gap-review/4a12a25568d68c1c/gaps.json)
+
+### Bilingual review, verses 1–10
+
+Al-Arabi p. 438 gives «قلبي لديها مرتهن», then «غزالاً شادناً» and «وصلاً عنده». His n. 2 says the gazelle has grown independent of its mother. The pronoun follows the animal in this sequence. At 10 «هام بها … سكن» describes his heart. Al-Aghani I, p. 119 combines Abu al-Harith with a feminine «عندها». Abd al-Hamid p. 285 has Abu al-Khattab.
+
+[Leaf 444](https://sites.dlib.nyu.edu/viewer/books/columbia_aco001206/444) · [Scan n198](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n198/mode/1up) · [Scan n119](https://archive.org/details/ala3any_201702/page/n119/mode/1up)

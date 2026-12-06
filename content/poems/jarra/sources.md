@@ -47,3 +47,9 @@ The 6 comparisons use the signed alignment above and candidate set `49e06d3f4c48
 | 11.1.3 | 1 | 113.40–114.34 | العُمرَ -24.23 · العُمُرَ -26.21 |
 | 14.1.2 | 1 | 146.04–147.28 | سَتَبهَتُ -17.27 · سَتَبهُتُ -20.97 |
 | 2.1.4 | 1 | 14.28–15.14 | وَصَوتُ -15.26 · وَصَوبُ -20.25 |
+
+## Bilingual reading
+
+The author’s dated post, in its own lineation, gives «وأهرقت التأمل بالمسرّة» (1), «كفاكِ الله شرّه» (3), and locates the soldiers «فيَّ من نفسي» (5). Its pause after «تفتقدين صوتي» leaves the object of «تُنسيك» unexpressed (6). The poet places brotherhood before the praise of a friend in hardship (9), then «ستعجبك الحياة بلا ضجيج» next to «وتبقى قهوة الأيام مُرّة» (10). There is no time of day specified for that coffee. [Al-Subhan, 14 December 2010](https://ssabhan.wordpress.com/2010/12/14/وماذا-بعد/)
+
+Both the author’s post and Ayman’s lyric give «ستبهَت في عيون … دُرّة» and «ونبقى عالقين … ولا نفوس مستقرّة» (14–15). The poet’s last «ملأنا» has two lovers filling the jars that one speaker broke at the opening. The established last complete half runs 171.92–176.96 s. The repeated first half alone follows at 177.42–182.50 s. [Author’s text](https://ssabhan.wordpress.com/2010/12/14/وماذا-بعد/) · [Ayman’s lyric](https://www.youtube.com/watch?v=VdeqaTOM614) · [Sung ending](https://www.youtube.com/watch?v=B0DPFwdDZf8&t=172s)

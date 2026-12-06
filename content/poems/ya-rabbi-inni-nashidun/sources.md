@@ -26,3 +26,9 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | Half | Isolated recognition difference | Basis for the displayed text |
 | --- | --- | --- |
 | 2.2 | «ثمت» → «ثم تا» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
+
+## Bilingual editorial review
+
+Ibn Ishaq in Ibn Hisham II, pp. 394–395, places Amr in the mosque «بين ظهراني الناس» and has Muhammad answer «نُصرت يا عمرو بن سالم». For 2, al-Suhayli VII, p. 198 gives the maternal ties, including Qusayy’s mother, and explains «ثمت أسلمنا، هو من السلم». He also points to those praying when killed. Ibn Hisham II, p. 395 glosses the last line with «قُتلنا وقد أسلمنا» in a passage absent from one witness. The translation uses making peace at 2, the other religious sense appears in both explanations and on the tap. At 8 the plural speaker does not require every victim to be asleep and praying at once. [Ibn Hisham II, p. 394](https://shamela.ws/book/23833/1131) · [p. 395](https://shamela.ws/book/23833/1132) · [Al-Suhayli VII, p. 198](https://shamela.ws/book/1514/2008) · [p. 199](https://shamela.ws/book/1514/2009)
+
+At 3–6, Ibn Hisham II, p. 394 nn. 5–7 gives «أعتد: حاضر» and distinguishes «شمّر وتهيّأ» with jīm from «غضب» with ḥāʾ. P. 395 records the other line «نصراً أيّدا», “mighty”, and locates Kada’ «بأعلى مكة». Broken word and covenant at 5–6 belong to the poet’s accusation against Quraysh. [Ibn Hisham II, p. 394](https://shamela.ws/book/23833/1131) · [p. 395](https://shamela.ws/book/23833/1132)

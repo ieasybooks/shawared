@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "She Spoke Without Meaning Offence",
-  "intro": "In al-Anbari’s account, Abu Qays returns from fighting with the Aws so altered in appearance that his wife has to hear his voice before she knows him. He answers her surprise by describing what he has carried for Banu Malik, from his coat of mail to the responsibilities of command. The twenty-four verses in the Mufaddaliyyat follow him out on his travelling camel and end with a reflection on how little even a well-equipped man can foresee.",
+  "intro": "Al-Anbari relates that Abu Qays took charge of the Aws in war. When he returned home months later, his wife pushed him away as a stranger. “By God, I did not know you until you spoke,” she said. Her surprise draws out his account of what war has done to him and what he has taken on for his people.",
   "abyat": {
     "1": {
       "translation": [
         "She spoke without meaning anything unseemly.",
         "“Wait. Now your voice has reached me.”"
       ],
-      "sharh": "The wife has drawn back from the stranger at her door. Her first words here ask for a moment. Hearing him speak has given her what looking at him could not."
+      "sharh": "His wife asks him to wait. She has recognised his voice, and he excuses what she said when she took him for a stranger."
     },
     "2": {
       "translation": [
         "You did not know him when you studied him.",
         "War is a ghoul with pains of its own."
       ],
-      "sharh": "He calls himself “him”, seeing the unfamiliar man from his wife’s side of the door. The ghoul of folk belief can change shape, and war has worked a change on his."
+      "sharh": "He describes himself to his wife as the stranger whose face she studied. In the Jamhara she speaks in her own voice and says she did not know him until she looked closely."
     },
     "3": {
       "translation": [
@@ -60,7 +60,7 @@
         "A trusty cutting blade with a biting edge,",
         "and a curved brown shield that takes the blows."
       ],
-      "sharh": "The first half finishes the description of the sword. The brown curve beside it is a leather shield, completing the figure with two differently coloured surfaces."
+      "sharh": "He finishes describing the sword, then turns to the curve and brown colour of his shield. Al-Asma'i explains that such shields were made of camel hide."
     },
     "9": {
       "translation": [
@@ -78,10 +78,10 @@
     },
     "11": {
       "translation": [
-        "A sandgrouse is one thing, its chick another,",
-        "nor is the one tended like the herdsman among men."
+        "The sandgrouse is no small sandgrouse,",
+        "and one who is tended is no herdsman among his people."
       ],
-      "sharh": "The Arabic word for the chick is a little version of the adult bird’s name. The shepherd image adds a distinction in responsibility to the distinction in age."
+      "sharh": "He pairs the sandgrouse with a diminutive of its name, then a herdsman with those in his care. Al-Dabbi takes the first pair to mean that a little does not equal a great deal, and the second to distinguish those who lead from those who are led."
     },
     "12": {
       "translation": [
@@ -93,9 +93,9 @@
     "13": {
       "translation": [
         "We drive them back with a force in full career,",
-        "with chiefs at its head and men who push them back."
+        "with chiefs and men who defend their people."
       ],
-      "sharh": "A group in motion takes shape around its leaders. The word for chiefs also evokes prominent noses, giving the force a face and a front."
+      "sharh": "They drive the attackers back with a vigorous troop. Among its men are the chiefs and those who fight in their people’s defence."
     },
     "14": {
       "translation": [
@@ -109,35 +109,35 @@
         "Until it clears, and there is our standard",
         "amid a company of men all of one kin."
       ],
-      "sharh": "As battle clears, one can see the banner and the men gathered round it. In his account they belong together long before they assemble to fight."
+      "sharh": "When battle clears, their banner stands among men of their own people. Another explanation takes it as the distinction by which people point them out for winning without outside help."
     },
     "16": {
       "translation": [
         "You could have asked the horsemen, when war gathered up its skirts,",
         "how slow I was, and how quick."
       ],
-      "sharh": "The horsemen were witnesses when the battle gathered pace. He invites his wife to hear from them exactly when he held back and when he hurried forward."
+      "sharh": "He asks his wife to consult the riders who saw when he held back and when he pressed on. One reading has war gather up its skirts. Al-Dabbi takes the verb as a bodily sign of a coward’s fright."
     },
     "17": {
       "translation": [
-        "Do I share the wealth that I love",
-        "among them, and answer the caller’s cry?"
+        "Do I spend the wealth that I love",
+        "on them, and come whenever I am called?"
       ],
-      "sharh": "Generosity has a cost because the wealth matters to its owner. His neighbours can judge him by what he gives as well as by how he answers a call."
+      "sharh": "He parts with wealth he loves and needs. When his people call him to fight or to help meet a financial obligation, he comes."
     },
     "18": {
       "translation": [
         "I strike the helmet crest on the day of battle",
         "with my sword, my arm reaching far enough."
       ],
-      "sharh": "At the opening his own helmet had rubbed his head bare. The matching object here is the crest on another man’s helmet, within reach of his arm."
+      "sharh": "His sword reaches the crest of a helmet in battle. Al-Dabbi understands the word for crest as the bone at the top of the head. His reach holds good in another sense, too. Fear never holds him back."
     },
     "19": {
       "translation": [
         "I cross a waste where death is feared,",
         "riding a pale, eager she-camel."
       ],
-      "sharh": "His duties take him beyond the reach of the other horsemen. The pale camel gives him the means to cross open country alone."
+      "sharh": "He crosses open country where travellers fear for their lives. His white she-camel is eager to keep going."
     },
     "20": {
       "translation": [
@@ -165,7 +165,7 @@
         "I dress the saddle with a patterned covering",
         "from al-Hira, or one pieced from strips."
       ],
-      "sharh": "The rider chooses the covering. It may carry a woven design or a pattern made by joining separate pieces of cloth."
+      "sharh": "He dresses the saddle with a patterned rug from al-Hira or a covering made up of separate pieces."
     },
     "24": {
       "translation": [
@@ -273,13 +273,13 @@
       "word": "وادِقٍ",
       "head": "وادِق",
       "root": "و د ق",
-      "meaning": "A quality of the edge, variously understood as biting, piercing or eager for blood."
+      "meaning": "Drawing near. A commentator compares the heat coming close to the ground and a female animal approaching its mate."
     },
     "8.2.1": {
       "word": "وَمُجنَإٍ",
       "head": "مُجنَأ",
       "root": "ج ن أ",
-      "meaning": "A convex shield, curving around its bearer."
+      "meaning": "A convex brown shield of camel hide."
     },
     "8.2.3": {
       "word": "قَرّاعِ",
@@ -321,7 +321,7 @@
       "word": "وَالهاعِ",
       "head": "الهاع",
       "root": "ه و ع",
-      "meaning": "Timidity or fright in the face of difficulty."
+      "meaning": "Timidity or alarm. Another gloss gives intense eagerness with little power to act."
     },
     "11.1.2": {
       "word": "قَطاً",
@@ -333,7 +333,7 @@
       "word": "قُطَيٍّ",
       "head": "قُطَيّ",
       "root": "ق ط و",
-      "meaning": "A diminutive of the name for sandgrouse, here its chick."
+      "meaning": "A diminutive of sandgrouse. Al-Dabbi takes the small form here to signify a small number."
     },
     "11.2.1": {
       "word": "المَرعِيُّ",
@@ -410,18 +410,18 @@
       "word": "قَلَّصَت",
       "head": "قَلَّصَ",
       "root": "ق ل ص",
-      "meaning": "To gather up one’s skirts. Here battle is personified as drawing itself up for action."
+      "meaning": "In one reading war gathers up its skirts. Al-Dabbi takes it to mean that a frightened man’s testicles draw up."
     },
     "17.2.3-4": {
       "word": "دَعوَةَ الدّاعي",
       "head": "دَعوَة الدّاعي",
-      "meaning": "“The caller’s call”, the appeal of someone seeking help."
+      "meaning": "A call to battle, to help pay a collective obligation, or to undertake another honourable duty."
     },
     "18.1.2": {
       "word": "القَونَسَ",
       "head": "القَونَس",
       "root": "ق ن س",
-      "meaning": "The crest or upper part of a helmet."
+      "meaning": "The crest of a helmet. Al-Dabbi understands it here as a bone at the top of the head."
     },
     "18.1.4": {
       "word": "الوَغى",

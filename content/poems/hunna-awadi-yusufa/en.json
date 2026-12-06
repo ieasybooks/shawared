@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "They are the women who tried to turn Joseph aside",
-  "intro": "Abu Tammam travels to Khurasan to praise its governor Abd Allah ibn Tahir. Women who try to dissuade him recall the women in Joseph’s story. The poet shows what the journey costs by looking closely at his camels’ bodies. The abrupt opening divided early critics, while the close gives war itself a voice in the panegyric.",
+  "intro": "Abu Tammam sets out for Khurasan to see its governor, Abd Allah ibn Tahir. The women who would dissuade him remind him of the women in Joseph’s story. On the road he watches the cost of his decision show in his camel’s wasting hump. Even the open country seems to offer prayers for the man he has come to see.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,7 +32,7 @@
         "Leave me to face time’s terrors until one of us gives out.",
         "After its worst perils come its choicest rewards."
       ],
-      "sharh": "The verb can suggest a contest of endurance between the traveller and the terrors. What he wants lies on the far side of them."
+      "sharh": "Let him take his chances against time’s terrors until one outlasts the other. The verb can also suggest pitching his camp in their midst. Either way, what he wants lies on the far side."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "An Indian blade holds its harshness",
         "so long as its edges have not been nicked."
       ],
-      "sharh": "The roughness belongs to the blade’s treatment of what it meets. Once its striking edge is blunted, the comparison with his own resolve would fail."
+      "sharh": "An Indian blade keeps its edge until it is nicked. So long as youth has left him his strength, the traveller can still take on hardship in pursuit of his livelihood."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "Riders sharp as spearpoints stopped for the night",
         "on their like, while the dark masses of night held sway,"
       ],
-      "sharh": "The spearpoints describe both the riders’ mettle and their uncomfortable rest. One commentator also sees the sharp backs of travel-worn mounts."
+      "sharh": "The riders resemble spearpoints in mettle, or simply in how thin they have grown. They might as well be resting on points too, whether on the sharp backs of their camels or on the hard ground where they stop."
     },
     "10": {
       "translation": [
@@ -116,7 +116,7 @@
         "If those western lands had wished to walk and could,",
         "they would have come with us, longing for you."
       ],
-      "sharh": "The lands left behind become fellow travellers in imagination. One manuscript reading also expresses this yearning explicitly."
+      "sharh": "He imagines the western lands longing for the governor. If they could walk, they would join the travellers. Another reading pictures them being driven on the journey."
     },
     "17": {
       "translation": [
@@ -158,7 +158,7 @@
         "He has every cause to feel shame before God first,",
         "then before generosity itself, and to heed it."
       ],
-      "sharh": "The giver answers first to God, then to a virtue which seems able to watch him. Generosity is itself an audience."
+      "sharh": "Two loyalties keep him giving. He would be ashamed before God to withhold a gift, and ashamed before generosity itself to fall short of it."
     },
     "23": {
       "translation": [
@@ -325,7 +325,7 @@
       "word": "السُّؤلَ",
       "head": "السُّؤل",
       "root": "س أ ل",
-      "meaning": "The object of a desire. Other manuscripts read “revenge”."
+      "meaning": "What one seeks or desires. A different reading has “vengeance”."
     },
     "2.2.3": {
       "word": "وَغارِبُهُ",
@@ -465,7 +465,7 @@
       "word": "شَوقاً",
       "head": "شَوق",
       "root": "ش و ق",
-      "meaning": "In longing. A marginal reading agrees with the two transcriptions. Both editions’ main texts describe the journey as a drive."
+      "meaning": "Longing to reach you. Another reading pictures the lands being driven onward."
     },
     "17.1.5": {
       "word": "كَلكَلَ",
@@ -528,7 +528,7 @@
       "word": "العَزمِ",
       "head": "عَزم",
       "root": "ع ز م",
-      "meaning": "Resolution. Both editions print hazm, sound judgement. The transcriptions give azm."
+      "meaning": "Resolve to act. The two commentaries read “sound judgement”."
     },
     "26.2.1": {
       "word": "مَرائي",
@@ -642,7 +642,7 @@
       "word": "نَواجِذُهُ",
       "head": "ناجِذ",
       "root": "ن ج ذ",
-      "meaning": "A back tooth. The reciter appears to use a d sound where both editions give dh. The plural means the lion’s teeth, paired with its claws."
+      "meaning": "The molars at the back of the lion’s mouth."
     }
   }
 }

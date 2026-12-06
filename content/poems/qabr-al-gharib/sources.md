@@ -24,3 +24,7 @@ Each pair was compared on the same sung half with a 0.28 s margin. A higher CTC 
 ## Recording check
 
 All 20 playback cues were transcribed as separate clips from the app master. The word comparison flagged 0 occurrences.
+
+## Bilingual editorial review
+
+Ibn Bassam, al-Dhakhira, III, p. 57, reports the call «بالصلاة على الغريب», the self-elegy and the instruction to inscribe it. His verse 5 has «وافاني به قدر» as in the display. The two al-Muʿjib witnesses on pp. 222 and 120 have «حاباني به قدر». Note 5 of p. 120 gives «اختصه ومال إليه», lending the decree the language of favour. Note 6 glosses «تهادى» as «مشى متمايلاً» and note 9 «الإسعاد: المعاونة». The body’s swaying on the bier and the flowers’ sympathy now read through in both languages. The printed scan p. 222 gives «روّاك» at 7, as displayed. [Ibn Bassam, III, p. 57](https://shamela.ws/book/1035/991) · [Al-Marrakushi, p. 222](https://archive.org/details/0664-pdf_202105/page/n227/mode/1up) · [annotated al-Muʿjib, p. 120, notes 2, 5–6 and 9](https://shamela.ws/book/8559/127)

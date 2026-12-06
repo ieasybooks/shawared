@@ -31,3 +31,7 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 9.2 · 41.70 s | «ك» → «بيك» | The continuous transcript recovers the words across the word or half-line boundary. |
 | 10.1 · 44.12 s | «يب» → «يبدي» | The continuous transcript recovers the words across the word or half-line boundary. |
 | 10.2 · 46.48 s | «كي علي الملك المولي» → «بسم الله الرحمن الرحيم» | The clip begins mid-word in يُبكى. Cohere transcribes the full ending «وقد يبكى على الملك المولي» and the closing verse is complete in both print witnesses. |
+
+### The shadow and the heart
+
+*Luzum ma la yalzam*, II, p. 239, opens «وتشبّهت بظلّ». The fifth footnote explains «أي وكلّ ظلّ زائل». At 5 the heart just named, «خلدي», supplies a subject for «وإن ظنّ التسلّي». Al-Badi‘i, *Awj al-taharri*, pp. 125–126, prints «بظلي» and gives «بظلّ» in note 10. It places «ما تسلّى خلدي» before «أيها الدنيا», whereas the diwan names the world first. Both witnesses close «والصبا ملك». [Diwan, p. 239](https://mc.dlib.nyu.edu/files/books/columbia_aco001558/columbia_aco001558_lo.pdf#page=245) · [Al-Badi‘i, pp. 125–126](https://mc.dlib.nyu.edu/files/books/auc_aco001127/auc_aco001127_lo.pdf#page=149)

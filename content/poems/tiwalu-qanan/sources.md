@@ -250,3 +250,11 @@ Candidates are compared in fixed actual-word or stated contextual windows, with 
 | 53.1-initial | 391.14–391.66 | فَأَضحى | -20.53 |
 
 Independent phone evidence is retained in `phones-second.json`, `phones-third.json`, `phones.json` and their logs. The first partial phone run’s console output is retained without pretending it produced a complete saved JSON. House-style, scoped content and final text/timeline/PCM checks pass; upload remains part of the batch publication.
+
+## Notes on the explanations
+
+Mu'jiz Ahmad dates the campaign at p. 328 and says of its account «لم يشهدها، فشرحها له سيف الدولة». The offender's misreading of the prince's delay, Kilab changing sides, the ropes, and the contrast between trained leanness and wasting follow the two commentaries. The rival chafing and burdening readings at 6 stay on the card. [Mu'jiz Ahmad, p. 328](https://shamela.ws/book/753/328) · [Mu'jiz Ahmad, p. 333](https://shamela.ws/book/753/333) · [Al-Wahidi, pp. 284–285](https://shamela.ws/book/754/284) · [Conditioned horses](https://shamela.ws/book/754/285).
+
+At 21, 25–27 and 31, the notes give the rider's choice, Mashrafi swords, the lowing herds, the dust or place name, and the named watering places. The previously documented indistinct consonants at 21 and 25 stay on screen without decoder details. At 30 al-Wahidi specifies «فسقطوا ووطئتهم الخيل». At 34 the land is bewildered by the arriving army, «تتحير فيهم من كثرتهم». The singular and plural referents remain on the card, as does the prince's supposed immunity at 35–36 in the poet's own terms. [Al-Wahidi, p. 285](https://shamela.ws/book/754/285) · [Al-Wahidi, p. 286](https://shamela.ws/book/754/286) · [Mu'jiz Ahmad, p. 336](https://shamela.ws/book/753/336).
+
+The envoys ask for pardon, «يسألون العفو لا غير». The alternative words for the land, the gazes and the challengers remain on the cards at 53, 55 and 58. The bracelet is the prince, for Ka'b «يفتخرون بك وأنت زين لهم وإن أثرت فيهم», the basis for the appeal to shared descent. The recording decisions for all the cards are retained in the source log. [Al-Wahidi, p. 287](https://shamela.ws/book/754/287) · [Mu'jiz Ahmad, pp. 338–339](https://shamela.ws/book/753/338) · [Closing plea](https://shamela.ws/book/753/339).

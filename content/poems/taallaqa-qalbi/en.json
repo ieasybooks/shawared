@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Love’s Curse",
-  "intro": "Hudhayfa al-Arji titled this poem “Love’s Curse” in his collection Mudaf ilayki. A man who wishes his heart had broken before it fell in love tells the woman he hoped to marry what became of their plans. His anger widens to include the families who refused them and comes back to the two lovers themselves. The recording sings nineteen of the twenty-one verses.",
+  "intro": "In “Love’s Curse”, from his collection Mudaf ilayki, Hudhayfa al-Arji addresses the woman he hoped to marry. He blames the families who opposed the match, then turns to what the two lovers themselves failed to do. The recording includes nineteen of the poem’s twenty-one verses.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "I regretted declaring my love for you. I wish",
         "I had stayed silent and never ventured into longing for you."
       ],
-      "sharh": "He locates the moment at which he might have chosen differently. Declaring his love now feels like wading into something he could never cross."
+      "sharh": "He wishes he had kept his love to himself. He speaks of longing as something he waded into."
     },
     "4": {
       "translation": [
@@ -53,14 +53,14 @@
         "I waited patiently for so long, trying",
         "to make a dream we shared come true."
       ],
-      "sharh": "Waiting still felt like something he could do. The dream had passed between them often enough to seem something they could bring about."
+      "sharh": "Throughout the wait he was still trying to make their shared dream come true."
     },
     "8": {
       "translation": [
         "But all the clans refused our innocence.",
         "Woe to whoever makes an enemy of purity."
       ],
-      "sharh": "The clans stand for the wider families with a say in the match. In his account the wish to marry openly is the very innocence they have rejected."
+      "sharh": "Their families refused the match. In his eyes their wish to marry was honourable, and he curses those who opposed it."
     },
     "9": {
       "translation": [
@@ -74,7 +74,7 @@
         "So we left. Nothing blessed our love,",
         "and we had no wish to stay in suspense."
       ],
-      "sharh": "Staying together without a recognised future was itself a painful prospect. Leaving breaks that suspension."
+      "sharh": "They parted. With no blessing on their love, neither wanted to go on wondering whether they could stay together."
     },
     "11": {
       "translation": [
@@ -88,7 +88,7 @@
         "Before we parted, I dreamed we would",
         "last. We did not, and neither did our meetings."
       ],
-      "sharh": "“Last” occurs first as a hope, then twice as something denied. Even the ordinary chance to meet has gone."
+      "sharh": "He uses the same verb three times. He dreamed they would last, then says that neither their love nor their meetings lasted."
     },
     "13": {
       "translation": [
@@ -106,8 +106,8 @@
     },
     "15": {
       "translation": [
-        "Gently. My love is no love off a shelf,",
-        "to be tossed away and another brought out and polished."
+        "Have mercy. My love comes in no package",
+        "to be thrown away and another brought out and polished."
       ],
       "sharh": "A packaged article has a replacement ready. Polishing up the next one for display makes the imagined exchange especially humiliating."
     },
@@ -116,11 +116,11 @@
         "If I were told I must be cast into the sea for her,",
         "I would not mind dying, drowning there."
       ],
-      "sharh": "He imagines an extreme test of what he would do for her. He now calls her “her”, as if making the declaration before witnesses."
+      "sharh": "He says he would let himself be thrown into the sea for her, even if he drowned. For this declaration he speaks of her in the third person."
     },
     "17": {
       "translation": [
-        "Gently. You have left me only tears,",
+        "Have mercy. You have left me only tears,",
         "a bare pulse and a heart split open."
       ],
       "sharh": "Only a few bodily signs seem to survive. The “primitive” pulse is life reduced to its simplest beat."
@@ -130,7 +130,7 @@
         "Our love was bound to pass away.",
         "I fell, though I knew it all in advance."
       ],
-      "sharh": "Foreknowledge gave him no immunity. He could see the fall in advance and still be the one who fell."
+      "sharh": "Even when he fell in love, he says, he knew how it would end."
     },
     "19": {
       "translation": [
@@ -162,7 +162,7 @@
       "word": "يُحَرَّقا",
       "head": "حَرَّقَ",
       "root": "ح ر ق",
-      "meaning": "Be burned up. The book and the lyrics double the middle consonant, supplying the syllable the metre needs."
+      "meaning": "Be burned up."
     },
     "5.2.4-5": {
       "word": "كَمالٍ تُصُدِّقا",
@@ -213,7 +213,7 @@
     "15.1.1": {
       "word": "حَنانَيكِ",
       "root": "ح ن ن",
-      "meaning": "“Mercy upon mercy”, a plea for gentleness."
+      "meaning": "“Mercy upon mercy.” He begs her to be gentle with him."
     },
     "15.2.4": {
       "word": "وَيُؤَلَّقا",
@@ -225,7 +225,7 @@
       "word": "أُلقى",
       "head": "أَلقى",
       "root": "ل ق ي",
-      "meaning": "Be cast or thrown in. The published line spells the verb with final ya. The performance favours the passive ending in a."
+      "meaning": "Be thrown into the sea. The published text spells the ending with ya. The line is understood here as passive."
     },
     "17.2.2": {
       "word": "بِدائِيّاً",

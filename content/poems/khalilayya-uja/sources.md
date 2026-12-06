@@ -96,3 +96,11 @@ The earlier timing pass also flagged 13.1 and 23.2. Each has a supplemental Auda
 | 56.1 | «لقد خفت ألا تقنع النفس بعدها» | «لقد خفت ألا تقنع النفس بعدها» | Sung «ألا» realises «أن لا» with normal assimilation. The syntax is «خفتُ أن لا تقنع النفس» and both words are written separately in al-Jabr p. 113. No sung syllable is missing. |
 | 58.1 | «سلام على الدنيا فما هي راحته» | «سلام على الدنيا فما هي راحة» | «فما هي راحةٌ» ends with the indefinite noun, and the next half sets its condition. The broader clip restores it. The narrow clip's «راحته» adds a possessor. Al-Jabr p. 113. |
 | 59.1 | «ولا مرحبا بالربع لستم حلولهم» | «ولا مرحبا بالربع لستم حلوله» | «حلولَه» refers to the singular dwelling place, «الرّبع». The fuller clip gives this suffix. Isolated Cohere adds final m as though several dwellings were meant. Al-Jabr p. 113. |
+
+## Editorial readings
+
+Printed 13 is paired with «فرشت» in the editor’s note, which explicitly understands «تولّى صوبها» as «توالى وعاد للانهمار ثانية». The lover gets a little more rain after the pause. The first-person variant at 5 can be read in al-Qali, «بكت عيني اليسرى». [Al-Jabr, p. 108, n. 2](https://archive.org/details/diwan-al-simmah-qushayri/page/n108/mode/1up) · [Al-Qali, I, p. 191](https://shamela.ws/book/9160/191)
+
+At 39 al-Jabr glosses the women’s reply with «السم المنقع: الناقع المميت». At 43 his note gives «الليت: صفحة العنق من أمام» and describes the two side veins of the neck. The contrasting animal figures at 48 and 54 remain distinct. The former is led to look towards Najd by his tether, and only the latter is expressly identified as a young she-camel with a calf, «بكرة بكر … حوارها». [Al-Jabr, p. 111, nn. 2, 6](https://archive.org/details/diwan-al-simmah-qushayri/page/n111/mode/1up) · [Pp. 112–113](https://archive.org/details/diwan-al-simmah-qushayri/page/n112/mode/2up)
+
+At the end printed 63 has «حرام على الأيام أن تجمعا» while the displayed and documented sung wording is «أن نتجمّعا». The two versions give the days and the lovers different grammatical roles. The revised last half gives “we” the act of coming together, with the days imagined as forbidding it. [Al-Jabr, p. 113](https://archive.org/details/diwan-al-simmah-qushayri/page/n113/mode/1up) · [Recitation](https://www.youtube.com/watch?v=Vk0QaxrxMSU)

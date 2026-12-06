@@ -4,77 +4,77 @@
     "name": "Shawared"
   },
   "title": "I Witnessed Beardless Riders on Sleek Horses",
-  "intro": "The ten verses sung here are the version in al-Asma'i's anthology. Amr ibn Ma'di Karib sees horses coming like water released into irrigation channels and acknowledges a moment when his courage faltered. At the close even the right to speak depends on what the spears have done.",
+  "intro": "Amr ibn Ma'di Karib remembers horsemen bearing down on him at daybreak. He tells how his nerve failed, how he stood his ground, and what it was like to defend the men of Jarm as they rode away. These are the ten verses collected by al-Asma'i.",
   "abyat": {
     "1": {
       "translation": [
         "Beardless riders on sleek horses, I saw them give chase",
         "just before sunrise, or as it first broke."
       ],
-      "sharh": "Two short rhyming words pair the smooth faces of the riders with the smooth coats of their mounts."
+      "sharh": "The riders’ smooth young faces and their horses’ sleek coats answer each other in the sound of the Arabic words."
     },
     "2": {
       "translation": [
-        "I came on them at dawn with a gleaming host, its helmets flashing",
-        "so that eyes looking into it narrowed against the glare."
+        "At dawn I came upon them with a bright host, its helmets flashing.",
+        "Eyes grew red with anger at the sight."
       ],
-      "sharh": "The whiteness is a mass of polished armour catching the first sunlight."
+      "sharh": "He brings an armoured company against them at dawn. Its helmets flash white, and the eyes that meet them turn red with anger."
     },
     "3": {
       "translation": [
-        "When I saw the horsemen streaming on",
-        "like irrigation channels let loose to run their length,"
+        "When I saw the horses sweeping on",
+        "like water let loose down the channels of a field,"
       ],
-      "sharh": "A familiar agricultural sight supplies the shape and motion of the cavalry."
+      "sharh": "The riders stream on one after another like water released to run down furrows in a field."
     },
     "4": {
       "translation": [
         "my heart surged into my throat at the first shock.",
         "I forced it back to what it feared, and it steadied."
       ],
-      "sharh": "The courage claimed here includes a moment of fear and the work of overcoming it."
+      "sharh": "His first impulse is fear. He makes himself face the very thing he dreads until his nerve holds."
     },
     "5": {
       "translation": [
         "Why say the spear weighs on my shoulder",
         "if I never thrust when the horsemen turn away?"
       ],
-      "sharh": "The weight of an idle weapon becomes a reproach to its bearer."
+      "sharh": "He calls himself to account. He carried the weight of that spear on his shoulder for a day like this."
     },
     "6": {
       "translation": [
         "I hamstrung the mount of both sons of Durayd.",
         "Pride in my ties by marriage did not stay me."
       ],
-      "sharh": "Marriage ties complicate the opposition between the two sides."
+      "sharh": "The two sons of Durayd were related to him by marriage. He still brought down their horse for his own people."
     },
     "7": {
       "translation": [
         "God curse Jarm every time the sun rises,",
         "dogs’ faces that snarl and bristle when set fighting."
       ],
-      "sharh": "The dawn of the opening returns as the measure of a curse renewed daily."
+      "sharh": "Each sunrise is another occasion to curse Jarm. He pictures dogs bristling for a fight before he tells how the men fled."
     },
     "8": {
       "translation": [
         "I stood there like a target for spears,",
         "fighting for the sons of Jarm while Jarm fled."
       ],
-      "sharh": "Their retreat leaves the defender more exposed than the men he came to defend."
+      "sharh": "He stays to fight for men already in flight. From where he stands, every spear seems to have him for its target."
     },
     "9": {
       "translation": [
-        "Jarm was of no help to its kinsmen Nahd when they met.",
+        "Jarm could not stand against Nahd when the two met.",
         "At the encounter Jarm scattered in terror."
       ],
-      "sharh": "The named ally makes the accusation specific."
+      "sharh": "Amr had counted on Jarm to stand up to Nahd. Al-Tabrisi explains that they were to deal with Nahd for him. Instead they scattered in fear."
     },
     "10": {
       "translation": [
-        "If my people’s spears had given me something to say,",
-        "I would have spoken. Their spears tied my tongue."
+        "Had my people’s spears given me a voice,",
+        "I would have spoken. Their spears have silenced me."
       ],
-      "sharh": "A warrior’s deeds supply a poet with his words. Their absence leaves him speechless."
+      "sharh": "Had his people stood and fought, he could have boasted of them. Their spears have instead left him as helpless as a man whose tongue is split."
     }
   },
   "words": {
@@ -82,7 +82,7 @@
       "word": "وَمُردٍ",
       "head": "أَمرَد",
       "root": "م ر د",
-      "meaning": "Beardless youths. Their smooth faces are paired with the sleek coats of their horses."
+      "meaning": "Beardless young men."
     },
     "1.1.3": {
       "word": "جُردٍ",
@@ -100,7 +100,7 @@
       "word": "بَيضُها",
       "head": "بَيض",
       "root": "ب ي ض",
-      "meaning": "Iron helmets, bright in the early sunlight."
+      "meaning": "The riders’ iron helmets."
     },
     "3.2.4": {
       "word": "فَاسبَطَرَّتِ",
@@ -130,7 +130,7 @@
       "word": "دَريئَةٌ",
       "head": "دَريئَة",
       "root": "د ر أ",
-      "meaning": "A target set up for practice. The speaker feels exposed in the same way."
+      "meaning": "A target set up for practice."
     },
     "9.2.5": {
       "word": "اِبذَعَرَّتِ",
@@ -142,7 +142,13 @@
       "word": "أَجَرَّتِ",
       "head": "أَجَرَّ",
       "root": "ج ر ر",
-      "meaning": "Held his tongue fast. His people's conduct leaves him with no boast to utter."
+      "meaning": "Slit the tongue. He imagines the spears doing this to his own tongue."
+    },
+    "2.2.5": {
+      "word": "اِزمَهَرَّت",
+      "head": "اِزمَهَرَّ",
+      "root": "ز م ه ر",
+      "meaning": "Grew red with anger, said of the eyes."
     }
   }
 }

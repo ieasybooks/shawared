@@ -58,3 +58,7 @@ Release `af6b317300ec72a2` has 16 timed half-occurrences, 82 timed words and 6 f
 | 8.2 | 91.34–96.90 | قدما مائرا إلا جوا في الحيازم | ما عاد من مائر إلا جوى في الحيازم | Both clips recover مائراً and الحيازم. The phone onset of the actual half is d–a–m–a without a preceding q. The object دماً supplies what the listener fails to see after the arrows pierce hearts. |
 
 The sole archived release has six differences and one extra opening check. The current gap scan found no long, audible interval between these selected halves. [Gap review](../../../media/work/hMX1AnHyTbY/gap-review/928da4728e12bf2b/gaps.json)
+
+## Editorial reading
+
+Al-Husri I pp. 48–49 places the blood claim directly after the opening oath, then «أصدّ ... ابتلاع العلاقم». The two sides of the action in the latter are her impression of coldness and the bitterness he feels. The death at 4 and the spears at 5 belong to his imagined claim for blood. Al-Murtada glosses «حصى المرجان» at 7 as «صغار اللؤلؤ», then al-Husri’s close gives «ولا ترى دماً مائراً إلا جوى في الحيازم». [Al-Husri I, p. 48](https://shamela.ws/book/10768/44) · [p. 49](https://shamela.ws/book/10768/45) · [Al-Murtada I, p. 520](https://shamela.ws/book/20937/550)

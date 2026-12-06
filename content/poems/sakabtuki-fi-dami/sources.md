@@ -50,3 +50,9 @@ The 16 comparisons use the signed alignment above and candidate set `eb0c9f6ce6f
 | 10.2.2 | 2 | 95.74–96.68 | يَنساكَ -8.71 · يَنساكِ -13.09 |
 | 8.1.3 | 1 | 51.18–51.52 | تَرى -12.83 · تُرى -13.03 |
 | 8.1.3 | 2 | 58.26–58.62 | تُرى -10.65 · تَرى -11.18 |
+
+## Editorial readings
+
+Dar Gharib pp. 123, 125–126 separately sets «حنايا القلب ترعاه», «وراح القلب في فرح / يغنّي سرّ نجواه», then «شدونا الحب للدنيا … رأينا حبّنا طفلاً». At 2 the heart begins to sing. At 5 p. 125 prints «وآمنَ في دجى زمنٍ / عنيدٍ في خطاياه». The construction puts the heart’s belief inside this time of darkness. Page 126 gives the title line as a reply after «فقلتِ». [Dar Gharib, p. 123](https://archive.org/details/elshandawily13807/page/n119/mode/1up) · [P. 125](https://archive.org/details/elshandawily13807/page/n121/mode/1up) · [P. 126](https://archive.org/details/elshandawily13807/page/n122/mode/1up)
+
+In the collected poems pp. 291–292 the question is «سنهدم ما بنيناه؟!», the heart at 10 is what the lover would forget, and «حبّنا قدر … ومهما ضاع نلقاه» makes love the object of their shared finding. The next poem starts under a new title on p. 293. Both editions give feminine address in the first part and «فقلتِ» in the reply. The earlier recorded evidence for the masculine address in the song remains in the packet. [Collected poems, pp. 291–292](https://archive.org/details/BBib-Alex-02192/page/n292/mode/2up) · [Next title, p. 293](https://archive.org/details/BBib-Alex-02192/page/n294/mode/1up)

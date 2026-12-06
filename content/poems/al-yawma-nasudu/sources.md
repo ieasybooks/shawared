@@ -29,3 +29,7 @@ The lead compared every app half with isolated Cohere recognition, then widened 
 The extra medical advertising sentence at the end of full Cohere has no equivalent in the original-clock tail. Both copies of the sung last line occupy time.
 
 Working evidence is in `media/research/al-yawma-nasudu/` (reader drafts, images and collation) and `media/work/dSuK7GcKtlk/` (cut, phones or word alignment, whole transcripts, final `verify.log` and `audited-flags/asr`). The timings and ASR strings document this performance. Where clipped or stretched sounds admit more than one reading, the discussion above gives the grounds for the editorial choice.
+
+## Bilingual editorial review
+
+The first stage direction at the Azbakiyya Garden theatre says «يناجيه رجل». Only the man is assigned speech there. At the end «انشقّ صدر أبي الهول عن فتى وفتاة ... وأنشدا هذا النشيد». In 2 the delayed subject is «وطن» and the two directions of sacrifice are «نفديه ويفدينا». At 3 the parallel phrases are «بالحق» and «بعين الله». At 6 «وكفى الآباء رياحينا» lets the ancestors supply the garden’s fragrance. The Karnak and pyramid of 9 stand immediately before the building image at 10. At 12 both printed halves are the complete appeal. [Cairo, p. 153](https://upload.wikimedia.org/wikisource/ar/1/1a/الشوقيات1.pdf#page=155) · [p. 166](https://upload.wikimedia.org/wikisource/ar/1/1a/الشوقيات1.pdf#page=168) · [Beirut, p. 145](https://archive.org/details/BBib-Alex-02914/page/n148/mode/1up)

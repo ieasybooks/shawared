@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "I Cannot Tell for Which Victory to Congratulate You",
-  "intro": "Ibn Wasil identifies this as Ibn Sana al-Mulk's address to Saladin on his victories, with an account of Hattin in 583 AH (1187 CE). The king taken prisoner and Raynald of Châtillon meet different fates in the poem. Its account of the campaign and the captured cross speaks in the partisan religious idiom of an Ayyubid court ode.",
+  "intro": "Ibn Wasil says that Ibn Sana al-Mulk wrote these congratulations to Saladin and recalled the battle of Hattin in 1187. The poet cannot decide where to begin. For every fortress won in Syria he imagines a palace gained in paradise. The Frankish king survives as a prisoner in chains, while Raynald of Châtillon, lord of Kerak, is killed. Near the close the poet returns to his opening difficulty, now at a loss even for words.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "Shall we congratulate you on taking Syria",
         "or on gaining Eden?"
       ],
-      "sharh": "Aden can be heard as a place name, while Eden prepares the next verse's gardens of paradise."
+      "sharh": "He cannot decide whether to congratulate Saladin on what he has won on earth or on what awaits him in paradise. The next line gives him a heavenly palace for every fortress he has won in Syria."
     },
     "4": {
       "translation": [
@@ -53,7 +53,7 @@
         "God acknowledged your deed on the Throne",
         "and praised it in the company of angels."
       ],
-      "sharh": "The poet imagines a heavenly audience for the victory he is celebrating on earth."
+      "sharh": "The poet imagines God on his throne praising Saladin before the angels. What began as a courtly congratulation can now be heard in heaven."
     },
     "8": {
       "translation": [
@@ -134,10 +134,10 @@
     },
     "19": {
       "translation": [
-        "You pluck victory from your blades as though",
-        "someone had changed the dots in “blade” and made it “branch”."
+        "You pluck victory from your blades, as though “blade”",
+        "had been misread, or the blade itself had turned into a branch."
       ],
-      "sharh": "The written shapes for a sharp blade and a branch differ in their dots. The pun lets the patron pick victory like fruit."
+      "sharh": "Victory is fruit to be plucked from a blade. Perhaps a reader shifted the dots and read “branch” for “blade”. Or perhaps the blade itself has turned into a branch."
     },
     "20": {
       "translation": [
@@ -151,7 +151,7 @@
         "They charged in the bulk of mountains, but",
         "your cavalry charges turned them into carded wool."
       ],
-      "sharh": "The change from mountain to wool evokes a Quranic image of solidity dissolving."
+      "sharh": "The charging men seem as massive as mountains until the poet makes them light as wool. The image recalls the mountains becoming carded wool in the Quran."
     },
     "22": {
       "translation": [
@@ -179,7 +179,7 @@
         "They claimed wealth among men, yet",
         "victory made you richer and more abundantly endowed."
       ],
-      "sharh": "The value of military wealth is judged by the outcome of the encounter."
+      "sharh": "The enemy claimed an advantage in wealth. Victory leaves the sultan both richer and better endowed. The paired verbs echo a verse of Surat al-Najm."
     },
     "26": {
       "translation": [
@@ -240,16 +240,16 @@
     "34": {
       "translation": [
         "Their object of worship remained a captive in your hands,",
-        "brought low. The poet calls for fire to be its prison."
+        "brought low. Make fire its prison."
       ],
-      "sharh": "The object is the captured cross. The imperative expresses the polemical voice of this Ayyubid victory ode."
+      "sharh": "The captive in this taunt is the cross taken at Hattin. The poet gives it the humiliation of a prisoner and addresses his next demand to Saladin."
     },
     "35": {
       "translation": [
         "They crucified their lord, yet he did not avail them.",
-        "Who, the poet asks, ever gave help after crucifixion?"
+        "Who ever saw a man give aid after he had been crucified?"
       ],
-      "sharh": "The speaker's taunt is part of the poem's medieval religious polemic about the cross."
+      "sharh": "He imagines the captured cross powerless to come to anyone’s aid. The question belongs to the poet’s taunt against the defeated Christians."
     },
     "36": {
       "translation": [
@@ -281,8 +281,8 @@
     },
     "40": {
       "translation": [
-        "He held a supposition. Your certainty in",
-        "God proved truer, and his supposition more false."
+        "He staked everything on a hope. Your trust in",
+        "God proved truer, his expectation false."
       ],
       "sharh": "The antithesis sets a claim to religious certainty beside a prediction proved wrong."
     },
@@ -298,7 +298,7 @@
         "The prince he curses now lies slain.",
         "He wished that day had brought him better fortune."
       ],
-      "sharh": "The figure called “the prince” is Raynald of Châtillon. The chronicle distinguishes his death from the king's captivity."
+      "sharh": "The captive king is still alive. It is Raynald, called “the prince”, who lies slain and whom the poet imagines wishing that day had gone better for him."
     },
     "43": {
       "translation": [
@@ -312,7 +312,7 @@
         "The brides among the cities walked in procession unveiled,",
         "and the fruits of their wealth were gathered."
       ],
-      "sharh": "Bride and orchard provide two celebratory images for the cities that changed hands."
+      "sharh": "The captured cities come out like brides in a procession, and their wealth is gathered like fruit. In Ibn Wasil’s version it is hopes that bear fruit."
     },
     "45": {
       "translation": [
@@ -400,7 +400,7 @@
       "word": "عَضبَ",
       "head": "عَضب",
       "root": "ع ض ب",
-      "meaning": "A sharp blade. Moving the dots turns the written word for the blade into the word for a branch bearing fruit."
+      "meaning": "A keen blade. Without their dots, the Arabic words for blade and branch have the same outline. The victory can be picked like fruit."
     },
     "21.2.4": {
       "word": "عِهنا",
@@ -429,7 +429,7 @@
       "word": "جُبنا",
       "head": "جُبن",
       "root": "ج ب ن",
-      "meaning": "Cowardice, directly reversing the vaunted courage. The digital diwan gives junanan."
+      "meaning": "Cowardice, after their earlier show of courage. The printed diwan agrees with the sung word. The electronic text has a different noun, junan, “shields”."
     },
     "29.2.5": {
       "word": "مِجَنّا",
@@ -464,6 +464,12 @@
       "word": "أَسنى",
       "root": "س ن و",
       "meaning": "Highest in worth."
+    },
+    "42.2.2": {
+      "word": "تَمَنّى",
+      "head": "تَمَنّى",
+      "root": "م ن ي",
+      "meaning": "Wished for good fortune. Ibn Wasil and Abd al-Latif Hamza read “by a right hand through which the faith lacked no good fortune”, playing on yamin (يمين), right hand, and yumn (يُمن), good fortune."
     }
   }
 }

@@ -4,12 +4,12 @@
     "name": "Al-Buhturi's Diwan, Hasan Kamil al-Sayrafi and Abd al-Rahman al-Barquqi editions"
   },
   "title": "A dwelling by al-Qatul, its ruined fabric worn away",
-  "intro": "Al-Buhturi mourns the caliph al-Mutawakkil, assassinated at Samarra in 247 AH (861 CE), turning the Ja'fari palace into the deserted campsite of an elegy. The poem moves from its empty rooms to the killing and the failure of the ruler's supporters, then accuses the crown prince and hopes for a loyal successor. Al-Sayrafi explains the people involved, while Abd Allah al-Tayyib discusses the imagery and questions the poet's claim to have defended the caliph with his bare hands. Osama al-Nahari recites all thirty-three bayts once; the notes identify the performed readings that differ from the two printed editions.",
+  "intro": "The east wind still visits al-Mutawakkil’s empty palace by the Qatul, morning and evening. The caliph was murdered at Samarra in 247 AH (861 CE). Recalling that night, al-Buhturi asks who will avenge him when suspicion falls on his own son, the crown prince.",
   "abyat": {
     "1": {
       "translation": [
-        "A dwelling by al-Qatul, its ruined fabric worn away;",
-        "time's reversals return as an army raiding it."
+        "A dwelling by the Qatul, even its ruins worn away,",
+        "with the blows of time camped like an army to raid it."
       ],
       "sharh": "The elegy opens with the caliph's abandoned dwelling instead of a lover's deserted campsite. Time becomes an army that keeps attacking what it has already ruined."
     },
@@ -25,7 +25,7 @@
         "How many gentle days once passed there,",
         "soft in their edges, delighting the beholder."
       ],
-      "sharh": "The remembered days have the soft edges of fine cloth and delight anyone who sees them. The performance makes the beholder the recipient of delight; the printed witnesses instead describe the scene's freshness."
+      "sharh": "Life there once felt as soft as fine cloth, and anyone looking on took delight in it. The diwan instead speaks of the freshness of the scene itself."
     },
     "4": {
       "translation": [
@@ -116,7 +116,7 @@
         "Nor did those he counted on come to al-Mu'tazz's aid;",
         "a people's strong man is strong through his defender."
       ],
-      "sharh": "Al-Mu'tazz, the murdered caliph's son, receives no effective help from those expected to support him. The closing maxim makes a ruler's strength depend on his allies."
+      "sharh": "The caliph’s son al-Mu'tazz found no one to stand by him. Some commentators read his name as an adjective for his father, the once powerful ruler left without defenders."
     },
     "17": {
       "translation": [
@@ -183,10 +183,10 @@
     },
     "26": {
       "translation": [
-        "Can I hope a blood-shedder will demand vengeance,",
-        "ever, when the heir owed blood is himself its shedder?"
+        "How can I hope for vengeance from a blood-shedder",
+        "when the man owed blood is the one who shed it?"
       ],
-      "sharh": "The man expected to avenge his father is accused of causing his death. The same person occupies both sides of the blood debt, making the promised revenge seem impossible."
+      "sharh": "The son should be the one to avenge his father. In the poet's accusation, the man who holds the blood claim is also the man it lies against."
     },
     "27": {
       "translation": [
@@ -323,13 +323,13 @@
       "word": "وَيونَقُ",
       "head": "آنَقَ",
       "root": "أ ن ق",
-      "meaning": "Is delighted: a passive form with the hamza eased in recitation. The displayed vowel and phonetic evidence support the passive; al-Sayrafi prints an active verb with “its freshness”."
+      "meaning": "Takes delight in the sight."
     },
     "3.2.4": {
       "word": "ناظِرُهُ",
       "head": "ناظِر",
       "root": "ن ظ ر",
-      "meaning": "Its beholder. The studio card and both transcribers give this reading, supported by a fricative in the independent phone trace. Both editions instead have nadiruhu, its freshness; the alignment score alone cannot distinguish them."
+      "meaning": "The person looking on. The diwan instead gives nadiruhu, the scene’s freshness or beauty."
     },
     "4.1.3": {
       "word": "الجَعفَرِيِّ",
@@ -382,7 +382,7 @@
       "word": "يَبهَجُ زائِرُهُ",
       "head": "بَهِجَ",
       "root": "ب ه ج",
-      "meaning": "Its visitor rejoices. The printed vowels, studio card and acoustic evidence make “visitor” the subject, rather than the object of “delights”."
+      "meaning": "Whoever visits the palace rejoices."
     },
     "7.1.3-4": {
       "word": "وَحشَ القَصرِ",
@@ -422,7 +422,7 @@
       "word": "فَهُتِّكَت",
       "head": "هَتَّكَ",
       "root": "ه ت ك",
-      "meaning": "Were torn away or exposed. The doubled consonant in this passive form is supported by the card and the phone trace."
+      "meaning": "Were torn down, leaving what they once concealed exposed."
     },
     "9.2.1": {
       "word": "أَنيسٌ",
@@ -502,7 +502,7 @@
     "16.1.3": {
       "word": "المُعتَزَّ",
       "head": "المُعتَزّ",
-      "meaning": "Al-Mu'tazz: Muhammad, the murdered caliph's son and a later caliph. Al-Sayrafi specifies that this names the son rather than describing his father as powerful."
+      "meaning": "Al-Mu'tazz, son of al-Mutawakkil, in al-Sayrafi’s reading. Others take the word to mean “the mighty one”, his father."
     },
     "16.1.6": {
       "word": "يُرتَجى",
@@ -518,7 +518,7 @@
     "17.1.2-3": {
       "word": "رَيبُ الدَّهرِ",
       "head": "رَيب الدَّهر",
-      "meaning": "“The assaults of time”: calamities. The recitation follows al-Sayrafi; Cairo has “the sword's blade”."
+      "meaning": "The blows of fate. Another reading has “the sword blade”."
     },
     "17.1.6": {
       "word": "فَتحِهِ",
@@ -556,7 +556,7 @@
     "19.1.2-3": {
       "word": "لِعُبَيدِ اللَّهِ",
       "head": "عُبَيد اللَّه بن يَحيى",
-      "meaning": "Ubayd Allah ibn Yahya ibn Khaqan: al-Mutawakkil's vizier. Al-Sayrafi gives this lineage; al-Tayyib's description of him as al-Fath's brother is mistaken."
+      "meaning": "Ubayd Allah ibn Yahya ibn Khaqan, al-Mutawakkil’s vizier."
     },
     "19.2.3": {
       "word": "وُرّادِ",
@@ -714,7 +714,7 @@
       "word": "مُلِّيَ",
       "head": "مُلِّيَ",
       "root": "م ل و",
-      "meaning": "Was granted enjoyment or long possession; the curse asks that the heir not enjoy his inheritance. The doubled consonant is supported by the card and phone trace."
+      "meaning": "Was given time to enjoy something. The poet prays that the heir will have no joy in his inheritance."
     },
     "28.1.4": {
       "word": "تُراثَ",

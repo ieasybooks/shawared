@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Al-Buhturi’s Sin Ode",
-  "intro": "Al-Buhturi visits the ruined palace of the Persian kings at al-Mada’in, seeking consolation for his own disappointments. His editor Hasan Kamil al-Sayrafi argues for a visit in 270 AH (883–884 CE), rather than immediately after al-Mutawakkil’s assassination. The poem moves from personal dignity to a painted battle, imagined courtly gatherings and gratitude for Persian aid to his ancestors in Yemen. Osama al-Nahari recites all fifty-six bayts, ending with an allegiance to nobility across differences of ancestry.",
+  "intro": "Al-Buhturi rides to the ruined palace of the Persian kings at al-Mada'in, looking for comfort after his disappointments in Iraq. A battle painted on the wall seems so alive that he reaches out to touch the men. Al-Sayrafi dates the visit to about 270 AH (883–884 CE).",
   "abyat": {
     "1": {
       "sharh": "He puts dignity before patronage: need will not make him accept a contemptible man's favour. This assertion of independence prepares for the disappointments he then describes.",
@@ -84,10 +84,10 @@
       ]
     },
     "12": {
-      "sharh": "The fallen dynasty makes his own losses seem smaller, yet he also mourns it. Consolation and sympathy coexist throughout the visit.",
+      "sharh": "His own losses seem smaller beside what the house of Sasan has lost. Yet the very place that consoles him gives him others to mourn.",
       "translation": [
-        "I seek relief from fortune's gifts, and grieve",
-        "for the vanished dwelling of Sasan's house."
+        "I take comfort for the good fortune that passed me by",
+        "and grieve for a vanished home of the house of Sasan."
       ]
     },
     "13": {
@@ -168,14 +168,14 @@
       ]
     },
     "24": {
-      "sharh": "Green clothing contrasts with the horse's yellow coat. The dye comparison describes the horse's colour, not an additional garment worn by the king.",
+      "sharh": "Anushirwan wears green. Beneath him a horse prances, its coat as yellow as if it had been dyed. The two colours pick out the king and his mount amid the fighting.",
       "translation": [
-        "In green clothing, upon a golden horse",
-        "that prances in the colour of wars."
+        "He wears green and rides a golden horse",
+        "that prances, its coat the yellow of a dyer’s plant."
       ]
     },
     "25": {
-      "sharh": "The fighters seem active but make no noise. Their silence reveals the painting even while its realism persuades the eye.",
+      "sharh": "The men fight before the king, yet their weapons make no sound. The silence gives the painting away.",
       "translation": [
         "The men fight before him,",
         "yet remain quiet, every sound suppressed."
@@ -184,8 +184,8 @@
     "26": {
       "sharh": "Attacker and defender balance each other: the spear advances while the shield protects a man who recoils. The postures carry the battle's action.",
       "translation": [
-        "One charges with the spear's working point;",
-        "another shrinks from its blade behind a shield."
+        "One man thrusts with his spear,",
+        "another flinches from its point behind a shield."
       ]
     },
     "27": {
@@ -196,10 +196,10 @@
       ]
     },
     "28": {
-      "sharh": "His hand must test what his eye cannot settle. The tactile check marks the height of the painting's apparent reality.",
+      "sharh": "His eyes tell him the men are alive. He has to put his hands to the wall to find out what he is seeing.",
       "translation": [
-        "My doubt about them seethes, until",
-        "my hands explore them by touch."
+        "My doubts grow as I look at them,",
+        "until I reach out with both hands to feel them."
       ]
     },
     "29": {
@@ -266,7 +266,7 @@
       ]
     },
     "38": {
-      "sharh": "In traditional astrology Jupiter was favourable; even it now seems unlucky here. The reversal of its expected influence magnifies the palace's fall.",
+      "sharh": "Astrologers counted Jupiter a lucky planet. Here even Jupiter seems to have shared the palace's change of fortune.",
       "translation": [
         "The nights reversed its fortune; even Jupiter",
         "became within it a star of ill omen."
@@ -491,7 +491,7 @@
     "6.2.3": {
       "word": "الشَّآمَ",
       "head": "الشَّآم",
-      "meaning": "Syria, the region he left; the Arabic uses the lengthened form al-Sha’am."
+      "meaning": "Syria, the region he left; the Arabic uses the lengthened form al-Sha'am."
     },
     "6.2.5": {
       "word": "وَكسِ",
@@ -561,7 +561,7 @@
     "11.2.3-4": {
       "word": "أَبيَضِ المَدائِنِ",
       "head": "أَبيَض المَدائِن",
-      "meaning": "The White Palace of al-Mada’in, the old Persian royal complex south of Baghdad on the Tigris."
+      "meaning": "The White Palace of al-Mada'in, the old Persian royal complex south of Baghdad on the Tigris."
     },
     "11.2.5": {
       "word": "عَنسي",
@@ -769,7 +769,7 @@
     "24.2.4-5": {
       "word": "صَبيغَةِ وَرسِ",
       "head": "صَبيغَة وَرس",
-      "meaning": "“A colouring of wars”: the yellow dye of the wars plant, describing the horse's coat."
+      "meaning": "A yellow dye made from the wars plant. It is the colour of the horse’s coat."
     },
     "25.2.2": {
       "word": "خُفوتٍ",
@@ -929,7 +929,7 @@
     "35.1.2": {
       "word": "الإيوانَ",
       "head": "الإيوان",
-      "meaning": "Iwan: a large vaulted hall open on one side; here the Persian royal hall at al-Mada’in."
+      "meaning": "Iwan: a large vaulted hall open on one side; here the Persian royal hall at al-Mada'in."
     },
     "35.2.2": {
       "word": "جَوبٌ",
@@ -976,7 +976,7 @@
     "38.2.1": {
       "word": "مُشتَري",
       "head": "المُشتَري",
-      "meaning": "Jupiter, traditionally a fortunate planet in astrology. The edition follows both printed texts without bi-: both transcriptions and the phone trace indicate an apparent added bi- in the performance, which disrupts the metre and construction. Its article falls in the preceding half-line."
+      "meaning": "Jupiter, a planet astrologers counted lucky. There seems to be an extra b sound before its name in the recitation. The printed line reads “Jupiter spent the night there”."
     },
     "39.2.1": {
       "word": "كَلكَلٌ",

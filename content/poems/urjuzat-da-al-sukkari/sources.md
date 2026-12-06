@@ -37,3 +37,9 @@ The first transcription flagged 20 of 140 clips, plus a possible word at one cli
 - **47.1–2, 51.2.** In the first half Cohere supplied an unrelated speaker’s name, then split «كلّلهم» in the second. Audar recovers the congratulatory phrase «بسبقهم حقّ لهم» and the verb «كلّلهم». It also identifies «الكَرى», sleep, where the first pass gave «الكرم».
 - **57.1, 62.1.** The forms found by the short transcribers obscure the clause crossing the verse break. The studio has «حدا الطبابةَ / علمٌ», with knowledge urging medicine onwards. In 62, «استقاما» takes «أمرُ العليل» as its delayed subject and the last alif sustains the rhyme. Audar recovers the form.
 - **50.1 edge.** Cohere separates off an extra waw just before «والإنسلين». The verse card and whole performance have one opening conjunction. The next half proceeds directly to the child called «را».
+
+### The trial at Toronto and the modern pump, 1–70
+
+The bedside embrace in 40 belongs to the poem. The clinical record distinguishes the two January treatments in 45 and reports thirteen further years on insulin in 46. [University of Toronto, Fisher Library, Leonard Thompson case records, January entries](https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/early-patients/leonard-thompson)
+
+The pump delivers insulin. In type 1 the need for insulin persists alongside dietary care. These distinctions inform 59 and 61. [NIDDK, Insulin, Medicines, & Other Diabetes Treatments, Type 1 diabetes and Insulin pump](https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments)

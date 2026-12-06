@@ -67,7 +67,7 @@
         "Its verses number as many as the Names.",
         "Praise belongs to God for His gifts."
       ],
-      "sharh": "The allusion to the divine names gives the reader the poem’s tally of ninety-nine."
+      "sharh": "He gives the count through a familiar number. The ninety-nine divine names remind the pupil that the poem has ninety-nine verses."
     },
     "10": {
       "translation": [
@@ -88,7 +88,7 @@
         "Its principles are the general proofs,",
         "the interpreter’s qualifications and the way they are used."
       ],
-      "sharh": "A theory of evidence must say what counts, how to read it and who can apply it."
+      "sharh": "The field deals with what counts as evidence in general, how a jurist reasons from it and what qualifies the jurist to do so."
     },
     "13": {
       "translation": [
@@ -186,7 +186,7 @@
         "After these, most scholars of our school",
         "recognise the presumption that the original state continues."
       ],
-      "sharh": "An established condition continues to count when enquiry yields no ground for changing it."
+      "sharh": "If a state of affairs is established and an enquiry finds no reason to change its ruling, the jurist carries that ruling forward. Ibn Mutayr attributes this presumption to most scholars of his school."
     },
     "27": {
       "translation": [
@@ -312,7 +312,7 @@
         "an exception here, provided it takes less than the whole,",
         "so that the ruling still holds for the rest."
       ],
-      "sharh": "“All except two” leaves a group to which the original statement still applies."
+      "sharh": "An exception must leave someone or something to which the statement still applies. If ten people came “except for two”, eight came."
     },
     "45": {
       "translation": [
@@ -382,7 +382,7 @@
         "Abrogation lifts a ruling by an address",
         "that comes later, people of understanding."
       ],
-      "sharh": "Chronology matters because the later ruling supersedes one previously in force."
+      "sharh": "A ruling was once in force. A later text ends its application. The following verse gives the change in the direction of prayer as an example."
     },
     "55": {
       "translation": [
@@ -473,14 +473,14 @@
         "apart from the disconnected reports of Sa'id,",
         "which are counted with connected reports."
       ],
-      "sharh": "Ibn Mutayr singles out reports of Sa’id ibn al-Musayyab in this account of Shafi’i evidence. He explains the exception by reference to the particular routes that scholars traced."
+      "sharh": "Sa'id ibn al-Musayyab sometimes reported the Prophet’s words without naming a Companion in between. Ibn Mutayr makes an exception for the reports in question because scholars also found connected lines of transmission for them."
     },
     "68": {
       "translation": [
         "They were traced and found",
         "with connected chains through his father-in-law, hence their acceptance."
       ],
-      "sharh": "Ibn Mutayr says that the reports at issue were traced through Sa’id’s father-in-law, Abu Hurayra. His explanation depends on finding connected transmission for those reports."
+      "sharh": "Ibn Mutayr says that the reports at issue were traced through Sa'id’s father-in-law, Abu Hurayra. His explanation depends on finding connected transmission for those reports."
     },
     "69": {
       "translation": [
@@ -529,7 +529,7 @@
         "Referring a new case to an established one in argument,",
         "on a cause they share in the ruling,"
       ],
-      "sharh": "The new case borrows a ruling from a known one through a relevant shared feature."
+      "sharh": "The jurist already has a ruling for one case. If a new case shares the feature on which that ruling depends, the jurist extends the ruling to it by analogy."
     },
     "76": {
       "translation": [
@@ -592,7 +592,7 @@
         "If two indications appear to conflict",
         "and can be reconciled, recognise no contradiction."
       ],
-      "sharh": "Different circumstances may give both texts work to do."
+      "sharh": "Faced with two apparently conflicting texts, the jurist first asks whether both can apply. Each may address a different situation."
     },
     "85": {
       "translation": [
@@ -676,7 +676,7 @@
         "without thereby always being right. Following authority",
         "means accepting a view without its supporting proofs."
       ],
-      "sharh": "A reward for effort allows room for error. The next definition asks what it means to rely on another jurist."
+      "sharh": "A jurist can earn a reward for a genuine effort and still reach the wrong conclusion. The next term, taqlid, means accepting another person’s ruling without knowing its proof."
     },
     "97": {
       "translation": [
@@ -697,61 +697,10 @@
         "with blessings on the guide, best of humankind,",
         "and his radiant family, lamps and pearls."
       ],
-      "sharh": "Lamps recall the guiding stars of the opening. Pearls add a different image of preciousness."
+      "sharh": "He blesses the Prophet and his family. They are lamps for the traveller and pearls for their preciousness. The light recalls the stars in the opening verses."
     }
   },
   "words": {
-    "2.1.2": {
-      "word": "التَّفريعَ",
-      "head": "التَّفريع",
-      "root": "ف ر ع",
-      "meaning": "Tafri', deriving a particular ruling from an underlying principle."
-    },
-    "8.1.2-3": {
-      "word": "بِسُلَّمِ الوُصولِ",
-      "head": "سُلَّم الوُصول",
-      "meaning": "Sullam al-wusul, “a ladder of access”, the poet’s name for the work."
-    },
-    "12.1.3": {
-      "word": "الإِجمالِيَه",
-      "head": "إِجمالِيَّة",
-      "root": "ج م ل",
-      "meaning": "General, as when one asks what commands as a class signify."
-    },
-    "15.1.1": {
-      "word": "وَاندُب",
-      "head": "اُندُب",
-      "root": "ن د ب",
-      "meaning": "Mandub, recommended in law, with no penalty for omission."
-    },
-    "17.2.1": {
-      "word": "فَنافِذٌ",
-      "head": "نافِذ",
-      "root": "ن ف ذ",
-      "meaning": "Nafidh, taking legal effect."
-    },
-    "19.2.1": {
-      "word": "ضَرورِيٌّ",
-      "head": "ضَرورِيّ",
-      "root": "ض ر ر",
-      "meaning": "Daruri, immediate knowledge requiring no inference."
-    },
-    "21.1.3": {
-      "word": "وَهوَ",
-      "head": "هُو",
-      "meaning": "The reciter joins the definition with wa, “and”. The printed text has fa, “so”."
-    },
-    "22.1.4-5": {
-      "word": "فِي التَّصَوُّرِ",
-      "head": "في التَّصَوُّر",
-      "meaning": "“In forming a conception”. The reciter uses fi. The printed main text has bi-l-tasawwur, “through conception”."
-    },
-    "23.2.1": {
-      "word": "ظَنٌّ",
-      "head": "ظَنّ",
-      "root": "ظ ن ن",
-      "meaning": "Zann, the greater probability of one of two possibilities."
-    },
     "26.1.3": {
       "word": "بِالاِستِصحابِ",
       "head": "الاِستِصحاب",
@@ -892,17 +841,62 @@
       "root": "ج ل و",
       "meaning": "Jali, an analogy whose common ground is evident."
     },
+    "2.1.2": {
+      "word": "التَّفريعَ",
+      "head": "التَّفريع",
+      "root": "ف ر ع",
+      "meaning": "Tafri', deriving a particular ruling from an underlying principle."
+    },
+    "8.1.2-3": {
+      "word": "بِسُلَّمِ الوُصولِ",
+      "head": "سُلَّم الوُصول",
+      "meaning": "Sullam al-wusul, “a ladder of access”, the poet’s name for the work."
+    },
+    "12.1.3": {
+      "word": "الإِجمالِيَه",
+      "head": "إِجمالِيَّة",
+      "root": "ج م ل",
+      "meaning": "General, as when one asks what commands as a class signify."
+    },
+    "15.1.1": {
+      "word": "وَاندُب",
+      "head": "اُندُب",
+      "root": "ن د ب",
+      "meaning": "Mandub, recommended in law, with no penalty for omission."
+    },
+    "17.2.1": {
+      "word": "فَنافِذٌ",
+      "head": "نافِذ",
+      "root": "ن ف ذ",
+      "meaning": "Nafidh, taking legal effect."
+    },
+    "19.2.1": {
+      "word": "ضَرورِيٌّ",
+      "head": "ضَرورِيّ",
+      "root": "ض ر ر",
+      "meaning": "Daruri, immediate knowledge requiring no inference."
+    },
+    "21.1.3": {
+      "word": "وَهوَ",
+      "head": "هُو",
+      "meaning": "The reciter joins the definition with wa, “and”. The printed text has fa, “so”."
+    },
+    "22.1.4-5": {
+      "word": "فِي التَّصَوُّرِ",
+      "head": "في التَّصَوُّر",
+      "meaning": "“In forming a conception”. The reciter uses fi. The printed main text has bi-l-tasawwur, “through conception”."
+    },
+    "23.2.1": {
+      "word": "ظَنٌّ",
+      "head": "ظَنّ",
+      "root": "ظ ن ن",
+      "meaning": "Zann, the greater probability of one of two possibilities."
+    },
     "96.1.4": {
       "word": "وَالتَّقليدُ",
       "head": "التَّقليد",
       "root": "ق ل د",
       "meaning": "Taqlid, reliance on another’s judgement without examining its evidence oneself."
-    },
-    "99.2.3": {
-      "word": "المَصابيحِ",
-      "head": "مِصباح",
-      "root": "ص ب ح",
-      "meaning": "Lamps, an image of the Prophet’s family giving light and guidance. The transcripts shorten the middle vowel, which varies across the repeated half. Both printed texts give the ordinary plural with a long i."
     }
   }
 }

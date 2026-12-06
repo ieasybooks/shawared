@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "An Enveloping Sorrow",
-  "intro": "Hubaba credits the words to Khalil al-Siddiq and the voice to Ziad Ayman. The absent friend’s presence has been stolen, and even a room full of people makes the loss more palpable. The first half-line returns at the close with a new answer, leaving the speaker suspended between experiencing the separation and believing it.",
+  "intro": "Hubaba credits the words to Khalil al-Siddiq and the singing to Ziad Ayman. The speaker misses one friend even with a crowd around him. At the end he returns to his opening words, still unable to believe his friend has gone.",
   "abyat": {
     "1": {
       "translation": [
         "Today an engulfing sorrow sweeps through my chest.",
         "It goes on ravaging and burning my heart."
       ],
-      "sharh": "Grief enters like a raiding force. The burning continues inside the body after the first shock of its arrival."
+      "sharh": "Sorrow sweeps over him. He still feels it burning in his chest."
     },
     "2": {
       "translation": [
@@ -25,14 +25,14 @@
         "Why hide this lump in what life I have left",
         "when longing nearly tears me apart?"
       ],
-      "sharh": "The lump in his throat has become too large for secrecy. An inward emotion threatens the body that contains it."
+      "sharh": "He has tried to swallow his grief. Longing has all but torn him apart, and he can scarcely keep it to himself."
     },
     "4": {
       "translation": [
         "Absent friend, absence has stolen your presence.",
         "How shall I bear a presence being stolen?"
       ],
-      "sharh": "Absence acts like a thief. Repeating “presence” gives the loss an object he might once have expected to keep."
+      "sharh": "Absence has stolen his friend away. Saying “presence” twice makes him feel again just what he has lost."
     },
     "5": {
       "translation": [
@@ -46,14 +46,14 @@
         "I want no friend if you are not the one.",
         "My soul would fall senseless if it turned elsewhere."
       ],
-      "sharh": "A mere turn of the head towards another person would be enough to strike him down. Friendship has become exclusive."
+      "sharh": "He wants this friend alone. He imagines his very soul struck down if it so much as turns towards someone else."
     },
     "7": {
       "translation": [
         "People are gathered here beside me,",
         "yet separation from someone like you chokes me."
       ],
-      "sharh": "A crowd can fill the room without filling this one absence. Its company does nothing to ease his breathing."
+      "sharh": "He has company on every side. It is the absence of this one friend that leaves him gasping."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "Fortunate is the one who tastes warmth beside you.",
         "Happy the one on whom your eyes dwell."
       ],
-      "sharh": "The gaze singles one person out for a happiness that everyone else can see but cannot share."
+      "sharh": "He thinks how fortunate it is to sit close enough to feel his friend’s warmth or have that gaze linger on you."
     },
     "11": {
       "translation": [
@@ -95,7 +95,7 @@
         "I need no further praises for you in this poem.",
         "My verse comes straight and shines at the mention of you."
       ],
-      "sharh": "Naming his friend straightens the line and makes it shine. The writer finds that the name itself can do the work of a longer tribute."
+      "sharh": "Just naming his friend makes his verse come right and shine. In the published lyric the words dress themselves up at the mention of him."
     },
     "14": {
       "translation": [
@@ -106,10 +106,10 @@
     },
     "15": {
       "translation": [
-        "Affection, longing and the distance between us",
+        "A dear companion, longing and the distance between us",
         "have filled my heart with worries and drowned it."
       ],
-      "sharh": "Intimacy is part of the pain as well as distance. It gives the flood of present worries its depth."
+      "sharh": "He pictures his heart drowning in its cares. He thinks of his dear companion, his longing and the distance between them. The first word can also suggest the closeness they once shared."
     },
     "16": {
       "translation": [
@@ -123,7 +123,7 @@
         "If everyone were among their own people,",
         "people would gain their wishes and excel."
       ],
-      "sharh": "He imagines his own wish being granted universally, with the support of a household helping each person succeed."
+      "sharh": "He imagines everyone living among the people they love, with the chance to thrive and reach what they hope for."
     },
     "18": {
       "translation": [
@@ -144,7 +144,7 @@
         "Today an engulfing sorrow sweeps through my chest.",
         "You have not returned. I cannot believe the parting."
       ],
-      "sharh": "The unchanged first half now receives a different ending. All his descriptions of parting have still not made it believable."
+      "sharh": "The opening words return. He has found many ways to describe the parting and still cannot believe it."
     }
   },
   "words": {
@@ -178,6 +178,12 @@
       "root": "ب ي د",
       "meaning": "Wide stretches of open desert."
     },
+    "13.2.4": {
+      "word": "يَتَأَلَّقُ",
+      "head": "تَأَلَّقَ",
+      "root": "أ ل ق",
+      "meaning": "Shines. The published lyric has a word meaning “dresses elegantly” or “adorns itself”."
+    },
     "14.2.4": {
       "word": "الأَسى",
       "root": "أ س ي",
@@ -187,7 +193,7 @@
       "word": "إِلفٌ",
       "head": "إِلف",
       "root": "أ ل ف",
-      "meaning": "A familiar and cherished companion."
+      "meaning": "A dear companion, someone in whose company one feels at home. It can also suggest the bond itself."
     }
   }
 }

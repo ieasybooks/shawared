@@ -32,3 +32,11 @@ In the wider phrase window near source second 9, «وإني لمجتهد في ا
 6 distinct verse pairs and 12 timed half-verse occurrences. The first cue begins at 0.16 s and the last ends at 64.48 s of the 65.11 s master.
 
 Every final half was transcribed separately and compared with its Arabic text. 12 clips, 0 with differences, 0 of 53 words differ (0.0%). 2 wider clips were transcribed with both Cohere and Audar. The full source was transcribed with Cohere and the complete master with Audar.
+
+### Bilingual review, verses 1–6
+
+The Beirut Adabiyya diwan p. 124 heads the six verses «وكتب إلى أخيه أبي الهيجاء». The page reads «الجحود» and glosses it «بكتم حبه صوناً له أن يذاع». The exhibited جمود gives dry eyes and the written juhud gives denial. The two comparisons in the original listening dossier favour opposite words. Both cards retain the two senses. At 5 the hope of a meeting supplies his reason to live.
+
+The page is saved as evidence/beirut-adabiyya-p124.jpg. [Beirut p. 124](https://upload.wikimedia.org/wikisource/ar/f/f5/%D8%AF%D9%8A%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D8%AD%D9%85%D8%AF%D8%A7%D9%86%D9%8A.pdf#page=123)
+
+At 6 the reserve «عُدّة» remains with the first half in English. Reconciliation and anger both arrive in the second half, as in «لوقت الرضا في أوان الغضب». Beirut p. 124.

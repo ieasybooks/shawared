@@ -4,14 +4,14 @@
     "name": "Mardam’s Diwan of Ali ibn al-Jahm, al-Aghani and al-Muntahal"
   },
   "title": "They did not raise up at Shadhiyakh that Monday",
-  "intro": "Abu al-Faraj al-Isfahani reports in al-Aghani that, after al-Mutawakkil exiled Ali ibn al-Jahm to Khurasan, Tahir ibn Abd Allah had him publicly suspended and stripped, then taken down; this was not his execution. The poet answers humiliation with images of a captive lion, a drawn sword and a moon undiminished by being seen. He distinguishes wealth that his persecutors can confiscate from qualities they cannot alter, and closes with a promise that the truth will emerge. Al-Nahari performs all eighteen bayts assembled by Khalil Mardam from al-Aghani and al-Muntahal, without omission or repetition.",
+  "intro": "Abu al-Faraj al-Isfahani relates that after al-Mutawakkil exiled Ali ibn al-Jahm to Khurasan, Tahir ibn Abd Allah had him stripped, suspended in public at Shadhiyakh, then taken down. Ali speaks of himself as if he too had been in the crowd. He sees a lion carried on a litter, then a sword most fearsome when it is drawn.",
   "abyat": {
     "1": {
       "translation": [
         "They did not raise up at Shadhiyakh that Monday",
         "an obscure or unknown man."
       ],
-      "sharh": "The man exposed to public humiliation already has a recognised standing. The next verse turns the spectators’ gaze into evidence of his dignity. The Arabic word for Monday runs across the two halves."
+      "sharh": "He speaks of the man on the frame as “him”, although he means himself. The people looking up already know his standing."
     },
     "2": {
       "translation": [
@@ -25,14 +25,14 @@
         "His punishment only raised him higher;",
         "his enemies shrank from him all the more."
       ],
-      "sharh": "The same Arabic noun is turned in two directions: the punishment inflicted on him and his enemies’ retreat. Mardam’s commentary distinguishes these senses; the first does not mean that the poet himself fled."
+      "sharh": "Mardam reads the first nukul as the punishment inflicted on him. The punishment raises his standing, and his enemies shrink from him all the more."
     },
     "4": {
       "translation": [
-        "He is only a lion that has left its thicket,",
-        "whom you see being carried on a litter."
+        "Was he anything but a lion that had left its thicket,",
+        "one you saw carried on a litter?"
       ],
-      "sharh": "A captive lion remains a lion. Being carried rather than walking freely changes his circumstances, not his strength or worth."
+      "sharh": "He likens himself to a lion carried away from its thicket. The spectators can see what is in their power and still feel a lion’s presence."
     },
     "5": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "If exposed to common view, the full moon is not diminished",
-        "by being offered to all on its fullest night."
+        "If they put him on display, the moon loses nothing",
+        "by being there for all to see on its fullest night."
       ],
-      "sharh": "The moon loses none of its beauty because everyone can see it. The comparison answers the attempt to cheapen him through public exposure."
+      "sharh": "They put him on display to cheapen him. Anyone can look at the full moon, and its beauty survives every gaze."
     },
     "8": {
       "translation": [
@@ -81,14 +81,14 @@
         "God is not unmindful of his plight;",
         "your Lord is enough as helper and guardian."
       ],
-      "sharh": "Divine knowledge answers his apparent abandonment. The closing language echoes the Qur’anic assurance that God suffices as a guardian."
+      "sharh": "Divine knowledge answers his apparent abandonment. The closing language echoes the Qur'anic assurance that God suffices as a guardian."
     },
     "12": {
       "translation": [
-        "You cannot rob him—even if you take back everything",
-        "you granted him—of his grace and charm."
+        "Even if you take back everything you gave him,",
+        "you will never strip him of good looks or charm."
       ],
-      "sharh": "The sentence holds back its objects, grace and charm, until the second half. His persecutors can reclaim material gifts but cannot confiscate qualities that belong to him."
+      "sharh": "He turns to his persecutors. Even if they take back every gift, two things lie beyond their reach. He still has his good looks and the charm that wins people over."
     },
     "13": {
       "translation": [
@@ -123,14 +123,14 @@
         "If the days were just, they would not trip him,",
         "for he has rescued others from their stumbles."
       ],
-      "sharh": "He has helped people recover from reversals of fortune. Making the days themselves stumble turns his generosity into a claim upon the justice they have denied him."
+      "sharh": "He speaks as though the days owe him a kindness. He has helped others to their feet after the blows of fortune, and now the days have tripped him."
     },
     "18": {
       "translation": [
         "You will surely know, when hearts are stripped",
         "of their coverings, who has strayed furthest."
       ],
-      "sharh": "The closing threat looks towards a disclosure that present power cannot prevent. Its language of covered hearts and the more misguided path recalls Qur’anic expressions without quoting a complete verse."
+      "sharh": "The closing threat looks towards a disclosure that present power cannot prevent. Its language of covered hearts and the more misguided path recalls Qur'anic expressions without quoting a complete verse."
     }
   },
   "words": {
@@ -138,7 +138,7 @@
       "word": "يَنصِبوا",
       "head": "نَصَبَ",
       "root": "ن ص ب",
-      "meaning": "Raised and displayed a person in public. Here the punishment is suspension on a wooden frame, followed by his being taken down; it is not an account of his execution."
+      "meaning": "Raised a man on a wooden frame for public humiliation."
     },
     "1.1.3": {
       "word": "بِالشّاذِياخِ",
@@ -148,18 +148,18 @@
     "1.1.5": {
       "word": "الاِ",
       "head": "الاِثنَين",
-      "meaning": "Monday. The word runs across the Arabic caesura: this fragment is completed by ثنين at the start of the next half. The edition and video write a hamza here; the spelling uses the regular joining alif."
+      "meaning": "The first part of al-ithnayn, Monday. The rest of the word opens the next half."
     },
     "1.2.1": {
       "word": "ثنَينِ",
       "head": "الاِثنَين",
-      "meaning": "The rest of Monday, begun in the preceding half. It is a fragment of one word, not a separately pronounced word."
+      "meaning": "The end of the word for Monday, begun in the first half."
     },
     "1.2.2": {
       "word": "مَغموراً",
       "head": "مَغمور",
       "root": "غ م ر",
-      "meaning": "Obscure, little known. This is the recorded reading; al-Aghani and al-Muntahal instead give مسبوقاً, outstripped or surpassed."
+      "meaning": "Obscure or little known. Two anthologies read masbuqan, someone others have outstripped."
     },
     "2.1.4-5": {
       "word": "مِلءَ عُيونِهِم",
@@ -177,13 +177,13 @@
       "word": "بِنُكولِهِ",
       "head": "نُكول",
       "root": "ن ك ل",
-      "meaning": "Punishment inflicted on him, as Mardam explains it here. This first occurrence does not describe his own retreat or cowardice."
+      "meaning": "The punishment inflicted on him, in Mardam’s reading."
     },
     "3.2.4": {
       "word": "نُكولا",
       "head": "نُكول",
       "root": "ن ك ل",
-      "meaning": "Drawing back, shrinking from a confrontation. The sound repeats the earlier word for his punishment, but the meaning changes."
+      "meaning": "His enemies’ retreat from facing him."
     },
     "4.1.4": {
       "word": "اللَّيثَ",
@@ -249,7 +249,7 @@
       "word": "تَمِّهِ",
       "head": "تَمّ",
       "root": "ت م م",
-      "meaning": "The moon’s fullness. Phonetic comparison favours tammi, using the noun tamm attested in Lisan al-Arab; the diwan and card have timmi. The meaning is unchanged. This is an acoustic inference, without direct listening."
+      "meaning": "The moon’s fullness. The word is also read timm, with the same sense of the moon reaching its full size."
     },
     "7.2.5": {
       "word": "مَبذولا",
@@ -296,7 +296,7 @@
       "word": "وَوَكيلا",
       "head": "وَكيل",
       "root": "و ك ل",
-      "meaning": "A guardian or one entrusted with a person’s affairs. The wording recalls the Qur’anic expression “God is enough as guardian.”"
+      "meaning": "A guardian or one entrusted with a person’s affairs. The wording recalls the Qur'anic expression “God is enough as guardian.”"
     },
     "12.2.1": {
       "word": "خَوَّلتُموهُ",
@@ -326,7 +326,7 @@
       "word": "وَبَيانِهِ",
       "head": "بَيان",
       "root": "ب ي ن",
-      "meaning": "Eloquence, the ability to express a meaning clearly. Mardam corrects al-Muntahal’s بنانه, his fingers, to this reading, which the recording supports."
+      "meaning": "Eloquence, the ability to express himself clearly."
     },
     "14.2.6": {
       "word": "جَهولا",

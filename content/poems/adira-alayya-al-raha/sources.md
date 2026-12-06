@@ -64,3 +64,13 @@ The table includes every flagged address, each widened repeat and the opening or
 | 72 · 35.2 | 272.76–276.12 | وَأَغدو صَريعَ الرّاحِ وَالأَعيُنِ النُّجلِ | (وَأَغْدُوْ صَرِيعَ الرَّاحِ وَالْأَعْيُنِ النُّجُونِ) | وأغدو صريعا راح والأعين النجيين | Second complete closing half. The singer returns to the wine and the wide eyes. The first take and both diwan texts secure النجل at the sustained final cadence. |
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+## Bilingual editorial review
+
+The old commentary printed by Sami al-Dahhan supplies the missing noun in bayt 2, «ولكن حزني على فراق … الجارية التي كان يكلف بها». His objection concerns parting from her. The categorical «فما حزني» excludes his own death as the object of his grief. The common grief of earlier lovers at 5 and the corrective «بلى» at 6 follow immediately. [p. 34](https://archive.org/details/3923pdf/page/n116/mode/1up) · [p. 35](https://archive.org/details/3923pdf/page/n117/mode/1up)
+
+At 9 the commentator specifies both «لم تطبخ على نار» and «ليست تمرية». At 18 he prefers «بلا كحل» but reports «بالكحل» and the explanation «الزفت الذي يكون حول ثقب الخابية». At 19 the head is the wine’s surface, «رأسها، وهو أعلاها في الإناء». At 21 the arrows rattle «في جعبتها» as the hunter reaches for one. [p. 36](https://archive.org/details/3923pdf/page/n118/mode/1up) · [p. 38](https://archive.org/details/3923pdf/page/n120/mode/1up) · [p. 39](https://archive.org/details/3923pdf/page/n121/mode/1up)
+
+At 22–23 the commentary supplies «أهل الجنة في طيب عيشهم» and «الناعمة الرخصة» for the woman, followed by «إذا التفت وتشوف بعنقه» for the fawn. At 25 it connects laughter to the high strings and weeping to the heavier ones, «لأن البم غليظ الصوت». At 28 the companions agree «في مآخذهم ومروءاتهم». [p. 40](https://archive.org/details/3923pdf/page/n122/mode/1up) · [p. 41](https://archive.org/details/3923pdf/page/n123/mode/1up)
+
+At 31 «عدنا نحن من موتنا إلى الحياة، ولم تعد هي بعينها» describes the different fates of men and wine. The existing interpretation was sound. At 32 the gloss of طفلة is again «رخصة». At 33–35 the commentary names the relish «التملح», construes «أو بمعنى حتى», and credits Ibn Qutayba with the story of the name («إنما سمي صريعاً بهذا البيت»). The two final repetitions are already documented in the recording dossier. [p. 42](https://archive.org/details/3923pdf/page/n124/mode/1up) · [p. 43](https://archive.org/details/3923pdf/page/n125/mode/1up)

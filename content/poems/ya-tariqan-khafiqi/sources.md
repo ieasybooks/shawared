@@ -22,3 +22,9 @@ Cohere's isolated-clip verification flags eight of the forty halves, 13 words ou
 - **6.2 and 10.2.** حينان transcribes tanwin in the first «حيناً» as a letter. The two written instances are adverbs of time. At 10.2 the decoder makes two new words out of the boundary between «بمائهما» and «طيب». The reference to the two sources of water requires the dual pronoun.
 - **14.1, 16.1–2 and 20.2.** The studio prints the plural سُوَيعاتٍ and the wider Audar clip hears it. The short clip gives سويعة. At 137.70–140.88 s the singular and plural score equally at −22.68, leaving the wider clip and both written witnesses to settle the form. Other differences are the written separation of «ولاكتحلت», الأحبات for the inflected الأحبةِ before في, and the misdivision الفتاة الله for الفتى تالله. The printed words and the full track support the edition.
 - **3.2.** The isolated recognition prefixes «إن». The author, screen and full track start the alternative question at أَم, and the aligner places أَم before باكياً. The possible edge contributes no additional line.
+
+### Reading the poem
+
+The author and the studio at 74 seconds give «سويكن في الحشا», a little dweller. Underneath, the studio explains «مُطرِف: جاء بعده، والمقصود هنا جاره». The 179-second card gives the possessive «يوسفه», the particular person each mourner misses. The comparison draws on Jacob’s grief in Quran 12:84. The closing card at 211 seconds sets the soul’s capacity beside a young man’s own judgement.
+
+[Poet’s publication](https://www.aldiwan.net/poem118601.html) · [The neighbour at the eyelid](https://www.youtube.com/watch?v=eCy5Ncfn7GA&t=74s) · [His Joseph](https://www.youtube.com/watch?v=eCy5Ncfn7GA&t=179s) · [Jacob remembers Joseph](https://quran.com/12/84)

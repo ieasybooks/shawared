@@ -30,3 +30,7 @@ The narrow recogniser flags six of the 38 performed halves. Its separate edge wa
 | 16.1 | كبره | كبره | Both full passes and both clips hear r, and the independent original-clock phones give k-a-b-u-r-i. Both diwans give «كَبْله» and explicitly describe the links of the captive’s fetter. Pride or age would give the captive no links to look at. The text retains the noun in the editions, and the paired card records the likely substitution. |
 
 Editorial review complete.
+
+## Bilingual reading
+
+The heading names «صالح بن عبد الله بن صالح القرشي». At 2 the second half is «مثل قديم» about the impossibility of finding a friend who pleases you in everything. Al-Tabrizi explains 11 with «مثل هذا الليل على مثل هذا البازل». At 15 his text gives «من تعجبي وبخله» and al-Suli gives «من تعجبي بخله», recording the conjunction in a note. At 16 both explain the prisoner’s «حلقات كبله». At 17 al-Suli glosses the prayer «لا تجعل عطاءك له إملاء، أي قليلاً قليلاً», while Azzam proposes a derivation from granting respite in his note to al-Tabrizi. [Al-Tabrizi IV, p. 530](https://archive.org/details/3901pdf/page/n1846/mode/1up) · [Al-Tabrizi IV, p. 531](https://archive.org/details/3901pdf/page/n1847/mode/1up) · [Al-Tabrizi IV, p. 532](https://archive.org/details/3901pdf/page/n1848/mode/1up) · [Al-Suli III, p. 575](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%203/page/n575.jpg)

@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "If a man's honour is unstained by baseness",
-  "intro": "Al-Tabrizi attributes this poem to al-Samaw'al, while al-Marzuqi first names Abd al-Malik ibn Abd al-Rahim al-Harithi; the disagreement is already present in the older sources. It begins with character and self-restraint, then answers a taunt about small numbers with images of protection, courage, hospitality and enduring leadership. Osama al-Nahari recites twenty-three bayts, including the al-Ablaq verse preserved in the diwan's supplement and a closing bayt al-Tabrizi specifically assigns to al-Harithi. This edition keeps the familiar attribution used by the recording while making its limits explicit.",
+  "intro": "A woman mocks the poet because his people are few. He asks her to judge them by the stranger who seeks their protection and the guest who sees their fire at night. Al-Tabrizi heads the poem with al-Samaw'al’s name and assigns the final verse to Abd al-Malik ibn Abd al-Rahim al-Harithi. Al-Marzuqi names al-Harithi first for the poem as a whole and gives al-Samaw'al as another attribution.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "She taunts us that our numbers are few;",
         "I tell her, “The noble are few.”"
       ],
-      "sharh": "He accepts the numerical fact while rejecting her judgement of it. The answer shifts the measure of a people from quantity to the rarity of noble conduct."
+      "sharh": "She has counted his men correctly. What she has missed, he says, is how few noble people anyone can count."
     },
     "4": {
       "translation": [
@@ -81,7 +81,7 @@
         "No chief of ours has died a natural death;",
         "no slain man of ours, anywhere, goes unavenged."
       ],
-      "sharh": "Martial courage is joined to the obligation of vengeance. The absolute claims belong to the poem's idealised self-portrait, rather than a count of how every chief died."
+      "sharh": "He boasts that his chiefs meet death in battle and that his people will seek redress for any one of their men who is killed, wherever he fell."
     },
     "12": {
       "translation": [
@@ -165,7 +165,7 @@
         "Banu al-Rayyan are the pivot of their people;",
         "their millstone turns and circles about them."
       ],
-      "sharh": "The millstone needs its central pin, as the people are said to need these leaders. The recording's al-Rayyan is an attested variant; both commentaries print al-Dayyan, and al-Tabrizi specifically attributes this closing bayt to al-Harithi."
+      "sharh": "These men are the pin on which their people’s affairs turn, as a millstone turns on its pin. Both Hamasa commentaries name the family al-Dayyan here, and al-Tabrizi assigns this verse to al-Harithi."
     }
   },
   "words": {
@@ -173,7 +173,7 @@
       "word": "يَدنَس",
       "head": "دَنِسَ",
       "root": "د ن س",
-      "meaning": "Becomes stained or dishonoured. The recording supports the intransitive form, with honour as its subject."
+      "meaning": "Becomes stained. It is the man’s honour that might suffer the stain."
     },
     "1.1.6": {
       "word": "اللُّؤمِ",
@@ -239,7 +239,7 @@
       "word": "يَحتَلُّهُ",
       "head": "اِحتَلَّ",
       "root": "ح ل ل",
-      "meaning": "Dwells or takes up residence; it does not carry the modern sense of military occupation here."
+      "meaning": "Comes to dwell there."
     },
     "6.1.5": {
       "word": "نُجيرُهُ",
@@ -319,7 +319,7 @@
       "word": "الظُّباتِ",
       "head": "ظُبَة",
       "root": "ظ ب ي",
-      "meaning": "Sword edges, standing here for the blades or their cutting portions. Clip decoders confuse the dental consonant and ending; independent phones do not settle the initial consonant. The written witnesses support the retained form."
+      "meaning": "Sword edges. Al-Marzuqi allows the word to stand for the swords themselves or for the parts that strike."
     },
     "12.1.5": {
       "word": "نُفوسُنا",
@@ -397,7 +397,7 @@
       "word": "قَؤولٌ",
       "head": "قَؤول",
       "root": "ق و ل",
-      "meaning": "Ready and able to speak nobly, an intensive form paired with fa'ul. The sources and continuous Cohere transcript support it where some short-clip decoding reduces it to qawl. The phones do not clearly separate the internal hamza and vowel length; a plain qawl would shorten the metrical foot."
+      "meaning": "One who speaks nobly time after time. Its partner fa‘ul says he acts on those words."
     },
     "17.2.5": {
       "word": "فَعولُ",
@@ -492,7 +492,7 @@
     "23.1.2-3": {
       "word": "بَني الرَّيّانِ",
       "head": "بَنو الرَّيّان",
-      "meaning": "Banu al-Rayyan: the group named in both full transcriptions. The diwan editor records this variant from al-Mustatraf; both commentaries print Banu al-Dayyan. Acoustic scoring gives r only a modest lead."
+      "meaning": "Banu al-Rayyan, a reading the diwan editor traces to al-Mustatraf. Both Hamasa commentaries give Banu al-Dayyan."
     },
     "23.1.4": {
       "word": "قُطبٌ",

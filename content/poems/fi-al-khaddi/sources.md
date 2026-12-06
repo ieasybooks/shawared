@@ -193,3 +193,9 @@ All candidate pairs share the same fixed actual-word or stated contextual window
 | 39.2-order | 330.82–331.96 | مِنكَ أَمسِ | -24.94 |
 
 Unprompted phonetic evidence is retained in `phones.json` and `phones.log`. The short vowels at 28.1 and 41.2 and the local consonant clarity at 33.1 are qualified in the reader notes. Scoped content and house checks pass apart from the two conventional بن notices and the pending audio upload.
+
+## Notes on the explanations
+
+Mu'jiz Ahmad describes the cow, the leap and the encirclement, «فوثب على كفل فرسه ... فضربه بسوطه ودار الجيش به فقتل». On the opening it calls the cheek's condition «يزيد ذبوله». At 10 the Arabic names the listeners' hearts. At 13 the gifts themselves cannot find a channel, «ما وجدن مسيلا». [Mu'jiz Ahmad, p. 126](https://shamela.ws/book/753/126) · [Al-Wahidi, p. 115](https://shamela.ws/book/754/115).
+
+At 21 the physician's touch describes the lion's step. At 25 «التطفيل: الدخول على القوم وهم يأكلون من غير دعوة» gives the scene at the meal. At 32 «الحجار: كالحجارة» is a plural in this verse and the lion strikes the stones with its chest. The existing recording log covers the spellings at 1, 13 and 32. [Mu'jiz Ahmad, p. 128](https://shamela.ws/book/753/128) · [Mu'jiz Ahmad, p. 129](https://shamela.ws/book/753/129).

@@ -33,3 +33,11 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 9.1 | «والداي كلاهما» → «والداك الهما» | Audar matches in the whole-track context. |
 | 10.1 | «علامه» → «علامات» | Both whole-track transcripts match. |
 | 14.1 | «قرم» → «قرن» | Wider Cohere, Audar clip matches. |
+
+## Bilingual reading
+
+Ibn Ishaq in the Sira gives «حين أسلم» and transmits the fourteen lines, followed by Ibn Hisham’s «وبعض أهل العلم بالشعر ينكرها له». Ibn al-Ziba'ra’s own clan was Sahm. Al-Zirikli says that after the conquest of Mecca he fled to Najran, then «عاد إلى مكة فأسلم واعتذر». [Sira, II, pp. 419–420](https://shamela.ws/book/23833/1156) · [Closing note, p. 420](https://shamela.ws/book/23833/1157) · [Al-Aʿlam, IV, p. 87](https://shamela.ws/book/12286/3227)
+
+At 1 the Sira editors give «مضطرب يركب بعضه بعضا» for the shroud of darkness. At 3 al-Suhayli gives «التي لا تردّ عن وجهها» and «سعوم» for strength on the road. The Sira also gives «رسوم» for the marks she leaves «من شدة وطئها». At 4 n. 5 identifies «ما قال من الشعر قبل إسلامه». At 9–11 the text has «فدى لك والداي»، «من علم المليك»، «بعد محبة». At 13 the al-Saqqa edition prints «مُسْتَقْبَلٌ» with n. 1 «منظور إليه ملحوظ» and al-Suhayli also has the passive. The caption and printed forms are compared below. [Al-Suhayli, VII, p. 247](https://shamela.ws/book/1514/2057) · [Sira, II, p. 419 nn. 3–5](https://shamela.ws/book/23833/1156) · [p. 420 n. 1](https://shamela.ws/book/23833/1157)
+
+Huda’s caption at source 167 s explicitly prints «مُستَقبِلٌ» with a kasra beneath the bāʾ. The coordinator kept this active participle, “one who welcomes”. The sung vowel alone in the isolated app half (159.98–165.26 s) does not securely distinguish kasra from fatḥa. The caption image and the timed half are saved in evidence/. Ibn Hisham, al-Suhayli and Ibn Kathir instead print the passive «مُستَقبَلٌ». The Sira note «منظور إليه ملحوظ» gives its force. [Huda’s caption, 167 s](https://www.youtube.com/watch?v=TtRQDgdfwao&t=167s) · [Ibn Hisham, II, p. 420 n. 1](https://shamela.ws/book/23833/1157) · [Al-Suhayli, VII, p. 247](https://shamela.ws/book/1514/2057) · [Ibn Kathir, VI, p. 589](https://shamela.ws/book/4445/3465)

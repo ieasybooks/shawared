@@ -37,3 +37,11 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 17.1 · 183.90 s | «نبا بك» → «ابابك» | Full take gives «فاصبر علي زمن ابي بك ريبه». The edition retains «فَاِصبِر عَلى زَمَنٍ نَبا بِكَ رَيبُهُ». |
 | 18.2 · 201.36 s | «مجاسد كاعب» → «مجاس دكاعي» | Wider clip recovers the edited half. |
 | 19.2 · 212.84 s | «القاصب» → «القاضب» | Wider clip gives «صوت المزاهر واليراع القاضي». The edition retains «صَوتُ المَزاهِرِ وَاليَراعِ القاصِبِ». |
+
+### Bilingual review, verses 1–24
+
+At 8 the speaker is Umm Muhammad herself, «قطعتُ عنك منافعي». Al-Alawi p. 31 prints a different noun and records منافعي in the notes. At 9 «نُغِّصتَها» makes the addressee the one whose pleasure was spoiled. At 11 «من قد مات ليس بذاهب» is a statement. At 24 «رضيتَ» returns to second-person self-address in the 24-verse recension. At 2 both al-Alawi and Qabish II, p. 412 attest الطالب.
+
+[Scan n29](https://archive.org/details/a949n/page/n29/mode/1up) · [Scan n30](https://archive.org/details/a949n/page/n30/mode/1up) · [Qabish II, p. 412](https://shamela.ws/book/12930/912) · [Dawawin, verses 8–11 and 24](https://dawawin.ir/ar/بشار-بن-برد/28/)
+
+The counted noun بيت takes «أربعةً وعشرين». The reciter uses the spelling Ammar Mohsen on the [recording](https://www.youtube.com/watch?v=6NGYIsdqNZ8).

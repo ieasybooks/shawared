@@ -3,8 +3,8 @@
   "source": {
     "name": "Al-Wahidi, Mu'jiz Ahmad and al-Lami' al-Azizi"
   },
-  "title": "A parting, and the one I leave is not condemned",
-  "intro": "Al-Mutanabbi praises Kafur in a poem the commentaries connect with a gift of a black colt in Rabi II 347 AH (958 CE). He begins with his departure from Sayf al-Dawla, balancing reproach with continued attachment, before turning to the qualities of a generous companion and his hopes for support from the new patron. Travel and horse imagery lead into a request for the fulfilment of promises, an impatient reminder that time is passing and a tactful appeal to the patron’s heart. Osama al-Nahari performs all forty-one bayts; the word notes distinguish variants in the sources from evidence of the performance.",
+  "title": "We Part, and I Cannot Blame the Man I Leave",
+  "intro": "This poem stands between two courts. Al-Mutanabbi has left Sayf al-Dawla and still feels affection for him. His new patron, Kafur, has sent him a black colt in Rabi' II 347 AH (958 CE). The colt appears near the end, branded with Kafur’s name. The poet has accepted the gift and is waiting for a larger promise to be kept.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "Such is a soul’s habit: always fearful",
         "of wrong, cast along every mountain track."
       ],
-      "sharh": "The rare adjective means apprehensive, not beautiful. He will endure physical hardship to avoid an injury to his standing."
+      "sharh": "He would sooner take any mountain road than stay where he feels his dignity slighted. That is what keeps setting him on his way."
     },
     "4": {
       "translation": [
@@ -291,7 +291,7 @@
         "Someone like you has his own heart as intermediary;",
         "it speaks to him for me, while I say nothing."
       ],
-      "sharh": "The patron’s heart is the subject of “speaks”, personified as an advocate. The closing tactfully asks him to understand a need the poem has already made plain."
+      "sharh": "He would like Kafur’s own heart to put his case for him. Then he would need neither a courtier to speak on his behalf nor a second appeal of his own."
     }
   },
   "words": {
@@ -339,7 +339,7 @@
       "word": "مُليحَةً",
       "head": "مُليح",
       "root": "ل و ح",
-      "meaning": "Apprehensive, fearful, from alaha; it does not mean beautiful here. Some clip transcription substitutes r for l; the sources and card support muliha."
+      "meaning": "Apprehensive, afraid of being wronged. From alaha (ألاح), to be afraid."
     },
     "3.2.2": {
       "word": "الضَّيمِ",
@@ -458,7 +458,7 @@
       "word": "أَجزِهِ",
       "head": "جَزى",
       "root": "ج ز ي",
-      "meaning": "Repaid him; the repayment for folly is patience. The Arabic conditional requires the shortened verb form, despite some transcripts writing an extra ya."
+      "meaning": "Repay him. The poet answers a friend’s folly with forbearance."
     },
     "11.2.4-5": {
       "word": "عَلى الجَهلِ",
@@ -571,7 +571,7 @@
       "word": "شَخَصنَ",
       "head": "شَخَصَ",
       "root": "ش خ ص",
-      "meaning": "Raised the eyes and gazed fixedly; the subject is the horses representing noble men. The decoders write first-person shakhasna, but the vowel’s length is not securely distinct from stretched short vowels elsewhere. The written feminine is retained with that uncertainty."
+      "meaning": "They raised their eyes, the horses gazing at their leader. The chant can also sound like “we raised our eyes.”"
     },
     "18.2.2-4": {
       "word": "خُلُقٍ رَحبٍ وَخَلقٍ",
@@ -617,7 +617,7 @@
       "word": "الطِّرفِ",
       "head": "الطِّرف",
       "root": "ط ر ف",
-      "meaning": "A noble horse, with short i, supported by the card and the vowel trace and given first by al-Wahidi. With short a it means the gaze, as Mu'jiz Ahmad explains; the acoustic distinction is not decisive."
+      "meaning": "A fine horse that holds its ground. With a different vowel the word means the rider’s gaze, steady even in the dust."
     },
     "22.1.4": {
       "word": "وَالنَّقعُ",
@@ -691,7 +691,7 @@
       "word": "قائِفٍ",
       "head": "قائِف",
       "root": "ق و ف",
-      "meaning": "A tracker who identifies people or animals from their traces. Some full transcripts give “comer” or “fearful”, but the isolated reading, phones and written sources support “tracker”."
+      "meaning": "A tracker who recognises people by the tracks they leave."
     },
     "28.2.6": {
       "word": "مَنسِمِ",
@@ -721,7 +721,7 @@
       "word": "وَاِستَذرَت",
       "head": "اِستَذرى",
       "root": "ذ ر ي",
-      "meaning": "Took shelter in the lee. Sources and card agree on dh, while the decoders give a d-like consonant that remains uncertain. The reading meaning “sheltered” is retained for its clear contextual sense."
+      "meaning": "Took shelter or found protection."
     },
     "29.2.5": {
       "word": "المُقَطَّمِ",

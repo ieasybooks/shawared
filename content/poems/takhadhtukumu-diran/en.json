@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "I Took You for Armour and a Shield",
-  "intro": "Ibn al-Rumi’s diwan addresses these eight bayts to the family of Wahb. Abu Hilal al-Askari says the poet asked people for help and they helped his opponent. Al-Raghib attributes the opening bayt on its own to Ibrahim ibn al-Abbas al-Suli. The appeal for protection turns into a statement of the terms on which the speaker will accept life.",
+  "title": "I Took You for Armour and a Shield to Defend Me",
+  "intro": "Ibn al-Rumi’s diwan heads these eight verses “On the family of Wahb”. Abu Hilal al-Askari says the people the poet turned to for help sided with his opponent. Al-Raghib quotes just the opening verse under the name of Ibrahim ibn al-Abbas al-Suli.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,21 +18,21 @@
         "I had hoped for the best of helpers in you",
         "when the right hand was failing its left."
       ],
-      "sharh": "He pictures the failure of the closest possible ally as one hand deserting the other. He had expected these people to come through precisely in such a crisis."
+      "sharh": "He had counted on them in a time of such distress that even the right hand deserts the left."
     },
     "3": {
       "translation": [
-        "If you will honour no obligation to my friendship,",
-        "then be neither against it nor for it."
+        "If you have shown my friendship",
+        "no loyalty, be neither against it nor for it."
       ],
       "sharh": "Friendship had entitled him to their support. He reduces his demand to neutrality, the least they could grant."
     },
     "4": {
       "translation": [
         "Stand apart from me as one excused from duty.",
-        "Leave me my arrows, my enemies and their arrows."
+        "Leave my arrows, my enemies and their arrows to each other."
       ],
-      "sharh": "He offers them the respectable position of people excused from the fight. Once they stand aside, at least he will know whose arrows are whose."
+      "sharh": "He gives them an honourable way to stand aside. All he asks now is to be left to face his opponents himself."
     },
     "5": {
       "translation": [
@@ -43,21 +43,21 @@
     },
     "6": {
       "translation": [
-        "Solitude even in humiliation has never dismayed me",
+        "Being alone, even in humiliation, has never dismayed me",
         "when war draws up its horses and men."
       ],
       "sharh": "He faces isolation and humiliation together. War itself becomes a commander drawing up horses and men in front of a solitary figure."
     },
     "7": {
       "translation": [
-        "A soul must live in well-being,",
+        "Either the soul lives a life it can rejoice in,",
         "or it gains by passing away."
       ],
       "sharh": "He weighs the quality of a life against its bare continuance. The word for gain can also mean spoils, carrying the language of the battlefield into his reckoning."
     },
     "8": {
       "translation": [
-        "Oblivion take the very name of life when it withholds",
+        "Away with the very mention of life when it withholds",
         "everything from a man but its muddy water and dregs."
       ],
       "sharh": "Life has become a miserly water-giver. If it grants only clouded water and the residue left at the bottom, he would have even its name wiped away."
@@ -116,7 +116,7 @@
       "word": "بِغِبطَةٍ",
       "head": "غِبطَة",
       "root": "غ ب ط",
-      "meaning": "A state of well-being one is glad to enjoy."
+      "meaning": "A happy condition one can rejoice in. In al-Askari’s shorter version the soul lives “in honour”."
     },
     "7.2.2": {
       "word": "فَغُنمٌ",

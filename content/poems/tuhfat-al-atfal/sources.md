@@ -100,3 +100,11 @@ Cohere transcribed all 122 timed halves one at a time. Audar transcribed the 43 
 The earlier checked text `828321f566f41135` had 43 flagged clips. Its flagged addresses are the same as those above.
 
 The signed source, exact PCM windows and per-cue transcripts are stored in `media/work/maali-tuhfa/releases/ae124f25947ab798/`.
+
+### Hearing six throat letters and two different kinds of joining, 1–61
+
+The opening rule names the throat consonants in pairs. Verse 11 supplies a one-word example for n before y and another for n before w. [Al-Zubi’s numbered matn, pp. 14–15](https://www.qurantaj.com/uploads/library/VAGLtstjInNKWX5MGyWk6RPmD4jpoUiC1.pdf#page=7)
+
+Verse 23 keeps mim audible before the other lip sounds. [Al-Zubi, p. 16](https://www.qurantaj.com/uploads/library/VAGLtstjInNKWX5MGyWk6RPmD4jpoUiC1.pdf#page=9)
+
+The poem counts the letters as written in its chronogram. This edition places the puzzle last, while the recitation places it at 59. [Al-Zubi, p. 20, ending](https://www.qurantaj.com/uploads/library/VAGLtstjInNKWX5MGyWk6RPmD4jpoUiC1.pdf#page=13)

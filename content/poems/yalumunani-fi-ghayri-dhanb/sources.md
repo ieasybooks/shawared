@@ -33,3 +33,7 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 6.1 · 44.20 s | «ذر» → «ذره» | Cohere agrees after normalising stretched vowels and endings. |
 
 The 0.05 s clip margins produced the following edge words. 1.1 · 0.02 s begins with «والانسان» in the isolated transcript. The timeline follows the aligned words of the verse.
+
+## Reading notes
+
+The eyewitness preface names «أنشدني أبو دهبل قوله في عمرة» (Diwan no. 58, p. 112). P. 113 has «وأنكرت طيب العيش» and eight numbered lines. The other diwan gives seven in no. 342, with «فلا تصرميني … أبوء بذنبي» (p. 185). The latter makes the denial of guilt at the start give way to an admission for the sake of staying close. Its p. 185 has «لِفِراقِكُم» and «أَبوءُ» with a single damma. The coordinator adopted these two forms at 4.1.5 (26.60–30.76 s) and 5.2.1 (40.14–43.76 s). The earlier transcription table records the initial display. [Abu Dahbal, pp. 112–113](https://shamela.ws/book/149016/69) · [Umar, no. 342, p. 185](https://archive.org/details/3550pdf_202001/page/n184/mode/1up)

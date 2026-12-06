@@ -74,3 +74,9 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 42.2.2 · 376.52–377.08 | النثا -15.93 · الثنا -18.25 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Notes on the explanations
+
+At 30 al-Wahidi asks whether a wound actually touched the commander, «لا يعرف هل أصابته جراحة أم لا». He is remembering the encounter. At 37 the snow on the tracks supplies the carded cotton, «شبه الثلج على الجبال بقطن مندوف». [Al-Wahidi, p. 239](https://shamela.ws/book/754/239) · [Muʿjiz, p. 272](https://shamela.ws/book/753/272).
+
+At 42 Muʿjiz gives both antecedents: «والهاء في عنه لسيف الدولة، وقيل يرجع إلى الشام». The English first half identifies the enemy and Syria, the place named in the previous verse, and the explanation preserves the personal reading. [Muʿjiz, p. 273](https://shamela.ws/book/753/273).

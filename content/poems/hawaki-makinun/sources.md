@@ -68,3 +68,11 @@ The first score comes from decoding the isolated word with 0.30 s of padding at 
 | 29.1.1 · لَيُرضي | 404.20–405.56 | «لَيُرضي» −19.52 · «لايُرضي» −19.52 | «لَيُرضي» −13.84 · «لايُرضي» −13.84 |
 
 For the fastening at 11.2.7, the isolated waveform gives an advantage of 1.87 to زَرُّ. The full-context window gives it an advantage of 6.44 over زِرُّ. The allowance for the singer’s vowel in the paired card is also supported by the caption. The old isolated trial on 11.2.6 covered the preceding word صونها and was excluded.
+
+## Bilingual reading
+
+Hamza Salim’s caption to the poet’s reading and the sung release both give the bone-deep tattoo, the bucket lowered where stones find no floor (1–4), «الوصل مقبرة الهوى» (5), and the heart whose «سلوانه الذكر» (7). Both then name the empty childhood playgrounds and the relationship «أمّاً وأختاً وزوجة» before the fault concealed by a fastening (8–11). [Poet’s reading and caption](https://www.youtube.com/watch?v=pmdcep_v7R4) · [Sung release and caption](https://www.youtube.com/watch?v=DUIThQMkU90)
+
+For 14–19 compare «لو جاز … الزمن السفر», «تجاذب أطراف الحديث بها الصخر» and «بل ما زان في حينه الدهرُ». Both captions end 18 with nominative الدهرُ. The translation consequently allows time to give the remembered life its beauty. The person whose standing rises with the passing years is addressed in the next line. [Poet’s caption](https://www.youtube.com/watch?v=pmdcep_v7R4) · [Sung setting, return to the house](https://www.youtube.com/watch?v=DUIThQMkU90&t=199s)
+
+At 21–25 the witnesses name «حياؤك والستر», «أياد قمّطتك رضيعة» and «كوخاً في معيّتها قصر». Their final wish at 29 is «أن توارى جسومنا» while «لم يفش بين الناس من أمرنا سرّ». The existing 22.1 and 29.1 recording windows are 299.20–305.02 s and 404.20–411.04 s respectively. [Sung release, swaddling hands](https://www.youtube.com/watch?v=DUIThQMkU90&t=299s) · [Closing lines](https://www.youtube.com/watch?v=DUIThQMkU90&t=404s)

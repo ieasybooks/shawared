@@ -53,3 +53,9 @@ Scores are sums of frame log probabilities from the repository’s `variants.py`
 | 27.1 | ولين مضيت لقل ما يبقي الذي | ولئن مضيت لقل ما يبقى الذي | Keep لقلّما as the conventional single written particle. Both outputs divide ما forcibly from the preceding syllable. The count and sense of the half are unchanged. |
 
 Checked against alignment signature `a7a196ad6eb03b54`. The clip index, word confidences and both continuous original-clock transcripts are in `media/work/3ROX3Jr_auQ/`.
+
+### Bilingual editorial review, verses 1–28
+
+Mardam p. 41 places the address in prison and gives the woman only the words «حبست». At 1 her judgement is left for the listener to infer. At 6 and 9 the image of a spark and the possibility in «لربما» suffice. At 16–18 the doubled call reaches the judge first. «بني عم النبي» then names the descendants of the Prophet’s uncle. At 22 the plural parties and their unequal attendance are explicit. At 24–25 the speaker imagines a future opportunity to speak. «لفلجت في حججي» is his confidence about that conditional hearing.
+
+[Mardam p. 41](https://archive.org/details/20201105_20201105_2037/page/n40/mode/1up) · [Mardam p. 43](https://archive.org/details/20201105_20201105_2037/page/n42/mode/1up) · [Mardam p. 46](https://archive.org/details/20201105_20201105_2037/page/n45/mode/1up) · [Mardam p. 47](https://archive.org/details/20201105_20201105_2037/page/n46/mode/1up)

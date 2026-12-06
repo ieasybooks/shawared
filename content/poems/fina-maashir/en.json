@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Among Us Are Clans Who Never Built for Their People",
-  "intro": "Al-Afwah al-Awdi addresses clans whose choice of leaders is undoing their work. The ruined peoples of old give way to the familiar sight of a tent, which needs poles, pegs and an occupant. His argument about public life ends with the private cost of leaving his kin.",
+  "intro": "Al-Afwah al-Awdi reproaches men of his own people for tearing down what their fathers built. A tent shows what they stand to lose. Even the pole that holds it up depends on the pegs staying firm. When he sees to whom his people have handed the reins, he resolves to leave, close as his kin are.",
   "abyat": {
     "1": {
       "translation": [
-        "We have clansmen who built nothing for their people.",
-        "When their people built, they came back to spoil it."
+        "Among us are clans who built nothing for their people.",
+        "When their people rebuilt what they had spoiled, back they came."
       ],
-      "sharh": "Building gives the complaint a concrete shape. The damage comes from inside the community."
+      "sharh": "His fathers’ generation built up the honour of the clan. These men contribute nothing and return to undo even the repairs their own people make."
     },
     "2": {
       "translation": [
@@ -36,17 +36,17 @@
     },
     "5": {
       "translation": [
-        "A house cannot go up without poles,",
+        "A tent cannot go up unless it has poles,",
         "and poles are useless unless the pegs hold fast."
       ],
-      "sharh": "A tent pole only works because taut ropes and fixed pegs support it. Leadership depends on people whose work is less visible."
+      "sharh": "The tent needs poles to hold up its roof, and the poles in turn need ropes anchored to pegs. The leader is as dependent on the people who support him."
     },
     "6": {
       "translation": [
         "Bring pegs and poles together with someone to live there,",
         "and they accomplish what they set out to do."
       ],
-      "sharh": "The tent comes into its own when someone can inhabit it. Each member contributes to a purpose they share."
+      "sharh": "The pegs, the poles and the person who needs shelter all come together. Only then can the tent do the work for which it was pitched."
     },
     "7": {
       "translation": [
@@ -81,7 +81,7 @@
         "One sign of error is to see them at decision time",
         "with tails where shoulders ought to be."
       ],
-      "sharh": "Shoulders bear weight. Giving that place to a tail makes a council’s misplaced authority visible."
+      "sharh": "The moment for a decision comes and men accustomed to following take the leading place. He pictures the tail asked to bear the load that belongs on the shoulders."
     },
     "12": {
       "translation": [
@@ -150,9 +150,9 @@
     },
     "5.1.6": {
       "word": "عَمَدٌ",
-      "head": "عَمد",
+      "head": "عَمود",
       "root": "ع م د",
-      "meaning": "Deliberate intent, rather than chance."
+      "meaning": "Poles or pillars, the supports that hold up the tent."
     },
     "7.1.5": {
       "word": "حَسَبٍ",
@@ -201,6 +201,12 @@
       "head": "أَجَّة",
       "root": "أ ج ج",
       "meaning": "A blaze, an image for the heat of collective folly."
+    },
+    "6.2.5": {
+      "word": "كادوا",
+      "head": "كادَ",
+      "root": "ك ي د",
+      "meaning": "Sought or meant to achieve. Ibn al-A'rabi gives this sense for the word here."
     }
   }
 }

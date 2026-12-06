@@ -38,7 +38,7 @@ The lead compared every app half with isolated Cohere recognition, then widened 
 | 4.1 | 17.93–20.05 | «وتري يجتمع الشمس» | «وترى يجتمع الشمل» | The break falls before the final lam of الشمل. Widened Audar recovers the joined word. There is no sun in this line. |
 | 4.2 | 20.17–22.09 | «واحظي بالامان» | «الشمل وأحظى بالأماني» | The initial lam belongs to the noun at 4.1. The wider window recovers الشمل وأحظى بالأماني. |
 | 5.2 | 24.57–26.61 | «مصيبا ورماني» | «بين مصيبا ورماني» | The nun opens the half and completes البين, the figure aiming the arrow. The wider clip recovers بين مصيباً ورماني. |
-| 6.2 | 29.01–30.99 | «من تجنيه سقال» | «من تجنيه سقالي» | Full Cohere gives سقاني. Audar gives سقالي in both windows and the last nasal sounds lateral to the phone model. The nun rhyme, the first-person object and Petra’s main text support سقاني. The weak final consonant is documented on its card. |
+| 6.2 | 29.01–30.99 | «من تجنيه سقال» | «من تجنيه سقالي» | Full Cohere gives سقاني. Audar gives سقالي in both windows and the last nasal sounds lateral to the phone model. The nun rhyme, the first-person object and Petra’s main text support سقاني. The acoustic uncertainty concerns the final consonant. The card gives the sense of the printed verb. |
 | 10.1 | 44.79–46.95 | «اين اي متصابي» | «أين أي مصاب وشامل» | Full Cohere and Petra 11 have أيام التصابي. Widening produces a different segmentation of the same connected sequence, with no plausible phrase to replace the days of youthful play. |
 | 13.1 | 59.03–60.97 | «ذهبت تلك البشاشه» | «ذهبت تلك البشاشات» | The plural البشاشات straddles the break. Widened Audar hears its final t when the clip includes the beginning of 13.2. |
 | 13.2 | 61.23–63.17 | «كنت مع الغيد الحسان» | «الشاة مع الغد الحساني» | The isolated initial تُ completes the preceding plural. Both continuous outputs recover the whole phrase and the women who follow it. |
@@ -48,3 +48,9 @@ The lead compared every app half with isolated Cohere recognition, then widened 
 Both full-transcript order checks found no long missing stretch. The missing printed verses lie outside the recited sequence.
 
 Working evidence is in `media/research/lamaa-al-barqu-al-yamani/` (reader drafts, images and collation) and `media/work/1o-IVi3FPuo/` (cut, phones or word alignment, whole transcripts, final `verify.log` and `audited-flags/asr`). The timings and ASR strings document this performance. Where clipped or stretched sounds admit more than one reading, the discussion above gives the grounds for the editorial choice.
+
+## Bilingual reading
+
+Petra, p. 258, gives «بالحِمى أيَّ زمان», «وأحظى بالأماني», «أيّ سهم» and «من تجنّيه سقاني». At 4 n. 3, witness م reads «ويحظى بالأمان». The repeated questions lead to the plea «إذا لم تسعداني فذراني». [Petra edition, p. 258, text and notes](https://archive.org/details/a1113n/page/n258/mode/1up)
+
+The sound-play is «والأماني في أمان». Petra gives «من لمرعوب ... مأسور الجنان», then names the fortress. Note 2 and Ibn Duqmaq put «مأسور» at the start and «مرعوب الجنان» at the end. Note 3 identifies the fortress as the place of the poet's confinement. Ibn Khallikan distinguishes this earlier imprisonment from his subsequent one at Erbil. [Petra, p. 259](https://archive.org/details/a1113n/page/n259/mode/1up) · [Ibn Duqmaq, p. 64](https://shamela.ws/book/16363/58) · [Ibn Khallikan, III, p. 503](https://shamela.ws/book/1000/1514)

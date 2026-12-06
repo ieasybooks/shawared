@@ -3,7 +3,7 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Wakeful Lightning, Wake the Acacias",
+  "title": "Wakeful Lightning, Wake the Sleeping Acacias",
   "intro": "Al-Ma'arri celebrates Abd Allah al-Fusaysi’s return before the Feast of Sacrifice. The occasion emerges slowly through seventy-four verses, from the opening lightning to a horse that seems to hear the footfall of disaster. In the closing conceit, even the festival would change months to wait for its traveller.",
   "abyat": {
     "1": {
@@ -11,7 +11,7 @@
         "Wakeful lightning, wake the sleeping acacias.",
         "Perhaps at the valley bend someone will keep vigil with me."
       ],
-      "sharh": "The night landscape is a possible companion. The call makes the flash of lightning an act of waking."
+      "sharh": "He wants the lightning to bring rain and wake the parched acacias into leaf. He hopes for company through the night. Another interpretation makes the sleeper a companion whom the thunder might wake."
     },
     "2": {
       "translation": [
@@ -23,16 +23,16 @@
     "3": {
       "translation": [
         "Captive of your own anklets, it seems folly",
-        "to carry jewels for someone powerless to look."
+        "to load with jewels one who can scarcely bear a glance."
       ],
-      "sharh": "The anklets seem to hold their wearer captive. Her adornment almost defeats the purpose of putting it on."
+      "sharh": "Her two anklets seem to shackle her, although her beauty hardly needs jewellery. Some commentators hear a further exaggeration of her delicacy. Even the weight of a glance would be too much for her."
     },
     "4": {
       "translation": [
         "I never travel without a phantom of you beside me,",
-        "travelling ahead by night and following on my return."
+        "ahead of me by night, in my footsteps by day."
       ],
-      "sharh": "Her apparition occupies every position a fellow traveller could take."
+      "sharh": "Her image goes ahead when he travels at night and follows when he travels by day. The second word can also mean the homeward journey, so she accompanies him both out and back."
     },
     "5": {
       "translation": [
@@ -60,7 +60,7 @@
         "Only after a year does a swift camel confide in longing?",
         "Why not when we were ten nights from the ushar trees?"
       ],
-      "sharh": "Al-Tabrizi takes the first word as ten nights and the second as the ushar shrub or the place where it grows. Their likeness in sound brings the old route into focus."
+      "sharh": "A year after they left, the camel starts longing for home. He thinks she should have missed it sooner, when the ushar trees were only ten nights away. The Arabic words for ten and for the trees differ by a vowel."
     },
     "9": {
       "translation": [
@@ -116,7 +116,7 @@
         "I speak while the beasts shoot glances at me",
         "and birds wonder why I have not flown,"
       ],
-      "sharh": "The onlookers are animals once again. The grammatical object of his speech arrives in the next line."
+      "sharh": "Wild animals watch him cross their ground. At the speed he is going, the birds almost expect him to take wing. He is speaking to the two companions riding beside him."
     },
     "17": {
       "translation": [
@@ -162,10 +162,10 @@
     },
     "23": {
       "translation": [
-        "My destiny has become clear to me. Knowing",
-        "the man you know will reconcile me to my lot."
+        "My fate knows that my acquaintance",
+        "with the man you know will reconcile me to my lot."
       ],
-      "sharh": "The related words for station and fate connect a personal friendship with the speaker’s fortunes."
+      "sharh": "He tells his camel that even fate knows how much knowing al-Fusaysi will reconcile him to his lot. Al-Tabrizi also takes the verb to mean that fate has shown him this."
     },
     "24": {
       "translation": [
@@ -179,14 +179,14 @@
         "and apportions generosity high and low",
         "as rain divides itself between herbs and trees."
       ],
-      "sharh": "Here najm is low vegetation. The distribution of rain gives the patron a model of impartial reach."
+      "sharh": "His generosity reaches rich and poor alike. Rain falls as readily on the plants that hug the ground as on the trees above them."
     },
     "26": {
       "translation": [
         "Had he lived in an earlier age, wondrous verses",
         "and chapters would have come down describing him."
       ],
-      "sharh": "The conditional takes the praise into an imagined age of revelation."
+      "sharh": "He imagines al-Fusaysi living in the age of revelation. So great are his qualities, in the poet’s eyes, that verses and chapters of the Quran would have come down about him."
     },
     "27": {
       "translation": [
@@ -249,7 +249,7 @@
         "Each was a radiant man whose heart never grew wanton",
         "for a cheek to kiss or a row of gleaming teeth."
       ],
-      "sharh": "The expected love scene is deliberately set up so that a very different object of affection can replace it."
+      "sharh": "These men have little interest in kissing a cheek or the mouth of a beautiful woman. The kiss they do give in the next verse is for a horse."
     },
     "36": {
       "translation": [
@@ -268,16 +268,16 @@
     "38": {
       "translation": [
         "It feels disasters’ footfall as they descend",
-        "and in its sprint steals the very breath of scheming fate."
+        "and its gallop snatches the life from scheming fate."
       ],
-      "sharh": "Speed changes the roles. What was pursuing the horse is now out of breath."
+      "sharh": "The horse senses disaster coming and breaks into a gallop. The poet imagines its speed taking the life of the very thing that meant it harm."
     },
     "39": {
       "translation": [
         "One of those horses the sons of al-Fusays",
-        "accustomed to meeting lances on the frontier."
+        "trained to meet spear thrusts with their throats."
       ],
-      "sharh": "The marvellous animal returns to family history and frontier service."
+      "sharh": "The horses the family rode charged straight at the enemy. They faced the spears with the hollow at the base of their own throats exposed."
     },
     "40": {
       "translation": [
@@ -291,7 +291,7 @@
         "May its Creator shield your glory, Abd Allah,",
         "from the eyes of stars, never mind human eyes."
       ],
-      "sharh": "The evil eye expands to a cosmic scale commensurate with what the poet wishes to protect."
+      "sharh": "He prays for Abd Allah’s glory to be safe from envy. In his praise it stands too high for human eyes to reach, within sight of the stars themselves."
     },
     "42": {
       "translation": [
@@ -305,7 +305,7 @@
         "How many a lion’s prize you have won,",
         "seizing it from between tooth and claw."
       ],
-      "sharh": "Nothing already possessed could be less accessible than prey in a lion’s grasp."
+      "sharh": "Al-Fusaysi recovers what his enemies have taken. The poet sees him pulling prey from a lion’s very grasp."
     },
     "44": {
       "translation": [
@@ -319,7 +319,7 @@
         "They made ready and came on. When near, they stopped",
         "like a wild ass between going to water and turning back."
       ],
-      "sharh": "Short successive verbs send the men forward until the comparison arrests them in a moment of hesitation."
+      "sharh": "Numayr comes forward until fear brings the men to a standstill. A wild ass approaching water pauses like this to sniff for a hunter."
     },
     "46": {
       "translation": [
@@ -330,17 +330,17 @@
     },
     "47": {
       "translation": [
-        "Women throw off their pearl guards in alarm.",
+        "In alarm the women cast off their treasured pearls.",
         "The men throw off their mail for weakness."
       ],
-      "sharh": "The two groups abandon different possessions in the same flight."
+      "sharh": "Panic makes the women throw away pearls they once guarded carefully. The men cast off the armour they wore for protection."
     },
     "48": {
       "translation": [
         "How many smooth coats of mail lie on the gravel,",
-        "how many pearls are scattered among its stones."
+        "how many silver beads are scattered among its stones."
       ],
-      "sharh": "A still image of the ground records the preceding panic more clearly than an account of pursuit."
+      "sharh": "After the flight the mail lies where the men dropped it. Silver beads from the women’s jewellery have scattered among the pebbles."
     },
     "49": {
       "translation": [
@@ -354,7 +354,7 @@
         "Those are your pens. When they write glory,",
         "their ink is blood spilt in battle."
       ],
-      "sharh": "The warrior’s reputation is a text written by his own career."
+      "sharh": "His lances serve as pens. The deeds he performs with them write his glory, and the blood he sheds supplies the ink."
     },
     "51": {
       "translation": [
@@ -414,10 +414,10 @@
     },
     "59": {
       "translation": [
-        "Rain for the discerning people of Fahm, if my camels reel,",
+        "Rain for the minds of the discerning, if my camels reel,",
         "the sight of you will cure their dizziness."
       ],
-      "sharh": "Fahm is a name as well as a word for understanding. The patron is imagined as restorative weather."
+      "sharh": "The patron’s gifts nourish the minds of people of understanding like rain. Even the poet’s dizzy camels will recover at the sight of him. A different ending on the word for understanding makes it the tribal name Fahm, so that he brings rain to that tribe."
     },
     "60": {
       "translation": [
@@ -445,7 +445,7 @@
         "We ruled lines across the breadth of the desert with them,",
         "each stout she-camel like a nun in the line."
       ],
-      "sharh": "The Arabic letter nun supplies a shape in the written caravan crossing the blank landscape."
+      "sharh": "The camels form a line of writing across the desert. Each she-camel looks like a single Arabic letter nun in the line."
     },
     "64": {
       "translation": [
@@ -459,14 +459,14 @@
         "Pride and praise are opposites. Their meeting",
         "is like youth meeting old age."
       ],
-      "sharh": "The double sense of age and greatness supplies another of the poem’s verbal balances."
+      "sharh": "Pride and praiseworthiness can no more meet in one man than youth and old age. A single vowel separates kibr, pride, from kibar, old age."
     },
     "66": {
       "translation": [
         "One grows by the other’s decline.",
         "When night lengthens, it steals length from day."
       ],
-      "sharh": "The seasons give an observable measure to a moral claim."
+      "sharh": "The more pride a man takes in himself, the less praise he deserves. A lengthening night takes hours from the day in just this way."
     },
     "67": {
       "translation": [
@@ -494,7 +494,7 @@
         "Had you not arrived before the Feast of Sacrifice,",
         "those with power would have postponed it until you came."
       ],
-      "sharh": "The occasion of the poem comes into view as the patron’s return for Eid al-Adha."
+      "sharh": "Abd Allah came back before the Feast of Sacrifice. The poet imagines that the people in power would have put off the feast if he had taken longer."
     },
     "71": {
       "translation": [
@@ -508,14 +508,14 @@
         "Had you stayed away this month and the one after it,",
         "and then come back, the feast would have moved to Safar."
       ],
-      "sharh": "Safar falls two lunar months after Dhu al-Hijja. The imagined change measures how much homecoming means to the celebrants."
+      "sharh": "If Dhu al-Hijja and then Muharram had passed without Abd Allah, the people would have waited. The day he returned in Safar would have been their Feast of Sacrifice."
     },
     "73": {
       "translation": [
-        "Enjoy your glory and this day on which you are safe with us.",
-        "What more could it bring than our other days?"
+        "Rejoice in your glory and this day. With you safe among us,",
+        "it adds nothing to our other days."
       ],
-      "sharh": "If the patron makes every day festive, the formal feast has little left to add."
+      "sharh": "He congratulates Abd Allah on the feast and on his safe return. Every day they see him safe among them is already a feast."
     },
     "74": {
       "translation": [
@@ -542,7 +542,7 @@
       "word": "الأَحياءِ",
       "head": "حَيّ",
       "root": "ح ي ي",
-      "meaning": "A tribal community or clan; aḥyā’ is the plural."
+      "meaning": "A tribal community or clan. The plural is ahya' (أحياء)."
     },
     "2.2.5-6": {
       "word": "بَني مَطَرِ",
@@ -837,7 +837,7 @@
     "50.1.3": {
       "word": "اللّاتي",
       "head": "اللّاتي",
-      "meaning": "A feminine plural relative pronoun. The weapons have become pens. The diwan has allātī here. The sung vowel is also close to the singular allatī."
+      "meaning": "“Which.” The plural form refers to the lances imagined as pens. The singular form is also possible with inanimate things and points to the same lances."
     },
     "51.1.3": {
       "word": "هِندِيٍّ",
@@ -900,7 +900,7 @@
       "word": "فَتاءِ",
       "head": "الفَتاء",
       "root": "ف ت ي",
-      "meaning": "The prime or vigour of youth, also its open-handed nobility."
+      "meaning": "The prime and vigour of youth."
     },
     "68.2.6": {
       "word": "خَطبٍ",

@@ -63,3 +63,7 @@ The gap audit examined these intervals for further words or repeated halves. The
 | 3.2 | End | 79.12–83.05 |
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/jC93G9fG6To/releases/af427c0c6b2a525c/`.
+
+## Bilingual reading
+
+Al-Suyuti names «أبو الوليد بن زيدون», then introduces the five verses with «وكتبت إليه». The first three move from «أوقات التزاور» to «في حال قطعة». The fourth begins «تمرّ الليالي» and the fifth «سقى الله أرضاً». At 3 al-Suyuti has «المقدار» and Fawwaz has «المقدور», both referring to fate. [Al-Suyuti, p. 91](https://shamela.ws/book/8200/67) · [P. 92](https://shamela.ws/book/8200/68) · [Fawwaz, p. 547](https://shamela.ws/book/9229/529)

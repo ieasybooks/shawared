@@ -3,15 +3,15 @@
   "source": {
     "name": "Al-Wahidi, Mu'jiz Ahmad and Ibn al-Iflili"
   },
-  "title": "My nights after those who departed are all alike",
-  "intro": "Al-Mutanabbi praises Sayf al-Dawla in this poem, dated by the commentaries to Jumada II 342 AH (953 CE). A complaint of separation and long nights leads into the prince’s campaign in Byzantine territory. The poem follows cavalry movements, river crossings, sieges and the capture of the Domestikos’s son before turning to poetic pride and envy. Osama al-Nahari performs all sixty-six bayts; the word notes explain differences from the written sources and the limits of the evidence for uncertain readings.",
+  "title": "Since They Left, My Nights Are All Alike",
+  "intro": "The nights of separation show the poet a full moon he does not want and hide the one he loves. At dawn he credits Sayf al-Dawla with an extraordinary victory over the darkness, then turns to the prince’s campaign in Byzantine territory in 342 AH (953 CE). The Byzantine commander escaped wounded. His son Constantine was taken prisoner.",
   "abyat": {
     "1": {
       "translation": [
         "After those who left, my nights are all alike:",
         "long, and lovers’ nights are long."
       ],
-      "sharh": "Separation makes every night equally oppressive. The measure is the sleepless lover’s experience rather than the changing seasons."
+      "sharh": "Each night since the people he loves went away has felt like the last one. He is awake through every long hour."
     },
     "2": {
       "translation": [
@@ -88,7 +88,7 @@
         "Before Sayf al-Dawla, no lover took revenge,",
         "nor were old scores settled with the darkness."
       ],
-      "sharh": "The prince receives credit for the dawn’s defeat of night, the lover’s tormentor. The impossible revenge is a deliberate bridge between the opening love complaint and martial praise."
+      "sharh": "At daybreak the lover feels avenged on the darkness that kept him awake. The defeat of night is the first victory in the poem that he credits to Sayf al-Dawla."
     },
     "13": {
       "translation": [
@@ -165,7 +165,7 @@
         "The captives weep aloud at Arqa;",
         "the bereaved women’s necklines look like trailing hems."
       ],
-      "sharh": "Mourners tear their garments down from the neck. The exaggerated length of the tears makes the upper openings resemble the lower edges, giving grief a visible form."
+      "sharh": "The captive women cry aloud at Arqa. Those who have lost children tear their dresses so far down from the neck that the openings trail like hems."
     },
     "24": {
       "translation": [
@@ -270,7 +270,7 @@
         "They wore darkness there as far as the land of Marash,",
         "while the Byzantines’ affair in the country was grave."
       ],
-      "sharh": "Night becomes the horses’ clothing. The accompanying campaign narrative links the urgency to news of a Byzantine incursion into Muslim territory."
+      "sharh": "Darkness clothes the horses as they make their way towards Marash. For the Byzantines, the movements hidden by that darkness are a grave matter."
     },
     "39": {
       "translation": [
@@ -323,10 +323,10 @@
     },
     "46": {
       "translation": [
-        "You escaped with one of your two life-bloods wounded,",
-        "and left the other flowing away."
+        "One of your two lives escaped wounded.",
+        "You left the other ebbing away."
       ],
-      "sharh": "The two lives are the father and his son. The commentators disagree whether “flowing” means bloodshed or wasting away in captivity; the image alone does not establish the son’s death."
+      "sharh": "The wounded father escaped and his son was captured. The poet calls the son his father’s second life. Ibn Jinni read its ebbing as the boy wasting away in chains. Al-Wahidi understood the poet to imagine the son being killed and his blood flowing."
     },
     "47": {
       "translation": [
@@ -417,7 +417,7 @@
         "Expect no affection from an envious man,",
         "even if you show him yours and give generously."
       ],
-      "sharh": "Goodwill and gifts do not overcome the resentment described here. The judgement belongs to the poem’s argument about envy, not to a universal rule of human behaviour."
+      "sharh": "You may show an envious man goodwill and even give him gifts. Do not expect his affection in return."
     },
     "60": {
       "translation": [
@@ -435,7 +435,7 @@
     },
     "62": {
       "translation": [
-        "Walk proudly and boast, Taghlib, daughter of Wa’il:",
+        "Walk proudly and boast, Taghlib, daughter of Wa'il:",
         "you are the clan of the finest man who boasts."
       ],
       "sharh": "The prince’s tribal ancestry supplies a final audience for praise. The clan is personified as a daughter and invited to share his distinction."
@@ -579,13 +579,13 @@
     "12.1.5": {
       "word": "اِتّارَ",
       "root": "ث أ ر",
-      "meaning": "Took revenge. The doubled t follows al-Wahidi, Ibn al-Iflili and the card; a doubled th is also transmitted. The acoustic comparison favours t but does not fully settle the consonant."
+      "meaning": "Took revenge. The verb has two traditional pronunciations, with a doubled t or th. They are hard to tell apart here."
     },
     "12.2.5": {
       "word": "ذُحولُ",
       "head": "ذَحل",
       "root": "ذ ح ل",
-      "meaning": "Old grievances or blood-debts calling for vengeance. The decoders and phone comparison recover an initial d; the card and editions’ dh is retained because the d-form does not convey this revenge meaning."
+      "meaning": "Old grievances or blood-debts that call for vengeance."
     },
     "13.2.1": {
       "word": "تَروقُ",
@@ -731,7 +731,7 @@
       "word": "سَحائِبُ",
       "head": "سَحابَة",
       "root": "س ح ب",
-      "meaning": "Clouds. The nominative presents a fresh description, “they are clouds”; the card has an accusative continuing the previous line. Both constructions are transmitted, and the recorded vowel favours the nominative."
+      "meaning": "Clouds. The horses become clouds that rain down iron."
     },
     "22.2.3-4": {
       "word": "بِالسُّيوفِ غَسيلُ",
@@ -924,7 +924,7 @@
       "word": "طَلَعنا",
       "head": "طَلَعَ",
       "root": "ط ل ع",
-      "meaning": "We appeared, referring to the army. The card and commentaries have “they appeared”, referring to the horses. Both decoders and a vowel longer than comparable short vowels favour the first person, though chant length leaves some uncertainty."
+      "meaning": "We appeared, meaning the army. Another version says “they appeared”, meaning the horses. The sung ending is hard to distinguish."
     },
     "33.2.2": {
       "word": "غُرَرٌ",
@@ -954,7 +954,7 @@
       "word": "وَبِتنَ",
       "head": "باتَ",
       "root": "ب ي ت",
-      "meaning": "The horses spent the night. Both isolated decoders support the feminine subject, despite “we spent” in some full-recording transcripts."
+      "meaning": "The horses spent the night at the fort."
     },
     "35.1.2-3": {
       "word": "بِحِصنِ الرّانِ",
@@ -1011,7 +1011,7 @@
       "word": "لَبِسنَ",
       "head": "لَبِسَ",
       "root": "ل ب س",
-      "meaning": "The horses “wore” the darkness as they travelled. Automatic “we wore” cannot be securely distinguished here when joined to the following doubled d; the text follows the card and commentaries."
+      "meaning": "The horses wore the darkness like clothing. The sung ending can also sound like “we wore”, as if the riders were speaking."
     },
     "38.1.2": {
       "word": "الدُّجى",
@@ -1130,7 +1130,7 @@
       "word": "نَجَوتَ",
       "head": "نَجا",
       "root": "ن ج و",
-      "meaning": "Escaped or survived. Isolated decodings give a z-like consonant, but full Cohere, the card and commentaries retain escaping, rather than nazawta, “you leapt”."
+      "meaning": "You escaped. He addresses the father who survived and left his son in captivity."
     },
     "46.1.3": {
       "word": "مُهجَتَيكَ",
@@ -1310,7 +1310,7 @@
     "62.1.3-5": {
       "word": "تَغلِبُ اِبنَةَ وائِلٍ",
       "head": "تَغلِب اِبنَة وائِل",
-      "meaning": "Taghlib, descended from Wa’il: Sayf al-Dawla’s tribe, personified in the feminine as a daughter."
+      "meaning": "Taghlib, descended from Wa'il: Sayf al-Dawla’s tribe, personified in the feminine as a daughter."
     },
     "62.2.4": {
       "word": "قَبيلُ",

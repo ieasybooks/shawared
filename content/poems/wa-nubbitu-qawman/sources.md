@@ -48,3 +48,11 @@ Scores are sums of frame log probabilities from the repository’s `variants.py`
 | 25.1 | فتلا ينام علي ثاره | فتلا ينام على ثأره | Keep فتى لا ينام. The wider clip fuses the noun’s tanwin with the negative. The reciter says على ثأره as in Ibn Ashur, independently transmitted in al-Alawi’s apparatus despite his running text على دمنة. |
 
 Checked against alignment signature `f78dcbcd26b14c9b`. The clip index, word confidences and both continuous original-clock transcripts are in `media/work/QcBcXxWhAas/`.
+
+### Bilingual review, verses 1–29
+
+At 3 let «فروعي» arrive in the second half. Ibn Ashur IV, p. 157 glosses the claim «قريش العجم» by the family’s standing. At 7 the visit uses the pilgrim’s gesture, «كما يمسح الحجر المستلم». At 26 the feminine verb agrees with طيره and the next masculine verb returns to Umar. At 28 the heap on the grave explains how little the promise is worth.
+
+[Scan n163](https://archive.org/details/diwan-ibn-bord_4/page/n163/mode/1up) · [Scan n164](https://archive.org/details/diwan-ibn-bord_4/page/n164/mode/1up) · [Scan n165](https://archive.org/details/diwan-ibn-bord_4/page/n165/mode/1up) · [Scan n166](https://archive.org/details/diwan-ibn-bord_4/page/n166/mode/1up) · [Scan n167](https://archive.org/details/diwan-ibn-bord_4/page/n167/mode/1up) · [Scan n168](https://archive.org/details/diwan-ibn-bord_4/page/n168/mode/1up)
+
+At 15 Ibn Ashur IV, p. 159 n. 2 gives Safra or the woman previously described, then prefers «أن الضمير عائد إلى النفس». [p. 159](https://archive.org/details/diwan-ibn-bord_4/page/n166/mode/1up)

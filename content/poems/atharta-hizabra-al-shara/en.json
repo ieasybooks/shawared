@@ -3,22 +3,22 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "You Roused a Lion of the Thicket",
-  "intro": "Ibn Zaydun addresses Abu Amir over poetic rivalry, a broken friendship and Wallada. Ibn Bassam preserves portions of their quarrel in his Andalusian anthology. Between warnings about the lion he has roused, the speaker remembers following his friend's health and offers a moment in which their damaged bond might still be repaired.",
+  "title": "You Roused the Lion of al-Shara Where It Lay",
+  "intro": "Ibn Zaydun writes to Abu Amir ibn Abdus, once his friend and now his rival in poetry and in love with Wallada. Between threats he remembers how much his friend once meant to him and leaves him an opening to apologise. By the end he can even offer his rival congratulations, though the courtesy stings.",
   "abyat": {
     "1": {
       "translation": [
-        "You roused a lion of the thicket as it lay down.",
+        "You roused the lion of al-Shara where it lay.",
         "You woke it just as it had settled and closed its eyes."
       ],
-      "sharh": "The speaker casts his former quiet as a choice that his adversary was unwise to disturb."
+      "sharh": "Ibn Zaydun gives Abu Amir the blame for the quarrel. The lion had settled down and closed its eyes until his rival roused it."
     },
     "2": {
       "translation": [
         "You went on heedlessly stretching out",
         "the hand of aggression just when he drew back."
       ],
-      "sharh": "The opposing movements fix responsibility for breaking the pause."
+      "sharh": "One hand keeps reaching out to do harm just as the lion draws back. Abu Amir had every chance to let him be."
     },
     "3": {
       "translation": [
@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "Let the overreaching man keep within bounds",
-        "when burdens too heavy for pack camels are sought."
+        "Let the man who overreaches himself draw back",
+        "when the prize he seeks is too much for a feeble camel."
       ],
-      "sharh": "The metaphor of a load gives extravagant literary ambition a physical weight."
+      "sharh": "He tells the man who overreaches himself to draw back. These ambitions load him down like a burden a feeble camel cannot carry. The opening can also mean that he has been taken in."
     },
     "7": {
       "translation": [
@@ -64,17 +64,17 @@
     },
     "9": {
       "translation": [
-        "Abu Amir, every man who runs his horse",
-        "is pleased when he races in an empty field."
+        "I see, Abu Amir, how every horseman rejoices",
+        "when he gallops alone on an empty course."
       ],
       "sharh": "An empty track offers the comforting illusion of winning."
     },
     "10": {
       "translation": [
-        "I would spare you the sight of my bow drawn",
-        "when its string tightens with deaths."
+        "May you be spared the sight of my arrow",
+        "when my bowstring tightens with death."
       ],
-      "sharh": "The courteous wish makes the implied verbal threat more pointed."
+      "sharh": "He wishes his rival protection from his arrow. The drawn bowstring holds the deadly verse he could still let fly."
     },
     "11": {
       "translation": [
@@ -95,12 +95,12 @@
         "Abu Amir, where is that old fidelity",
         "when time was drowsy and life still fresh?"
       ],
-      "sharh": "The sleeping time recalls the sleeping lion in an unexpectedly tender key."
+      "sharh": "He misses the friend Abu Amir once was. Time itself seemed to doze and leave the two in peace."
     },
     "14": {
       "translation": [
-        "Where is the duty you once counted",
-        "friendship with me as imposing on you?"
+        "What became of the duty you once felt",
+        "our friendship laid upon you?"
       ],
       "sharh": "His opponent is asked to answer by his own former standard."
     },
@@ -120,24 +120,24 @@
     },
     "17": {
       "translation": [
-        "Did you never breathe a waft of my learning",
-        "so sweet you thought it musk being opened?"
+        "Did you not catch a breath of my poetry",
+        "and think someone had unsealed a flask of musk?"
       ],
       "sharh": "The question makes the rival a former beneficiary of the speaker's literary gifts."
     },
     "18": {
       "translation": [
-        "Did you not go out in the morning to find in my nature",
-        "brimming pools smiling back at their landing places?"
+        "Did you not go out each morning to draw on my kindness,",
+        "to full pools with landings smiling at them?"
       ],
-      "sharh": "Pools answering their banks with smiles recall what unrestricted welcome felt like."
+      "sharh": "He asks Abu Amir to remember what it felt like to draw on his generosity. Even the landings seem to smile at the full pools he used to visit."
     },
     "19": {
       "translation": [
         "But for the special place you held, I would never",
         "have attended to your health or sickness,"
       ],
-      "sharh": "Care about the other's bodily condition proves that the attachment was particular."
+      "sharh": "When Abu Amir was ill, Ibn Zaydun wanted to know. He asks his old friend to remember what that concern meant."
     },
     "20": {
       "translation": [
@@ -158,7 +158,7 @@
         "You went after my poetry without shame,",
         "setting an accident against its substance."
       ],
-      "sharh": "Substance and accident are philosophical terms put to work in a literary quarrel."
+      "sharh": "He accuses Abu Amir of answering his poetry with a mere surface likeness. A thing’s substance makes it what it is, while an incidental quality can change."
     },
     "23": {
       "translation": [
@@ -218,10 +218,10 @@
     },
     "31": {
       "translation": [
-        "Do not cling in error to a fine-looking argument.",
-        "Many an argument has slipped and fallen."
+        "Do not seek refuge in disputation. Give it up.",
+        "Many an argument has come to nothing."
       ],
-      "sharh": "An elegant plea can lose its footing like its maker."
+      "sharh": "He asks Abu Amir to give up arguing and apologise. However sure he is of his defence, an argument can be overturned."
     },
     "32": {
       "translation": [
@@ -254,9 +254,9 @@
     "36": {
       "translation": [
         "Let him know that I have chosen a replacement.",
-        "Tell him I have found a new recompense."
+        "Tell him I have found someone new in his place."
       ],
-      "sharh": "The repeated instruction to pass the news on betrays an interest in how it is received."
+      "sharh": "Abu Amir now has a message to deliver to his friend. Ibn Zaydun wants him to know he has found someone to take his place."
     },
     "37": {
       "translation": [
@@ -281,10 +281,10 @@
     },
     "40": {
       "translation": [
-        "May it give you joy, sir,",
-        "to have that household for company now."
+        "Much joy to you, sir,",
+        "in the company you now keep at that sheepfold."
       ],
-      "sharh": "The polite form of address sharpens a final ironic congratulation."
+      "sharh": "He congratulates Abu Amir on his new company. The grand courtesy of “sir” leads straight to the insult of the sheepfold."
     }
   },
   "words": {
@@ -404,6 +404,30 @@
       "head": "رَحَضَ",
       "root": "ر ح ض",
       "meaning": "Washed away a stain or disgrace."
+    },
+    "6.2.4": {
+      "word": "الحَفَض",
+      "head": "حَفَض",
+      "root": "ح ف ض",
+      "meaning": "A baggage camel, glossed here in the diwan as a feeble camel."
+    },
+    "10.1.5": {
+      "word": "مِنزَعي",
+      "head": "مِنزَع",
+      "root": "ن ز ع",
+      "meaning": "The arrow he draws to shoot."
+    },
+    "31.2.1": {
+      "word": "وَسَيِّم",
+      "head": "سَيِّم",
+      "root": "س ي م",
+      "meaning": "“Let it go”, as the diwan explains the command."
+    },
+    "40.2.4": {
+      "word": "الرَّبَض",
+      "head": "رَبَض",
+      "root": "ر ب ض",
+      "meaning": "A sheepfold or resting place for sheep. The word can also mean a household, adding an edge to the congratulations."
     }
   }
 }

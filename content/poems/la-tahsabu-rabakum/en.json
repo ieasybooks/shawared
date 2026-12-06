@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Do not think your campsite or its ruins",
-  "intro": "Al-Mutanabbi addresses the Hamdanid prince Abu al-Asha'ir al-Husayn ibn Ali. Al-Wahidi relates that a man the poet had introduced at court spoke against him there. The abandoned campsite leads into a quarrel over who can recognise worth. In the closing image a sword has a judgement of its own about the hand that holds it.",
+  "intro": "The camp looks deserted to al-Mutanabbi, though people live there and bring their camels back each evening. The people he misses have gone. Soon he turns to another bond he fears losing, his friendship with the Hamdanid prince Abu al-Asha'ir. Al-Wahidi says the man who spoke against the poet at court owed his introduction to the poet himself.",
   "abyat": {
     "1": {
       "translation": [
@@ -67,7 +67,7 @@
         "I am the son of one whose child surpasses the father",
         "of my inquisitor. A child is part of its begetter."
       ],
-      "sharh": "The man being investigated answers a genealogical question with a riddle. The “part” of his father is the poet himself, already a match for the questioner's antecedents."
+      "sharh": "The man asking about his family gets a riddle for an answer. A son is part of his father, and the poet declares that this part of his own father is better than the questioner’s entire father."
     },
     "10": {
       "translation": [
@@ -137,7 +137,7 @@
         "Sometimes I invite a man to eat with me",
         "who is not worth the bread he ate."
       ],
-      "sharh": "The value of the meal dwindles to the bare bread the guest consumes. Even measured against that modest hospitality the man comes up short."
+      "sharh": "He has shared his bread with a man who, once he showed his character, seemed worth less than the bread he ate."
     },
     "20": {
       "translation": [
@@ -158,7 +158,7 @@
         "I trail them in his presence, before a prince",
         "whose clothes are afraid of the man sitting beside him."
       ],
-      "sharh": "The clothes know a courtly custom. A garment on the prince's own shoulders may pass at any moment to the guest beside him as a robe of honour."
+      "sharh": "The prince often takes a robe from his own shoulders and gives it to a guest. His clothes have reason to fear the arrival of anyone who sits beside him."
     },
     "23": {
       "translation": [
@@ -233,9 +233,9 @@
     "33": {
       "translation": [
         "He gives while the spears cross through him,",
-        "and thrusts while the gifts go on coming."
+        "and fights while his gifts keep coming."
       ],
-      "sharh": "Giving and fighting do not even take turns. Each half puts one action in the foreground and keeps the other going behind it."
+      "sharh": "The gifts still go out in the thick of the fighting. The poet praises al-Husayn for doing both things at once."
     },
     "34": {
       "translation": [
@@ -270,7 +270,7 @@
         "So I have become a sword grateful for his hand.",
         "A sword does not praise everyone who carries it."
       ],
-      "sharh": "An instrument usually has no say in who takes it up. Here the sword gets the last word on its bearer, just as the poet judges the patron who receives his praise."
+      "sharh": "A sword can show its quality in the right hand. The poet has found someone who brings the best out of his verse, and gives him praise he would not give to everyone."
     }
   },
   "words": {
@@ -716,7 +716,7 @@
       "word": "تَشجُرُهُ",
       "head": "شَجَرَ",
       "root": "ش ج ر",
-      "meaning": "Cross or penetrate, here lances interlacing around him."
+      "meaning": "Pierce him, crossing one another."
     },
     "33.2.3": {
       "word": "مُتَّصِلَه",

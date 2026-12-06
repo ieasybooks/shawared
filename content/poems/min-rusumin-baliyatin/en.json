@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "From worn traces and old campsites",
-  "intro": "Old campsites bring Umar’s lovesickness back, and he asks a friend to arrange a meeting. Ibrahim al-A’rabi’s Beirut edition (Maktabat Sadir, p. 438) prints all ten bayts in sung order, including the glance that leaves his heart in pledge and the scent and embrace that follow. It names Abu al-Harith and asks for a meeting “with him”, picking up the image of the gazelle. The 1903 diwan and the editions by Abd al-Hamid and Fayiz Muhammad give eight bayts, with Abu al-Khattab and “with her”. The Book of Songs also names Abu al-Harith and uses the feminine pronoun.",
+  "intro": "Old campsites stir up Umar ibn Abi Rabi'a’s longing for Layla. He asks Abu al-Harith to help him see her. One look has left his heart in her keeping. The Sadir edition gives the ten verses heard here. A shorter version calls the confidant Abu al-Khattab.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "My eye took one look at her.",
         "It left my heart in pledge with her."
       ],
-      "sharh": "A single glance can end in a moment. Its security stays behind with the woman, as if the lover had left his heart in her keeping against a debt."
+      "sharh": "He looked at her once and his heart stayed with her, like a pledge he has no power to reclaim."
     },
     "4": {
       "translation": [
@@ -46,7 +46,7 @@
         "Seek a meeting with him for me, my friend.",
         "The best affection comes with no reminder of a favour."
       ],
-      "sharh": "He sends a friend to speak for him. “Him” follows the grammatical gender of the gazelle. The meeting would lose its sweetness if he were always reminded what he owed for it."
+      "sharh": "He asks his friend to arrange a meeting. He says “with him” because he is still calling the woman a gazelle. He wants affection freely given."
     },
     "7": {
       "translation": [
@@ -60,7 +60,7 @@
         "No love can go beyond the love I bear,",
         "unless I kill myself or lose my mind."
       ],
-      "sharh": "He searches for a degree beyond the love he knows. The only possibilities he names would cost the lover his life or his reason, taking him beyond the reach of ordinary speech."
+      "sharh": "He feels he has reached the limit of love. Any more, he says, would cost him his mind or his life."
     },
     "9": {
       "translation": [
@@ -74,7 +74,7 @@
         "When she goes far away it pines for her.",
         "When she comes back home it rests."
       ],
-      "sharh": "Her movements decide the state of his heart. The poem began at a deserted dwelling and ends with the relief of imagining its inhabitant home."
+      "sharh": "His heart wanders after her when she is far away. When she comes home, it rests."
     }
   },
   "words": {
@@ -92,7 +92,7 @@
     "2.1.2-3": {
       "word": "أَبا الحارِثِ",
       "head": "أَبو الحارِث",
-      "meaning": "Abu al-Harith, the friend addressed here. Al-A’rabi and the Book of Songs give this name. The eight-bayt version addresses Abu al-Khattab, Umar’s own familiar name."
+      "meaning": "Abu al-Harith, the friend addressed here. Al-A'rabi and the Book of Songs give this name. The eight-bayt version addresses Abu al-Khattab, Umar’s own familiar name."
     },
     "2.2.1": {
       "word": "فَأتَمِر",
@@ -113,7 +113,7 @@
     },
     "4.2.3-4": {
       "word": "مِن غَزالٍ",
-      "meaning": "“At such a gazelle”, an exclamation. Al-A’rabi prints min as the singer gives it. The eight-bayt version uses li-."
+      "meaning": "“At such a gazelle”, an exclamation. Al-A'rabi prints min as the singer gives it. The eight-bayt version uses li-."
     },
     "5.2.2": {
       "word": "النَّشرِ",
@@ -136,7 +136,7 @@
       "word": "عِندَهُ",
       "head": "عِند",
       "root": "ع ن د",
-      "meaning": "With him, referring to the gazelle. Al-A’rabi uses this masculine pronoun. The eight-bayt version and the Book of Songs give “with her”."
+      "meaning": "With him, referring to the gazelle. Al-A'rabi uses this masculine pronoun. The eight-bayt version and the Book of Songs give “with her”."
     },
     "6.2.6": {
       "word": "يُمَنُّ",

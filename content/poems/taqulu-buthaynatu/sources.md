@@ -55,3 +55,9 @@ Scores are from `scripts/variants.py`; the gap is from the best reading.
 
 - The intro and sharh draw on Dar Sadir's glosses and on Ibn Dawud.
 - The note on ذو جَهوَر comes from Yaqut.
+
+## Bilingual reading
+
+The Sadir Diwan, printed p. 64, contains all ten verses. It glosses the dyed hair «المخضب بالحناء ونحوها», calls al-Ajfar «موضع أو ماء», and gives «الشاب الناعم اللين الأعطاف» for the speaker in 6. Its next note explains the combing in 7. Nassar prints «ذو جوهر» and explains in his index that he found no firm location. He and Ibn Dawud have «تُطلى» in 7. Nassar also records the Sadir wording «ترجّل بالمسك» from al-Bustani. [Sadir, p. 64](https://archive.org/details/3450pdf/page/n63/mode/1up) · [Nassar, p. 107](https://archive.org/details/AAskZad-1159103/page/n106/mode/1up) · [Nassar, p. 232](https://archive.org/details/AAskZad-1159103/page/n231/mode/1up)
+
+At 8 both diwans leave unnamed the thing Buthayna knows. At 9 Sadir p. 64 n. 6 describes a Persian lord who wears pearls and glosses the reading with kasra, «لم تراهقي العشرين». Nassar p. 107 n. 5 gives approaching maturity among the senses of «أعصرت المرأة». The displayed passive retains the image of the water of youth being pressed away. At 10 Ibn Dawud gives both «قد عيّرها كما عيّرته» and «لأهوال ما يمرّ به». His chapter opens on p. 337, and his five-verse excerpt and commentary are on p. 339. [Sadir, p. 64 n. 6](https://archive.org/details/3450pdf/page/n63/mode/1up) · [Nassar, p. 107 n. 5](https://archive.org/details/AAskZad-1159103/page/n106/mode/1up) · [Al-Zahra, p. 337](https://mc.dlib.nyu.edu/files/books/princeton_aco000186/princeton_aco000186_lo.pdf#page=349) · [Al-Zahra, p. 339](https://mc.dlib.nyu.edu/files/books/princeton_aco000186/princeton_aco000186_lo.pdf#page=351)

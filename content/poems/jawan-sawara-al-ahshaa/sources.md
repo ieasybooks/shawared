@@ -40,3 +40,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 23.2.3 · 204.70–205.84 | المُشَرِّقِ -20.15 · المُشرِقِ -22.21 · المُغيبِ -33.61 |
 
 Disputed sounds were compared through the full recordings’ transcriptions and the actual audio intervals. Direct listening was unavailable during this edit.
+
+## Bilingual reading
+
+In v. 1 «ساور في معنى واثب» and «واغله داخله» give grief two movements, leaping and entering. At 19 «مليك لأملاك تضيف ضيوفه» places the kings at 19.1.2. Their card had been attached to the verb for offering hospitality. At 25 the commentator expressly gives two grounds for praising someone else’s sword, «كنت من طيئ وهو من ربيعة» and «لم يأخذ منه عطية في الحياة». At 30 he also allows «جانبا السنان» for the two blades. [Al-Tabrizi IV, p. 107](https://archive.org/details/3901pdf/page/n1423/mode/1up) · [Al-Tabrizi IV, p. 109](https://archive.org/details/3901pdf/page/n1425/mode/1up) · [Al-Tabrizi IV, p. 110](https://archive.org/details/3901pdf/page/n1426/mode/1up) · [Al-Tabrizi IV, p. 111](https://archive.org/details/3901pdf/page/n1427/mode/1up) · [Al-Tabrizi IV, p. 112](https://archive.org/details/3901pdf/page/n1428/mode/1up)

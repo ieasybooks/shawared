@@ -25,3 +25,51 @@
 - At 71.2 the two recognisers heard an n at the start of آيه. Printed p. 11 shows the preceding word as قطعٍ with tanwin. Its n is sounded in liaison with آيه; the written division scored −36.0 against −38.8 for قطعِ نايه. At 73.2 the wide and short clips heard شرعاً. The complete transcript has the printed شرعه. The candidate scores of −38.6 for شرعه and −39.1 for شرعاً are inconclusive. The booklet has the noun شِرعة in rhyme with الرجعة.
 - At 93.1 the short clip split قدّم ما as قد ما. The wide clip joined the m sounds, as in the printed imperative, while قد scored −34.3 against −38.4 for قدّم. The ensuing juxtaposition of two attributes calls for the instruction to give priority to one. At 106.1 the second recogniser recovered the two n sounds of فامنن, “grant”, as printed. It scored −47.8 against −51.6 for فآمن.
 - The extra و noted at the left edges of 75.1 and 88.1 is the conjunction already attached to الحكم at both places. The recorded starts of the complete words are 516.82 and 605.96 seconds. At 98.2 the printed form المولى repeats the rhyme of 98.1. The reading المَولى scored −36.0, against −38.1 for المُولى and −42.4 for المُولي. The first half uses mawla for the Lord and the second for the human dependent whose action the jurists discuss. Al-Zanjani’s first question on oaths expressly distinguishes God's right from the character of the action.
+
+### Verses 1–13 and framing
+
+The dedication and method on pp. 3–4 specify «تقديم قول الشافعي» and the use of «قيل» for the Hanafi position. P. 4 explicitly says this is for ease of versification. In the source book p. 50 «الزيادة على النص ليست نسخا عندنا» preserves the distinction in verse 6. Page 68 expressly permits a literal and a figurative meaning to be intended together.
+
+[Author’s booklet, p. 3](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=3) · [Author’s booklet, p. 4](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=4) · [Author’s booklet, p. 6](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=6) · [Al-Zanjani, p. 38](https://shamela.ws/book/6298/24) · [Al-Zanjani, p. 50](https://shamela.ws/book/6298/36) · [Al-Zanjani, p. 68](https://shamela.ws/book/6298/54)
+
+### Verses 14–30
+
+In al-Zanjani pp. 102–103 «كل مصل يصلي لنفسه» and the rule concerning the follower’s recitation put verses 18–19 in the same argument. At p. 111 he makes the devotional element in zakat secondary in the first view. In the poem p. 7 gives «قصد الزكاة عون» and p. 8 begins «إذا أنبت في تكاليف البدن» under pilgrimage.
+
+[Author’s booklet, p. 6](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=6) · [Author’s booklet, p. 7](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=7) · [Author’s booklet, p. 8](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=8) · [Al-Zanjani, p. 79](https://shamela.ws/book/6298/65) · [Al-Zanjani, p. 102](https://shamela.ws/book/6298/88) · [Al-Zanjani, p. 103](https://shamela.ws/book/6298/89) · [Al-Zanjani, p. 111](https://shamela.ws/book/6298/97) · [Al-Zanjani, p. 117](https://shamela.ws/book/6298/103) · [Al-Zanjani, p. 140](https://shamela.ws/book/6298/125)
+
+### Verses 31–49
+
+The source book pp. 143–144 asks what indicates the parties’ consent. Printed poem p. 8 gives «طعام مدخر» at 37, while al-Zanjani p. 160 reads «هي الطعم لا غير». Being food suffices in that account. The second view uses common kind and measure. The following chapters move to the collateral for a debt, agency and acknowledgements on p. 9.
+
+[Author’s booklet, p. 8](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=8) · [Author’s booklet, p. 9](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=9) · [Al-Zanjani, p. 143](https://shamela.ws/book/6298/128) · [Al-Zanjani, p. 144](https://shamela.ws/book/6298/129) · [Al-Zanjani, p. 160](https://shamela.ws/book/6298/145) · [Al-Zanjani, p. 179](https://shamela.ws/book/6298/164)
+
+### Verses 57–75
+
+P. 10 gives the historical dispute over guardianship at 59. Al-Zanjani p. 257 explicitly asks whether the claimed ground was «البكارة لا بالصغر». The poem’s page 10 moves from dower to jurisdiction and divorce. P. 11 treats the continuing marriage bond and the rationale for maintenance.
+
+[Author’s booklet, p. 10](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=10) · [Author’s booklet, p. 11](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=11) · [Al-Zanjani, p. 251](https://shamela.ws/book/6298/236) · [Al-Zanjani, p. 257](https://shamela.ws/book/6298/242) · [Al-Zanjani, p. 272](https://shamela.ws/book/6298/257) · [Al-Zanjani, p. 286](https://shamela.ws/book/6298/271)
+
+### Verses 50–56
+
+At pp. 215 and 222 of the prose work the issue is whether compensation gives title and whether liability requires removing the owner’s control. P. 222 reads «بل يكفي إثبات اليد بصفة التعدي». The poet’s p. 9 moves from the «يد التعدي» to «منافع الأعيان» and through hire to pre-emption.
+
+[Author’s booklet, p. 9](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=9) · [Author’s booklet, p. 10](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=10) · [Al-Zanjani, p. 215](https://shamela.ws/book/6298/200) · [Al-Zanjani, p. 222](https://shamela.ws/book/6298/207)
+
+### Verses 76–86
+
+In the printed booklet p. 11, verse 77 has a footnote with a complete additional bayt, «والحق خلق الله … والعبد صار فاعلاً مجتهداً». This is performed as 78, preceding printed 78, which is now recorded 79. Al-Zanjani pp. 306 and 309 treat human agency and analogy in legal causes separately. P. 336 concerns «كلمة من إذا وقعت شرطا».
+
+[Author’s booklet, p. 11](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=11) · [Author’s booklet, p. 12](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=12) · [Al-Zanjani, p. 303](https://shamela.ws/book/6298/288) · [Al-Zanjani, p. 306](https://shamela.ws/book/6298/291) · [Al-Zanjani, p. 309](https://shamela.ws/book/6298/294) · [Al-Zanjani, p. 320](https://shamela.ws/book/6298/305) · [Al-Zanjani, p. 336](https://shamela.ws/book/6298/321)
+
+### Verses 87–97
+
+The printed headings «كتاب الحدود» and «كتاب السير» mark the changes at recorded 87 and 95, printed 86 and 94. Al-Zanjani p. 338 begins with the scope of «الخطاب العام» and p. 356 expressly distinguishes securing property and when ownership begins in the period’s law of war.
+
+[Author’s booklet, p. 12](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=12) · [Al-Zanjani, p. 338](https://shamela.ws/book/6298/323) · [Al-Zanjani, p. 355](https://shamela.ws/book/6298/340) · [Al-Zanjani, p. 356](https://shamela.ws/book/6298/341) · [Al-Zanjani, p. 365](https://shamela.ws/book/6298/350)
+
+### Verses 98–107
+
+P. 13 gives «لحق المولى … فعل المولى». Al-Zanjani p. 366 contrasts making good a divine right with requital for the human act. At printed 103, recording 104, p. 390 of the prose contrasts «رقبة المكاتب» and «اكتساب». The poem’s signature at recorded 105 is «فكان ابن جريس ناظماً».
+
+[Author’s booklet, p. 13](https://drive.usercontent.google.com/download?id=1XUje6mE67rKKm2WMIN-wdD9pxYpmnnCl&export=download&confirm=t#page=13) · [Al-Zanjani, p. 366](https://shamela.ws/book/6298/351) · [Al-Zanjani, p. 369](https://shamela.ws/book/6298/354) · [Al-Zanjani, p. 390](https://shamela.ws/book/6298/374)

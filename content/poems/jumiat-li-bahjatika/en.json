@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "All graces were gathered for your splendour",
-  "intro": "Safi al-Din al-Hilli’s diwan heads the poem “On someone named Ali”. Ziad Ayman sings six of its eight bayts, starting with the beloved’s beauty and the sharp glance that recalls his namesake Ali ibn Abi Talib’s sword. The speaker then asks how the person responsible for their parting can complain about it. The singer repeats the last bayt, giving the beloved a second chance to hear the two equally unhappy possibilities.",
+  "intro": "Safi al-Din al-Hilli addresses a man named Ali. He likens Ali’s eyes to the sword of his namesake, Ali ibn Abi Talib, then asks him to follow that example in matters of justice too. Ziad Ayman sings six of the diwan’s eight verses and repeats the last. The lover fears that Ali has no idea what he suffers, and fears even more that he does know.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,14 +16,14 @@
     "2": {
       "translation": [
         "You whose eyes resemble your namesake’s sword,",
-        "if only you followed his justice when he judged."
+        "if only you also showed his justice when you judge."
       ],
       "sharh": "The beloved and Ali ibn Abi Talib share a name. The speaker grants his gaze the famous swordsman’s force and asks for something in return, the judge’s fairness."
     },
     "3": {
       "translation": [
         "You complain of our parting though you brought it about.",
-        "One of the wonders is a wrongdoer lodging a complaint."
+        "What a marvel, the wrongdoer asking for redress."
       ],
       "sharh": "The same person caused the separation and asks to be treated as the injured party. The Arabic words for doing wrong and bringing a grievance share a root."
     },
@@ -32,7 +32,7 @@
         "You say, “You know my excuse for staying away.”",
         "God knows that I do not know."
       ],
-      "sharh": "Quoting the excuse lets the beloved speak for a moment. The answer sets God’s knowledge against the very real limit of the lover’s own."
+      "sharh": "Ali tells him he already knows the reason for his absence, leaving the reason unsaid. The lover calls God to witness that he still has no idea what it is."
     },
     "5": {
       "translation": [
@@ -93,7 +93,7 @@
     },
     "4.2.3": {
       "word": "أَنَّني",
-      "meaning": "“That I”, with an additional n in the sung wording. Both diwan editions give the shorter أني with the same meaning."
+      "meaning": "That I. The singer uses annani (أنّني). Both editions have anni (أنّي), with the same meaning."
     },
     "5.1.5": {
       "word": "مُتلِفي",

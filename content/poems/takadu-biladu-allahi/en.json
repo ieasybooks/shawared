@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Even God’s Wide Earth, Umm Ma'mar",
-  "intro": "In Khalid ibn Kulthum’s account, preserved in al-Mastawi’s edition, Lubna told her family that Qays was making excuses for himself when they spoke of his illness. Word of it reached him. His protest to her turns into an argument with his own heart, until he imagines opening his eyes to see her among his visitors.",
+  "intro": "Khalid ibn Kulthum relates that Lubna’s family told her Qays might die of love for her on his journey. To put them off, she said he was making excuses. Word reached him. The poem begins with what he wishes Lubna could feel, then turns to the heart that promised him it could bear the separation.",
   "abyat": {
     "1": {
       "translation": [
-        "Even God’s wide earth, Umm Ma'mar,",
-        "for all its breadth sometimes closes in on me."
+        "Umm Ma'mar, wide as God’s earth is,",
+        "at times it almost closes in on me."
       ],
-      "sharh": "He addresses Lubna by her familiar name. The place around him keeps its full extent, yet longing leaves him feeling he has no room to live."
+      "sharh": "He calls Lubna by her familiar name. He has the whole wide world to move in and scarcely feels there is room for him."
     },
     "2": {
       "translation": [
@@ -39,14 +39,14 @@
         "I drive my soul’s grazing herd away from you,",
         "yet it knows no road to anyone but you."
       ],
-      "sharh": "His longings are loose livestock and he is their herdsman. He can turn them aside for a moment, yet every track they find leads back to Lubna."
+      "sharh": "He keeps herding his thoughts away from Lubna. Like grazing animals that know only one path, they always find their way back. Another reading makes it his wandering gaze that he tries to turn aside."
     },
     "6": {
       "translation": [
-        "Even if you try to break with me and leave me,",
-        "I still fear for you when disaster strikes."
+        "Even if you try to break with me and go,",
+        "I still fear what harm may come to you."
       ],
-      "sharh": "He imagines her deliberately ending the relationship. What he fears in that case is still the harm that might come to her."
+      "sharh": "Even if she chooses to leave him, he still worries about what might happen to her."
     },
     "7": {
       "translation": [
@@ -57,10 +57,10 @@
     },
     "8": {
       "translation": [
-        "Even when you say your promise will be quickly kept,",
-        "you know how far, how very far away it is."
+        "Even when you tell us “soon”, your promise",
+        "is far off, as you may know, far away indeed."
       ],
-      "sharh": "He quotes one encouraging word from her promise, then sets two words for distance against it. She can measure the delay as well as he can."
+      "sharh": "He quotes her “soon”, then takes two words to say how far off the promised day feels. He thinks she may know it too."
     },
     "9": {
       "translation": [
@@ -74,7 +74,7 @@
         "Then die of grief, or live on sick. You ask",
         "of me what I cannot see you bearing yourself."
       ],
-      "sharh": "The heart gives orders to the man who carries it. He challenges it to shoulder the demands it has been making on him."
+      "sharh": "His heart promised patience. Now he dares it to bear the very thing it is asking him to endure."
     },
     "11": {
       "translation": [
@@ -102,7 +102,7 @@
         "I call for Lubna at the first fainting spell.",
         "Were you among the women at my bedside, I would wake."
       ],
-      "sharh": "He speaks her name, then turns directly to her. An ordinary visit to a sickbed would bring the imagined scene to life and the patient back to consciousness."
+      "sharh": "As he begins to faint he calls Lubna’s name. Then he speaks straight to her, imagining her visit bringing him round. In another version, just hearing someone call her name again revives him."
     }
   },
   "words": {
@@ -139,11 +139,11 @@
       "word": "سَوامَ النَّفسِ",
       "head": "سَوام النَّفس",
       "root": "س و م",
-      "meaning": "“The soul’s grazing herd.” Sawām is livestock turned loose to graze, here his wandering thoughts."
+      "meaning": "A grazing herd. Here his thoughts stray like livestock. The other reading, “the grazing herd of the eye”, pictures his roaming gaze."
     },
     "5.2.1-4": {
       "word": "إِلى أَحَدٍ إِلّا إِلَيكِ",
-      "meaning": "His thoughts find no road to anyone else. The Diwan uses ala (“upon”) in both places. Al-Jirawi has ila (“to”), as sung."
+      "meaning": "No road leads to anyone else. The Diwan uses a different preposition, with much the same sense."
     },
     "6.1.4": {
       "word": "صَرمي",

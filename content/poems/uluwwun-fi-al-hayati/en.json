@@ -11,35 +11,35 @@
         "High in life and in death as well.",
         "Truly, you are one of the wonders."
       ],
-      "sharh": "A single word for height covers two very different sights, a man eminent in office and a body raised above the crowd. The manner of his death only gradually comes into view."
+      "sharh": "In life his office raised him above the crowd. In death his body hangs above their heads. The same word for height holds the two sights together."
     },
     "2": {
       "translation": [
         "The people standing around you look",
         "like delegations come for gifts in your days of giving."
       ],
-      "sharh": "The bystanders fall into a familiar arrangement around the former vizier. Imagining them as petitioners lets him occupy the centre again as the man with something to give."
+      "sharh": "The crowd around the body looks like the people who once came to the vizier for gifts."
     },
     "3": {
       "translation": [
         "You might be standing there to preach to them,",
         "and every one of them standing for prayer."
       ],
-      "sharh": "The same crowd can be seen from another angle. The raised figure now has a preacher’s place, with people on their feet before him. The Arabic brings the words for gifts and prayer very close in sound across the two verses."
+      "sharh": "The raised figure could be a preacher and those on their feet a congregation. In Arabic the “gifts” of the previous verse, silat, sound close to the “prayer” of this one, salat."
     },
     "4": {
       "translation": [
         "You hold out both hands to welcome them,",
         "as you held them out to offer gifts."
       ],
-      "sharh": "The outstretched arms are the most conspicuous feature of the displayed body. By addressing the dead man as the one who extends them, the mourner gives a forced position the intention of a host."
+      "sharh": "His arms are held out on the wood. The mourner sees the gesture with which the vizier welcomed a visitor or held out a gift."
     },
     "5": {
       "translation": [
         "When earth’s belly proved too narrow",
         "to enfold your greatness after death,"
       ],
-      "sharh": "“Belly” makes the earth a body that should be able to take another body inside. What defeats it is the dead man’s greatness. The sentence leaves his resting place open until the next verse."
+      "sharh": "A grave need only hold a body. This one would have to hold the vizier’s greatness too."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "Such is your place in people’s hearts, you pass the night",
         "watched by guards and trusted keepers."
       ],
-      "sharh": "The guards belong to the machinery of punishment. Read as signs of their charge’s value, their very presence testifies to the dead man’s standing. The judgement begins inside people’s minds."
+      "sharh": "Guards watch over the body all night. He imagines them keeping safe someone the people hold dear."
     },
     "8": {
       "translation": [
@@ -72,9 +72,9 @@
     "10": {
       "translation": [
         "There is a precedent in that to comfort you",
-        "and put your enemies’ taunts beyond your reach."
+        "and put your enemies’ taunts far from you."
       ],
-      "sharh": "A listener who honours Zayd cannot take the manner of Ibn Baqiyya’s death as proof of disgrace. The mourner gives his opponents a case against which to test their jeers."
+      "sharh": "Zayd’s fate gives the vizier an honoured predecessor. Hanging a body up for all to see loses its power as an insult."
     },
     "11": {
       "translation": [
@@ -93,16 +93,16 @@
     "13": {
       "translation": [
         "You used to shelter us from fortune’s turns.",
-        "Now it comes back to press its claims against you."
+        "Now it comes back to settle old scores with you."
       ],
-      "sharh": "“Us” makes the mourner a beneficiary of the protection he describes. Time returns like an injured claimant and seeks out the very person who once stood between it and its victims."
+      "sharh": "The mourner counts himself among the people the vizier sheltered. Fortune has come back for the man who stood in its way."
     },
     "14": {
       "translation": [
         "Your own age has counted the kindness",
         "you showed us among its gravest sins."
       ],
-      "sharh": "A trial is implicit in the language of grave offences. The people who received the kindness can supply its true name even while the age that condemned the giver enters it on the charge sheet."
+      "sharh": "To the people the vizier helped, his kindness was a gift. Fortune made that same kindness the gravest charge against him."
     },
     "15": {
       "translation": [
@@ -116,35 +116,35 @@
         "There is a burning ache for you deep in my heart.",
         "Running tears ease it."
       ],
-      "sharh": "The company has dispersed, leaving a single speaker with a bodily sensation. Running water offers an exact counter to the heat within, though the verb promises only a measure of relief."
+      "sharh": "His grief is a heat deep in his chest. Tears cool it a little."
     },
     "17": {
       "translation": [
         "If I had the power to discharge",
         "what I owe you, every obligation,"
       ],
-      "sharh": "Duty is twice expressed, as something laid upon him and as the other man’s rightful due. The conditional hangs over the line ending before he can say what adequate payment would look like."
+      "sharh": "He owes the dead man a debt. What he would write if he could do him justice fills the next verse."
     },
     "18": {
       "translation": [
         "I would fill the earth with rhymed verse",
-        "and wail in it in my own way, apart from the mourners."
+        "and raise a lament in verse, in my own way."
       ],
-      "sharh": "The same earth that could not contain this man would be filled with verse. Poetry would carry a single mourner’s voice farther than the ritual lament he hears around him."
+      "sharh": "His way of mourning would be to fill the world with verse. The earth he would fill is the one that could find no room for the dead man."
     },
     "19": {
       "translation": [
         "Yet I school myself to bear your loss,",
         "for fear of being counted among offenders."
       ],
-      "sharh": "The political risk reaches even the person who mourns. After imagining a lament loud enough to fill the earth, he describes the self-discipline required to keep speaking at all."
+      "sharh": "Having imagined a lament the whole world would hear, he admits he is afraid even to mourn the man openly."
     },
     "20": {
       "translation": [
         "You have no grave for me to wish rain upon.",
-        "You lie exposed to every downpour."
+        "You stand exposed to every downpour."
       ],
-      "sharh": "To ask for rain on someone’s grave is a traditional blessing. Here the dead man has no patch of earth to bless, and every shower already falls directly on him. The formula needs a different object."
+      "sharh": "Rain is a customary blessing on a grave. This man has no grave to bless, and every downpour already falls on him."
     },
     "21": {
       "translation": [
@@ -176,7 +176,7 @@
       "word": "خَطيباً",
       "head": "خَطيب",
       "root": "خ ط ب",
-      "meaning": "A preacher addressing a congregation. The man’s position above the crowd calls to mind the preacher standing on a pulpit."
+      "meaning": "A preacher standing before a congregation."
     },
     "4.1.4": {
       "word": "اِحتِفاءً",
@@ -257,7 +257,7 @@
       "word": "بِالتِّراتِ",
       "head": "تِرَة",
       "root": "و ت ر",
-      "meaning": "Outstanding claims for injuries suffered, especially blood debts."
+      "meaning": "Old scores someone seeks to settle."
     },
     "15.1.3": {
       "word": "سَعداً",
@@ -287,7 +287,7 @@
       "word": "النّائِحاتِ",
       "head": "نائِحَة",
       "root": "ن و ح",
-      "meaning": "A woman who leads or voices a funeral lament."
+      "meaning": "Women who lament the dead aloud."
     },
     "19.2.5": {
       "word": "الجُناةِ",

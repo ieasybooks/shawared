@@ -25,7 +25,7 @@
         "I ask you what befell it, why decay rules there.",
         "If you cannot tell me, leave me to ask it myself."
       ],
-      "sharh": "The request gives him an answer to his impatient companions. If they cannot account for the ruin, they must allow him time with it."
+      "sharh": "He asks his companions what happened, then asks to be left with the ruins. Another version has him question the camp from the start. His last words can then mean either asking again or letting his tears or the rain flow over it."
     },
     "4": {
       "translation": [
@@ -53,7 +53,7 @@
         "We stood on the embers of farewell that evening.",
         "There was no heart whose great pots were not boiling."
       ],
-      "sharh": "The image puts heat both under the lovers’ feet and inside their breasts. Everyone present has a pot on the boil."
+      "sharh": "They feel the heat of parting underfoot and in their chests. Every heart has a pot boiling inside it."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "I knew separation would be the first assassin to strike",
         "when I saw estrangement courting the calf."
       ],
-      "sharh": "Estrangement acts as a rival lover. Its courtship announces the death of a relationship while the beloved is still in view."
+      "sharh": "Estrangement courts the beloved in the litter. Watching them, the lover knows separation will kill. Its victim could be the beloved, figured as a wild calf, or the lover himself."
     },
     "10": {
       "translation": [
@@ -102,7 +102,7 @@
         "When night stripped away daylight, you saw them",
         "hurrying from every direction to meet it."
       ],
-      "sharh": "The animals face the approaching night with renewed speed. Al-Suli points out why they might welcome cooler night travel."
+      "sharh": "Night strips off daylight like a garment. The camels quicken their pace to meet it. Another reading changes one letter and makes them fight the night as they run."
     },
     "15": {
       "translation": [
@@ -130,14 +130,14 @@
         "The caliphate sought shelter at his waist,",
         "his lances and blades closing ranks around her chamber."
       ],
-      "sharh": "The caliphate is a woman seeking protection close to his person. The spears that ring her private room make the protection visible."
+      "sharh": "The caliphate clings to his waist like a woman asking for protection. Once she is in her chamber, his spears and swords stand guard around her."
     },
     "19": {
       "translation": [
         "She came to him as he hurried to her, as though",
         "she had certainly been writing to him beforehand."
       ],
-      "sharh": "The meeting seems too well timed for chance. A political office has acquired preferences and the power to arrange a rendezvous."
+      "sharh": "She comes to him as he hurries to meet her. They might have arranged it all by letter. Another reading has her find him already prepared for her arrival."
     },
     "20": {
       "translation": [
@@ -163,7 +163,7 @@
     "23": {
       "translation": [
         "He rose, and justice stood to preach in every town.",
-        "Sovereignty came of age, its camel cutting its great tooth."
+        "His reign came of age like a camel cutting its great tooth."
       ],
       "sharh": "Preaching gives justice a public voice in every town. A camel’s tooth then supplies the sign of a mature, fully developed reign."
     },
@@ -225,10 +225,10 @@
     },
     "32": {
       "translation": [
-        "If he builds walls around himself, they become",
-        "his hobbles, scarcely his strongholds."
+        "If he builds walls around himself,",
+        "those walls will hobble him and give him no refuge."
       ],
-      "sharh": "Abu al-Ala compares the rebel behind his walls to a horse whose legs are immobilised by an ailment. Two similar-sounding Arabic terms turn imagined security into an inability to move."
+      "sharh": "The rebel walls himself in and loses his means of escape. His walls are like a horse’s hobbles, or an ailment that checks the animal’s first strides."
     },
     "33": {
       "translation": [
@@ -277,14 +277,14 @@
         "When a petitioner sets his hopes as high as him, his gifts",
         "hit their mark until the petitioner too is looked to for gifts."
       ],
-      "sharh": "The archer scores a direct hit on a wish. The gift leaves the petitioner so well supplied that others come to him in hope."
+      "sharh": "The caliph’s gifts hit the petitioner’s wish as an arrow hits its mark. The man goes home with enough for others to come knocking at his door."
     },
     "40": {
       "translation": [
         "Gifts that shake the heart. Without God’s protecting",
         "care accompanying them, the petitioner would lose his senses."
       ],
-      "sharh": "An unimagined windfall threatens to unsettle the recipient. The poet imagines divine care accompanying the gift to keep him steady."
+      "sharh": "The petitioner finds such riches in his hands that he might lose his wits. The poet sees God’s protection coming with the gift."
     },
     "41": {
       "translation": [
@@ -298,7 +298,7 @@
         "For one seeking wealth, hope in you is wealth already.",
         "The first day of meeting you yields all a later day could bring."
       ],
-      "sharh": "Hope, normally an investment in the future, is wealth in hand. The first audience already brings what would elsewhere come only much later."
+      "sharh": "Hoping in the caliph already fulfils a poor man’s first wish. On the very day they meet he receives the last thing he had hoped for, too."
     }
   },
   "words": {
@@ -461,7 +461,7 @@
       "word": "مُغِذّاً",
       "head": "مُغِذّ",
       "root": "غ ذ ذ",
-      "meaning": "Making haste on the way."
+      "meaning": "Hurrying to meet her. The other reading means “prepared for her”."
     },
     "20.1.1-2": {
       "word": "بِمُعتَصِمٍ بِاللَّهِ",
@@ -478,13 +478,13 @@
       "word": "وَلَيسَت تُزايِلُهُ",
       "head": "زايَلَ",
       "root": "ز ي ل",
-      "meaning": "Parts from someone. The thing that stays with him is compassion."
+      "meaning": "It will never leave him. His compassion for his subjects will stay even when the world departs."
     },
     "23.2.6": {
       "word": "بازِلُهُ",
       "head": "بازِل",
       "root": "ب ز ل",
-      "meaning": "A camel whose adult canine tooth has appeared, signalling maturity."
+      "meaning": "The adult canine tooth breaking through, or the full-grown camel that cuts it."
     },
     "24.2.3": {
       "word": "مودٍ",
@@ -553,7 +553,7 @@
       "word": "عُقّالاتُهُ",
       "head": "عُقّالَة",
       "root": "ع ق ل",
-      "meaning": "Hindrances or hobbles. Abu al-Ala relates the word to a condition that checks a horse’s first strides."
+      "meaning": "Hobbles that restrain a horse, or an ailment that checks its first strides and then passes."
     },
     "34.1.2-3": {
       "word": "أَبي إِسحاقَ",
@@ -580,7 +580,7 @@
     "39.2.3-4": {
       "word": "يُؤَمَّلَ آمِلُهُ",
       "head": "يُؤَمَّل آمِلُه",
-      "meaning": "His own petitioner comes to be sought out by others. The commentators also discuss a different antecedent."
+      "meaning": "The petitioner becomes someone others ask for gifts. In another reading he also learns generosity and gives so freely that his own petitioner comes to be sought out in turn."
     },
     "40.1.1": {
       "word": "لُهىً",

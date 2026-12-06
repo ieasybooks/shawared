@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Do You Recognise Ruins and a Broken Trench",
-  "intro": "Ibn al-Shajari's anthology gives this poem by Hatim al-Ta'i in the order heard here. At an abandoned campsite Hatim recalls a woman first by the gleam and then by the sound of her jewellery. Two reproachers wake to question his spending, and his answer grows into advice about property and kin. The last movement follows two men who have equally little and want quite different things from life.",
+  "title": "Do You Recognise the Ruins and the Broken Trench?",
+  "intro": "Hatim al-Ta'i asks a companion if he can still make out the old campsite. He remembers how a woman’s smile lit the tent, and the sound of her jewellery as she turned. When two women reproach him for spending his wealth, his reply leads to a portrait of two poor men and what each wants from life. The verses follow Ibn al-Shajari’s anthology.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "The home of her who stood and showed you, once it emptied",
         "and no visitors remained, a hand and wrist,"
       ],
-      "sharh": "The speaker remembers a different kind of emptiness, the privacy left when the visitors once withdrew. It let him see a hand and the bare place where a bracelet rests."
+      "sharh": "He remembers the privacy they had when visitors were gone. She stood and showed him her hand and the wrist where a bracelet sits."
     },
     "6": {
       "translation": [
@@ -60,14 +60,14 @@
         "For her the dark tent lights at its openings",
         "when she so much as tries to smile at night."
       ],
-      "sharh": "Her smile lights the tent at night. Ibn al-Shajari understands the tent cloth to be so tight that it lets no light in from outside. The light that shows through the weave comes from her."
+      "sharh": "She has only to begin to smile and the dark tent lights up. The anthology’s gloss takes the tent to be woven without gaps, so all the light comes from her. The wording can also suggest light visible through the weave."
     },
     "9": {
       "translation": [
         "Whichever way she turns upon the mattress,",
         "the whisper of her ornaments begins to sing."
       ],
-      "sharh": "Once the scene goes dark, her slightest movement remains audible. The almost whispered contact of metal on metal acquires a melody in the listener's ear."
+      "sharh": "When she shifts on the mattress her ornaments knock softly together. To him that little sound is music."
     },
     "10": {
       "translation": [
@@ -109,7 +109,7 @@
         "Practise forbearance with close kin and keep their love.",
         "You will gain forbearance only by practising it."
       ],
-      "sharh": "The advice begins with the people hardest to avoid, one's own relations. Arabic sets the settled quality beside the effort of acting as if one possessed it already."
+      "sharh": "He wants the listener to keep the affection of those closest to him. Answer a relative’s offence patiently, even when that takes an effort, and in time patience can become a habit."
     },
     "16": {
       "translation": [
@@ -137,7 +137,7 @@
         "He parcels it out as gain and trades its finest things",
         "when you are bones in a slit in the ground."
       ],
-      "sharh": "An heir can sell what the owner once thought too precious to part with. All that remains under the former owner's control is the narrow line his bones occupy."
+      "sharh": "The heir can trade away the very things you prized most. What has become of you, who owned it all? Your bones lie in one narrow cut in the earth."
     },
     "20": {
       "translation": [
@@ -200,7 +200,7 @@
         "A man with nothing will gain neither praise nor wealth",
         "if he never undertakes a weighty affair,"
       ],
-      "sharh": "Poverty gives this traveller something to gain in two different currencies. The statement runs on into a particular kind of undertaking in the following verse."
+      "sharh": "Hatim has two things in mind for a man with nothing to his name, wealth and the good word people may have for him. Both demand that he undertake something difficult."
     },
     "29": {
       "translation": [
@@ -453,7 +453,7 @@
       "word": "تَحَلَّم عَلى",
       "head": "تَحَلَّم",
       "root": "ح ل م",
-      "meaning": "Practise patience with someone who has given offence. The reciter says “with” (على). Ibn al-Shajari and the video caption use عن, “overlook the faults of”."
+      "meaning": "Be patient with your closest kin. The anthology has a different preposition, giving the sense “overlook their offences”."
     },
     "15.1.3": {
       "word": "الأَدنَينَ",
@@ -696,7 +696,7 @@
     },
     "36.2.3-4": {
       "word": "ثُمَّتَ صَمَّما",
-      "meaning": "“Then he carried on resolutely.” The anthology attaches the t to an older form of “then”. The caption puts it at the beginning of the verb. The words run together with the same sound either way."
+      "meaning": "Then he carried on with firm resolve. Thummata is an older form of “then”."
     },
     "37.1.4": {
       "word": "وَمِجَنَّهُ",

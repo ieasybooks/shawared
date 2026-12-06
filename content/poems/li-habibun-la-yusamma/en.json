@@ -3,92 +3,92 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "I Have a Beloved Whose Name Is Never Given",
-  "intro": "Baha al-Din Zuhayr cannot explain himself without disclosing the person he loves. The lover’s tears speak while his tongue falters, and the grammar of definite and indefinite names becomes part of the joke. In several verses a single word runs across the break between the sung halves.",
+  "title": "I Have a Beloved Who Goes Unnamed",
+  "intro": "The lover in Baha al-Din Zuhayr’s poem wishes he could tell his story to the man who blames him. He holds back because he wants to keep his beloved’s name private. Some Arabic words begin in one half of a verse and end in the other, including qissa (“story”) in the second verse.",
   "abyat": {
     "1": {
       "translation": [
-        "I have a beloved whose name is never given",
-        "and a story never explained."
+        "I have a beloved who goes unnamed",
+        "and a story that goes unexplained."
       ],
-      "sharh": "The listener is admitted to the existence of a secret while its contents remain private."
+      "sharh": "The lover lets us know he loves someone, then keeps the name and the rest of the story to himself."
     },
     "2": {
       "translation": [
-        "My faultfinder has worn himself out",
-        "over the story of my passion, baffled."
+        "The man who reproaches me is worn out",
+        "and baffled by the story of my longing."
       ],
-      "sharh": "Withholding the name has made even the critic a puzzled reader."
+      "sharh": "The man who scolds the lover has only part of the story. Trying to piece it together has worn him out."
     },
     "3": {
       "translation": [
         "Ah, if only I could speak,",
         "perhaps someone would excuse me."
       ],
-      "sharh": "A defence would cost the lover his discretion."
+      "sharh": "If he could tell his story, the lover might win some sympathy from the person who blames him."
     },
     "4": {
       "translation": [
-        "I cannot bear that my beloved",
-        "should be mentioned before everyone."
+        "I will not have my beloved",
+        "talked about in public."
       ],
-      "sharh": "Secrecy is presented as a duty owed to another person."
+      "sharh": "The lover puts up with the blame to keep his beloved from becoming the subject of gossip."
     },
     "5": {
       "translation": [
-        "He is well known, and yet",
-        "known and left unidentified."
+        "He is known, and yet",
+        "he is known and left unnamed."
       ],
-      "sharh": "The terms echo Arabic grammar’s distinction between definite and indefinite."
+      "sharh": "The lover has someone quite definite in mind, but all he has said is “a beloved”. That indefinite noun gives the listener no way to tell whom he means."
     },
     "6": {
       "translation": [
-        "He is a gazelle. Whenever",
-        "I ask for closeness, he turns tiger."
+        "He is a gazelle, but whenever",
+        "I press him to be with me, he turns into a leopard."
       ],
-      "sharh": "Gentleness changes species in a single verb."
+      "sharh": "In tanammara, the verb for the beloved’s angry response, you can hear the consonants of namir, the word for “leopard”."
     },
     "7": {
       "translation": [
         "Then you see my tears running",
         "and my tongue stumbling."
       ],
-      "sharh": "The body tells the story his speech cannot manage."
+      "sharh": "The lover struggles to speak, but his tears show how much the rebuff hurts."
     },
     "8": {
       "translation": [
         "My lord, pay no heed to the informer,",
         "however much he has to say."
       ],
-      "sharh": "For the first time the speaker addresses the person whose name he has protected."
+      "sharh": "By calling out “my lord”, the lover can warn his beloved about the informer and still keep the name private."
     },
     "9": {
       "translation": [
         "My story is quite different from",
-        "the informer’s guesses and calculations."
+        "what the informer has guessed and imagined."
       ],
-      "sharh": "The speaker asks the beloved to distinguish intimacy from speculation."
+      "sharh": "The “story” left unexplained in the opening returns as “my story”. Where the lover kept silent, the informer has supplied his own account."
     },
     "10": {
       "translation": [
-        "Betrayal in love is indeed",
-        "a sin no atonement wipes away."
+        "Betrayal in love is a sin,",
+        "a sin nothing can atone for."
       ],
-      "sharh": "The vocabulary of sin and expiation makes fidelity a demanding obligation."
+      "sharh": "The lover repeats the word “sin” as he gives his verdict on betrayal. In his eyes nothing can wipe it away."
     },
     "11": {
       "translation": [
         "My complaint has gone on so long that the ear",
-        "is weary of what comes round again."
+        "has tired of hearing it again and again."
       ],
-      "sharh": "The listener’s fatigue enters the poem as another measure of elapsed time."
+      "sharh": "The lover has repeated his complaint so often that the listener’s very ear has had enough."
     },
     "12": {
       "translation": [
-        "A lifetime has passed, and my condition",
-        "is the same as ever. Nothing has changed."
+        "A lifetime has passed, and here I am,",
+        "the same as ever. Nothing has changed."
       ],
-      "sharh": "The ending makes the protected secret outlast an entire lifetime."
+      "sharh": "The lover is still where he began. The same word for his condition comes back in the second half of the verse."
     }
   },
   "words": {
@@ -107,18 +107,13 @@
     "5.2.3": {
       "word": "مُنَكَّر",
       "root": "ن ك ر",
-      "meaning": "Left indefinite. The word plays on grammatical definiteness as well as a concealed identity."
+      "meaning": "Left indefinite, as when you say “a man” without saying which man."
     },
     "6.2.1": {
       "word": "سُمتُهُ",
       "head": "سامَ",
       "root": "س و م",
-      "meaning": "I asked it of him, seeking his consent to closeness."
-    },
-    "6.2.3": {
-      "word": "تَنَمَّر",
-      "root": "ن م ر",
-      "meaning": "To turn fierce like a leopard."
+      "meaning": "I pressed him for something."
     },
     "9.2.2": {
       "word": "الواشي",

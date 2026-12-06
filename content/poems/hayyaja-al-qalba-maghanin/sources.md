@@ -64,3 +64,11 @@ Release `50bedd93f1e76561` has 32 timed half-occurrences, 139 timed words and 11
 | 16.2 | 128.88–132.94 | تطويب الأبرام عن والقدر | غيب الأبرار عنا والقذر | The wide pass gives غيّب and القذر. Its underlying clip has b–r–ā–m at 130.07–130.71 s, supporting الأبرام over Audar’s الأبرار. Fayiz Muhammad glosses men who hold back their stake, while Sadir p. 187 n. 4 reads weariness into the same letters. |
 
 All eleven flagged occurrences belong to this release. The stored gap checks for both timing plans found no further stretch meeting the review threshold. [Earlier gap proof](../../../media/work/pK7_J_yZiCI/gap-review/ab2ce3153f5e2c85/gaps.json) [Gap review](../../../media/work/pK7_J_yZiCI/gap-review/986aea39b3ca5976/gaps.json)
+
+### Bilingual review, verses 1–16
+
+At 11–12 Ibn Asakir LXIX, p. 292 gives «قالت الكبرى … قالت الوسطى … قالت الصغرى وقد تيمتها». The sixteen-verse version and Umar’s interruption retain their distinct voices. Fayiz Muhammad p. 165 has one collective «قلن … قلن» instead. At 13 his note on p. 166 glosses الحين as «القضاء». The translation uses that reading and the tap retains al-Arabi’s «المحنة». At 14 Abd al-Hamid p. 151 n. 5 says «أي صدره» of the camel’s breast.
+
+[Scan n164](https://archive.org/details/3551pdf_202001/page/n164/mode/1up) · [Scan n165](https://archive.org/details/3551pdf_202001/page/n165/mode/1up) · [Scan n64](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n64/mode/1up) · [Ibn Asakir LXIX, p. 292](https://shamela.ws/book/71/31469) · [al-Arabi p. 187](https://sites.dlib.nyu.edu/viewer/books/columbia_aco001206/193)
+
+At 13 the English explanation also follows Fayiz Muhammad p. 166 «القضاء» for الحَين. The other reading, an ordeal, is on the card.

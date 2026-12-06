@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Hind Announces an Early Parting",
-  "intro": "Umar ibn Abi Rabi'a begins with Hind’s impending departure and looks back on a meeting she arranged. A message has to cross the space separating them before the visitor can make the journey himself. Changes of speaker let the listener hear desire and caution working on both sides of the encounter.",
+  "intro": "Hind gives Umar ibn Abi Rabi'a notice that she is leaving. He remembers the night she came to see him in secret. He dozes off waiting for her and wakes to her perfume. As soon as she speaks, she calls him to account for the times he kept her waiting.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "“Know that one who loves you will visit",
         "when watching eyes can no longer see him.”"
       ],
-      "sharh": "The hour is defined by the absence of witnesses."
+      "sharh": "Hind will come when no one can see her."
     },
     "4": {
       "translation": [
@@ -39,14 +39,14 @@
         "I made ready for her in secret",
         "as night bent down and the moon went into hiding."
       ],
-      "sharh": "The moon behaves like another participant slipping out of sight."
+      "sharh": "Under cover of darkness he prepares for Hind's visit. Even the moon has slipped out of sight."
     },
     "6": {
       "translation": [
         "While I was waiting for her where I sat,",
         "night cast a drowsy stupor over me."
       ],
-      "sharh": "The anticipated meeting nearly eludes its own narrator."
+      "sharh": "He is sitting up waiting for Hind when he begins to nod off."
     },
     "7": {
       "translation": [
@@ -71,10 +71,10 @@
     },
     "10": {
       "translation": [
-        "I wish I had never grown attached to you.",
-        "Each day brings me fresh cause for tears or a lesson."
+        "I wish I had never fallen for you.",
+        "Every day you teach me another lesson."
       ],
-      "sharh": "The wish reaches back before the relationship rather than asking only for a better day."
+      "sharh": "Every day gives Hind a fresh reason to regret having fallen for him. She names his broken promises in the next line."
     },
     "11": {
       "translation": [
@@ -85,10 +85,10 @@
     },
     "12": {
       "translation": [
-        "May my eyes grow hot if I return to this.",
-        "You would only be pulling at a severed rope."
+        "May my eyes grow hot with tears if you do it again.",
+        "You will be tugging on a severed rope."
       ],
-      "sharh": "Hot eyes evoke tears. A broken rope gives her threatened withdrawal its shape."
+      "sharh": "Hind warns him that if he breaks another promise, he will have no hold on her. He might as well pull on a severed rope. The curse she calls down on herself evokes eyes hot with tears."
     },
     "13": {
       "translation": [
@@ -99,10 +99,10 @@
     },
     "14": {
       "translation": [
-        "When she had finished speaking, I said,",
-        "my tears descending like silver pearls,"
+        "When she had finished speaking, I answered,",
+        "my tears falling like silver beads,"
       ],
-      "sharh": "The tears are counted like beads as the dialogue changes speaker."
+      "sharh": "He hears Hind out. When it is his turn to speak, tears are rolling down his face like silver beads."
     },
     "15": {
       "translation": [
@@ -123,7 +123,7 @@
         "She let me taste a sweetness I thought",
         "honey melted into cool water,"
       ],
-      "sharh": "The imagined mixture begins a description that continues across the next verse."
+      "sharh": "Hind lets him taste a kiss as sweet as honey mixed with cold water. In the next line he adds aged wine to the comparison."
     },
     "18": {
       "translation": [
@@ -149,9 +149,9 @@
     "21": {
       "translation": [
         "We played through the night until",
-        "the cock sounded and stirred the one who remembered."
+        "the cock crowed and roused the one who remembered."
       ],
-      "sharh": "The cock is a time signal with immediate social consequences."
+      "sharh": "The cock crows. Hind remembers what daylight will give away."
     },
     "22": {
       "translation": [
@@ -170,9 +170,9 @@
     "24": {
       "translation": [
         "She left among three shy young women,",
-        "like painted figures of monks or the wide-eyed wild cattle."
+        "like figures kept by monks, or wide-eyed wild cows."
       ],
-      "sharh": "The final group portrait replaces the secrecy of the earlier arrival."
+      "sharh": "Hind leaves with three shy young women. He likens them to figures kept by monks and to the wide-eyed wild cattle of the desert."
     },
     "25": {
       "translation": [
@@ -186,7 +186,7 @@
         "When I insisted on something she disliked, she said,",
         "“That is how someone who has broken faith behaves.”"
       ],
-      "sharh": "Hind gets the final judgement. The night together has not erased her grievance."
+      "sharh": "Hind calls his insistence a betrayal. He remembers her exact words and leaves what he had wanted unnamed."
     }
   },
   "words": {
@@ -212,13 +212,13 @@
       "word": "المِسكِ",
       "head": "المِسك",
       "root": "م س ك",
-      "meaning": "Misk, with i: musk."
+      "meaning": "Musk, one of the scents that wakes him."
     },
     "7.2.5": {
       "word": "وَالقُطُر",
       "head": "القُطر",
       "root": "ق ط ر",
-      "meaning": "Qutr, with u: aloeswood, burned as incense."
+      "meaning": "Fragrant aloeswood, burned as incense."
     },
     "14.2.2": {
       "word": "كَالجُمانِ",
@@ -234,7 +234,7 @@
       "word": "الأَحشاءِ",
       "head": "حَشاً",
       "root": "ح ش و",
-      "meaning": "Entrails or inner organs."
+      "meaning": "The belly. Here the phrase describes her slim waist."
     },
     "20.2.3": {
       "word": "فَعمِ",

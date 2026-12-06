@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Does Everyone Make Him Suffer?",
-  "intro": "In 2025 Ziad Ayman released his own setting of these verses by Mahmud Al Juma. A speaker asks a listener to look again at a man who rarely complains and whose grief comes out in his songs. What might help him becomes quite specific, from talking late into the night to holding him when he is afraid.",
+  "intro": "Mahmud Al Juma asks us to look at a man who never complains. His eyes give nothing away, yet his grief can be heard in his rhymes. Ziad Ayman set the words to music and sang them in 2025.",
   "abyat": {
     "1": {
       "translation": [
@@ -23,9 +23,9 @@
     "3": {
       "translation": [
         "He suffers in his love,",
-        "and what he means goes unheeded."
+        "and no one understands what he means."
       ],
-      "sharh": "Loving someone is hard on him. Having his feelings read wrongly, or missed altogether, makes the difficulty lonelier."
+      "sharh": "He has no one who can make sense of what he is going through."
     },
     "4": {
       "translation": [
@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "Your eyes would weep for pity",
-        "whenever you heard his songs."
+        "Your eyes weep for pity",
+        "whenever you hear his songs."
       ],
-      "sharh": "The tears change eyes. His own have shown nothing, yet his songs might make another person weep for him."
+      "sharh": "His eyes gave nothing away. His songs bring you to tears of pity."
     },
     "7": {
       "translation": [
@@ -60,28 +60,28 @@
         "Even if he calls out, you do not hear him.",
         "You do not so much as call to him."
       ],
-      "sharh": "Communication fails in both directions. His cry is missed, and no one breaks the silence by calling his name."
+      "sharh": "He could cry out and you would miss it. He waits in vain to hear you call to him."
     },
     "9": {
       "translation": [
         "He wishes you would play with him,",
         "keep him company, speak to him in confidence."
       ],
-      "sharh": "Play and a private conversation offer different kinds of closeness. What matters in both is having someone there."
+      "sharh": "He hopes you will find time for him, whether you play together or have a quiet talk."
     },
     "10": {
       "translation": [
-        "Be a place of safety when he fears,",
+        "That you might be his safety when he is afraid,",
         "reassuring and protecting him."
       ],
-      "sharh": "He wants the other person to become somewhere he feels safe. Soothing fear and giving protection are two distinct gifts."
+      "sharh": "He is still saying what the man hopes for. When he is frightened, he wants to be able to turn to you."
     },
     "11": {
       "translation": [
         "A companion when you talk into the night,",
         "someone to ease the loneliness of his evenings."
       ],
-      "sharh": "Night sets the scene for companionship at an unhurried pace. Conversation can give an empty evening its shape."
+      "sharh": "He wants company through the night, someone who will stay and talk."
     },
     "12": {
       "translation": [
@@ -95,7 +95,7 @@
         "He cries if you set yourself against him",
         "and is glad when you make peace with him."
       ],
-      "sharh": "Resistance and reconciliation draw immediate and opposite responses. Small changes in how the listener treats him matter intensely."
+      "sharh": "You can bring him to tears simply by opposing him. Making peace with him brings him joy."
     },
     "14": {
       "translation": [
@@ -109,7 +109,7 @@
         "A full moon in the dark of night",
         "kindles something in him whenever he sees it."
       ],
-      "sharh": "The sight of the moon can still kindle delight in him. The world outside reaches the child in him as readily as an embrace."
+      "sharh": "Something flares up in him at the sight of the full moon. In Ayman’s published lyrics the moon draws him to it."
     },
     "16": {
       "translation": [
@@ -123,7 +123,7 @@
         "Were it not for your lovely face,",
         "longing would wear him quite away."
       ],
-      "sharh": "Just the sight of the person he misses can sustain him. Without that relief he imagines longing consuming everything."
+      "sharh": "Your face is what keeps him going. Longing would consume him if he could never see you."
     },
     "18": {
       "translation": [
@@ -137,7 +137,7 @@
         "Parting from you has worn him out.",
         "What he was hiding stands revealed."
       ],
-      "sharh": "The effort of keeping up appearances costs strength. Separation has exhausted just the strength he needed for concealment."
+      "sharh": "Parting from you has exhausted him. His old secret is out, as though the birds had sung it for all to hear."
     },
     "20": {
       "translation": [
@@ -148,7 +148,7 @@
     },
     "21": {
       "translation": [
-        "He asks for nothing beyond love.",
+        "He hopes for nothing but love.",
         "Love is enough for him."
       ],
       "sharh": "All the earlier wishes can now be heard as forms of one wish. Companionship, praise and shelter are ways for another person to love him."
@@ -171,7 +171,7 @@
       "word": "تُفهَم",
       "head": "فَهِمَ",
       "root": "ف ه م",
-      "meaning": "Are understood. The singer leaves off the usual indicative ending here, as he also marks it in the posted lyrics."
+      "meaning": "Are understood."
     },
     "4.1.3": {
       "word": "مَدامِعِهِ",
@@ -217,7 +217,7 @@
       "word": "أَنيساً",
       "head": "أَنيس",
       "root": "أ ن س",
-      "meaning": "A companion who eases loneliness. Ayman writes anis. The soft opening of the sung word also sounds like wanis, a spoken form."
+      "meaning": "A companion whose presence eases his loneliness."
     },
     "13.2.3": {
       "word": "تُراضيهِ",
@@ -234,7 +234,7 @@
       "word": "يوريهِ",
       "head": "أَورى",
       "root": "و ر ي",
-      "meaning": "Kindles or sets alight. Seeing the moon stirs something into flame in him. The performer’s written lyrics have “enchants him”."
+      "meaning": "Kindles, as one kindles a fire. The word may also be “enchants him”, the reading in the published lyrics."
     },
     "16.1.4": {
       "word": "كَبُرا",

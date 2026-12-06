@@ -36,3 +36,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 11.2 · 130.50 s | «لنسب» → «لنشب» | Full take recovers the edited half. |
 
 Single-word edge detections in the isolated clips were 5.2 starts with «ان», 7.2 starts with «و», 8.2 starts with «او». The timeline uses the continuous recording for these boundaries.
+
+## Reading the letter
+
+Dar Sadir pp. 15–16, under «رسالة المحب», gives the switches of voice, the retention of the secret at 7 and the appeal to earlier lovers at 9–10. Its notes identify Jamil with Buthayna and «المرقش الأكبر» with Asma. The explicit «لحين» makes doomed love the point of the comparison at 10. In 11 «من بالصرم … بدا» leaves unnamed which of them first broke things off. [Dar Sadir pp. 15–16](https://archive.org/details/3369pdf_202001/page/n14/mode/1up)

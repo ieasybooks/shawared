@@ -76,3 +76,7 @@ The expanded 6.1 and four-word 22.1 comparisons remain in variant-scores.json al
 - All 48 narrow and 15 widened PCM clips match the master byte for byte.
 - The eleven halves flagged for wide spacing were rendered and inspected at mobile and desktop sizes: no wrapping or collisions.
 - The poet and reciter profiles already exist.
+
+## Reading the praise
+
+Wagner I pp. 106–108 describes rival identifications of al-Shibak and the words beside it. At 5 the commentary identifies الوخدان as «ضرب من السير سريع». The close consonant in the recording is documented above. At 7 Sulayman ibn Nibakht reports the poet’s «صحيفة الطفل الذي لم يكتب عليه كاتبه فيها شيئاً», alongside an alternative identifying the caliph al-Walid. At 17 the second half says «حبه إيمان», making love of Harun the believer’s act. At 22 al-Ghazali p. 406 prints قصرت; Wagner I p. 111 has نصرت. The app supplies the passive قُصِرت while the recorded vowels may give قَصُرت. The short card preserves that difference. Wagner’s closing gloss on 24 is «يتعرض نداه للناس» and his report of the reward names the Banu Nibakht. [Wagner I pp. 106–111](https://archive.org/details/20211008_20211008_1501/page/n121/mode/1up) · [Al-Ghazali p. 406](https://archive.org/details/20200914_20200914_1734/page/n445/mode/1up)

@@ -27,3 +27,7 @@ Every final half was transcribed separately and compared with its Arabic text. 2
 | 7.1 | «شروا» → «بشروا» | The complete half matches Cohere in the continuous transcription. |
 | 8.1 | «كالاسو» → «كالاسود» | The printed word continues across a metrical boundary. The isolated transcription is inconclusive. |
 | 8.2 | missing «د باتت مجوعه حارده» | The printed word continues across a metrical boundary. The isolated transcription is inconclusive. |
+
+### The diwan cited by al-Dubaykhi
+
+Al-Dubaykhi p. 294 n. 5 gives diwan p. 151. The Beirut printing there glosses يشمص by «يطرد طرداً عنيفاً نشيطاً» and سامدة by «رفع الرجل رأسه تكبّراً». Compare *Lisan al-Arab*, VII, p. 49, «وشمّص الفرس: نخسه أو نزّقه ليتحرّك». At 8 the digital text gives «حاردة», angry, while Beirut p. 152 has «طاردة», pursuing. [Diwan](https://archive.org/details/3192pdf_202001/page/n150/mode/1up) · [Lisan](https://shamela.ws/book/1687/3432) · [Al-Dubaykhi](https://shamela.ws/book/124/289)

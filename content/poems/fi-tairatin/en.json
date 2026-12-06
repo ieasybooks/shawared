@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "In an Aircraft",
+  "title": "On a Plane",
   "intro": "The Dar al-Awda edition dates “In an Aircraft” to 1953 and introduces a Spanish girl met on a flight to Chile, speaking of her Arab forebears without knowing her companion’s nationality. Admiration for her beauty and conversation turns into her proud account of Andalusian glory. Her request that he name his own people ends in a silence shadowed by the present. Osama al-Waaedh recites all fifteen bayts and repeats the last.",
   "abyat": {
     "1": {
       "translation": [
-        "It leapt up, taking the stars as its near domain,",
-        "then glided, trailing its tail in pride."
+        "The plane sprang up as if the stars were within reach,",
+        "then glided proudly, trailing its train."
       ],
-      "sharh": "The aircraft rises towards the stars, then glides like a proud creature trailing its tail. Its upward motion prepares for the girl's later pride in her ancestry."
+      "sharh": "The plane springs into the air, then settles into a stately glide. He sees it as a proud figure walking with a train trailing behind."
     },
     "2": {
       "translation": [
@@ -22,8 +22,8 @@
     },
     "3": {
       "translation": [
-        "A fresh, radiant face, something dazzling;",
-        "beauty too great to be called beauty."
+        "A radiant face, a dazzling sight.",
+        "Beauty? Too great to be called beauty."
       ],
       "sharh": "Her freshness and radiance seem to exceed the ordinary word “beauty”. His failure to name what he sees conveys the force of his attraction."
     },
@@ -102,14 +102,14 @@
         "These proud nobles are my people; name yours,",
         "if you can find men nobler than mine.”"
       ],
-      "sharh": "Her declaration reverses his earlier question. The invitation to name his own people becomes a challenge that the poem's speaker cannot readily answer."
+      "sharh": "She turns his question about her family back on him. Now it is his turn to name his people and say what makes him proud of them."
     },
     "15": {
       "translation": [
-        "My heart bowed, and my eyes clouded",
-        "with visions; I pretended not to hear the question."
+        "My heart bowed its head and my eyes clouded",
+        "with visions. I let her question go unanswered."
       ],
-      "sharh": "The bowed heart and clouded eyes replace the confident smile of the opening. His evasion suggests the painful distance between the remembered Arab past and the present he cannot proudly set beside it."
+      "sharh": "He heard her challenge. His heart bows its head and his eyes cloud with images he leaves unnamed. The only answer he gives her is to let the question pass."
     }
   },
   "words": {
@@ -340,13 +340,13 @@
       "word": "أَلمَحُ",
       "head": "لَمَحَ",
       "root": "ل م ح",
-      "meaning": "I glimpse or observe; the girl is speaking. The recorded final vowel sounds closer to a, but the present-tense u is retained as required by the sentence and printed in the Syrian edition."
+      "meaning": "I glimpse. The young woman imagines Time folding its wings when her ancestors are mentioned."
     },
     "13.1.1": {
       "word": "فَنَما",
       "head": "نَما",
       "root": "ن م و",
-      "meaning": "Grew or increased. The full transcripts turn it into fa-nama, “then slept”, while the short clip recovers “grew”. The printed reading fits sense and metre; the chant leaves vowel length difficult to judge."
+      "meaning": "Grew. The forebears have gone, yet their glory keeps growing."
     }
   }
 }

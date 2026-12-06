@@ -4,74 +4,74 @@
     "name": "Shawared"
   },
   "title": "Who Will Help This Soul of Mine",
-  "intro": "Abu al-Atahiya finds worldly desire inside his own profession of renunciation. Abu Hayyan al-Tawhidi quotes three of the central verses in an account of singing. Nawaf uses the first-person opening and ends with the speaker carrying his distress and happiness to God.",
+  "intro": "Abu al-Atahiya tries to renounce the world and catches himself still wanting it. Abu Hayyan al-Tawhidi tells of Ibn Bahlul singing three verses of this reckoning with himself.",
   "abyat": {
     "1": {
       "translation": [
         "Who will help my soul, so far gone in desire?",
         "Whenever I think it has left folly, it returns."
       ],
-      "sharh": "In the sung wording the soul is his own. Reform is measured by how often he has mistaken a pause for a lasting change."
+      "sharh": "He calls for help with his own soul. Each time he thinks it has given up its folly, its old desires take hold again."
     },
     "2": {
       "translation": [
         "It is evil enough for a man to neglect his soul",
         "and let it have everything it wants."
       ],
-      "sharh": "Neglect can look like indulgence. Giving the self everything requires as little judgement as leaving it unattended."
+      "sharh": "Letting his soul have whatever it wants is itself a way of neglecting it."
     },
     "3": {
       "translation": [
         "I displayed detachment from the world, though I desire it.",
         "I see my desire mixed in with my renunciation."
       ],
-      "sharh": "His scrutiny reaches even the desire to appear detached. The two opposed impulses can occupy the same act."
+      "sharh": "Even as he practises giving things up, he can feel how much he still wants them."
     },
     "4": {
       "translation": [
-        "I trained my soul in a habit, and it held fast.",
+        "I trained myself in a habit and kept to it.",
         "Breaking with my habit seems an immense thing."
       ],
-      "sharh": "The repetition of “habit” traces the difficulty back to its maker. He is struggling with something he once taught himself."
+      "sharh": "He trained himself in the habit and kept it up. Now even the thought of breaking it daunts him."
     },
     "5": {
       "translation": [
         "A faulty man's will and a mind that falls short.",
         "Had my judgement been sound, so would my will."
       ],
-      "sharh": "The two short diagnoses lead to a condition. A better intention depends on a better understanding."
+      "sharh": "He traces his weak will to his own poor judgement. If he could judge well, he could choose well."
     },
     "6": {
       "translation": [
         "Had my planting been good, its fruit would be good.",
         "Had my hidden life been sound, so would the visible one."
       ],
-      "sharh": "The tree explains the relation between what is hidden and what can be seen. Fruit continues the character of its source."
+      "sharh": "The fruit tells him what the planting was worth. In the same way, what people see of his conduct grows out of the life he keeps hidden."
     },
     "7": {
       "translation": [
         "My soul, this world does not deserve your love.",
         "Leave it to those who have become enemies over it."
       ],
-      "sharh": "A quarrel is the visible price of the world's attractions. Addressing his soul gives the counsel a particular hearer."
+      "sharh": "He tells his own soul to leave the world to those who want it badly enough to become enemies over it."
     },
     "8": {
       "translation": [
         "How seldom do souls remain with their owners",
         "once deaths visit them evening and morning."
       ],
-      "sharh": "Morning and evening make death a regular visitor. The possessive “their owners” becomes a claim people cannot enforce."
+      "sharh": "He pictures death as a visitor that keeps coming back, evening and morning. No one can hold on to life for long."
     },
     "9": {
       "translation": [
         "Every soul that lives long in error",
         "dies, even if it has turned aside from death."
       ],
-      "sharh": "A long reprieve is still a reprieve. The turn of the verb makes evasion itself seem a futile change of direction."
+      "sharh": "Someone may spend a long life going astray and still hope to dodge death. However long he lives, he will die."
     },
     "10": {
       "translation": [
-        "Where is the one whom pastime and youth carried off?",
+        "Where is the man carried away by pleasure and youthful desire?",
         "Where are the generations that once were, and perished?"
       ],
       "sharh": "The question broadens from one pleasure-seeker to whole generations. Their absence supplies the answer."
@@ -81,14 +81,14 @@
         "I shall be as though I had never been, once I lie in the earth",
         "and pebbles are my bedding and my pillow."
       ],
-      "sharh": "An ordinary bed becomes a way of picturing burial. The person examining long-dead generations now imagines his own place among them."
+      "sharh": "After all those vanished generations he pictures his own grave. Pebbles will serve for both bedding and pillow, as though he had never existed."
     },
     "12": {
       "translation": [
         "I have no refuge but the one whose servant I am.",
         "To God I bring my misery and my happiness."
       ],
-      "sharh": "The singer’s verb makes the last line an act of entrusting both possible outcomes to God."
+      "sharh": "At the end of this reckoning he has one place to turn. He brings both his misery and his happiness to the God he serves."
     }
   },
   "words": {
@@ -136,7 +136,7 @@
       "word": "رَضراضاً",
       "head": "رَضراض",
       "root": "ر ض ض",
-      "meaning": "Small stones or fragments of rock forming the dead person’s bed. Another witness has rad rad."
+      "meaning": "Small pebbles. The collection of ascetic poems gives a shorter form of the same word."
     },
     "12.2.3": {
       "word": "أُنهي",

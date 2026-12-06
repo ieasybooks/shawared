@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "The Ruins",
-  "intro": "Ibrahim Naji stands over the remains of a love affair as an older poet might stand at a deserted campsite. What survives here is a hand reaching through water, a dance that conceals grief, and the memory of sharing a cup. Mustafa Abu Steit sings six quatrains and returns at the very end to the possibility of meeting again.",
+  "intro": "Ibrahim Naji introduces two lovers left in ruins, she in body and he in spirit. Standing over the remains of their love, he remembers the hand she held out as if to rescue a drowning man. Mustafa Abu Steit sings six quatrains from the longer poem. The last holds out the possibility that the lovers might meet again.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "Pour me a drink and drink upon its ruins.",
         "Tell my story. Tears have long told it."
       ],
-      "sharh": "The verb for telling a story also suggests quenching thirst. A drink and an account of the past meet over the ruins."
+      "sharh": "He asks his own heart to pour the drink, drink with him and tell his story. His tears have been telling it all along."
     },
     "3": {
       "translation": [
@@ -39,7 +39,7 @@
         "O love that ran in my blood,",
         "a fate like death, or with its taste."
       ],
-      "sharh": "Love is first something carried in the blood, then a destiny and finally a taste. Each comparison makes escape less imaginable."
+      "sharh": "Love runs in his blood. Perhaps what it shares with death is its inevitability, or perhaps it is the bitter taste."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "Why wrest a tear from its eye",
         "or snatch a smile from its mouth?"
       ],
-      "sharh": "Neither tear nor smile comes freely. The force of the two verbs tells us what has gone wrong with the exchange of feeling."
+      "sharh": "He gives his love an eye and a mouth, then wonders what a tear or a smile is worth if he must wrest it free."
     },
     "8": {
       "translation": [
@@ -67,14 +67,14 @@
         "I cannot forget how you called to me",
         "with a mouth so sweet and gentle in its call."
       ],
-      "sharh": "Memory keeps returning to the manner of the call. Its gentleness survives more vividly than the words that were spoken."
+      "sharh": "He remembers the tenderness of her call. In Naji’s collection she “drew me to her” with that sweet voice."
     },
     "10": {
       "translation": [
         "And a hand that reached for me like one",
         "held through the waves to someone drowning."
       ],
-      "sharh": "A gesture between lovers acquires the urgency of a rescue. The sea appears only after the reaching hand."
+      "sharh": "He remembers her outstretched hand as a drowning man might see a hand reach through the waves to save him."
     },
     "11": {
       "translation": [
@@ -113,8 +113,8 @@
     },
     "16": {
       "translation": [
-        "People see me as a spirit in flight",
-        "while grief grinds me like a millstone."
+        "People see me as a spirit in flight,",
+        "while heartache grinds me down as a mill grinds grain."
       ],
       "sharh": "Outsiders perceive only lightness. Against their airy view he sets the weight and repetitive pressure of a grinding stone."
     },
@@ -158,7 +158,7 @@
         "Perhaps our destinies will bring us together",
         "one day, after meeting has grown so hard."
       ],
-      "sharh": "The same fate that separated them might arrange another meeting. The singer returns to the first half-line at the end, giving “perhaps” the final word."
+      "sharh": "The fate that parted them might bring them together one day. The singer returns to this hope after the stanza has ended."
     },
     "23": {
       "translation": [
@@ -169,10 +169,10 @@
     },
     "24": {
       "translation": [
-        "and each goes on towards a separate end,",
-        "do not say we chose it. Chance chose."
+        "and each goes on his own way,",
+        "do not say we willed it. Fate did."
       ],
-      "sharh": "The singer gives the verb “choose” first to the lovers, then to chance. The closing cadence disowns a choice they appeared to have made."
+      "sharh": "If they pass each other like strangers, neither should say they chose to part. In the collection he asks the beloved to tell him outright that fate chose for them."
     }
   },
   "words": {
@@ -235,7 +235,7 @@
       "word": "وَسَنا",
       "head": "سَنا",
       "root": "س ن و",
-      "meaning": "Radiance. Sana with a short ending means light, while the preceding word means distinction."
+      "meaning": "Radiance, especially the flash of lightning. The word just before it means eminence or honour."
     },
     "19.2.1": {
       "word": "وَنَديمٌ",

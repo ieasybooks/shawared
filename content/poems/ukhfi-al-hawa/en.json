@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "I hide my love and my tears reveal it",
-  "intro": "Mustafa Atef sings these verses under Ibn al-Farid’s name. Mahmud Baku reports their absence from three editions of his collection, including Giuseppe Scattolin’s critical edition. Ibn Hijja quotes the two verses about fire and the heart in a story about Mujir al-Din al-Khayyat of Damascus. The tears that betray the lover can also put out a fire, and Atef returns to the opening after the lover claims kinship with love itself.",
+  "intro": "These verses are sung under Ibn al-Farid’s name, though the attribution is uncertain. Ibn Hijja quotes the two about fire and the heart in a story about Mujir al-Din al-Khayyat of Damascus. The tears that give the lover away at first become the very thing that could put out the fire.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,35 +18,35 @@
         "My tormentor is slender and sweet in manner.",
         "All lovely qualities are gathered in him."
       ],
-      "sharh": "“My tormentor” gives the lover’s experience before the portrait begins. The beloved’s manner and bearing then explain why the lover cannot withdraw."
+      "sharh": "He calls the beloved his tormentor, then shows what torments him: so much beauty and sweetness in one person."
     },
     "3": {
       "translation": [
         "In beauty he seems the very image of Joseph.",
         "In sorrow I am like his father."
       ],
-      "sharh": "Joseph’s beauty astonished the women who saw him. Jacob wept for his missing son until his eyes whitened with grief. The two halves distribute one story between the beloved and the beholder."
+      "sharh": "The beloved has Joseph’s beauty. The lover takes the part of Jacob, whose eyes whitened with grief for his missing son."
     },
     "4": {
       "translation": [
         "You who burn your lover’s face with fire,",
         "go gently. My tears will put it out."
       ],
-      "sharh": "The imagined fire meets a resource the lover already has in abundance. For once, the tears that betrayed him might be of service."
+      "sharh": "He asks the beloved to go gently. The tears that gave his secret away could now put out the fire."
     },
     "5": {
       "translation": [
         "Burn my body with it, and every limb.",
         "Take care of my heart, for you are in it."
       ],
-      "sharh": "The lover gives the fire free rein over his body. His plea to spare the heart is also a warning to the beloved who lives there."
+      "sharh": "He yields his whole body to the flame, then asks his beloved to spare the one place where he himself lives."
     },
     "6": {
       "translation": [
         "If lovers deny my longing for you,",
-        "I am love itself and love’s son, by its father."
+        "I am love itself and love’s son, by love’s father."
       ],
-      "sharh": "The family claim makes doubt about his love absurd. The unusual final words literally give “and by its father” on an oath reading. The sung ending also invites the ear to hear a further degree of kinship."
+      "sharh": "He calls himself love and love’s son, then swears by love’s father. There is another way to hear the ending: “son of love and son of its father”."
     }
   },
   "words": {
@@ -81,13 +81,13 @@
     "3.2.4": {
       "word": "أَبيهِ",
       "head": "أَب",
-      "meaning": "His father Jacob, whose eyes whitened with grief over Joseph in Qur’an 12.84."
+      "meaning": "His father Jacob, whose eyes whitened with grief over Joseph in Qur'an 12.84."
     },
     "4.1.2": {
       "word": "مُحرِقاً",
       "head": "مُحرِق",
       "root": "ح ر ق",
-      "meaning": "Someone who sets a fire. Ibn Hijja quotes this participle in his two verses. Baku’s version uses another form meaning “one who burns”."
+      "meaning": "One who burns. In the story Ibn Hijja tells with these verses, hot wax drips onto the lover’s face."
     },
     "4.2.4": {
       "word": "تُطفيهِ",
@@ -105,12 +105,12 @@
       "word": "وَاحرِص",
       "head": "اِحرِص",
       "root": "ح ر ص",
-      "meaning": "Take care of it. Ibn Hijja has “beware of harming my heart”. Al-Bataluni gives the singer’s “take care”."
+      "meaning": "Take care of it, keep it safe."
     },
     "6.2.5": {
       "word": "وَأَبيهِ",
       "head": "أَب",
-      "meaning": "On an oath reading, “by its father”. Another reading carries over “son of” from the preceding phrase."
+      "meaning": "Possibly an oath, “by love’s father”. It can also be heard as “and son of its father”."
     }
   }
 }

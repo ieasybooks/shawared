@@ -25,3 +25,7 @@ Both full-take transcribers recover the six-bayt sequence. The clipped Cohere ch
 | 2.2 | Narrow «كاساد» adds a consonant at the rhyme. Wider Audar ends in «كاسا», as do the page and continuous reading. |
 | 3.1 | Both machine passes distribute ها and هنا differently. The picture and its location are distinct words in the printed phrase «فصوّر هاهنا فوزاً». |
 | 5.1 | Narrow «يدنوها» inserts a pronoun. Widening restores «فإن لم يدنوا حتى» verbatim. The two heads in the next half confirm the dual subject. |
+
+## The imagined drawing
+
+Al-Khazraji no. 323 p. 164 has «وقس بينهما شبراً» and the two heads in 5. The movement is a condition in Abbas’s imagined test. Al-Zajjaji’s version gives «ودع بينهما شبراً» and omits the cup of love. The paired figures, the handspan, and the condition remain. [Al-Khazraji p. 164](https://archive.org/details/3368pdf_202001/page/n179/mode/1up) · [Al-Zajjaji, meeting 12](https://shamela.ws/book/26676/21)

@@ -165,3 +165,89 @@ The pass numbers show when Cohere flagged each half. The narrow column gives the
 | 240.2 · 2511 | 1, 2, 3, 4 | «فهوما» → «فهو من» | إلا فهوا من إله الكون يعطيها | Keep فُهوماً, «understandings». Its tanwin is followed by إله. The two short decoders mistake the last syllable of the plural for the separate preposition مِن. |
 | 249.1 · 2589 | 1, 2, 3, 4 | «ما عاهدت» → «معاهدت» | في ثلة أنجزت ما عاهدت ووفت | Keep ما عاهَدَت, «what it pledged». Continuous Cohere and Audar distinguish relative ما from the verb. Narrow Cohere writes them as a single form. |
 | 252.2 · 2628 | 1, 2, 3, 4 | «نافيها» → «فيها» | فليجحد الشمس مهما شاءنا فيها | Keep شاءَ نافيها. The ن begins the active participle «one who denies it». Moving that consonant to the end of شاء produces a fragment ending in «in it». The studio writes both distinct words, and the lead's final-tail check follows the sustained ending. |
+
+### Verses 1–12 and framing
+
+The credited studio text is paginated by verse. Cards 1 and 5–7 distinguish the speaker’s own pride from the historical figure who occasions it. Card 11 has «قلوبنا الحبَّ بالآثار نرويها». The water and the passing on of a report are both audible in نرويها. Bukhari 441 relates Muhammad brushing dust off Ali and calling him “O Aba Turab”. The small extract is in sources-001-012.txt.
+
+[Studio, verse 1](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=26s) · [Studio, verse 6](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=80s) · [Studio, verse 11](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=134s) · [Bukhari 441](https://sunnah.com/bukhari:441)
+
+### Verses 96–120
+
+Ibn Hisham II, p. 225, calls the rider at the Trench «عمرو بن عبد ود». The studio card at 1120 seconds uses the shorter «عمرو بن ودّ». Bukhari 3965 supplies the link between Quran 22:19 and the opposing champions at Badr. At Khaybar Bukhari 4210 has Ali’s inflamed eye and the promise of the standard. At Hunayn Quran 9:25 recalls confidence in numbers. The performance variant at 113.1 is already documented in the parent dossier and remains on the decisive word.
+
+[Studio, verse 96](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1038s) · [Studio, verse 104](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1120s) · [Studio, verse 113](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1210s) · [Ibn Hisham on the duel at the Trench](https://www.islamweb.net/ar/library/content/58/1142/) · [Bukhari 3965](https://sunnah.com/bukhari:3965) · [Bukhari 4210](https://sunnah.com/bukhari:4210) · [Qur'an 9:25](https://quran.com/9/25)
+
+### Verses 121–142
+
+Card 124 says «مع الزبير عن الخدري نرويها». Ibn Kathir transmits the report and discusses an early pledge. Aisha’s report in Bukhari 4240–41 has Fatima alive “for six months after the death of the Prophet” and places Ali’s oath after her death. Bukhari 3671 gives the question Muhammad ibn al-Hanafiyya puts to Ali about Abu Bakr and Umar. At 135 the words «حكماً ومرتبة» couple sequence in office with the poet’s judgement of merit.
+
+[Studio, verse 121](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1297s) · [Studio, verse 124](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1326s) · [Studio, verse 131](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1396s) · [Ibn Kathir on the Saqifa](https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الخامس/قصة_سقيفة_بني_ساعدة) · [Bukhari 4240–41](https://sunnah.com/bukhari:4240) · [Bukhari 3671](https://sunnah.com/bukhari:3671)
+
+### Verses 153–159
+
+At 1661 seconds the studio card reads «بايعوك على أنقاض مملكة / فقمت فيهم على الأنقاض تبنيها» and goes on to the power of the judge. Madelung, pp. 141–144, discusses the circumstances of the pledge and the different accounts of its reception. The sequence of restoring order and then enabling judgement here is Ali’s judgement as the poet presents it.
+
+[Studio, verse 153](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1630s) · [Studio, verse 156](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1661s) · [Studio, verse 159](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1693s) · [Madelung, pp. 141–144](https://almuslih.org/wp-content/uploads/Library/Madelung%2C%20W%20-%20The%20succession.pdf#page=161)
+
+### Verses 13–49
+
+The cards follow Ali’s ancestry one generation at a time. On card 22 the poet explicitly says «ومات لم يسأل الرحمن مغفرة». Bukhari 4772 supplies the Sunni deathbed report. Other traditions remember Abu Talib’s protection as the action of a believer. The caption at 423 seconds names Ka‘b as the originator of «أما بعد»; al-Subki records other attributions. Ibn Kathir’s chapter on Quraysh quotes both «النضر هو قريش» and «ويقال فهر بن مالك هو قريش». The poem’s order at 42–43 makes Fihr al-Nadr’s grandson.
+
+[Studio, verse 22](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=256s) · [Studio, verse 38](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=423s) · [Studio, verse 43](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=475s) · [Ibn Kathir on Quraysh](https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الثاني/قريش_نسبا_واشتقاقا_وفضلا_وهم_بنو_النضر_بن_كنانة) · [Al-Subki, *Tabaqat al-Shafi'iyya al-kubra*, I, 206](https://shamela.ws/book/6739/202) · [Abu Talib and the traditions concerning his faith](https://www.islam.museum/en/person/abu-talib/)
+
+The studio at 526 seconds gives «وفي معدّ بن عدنان مآثرهم». The pronoun reaches back to the forebears of the previous verse. [Studio, verse 48](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=526s)
+
+### Verses 50–73
+
+Muslim 2424 names the four enfolded in the cloak in Aisha’s report. Bukhari 2704 relates the expectation that through Hasan God may “make peace between two big groups of Muslims”. The studio’s named marriage in 67 is the poet’s reading. Al-Milani, pp. 76 and 79–80, argues on the basis of differing reports and concludes they cannot show that Ali “was in good and friendly terms with Umar”. Page images are in the parent evidence.
+
+[Studio, verse 55](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=604s) · [Studio, verse 61](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=666s) · [Studio, verse 67](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=729s) · [Muslim 2424](https://sunnah.com/muslim:2424) · [Bukhari 2704](https://sunnah.com/bukhari:2704) · [Al-Milani, *A Critical Assessment of Umm Kulthum’s Marriage to Umar*, trans. Jawid Akbari, pp. 76, 79–80](https://shiaword.org/wp-content/uploads/2022/03/A_Critical_Assessment_of_Umm_Kulthums_Marriage_to_Umar_en_9_17.pdf)
+
+At 791 seconds «بل جلّهم» looks back to the children of Ali just named. The Arabic now identifies their father. [Studio, verse 73](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=791s)
+
+### Verses 74–95
+
+The studio’s chapter opens «ربّاك أحمد» and closes with the burial. At 86 the point of comparison is Aaron’s place beside Moses. Muslim 2404a explicitly excludes another prophet. Bukhari 4655 identifies the people who heard Ali proclaim Bara’a as pilgrims at Mina during the pilgrimage led by Abu Bakr. At 91 the poem celebrates Ghadir Khumm. The significance for succession differs in Sunni and Shi‘i readings.
+
+[Studio, verse 74](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=808s) · [Studio, verse 86](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=932s) · [Studio, verse 91](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=982s) · [Muslim 2404a](https://sunnah.com/muslim:2404a) · [Bukhari 4655](https://sunnah.com/bukhari:4655)
+
+At 932 seconds the studio reads «كما هارون في صلةٍ من الكليم». Muslim 2404a explicitly adds “there is no prophet after me”. The Moses card names the referent. [Studio](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=932s) · [Muslim 2404a](https://sunnah.com/muslim:2404a)
+
+### Verses 143–152
+
+The studio names this chapter for Ali and Uthman’s murder. Card 149 attributes the letters to a forger and their dictation to Iblis. Madelung, pp. 150–151, discusses responsibility for Uthman’s killing and Ali’s conduct on taking office. Bukhari 525 explicitly identifies the door, “The door was Umar himself”. Abu al-Faraj uses the image again at Uthman’s death.
+
+[Studio, verse 143](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1524s) · [Studio, verse 149](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1585s) · [Studio, verse 152](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1615s) · [Madelung, pp. 150–151](https://almuslih.org/wp-content/uploads/Library/Madelung%2C%20W%20-%20The%20succession.pdf#page=170) · [Bukhari 525](https://sunnah.com/bukhari:525)
+
+The accusation of forged letters in Ali’s name is the poet’s, «وزوّروا عنك كتباً لست صاحبها», at 1585 seconds. Madelung pp. 150–151 treats Ali’s early conduct as caliph and the competing accusations of responsibility for Uthman’s death. At p. 151 Talha and Aisha accuse Ali “of having been behind the murder”. These pages supply context for the dispute about the killing. The studio verse is the source for the particular letters and the imagined dictation. [Studio](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1585s) · [Madelung, pp. 150–151](https://almuslih.org/wp-content/uploads/Library/Madelung%2C%20W%20-%20The%20succession.pdf#page=170)
+
+### Verses 160–178
+
+The poet gives his account of the parties’ common aim at 1757 seconds. At 1859 seconds the numbered studio text says «سبعون نفساً ... دون الخطام». The figure is attached to defenders at the camel, not the toll of the whole battle. Madelung, pp. 170–174, treats the deaths of the leaders, reports of the archer who struck Talha and resistance around Aisha’s camel. Neither the instigators at 167–68 nor the archer at 173 are named in these verses.
+
+[Studio, verse 160](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1707s) · [Studio, verse 165](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1757s) · [Studio, verse 175](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1859s) · [Madelung, pp. 170–174](https://almuslih.org/wp-content/uploads/Library/Madelung%2C%20W%20-%20The%20succession.pdf#page=190)
+
+### Verses 179–200
+
+The studio’s Siffin chapter describes the two armies as equally resolved before Ammar falls. Muslim 2915a preserves the warning about Ammar, “a group of rebels would kill you”. The verdict attached to his death in 194 belongs to Abu al-Faraj. At 200 he uses «فاتفقا على المشورة». Zein and El-Wakil identify six recensions of the arbitration agreement in their 2022 study. The terms of the surviving texts do not settle every later narrative of the negotiations.
+
+[Studio, verse 179](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=1903s) · [Studio, verse 189](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2003s) · [Studio, verse 194](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2053s) · [Studio, verse 200](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2113s) · [Muslim 2915a](https://sunnah.com/muslim:2915a) · [Zein and El-Wakil’s abstract and publication details at Hamad Bin Khalifa University](https://elmi.hbku.edu.qa/en/publications/the-siff%C4%ABn-arbitration-agreement-and-statecraft-in-early-islamic-/)
+
+### Verses 201–220
+
+Card 201 begins «الحكم لله والمخلوق مؤتمن». The report in Muslim and al-Nawawi has «لا حكم إلا لله». The studio card at 2146 seconds prints بدلت at 203.1, while the parent recording dossier identifies a voiced dental fricative in the sung word at app 2088.53 seconds. Its غالى is retained despite less certain vowel length. Al-Nasa’i’s account of Ibn Abbas’s debate has «فرجع منهم ألفان» out of six thousand. Other reports count the seceders differently.
+
+[Studio, verse 201](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2126s) · [Studio, verse 203](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2146s) · [Studio, verse 210](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2217s) · [Studio, verse 212](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2237s) · [The seceders’ watchword, Muslim 1066, in al-Nawawi’s commentary](https://www.islamweb.net/ar/library/content/53/3005/) · [Ibn Abbas's debate in al-Nasa'i](https://www.islamweb.net/ar/library/content/406/8826/) · [Al-Baladhuri, *Ansab al-ashraf*, on the Haruriyya](https://library.islamicportal360.com/ar/ansab-ashraf/3829/)
+
+### Verses 221–230
+
+The 2372-second studio card places “seventeen” above «يا ضربة من شقي» and “two days” in the following bayt. The alternate date of the blow is nineteen Ramadan. Ibn Kathir’s passage on Imran ibn Hittan quotes «يا ضربة من تقي ما أراد بها», which the present poet reverses. Abu Dawud 4646 supplies the thirty-year figure that explains why the reign of Hasan matters to the following sentence.
+
+[Studio, verse 221](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2332s) · [Studio, verse 224](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2362s) · [Studio, verse 225](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2372s) · [Ibn Kathir on Imran ibn Hittan](https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_التاسع/عمران_بن_حطان_الخارجي) · [Abu Dawud 4646](https://sunnah.com/abudawud:4646)
+
+### Verses 231–252
+
+Bukhari 786 has Imran remembering Muhammad’s prayer after praying with Ali. Bukhari 1563 identifies Hajj and Umra in the exchange with Uthman at 235–37. Bukhari 6922 preserves Ibn Abbas’s objection to the burning without the identification of the group made in the poem. Bukhari 3671 names Muhammad ibn al-Hanafiyya as the questioner at 246. The studio card at 2625 seconds turns to «محبّ أمير المؤمنين» and the final rhyme concludes the ode.
+
+[Studio, verse 231](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2435s) · [Studio, verse 238](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2505s) · [Studio, verse 241](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2535s) · [Studio, verse 250](https://www.youtube.com/watch?v=EWkmfcHTzC0&t=2625s) · [Bukhari 786](https://sunnah.com/bukhari:786) · [Bukhari 1563](https://sunnah.com/bukhari:1563) · [Bukhari 6922](https://sunnah.com/bukhari:6922) · [Bukhari 3671](https://sunnah.com/bukhari:3671)

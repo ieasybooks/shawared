@@ -11,7 +11,7 @@
         "Give the archer a wide berth,",
         "and go past him in peace."
       ],
-      "sharh": "He lets the archer shoot and walks on unhurt. An early gloss takes the shot as a verbal provocation. Stopping to answer keeps one within range."
+      "sharh": "Let the barb pass and walk on safely. Answer the man who took a shot at you and you stay within range."
     },
     "2": {
       "translation": [
@@ -22,10 +22,10 @@
     },
     "3": {
       "translation": [
-        "A joke may have opened for you",
-        "the heavy locks of death."
+        "With a joke you may have opened",
+        "the bolted doors of death."
       ],
-      "sharh": "A joke can undo several stout locks at a stroke. The effort one would expect it to take to reach death measures the carelessness of the one who lets it in."
+      "sharh": "You meant it as a joke. The word you uttered can open a door to death that was bolted shut."
     },
     "4": {
       "translation": [
@@ -53,7 +53,7 @@
         "Keep to moderation. Moderation",
         "leaves you more strength in reserve."
       ],
-      "sharh": "Restraint leaves some strength for tomorrow. The returning word for moderation comes just where an eager speaker might be tempted to spend the rest of his breath."
+      "sharh": "Hold something back in what you say and do, and you will still have strength to draw on."
     },
     "8": {
       "translation": [
@@ -162,7 +162,7 @@
       "word": "شِبتَ",
       "head": "شابَ",
       "root": "ش ي ب",
-      "meaning": "Grew grey, showing the years in his hair."
+      "meaning": "Your hair has turned grey. The speaker addresses an older man."
     },
     "8.2.3": {
       "word": "الغُلامِ",

@@ -32,3 +32,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 14.1 · 108.26 s | «سر حنقط» → «صرح القط» | حنقط is the individual named in the question. The printed diwan supplies his name where the recognisers split it into common words. |
 | 16.1 · 121.40 s | «الحنو» → «الحنوه» | The words are present in full Cohere. |
 | 19.1 · 141.80 s | «وخيل» → «وخير» | The words are present in expanded Audar, full Cohere. |
+
+### Reading the poem
+
+In Husayn’s poem 62, p. 309 glosses «بقير» by the man who is «حسر وتحيّر فلا يكاد يبصر من دهشته» and p. 308 paraphrases «متحيّر لا يدري كيف يصنع». At performed 14 Hinqit is a woman. P. 311 identifies her as «زوجة رجل … كان يقاتل مع الرباب», calls Abu Shurayh her husband and glosses al-khalaf by «الولد الصالح». On p. 310 she is bereaved while her neighbour’s man comes home. For 23–24 p. 311 attaches «كسف» to the women and explains the red, fresh complexion by coral just raised from the sea. P. 309 shows just «بل لست وجـ…» in its eighth position. Yaqut reports Itar with r and leaves its relation to Itan open. [Husayn, p. 308](https://archive.org/details/diwan-ala3cha/page/n338/mode/1up) · [Husayn, p. 309](https://archive.org/details/diwan-ala3cha/page/n339/mode/1up) · [Husayn, p. 310](https://archive.org/details/diwan-ala3cha/page/n340/mode/1up) · [Husayn, p. 311](https://archive.org/details/diwan-ala3cha/page/n341/mode/1up) · [Yaqut, I, p. 215](https://shamela.ws/book/23735/210)
+
+At 14 «صالحهم» refers to the pact already made. Husayn p. 311 says «كان يقاتل مع الرباب» and glosses «الخلف: الولد الصالح».

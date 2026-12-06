@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Salma’s Two Camps at Kazima, Be Safe",
-  "intro": "Al-Buhturi greets two camps of Salma’s in the grammatical dual and holds them responsible for the longing they have stirred. The path away from the deserted dwellings becomes a path towards a patron. At the end the speaker makes his greeting in person, having come from Syria.",
+  "intro": "Al-Buhturi greets two camps Salma has left behind. The brothers he goes on to praise are far apart too, Ahmad ibn al-Mudabbir in Damascus and Ibrahim in Iraq. By the end he has made the journey from Syria to greet Ibrahim in person.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,15 +15,15 @@
     },
     "2": {
       "translation": [
-        "Can you tell a wanderer something of those he loves,",
-        "or help a man enslaved by longing to bear it?"
+        "Can you two quench a wanderer’s thirst for those he loves,",
+        "or help a man in love bear his longing?"
       ],
-      "sharh": "A report would answer a question. Companionship alone might ease the condition of the questioner."
+      "sharh": "He is thirsty for the company of those who have gone. He turns to their empty camps for relief, or at least for help in bearing his longing."
     },
     "3": {
       "translation": [
         "I weep tears for you both. If my weeping matched",
-        "the measure of my longing, I would weep you blood."
+        "my longing, I would weep blood for you both."
       ],
       "sharh": "Blood is the imagined measure of an inward pain tears only partly reveal."
     },
@@ -37,9 +37,9 @@
     "5": {
       "translation": [
         "Our lips thirsted for him. Their drink lay",
-        "in the guarded softness and dark hue of those lips."
+        "in the guarded darkness of those lips."
       ],
-      "sharh": "Thirst is intensified by knowing exactly where its relief would lie."
+      "sharh": "What his lips thirst for is a kiss. The dusky lips that could quench his thirst are beyond his reach."
     },
     "6": {
       "translation": [
@@ -81,7 +81,7 @@
         "May God protect the sons of al-Mudabbir. Whenever noble men",
         "are mentioned, how honourable and generous these two appear."
       ],
-      "sharh": "The dual form travels from the two camps to the two brothers being praised."
+      "sharh": "Having greeted two empty camps, he now asks God to protect two brothers. The family praised here is that of Ibn al-Mudabbir."
     },
     "12": {
       "translation": [
@@ -102,7 +102,7 @@
         "Two rain clouds, one of whom made Iraq his home,",
         "while the other went west and settled in Syria."
       ],
-      "sharh": "The geography separates the patrons while a single rain image keeps them together."
+      "sharh": "The brothers are two rainclouds. One brings his bounty to Iraq, the other to Syria. It is Ahmad whom the poet goes on to name in Damascus."
     },
     "15": {
       "translation": [
@@ -130,7 +130,7 @@
         "His intentions are restless in pursuit of distinction",
         "until he has become the guardian of noble deeds."
       ],
-      "sharh": "Restlessness acquires the constructive end of stewardship."
+      "sharh": "Ahmad is always on the move in pursuit of honour. He wants every noble undertaking to have someone to look after it."
     },
     "19": {
       "translation": [
@@ -144,14 +144,14 @@
         "He spread his arms and kindled his gaze",
         "in Damascus, reckoning misfortunes as blessings."
       ],
-      "sharh": "His posture gives a visible form to a reversal of ordinary values."
+      "sharh": "Ahmad faces trouble in Damascus with his eyes alight. He welcomes the very occasions others would dread."
     },
     "21": {
       "translation": [
         "He thinks the crisis small and gathers his resolve",
-        "for a calamity until people see him as great."
+        "so fully that he seems to think it great."
       ],
-      "sharh": "The two estimates of scale work in opposite directions."
+      "sharh": "He thinks little of the crisis. Yet he brings such resolve to it that you would think he took it for something immense."
     },
     "22": {
       "translation": [
@@ -165,21 +165,21 @@
         "Devoted to gathering the revenue, he spends his mind",
         "scattered among its many concerns."
       ],
-      "sharh": "Revenue comes into one place by dividing the official's attention among many."
+      "sharh": "Ahmad draws the tax revenue together. Keeping track of it pulls his thoughts in every direction."
     },
     "24": {
       "translation": [
-        "He kept the resister occupied against the wheel of his design",
+        "He kept his opponent from devising a ruse",
         "and humbled the greatest tyrant in the land."
       ],
-      "sharh": "The revolving mechanism conveys sustained administrative pressure."
+      "sharh": "He gives a man who resists him no leisure for scheming. Even the proudest tyrant in the land has been humbled."
     },
     "25": {
       "translation": [
         "They yielded to God's claim upon their necks",
         "when a binding decree was brought to bear upon them."
       ],
-      "sharh": "The idiom of an obligation “on the neck” makes submission visible."
+      "sharh": "Those who resisted acknowledge what they owe when faced with an irrevocable judgement. The obligation rests on their necks like a debt."
     },
     "26": {
       "translation": [
@@ -190,17 +190,17 @@
     },
     "27": {
       "translation": [
-        "Take the message to Abu Ishaq. You will carry the words",
-        "of one worn out, reproached and blamed in seeking noble deeds."
+        "Take word to Abu Ishaq. You will find a man worn out",
+        "in noble deeds, much reproached and blamed."
       ],
-      "sharh": "The messenger introduces a more personal address after the public praise."
+      "sharh": "The messenger is to seek out Ahmad’s brother Ibrahim, called Abu Ishaq. He will find a man worn out in the pursuit of noble deeds, often reproached for his pains."
     },
     "28": {
       "translation": [
-        "Your open countenance, which clears my sight, refuses it",
-        "even when heavy, rainless cloud wears a scowl."
+        "Your open face refuses it, the face that clears",
+        "my sight when the rainless cloud scowls."
       ],
-      "sharh": "The patron's face gives him a promise the dark sky withholds."
+      "sharh": "The cloud scowls and gives no rain. In Ibrahim’s welcoming face the poet sees the promise of a gift that the sky withholds."
     },
     "29": {
       "translation": [
@@ -228,7 +228,7 @@
         "I had been away too long. A longing stirred my ribs,",
         "and I came from Syria to greet you."
       ],
-      "sharh": "The opening greeting was spoken to ruins. This one has brought the poet on an actual journey."
+      "sharh": "The first greeting went to a pair of empty camps. To greet Ibrahim this time, the poet has come all the way from Syria."
     }
   },
   "words": {
@@ -304,7 +304,7 @@
       "word": "نَجدَةَ",
       "head": "نَجدَة",
       "root": "ن ج د",
-      "meaning": "Courage shown in an encounter."
+      "meaning": "Help given in a moment of need."
     },
     "18.1.5": {
       "word": "العُلا",
@@ -351,6 +351,23 @@
       "head": "نَوء",
       "root": "ن و ء",
       "meaning": "A star’s seasonal setting or rising associated with rainfall. The dual gives one rain-star to each brother."
+    },
+    "2.1.2": {
+      "word": "تُروِيانِ",
+      "head": "أَروى",
+      "root": "ر و ي",
+      "meaning": "Quench his thirst. He looks to the camps for relief from his longing for those who lived there."
+    },
+    "27.1.2-3": {
+      "word": "أَبا إِسحاقَ",
+      "head": "أَبو إِسحاق",
+      "meaning": "Abu Ishaq, the familiar name of Ibrahim ibn al-Mudabbir, Ahmad’s brother."
+    },
+    "28.2.4": {
+      "word": "الجَهامُ",
+      "head": "الجَهام",
+      "root": "ج ه م",
+      "meaning": "A cloud that carries no rain. Its scowl sets off Ibrahim’s welcoming face."
     }
   }
 }

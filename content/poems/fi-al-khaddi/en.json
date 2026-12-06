@@ -4,14 +4,14 @@
     "name": "Al-Wahidi and Mu'jiz Ahmad"
   },
   "title": "On my cheek, because my companions resolved to leave",
-  "intro": "Al-Mutanabbi praises Badr ibn Ammar in an ode that turns from the pain of parting to an encounter with a lion. Mu'jiz Ahmad says the animal sprang onto the rider’s horse before he could draw his sword: Badr struck it with his whip, and the surrounding soldiers then killed it. The poem magnifies the encounter, moves between lion and mare, and makes generosity the virtue that distinguishes the patron from his powerful opponent. Osama al-Nahari performs forty-four of the forty-nine bayts in al-Wahidi’s printed edition, omitting two from the love prelude and three near the close.",
+  "intro": "Badr ibn Ammar came upon a lion feeding on a cow it had killed. According to Mu'jiz Ahmad, it sprang onto his horse’s rump before he could draw his sword. He struck it with his whip, and his soldiers surrounded and killed it. Al-Mutanabbi opens with tears at a parting. By the time we meet Badr’s opponent, we can see how lightly it walks and hear its roar carry from Lake Tiberias to the Euphrates and the Nile.",
   "abyat": {
     "1": {
       "translation": [
         "On my cheek, because my companions resolved to leave,",
         "rain falls that leaves cheeks still more barren."
       ],
-      "sharh": "Tears are rain with the opposite effect: they leave the cheek more barren instead of restoring it. The dryness metaphor refers to its lost freshness and flesh."
+      "sharh": "When his loved ones prepare to leave, tears fall like rain on his cheek. Each drop leaves it paler and more hollow."
     },
     "2": {
       "translation": [
@@ -72,7 +72,7 @@
     "10": {
       "translation": [
         "Eloquent, when speech lowers his face-covering,",
-        "he gives minds understanding through his words."
+        "the words he speaks give wisdom to men’s hearts."
       ],
       "sharh": "Speech is personified as the act that uncovers his mouth. His eloquence supplies judgement as well as pleasure, balancing the military force of the preceding verse."
     },
@@ -95,7 +95,7 @@
         "The place that holds its hilt pours gifts;",
         "were they a flood, no channel could contain them."
       ],
-      "sharh": "The hilt’s resting place is his hand. Its gifts would overrun every watercourse, extending the cloud image while keeping the weapon and generosity together."
+      "sharh": "The hand on the sword hilt pours out gifts. If they were water, they would cover the earth and find no channel wide enough to hold them."
     },
     "14": {
       "translation": [
@@ -151,7 +151,7 @@
         "He treads the earth gently in his pride,",
         "like a physician feeling an ailing patient."
       ],
-      "sharh": "His slow tread expresses security and pride. The physician’s careful touch describes the movement alone, making a startling contrast with the violence already attributed to the beast."
+      "sharh": "So sure of his strength is the lion that it sets its paws gently on the earth, like a doctor laying a hand on a patient."
     },
     "22": {
       "translation": [
@@ -179,7 +179,7 @@
         "He dropped his prey and growled to guard it;",
         "your approach seemed an uninvited claim upon his meal."
       ],
-      "sharh": "The lion treats the approaching rider as an unwelcome guest at dinner. This touch of comedy sets up the contrast between the beast’s possessiveness and the patron’s generosity."
+      "sharh": "The lion drops its prey and growls to keep Badr away. To the lion, the rider looks like a man inviting himself to dinner."
     },
     "26": {
       "translation": [
@@ -326,7 +326,7 @@
       "word": "مُحولا",
       "head": "مُحول",
       "root": "م ح ل",
-      "meaning": "Barrenness or loss of freshness, used for the cheek’s wasting. The printed page, both clip readings and the phonetic trace support initial m, although the full transcript substitutes n."
+      "meaning": "Barrenness. His hollow, pale cheek is like land that has lost its fertility."
     },
     "2.1.3": {
       "word": "نَفَتِ",
@@ -845,7 +845,7 @@
       "word": "الحِجارَ",
       "head": "حَجَر",
       "root": "ح ج ر",
-      "meaning": "A stone; hijar is a plural form alongside the more familiar hijara. The shorter plural is supported by the page and wider clip; one decoder expands it to hijara."
+      "meaning": "Stones or rocks. The lion strikes them with its chest."
     },
     "32.2.5": {
       "word": "الحَضيضِ",
@@ -1035,7 +1035,7 @@
       "word": "وَجَدنَ",
       "head": "وَجَدَ",
       "root": "و ج د",
-      "meaning": "Found; the feminine plural refers to the gifts, not to “we”, although a decoder writes the prolonged ending as a first-person plural."
+      "meaning": "“They found.” The poet imagines the gifts themselves seeking a channel to flow in."
     },
     "30.2.1": {
       "word": "وَيُظَنُّ",

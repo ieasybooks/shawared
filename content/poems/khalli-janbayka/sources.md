@@ -45,3 +45,7 @@ The narrow comparison flagged 10 of 18 halves. Each row gives the independent wi
 | 8.1 | شفت يا هذا وما تترك | The verb carries into the next half. Both full passes give «شبت» at the start, the grey hair that prompts the rebuke. |
 | 8.2 | تترك أخلاق الغلام | The whole word is audible to the wider recogniser. Its beginning has already been assigned to 8.1. |
 | 9.1 | والمنايا آكلات | The wider clip drops the added ه of the narrow pass. The feminine plural participle pairs with شاربات. |
+
+## Reading the counsel
+
+Wagner II p. 164 glosses the first imperative «أي لا تشتغل بالجواب». At 3 the subject of استفتحت is the hearer, who opens the locks by joking. Ibn Aydamur IX p. 228 instead quotes «استفتحت بالنطق». At 7 Wagner has «أبقى للجمام», conserving strength. At 8 the directly addressed person has grown grey. [Wagner II pp. 164–165](https://archive.org/details/do-nowas/nowas2/page/n169/mode/1up) · [Ibn Aydamur IX p. 228](https://shamela.ws/book/20762/4096)

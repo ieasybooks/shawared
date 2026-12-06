@@ -73,3 +73,9 @@ Every timed half was separately transcribed. The two columns quote the isolated 
 | --- | --- | --- |
 | 1.1 | شهدت لقد أقوى تماغانيكم وبعدي | The camels’ former encampments are now empty, «أقوت مغانيكمُ». On the enlarged clip, the machine moves the final t of the feminine past verb onto the noun. The free sequence has /aqt maqaːniːkm/. |
 | 38.2 | على خطأ مني فعدري على عمدي | The final contrast is «على خطإٍ مني فعذري على عمدِ». Audar hears d for the dhāl of the apology and its final y marks a held rhyme vowel. The mistake may be inadvertent, but the apology is deliberate. |
+
+## Bilingual reading
+
+The opening follows the visible stripes in the cloak. Al-Suli I p. 483 says «طُرّة في البرد مخالفة له وقيل هي اللحمة». Al-Tabrizi II pp. 109–110 records al-Amidi’s objection that the weaver winds the weft on a bobbin. At 4, alongside the ugly form of separation, the commentator gives «بقَدِّ النوى قطعها الوصل». At 6 the note quotes «لأن العيون لا تشغل بغيره» and also records the fawn’s fright when it is alone. At 11 «غفران الذنب» suits the apology, while «السير السهل» and «الكثير» supply readings in terms of ease or abundance. At 19 the primary identification is «يعني يديه». The note also reports the pair as «النجح والوعد». [Al-Tabrizi II, pp. 109-112](https://archive.org/details/3901pdf/page/n597/mode/1up) · [Al-Tabrizi II, p. 114](https://archive.org/details/3901pdf/page/n602/mode/1up) · [Al-Tabrizi II, p. 116](https://archive.org/details/3901pdf/page/n604/mode/1up) · [Al-Suli I, p. 483](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%201/page/n483.jpg)
+
+Restored the order of «على قبح قدّها» before «من مرهف حسن القدّ» at 4 (II p. 110) and both sides of «بعدك ... بعدي» at 31 (II p. 116) in the English halves. [Al-Tabrizi II, p. 110](https://archive.org/details/3901pdf/page/n598/mode/1up) · [Al-Tabrizi II, p. 116](https://archive.org/details/3901pdf/page/n604/mode/1up)

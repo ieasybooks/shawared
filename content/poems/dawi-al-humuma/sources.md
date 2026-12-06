@@ -22,3 +22,7 @@ The middle column shows edited words at left and the isolated transcript at righ
 | --- | --- | --- |
 | 5.1 · 38.80 s | «من قارها» → «منقارها» | Audar recovers the edited words. |
 | 8.2 · 71.48 s | «مساء» → «مسايل» | Audar recovers the edited words. |
+
+## The light in the jar
+
+Dar Sadir, p. 15, heads the twelve verses «دواء الهموم». The 1332 AH Iqbal diwan, p. 206, introduces the same twelve with «وقال» under wine poetry. The catalogue uses the incipit. Al-Umari, Masalik al-absar VII, p. 338, quotes seven, introduced by «وقوله فيها». At 2 Sadir and Iqbal give «ما غرّكم» and he instead has «لم يتّرك», making the years the subject of “left”. The wine’s light «نورها» (4) is its spirit «روحها» in al-Umari. His «نارها» (5) is fire, where the two diwans give the black pitch «قارها». At 6 they give «نزلت» for the wine pouring down and his text reads «بذلت». Both diwans continue to the lovers’ uneasy night and «أعين الرقباء» at 12. [Dar Sadir p. 15](https://archive.org/details/3250pdf_202001/page/n14/mode/1up) · [Iqbal p. 206](https://archive.org/details/06841332pdf1330/page/n205/mode/1up) · [Al-Umari VII p. 338](https://shamela.ws/book/11790/2995)

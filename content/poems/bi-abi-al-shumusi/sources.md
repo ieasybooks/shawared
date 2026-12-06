@@ -85,3 +85,9 @@ The narrow column quotes the comparison-normalised result; the widened column pr
 | 40.1 | فلقد دهشت لما فعلت ودونهم | فلقد دهشت لما فعلت ودونه | Widened Audar restores ودونه. The extra final m in narrow Cohere is absent from the full transcriptions and both witnesses. |
 
 The final integrity audit checks every one of the **80 narrow and 34 widened clips** byte for byte against the edited master. The manifest, eighty timeline entries, 374 aligned word fragments and Arabic text agree. Both languages contain forty individual explanations, the English has eighty distinct half-translations, and all ninety-four paired notes match exact non-overlapping spans. House harakat and scoped content checks pass, apart from the deferred batch audio-upload warning. Mobile and desktop proofs of the wide-spaced halves have no wraps; images and the typesetting report remain in the research directory.
+
+## Notes on the explanations
+
+At 11 al-Wahidi explains «أعطيت عوضاً من الإبل خفاً أسود», and Muʿjiz also identifies the leather boot or shoe before explaining the joke of riding on foot. Both texts give the world’s rain of troubles at 10. [Al-Wahidi, p. 89](https://shamela.ws/book/754/89) · [Muʿjiz, p. 94](https://shamela.ws/book/753/94).
+
+The women as setting suns and the light of the patron reaching east and west are the two appearances of the image at 1 and 33. [Al-Wahidi, p. 88](https://shamela.ws/book/754/88) · [Muʿjiz, p. 96](https://shamela.ws/book/753/96).

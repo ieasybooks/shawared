@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Long Have I Lamented My Longing",
-  "intro": "This praise song, traditionally attributed to Mahmud Abu al-Shamat, gives longing a destination in Medina and names one of the mosque’s gates. Titles of honour alternate with the intimate language of a lover. Abu Steit repeats short phrases and ends with a blessing upon the Prophet.",
+  "intro": "The singer longs to visit the Prophet in Medina and see the Gate of Peace. He calls the Prophet the light of all creation and the full moon, then closes with a blessing. The song is attributed to Mahmud Abu al-Shamat.",
   "abyat": {
     "1": {
       "translation": [
-        "Long have I lamented my longing,",
-        "O light of existence."
+        "For so long I have complained of my longing,",
+        "O light of all creation."
       ],
-      "sharh": "Calling the Prophet a light establishes whom the singer longs to visit before he names the destination."
+      "sharh": "The singer speaks to the Prophet as a lover speaks to the one he misses."
     },
     "2": {
       "translation": [
@@ -23,16 +23,16 @@
     "3": {
       "translation": [
         "My wish, my utmost aim,",
-        "is to be granted the sight."
+        "is to be there and see,"
       ],
-      "sharh": "The wish is for presence and sight. Repetition makes its single object sound like the sum of all his aims."
+      "sharh": "He wants to be there and see for himself. In the next line he names the gate he longs to see."
     },
     "4": {
       "translation": [
-        "And to see the Gate of Peace,",
+        "and set eyes on the Gate of Peace,",
         "you of noble ancestry."
       ],
-      "sharh": "The longing acquires an architectural destination, Bab al-Salam at the Prophet’s Mosque in Medina."
+      "sharh": "Longing for the visit comes down to one sight, a gate of the Prophet’s Mosque. He honours the Prophet’s forebears as he addresses him."
     },
     "5": {
       "translation": [
@@ -44,23 +44,23 @@
     "6": {
       "translation": [
         "I am in love, and praise is my art,",
-        "O moon at the full."
+        "O full moon."
       ],
-      "sharh": "The singer names his craft within the song. A fully illuminated moon supplies the image of perfection it celebrates."
+      "sharh": "The singer’s craft is to praise the one he loves. He sees the Prophet as the full moon."
     },
     "7": {
       "translation": [
         "Lamp of the prophets,",
         "you of exalted station."
       ],
-      "sharh": "The opening light is now a lamp among the prophets. Height of rank accompanies the image of illumination."
+      "sharh": "He imagines the Prophet as a lamp among the prophets and honours his high standing."
     },
     "8": {
       "translation": [
         "Leader of the God-fearing,",
         "my heart has melted."
       ],
-      "sharh": "The address moves directly from public spiritual authority to its effect upon one singer’s heart."
+      "sharh": "The Prophet leads the devout. To this one singer, he is someone for whom the heart melts."
     },
     "9": {
       "translation": [
@@ -71,10 +71,10 @@
     },
     "10": {
       "translation": [
-        "My master, my lifetime is ebbing.",
-        "Grant a meeting. Be generous."
+        "My master, my life has slipped away.",
+        "Be generous, grant me a meeting."
       ],
-      "sharh": "With time running short, the singer asks for generosity twice. The gift he wants is a meeting."
+      "sharh": "He asks twice for generosity. With his life slipping away, the gift he wants is a meeting."
     },
     "11": {
       "translation": [
@@ -86,9 +86,9 @@
     "12": {
       "translation": [
         "upon you may God send blessings,",
-        "my Lord, the possessor of majesty."
+        "my Lord in his majesty."
       ],
-      "sharh": "The final blessing distinguishes the Prophet who receives it from the Lord to whom the singer looks for its fulfilment."
+      "sharh": "Having spoken to the Prophet throughout the song, he prays that God will bless him."
     }
   },
   "words": {
@@ -130,7 +130,7 @@
       "word": "هَجري",
       "head": "هَجر",
       "root": "ه ج ر",
-      "meaning": "Estrangement, a breaking of companionship."
+      "meaning": "Separation from the one he loves."
     }
   }
 }

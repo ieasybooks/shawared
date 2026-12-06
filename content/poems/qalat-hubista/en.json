@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "She Said, “You Are Imprisoned.” I Said, “It Does No Harm”",
-  "intro": "Ibn al-Mu'tazz records that Ali ibn al-Jahm addressed these verses to the caliph al-Mutawakkil from prison. A woman sees disgrace in his confinement, and he answers with a sword in its sheath and fire held inside a stone. Only then does he ask Ahmad ibn Abi Du'ad to carry his complaint to court. His accusers have been heard in his absence, and the prisoner wants the chance to answer them.",
+  "title": "She said, “You’re in prison.” I said, “It does no harm”",
+  "intro": "Ibn al-Mu'tazz relates that Ali ibn al-Jahm addressed this poem to the caliph al-Mutawakkil from prison. When a woman speaks of his confinement, he answers with the image of a sheathed sword. Then he asks Ahmad ibn Abi Du'ad to carry a complaint to court. His accusers have been heard in his absence.",
   "abyat": {
     "1": {
       "translation": [
-        "She said, “You are in prison.” I said, “It does me",
-        "no harm. What Indian blade is never sheathed?”"
+        "She said, “You’re in prison.” I said, “My imprisonment",
+        "does me no harm. What Indian blade is never sheathed?”"
       ],
-      "sharh": "Her news already sounds like a judgement. His answer makes the sheath a measure of the weapon’s worth even while it keeps the blade out of sight."
+      "sharh": "A woman tells him he is in prison. He answers with the image of a fine Indian blade. Putting it away in its sheath takes nothing from its edge."
     },
     "2": {
       "translation": [
@@ -46,7 +46,7 @@
         "Fire lies hidden in its stones.",
         "No one can warm himself unless the firesticks rouse it."
       ],
-      "sharh": "A spark has to be struck before anyone can sit by the fire. The stone looks cold throughout the time the poet imagines fire living within it."
+      "sharh": "The stone looks cold until a spark flies from it. Its hidden fire gives him a picture of strength that survives confinement."
     },
     "7": {
       "translation": [
@@ -67,7 +67,7 @@
         "Every state of affairs has its successor.",
         "Often the thing you hate clears to reveal what you welcome."
       ],
-      "sharh": "A hated event can act like a covering. What emerges when it clears may give someone reason to welcome the outcome of the very thing he feared."
+      "sharh": "Every condition gives way to another. Something good may emerge from the very thing a person dreaded."
     },
     "10": {
       "translation": [
@@ -116,7 +116,7 @@
         "Ahmad ibn Abi Du'ad, every grave affair",
         "brings a call for you, Ahmad."
       ],
-      "sharh": "He calls on the chief judge by name twice. The praise also lays a claim on his attention, since this is exactly the kind of grave business for which others seek him."
+      "sharh": "Twice he calls Ahmad ibn Abi Du'ad by name. By reminding him that people turn to him in a crisis, he prepares to ask him to take his case to the caliph."
     },
     "17": {
       "translation": [
@@ -127,10 +127,10 @@
     },
     "18": {
       "translation": [
-        "You, kinsmen of the Prophet Muhammad,",
-        "have first claim to uphold what Muhammad laid down."
+        "You descendants of the Prophet Muhammad’s uncle",
+        "have first claim to uphold what the Prophet Muhammad laid down."
       ],
-      "sharh": "The Abbasids claimed descent from the Prophet’s uncle. Invoking that kinship lets the prisoner ask the dynasty to practise the justice it inherits."
+      "sharh": "He calls the Abbasids descendants of the Prophet’s uncle. Their kinship gives him grounds to ask them to uphold the justice the Prophet taught."
     },
     "19": {
       "translation": [
@@ -158,7 +158,7 @@
         "They attended while we were away and ruled on us.",
         "A man who is present has an advantage over the absent."
       ],
-      "sharh": "The accusers have effectively judged the case they were meant to present. One party’s absence explains how a verdict could look convincing."
+      "sharh": "The accusers were present while the accused were away. They had the hearing to themselves and effectively judged the absent party."
     },
     "23": {
       "translation": [
@@ -176,8 +176,8 @@
     },
     "25": {
       "translation": [
-        "and my opponent argues and I argue my own case,",
-        "my proofs will prevail. The other man will fail."
+        "and my opponent argued and I argued my case,",
+        "I would prevail by my proofs and my accuser would fail."
       ],
       "sharh": "The repeated Arabic root for arguing gives each side a turn to speak. Only after that exchange does he claim victory."
     },

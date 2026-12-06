@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "He remembered Najud after she went far away",
-  "intro": "Walid Qassab prints this as Ibn Rawaha’s reply to Qays ibn al-Khatim after the pre-Islamic encounter at al-Fada between Aws and Khazraj. The Jamharat ash’ar al-Arab also names Ibn Rawaha. The speaker moves from lost love to winter hospitality and a taunt directed at his people’s rivals. Qassab brings the poem to twenty-six bayts by adding 9, 12 and 26 from a Diwan Hassan recension. In the Beirut Diwan Hassan (pp. 255–256), Ibn al-Kalbi quotes Qays, introduces the reply with “Abd Allah ibn Rawaha answered him”, and gives all three verses.",
+  "intro": "Walid Qassab presents this as Ibn Rawaha’s answer to Qays ibn al-Khatim after Aws and Khazraj fought at al-Fada before Islam. Qays opened with a woman who had broken with him. Ibn Rawaha begins with his own lost love, Najud, then invites the listener to Yathrib to see how his people feed a guest through the winter. The hospitality gives way to taunts against their rivals.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "Like a sick man seen walking among people,",
         "long concealing the hurt that has struck his heart."
       ],
-      "sharh": "He looks well enough to take his place among other people. The length of his concealed illness gives a different meaning to the ordinary sight of him walking."
+      "sharh": "People see the lover walking among them. They cannot see how long he has carried his illness."
     },
     "3": {
       "translation": [
@@ -43,10 +43,10 @@
     },
     "6": {
       "translation": [
-        "If she grudges you what she could bestow",
-        "and treats the bond she granted as something new,"
+        "If she grudges you what she has to give",
+        "and treats the bond you shared as something new,"
       ],
-      "sharh": "He imagines her withholding an old intimacy. Treating its bond as new would oblige him to begin again as if no promise had ever passed between them."
+      "sharh": "He imagines Najud treating him as a stranger, as though the two had never been close."
     },
     "7": {
       "translation": [
@@ -67,14 +67,14 @@
         "when evening brings a host’s duty to his guests",
         "and their welcome is poor, a little blood drawn for food,"
       ],
-      "sharh": "At nightfall a host still owes a guest supper, even if the only food available is made from a camel’s blood. This meagre meal sets up the claim about his own people’s winter stores. The verse is Qassab’s first supplement and appears on p. 255 of the Beirut account of Ibn Rawaha’s reply to Qays."
+      "sharh": "A host owes his guest supper even in a famine. All he can offer here is a meal made from a camel’s blood. The poet is about to say what his own people serve."
     },
     "10": {
       "translation": [
         "that winter provisions come from us",
         "when hardship bites, out of honour and generosity."
       ],
-      "sharh": "This completes “the tribes know” from bayt 8. When food runs short, his people supply the winter provisions. Honour and generosity are their reasons for feeding others."
+      "sharh": "Here he finishes the thought that began with “the tribes know”. When winter is at its worst, the food that goes out to guests comes from his people."
     },
     "11": {
       "translation": [
@@ -88,7 +88,7 @@
         "If a party rises after eating",
         "and comes back for another helping, it is served again."
       ],
-      "sharh": "The guests rise after eating, then come back for another helping. Three forms of the same verb make their second welcome sound as ready as the first. This is Qassab’s second supplement and the first verse on p. 256 of the Beirut account of Ibn Rawaha’s reply."
+      "sharh": "One helping puts no limit on a guest’s welcome. The same Arabic root sounds three times as the diners return and their hosts serve them again."
     },
     "13": {
       "translation": [
@@ -127,7 +127,7 @@
     },
     "18": {
       "translation": [
-        "Around me are the assembled men of Sa’ida ibn Amr,",
+        "Around me are the assembled men of Sa'ida ibn Amr,",
         "and Taym al-Lat have put on iron."
       ],
       "sharh": "The names supply a muster of actual supporters. Their iron is worn armour, an image that brings the family roll call into the battle scene."
@@ -151,14 +151,14 @@
         "In every house your women",
         "were clawing at wrists and cheeks."
       ],
-      "sharh": "His taunt carries the aftermath into the households of his opponents. The women’s hands at their wrists and faces give bodily expression to suffering he attributes to the defeat."
+      "sharh": "He pictures the women of the defeated households scratching their wrists and cheeks in distress. Qassab takes it as a scene of captivity."
     },
     "22": {
       "translation": [
         "We left Jahjaba like shoots of truffles,",
         "and Awf sitting in its meeting places."
       ],
-      "sharh": "The small truffles stand for people reduced to something easily trodden on. Awf remains seated. The Beirut Diwan Hassan includes this taunt and the one that follows. Qassab also records a variant for this bayt in his own apparatus."
+      "sharh": "Jahjaba’s men are like truffles underfoot. The men of Awf sit where they are. Both images are meant to humiliate the defeated."
     },
     "23": {
       "translation": [
@@ -172,21 +172,21 @@
         "You used to claim the Jews as your wealth.",
         "Is it only now you have found Jews there?"
       ],
-      "sharh": "He throws his opponents’ claim about their Jewish allies in Yathrib back at them. The Beirut text passes directly from bayt 23 to 26, omitting 24–25. Qassab’s p. 169 instead reports 22–23 missing from the parallel he cites."
+      "sharh": "His rivals once counted the Jews of Yathrib among their assets. He throws that boast back at them, asking what they have found there now."
     },
     "25": {
       "translation": [
         "They have sent the spoils back among Tarif,",
         "Nahham and the kinsmen of Abu Yazid."
       ],
-      "sharh": "The stakes now take material form in goods that changed hands and were returned. Naming the groups around whom the spoils passed gives the boast a local audience able to recognise them."
+      "sharh": "He names Tarif, Nahham and Abu Yazid’s kin as he recalls what became of the spoils. For listeners in Yathrib these are people they can identify."
     },
     "26": {
       "translation": [
-        "They left Mujamma’ and his father’s sons",
+        "They left Mujamma' and his father’s sons",
         "as black slave women milking sheep."
       ],
-      "sharh": "In his closing tribal taunt the speaker calls his rivals black slave women and pictures them milking sheep. He uses their imagined colour, enslavement and work to demean the men. This is Qassab’s third bracketed supplement."
+      "sharh": "He ends by picturing Mujamma' and his brothers as enslaved Black women milking sheep. He draws on colour, enslavement and the work the women do to insult the men."
     }
   },
   "words": {
@@ -217,7 +217,7 @@
       "word": "وَتَشنَأُ",
       "head": "شَنِئَ",
       "root": "ش ن أ",
-      "meaning": "Loathes. The singer appears to reverse two consonants and say tanshaʾ. Qassab explains tashnaʾ here as hating the hunt even as her beauty catches men unawares."
+      "meaning": "Loathes. The singer appears to reverse two consonants and say tansha' (تنشأ). Qassab explains tashna' (تشنأ) here as hating the hunt even as her beauty catches men unawares."
     },
     "4.2.1": {
       "word": "أَسيلاً",
@@ -279,7 +279,7 @@
       "word": "الشَّتَواتُ",
       "head": "شَتَوات",
       "root": "ش ت و",
-      "meaning": "Winter provisions supplied in a hard season. Qassab glosses the word as “winter food” (p. 118, note 6)."
+      "meaning": "Winter provisions, here the food his people share with guests."
     },
     "11.1.3": {
       "word": "الأَوصالُ",
@@ -336,7 +336,7 @@
     "18.1.3-5": {
       "word": "ساعِدَةَ اِبنِ عَمرٍو",
       "head": "ساعِدَة بن عَمرو",
-      "meaning": "Sa’ida ibn Amr, a Khazraj branch whose men the speaker counts among his supporters."
+      "meaning": "Sa'ida ibn Amr, a Khazraj branch whose men the speaker counts among his supporters."
     },
     "18.2.1-2": {
       "word": "وَتَيمُ اللّاتِ",
@@ -376,7 +376,7 @@
     "23.2.1-2": {
       "word": "وَأَوسَ اللَّهِ",
       "head": "أَوس اللَّه",
-      "meaning": "Aws Allah, a grouping of Aws clans including Khatma, Wa’il, Waqif and Umayya ibn Zayd."
+      "meaning": "Aws Allah, a grouping of Aws clans including Khatma, Wa'il, Waqif and Umayya ibn Zayd."
     },
     "23.2.4": {
       "word": "ثَمودا",
@@ -391,18 +391,18 @@
     "25.1.5": {
       "word": "طَريفٍ",
       "head": "طَريف",
-      "meaning": "Tarif, a lineage of Sa’ida within Khazraj."
+      "meaning": "Tarif, a lineage of Sa'ida within Khazraj."
     },
     "26.1.1": {
       "word": "تَرَكنَ",
       "head": "تَرَكَ",
       "root": "ت ر ك",
-      "meaning": "They left. The Arabic uses a feminine plural verb. In bayt 22 the singer holds the last vowel of “we left”. Here the short ending fits the metre and both printed texts."
+      "meaning": "They left. The verb has a feminine plural subject, which the verse leaves unnamed."
     },
     "26.1.2": {
       "word": "مُجَمَّعاً",
       "head": "مُجَمَّع",
-      "meaning": "Mujamma’, the man taunted with his brothers at the close."
+      "meaning": "Mujamma', the man taunted with his brothers at the close."
     },
     "26.2.1": {
       "word": "إِماءً",
@@ -414,7 +414,7 @@
       "word": "الضّانَ",
       "head": "ضَأن",
       "root": "ض أ ن",
-      "meaning": "Sheep. The glottal stop of the usual Arabic form is eased to a long vowel here, also the spelling in Qassab."
+      "meaning": "Sheep. This form of the Arabic word drops the glottal stop in the usual da’n."
     },
     "26.2.4": {
       "word": "سودا",

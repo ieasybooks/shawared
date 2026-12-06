@@ -60,3 +60,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 36.2 · 339.84 s | «واعلمه» → «واعلم» | Cohere gives «واعلم اني استجدت العوض». Retained «وَأَعلِمهُ أَنّي اِستَجَدتُ العِوَض». |
 | 39.1 · 364.10 s | «الجني» → «الجنب» | Cohere recovers the edited words. |
 | 40.2 · 378.56 s | «الربض» → «الرباط» | Cohere recovers the edited words. |
+
+### The quarrel with Abu Amir
+
+The heading to no. 76 identifies «الوزير ابن عبدوس» and Wallada. Page 95 glosses «الشرى: موضع تكثر فيه الأسد», «الحفض: الجمل الضعيف» and gives «مكر به أو خدع» for ريغ, beside the possible sense of seeking an undertaking. Page 96 reads «منزعي: سهمي». On p. 97 the verse itself gives the landings as the subject, «ترع ضاحكتها فرض», and the note on العرض calls it «الوصف الزائل المتبدل». Page 98 glosses the second command of 31, «سيّم: اترك», after the call to apologise. Page 99 glosses the final noun «مربض ومأوى الغنم». The sheepfold brings the sting out of «يا سيدي» alongside the possible household sense. [Printed diwan, pp. 95–99](https://archive.org/details/20191018_20191018_2330/page/n94/mode/1up) · [p. 98](https://archive.org/details/20191018_20191018_2330/page/n97/mode/1up) · [p. 99](https://archive.org/details/20191018_20191018_2330/page/n98/mode/1up)
+
+At 2.2 p. 95 prints «يد البغيِ». The second noun completes the genitive construction. The coordinator approved the kasra for the verse text. The word has no card. [Printed p. 95](https://archive.org/details/20191018_20191018_2330/page/n94/mode/1up)

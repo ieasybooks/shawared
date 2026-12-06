@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "His Tears Would Do Nothing but Flow",
-  "intro": "Abu Firas starts by watering a deserted campsite with tears, then recounts a campaign he fought with his cousin Sayf al-Dawla. Ibn Khalawayh's account places the killing of al-Sabbah, Sayf al-Dawla's official at Qinnasrin, before the expedition and puts Abu Firas at the head of a detachment. Sami al-Dahhan dates the campaign to Safar 344 AH (May 955 CE). The poem follows roads and waterholes to the tribes' submission, the prince's pardon and the poet's claim to a share in the victory.",
+  "intro": "Abu Firas al-Hamdani begins in tears at the deserted camp of people he loved. Then he speaks for the men who rode with his cousin Sayf al-Dawla. Ibn Khalawayh says the campaign followed the killing of al-Sabbah, the prince’s official at Qinnasrin, and that Abu Firas led part of the army. The poet praises the pardon the prince granted and closes by claiming his own part in the fighting.",
   "abyat": {
     "1": {
       "translation": [
         "His tears would do nothing but flow,",
         "the fire within his ribs nothing but blaze."
       ],
-      "sharh": "The lover first appears in the third person. Tears and fire seem to have wills of their own, each insisting on the one thing it can do."
+      "sharh": "He speaks of the lover in the third person at first. Neither the tears nor the fire in his chest will do his bidding and subside."
     },
     "2": {
       "translation": [
@@ -25,14 +25,14 @@
         "I have spared no effort questioning a dwelling,",
         "but when I asked, it gave no answer."
       ],
-      "sharh": "In an old opening convention, the traveller addresses an abandoned dwelling. His insistence that he has asked often enough makes its silence feel final."
+      "sharh": "He has asked the deserted camp about its people as often as he can. It has never answered him."
     },
     "4": {
       "translation": [
         "I saw grey hair gleam and welcomed it.",
         "I bade folly and youth goodbye."
       ],
-      "sharh": "Grey hair arrives like a guest who can be greeted. The same greeting dismisses both youth and the behaviour he associates with it."
+      "sharh": "He greets his first grey hair as he would a guest. In the same breath he takes leave of his youth and its follies."
     },
     "5": {
       "translation": [
@@ -46,12 +46,12 @@
         "They sent me a caravan made of cold refusals",
         "and gave it cares to ride."
       ],
-      "sharh": "In this recitation the women's refusals are the riders and his cares are their mounts. The two Arabic words for caravan and mounts are very close in sound."
+      "sharh": "In the wording heard here, the women send their cold refusals riding on his cares. The two critical editions reverse the image, with cares for riders and refusals for mounts."
     },
     "7": {
       "translation": [
-        "Have you seen anyone whose neighbour is safer than ours,",
-        "whose lands are better defended or greener?"
+        "Have you not seen how safe a neighbour is among us,",
+        "how well defended and rich in pasture our land is?"
       ],
       "sharh": "The solitary lover begins to speak as one of a people. Their standing is measured by what a newcomer to their territory can count on."
     },
@@ -60,14 +60,14 @@
         "Ours is the mountain overlooking Nizar.",
         "We occupy its heights and plateaux."
       ],
-      "sharh": "Prestige takes the physical shape of a mountain. Nizar represents the wider Arab kin group over which the speaker claims the high ground."
+      "sharh": "His people’s standing becomes a mountain looking down on all Nizar. He claims its high ground for his own people."
     },
     "9": {
       "translation": [
         "All people give us precedence, without exception.",
         "They praise our merits without favouritism."
       ],
-      "sharh": "He claims a judgement endorsed by everyone and bought from no one. Two similar-sounding final verbs distinguish making an exception from showing a favourite undue regard."
+      "sharh": "He claims everyone ranks his people first and gives them their due. Two words that sound almost alike rule out making exceptions and showing favour."
     },
     "10": {
       "translation": [
@@ -88,7 +88,7 @@
         "We gave them the wealth that sustained them.",
         "When they did wrong, we gave them spears."
       ],
-      "sharh": "The same verb governs both gifts. A small change of sound turns the wealth they lived on into the spears with which they are met."
+      "sharh": "The word for what they gave Ka'b to live on sounds close to the word for spears. He calls both gifts, even when he means that his men went to war with Ka'b."
     },
     "13": {
       "translation": [
@@ -102,21 +102,21 @@
         "We are his spearheads when he meets the thrust of spears,",
         "his blades when he meets the stroke of swords."
       ],
-      "sharh": "The unstated “we” still comes from the preceding line. The men become different parts of their commander's equipment as the fighting changes."
+      "sharh": "His men are the prince’s spearheads or his blades as he needs them. Hindawi’s note also allows the two halves to describe the same weapons, with his spearheads serving as swords."
     },
     "15": {
       "translation": [
         "He called us with the spearpoints held out,",
         "and at his summons we were the answer."
       ],
-      "sharh": "Their answer to the call consists in appearing. With the spearpoints already extended, no spoken reply is required."
+      "sharh": "The prince calls. His men need say nothing, since their appearing at his side is itself the answer."
     },
     "16": {
       "translation": [
         "We are men he fashioned. Our maker excels, so we excel.",
         "A planting thrives because its planter is good."
       ],
-      "sharh": "A patron's protégés were called his “works”. The next half turns something made by hand into something grown, and gives the credit to the same man."
+      "sharh": "He credits their worth to the man who brought them on. A fine planting reflects well on its planter, just as these men reflect well on the prince."
     },
     "17": {
       "translation": [
@@ -137,21 +137,21 @@
         "They passed al-Badiyya thirsty,",
         "eyeing a mirage where there was no mirage."
       ],
-      "sharh": "Even a mirage would give the thirsty animals something to look towards. His final denial takes away that faintest promise of water."
+      "sharh": "The thirsty animals strain to see even the glimmer that might fool them into thinking there is water. The horizon gives them nothing."
     },
     "20": {
       "translation": [
         "They crossed Masij when night was a child",
         "and reached Salamiyya when it had gone grey."
       ],
-      "sharh": "Two place names mark the distance and a whole human lifetime measures the night. Dawn goes grey like the poet at the start."
+      "sharh": "Night is a child when the mounts set out. By the time they reach Salamiyya the first light of dawn has turned it grey."
     },
     "21": {
       "translation": [
-        "They noticed the mounts only at their steady pace,",
-        "clamouring just short of a full charge."
+        "They only noticed the horses as they drew near,",
+        "clamouring together just short of a gallop."
       ],
-      "sharh": "The opponents become aware of the mounts only when they can hear them together. The old gloss locates their pace just below a full run."
+      "sharh": "The first the men know of the horses is their clamour as they approach, already moving close to a gallop."
     },
     "22": {
       "translation": [
@@ -165,7 +165,7 @@
         "They called to one another. From every pass came",
         "swift horses picked out for the occasion."
       ],
-      "sharh": "The cry brings animals out of separate passes. Calling them chosen runners gives the gathering force a quality as well as a size."
+      "sharh": "At the cry, swift horses appear from the passes. These are the mounts picked out for the occasion."
     },
     "24": {
       "translation": [
@@ -179,7 +179,7 @@
         "Their men were nothing to us but captives,",
         "their possessions nothing but spoils."
       ],
-      "sharh": "The pronoun changes with the reckoning. The men who came with the enemy chief count as prisoners and the property they brought as booty."
+      "sharh": "Nada’s forces have just filled whole ravines. In the victor’s reckoning their numbers now mean so many prisoners and so much plunder."
     },
     "26": {
       "translation": [
@@ -200,7 +200,7 @@
         "When the battle grew fierce, it was we",
         "who had the stronger claws and sharper fang,"
       ],
-      "sharh": "The angry lions seen rising at their commander's call now have claws and a fang. The sentence holds open for the next line's claims."
+      "sharh": "The men who sprang up like angry lions at their commander’s call now claim the stronger claws and sharper fangs."
     },
     "29": {
       "translation": [
@@ -235,7 +235,7 @@
         "They veered from al-Ghuwayr and went on",
         "to the springs of Tadmur and al-Jibab."
       ],
-      "sharh": "The mounts have at last reached actual springs. In the recited sequence this line comes after the two that describe a shower of spears and the crossing of open country."
+      "sharh": "The mounts leave al-Ghuwayr and at last drink at the springs of Tadmur. Earlier they had passed a waterhole by despite their thirst."
     },
     "34": {
       "translation": [
@@ -249,12 +249,12 @@
         "They crossed al-Sahsahan with long, quick strides,",
         "carrying us through the open waste."
       ],
-      "sharh": "The mounts carry their riders through a place whose name itself suggests level ground. The two words for striding make their pace palpable."
+      "sharh": "The mounts take one long stride after another across open country. In each half the sound of the verb comes again, like a repeated footfall."
     },
     "36": {
       "translation": [
-        "At al-Samawa we entertained, from the men of Uqayl,",
-        "wild beasts of the land and hungry birds."
+        "At al-Samawa we made a feast of Uqayl’s dead",
+        "for the beasts of the earth and the hungry birds."
       ],
       "sharh": "The language belongs to feeding guests. The unsettling turn is to identify the guests as scavengers and their meal as Uqayl's dead."
     },
@@ -263,7 +263,7 @@
         "For al-Sabbah, and al-Sabbah was a bondsman,",
         "we killed the choicest of their chosen men."
       ],
-      "sharh": "Al-Sabbah's killing helped provoke the campaign. The speaker's pointed contrast of a bondsman and the enemy's elite measures retaliation in the status terms of his own society."
+      "sharh": "Al-Sabbah was the prince’s official, whose killing the expedition avenged. Abu Firas calls him an enslaved man and sets his social rank against that of the enemy leaders killed in return."
     },
     "38": {
       "translation": [
@@ -277,7 +277,7 @@
         "Against Abu Bakr old grudges found satisfaction,",
         "and al-Dibab brought grudges into the open there."
       ],
-      "sharh": "Abu Bakr is a tribal name in this setting. The near repetition in the next half sets a proper name beside an old word for a grudge, suggesting older enmities surfacing again."
+      "sharh": "In this wording Abu Bakr is the group against whom old scores are settled. Another version makes Banu Bakr the ones taking revenge. The second half plays on al-Dibab and a word that can mean grudges or sword-edges."
     },
     "40": {
       "translation": [
@@ -319,7 +319,7 @@
         "He had other courses open, yet honour",
         "makes him fear being feared."
       ],
-      "sharh": "The same verb changes voice, from fearing to being feared. The warrior has room to withdraw, yet even the prospect of frightening an opponent out of a meeting troubles his pride."
+      "sharh": "The rider has other courses open to him. Pride puts him in a strange position where what he fears is being feared himself."
     },
     "46": {
       "translation": [
@@ -333,7 +333,7 @@
         "When they were certain no relief would come,",
         "they called on him for help, and he answered."
       ],
-      "sharh": "Their last possible helper is the man whose forces brought them to this point. His response changes the action from combat to negotiation."
+      "sharh": "When the defeated men can see no one else to help, they turn to the very prince they fought. He hears their appeal."
     },
     "48": {
       "translation": [
@@ -361,7 +361,7 @@
         "Their homes, we wrested them away by force.",
         "Their lands, we took them by force."
       ],
-      "sharh": "Each half puts the property first, then doubles down on the act of taking it. The pardon stands beside a plain statement of how the victors obtained control."
+      "sharh": "After the prince’s pardon, Abu Firas reminds the listener that the land was taken by force. Each half repeats its word for seizing it."
     },
     "52": {
       "translation": [
@@ -389,7 +389,7 @@
         "Did you not know, and a man like you speaks truly,",
         "that I would send it up like a shooting star?"
       ],
-      "sharh": "He asks his hearer to vouch for his own part in kindling the conflict. The streak of fire at the close belongs to the man whose inward fire opened the poem."
+      "sharh": "He ends by asking his hearer to speak for him as a witness. The claim he wants confirmed is his own part in setting the war ablaze."
     }
   },
   "words": {
@@ -397,7 +397,7 @@
       "word": "عَبَراتُهُ",
       "head": "عَبرَة",
       "root": "ع ب ر",
-      "meaning": "A tear shed in grief."
+      "meaning": "His tears, shed in grief."
     },
     "1.2.2": {
       "word": "ضُلوعِهِ",
@@ -486,7 +486,7 @@
       "word": "حَلَلنا",
       "head": "حَلَّ",
       "root": "ح ل ل",
-      "meaning": "To settle in a place. One isolated transcription suggests ‘allalna, “we consoled”, and the clip scores better with that word. Both continuous passes, the card and the two critical editions give “we settled”, which fits the uplands and hills."
+      "meaning": "We settled. The high ground where his people settle represents the rank he claims for them."
     },
     "8.2.2": {
       "word": "النَّجدَ",
@@ -587,7 +587,7 @@
     "18.1.5": {
       "word": "مَعاناً",
       "head": "مَعان",
-      "meaning": "Ma'an, identified in Ibn Khalawayh's route gloss between Masih and Tall Ma'an."
+      "meaning": "Ma'an, a town on this journey. Ibn Khalawayh locates it in relation to al-Khiyar and Tall Masih."
     },
     "18.2.2": {
       "word": "الصُّبَيرَةَ",
@@ -613,7 +613,7 @@
     "20.1.2": {
       "word": "بِماسِجٍ",
       "head": "ماسِج",
-      "meaning": "Masij, a place on the route. The reciter's card also gives Masih, the spelling in both critical editions."
+      "meaning": "Masij is the place they cross at the start of the night. Both critical editions spell the name Masih."
     },
     "20.2.3": {
       "word": "سَلَمِيَّةَ",
@@ -635,7 +635,7 @@
       "word": "تَصطَخِبُ",
       "head": "اِصطَخَبَ",
       "root": "ص خ ب",
-      "meaning": "To clamour, with many voices or noises mixed together."
+      "meaning": "They clamour, their sounds rising and mingling."
     },
     "22.1.1": {
       "word": "تَناهَبنَ",
@@ -856,7 +856,7 @@
     "39.2.2": {
       "word": "الضِّبابُ",
       "head": "الضِّباب",
-      "meaning": "Al-Dibab, treated as a place by the recording's gloss. The same name is used of a tribe, and the line has several transmitted forms."
+      "meaning": "Al-Dibab can name a place or a tribe. The gloss accompanying this recitation takes it as a place. The next use of the sound gives it a different meaning."
     },
     "39.2.4": {
       "word": "ضِبابا",
@@ -873,7 +873,7 @@
       "word": "وَشَرَّدنا",
       "head": "شَرَّدَ",
       "root": "ش ر د",
-      "meaning": "To scatter or drive away. Both isolated transcriptions suggest a j sound in place of d, and the continuous passes disagree. The printed d and the card give the verb that describes driving Tayyi’ towards the Golan."
+      "meaning": "We scattered or drove away. The middle consonant is indistinct in the recitation. Both critical editions give sharradna."
     },
     "41.1.3": {
       "word": "الجَولانِ",
@@ -928,13 +928,13 @@
       "word": "هُمامٌ",
       "head": "هُمام",
       "root": "ه م م",
-      "meaning": "A man of courage and resolution, here Sayf al-Dawla. The isolated sound barely distinguishes humam from imam, “leader”. Both continuous transcriptions give humam, as do the diwans."
+      "meaning": "A bold and resolute leader. This is Sayf al-Dawla, who gives the order in the first half."
     },
     "47.1.5": {
       "word": "غِياثٌ",
       "head": "غِياث",
       "root": "غ و ث",
-      "meaning": "Relief or rescue. The printed editions and the card give the nominative, with “available to them” understood. The pause leaves the case ending uncertain."
+      "meaning": "Help, or someone who can bring it. The men believe there is no one left to help them. The case ending is indistinct at the pause."
     },
     "47.2.2": {
       "word": "لِلمَغوثَةِ",

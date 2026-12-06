@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "My Longing Travels with the Yemeni Riders",
-  "intro": "The Hamasa tradition places Ja'far ibn Ulba in prison in Mecca when he made these verses. His love rides away with the caravan, but the image of the woman travels the other way and reaches him behind a locked door. Abu Tammam chose six verses for the martial opening section of his Hamasa. Al-Marzuqi explains their place there by the prisoner’s composure in the face of death.",
+  "intro": "The Hamasa attributes these verses to Ja'far ibn Ulba al-Harithi. In the account preserved with his poems, he speaks from prison in Mecca. His love travels with the riders towards Yemen, while his beloved’s image makes the journey back to his cell. Eight of the nine collected verses are sung here.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,21 +18,21 @@
         "I marvel at her night journey, at how she found her way",
         "to me, with the prison door locked against me."
       ],
-      "sharh": "Her dream-image has accomplished the journey in a single night. He speaks of the visitor as flesh and blood, which makes the locked door a genuine puzzle to him."
+      "sharh": "Her image comes to him at night. He speaks as if the woman herself had found him, and marvels that even a locked prison door could let her through."
     },
     "3": {
       "translation": [
-        "She called and greeted me, then rose and said goodbye.",
+        "She came by and greeted me, then rose to say goodbye.",
         "As she turned away, my life almost went out with her."
       ],
-      "sharh": "Four quick actions give them scarcely a moment together. The near escape of his own life answers the spectre’s easy passage out of prison."
+      "sharh": "She comes, greets him, rises and says goodbye. As she turns away, he feels as if his life might go with her."
     },
     "4": {
       "translation": [
         "Before she left, I had come to wish",
         "the blood inside my heart would choke me."
       ],
-      "sharh": "The blood that sustains him becomes the thing on which he wishes to choke. Ibn Dawud also gives this line in a different poem about a night visit, without naming its poet."
+      "sharh": "Even before the vision leaves, his longing is so painful that he wishes to choke on his own heart’s blood. Ibn Dawud also quotes this line without naming the poet."
     },
     "5": {
       "translation": [
@@ -46,21 +46,21 @@
         "Or that your threats can shake me,",
         "or that I am awkward walking in fetters."
       ],
-      "sharh": "The address broadens into a plural. His answer to intimidation comes down to an observable detail, the steadiness of his steps even when his ankles are fettered."
+      "sharh": "Threats cannot shake him. Anyone watching him walk in fetters could see how steady his steps are. For al-Marzuqi, that composure helps explain why this love poem belongs in the martial section of the Hamasa."
     },
     "7": {
       "translation": [
         "How could I, with a keen-edged sword inside me",
         "that bites into men’s heads and splits them?"
       ],
-      "sharh": "He can still picture the sword in action though it exists now within him. Its bite gives a physical form to the courage he claims."
+      "sharh": "In this telling his courage takes the form of a keen sword within him. The Book of Songs pictures him with the sword in his hand."
     },
     "8": {
       "translation": [
         "But a longing for you came over me,",
         "just as it used to when I was free."
       ],
-      "sharh": "The feeling follows him across the prison threshold. The final word, “free”, returns to the opening picture of the body in bonds."
+      "sharh": "What shook him was the longing he knew when he was free. Another version gives him a wasting sickness brought on by love."
     }
   },
   "words": {
@@ -73,7 +73,7 @@
     "1.1.4": {
       "word": "اليَمانينَ",
       "head": "يَمانٍ",
-      "meaning": "Yamanin, Yemenis or people travelling from their country."
+      "meaning": "Yemenis. The commentators have the riders heading towards Yemen."
     },
     "1.1.5": {
       "word": "مُصعِدٌ",
@@ -103,7 +103,7 @@
       "word": "أَلَمَّت",
       "head": "أَلَمَّ",
       "root": "ل م م",
-      "meaning": "Paid a brief visit."
+      "meaning": "Paid a brief visit. Al-Marzuqi also gives “she came to us”."
     },
     "3.2.5": {
       "word": "تَزهَقُ",
@@ -175,7 +175,7 @@
       "word": "صَبابَةٌ",
       "head": "صَبابَة",
       "root": "ص ب ب",
-      "meaning": "The tender, aching longing of a lover."
+      "meaning": "Tender longing. Ibn Dawud’s version has a wasting illness."
     }
   }
 }

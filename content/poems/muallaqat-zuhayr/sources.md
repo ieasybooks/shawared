@@ -152,3 +152,7 @@ The scoped content check passes. Its remaining notices concern the two conventio
 Additional biographical reference for the Umm Awfa note: Abd Allah Abd al-Jabbar, [*Qissat al-adab fi al-Hijaz*, p. 476](https://shamela.ws/book/7454/469), which identifies her as Zuhayr’s wife and records their separation.
 
 The local typesetting proof was inspected at 390 px and 760 px widths using the app’s Amiri font and generated kashida plan. All 26 flagged wide-space halves remain on one line, with no colliding words or clipped marks. These are typography proofs, not native-device playback tests.
+
+### Reading the poem
+
+Al-Tabrizi p. 114 glosses the instalments «يغرمها من لم يجرم ذنباً» and records a named stallion or a mark on a fine camel’s ear for «المزنّم». The multiplication of disaster in 30 joins the grinding mill to a she-camel pregnant again too soon (p. 117). At 42 the two peacemakers are the subject of this text; the commentary has a singular verb referring to their spears. At 61 p. 126 also has «يسترحل الناس نفسه», the man who lets others ride him like a mount. [Al-Tabrizi, pp. 112–114](https://shamela.ws/book/37488/113) · [pp. 116–117](https://shamela.ws/book/37488/116) · [pp. 123–124](https://shamela.ws/book/37488/122) · [p. 126](https://shamela.ws/book/37488/125)

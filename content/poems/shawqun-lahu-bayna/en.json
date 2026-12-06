@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Longing has a whisper among my ribs",
-  "intro": "Hasan Kamil al-Sayrafi tentatively dates this reproach to Ali ibn Yahya al-Munajjim to 233 AH (847–848 CE), when al-Buhturi hoped Ali would remind al-Fath ibn Khaqan of a promised introduction to al-Mutawakkil. Restless longing leads into a complaint about Baghdad’s cold reception and an appointment long overdue. The poet asserts his achievement, offers his poems and announces his departure. Poetry becomes both his claim to recognition and a gift that will remain after he leaves.",
+  "intro": "Ali ibn Yahya gave al-Buhturi an appointment for a Thursday. Five more Thursdays have gone by. Al-Sayrafi tentatively dates the poem to 233 AH and suggests that Ali was to remind al-Fath ibn Khaqan of a promised introduction to the caliph. The poet sends his reproach with poems he escorts like brides. They will stay when he goes.",
   "abyat": {
     "1": {
       "sharh": "Longing stirs within him, and recollection brings anxious thoughts. The unsettled opening prepares for his decision to leave a city where his hopes have failed.",
@@ -23,8 +23,8 @@
     "3": {
       "sharh": "Baghdad, famed for company and sociability, has made its guest feel a stranger. The city becomes responsible for the coldness of its inhabitants.",
       "translation": [
-        "Baghdad was unjust when she grew estranged",
-        "from her guest, though hers is a welcoming home."
+        "Baghdad has wronged her guest, leaving him lonely",
+        "in a city made for company."
       ]
     },
     "4": {
@@ -42,14 +42,14 @@
       ]
     },
     "6": {
-      "sharh": "The fifth Thursday since the appointed Thursday has now passed. This precise count turns disappointment into a charge of prolonged neglect.",
+      "sharh": "He remembers the day Ali named and can count the Thursdays since. Five have come and gone while he waits.",
       "translation": [
-        "You promised me Thursday, and now has passed",
-        "the fifth Thursday since your appointed day."
+        "You gave me an appointment for a Thursday.",
+        "Five more Thursdays have gone by since then."
       ]
     },
     "7": {
-      "sharh": "He asks Ali to carry his complaint to the emir, first praising the ruler’s power to brighten adversity. The flattering moon image prepares the sharper address that follows.",
+      "sharh": "Ali is to carry the message to the emir, probably al-Fath. First comes the compliment of a moon that makes the days smile. Then comes the complaint that lesser men have been advanced ahead of him.",
       "translation": [
         "Tell the emir, for he is the moon",
         "that made the days smile when they frowned:"
@@ -63,7 +63,7 @@
       ]
     },
     "9": {
-      "sharh": "Neglect has humiliated him and given his jealous rivals grounds to gloat. The lost reward matters also because it changes his standing among other poets.",
+      "sharh": "The very men who envied his standing and competed with him can now gloat over him. Their delight is what makes the humiliation sting.",
       "translation": [
         "You humbled me until you made them gloat—",
         "those among them who envied and rivalled me."
@@ -84,17 +84,17 @@
       ]
     },
     "12": {
-      "sharh": "He offers his finest poems like brides conducted to their new home. Even after reproach and self-assertion, the verse remains a gift to its recipient.",
+      "sharh": "He conducts his loveliest poems to their new home in a bridal procession. They have reached the house where they will stay just as their maker is ready to leave.",
       "translation": [
-        "These verses—I have escorted their lovely ones,",
-        "offered to you as though they were brides."
+        "These are my poems. I have escorted the loveliest of them",
+        "to be given to you like brides."
       ]
     },
     "13": {
       "sharh": "He leaves but dedicates the poems to the patron’s glory. The farewell separates his departing person from the praise that remains, preserving a bond despite disappointment.",
       "translation": [
-        "Safety and peace be yours. I am",
-        "leaving; they remain pledged to your glory."
+        "Be safe, and peace be with you. I am leaving.",
+        "My poems stay, dedicated to your glory."
       ]
     }
   },
@@ -115,7 +115,7 @@
       "word": "في الصَّدرِ",
       "head": "الصَّدر",
       "root": "ص د ر",
-      "meaning": "Within the breast. The performance and studio card have “in the breast”; both editions have “for the breast”. Both readings fit the metre and convey similar inward disturbance."
+      "meaning": "In the breast, where the thoughts keep stirring. The print has “for the breast,” making the troubled thoughts its lot."
     },
     "1.2.5": {
       "word": "وَساوِسُ",
@@ -144,7 +144,7 @@
     "3.1.3": {
       "word": "بَغدادُ",
       "head": "بَغداد",
-      "meaning": "Baghdad: the Abbasid capital and a centre of learning and poetry. The city stands for the people who have failed him."
+      "meaning": "The city where the poet has come as a guest. He makes Baghdad herself answer for her people’s cold reception."
     },
     "3.2.1": {
       "word": "لِنَزيلِها",
@@ -171,7 +171,7 @@
     "5.1.1": {
       "word": "أَعَلِيُّ",
       "head": "عَلِيّ",
-      "meaning": "Ali: Ali ibn Yahya al-Munajjim, a companion at al-Mutawakkil’s court. Al-Sayrafi identifies him as the intermediary the poet approached for help with al-Fath ibn Khaqan."
+      "meaning": "Ali ibn Yahya al-Munajjim, a companion of al-Mutawakkil. He looked after al-Fath ibn Khaqan’s library."
     },
     "5.2.4": {
       "word": "آيِسُ",
@@ -207,7 +207,7 @@
       "word": "غايَتي",
       "head": "غايَة",
       "root": "غ ي ي",
-      "meaning": "My goal or level of achievement. Both editions and the studio card have the first-person ending; the two clipped transcriptions shorten it, and independent phonetic decoding does not settle its vowel length."
+      "meaning": "My goal, the level the poet says he has reached while the men favoured at court still lag behind."
     },
     "9.1.1": {
       "word": "وَأَذَلتَني",
@@ -225,7 +225,7 @@
       "word": "يَحسُدُ",
       "head": "حَسَدَ",
       "root": "ح س د",
-      "meaning": "Envied another’s standing. The text follows the performance and Cairo edition; al-Sayrafi’s main text instead has yuhmadu, “was praised”."
+      "meaning": "Envies his standing and wants him to lose it. The once-envious rivals now have cause to gloat."
     },
     "10.1.4-5": {
       "word": "غَيرَ مُدافَعٍ",

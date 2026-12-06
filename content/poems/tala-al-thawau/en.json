@@ -25,7 +25,7 @@
         "After its people left, the storms played with us,",
         "the winds that bury tracks and every dark cloud pouring rain."
       ],
-      "sharh": "The sung pronoun brings the speaker into the scene. Dust from the wind and rain from the clouds efface the abandoned dwelling."
+      "sharh": "The storms work on those left behind as wind and rain wear away the camp. The diwan reads “played with it”, making the abandoned dwelling itself their plaything."
     },
     "4": {
       "translation": [
@@ -46,7 +46,7 @@
         "When I heard Murra's call as he cried out,",
         "and the calls of Abs and Muhallil amid the uproar,"
       ],
-      "sharh": "The unanswered questions at the camp give way to cries that bring an immediate response in battle."
+      "sharh": "He hears his people calling in battle. In the next line he calls back to Abs."
     },
     "7": {
       "translation": [
@@ -60,7 +60,7 @@
         "until they overcame the house of Awf by force,",
         "with Mashrafi swords and supple spear shafts."
       ],
-      "sharh": "The named adversary gives the boast a definite object. The spear shafts are described as supple even after seasoning."
+      "sharh": "The riders of Abs answer him so decisively that the house of Awf falls to them."
     },
     "9": {
       "translation": [
@@ -107,9 +107,9 @@
     "15": {
       "translation": [
         "when I do not outrun my horsemen in the narrow place",
-        "or leave things to the foremost riders."
+        "or leave the first troop in someone else’s charge."
       ],
-      "sharh": "Neither the press of the field nor the presence of an advance party relieves him of his share of danger."
+      "sharh": "When the riders are in a tight spot, he will neither race ahead to save himself nor leave someone else in charge of the leading troop."
     },
     "16": {
       "translation": [
@@ -130,7 +130,7 @@
         "I answered her that death is a watering place",
         "and I must drink the cup of that spring."
       ],
-      "sharh": "A waterhole is something a traveller must reach. The familiar image makes death inevitable even on the safest journey."
+      "sharh": "Everyone on the road must stop at this watering place. He tells her he too will have to drink there."
     },
     "19": {
       "translation": [
@@ -155,10 +155,10 @@
     },
     "22": {
       "translation": [
-        "When I take on a hateful ordeal I never say,",
+        "When I am driven to face what I dread, I never say",
         "once it is over, “I wish I had not done it.”"
       ],
-      "sharh": "The test in the last line comes after the danger. He can look back on his choice without wishing it undone."
+      "sharh": "When circumstances force him into danger, he acts. Afterwards he can look back without regret."
     }
   },
   "words": {
@@ -188,7 +188,7 @@
     "3.1.2": {
       "word": "بِنا",
       "head": "بِنا",
-      "meaning": "“With us” in the performance. The printed diwan has bihā, “with it”, referring to the deserted dwelling."
+      "meaning": "“With us” in the performance. The printed diwan has biha (بها), “with it”, referring to the deserted dwelling."
     },
     "3.1.5": {
       "word": "أَنيسِها",
@@ -357,6 +357,12 @@
       "head": "كَريهَة",
       "root": "ك ر ه",
       "meaning": "An ordeal, often a battle."
+    },
+    "15.2.2": {
+      "word": "أُوَكِّلُ",
+      "head": "وَكَّل",
+      "root": "و ك ل",
+      "meaning": "I put someone else in charge. The performer and Ibn Tabataba give this active form. Tammas prints the passive and takes it to mean that the rider stays behind to protect his companions."
     }
   }
 }

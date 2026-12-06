@@ -89,3 +89,7 @@ Larger scores are better. These are equal-word-count comparisons; close margins 
 | 21.1 | 174.28–175.28 | مُعَوَّدَةٌ -12.41; مُعَوَّدَةً -12.41 |
 | 23.1 | 192.86–193.64 | الرَّيّانِ -22.13; الدَّيّانِ -25.49 |
 | 20.1 | 167.16–169.06 | كُلِّ شَرقٍ وَمَغرِبٍ -29.41; كُلِّ غَربٍ وَمَشرِقٍ -48.06 |
+
+## Bilingual editorial review
+
+Al-Marzuqi puts al-Harithi first at p. 82. Al-Tabrizi heads the poem with al-Samaw’al and specifically assigns the pivot verse to al-Harithi. At 3 the woman’s «قليل عديدنا» draws «إن الكرام قليل». The text makes a protected guest and a night visitor tests of that claim. At 12 al-Marzuqi allows both «السيوف كلها» and «مضارب السيوف». At 17 his «قؤول … فعول» pairs repeated speech and action. At 23 Al Yasin, supplement p. 51 n. 5, records «بني الريان» from al-Mustatraf alongside «بني الديان» in his own text. Both reading and attribution are visible to the listener. [Al-Marzuqi, p. 82](https://shamela.ws/book/26536/64) · [p. 84](https://shamela.ws/book/26536/66) · [p. 88](https://shamela.ws/book/26536/70) · [p. 90](https://shamela.ws/book/26536/72) · [Al-Tabrizi, I, p. 31](https://shamela.ws/book/6907/30) · [Diwan supplement, p. 51](https://archive.org/details/1955_20220326/page/n67/mode/1up)

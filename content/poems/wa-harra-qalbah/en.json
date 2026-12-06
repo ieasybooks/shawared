@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "My burning heart, and his so cold",
-  "intro": "Ibn al-Iflili places this poem at Sayf al-Dawla’s court after repeated slights against al-Mutanabbi when his praise was slow to arrive. Praise gives way to a demand for justice, declarations of poetic and martial distinction, and a threat to leave, before the close insists that reproach is an expression of love. Osama al-Nahari performs thirty-eight bayts, including ‘Those gathered in our assembly will know’, quoted in al-Badi'i’s account but absent from the thirty-seven-bayt sequences in al-Wahidi, Mu'jiz Ahmad and Ibn al-Iflili. This edition follows the performed wording and explains significant differences from those commentaries in the word notes.",
+  "intro": "Ibn al-Iflili says that when al-Mutanabbi was slow to praise Sayf al-Dawla, other men at court took digs at him. He answers in front of the prince, the very man he must ask to judge a complaint against himself. The reciter includes “Those gathered in our assembly will know,” a verse al-Badi'i quotes in his account of the meeting. The poet threatens to leave, then returns to the affection that made him speak.",
   "abyat": {
     "1": {
       "translation": [
@@ -43,8 +43,8 @@
     },
     "6": {
       "translation": [
-        "The enemy you sought escaping you is victory;",
-        "within it grief, and within that grief blessings."
+        "The flight of the enemy you pursued is a victory",
+        "that holds a regret, and the regret itself holds blessings."
       ],
       "sharh": "An enemy’s flight proves the prince’s power, even as it frustrates his wish to capture or kill him. The frustration also contains a benefit: victory without the dangers and expense of fighting."
     },
@@ -88,7 +88,7 @@
         "Most just of men, except in dealing with me,",
         "you are my dispute, my opponent and my judge."
       ],
-      "sharh": "The compliment turns into a charge. Sayf al-Dawla controls the very judgement that al-Mutanabbi seeks against him, so the appeal must ask the prince to rule against his own conduct."
+      "sharh": "His complaint is about Sayf al-Dawla, yet the only man who can hear it is Sayf al-Dawla. He asks the prince to judge his own treatment of a friend."
     },
     "13": {
       "translation": [
@@ -242,7 +242,7 @@
         "When you leave people who could have kept you,",
         "they are the ones who depart."
       ],
-      "sharh": "Physical movement and moral responsibility are separated. Those who could have sustained the relationship but failed to do so are its true deserters."
+      "sharh": "These people could have treated him well enough to keep him. When they drive him away, he counts them as the ones who left."
     },
     "35": {
       "translation": [
@@ -267,10 +267,10 @@
     },
     "38": {
       "translation": [
-        "This is your rebuke, yet it is love;",
-        "it holds pearls, though they are words."
+        "This is my reproach to you, yet it is love.",
+        "It holds pearls, though they are words."
       ],
-      "sharh": "He asks the prince to read affection beneath the reproach. Calling the words pearls also maintains the claim to exceptional poetic worth with which he has defended himself."
+      "sharh": "The reproach comes from the poet and is meant for the prince. He has given Sayf al-Dawla words as precious to him as pearls."
     }
   },
   "words": {
@@ -829,7 +829,7 @@
       "word": "رَعَيتُم",
       "head": "رَعى",
       "root": "ر ع ي",
-      "meaning": "Honoured the obligations of acquaintance. The editions, both continuous transcripts and the widened clip support this reading; the narrow clip gives “you saw”, and the close acoustic scores do not independently settle the medial consonant."
+      "meaning": "Honoured the bond of a long acquaintance."
     }
   }
 }

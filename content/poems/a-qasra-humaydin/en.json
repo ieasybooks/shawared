@@ -3,43 +3,43 @@
   "source": {
     "name": "Al-Buhturi's Diwan, al-Sayrafi and al-Barquqi editions"
   },
-  "title": "O palace of Humayd, no solace for the grieving lover",
-  "intro": "Al-Buhturi mourns members of the family of Humayd al-Tusi, addressing their emptied palace and tracing their widely scattered graves. Praise of their courage and generosity leads to a closing elegy for Abu Muslim, whose death is associated with the exhaustion of a lifetime at war. Al-Sayrafi tentatively dates the poem to late 222 AH (837 CE) or shortly afterwards, while recording differences among manuscript headings about the men commemorated. Osama al-Nahari performs all forty bayts in the order shared by the two editions; the notes explain differences in text and pronunciation.",
+  "title": "O palace of Humayd, there is no comfort for one who loves",
+  "intro": "Al-Buhturi addresses Humayd al-Tusi’s palace as if it too received the news each time someone died. He traces the graves of Humayd’s family from the heights of al-Badhdh to Mosul and al-Qatul. In the closing lines he speaks to Abu Muslim himself and remembers the smile with which he gave.",
   "abyat": {
     "1": {
       "translation": [
-        "O palace of Humayd, no solace for the grieving lover,",
-        "no end to tears, even tears of blood."
+        "O palace of Humayd, there is no comfort for one who loves,",
+        "no end to tears, even if they flow as blood."
       ],
-      "sharh": "He addresses Humayd's palace as a bereaved survivor. The opening means “O palace”, not “Stop, Humayd”: the emptied building gives the family's losses a visible home."
+      "sharh": "He speaks to the palace as someone who has lost loved ones. Qasr, the palace he calls to, sounds exactly like his word for an end to weeping."
     },
     "2": {
       "translation": [
         "Does every year find you stricken anew,",
         "by a death announced alone, or two together?"
       ],
-      "sharh": "The palace repeatedly receives news of its people's deaths. A twin is an image for two losses arriving together, not a statement that the dead were twins."
+      "sharh": "Every year another death is announced at the palace. Some announcements come in pairs."
     },
     "3": {
       "translation": [
         "Your finest people have passed away, all but a few,",
         "vanished as the first generations of Jurhum vanished."
       ],
-      "sharh": "The household's disappearance is set beside an ancient people's extinction. A family loss thus takes on the scale of the vanished nations remembered in Arabic tradition."
+      "sharh": "He can count few survivors of a household he once knew. Its people have gone the way of the earliest generations of Jurhum."
     },
     "4": {
       "translation": [
         "You became a nest its fledglings left behind,",
         "high on a tamarisk's shattered branch."
       ],
-      "sharh": "The deserted palace is an empty nest on a damaged branch. Height does not protect it: the broken support makes the survivors' former security seem precarious."
+      "sharh": "He pictures the palace as a nest after the fledglings have gone. Even the branch that still holds it is broken."
     },
     "5": {
       "translation": [
-        "Your sons loved noble deeds; those deeds scattered",
-        "their company through every crushing calamity."
+        "Your sons loved noble deeds, and those deeds scattered them",
+        "in one overwhelming calamity after another."
       ],
-      "sharh": "Their pursuit of honour, rather than a quarrel, scatters the family. The quality being praised is also what exposes them to loss, joining admiration to grief."
+      "sharh": "The men went where honour called them. It was this shared love of honour that scattered them."
     },
     "6": {
       "translation": [
@@ -53,56 +53,56 @@
         "Each has a lonely grave in a distant town:",
         "one in Najd, far off, another in Tihama."
       ],
-      "sharh": "The contrasting regions map the family's dispersion. The emphasis is on graves separated from one another and from home, not merely on the distance of one journey."
+      "sharh": "The graves of one household lie as far apart as Najd’s uplands and Tihama’s low country."
     },
     "8": {
       "translation": [
-        "Graves along the farthest frontiers, their places",
-        "set there like the places of stars."
+        "Graves along the far frontiers, spaced apart",
+        "as the stars are spaced across the sky."
       ],
-      "sharh": "Their frontier graves form a constellation. Distance becomes a sign of distinction: the scattered dead remain points by which the family's service can be traced."
+      "sharh": "He sees the graves scattered along the frontiers as stars scattered across the sky."
     },
     "9": {
       "translation": [
         "On al-Badhdhayn's heights lies Muhammad's grave,",
         "far from the mourners at every gathering of grief."
       ],
-      "sharh": "The general map narrows to Muhammad's remote mountain grave. Those who mourn together cannot gather around his actual resting place; the next verse gives nature that task."
+      "sharh": "Muhammad lies high above al-Badhdh, far from the gatherings where people weep for him."
     },
     "10": {
       "translation": [
-        "Each evening the wind tears cloud-robes over him,",
-        "among maidens and women left without husbands."
+        "Every evening the wind tears open the robes of clouds above him,",
+        "some like maidens, some like women without husbands."
       ],
-      "sharh": "Wind rends the clouds like mourners tearing the necks of their robes. Clouds take women's places above the inaccessible grave, supplying the lament his distant family cannot bring there."
+      "sharh": "His mourners are far away, yet each evening the wind tears the clouds above his grave as women in mourning tear the necks of their robes."
     },
     "11": {
       "translation": [
         "Two graves at upper al-Nibaj were watered",
         "by Ghawth's lightning-swords with a rain of blood."
       ],
-      "sharh": "The sword-flashes of the clan replace lightning, and blood replaces rain. Watering the graves becomes an image of vengeance, a violent counterpart to the clouds' mourning."
+      "sharh": "At al-Nibaj the flash comes from the clan’s swords, and the rain that waters the two graves is blood."
     },
     "12": {
       "translation": [
         "Are these Abu Nasr's and Qahtaba's graves where they stand,",
         "or the mountains Yadhbul and Yaramram?"
       ],
-      "sharh": "The question compares the stature of the dead to mountains. He knows where the graves are; uncertainty is a rhetorical way of enlarging what they contain."
+      "sharh": "So great were Abu Nasr and Qahtaba that where their graves stand he half expects to see two mountains."
     },
     "13": {
       "translation": [
         "In radiant Mosul lies Ahmad's burial chamber;",
         "among al-Qatul's hills is Asram's resting place."
       ],
-      "sharh": "Two more named graves extend the geography of mourning. Giving each man his own place preserves individual losses within the larger lament for the family."
+      "sharh": "Ahmad lies in Mosul and Asram in the hills by al-Qatul. The list of names makes each loss a separate one."
     },
     "14": {
       "translation": [
         "How many racing tears have sought them out,",
         "streaming whenever blame tries to restrain them."
       ],
-      "sharh": "Tears pursue the dead as though they could reach them. Reproach fails to stop the flow and seems instead to release it, so the attempted consolation deepens the lament."
+      "sharh": "The tears race after the dead as if they could catch up. A word of reproach cannot hold them back."
     },
     "15": {
       "translation": [
@@ -113,10 +113,10 @@
     },
     "16": {
       "translation": [
-        "For them comes longing after groaning,",
-        "and grief like the surge of a blazing fire."
+        "For them the women cry out in longing after every groan,",
+        "their grief like the surge of a blazing fire."
       ],
-      "sharh": "The cries alternate but never subside. Grief has the force of fire surging outward, making the lament's repeated sounds an expression of continuing inner heat."
+      "sharh": "A groan gives way to a cry of longing. The grief behind the women’s cries surges like flames."
     },
     "17": {
       "translation": [
@@ -130,35 +130,35 @@
         "They went, finding sweetness in death, to defend their honour",
         "and preserve that ancient pre-eminence."
       ],
-      "sharh": "Death becomes acceptable because they believe it protects honour inherited from earlier generations. The pleasure is the poem's way of praising resolve under danger."
+      "sharh": "He says they tasted sweetness even in death when their family’s honour was at stake."
     },
     "19": {
       "translation": [
         "They thrust only with spears patched together;",
         "they struck only with swords notched by use."
       ],
-      "sharh": "Mended spear shafts and chipped blades testify to long service. Worn weapons are evidence of experience and repeated combat, rather than signs that the men fought poorly equipped."
+      "sharh": "Their spears have had to be mended and their blades are chipped. The wear tells how much fighting they have seen."
     },
     "20": {
       "translation": [
-        "When they saw some lives bring them humiliation,",
-        "while death's honour remained open to them,"
+        "When they saw that to live could mean humiliation for them,",
+        "while an honourable death was still within reach,"
       ],
-      "sharh": "The contrast concerns a life available only on humiliating terms. This verse sets up the choice completed in the next: honourable death is still within reach."
+      "sharh": "They see what it would cost them to live on in certain circumstances. They still have the choice of dying with honour."
     },
     "21": {
       "translation": [
         "they refused to taste a life overshadowed by abasement,",
         "and died a death beyond reproach."
       ],
-      "sharh": "They reject the degraded life imagined in the preceding verse. Their physical survival ends, but the poem presents their reputation as escaping damage."
+      "sharh": "They refuse a life they would taste as humiliation. No one can fault the death they choose."
     },
     "22": {
       "translation": [
         "Each met his appointed death",
         "while commanding a vast army."
       ],
-      "sharh": "The men now lying in remote graves once directed large forces. Their rank is described as active responsibility at the moment death reached them."
+      "sharh": "Death finds each of them still in command of a great army."
     },
     "23": {
       "translation": [
@@ -169,10 +169,10 @@
     },
     "24": {
       "translation": [
-        "Deaths were struck by death; arrows of death",
-        "had death turn on them with arrows."
+        "Dealers of death whom deaths struck down, arrows of death",
+        "at which death shot arrows in return."
       ],
-      "sharh": "Those who dealt death receive it in turn. Repeated words reverse agent and victim: the weapons that seemed to belong to the men now belong to death."
+      "sharh": "Men who once dealt death are struck down themselves. He makes them death’s own arrows, then has death turn its arrows on them."
     },
     "25": {
       "translation": [
@@ -190,38 +190,38 @@
     },
     "27": {
       "translation": [
-        "They did; but the sword is the most treacherous companion,",
-        "the one most favoured by its benefactors."
+        "They did, yet the sword is the most treacherous companion,",
+        "the one on whom the most favours have been bestowed."
       ],
-      "sharh": "The answer is that the swords remember. Their betrayal is all the harsher because they have received so much from the hands now exposed to them."
+      "sharh": "The swords do remember the hands that gave them drink. The sword has received more kindness than anyone and still betrays its friends. Another reading calls it the most ungrateful of all who have received a favour."
     },
     "28": {
       "translation": [
-        "My life for souls to whom an enemy's charge",
-        "was less grievous than generosity brought to a halt."
+        "My life for men who found an enemy’s charge",
+        "no harder to bear than ceasing to give."
       ],
-      "sharh": "An enemy's attack troubles them less than being unable to give. The comparison turns from military courage to generosity, presenting both as essential to their character."
+      "sharh": "He would give his life for them. An enemy charge was no harder for them to bear than having to stop giving."
     },
     "29": {
       "translation": [
         "Had Nabhan judged fairly, it would have sought only glory",
         "in return for them: glory demands a costly payment."
       ],
-      "sharh": "The clan is asked to reckon honour against its terrible cost. Glory is not free compensation: the verse openly calls it an undertaking that exacts payment."
+      "sharh": "In his reckoning, glory is all the clan could claim in return. These deaths are the price it has paid."
     },
     "30": {
       "translation": [
         "Death called them, death after death; they followed",
         "like ordered pearls when their string breaks."
       ],
-      "sharh": "The family resembles a carefully arranged necklace suddenly unstrung. Sequential deaths become the uncontrolled fall of pearls that had once been held together."
+      "sharh": "Once the necklace breaks, one pearl falls after another. So it was with the deaths in this family."
     },
     "31": {
       "translation": [
-        "Peace upon those characters, kept safe",
+        "Peace upon those virtues, kept safe",
         "from every shame and sin."
       ],
-      "sharh": "His farewell addresses their moral qualities as something death has left intact. The echo between peace and being kept safe reinforces the wish for an unblemished memory."
+      "sharh": "He says farewell to their virtues as he might to living friends. His greeting of peace echoes the word for their virtues coming through unharmed."
     },
     "32": {
       "translation": [
@@ -235,14 +235,14 @@
         "No wonder if lions are overcome",
         "by enemy dogs, Arabic-speaking or foreign."
       ],
-      "sharh": "Victory does not prove superiority: the praise compares the dead to lions and their enemies to dogs. The next verse supports this distinction with famous deaths."
+      "sharh": "He calls the men lions and their enemies dogs. Even a lion may fall to a dog."
     },
     "34": {
       "translation": [
         "Wahshi's spear gave Hamza death to drink;",
         "Ali's death lay in Ibn Muljam's sword."
       ],
-      "sharh": "The examples answer the preceding verse: a great man's killing need not diminish his worth. The poet invokes Hamza and Ali as consolatory parallels, not identical circumstances."
+      "sharh": "His listeners know the names of Hamza and Ali, and the names of the men who killed them. It is the slain men whom they honour."
     },
     "35": {
       "translation": [
@@ -263,41 +263,41 @@
         "Though you did not die as prey to swords,",
         "or make straightened spearpoints the mourners at your death,"
       ],
-      "sharh": "His end is distinguished from the violent deaths already described. The conditional thought continues through the next two verses, crediting a lifetime's exertion rather than a final sword-stroke."
+      "sharh": "He imagines the spearheads as a row of women mourning Abu Muslim. He died away from their points, yet the next lines still lay his death at the door of war."
     },
     "38": {
       "translation": [
-        "it was through charging, openly marked, in death's mirage,",
-        "towards every champion bearing death as his badge,"
+        "you died of galloping through death’s mirage, wearing your badge,",
+        "towards every champion who wore death as his,"
       ],
-      "sharh": "The unspoken “you died” is carried forward from the previous verse: repeated charges consumed him. Both participles are active: his visible warrior's badge faces champions whose distinguishing mark is the death they threaten."
+      "sharh": "He sees the cause of Abu Muslim’s death in those repeated charges. The rider wore a badge by which he could be recognised. The champions he rode towards seemed to wear death itself as theirs."
     },
     "39": {
       "translation": [
-        "and bearing armour's weight, its iron burning",
-        "on a frail body battered by iron."
+        "and of carrying heavy armour, its iron growing hot",
+        "against a frail body worn down by iron."
       ],
-      "sharh": "Armour protects the fighter but also weighs upon and heats an exhausted body. The irony completes the preceding claim: iron can consume a man without a sword delivering his final wound."
+      "sharh": "The iron meant to shield him grew hot against a body already worn down by iron. He bore all that weight as well as the heat."
     },
     "40": {
       "translation": [
-        "No grave that holds your smile at generosity",
-        "is dark, though other people's graves grow dark."
+        "A grave that holds the smile with which you gave",
+        "will never be dark, even when other graves grow dark."
       ],
-      "sharh": "The smile with which he once welcomed giving illuminates his grave. The final light comes from remembered generosity, answering the poem's distant, scattered burial places."
+      "sharh": "He remembers how Abu Muslim smiled when he gave. The grave that holds a smile like that can never be dark."
     }
   },
   "words": {
     "1.1.1-2": {
       "word": "أَقَصرَ حُمَيدٍ",
       "head": "قَصر حُمَيد",
-      "meaning": "Qasr Humayd: Humayd al-Tusi's palace. The opening a is a call to the palace, not the imperative “stop”; al-Sayrafi identifies the building in his note."
+      "meaning": "Qasr Humayd is Humayd’s palace. The opening vowel calls out to it."
     },
     "1.1.5": {
       "word": "لِمُغرَمِ",
       "head": "مُغرَم",
       "root": "غ ر م",
-      "meaning": "One held fast by attachment; here, a lover grieving for those lost."
+      "meaning": "Someone deeply attached to those they love."
     },
     "1.2.2": {
       "word": "قَصرَ",
@@ -372,7 +372,7 @@
       "word": "مُنجِدٍ",
       "head": "مُنجِد",
       "root": "ن ج د",
-      "meaning": "One who has gone to Najd, the upland. The linked n sounds before na'i can suggest an article to the decoders; they do not establish an extra word."
+      "meaning": "One who went into Najd, the uplands."
     },
     "7.2.3-4": {
       "word": "نائي الضَّريحِ",
@@ -384,7 +384,7 @@
       "word": "وَمُتهِمِ",
       "head": "مُتهِم",
       "root": "ت ه م",
-      "meaning": "One who has gone to Tihama, the lowland region; not “an accused man”."
+      "meaning": "One who went into Tihama, the coastal lowlands."
     },
     "8.1.3": {
       "word": "الثُّغورِ",
@@ -395,7 +395,7 @@
     "9.1.2": {
       "word": "البَذَّينِ",
       "head": "البَذّان",
-      "meaning": "Al-Badhdhayn: the dual form of al-Badhdh, associated with Babak's stronghold. Al-Sayrafi notes the same dual in Abu Tammam's poetry."
+      "meaning": "Al-Badhdhayn is the place-name al-Badhdh in the dual form. Babak al-Khurrami had his stronghold there."
     },
     "9.1.4": {
       "word": "مُحَمَّدٍ",
@@ -416,7 +416,7 @@
     "10.2.4-5": {
       "word": "بِكرٍ وَأَيِّمِ",
       "head": "بِكر وأَيِّم",
-      "meaning": "A maiden and an unmarried woman. Ayyim can include both a maiden and a formerly married woman; classical critics discuss the overlap in the pairing."
+      "meaning": "A maiden and a woman without a husband. The second word can include a maiden too, though the poet puts the two side by side."
     },
     "11.1.4": {
       "word": "النِّباجِ",
@@ -457,7 +457,7 @@
       "word": "الزَّهراءِ",
       "head": "الزَّهراء",
       "root": "ز ه ر",
-      "meaning": "Radiant. This is the performance and al-Sayrafi's reading; Cairo prints al-Zawra', associated with a bend or curvature."
+      "meaning": "Radiant. The Cairo edition has al-Zawra', “the curving one”."
     },
     "13.1.3": {
       "word": "مُلحَدُ",
@@ -551,7 +551,7 @@
     "17.1.1-2": {
       "word": "أَبا غانِمٍ",
       "head": "أَبو غانِم",
-      "meaning": "Abu Ghanim: Humayd al-Tusi's kunya, supplied by the family genealogy cited from Ibn Hazm in the edition's introduction."
+      "meaning": "Abu Ghanim is Humayd al-Tusi, whose palace the poet addressed at the opening."
     },
     "17.2.2": {
       "word": "الرَّدى",
@@ -646,7 +646,7 @@
       "word": "البيضُ",
       "head": "الأَبيَض",
       "root": "ب ي ض",
-      "meaning": "Bright swords, named for the whiteness of their blades."
+      "meaning": "Bright swords, named for the gleam of their blades."
     },
     "25.2.3": {
       "word": "المَأزِقِ",
@@ -686,7 +686,7 @@
     "28.2.4-5": {
       "word": "وُقوفِ التَّكَرُّمِ",
       "head": "وُقوف التَّكَرُّم",
-      "meaning": "Generosity brought to a standstill, or the inability to continue giving. In this half the performance follows al-Sayrafi's alayhim, “upon them”; Cairo has alayha."
+      "meaning": "Having to stop giving. The pronoun earlier in the half can refer to the men or, in the Cairo reading, to their souls."
     },
     "29.1.3": {
       "word": "نَبهانُ",
@@ -824,7 +824,7 @@
       "word": "مُعلِمِ",
       "head": "مُعلِم",
       "root": "ع ل م",
-      "meaning": "Bearing death as a distinguishing badge, and threatening it. The page, card and independent phones support the active form, not “marked for death”."
+      "meaning": "Wearing a badge. The champion facing Abu Muslim bears death itself as his mark."
     },
     "39.2.5": {
       "word": "مُهَدَّمِ",
@@ -848,17 +848,23 @@
       "word": "وَالذُّلُّ",
       "head": "الذُّلّ",
       "root": "ذ ل ل",
-      "meaning": "Abasement. The recording and card give dhull; both printed editions have dhamm, “blame”. The performed reading fits the metre, grammar and preceding reference to humiliation."
+      "meaning": "Humiliation. Both editions read dhamm, the blame such a life would bring."
     },
     "18.1.2": {
       "word": "يَستَلِذّونَ",
       "head": "اِستَلَذَّ",
       "root": "ل ذ ذ",
-      "meaning": "Find sweetness or pleasure. The complete-bayt decoders render a d-like consonant, but that spelling does not give the required sense. Both editions and the card have dh; the precise recorded consonant remains uncertain."
+      "meaning": "Find sweetness. Both editions spell the word with dh. The consonant is indistinct in the recitation."
     },
     "19.2.1": {
       "word": "وَما",
       "meaning": "A second negative parallel to the first half. Cairo has wa-la; al-Sayrafi and the recording have wa-ma. The basic sense is unchanged."
+    },
+    "27.2.1": {
+      "word": "وَأَكثَرُ",
+      "head": "أَكثَر",
+      "root": "ك ث ر",
+      "meaning": "The one who has received the most kindness. Al-Sayrafi prints akfar, “most ungrateful”. The consonant is hard to distinguish in the recording."
     }
   }
 }

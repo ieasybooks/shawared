@@ -33,3 +33,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 10.2 · 91.76 s | «علي كحاصب» → «عليك حاصبين» | Audar agrees after normalising stretched vowels and endings. |
 | 11.1 · 96.66 s | «الام» → «الي ما» | Audar gives «ما رجايي فيه والبعد مانعي». Retained «إِلامَ رَجائي فيهِ وَالبُعدُ مانِعي». |
 | 11.2 · 101.40 s | «عنه» → «عن هو» | Cohere recovers the edited words. |
+
+## Bilingual reading
+
+Ibn al-Fuwati reports «ألتمس شيئاً من أشعاره التي قالها بالعربيّة فكتب إليّ هذه الأبيات». What survives includes the opening and the present verse 11, then a damaged line absent from the fourteen-verse edition. The editors note «كان بالأصل خروم». His request for an Arabic poem and the lover’s letter within it are distinct. [Majmaʿ al-adab, V, p. 248](https://shamela.ws/book/14075/2536)
+
+Forughi prints the sequence from «فقدت زمان الوصل» and «والخيال مواظبي» to «لقد ضج من شرح المودة كاتبي». His first note says some manuscripts omit 7–8. At 8 the recorded «سبل» in the established cue and Forughi’s «سيل» both describe tears streaming, paired with the scattering stars. At 10 the rain is «عليّ كحاصب». At 11 the text has «فيه ... عنه» and the apparatus «فیک، عنک»: the second pair addresses the beloved directly. [Forughi, Kulliyat, Arabic odes, verses 3–14 and notes 1–2](https://fa.wikisource.org/w/index.php?oldid=193945)

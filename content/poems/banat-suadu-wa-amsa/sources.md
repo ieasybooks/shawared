@@ -39,3 +39,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 5.2 | «متالف لن» → «متال فلن» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
 | 10.2 | «يزجين» → «يسجين» | Both whole-track transcripts match. |
 | 15.2 | «مخفيكم» → «مخف فيكمو» | Cohere matches in the whole-track context. |
+
+### Reading the poem
+
+In the notes to Ibn Qutayba, I, p. 239, «الصراد: سحاب بارد ندى ليس فيه ماء» and «الصرم: القطع من السحاب». Verse 9 has banks of cold cloud, not flocks of gusts. «مثنى الأيادي» at 12 is explained as the leftover camel shares the generous man bought for men who had not taken part. Al-Bakri quotes the last verse to identify Nayyan, «بلد كثير الوحش», using «يعلو» for the displayed «يقرو». [Ibn Qutayba, I, p. 239](https://shamela.ws/book/23785/232) · [Al-Bakri, IV, p. 1342](https://shamela.ws/book/11802/1366)

@@ -59,3 +59,9 @@ The first score comes from decoding the isolated word with 0.30 s of padding at 
 | 22.2.6 · نَمَّ | 309.06–309.64 | «نَمَّ» −8.78 · «لَمّا» −11.43 | — |
 
 At 4.1.4 the isolated score favours ساري by 9.47. The next half makes beauty a sanctuary for the people on whom the speaker might otherwise have taken vengeance. Both captions give ثأري. The wider clip gives ثاري and the printed hamza remains indistinct in the performance. The tied scores at 8.1.2 likewise leave the written singular and the scansion to decide the number.
+
+## Editorial readings
+
+The channel labels this a sung setting and the poet’s release calls his performance «مع تميم – عِشقة». At 15 the latter separates «بَعدُ ما حُسِمَا», while the selected edition joins «بعدما حسما». At 18 the poet has «من يحيا بما وَهِمَا», the singing channel «من أحيا بما وهما». The variant cards retain both meanings. The two public descriptions were reread, and short extracts are in evidence/. [Poet’s text](https://www.youtube.com/watch?v=xRcAZx3o7kA) · [Singing channel’s text](https://www.youtube.com/watch?v=jOICRHpbucY)
+
+At 19–20 the child is the one who alternates between being judged and judging. Both captions have «فلا يريحك محكوماً ولا حَكَما». Jabbur singles out «تحكم / حكّمته» and says the child is «ظالم حين يحكم ومظلوم إن يُحكم» in his account of the child’s complaint. At 17 the chain and escape belong to desire. [Jabbur, p. 136](https://asjp.cerist.dz/en/downArticle/794/4/3/201519#page=16) · [Author’s text](https://www.youtube.com/watch?v=xRcAZx3o7kA)

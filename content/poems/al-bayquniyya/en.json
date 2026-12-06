@@ -4,14 +4,14 @@
     "name": "The commentaries of al-Uthaymin, al-Najmi and al-Khudayr, compared with Badr al-Turki’s recording"
   },
   "title": "Al-Bayquni’s Primer on Hadith",
-  "intro": "Al-Bayquni, a seventeenth-century scholar from Damascus, put the terms used to describe hadith into verse. He begins by grading reports for reliability, then asks whose words they are, who passed them on and how a reader might mistake one narrator for another. In the closing verses he gives the primer its name and counts its thirty-four verses. Badr al-Turki recites them in rhyming pairs.",
+  "intro": "Al-Bayquni, a seventeenth-century scholar from Damascus, put the vocabulary of hadith into thirty-four verses for students to learn. He starts with what makes a report sound, good or weak. He then asks whose words are being reported, who heard them from whom, and how to tell two narrators apart when they share a name.",
   "abyat": {
     "1": {
       "translation": [
         "I begin with praise, invoking blessings upon",
         "Muhammad, the best prophet ever sent."
       ],
-      "sharh": "He praises God and asks a blessing for Muhammad. The first half leaves the prayer unfinished until the second supplies the Prophet’s name."
+      "sharh": "He opens by praising God and asking Him to bless Muhammad."
     },
     "2": {
       "translation": [
@@ -36,10 +36,10 @@
     },
     "5": {
       "translation": [
-        "The good report has known routes, and its transmitters",
-        "have a different standing from those of a sound report."
+        "A good report travels by known routes. Its narrators are known,",
+        "though they fall short of those of a sound report."
       ],
-      "sharh": "The good report has identifiable lines of transmission. Commentators locate the difference chiefly in precision, since a trustworthy narrator can fall a little short of the accuracy required for the highest grade."
+      "sharh": "A good report can be traced through known narrators. They are trustworthy, although some preserve what they heard less precisely than the narrators of a sound report."
     },
     "6": {
       "translation": [
@@ -88,7 +88,7 @@
         "An aziz report is transmitted by two or three,",
         "a mashhur by more than three."
       ],
-      "sharh": "These counts belong to al-Bayquni’s wording. Ibn Hajar’s widely used classification starts aziz at two and mashhur at three, using the least numerous level of transmission to make the distinction."
+      "sharh": "The count applies at each stage of transmission. Al-Bayquni allows two or three for aziz. In Ibn Hajar’s classification the smallest group has two for aziz and at least three for mashhur, below the level of mass transmission."
     },
     "13": {
       "translation": [
@@ -116,7 +116,7 @@
         "A sent-on report drops the Companion.",
         "Call a report solitary when just one narrator transmits it."
       ],
-      "sharh": "A Successor says that the Prophet spoke or acted without naming an intermediary. The second half turns to a different feature, a point in the transmission where only one narrator carries the account."
+      "sharh": "A Successor reports what the Prophet said without naming who told him. The poet calls this a missing Companion, though the identity of the missing link can be unknown. A solitary report is a different matter. At some stage just one person transmits it."
     },
     "17": {
       "translation": [
@@ -200,14 +200,14 @@
         "A name alike in sound and script is called matching.",
         "Its counterpart in what we have said is distinct."
       ],
-      "sharh": "The first term points to the identical names and the second to the distinct people who bear them. The namesakes’ teachers and pupils can help establish which person a chain intends."
+      "sharh": "A teacher might report from two men both called Abbas. Their names look and sound identical. The scholar still has to work out which man supplied this report."
     },
     "29": {
       "translation": [
         "Names alike in writing alone are called concordant.",
         "Their counterpart differs in sound, so beware of error."
       ],
-      "sharh": "Two names may share the same written outline while their vowels or other details of pronunciation differ. Reading a bare Arabic spelling aloud can therefore identify the wrong narrator."
+      "sharh": "Abbas and Ayyash have the same outline in Arabic if the dots are left off. A reader who mistakes one pronunciation for the other can assign the report to the wrong man."
     },
     "30": {
       "translation": [
@@ -228,7 +228,7 @@
         "A lie invented and made up",
         "about the Prophet is a fabricated report."
       ],
-      "sharh": "The account has been made up and then attributed to Muhammad. The cluster of words for invention makes clear why this is the gravest judgement in the primer."
+      "sharh": "Someone invents a saying and attributes it falsely to Muhammad. This is what it means for a report to be fabricated."
     },
     "33": {
       "translation": [
@@ -242,7 +242,7 @@
         "Four beyond thirty is the number",
         "of its verses. It is complete and ends well."
       ],
-      "sharh": "The stated total includes this final verse. Someone learning the whole primer can use the poet’s own count to check that nothing has dropped out."
+      "sharh": "The author counts his verses, including the one that supplies the total. A student reciting them has a way to check that all thirty-four are there."
     }
   },
   "words": {
@@ -309,7 +309,7 @@
       "word": "طُرقاً",
       "head": "طَريق",
       "root": "ط ر ق",
-      "meaning": "Tariq, one route of transmission. Different routes allow a critic to compare accounts."
+      "meaning": "Routes of transmission. The same report can reach us through different chains of narrators."
     },
     "5.2.2-3": {
       "word": "لا كَالصَّحيحِ",
@@ -325,7 +325,7 @@
     "6.2.4-5": {
       "word": "أَقسامٌ كُثُر",
       "head": "أَقسام كُثُر",
-      "meaning": "“Many kinds.” Al-Turki reads kuthur, a plural adjective meaning “many”, as in al-Najmi’s text. Al-Khudayr uses the verb kathura. Al-Uthaymin’s edition prints the preceding noun in the accusative and keeps the initial u in kuthur."
+      "meaning": "Many kinds. Kuthur means “numerous”. Another reading uses a verb to say that the kinds are many."
     },
     "7.1.4": {
       "word": "المَرفوعُ",
@@ -373,7 +373,7 @@
       "word": "أَنباني",
       "head": "أَنبَأَ",
       "root": "ن ب أ",
-      "meaning": "“He informed me.” The spoken form anbani smooths the middle hamza of anba’ani, preserving the rhythm. All three printed texts use the shorter form."
+      "meaning": "He informed me. A shortened form of the same Arabic verb fits the line."
     },
     "11.2.1": {
       "word": "أَو",

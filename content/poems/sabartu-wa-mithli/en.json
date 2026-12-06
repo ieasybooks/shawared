@@ -3,7 +3,7 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "I Stood My Ground, as One Like Me Is Known to Do",
+  "title": "I stood my ground, as one like me is known to do",
   "intro": "Abu al-Faraj al-Isfahani relates that raiders intercepted Ali ibn al-Jahm's caravan at Khusaf on the road to Syria. Its fighting men fled, then rallied to him when he stood his ground. The poem makes that interval felt through what one rider sees from the saddle. Only after he has held his own does he claim the courage of generations of Quraysh.",
   "abyat": {
     "1": {
@@ -32,7 +32,7 @@
         "and Bedouin closed in from every side,",
         "and a murky black dust cloud rose,"
       ],
-      "sharh": "The account in the Book of Songs has the caravan surprised on the road. Dust can conceal the size of the attackers' force while their approach from every direction makes it seem larger."
+      "sharh": "The raiders close in on every side of the caravan. A black cloud of dust rises around the horses."
     },
     "5": {
       "translation": [
@@ -53,14 +53,14 @@
         "what made their great gathering small in my eyes",
         "was a resolute heart in which great things grow small."
       ],
-      "sharh": "The long sentence finally delivers its main verb. The size of the force has already been established. The change happens first in the rider's heart and then in the way his eyes see it."
+      "sharh": "The raiders are still as numerous as before. His resolve makes their numbers look small to him. Here he completes the sentence that began “When I saw”."
     },
     "8": {
       "translation": [
         "In a mêlée where deaths went bareheaded,",
         "the fire of battle was fed with Mashraf swords."
       ],
-      "sharh": "He pictures deaths moving bareheaded among armoured men. A sword's flash supplies the flame in the second image. The encounters themselves keep the fire burning."
+      "sharh": "He pictures deaths as bareheaded fighters. The swords in their midst feed the fire of battle."
     },
     "9": {
       "translation": [
@@ -102,7 +102,7 @@
         "Such have been our ways, long ago and now.",
         "They made our forebears known and their successors mighty."
       ],
-      "sharh": "This is where “I” gives way to “our”. The deeds of the living can reveal what the ancestors were like, while inherited standing lends authority to the rider's account."
+      "sharh": "The rider who has just said what he did alone now says “our ways”. His courage belongs to the family whose earlier generations were known for it."
     },
     "15": {
       "translation": [
@@ -116,7 +116,7 @@
         "Those are God's people, Fihr ibn Malik's line.",
         "Through them the broken bone is set, and bone is broken."
       ],
-      "sharh": "The designation associates Quraysh with the sanctuary at Mecca. The bone-setter's hands can heal a fracture and inflict one. The balanced verbs make both powers belong to the same people."
+      "sharh": "He claims descent from Quraysh and pictures the clan as a hand strong enough to set a broken bone or to break one. It can restore someone who seeks its help or bring an enemy down."
     },
     "17": {
       "translation": [
@@ -243,7 +243,7 @@
     "8.2.3": {
       "word": "بِالمَشرَفِيَّةِ",
       "head": "المَشرَفِيَّة",
-      "meaning": "Mashraf blades, associated with the borderlands of Syria. The singular names a whole class of swords. The reciter sustains its short vowel before the t."
+      "meaning": "Mashraf swords, associated with the Syrian borderlands. The singular names the whole kind."
     },
     "9.1.5": {
       "word": "ظُباتِ",

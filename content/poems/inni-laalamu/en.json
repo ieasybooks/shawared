@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "I know, as any discerning person knows",
-  "intro": "Al-Mutanabbi mourns Muhammad ibn Ishaq al-Tanukhi and follows his funeral through Latakia. He knew all along that people die, yet he never expected to see a mountain carried to its grave. By the end, the mourners can do something for the man they have lost. Speaking of him brings him back among them, as Jesus brought back Lazarus.",
+  "title": "I Know, as Anyone of Sound Judgement Knows",
+  "intro": "Al-Mutanabbi mourns Muhammad ibn Ishaq al-Tanukhi in Latakia. He knows that everyone must die, yet the men carrying this bier seem to have lifted Mount Radwa in their hands. As he watches them reach the grave, he finds something the mourners can still give the dead man. Their praise will keep his memory alive.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,8 +15,8 @@
     },
     "2": {
       "translation": [
-        "I have seen everyone put himself off",
-        "with one more hope, on his way to extinction."
+        "I have seen how everyone keeps up his hopes",
+        "with some small comfort as he goes towards his end."
       ],
       "sharh": "A little hope buys a person a little more time in his own eyes. The journey towards death continues through all those postponements."
     },
@@ -39,7 +39,7 @@
         "Until I saw your bier I never expected",
         "to see Radwa travel on men's hands."
       ],
-      "sharh": "The mountain gives the dead man weight as well as stature. The bearers do something physically impossible in the mourner's eyes."
+      "sharh": "The bearers seem to have lifted Mount Radwa in their hands. That is the weight the loss of this one man carries for the people around him."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "Around him the rustle of angels' wings,",
         "and the eyes of Latakia turned towards him."
       ],
-      "sharh": "The angels are present to the ear, the townspeople through their eyes. Both attend the same body as it moves through Latakia."
+      "sharh": "The poet imagines hearing wings rustle around the bier. On the street he can see the eyes of Latakia following it all the way."
     },
     "9": {
       "translation": [
@@ -71,8 +71,8 @@
     },
     "10": {
       "translation": [
-        "They brought a man provisioned from his estate with a perishing shroud,",
-        "asleep, his eye-black now camphor."
+        "They brought him there with only a shroud from all he owned,",
+        "dozing, with camphor for the kohl on his eyes."
       ],
       "sharh": "The burial outfit is his entire share of his estate. The white camphor of funeral preparation takes the place of the dark cosmetic one might wear in life."
     },
@@ -235,7 +235,7 @@
     "11.1.2-3": {
       "word": "الفَصاحَةُ وَالسَّماحَةُ",
       "head": "الفَصاحَة وَالسَّماحَة",
-      "meaning": "Eloquence comes first in the performance and in al-Barquqi. Al-Wahidi and Mu'jiz Ahmad put generosity first."
+      "meaning": "Eloquence and generosity, the first two qualities he names here."
     },
     "11.2.3": {
       "word": "وَالحِجا",

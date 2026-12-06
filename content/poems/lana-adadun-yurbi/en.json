@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Our Number Exceeds the Count of Pebbles",
-  "intro": "Al-Farazdaq opens a boast about Tamim with a quantity no one could establish, the number of pebbles on the ground. Names and genealogies lead to a more tangible claim in the animals his people give up when winter leaves others hungry. Ammar Muhsin sings all thirty verses preserved together in the diwan.",
+  "intro": "Al-Farazdaq claims that the men of Tamim outnumber the pebbles before anyone even counts their allies. He names his forebears, then turns to what his people can feed a hungry guest when the pastures are dry and the camels give no milk. Ammar Mohsen sings all thirty verses of the diwan.",
   "abyat": {
     "1": {
       "translation": [
-        "Our number exceeds the number of pebbles.",
-        "The account of our distinction multiplies it many times."
+        "Our number exceeds the number of pebbles,",
+        "and the men who rally to us multiply it many times."
       ],
-      "sharh": "Number itself is nearly impossible to reckon before the poet starts to count merits."
+      "sharh": "The men of his tribe alone outnumber the pebbles. Add those who rally to their side and the number multiplies."
     },
     "2": {
       "translation": [
@@ -32,14 +32,14 @@
         "Count noble ancestries any day and you will find",
         "their reckoning comes back to the two great branches of Tamim."
       ],
-      "sharh": "Genealogy is made to converge upon two branches of his own people."
+      "sharh": "Anyone reckoning the honours of the tribes will, he claims, end up at two branches of Tamim, Amr and Zayd Manat."
     },
     "5": {
       "translation": [
-        "When clans vie on some great day,",
-        "their champions look small beside Tamim’s two branches."
+        "When clans rally on a momentous day,",
+        "their muster looks small beside Tamim's two branches."
       ],
-      "sharh": "The contest now has an audience and a verdict."
+      "sharh": "When the clans turn out for a great emergency, their muster looks small beside these two branches of Tamim. The words can also describe rivalry in boasting."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "They are the stronghold of honour, a defence",
         "against the enemy’s bite when war’s pots boil."
       ],
-      "sharh": "A defended place, biting teeth and boiling pots convey different kinds of pressure."
+      "sharh": "When war boils up, Tamim are the stronghold where people take shelter from the enemy's bite."
     },
     "9": {
       "translation": [
@@ -95,7 +95,7 @@
         "We inherited God’s Book and the Kaaba",
         "at Mecca, with its curtains hung around it."
       ],
-      "sharh": "The scope of the claimed inheritance widens through the larger ancestry embracing Quraysh."
+      "sharh": "The claim now embraces Khindif, the wider kinship that includes Quraysh as well as Tamim. In that sense he counts the Qur'an and the draped Kaaba as his people's inheritance."
     },
     "14": {
       "translation": [
@@ -109,7 +109,7 @@
         "Ours, over all who dwell beneath the sky,",
         "are its sun and all its full moons."
       ],
-      "sharh": "The recording continues directly past the point where some texts divide the ode."
+      "sharh": "He claims for his own people the men who shine over everyone else like the sun and full moons."
     },
     "16": {
       "translation": [
@@ -141,17 +141,17 @@
     },
     "20": {
       "translation": [
-        "They crowned Hujr with Kinda around him,",
-        "a turban whose threads of death were plain to see."
+        "They bound a turban on Hujr, with Kinda all around him,",
+        "a binding whose deadly grip was plain to see."
       ],
-      "sharh": "The language of investing a king is turned against him. The turban he receives is death."
+      "sharh": "Asad killed Hujr, the father of Imru' al-Qays, although his people Kinda were all around him. The turban Asad bound on the king that day was death."
     },
     "21": {
       "translation": [
         "We struck men until they seemed",
-        "like summer birds scattered by their hawks,"
+        "like summer bustards scattered by their falcons,"
       ],
-      "sharh": "The simile makes the difference in strength visible as a difference in scale."
+      "sharh": "He sees the men they struck scattering like bustards when the falcons swoop down."
     },
     "22": {
       "translation": [
@@ -183,38 +183,38 @@
     },
     "26": {
       "translation": [
-        "when the two Dog Stars burn and the hardy",
-        "milch camels of the famine-struck run dry, even the rich milkers,"
+        "when the two Dog Stars blaze and the milk runs dry",
+        "in the drought-stricken herds, in strong and weak alike,"
       ],
-      "sharh": "Astronomical time and the herdsman’s calendar coincide in a season of extremity."
+      "sharh": "The two Dog Stars mark the scorching season. In that heat the strong she-camels go dry along with the weak."
     },
     "27": {
       "translation": [
-        "the stud of the dry herd hurries home hump-backed,",
+        "the herd's breeding bull hurries home with his back bowed,",
         "and the females too come back with bent backs,"
       ],
-      "sharh": "A breeding male that once dominated the herd now shares its exhausted posture."
+      "sharh": "Drought has worn down even the breeding male. He hurries home with his back bent, and the females come back just as bowed."
     },
     "28": {
       "translation": [
         "racing them to the shelter of the pen ahead",
         "like a raider urging his companies to a gallop."
       ],
-      "sharh": "The raid is now a simile for animals desperate to get home."
+      "sharh": "The bull hurries ahead to the pen like a raider urging on his men. One commentator also takes the leader here to be the herdsman driving the camels."
     },
     "29": {
       "translation": [
         "That is when our pots entertain the suppliants,",
         "when the lean herd defeats every effort to milk it."
       ],
-      "sharh": "“That is when” gathers the long winter scene into the proof of hospitality."
+      "sharh": "When the milkers can draw no milk, Tamim's cooking pots still feed whoever comes asking. This is how they can be a springtime for others in a drought."
     },
     "30": {
       "translation": [
         "And we do the Mashrafi swords their due whenever",
-        "those who bring on war send its dust flying."
+        "the men who brought on war are sent flying."
       ],
-      "sharh": "The pot and the sword form the closing pair of obligations."
+      "sharh": "His people know what they owe their guests and what they owe their weapons. When war breaks out and those who set it going are sent flying, his people are as ready for battle as for hospitality."
     }
   },
   "words": {
@@ -228,7 +228,7 @@
       "word": "الأَحياءُ",
       "head": "حَيّ",
       "root": "ح ي ي",
-      "meaning": "A tribal community or clan; aḥyā’ is the plural."
+      "meaning": "Clans or tribal communities."
     },
     "3.2.3": {
       "word": "الحَنظَلِيِّ",
@@ -244,7 +244,7 @@
     "4.2.4": {
       "word": "تَميمٍ",
       "head": "تَميم",
-      "meaning": "Tamim, al-Farazdaq’s tribe. He counts both its divisions in his claim."
+      "meaning": "The two branches named in the commentary are Amr and Zayd Manat."
     },
     "6.1.2": {
       "word": "قُرومٌ",
@@ -276,7 +276,7 @@
     "20.1.3": {
       "word": "حُجراً",
       "head": "حُجر",
-      "meaning": "Hujr, the Kindite ruler named alongside his people."
+      "meaning": "Hujr, king of Kinda and father of the poet Imru' al-Qays."
     },
     "22.2.2": {
       "word": "هامَ",
@@ -340,7 +340,7 @@
     "30.1.3": {
       "word": "المَشرِفِيَّةِ",
       "head": "المَشرَفِيّ",
-      "meaning": "Mashrafi: swords named after al-Masharif, villages on the edge of Arabia."
+      "meaning": "Mashrafi swords, named for al-Masharif. One commentator on this verse understands the word as spears."
     }
   }
 }
