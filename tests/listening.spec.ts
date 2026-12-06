@@ -387,7 +387,7 @@ test("the explanation shows its bayt at the poem's measure too", async ({ page }
   expect(Math.max(sadr!.height, ajuz!.height)).toBeLessThan(50);
 });
 
-test("on phones a poem's other actions wait behind ⋯ beside the heart", async ({ page }, info) => {
+test("on phones a poem's actions wait behind ⋯ beside the heart", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "wide windows show them as buttons");
   await open(page);
   const more = page.getByRole("button", { name: "المزيد", exact: true });
@@ -402,6 +402,15 @@ test("on phones a poem's other actions wait behind ⋯ beside the heart", async 
   await expect(item("عن القصيدة")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(item("عن القصيدة")).toHaveCount(0);
+
+  // The favourite is in the menu too, and the heart beside the title shows it.
+  await more.click();
+  await item("أضف إلى المفضّلة").click();
+  await expect(item("عن القصيدة")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "أزل من المفضّلة", exact: true })).toBeVisible();
+  await more.click();
+  await item("أزل من المفضّلة").click();
+  await expect(page.getByRole("button", { name: "أضف إلى المفضّلة", exact: true })).toBeVisible();
 
   // The playlists open in the menu's place, and the first choice leads back.
   await more.click();

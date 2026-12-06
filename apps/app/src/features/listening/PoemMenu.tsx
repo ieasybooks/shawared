@@ -5,14 +5,16 @@ import { MenuButton, MenuItem, MenuSeparator } from "../../components/ui/Menu";
 import { t } from "../../lib/i18n";
 import { useSettings } from "../../lib/settings";
 import { ProgressRing, useDownloadControl, type DownloadControl, type DownloadablePoem } from "../saved/DownloadButton";
-import { NewPlaylistDialog, PlaylistChoices } from "../saved/SavedButtons";
+import { toggleFav } from "../saved/actions";
+import { NewPlaylistDialog, PlaylistChoices, useFavourite } from "../saved/SavedButtons";
 import { useShare } from "../share/state";
 import { useListening } from "./state";
 
 /**
  * A poem's actions on phones, behind ⋯ beside its heart: the translation, sharing abyat as an
- * image, a playlist, the download and the introduction. Wide windows show them as buttons. While the recording
- * downloads, ⋯ wears the progress.
+ * image, the favourite (the heart outside shows it too), a playlist, the download and the
+ * introduction. Wide windows show them as buttons. While the recording downloads, ⋯ wears the
+ * progress.
  */
 export function PoemMenu({ poem, size, iconSize }: { poem: DownloadablePoem; size: number; iconSize: number }) {
   const { lang } = useSettings();
@@ -35,6 +37,7 @@ function PoemChoices({ poemId, download, onNewPlaylist }: { poemId: string; down
   const share = useShare();
   const { palette, lang } = useSettings();
   const [playlists, setPlaylists] = useState(false);
+  const favourite = useFavourite("poems", poemId);
   if (playlists)
     return (
       <>
@@ -52,6 +55,11 @@ function PoemChoices({ poemId, download, onNewPlaylist }: { poemId: string; down
         </>
       )}
       <MenuItem icon="share" label={t(lang, "shareVerses")} onPress={() => share.start()} />
+      <MenuItem
+        icon={favourite ? "heartFull" : "heart"}
+        label={t(lang, favourite ? "removeFav" : "addFav")}
+        onPress={() => void toggleFav("poems", poemId)}
+      />
       <MenuItem
         icon="listAdd"
         label={t(lang, "addToPlaylist")}
