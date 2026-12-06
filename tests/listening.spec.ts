@@ -400,8 +400,6 @@ test("on phones a poem's other actions wait behind ⋯ beside the heart", async 
   await expect(more).toHaveAttribute("aria-expanded", "true");
   await expect(item("أضف إلى قائمة")).toBeVisible();
   await expect(item("عن القصيدة")).toBeVisible();
-  // React Native Web's Modal hears Escape once it has opened, when it becomes a dialog.
-  await expect(page.getByRole("dialog")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(item("عن القصيدة")).toHaveCount(0);
 

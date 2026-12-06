@@ -50,8 +50,8 @@ export function Menu({
   children: ReactNode;
 }) {
   const { rtl } = useSettings();
-  // What a choice does once the menu is gone: iOS drops a modal (a question, say) that opens
-  // while another is still closing. Android tells nothing when it's gone, and has no such trouble.
+  // iOS drops a modal (a question, say) that opens while another is still closing, so there a
+  // choice acts once the menu is gone. Elsewhere it acts at once.
   const pending = useRef<(() => void) | null>(null);
   const done = () => {
     const action = pending.current;
@@ -59,10 +59,21 @@ export function Menu({
     action?.();
   };
   const closeThen = (action: () => void) => {
-    pending.current = action;
     onClose();
-    if (Platform.OS === "android") done();
+    if (Platform.OS === "ios") pending.current = action;
+    else action();
   };
+  // React Native Web's Modal hears Escape only once it has faded in; a menu closes at once.
+  useEffect(() => {
+    if (Platform.OS !== "web" || !visible) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      e.stopPropagation();
+      onClose();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [visible, onClose]);
   // Each opening measures afresh.
   const [opening, setOpening] = useState(0);
   useEffect(() => {
