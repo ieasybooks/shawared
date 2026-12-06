@@ -170,7 +170,7 @@ const ar = {
   stopDownloadAt: "أوقف التنزيل ({p}٪)",
   removeDownload: "احذف التنزيل",
   removeDownloadAsk: "أتحذف تنزيل «{title}»؟ ستحتاج بعدها إلى اتصال لتسمعها.",
-  libraryEmpty: "احفظ هنا ما تحب: اضغط القلب في صفحة قصيدة أو شاعر أو مُلقٍ، وأنشئ قوائم تسمع فيها القصائد بالترتيب الذي تريد.",
+  libraryEmpty: "احفظ هنا ما تحب: أضفه إلى المفضّلة من صفحة القصيدة أو الشاعر أو المُلقي، وأنشئ قوائم تسمع فيها القصائد بالترتيب الذي تريد.",
   playlistEmpty: "القائمة فارغة. أضف إليها قصائد من صفحاتها، بزر «أضف إلى قائمة».",
   playlistMissing: "لم نجد هذه القائمة على هذا الجهاز.",
   savedApp: "يُحفظ هذا على جهازك وحده.",
@@ -357,7 +357,7 @@ const en: Record<StringKey, string> = {
   removeDownload: "Remove download",
   removeDownloadAsk: "Remove the download of “{title}”? You'll need a connection to hear it again.",
   libraryEmpty:
-    "Keep what you love here: tap the heart on a poem's, poet's or reciter's page, and make playlists to hear poems in the order you like.",
+    "Keep what you love here: add it to your favorites from the poem's, poet's or reciter's page, and make playlists to hear poems in the order you like.",
   playlistEmpty: "This playlist is empty. Add poems to it from their pages, with “Add to a playlist”.",
   playlistMissing: "We couldn't find this playlist on this device.",
   savedApp: "This is saved on this device only.",

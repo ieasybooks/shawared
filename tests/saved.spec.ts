@@ -93,7 +93,7 @@ test("a poem's favourite keeps it in the library, after a reload too", async ({ 
   await open(page, `/poems/${poem!.id}`);
   await pressPoemAction(page, "أزل من المفضّلة");
   await openLibrary(page);
-  await expect(live(page, page.getByText(/اضغط القلب في صفحة قصيدة/))).toBeVisible();
+  await expect(live(page, page.getByText(/أضفه إلى المفضّلة من صفحة القصيدة/))).toBeVisible();
   await expect(page.getByText("القصائد المفضّلة")).toHaveCount(0);
   expect(errors).toEqual([]);
 });
