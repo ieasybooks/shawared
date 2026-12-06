@@ -9,6 +9,7 @@ import { usePoemBundle } from "../../lib/content";
 import { paths } from "../../lib/routes";
 import { useSettings } from "../../lib/settings";
 import { player } from "../player/player";
+import { ShareProvider } from "../share/state";
 import { ListeningLayout } from "./layouts";
 import { ListeningProvider, useListening } from "./state";
 
@@ -41,9 +42,11 @@ export function ListeningScreen({
   const validBayt = bayt && bundle.poem.abyat.some((b) => b.n === bayt) ? bayt : undefined;
   return (
     <ListeningProvider key={bundle.poem.id} bundle={bundle} recitation={recitation} initialBayt={validBayt}>
-      <SpaceKey />
-      <FollowQueue id={id} />
-      <ListeningLayout />
+      <ShareProvider>
+        <SpaceKey />
+        <FollowQueue id={id} />
+        <ListeningLayout />
+      </ShareProvider>
     </ListeningProvider>
   );
 }

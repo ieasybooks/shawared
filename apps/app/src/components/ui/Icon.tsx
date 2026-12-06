@@ -45,7 +45,9 @@ export type IconName =
   | "chevron"
   | "grip"
   | "more"
-  | "translation";
+  | "translation"
+  | "share"
+  | "copy";
 
 /** Icons that point along the reading direction. They are drawn for left-to-right and mirrored in Arabic. */
 const DIRECTIONAL = new Set<IconName>(["play", "prev", "next", "back", "chevron"]);
@@ -194,6 +196,18 @@ export function Icon({ name, size = 22, color }: { name: IconName; size?: number
         <G {...stroke} strokeWidth={1.8}>
           <Rect x={3.5} y={5} width={17} height={14} rx={2} />
           <Path d="M7 10.5h4M13.5 10.5H17M7 14.5h7" />
+        </G>
+      )}
+      {name === "copy" && (
+        <G {...stroke} strokeWidth={1.8}>
+          <Rect x={8.5} y={8.5} width={11} height={11} rx={2} />
+          <Path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5" />
+        </G>
+      )}
+      {name === "share" && (
+        <G {...stroke} strokeWidth={1.9}>
+          <Path d="M12 14.5V4M7.8 8.2 12 4l4.2 4.2" />
+          <Path d="M8.5 11H6.5A1.5 1.5 0 0 0 5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6a1.5 1.5 0 0 0-1.5-1.5h-2" />
         </G>
       )}
       {name === "check" && <Path {...stroke} strokeWidth={2} d="M5 12.5l4.5 4.5L19 7.5" />}

@@ -12,6 +12,7 @@ import { useType } from "../../lib/type";
 import { PHONE_BAR_BUTTON_SIZE, PHONE_BAR_INSET } from "../navigation/TopBar";
 import { DownloadButton } from "../saved/DownloadButton";
 import { FavouriteButton, PlaylistMenu } from "../saved/SavedButtons";
+import { useShare } from "../share/state";
 import { usePlaying } from "./playback";
 import { PoemMenu } from "./PoemMenu";
 import { useListening } from "./state";
@@ -38,6 +39,7 @@ function BigPlay() {
 /** The title and its actions, followed by the poem's theme, meter and rhyme. */
 export function Meta() {
   const { bundle, recitation, hasTranslation, trOn, setTrOn, sources, hasAbout, showIntro, pinned } = useListening();
+  const share = useShare();
   const { palette, lang, href, start } = useSettings();
   const type = useType();
   const layout = useLayout();
@@ -91,6 +93,17 @@ export function Meta() {
               <Only on="wide">
                 <PlaylistMenu poemId={poem.id} size={ACTION_SIZE} iconSize={20} />
                 <DownloadButton poem={download} size={ACTION_SIZE} iconSize={20} />
+                <IconButton
+                  icon="share"
+                  label={t(lang, "shareVerses")}
+                  onPress={() => (share.picked ? share.stop() : share.start())}
+                  pressed={share.picked !== null}
+                  showPressedMark={false}
+                  color={share.picked ? palette.fg : palette.muted}
+                  tip={{ title: t(lang, "shareVerses"), align: "end" }}
+                  size={ACTION_SIZE}
+                  iconSize={20}
+                />
                 {hasTranslation && <TogglePill label={t(lang, "translation")} on={trOn} onPress={() => setTrOn(!trOn)} />}
               </Only>
             </View>

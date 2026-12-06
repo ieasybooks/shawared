@@ -133,6 +133,18 @@ const ar = {
   favourite: "في المفضّلة",
   addToPlaylist: "أضف إلى قائمة",
   more: "المزيد",
+  shareVerses: "مشاركة الأبيات",
+  shareBayt: "شارك هذا البيت",
+  pickUpTo: "اختر حتى {n} أبيات",
+  imageFull: "هذا أقصى ما تتّسع له الصورة",
+  nextStep: "التالي",
+  imageOf: "صورة الأبيات",
+  share: "مشاركة",
+  copyImage: "نسخ الصورة",
+  imageCopied: "نُسخت الصورة",
+  downloadImage: "تنزيل",
+  makingImage: "جارٍ تحضير الصورة",
+  imageFailed: "تعذّر تحضير الصورة",
   newPlaylist: "قائمة جديدة",
   playlistName: "اسم القائمة",
   untitled: "قائمة بلا اسم",
@@ -305,6 +317,18 @@ const en: Record<StringKey, string> = {
   favourite: "In favorites",
   addToPlaylist: "Add to a playlist",
   more: "More",
+  shareVerses: "Share verses",
+  shareBayt: "Share this verse",
+  pickUpTo: "Pick up to {n} verses",
+  imageFull: "That's all the image holds",
+  nextStep: "Next",
+  imageOf: "Image of the verses",
+  share: "Share",
+  copyImage: "Copy image",
+  imageCopied: "Image copied",
+  downloadImage: "Download",
+  makingImage: "Making the image",
+  imageFailed: "Couldn't make the image",
   newPlaylist: "New playlist",
   playlistName: "Playlist name",
   untitled: "Untitled playlist",
@@ -370,6 +394,12 @@ export function abyatCount(n: number, lang: UiLang) {
   if (n === 2) return "بيتان";
   if (n <= 10) return `${digits(n, lang)} أبيات`;
   return `${digits(n, lang)} بيتًا`;
+}
+
+/** "٣ أبيات من ٥", "3 of 5 verses": how many abyat are picked for an image. */
+export function pickedOf(n: number, limit: number, lang: UiLang) {
+  if (lang === "en") return `${n} of ${limit} verses`;
+  return `${abyatCount(n, lang)} من ${digits(limit, lang)}`;
 }
 
 /** "٤٫٢ ميغابايت", "4.2 MB": a download's size. */

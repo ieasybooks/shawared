@@ -28,16 +28,16 @@ export function BandPattern({ lines, dots }: { lines: string; dots: string }) {
 }
 
 /**
- * The cover tile's stars, `cell` px apart, fading in toward the edges, in lines about 0.8 px
- * wide at any size (the pattern is drawn 40 units to a cell). Fills its box.
+ * The cover tile's stars, `cell` px apart, fading in toward the edges unless `faded` is false,
+ * in lines about 0.8 px wide at any size (the pattern is drawn 40 units to a cell). Fills its box.
  */
-export function TilePattern({ cell }: { cell: number }) {
+export function TilePattern({ cell, faded = true }: { cell: number; faded?: boolean }) {
   const width = (0.8 * 40) / cell;
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" width="${cell}" height="${cell}" viewBox="0 0 40 40"><g fill="none" stroke="${tile.girih}" stroke-opacity="0.55" stroke-width="${width.toFixed(2)}">` +
     `<rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/>` +
     `<path d="M0 0L10 10M40 0L30 10M0 40L10 30M40 40L30 30"/></g></svg>`;
-  const mask = "radial-gradient(circle, transparent 32%, black 75%)";
+  const mask = faded ? "radial-gradient(circle, transparent 32%, black 75%)" : undefined;
   return (
     <div
       aria-hidden="true"

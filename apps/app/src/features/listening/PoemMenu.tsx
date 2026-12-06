@@ -6,11 +6,12 @@ import { t } from "../../lib/i18n";
 import { useSettings } from "../../lib/settings";
 import { ProgressRing, useDownloadControl, type DownloadControl, type DownloadablePoem } from "../saved/DownloadButton";
 import { NewPlaylistDialog, PlaylistChoices } from "../saved/SavedButtons";
+import { useShare } from "../share/state";
 import { useListening } from "./state";
 
 /**
- * A poem's actions on phones, behind ⋯ beside its heart: the translation, a playlist, the
- * download and the introduction. Wide windows show them as buttons. While the recording
+ * A poem's actions on phones, behind ⋯ beside its heart: the translation, sharing abyat as an
+ * image, a playlist, the download and the introduction. Wide windows show them as buttons. While the recording
  * downloads, ⋯ wears the progress.
  */
 export function PoemMenu({ poem, size, iconSize }: { poem: DownloadablePoem; size: number; iconSize: number }) {
@@ -29,16 +30,9 @@ export function PoemMenu({ poem, size, iconSize }: { poem: DownloadablePoem; siz
   );
 }
 
-function PoemChoices({
-  poemId,
-  download,
-  onNewPlaylist,
-}: {
-  poemId: string;
-  download: DownloadControl | null;
-  onNewPlaylist: () => void;
-}) {
+function PoemChoices({ poemId, download, onNewPlaylist }: { poemId: string; download: DownloadControl | null; onNewPlaylist: () => void }) {
   const { hasTranslation, trOn, setTrOn, hasAbout, showIntro } = useListening();
+  const share = useShare();
   const { palette, lang } = useSettings();
   const [playlists, setPlaylists] = useState(false);
   if (playlists)
@@ -57,6 +51,7 @@ function PoemChoices({
           <MenuSeparator />
         </>
       )}
+      <MenuItem icon="share" label={t(lang, "shareVerses")} onPress={() => share.start()} />
       <MenuItem
         icon="listAdd"
         label={t(lang, "addToPlaylist")}

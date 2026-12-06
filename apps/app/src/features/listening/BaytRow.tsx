@@ -11,6 +11,7 @@ import { isWide, responsive, scale, useLayout } from "../../lib/responsive";
 import { useStore } from "../../lib/store";
 import { useSettings } from "../../lib/settings";
 import { useType, VERSE_LINE } from "../../lib/type";
+import { useShare } from "../share/state";
 import { useListening } from "./state";
 
 const NUMBER_SIZE = 28;
@@ -28,9 +29,16 @@ type Props = {
 /**
  * One bayt of the poem page. Phones stack its halves, the sadr at the start and the ajuz at
  * the end; wide windows set them side by side in two even columns, with a rhombus between.
+ * While the reader picks abyat to share, the whole bayt is one checkbox, its number a circle
+ * that fills when picked; once the image is full, the abyat left out fade. In the apps a long
+ * press starts picking with the bayt pressed.
  */
 export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isPinned, onLayout, rowRef }: Props) {
   const { trOn, ordered, openBayt, playFrom, hover } = useListening();
+  const share = useShare();
+  const picking = share.picked !== null;
+  const picked = !!share.picked?.includes(bayt.n);
+  const left = picking && !picked && share.picked!.length >= share.limit;
   const { palette, lang } = useSettings();
   const type = useType();
   const layout = useLayout();
@@ -58,20 +66,25 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
     <Pressable
       ref={ref}
       onLayout={onLayout}
-      onPress={() => openBayt(bayt.n)}
+      onPress={() => (picking ? share.toggle(bayt.n) : openBayt(bayt.n))}
+      {...(web || picking ? {} : { onLongPress: () => share.start(bayt.n) })}
       onHoverIn={() => hover.bayt.set({ n: bayt.n })}
       onHoverOut={() => hover.bayt.get().n === bayt.n && hover.bayt.set({ n: null })}
       accessibilityLabel={t(lang, "verse", { n: bayt.n })}
-      accessibilityHint={t(lang, "expand")}
+      {...(picking
+        ? { accessibilityRole: "checkbox" as const, accessibilityState: { checked: picked }, "aria-checked": picked }
+        : { accessibilityHint: t(lang, "expand") })}
       style={[
         styles.bayt,
         layout.style(sized.bayt),
         (pair || sentence) && styles.baytTr,
         isCurrent && { backgroundColor: palette.raise, borderColor: palette.line },
         isPinned && !isCurrent && { backgroundColor: palette.fold, borderColor: palette.line },
+        picked && { backgroundColor: `${palette.accent}14`, borderColor: `${palette.accent}59` },
+        left && styles.left,
       ]}
     >
-      <NumberButton n={bayt.n} onPress={() => playFrom(bayt.n)} />
+      {picking ? <Check on={picked} /> : <NumberButton n={bayt.n} onPress={() => playFrom(bayt.n)} />}
       <View style={layout.style(pair || sentence ? sized.halvesTr : sized.halves)}>
         {half(1)}
         <View style={[styles.cz, layout.style(sized.cz), { backgroundColor: palette.line2 }]} />
@@ -80,9 +93,31 @@ export const BaytRow = memo(function BaytRow({ bayt, isCurrent, currentHalf, isP
       {sentence && (
         <Text style={[type.verseTranslation, styles.tr, styles.trs, { color: isCurrent ? palette.fg : palette.muted }]}>{sentence}</Text>
       )}
+      {/* Over the words, so a tap on a word with a meaning picks the bayt too. */}
+      {picking && <View style={StyleSheet.absoluteFill} />}
     </Pressable>
   );
 });
+
+/** The bayt's number while picking: a circle, filled and ticked when the bayt is picked. */
+function Check({ on }: { on: boolean }) {
+  const { palette } = useSettings();
+  const layout = useLayout();
+  return (
+    <View pointerEvents="none" style={[styles.num, layout.style(sized.num)]}>
+      <View
+        style={[
+          styles.check,
+          on
+            ? { backgroundColor: palette.accent, borderColor: palette.accent }
+            : { backgroundColor: palette.raise, borderColor: palette.line2 },
+        ]}
+      >
+        {on && <Icon name="check" size={14} color={palette.bg} />}
+      </View>
+    </View>
+  );
+}
 
 function NumberButton({ n, onPress }: { n: number; onPress: () => void }) {
   const { hover } = useListening();
@@ -260,4 +295,6 @@ const styles = StyleSheet.create({
   layer: { position: "absolute" },
   layerCenter: { position: "absolute" },
   numInk: { width: NUMBER_SIZE, height: NUMBER_SIZE, borderRadius: 14, alignItems: "center", justifyContent: "center" },
+  check: { width: 22, height: 22, borderRadius: 11, borderWidth: 1.5, alignItems: "center", justifyContent: "center" },
+  left: { opacity: 0.4 },
 });
