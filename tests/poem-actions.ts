@@ -3,7 +3,7 @@ import { waitForApp } from "./app-ready";
 
 /**
  * Presses one of a poem's actions: a button beside its title on wide windows, a choice in the ⋯
- * menu beside the heart on phones (features/listening/PoemMenu.tsx). The translation is a switch
+ * menu beside the title on phones (features/listening/PoemMenu.tsx). The translation is a switch
  * in both.
  */
 export async function pressPoemAction(page: Page, name: string, role: "button" | "switch" = "button") {

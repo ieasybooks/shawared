@@ -169,14 +169,13 @@ test("the poem badges fit closely between the title and the first verse and keep
   expect(gapBelow).toBeGreaterThanOrEqual(0);
   expect(gapBelow).toBeLessThanOrEqual(1);
   if (info.project.name === "phone") {
-    const [back, appearance, more, language, favourite, number] = await Promise.all(
-      ["رجوع", "المظهر الليلي", "المزيد", "اللغة", "أضف إلى المفضّلة", "شغّل من البيت ١"].map((name) =>
+    const [back, appearance, more, language, number] = await Promise.all(
+      ["رجوع", "المظهر الليلي", "المزيد", "اللغة", "شغّل من البيت ١"].map((name) =>
         page.getByRole("button", { name, exact: true }).boundingBox(),
       ),
     );
     expect(heading!.x + heading!.width).toBeCloseTo(back!.x + back!.width, 0);
     expect(more!.x + more!.width / 2).toBeCloseTo(appearance!.x + appearance!.width / 2, 0);
-    expect(favourite!.x + favourite!.width / 2).toBeCloseTo(language!.x + language!.width / 2, 0);
     expect(number!.x + number!.width / 2).toBeCloseTo(back!.x + back!.width / 2, 0);
     const poet = await page
       .locator('a[href="/poets/jamil-buthayna"]')
@@ -387,13 +386,13 @@ test("the explanation shows its bayt at the poem's measure too", async ({ page }
   expect(Math.max(sadr!.height, ajuz!.height)).toBeLessThan(50);
 });
 
-test("on phones a poem's actions wait behind ⋯ beside the heart", async ({ page }, info) => {
+test("on phones a poem's actions wait behind ⋯ beside the title", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "wide windows show them as buttons");
   await open(page);
   const more = page.getByRole("button", { name: "المزيد", exact: true });
   const item = (name: string) => page.getByRole("menuitem", { name, exact: true });
-  await expect(page.getByRole("button", { name: "أضف إلى المفضّلة", exact: true })).toBeVisible();
-  await expect(page.getByRole("button", { name: "عن القصيدة", exact: true })).toHaveCount(0);
+  for (const name of ["أضف إلى المفضّلة", "عن القصيدة"])
+    await expect(page.getByRole("button", { name, exact: true }).filter({ visible: true })).toHaveCount(0);
   await expect(more).toHaveAttribute("aria-expanded", "false");
 
   await more.click();
@@ -403,14 +402,16 @@ test("on phones a poem's actions wait behind ⋯ beside the heart", async ({ pag
   await page.keyboard.press("Escape");
   await expect(item("عن القصيدة")).toHaveCount(0);
 
-  // The favourite is in the menu too, and the heart beside the title shows it.
+  // The favourite is in the menu only, and its choice says whether the poem is one.
   await more.click();
   await item("أضف إلى المفضّلة").click();
   await expect(item("عن القصيدة")).toHaveCount(0);
-  await expect(page.getByRole("button", { name: "أزل من المفضّلة", exact: true })).toBeVisible();
   await more.click();
   await item("أزل من المفضّلة").click();
-  await expect(page.getByRole("button", { name: "أضف إلى المفضّلة", exact: true })).toBeVisible();
+  await more.click();
+  await expect(item("أضف إلى المفضّلة")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(item("عن القصيدة")).toHaveCount(0);
 
   // The playlists open in the menu's place, and the first choice leads back.
   await more.click();

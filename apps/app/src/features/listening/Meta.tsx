@@ -85,8 +85,8 @@ export function Meta() {
                     iconSize={20}
                   />
                 )}
+                <FavouriteButton kind="poems" id={poem.id} size={ACTION_SIZE} iconSize={20} />
               </Only>
-              <FavouriteButton kind="poems" id={poem.id} size={ACTION_SIZE} iconSize={20} />
               <Only on="phone">
                 <PoemMenu poem={download} size={ACTION_SIZE} iconSize={20} />
               </Only>

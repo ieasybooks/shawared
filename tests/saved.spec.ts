@@ -74,12 +74,13 @@ async function closeMenu(page: Page) {
   await live(page, page.getByLabel("إغلاق", { exact: true })).click({ position: { x: 8, y: size.height - 8 } });
 }
 
-test("a poem's heart keeps it in the library, after a reload too", async ({ page }) => {
+test("a poem's favourite keeps it in the library, after a reload too", async ({ page }, info) => {
   const errors = watchErrors(page);
   const [poem] = (await catalogOf(page)).poems;
   await open(page, `/poems/${poem!.id}`);
-  await button(page, "أضف إلى المفضّلة").click();
-  await expect(button(page, "أزل من المفضّلة")).toHaveAttribute("aria-pressed", "true");
+  // A heart beside the title on wide windows, a choice in ⋯ on phones.
+  await pressPoemAction(page, "أضف إلى المفضّلة");
+  if (info.project.name !== "phone") await expect(button(page, "أزل من المفضّلة")).toHaveAttribute("aria-pressed", "true");
 
   await openLibrary(page);
   await expect(live(page, page.getByText("القصائد المفضّلة"))).toBeVisible();
@@ -90,8 +91,7 @@ test("a poem's heart keeps it in the library, after a reload too", async ({ page
 
   // Taken out again on its page: the library has nothing left but the hint.
   await open(page, `/poems/${poem!.id}`);
-  await button(page, "أزل من المفضّلة").click();
-  await expect(button(page, "أضف إلى المفضّلة")).toBeVisible();
+  await pressPoemAction(page, "أزل من المفضّلة");
   await openLibrary(page);
   await expect(live(page, page.getByText(/اضغط القلب في صفحة قصيدة/))).toBeVisible();
   await expect(page.getByText("القصائد المفضّلة")).toHaveCount(0);

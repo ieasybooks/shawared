@@ -11,10 +11,9 @@ import { useShare } from "../share/state";
 import { useListening } from "./state";
 
 /**
- * A poem's actions on phones, behind ⋯ beside its heart: the translation, sharing abyat as an
- * image, the favourite (the heart outside shows it too), a playlist, the download and the
- * introduction. Wide windows show them as buttons. While the recording downloads, ⋯ wears the
- * progress.
+ * A poem's actions on phones, behind ⋯ beside its title: the translation, sharing abyat as an
+ * image, the favourite, a playlist, the download and the introduction. Wide windows show them as
+ * buttons. While the recording downloads, ⋯ wears the progress.
  */
 export function PoemMenu({ poem, size, iconSize }: { poem: DownloadablePoem; size: number; iconSize: number }) {
   const { lang } = useSettings();
