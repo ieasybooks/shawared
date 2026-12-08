@@ -51,3 +51,9 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 22.2.1 · 194.12–194.90 | ضرابا -9.86 · ضربا -10.56 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Notes on the explanations
+
+At 15 the man holds on to giving as another would hold on to property, «يلازم البذل ملازمة المال المقتنى». This is the play in his inherited wealth. [Al-Wahidi, p. 160](https://shamela.ws/book/754/160).
+
+Muʿjiz addresses the undefeated patron at 36, «كل من جاودته زدت عليه». Al-Wahidi addresses his unsuccessful rival, «أيها الإنسان الذي تباريه». The same second-person form gives a compliment in one account and a taunt in the other. [Muʿjiz, p. 181](https://shamela.ws/book/753/181) · [Al-Wahidi, p. 161](https://shamela.ws/book/754/161).

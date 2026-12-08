@@ -18,3 +18,7 @@ Release `7930e0ab9af5f832` has 14 timed halves. Each was transcribed with Cohere
 |---|---|---|---|---|
 | 4.1 | 39.66–46.52 | أَغْمَطْتُهَا كَيْ لَا تَفِيضَ فَأَمْطَارَتْ | أغمضتها كي لا تفيض فأمطرت | Keep «أغمضتها … فأمطرت». The narrow clip changes ḍ to ṭ and lengthens an internal vowel in the rain verb. The wider Audar clip, original page 37 and both full transcriptions give the same two verbs. |
 | 6.1 | 69.72–74.88<br>83.06–88.10 | مر علي بين الود عزائرا<br>مر علي بأن أودع زائرا | مر علي بأن أودع زائرا<br>مر علي بأن أودع زائرا | Both performances retain the full half «مر علي بأن أودّع زائراً». The first narrow clip misdivides the middle as «بين الود». The second narrow clip and both widened occurrences recover the clause. The following 6.2 also occurs twice, completing both performances of the bayt. |
+
+## Reading notes
+
+The printed «فأفصحت / عيني وأنطقها الفؤاد بأدمعي» lets the eye finish the verb across the break at 1. At 4 «أغمضتها كيلا تفيض فأمطرت» makes the closed eye rain. «وهم معي» at 5 places the parting inside the dream. [Al-Muqrin, *Uhaddith al-Layl*, p. 37](https://saaid.org/book/20/14200.pdf#page=37)

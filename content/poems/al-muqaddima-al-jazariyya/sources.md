@@ -134,3 +134,37 @@ The table includes every final flag and every additional widened check. A dagger
 | 109.1 | على النبي المصطفى محمد | على النبي المصطفى محمدا | Narrow omits the final written alif; widened and the studio recover محمدا. This is the additional blessing actually performed, not Mughni/Hafyan's different وآله ... وتابعي منواله ending. |
 
 The integrity audit checks the final manifest, 218 timeline entries, every aligned word, 109 bilingual explanations, 218 individual English half-translations and 171 paired exact-span word notes. All 218 narrow and 86 wider clips match their master intervals byte for byte. Scoped content and house-style checks pass with the four documented forms above. Mobile and desktop typesetting proofs were inspected with no wrapping or overlap. Recording publication is recorded in the batch queue.
+
+### Pausing without losing the meaning, 73–78
+
+Verses 75–77 distinguish a remaining connection in meaning from an incomplete utterance and tell a reader forced to stop where to resume. [Al-Qasim, al-Muqaddima, p. 82](https://shamela.ws/book/581/80)
+
+### How the written Quran guides a stop, 79–100
+
+Verse 79 introduces forms that are written apart or joined in the codex. [Al-Qasim, al-Muqaddima, p. 84](https://shamela.ws/book/581/82)
+
+Verse 94 gives the open t of رحمت. The source identifies the sura indicated by kaf as Maryam. [Al-Qasim, al-Muqaddima, p. 90](https://shamela.ws/book/581/88)
+
+### Where the letters are formed, 1–26
+
+At 18 the lower lip approaches the edges of the upper front teeth for fa. The plural means the edges of the teeth. [Al-Qasim, al-Muqaddima, p. 58](https://shamela.ws/book/581/56)
+
+At 22 the two phrases collect separate groups, the five intermediate sounds and the seven raised sounds. [Al-Qasim, al-Muqaddima, p. 59](https://shamela.ws/book/581/57)
+
+The shorter main text ends with its own verse 107. The recorded 109-verse version includes a counting verse and a further blessing. [Al-Qasim, al-Muqaddima, p. 97](https://shamela.ws/book/581/95)
+
+### Giving each letter its due, 27–51
+
+Verse 33 presents practice of the jaw as the means to clear recitation. [Al-Qasim, al-Muqaddima, p. 63](https://shamela.ws/book/581/61)
+
+Verse 48 gives two pairs of different words. The Arabic spellings show the contrast in English as well. [Al-Qasim, al-Muqaddima, p. 71](https://shamela.ws/book/581/69)
+
+### Nun with its neighbours and vowel length, 52–72
+
+At 67 dunya illustrates n before y and anwanū illustrates n before w within one word. Al-Qasim quotes the poet’s son on supplying «عنونوا» as the example for waw. [Al-Qasim, al-Muqaddima, p. 79](https://shamela.ws/book/581/77)
+
+### Beginning a word and closing the poem, 101–109
+
+The account of rawm in 104 calls for only part of the final vowel. [Al-Qasim, al-Muqaddima, p. 96](https://shamela.ws/book/581/94)
+
+The extended text prints the count and the promise of attaining right guidance. Al-Qasim’s main text ends differently. [Al-Hafyan, al-Wafi, p. 122](https://shamela.ws/book/37615/114)

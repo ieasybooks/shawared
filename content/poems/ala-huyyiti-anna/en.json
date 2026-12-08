@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Greetings from Us to You, Rudayna",
-  "intro": "Ibn Sa'id al-Maghribi places these verses among the munsifat, battle poems that give the opposing side its due. Abd al-Shariq asks Rudayna to witness in imagination a meeting she never saw. The two groups call, advance and withdraw in answering movements, each taking its wounded home.",
+  "intro": "Abd al-Shariq al-Juhani wishes Rudayna had seen his people meet their enemy. Alongside the losses his people inflicted, he recounts what they suffered and names his own brother among the dead. Ibn Sa'id al-Maghribi counts these verses among the munsifat, poems that give the other side its due.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,28 +18,28 @@
         "Rudayna, if only you had seen us that morning,",
         "arriving with our old resentments, gathered together."
       ],
-      "sharh": "The invitation to witness takes the hearer back to the morning before either side knew the outcome."
+      "sharh": "He wishes Rudayna had seen them gathered that morning, nursing old grudges. A different reading in Ali al-Jundi has them arriving on empty stomachs."
     },
     "3": {
       "translation": [
         "We sent Abu Amr to keep a lookout.",
         "He said, “Take heart, there are the men.”"
       ],
-      "sharh": "The scout’s short report gives the first sign of the other party and lets a second voice enter the story."
+      "sharh": "Abu Amr goes ahead to look. Al-Jundi understands his cheerful report to mean he has found the opposing party small in number."
     },
     "4": {
       "translation": [
         "They sent a rider in secret at dusk.",
         "While he was with us, we did not betray him."
       ],
-      "sharh": "The enemy has a scout of its own. How the first party treats him belongs to the account of its honour."
+      "sharh": "The other party secretly sends a rider to find out about them. Al-Jundi explains that they let him return with his news."
     },
     "5": {
       "translation": [
         "They came like a bank of hailcloud, and we",
         "like a flood pressing hard upon those who held us back."
       ],
-      "sharh": "Cloud and torrent give the two approaches equal force. The men charged with holding the line are pressed from behind."
+      "sharh": "The enemy comes on like a cloud heavy with hail. His own people surge like floodwater, too eager for those keeping order to hold them back."
     },
     "6": {
       "translation": [
@@ -60,14 +60,14 @@
         "After we had stood facing each other a while,",
         "we settled in place and exchanged shots."
       ],
-      "sharh": "The pause before the exchange makes the shift from waiting to fighting perceptible."
+      "sharh": "For a moment the two groups stand their ground facing each other. Then arrows fly between them."
     },
     "9": {
       "translation": [
-        "When there was neither bow nor arrow left unused,",
+        "When the fighting had spent every bow and arrow,",
         "we walked towards them and they towards us."
       ],
-      "sharh": "The two clauses move towards one another like the two groups in the scene."
+      "sharh": "Al-Jundi takes the line to mean that the arrows are spent and the bows broken. Each side walks towards the other. The written version has the speaker’s own men say, “We left no bow or arrow.”"
     },
     "10": {
       "translation": [
@@ -86,30 +86,30 @@
     "12": {
       "translation": [
         "They came on in their turn, dragging away",
-        "as many by the feet, and they struck Juwayn."
+        "as many by the feet. They killed Juwayn."
       ],
-      "sharh": "Their countercharge balances the first. Juwayn’s name breaks into the arithmetic of losses."
+      "sharh": "The other side kills as many of his men and drags them away by the feet. Among those they kill is Juwayn."
     },
     "13": {
       "translation": [
         "Juwayn, my brother, stood by his obligations.",
         "To young men such a death brought honour."
       ],
-      "sharh": "Only now does he call Juwayn his brother. What was a balanced report becomes a personal bereavement."
+      "sharh": "Juwayn was his brother. He stood his ground to defend his honour, and the poet remembers him with the praise his people gave to such a death."
     },
     "14": {
       "translation": [
-        "They went back with their spears broken.",
+        "They went back with splintered spears,",
         "We went back with our swords bent."
       ],
-      "sharh": "The damaged weapons carry the encounter home with both parties."
+      "sharh": "In al-Jundi’s reading the other men go away with broken pieces of their opponents’ spears still in their bodies. The speaker’s own men carry away their bent swords."
     },
     "15": {
       "translation": [
         "They spent the night groaning on the open ground.",
         "Had our wounded fared better, we could have taken comfort."
       ],
-      "sharh": "The cries from one camp answer the grief in the other. The survivors can take little comfort while their own wounded suffer."
+      "sharh": "The men on the other side spend the night groaning. His own side can find little comfort while their wounded suffer. In the written version it is the night journey their wounded prevent."
     }
   },
   "words": {
@@ -197,7 +197,7 @@
       "word": "حِفاظٍ",
       "head": "الحِفاظ",
       "root": "ح ف ظ",
-      "meaning": "Hifaz: the defence of one's women and honour in war."
+      "meaning": "A determination to uphold one’s honour and defend what is in one’s keeping."
     },
     "15.1.4": {
       "word": "أُحاحٌ",

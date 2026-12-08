@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Whoever Takes Pleasure in Death Undiluted",
-  "intro": "The diwan attributes this lament to Hassan ibn Thabit after the killing of the caliph Uthman ibn Affan in Medina in 35 AH (656 CE). It moves from men in armour at Uthman's house to the greying man who spent his nights in prayer, then turns towards supporters in Syria. Al-Tabari preserves seven verses and ends with the speaker longing to know what passed between Ali and Uthman. In the diwan order heard here, that wish comes before the portrait of Uthman.",
+  "intro": "This lament is attributed to Hassan ibn Thabit after the caliph Uthman ibn Affan was killed in his house in Medina in 35 AH (656 CE). The speaker remembers Uthman at prayer and declares that he will stand with the people of Syria for life. Al-Tabari preserves seven of the verses in a different order.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,21 +18,21 @@
         "On their backs they bear rings of mail that join",
         "the helmets above their noses, a glory to their breastplates."
       ],
-      "sharh": "The lions resolve into men wearing mail. The glosses preserved in the diwan explain how the rings meet the helmets above the nose. Even the last word, normally “bodies”, names part of the armour."
+      "sharh": "In the house he sees men clad in mail. The coat of rings covers the back and meets the helmet above the nose, joining the armour that guards the body to the armour that guards the head."
     },
     "3": {
       "translation": [
         "But if only I knew, if only the birds could tell me",
         "what passed between Ali and Ibn Affan."
       ],
-      "sharh": "He would accept even a bird as a messenger. What passed between the two men remains an open question. Ibn al-Athir records a tradition that Syrian transmitters added this verse."
+      "sharh": "Twice he wishes for news of what passed between Ali and Uthman. He would take it even from the birds. Ibn al-Athir records a report that people in Syria added this verse."
     },
     "4": {
       "translation": [
         "They sacrificed a greying man marked by prostration,",
         "who divided the night between glorifying God and reciting the Quran."
       ],
-      "sharh": "The verb evokes the slaughter of a sacrificial victim. Seen first by the grey in his hair, the man is remembered by the mark of his nightly prayer. Ibn Abd al-Barr records that some attributed this verse to Imran ibn Hittan."
+      "sharh": "The grey hair gives his age, the mark of prostration a glimpse of his nights. The speaker remembers how the man they killed spent those hours in praise of God and recitation."
     },
     "5": {
       "translation": [
@@ -46,7 +46,7 @@
         "I am content with the people of Syria as my support,",
         "with the commander, and with these companions as brothers."
       ],
-      "sharh": "The poem turns to the people on whom the speaker relies. Syria supplies his supporters, the commander has his allegiance, and the companions have the standing of brothers. The commander has no personal name here."
+      "sharh": "He names the Syrians as the people he can turn to, along with their commander and the men he calls brothers. In the next line he counts himself one of them for life."
     },
     "7": {
       "translation": [
@@ -67,7 +67,7 @@
         "Fasten the swords in the folds of your belts",
         "until, by them, the one whose hour has come meets death."
       ],
-      "sharh": "The swords in the belts give a visible form to the summons. The Arabic returns to the same verb at the close, tying the prospect of death to the arrival of a person's appointed hour."
+      "sharh": "The two forms of the verb echo each other in the final words about death coming due. An early gloss reads this verse as a plea for help for Uthman before the siege, although it follows the lament in the diwan."
     },
     "10": {
       "translation": [
@@ -106,7 +106,7 @@
       "word": "شَفَعَت",
       "head": "شَفَعَ",
       "root": "ش ف ع",
-      "meaning": "The rings of mail joined the helmets above the noses. Some diwan manuscripts give safa'at with an s, meaning “left a mark”."
+      "meaning": "The rings of mail joined the helmets. Some manuscripts have safa'at (سفعت), “left a mark”, of the helmets marking the men’s noses."
     },
     "2.2.2": {
       "word": "المَخاطِمِ",
@@ -145,7 +145,7 @@
     "4.1.3-4": {
       "word": "عُنوانُ السُّجودِ",
       "head": "عُنوان السُّجود",
-      "meaning": "“The mark of prostration”, a visible sign of repeated prayer."
+      "meaning": "A visible mark left by repeated prostration. Ibn Abd al-Barr records that some attributed this verse to Imran ibn Hittan."
     },
     "5.2.4": {
       "word": "ثاراتِ",

@@ -43,3 +43,11 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 7.1 | «بعد» → «بعت» | Both whole-track transcripts match. |
 | 9.2 | «ميثاق» → «ميثاقه» | Audar matches in the whole-track context. |
 | 11.1 | «اردافه» → «اردافهم» | Cohere matches in the whole-track context. |
+
+## Editorial readings
+
+At 6–7 the lover who promised companionship lies awake «وللأفكار بي إحداق», and parting makes a companion of the group, «ألف الرفاق فراق». Al-Safadi quotes the opening while identifying the same invitation to confide in another poem, «فكلنا عشّاق». [Shukr, p. 185](https://mc.dlib.nyu.edu/files/books/nyu_aco001861/nyu_aco001861_lo.pdf#page=191) · [Al-Safadi, IV, p. 608](https://shamela.ws/book/131/2756)
+
+At 10 the printed line has «وعلى النياق وفي الأكلة معرض». Note 1 explicitly says «والظاهر أن الشاعر اعتبرها جمع كِلّة». Lisān describes the killa as «الستر الرقيق يخاط كالبيت». In note 2 the editor glosses «ناء: نهض بجهد ومشقة» and describes the woman rising heavily in lexical usage. The actual verse uses masculine pronouns for the beloved. [Shukr, p. 186, nn. 1–2](https://mc.dlib.nyu.edu/files/books/nyu_aco001861/nyu_aco001861_lo.pdf#page=192) · [Lisān, XI, p. 595](https://shamela.ws/book/1687/5773)
+
+The approved 10.1 is «وَعَلى النِّياقِ وَفي الأَكِلَّةِ مَعرِضٌ». The two words describe the curtains of the camel litters and a sight on display within them. Shukr prints «معرض» without resolving the first vowel. The upload description and electronic diwan give «مَعْرِضٌ»; the full-half fit also supports the opening fatḥa. At 117.76–122.80 s the examiner’s unprompted transcription and the voiced interval between kāf and lām support the inserted kasra in «الأَكِلَّةِ». Lisān XI, pp. 595–596, supplies the form, while Shukr’s n. 1 identifies the fine curtain in this passage. The participle مُعرِض, “someone turning away”, was considered in the listening check. The candidate, excerpt, fits and lexical evidence are in the packet. [Lisān, XI, pp. 595–596](https://shamela.ws/book/1687/5773) · [Electronic diwan](https://dawawin.ir/ar/%D8%A7%D9%84%D8%B4%D8%A7%D8%A8-%D8%A7%D9%84%D8%B8%D8%B1%D9%8A%D9%81/210/) · [Recitation](https://www.youtube.com/watch?v=NHLeo-d4hLg)

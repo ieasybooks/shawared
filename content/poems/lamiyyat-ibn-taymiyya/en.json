@@ -4,14 +4,14 @@
     "name": "Al-Mardawi and al-Hammadi, compared with Badr al-Turki’s recording"
   },
   "title": "The Lamiyya Attributed to Ibn Taymiyya",
-  "intro": "A question about belief draws an answer in sixteen verses rhyming in l. The speaker moves from affection for Muhammad’s companions and family to the language of revelation, then to judgement and the life to come. Al-Alusi quotes the poem under Ibn Taymiyya’s name. Al-Mardawi introduces it as attributed to him, and its authorship remains disputed. Badr al-Turki recites the sixteen verses in al-Raya’s recording.",
+  "intro": "A man asks the speaker what he believes, and the answer comes in sixteen verses rhyming in lam. He begins with his love for the Prophet’s Companions and family, then speaks of how he reads the descriptions of God and what he hopes for on Judgement Day. Al-Alusi quotes the poem under Ibn Taymiyya’s name. Its authorship is disputed. Al-Hammadi notes that it is missing from the printed collections of his works.",
   "abyat": {
     "1": {
       "translation": [
         "You ask about my school and my creed.",
         "May everyone who asks for guidance receive it."
       ],
-      "sharh": "The answer opens with a prayer for the questioner. A school describes a path one follows, a creed what one holds to be true."
+      "sharh": "Before he tells the questioner what he believes, he prays that God will give him the guidance he is looking for."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "Love for all the Companions is my way.",
         "Through affection for the Prophet’s kin I seek nearness to God."
       ],
-      "sharh": "The Companions include those who met Muhammad as believers. The speaker brings them together with his family and makes love for his kin an act of devotion."
+      "sharh": "He counts every Companion among those he loves. His affection for the Prophet’s own family is one way he seeks to draw near to God."
     },
     "4": {
       "translation": [
@@ -39,7 +39,7 @@
         "Of the Quran I say what",
         "its own verses tell us. It is eternal, sent down."
       ],
-      "sharh": "He holds that the Quran is God’s speech and that it was revealed to Muhammad. The recording uses “eternal” here. One printed reading has “noble”."
+      "sharh": "He reads the Quran as God’s speech, without beginning, and as something God sent down to Muhammad. Some copies call it “noble” here."
     },
     "6": {
       "translation": [
@@ -67,7 +67,7 @@
         "Shame on whoever casts the Quran behind him",
         "and, when he needs evidence, says, “Al-Akhtal said.”"
       ],
-      "sharh": "Throwing the book behind one’s back is a gesture of rejection. The commentaries connect the jibe with a disputed verse attributed to al-Akhtal about what constitutes speech."
+      "sharh": "He reproaches an opponent for putting the Quran aside and taking a poet as his authority. In the verse attributed to al-Akhtal, speech resides in the heart and the tongue only makes it known. The attribution of that verse is disputed."
     },
     "10": {
       "translation": [
@@ -81,14 +81,14 @@
         "I acknowledge the scales and the pool",
         "from which I hope to drink my fill."
       ],
-      "sharh": "The scales weigh deeds at the judgement. The pool is the Prophet’s pool, and the speaker imagines himself thirsty beside it."
+      "sharh": "The scales weigh deeds on Judgement Day. When he names the Prophet’s pool, his profession of belief becomes a personal hope. He wants to drink there until his thirst is gone."
     },
     "12": {
       "translation": [
         "Likewise the bridge is stretched above hell.",
         "One crosses safely and escapes, another is left behind."
       ],
-      "sharh": "In the account he follows, the bridge lies across hell. The two participles in the second half compress the difference between safe passage and abandonment."
+      "sharh": "He pictures people trying to cross the bridge over hell. One is granted safe passage, while another is left to his fate."
     },
     "13": {
       "translation": [
@@ -106,15 +106,15 @@
     },
     "15": {
       "translation": [
-        "This is the belief of al-Shafii and Malik,",
+        "This is the belief of al-Shafi'i and Malik,",
         "of Abu Hanifa and then Ahmad, as it is handed down."
       ],
       "sharh": "The names identify the four jurists after whom the major Sunni legal schools are named. The speaker presents his account as their transmitted belief."
     },
     "16": {
       "translation": [
-        "Follow their path and you are granted success.",
-        "Introduce innovations and no reliance rests on you."
+        "If you follow their path, you will be granted success.",
+        "If you introduce innovations, no one can rely on you."
       ],
       "sharh": "The questioner of the opening becomes the addressee again. The closing contrast concerns whose guidance the speaker considers trustworthy."
     }
@@ -288,7 +288,7 @@
     "15.1.3": {
       "word": "الشّافِعِيِّ",
       "head": "الشّافِعيّ",
-      "meaning": "Al-Shafii, Muhammad ibn Idris, the jurist after whom the Shafii school is named."
+      "meaning": "Al-Shafi'i, Muhammad ibn Idris, the jurist after whom the school is named."
     },
     "15.1.4": {
       "word": "وَمالِكٍ",
@@ -298,7 +298,7 @@
     "15.2.1-2": {
       "word": "وَأَبي حَنيفَةَ",
       "head": "أَبو حَنيفَة",
-      "meaning": "Abu Hanifa, al-Numan ibn Thabit, the Kufan jurist after whom the Hanafi school is named."
+      "meaning": "Abu Hanifa, al-Nu'man ibn Thabit, the jurist of Kufa after whom the Hanafi school is named."
     },
     "15.2.4": {
       "word": "أَحمَدَ",

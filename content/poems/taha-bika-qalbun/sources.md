@@ -73,3 +73,9 @@ The verifier also reported «قل» at the start of 19.2. A continuous excerpt c
 ## Final timing check
 
 The final highlight for 39.2 ends at 337.11 s on the app master. That half-line was transcribed again. The final per-half check flags 12 halves.
+
+## Editorial reading
+
+Saqr glosses «يكلفني ليلى» as «أي بالقرب منها» and «الولي» as «المنزل». In 13–14 his «القنيص: الصائد» and «الكليب: جماعة الكلاب تكون مع الصائدين» distinguish the hunter hiding in the scrub from the men and dogs pursuing the oryx. The arrows are the direct object of «فبذّت». [Saqr, pp. 9 and 12](https://archive.org/details/diwan-3alqama/page/n18/mode/1up) · [p. 9](https://archive.org/details/diwan-3alqama/page/n15/mode/1up)
+
+At 24 Saqr identifies the fosterling left behind as «أخاه شأساً». At 27 his «إذا لبس درعاً على أخرى» puts the two coats under the swords. At 33 he recalls the cry «حين عقروا الناقة فرغا سقبها». Lyall suggests that the cry may instead “mean thunder”. Both readings belong in both languages. At 35 Saqr gives the spear comparison as «لضمره وصلابته». At 37 «فحقّ لشأس» claims a portion as his due. Lyall explains that *dhanūb* is “properly a bucket full of water”. [Saqr, p. 15](https://archive.org/details/diwan-3alqama/page/n21/mode/1up) · [p. 17](https://archive.org/details/diwan-3alqama/page/n23/mode/1up) · [p. 18](https://archive.org/details/diwan-3alqama/page/n24/mode/1up) · [Lyall II, p. 333](https://archive.org/details/mufaddaliyatanth00mufauoft/page/n370/mode/1up) · [Shakir–Harun, p. 396](https://shamela.ws/book/6904/370)

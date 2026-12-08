@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "My Companion Wept When He Saw the Pass Ahead",
-  "intro": "These two verses come from the middle of Imru' al-Qays's ode beginning “Longing rose in you again”. The diwan commentary identifies his companion as the poet Amr ibn Qami'a, travelling with him to seek the Byzantine emperor's help in recovering his father's kingdom. At the frontier the companion thinks of home, and the prince tries to give him heart. Osama Al-Waaedh sings the exchange twice.",
+  "intro": "In the ode that opens “Longing rose in you again after it had subsided”, Imru' al-Qays recalls a conversation on the way to Caesar. The diwan commentary names his companion as the poet Amr ibn Qami'a. They were seeking the Byzantine emperor's help in recovering the kingdom of Imru' al-Qays's father. Osama Al-Waaedh sings their exchange twice.",
   "abyat": {
     "1": {
       "translation": [
         "My companion wept when he saw the pass ahead",
-        "and knew we were on our way to Caesar."
+        "and knew the two of us would reach Caesar."
       ],
-      "sharh": "The pass makes the distance from home real to the companion. The dual form of “bound for Caesar” holds the two travellers together just as their thoughts begin to diverge."
+      "sharh": "Seeing the pass brings home to Amr how far he and his companion have come. At the edge of Byzantine territory, he weeps for the country he has left behind."
     },
     "2": {
       "translation": [
         "I told him, “Let your eyes shed no tears.",
         "We seek a kingdom, or die blameless in the attempt.”"
       ],
-      "sharh": "The prince measures their journey by what the two men can answer for. Even if death cuts it short, no one can say they gave up the attempt."
+      "sharh": "The prince offers his companion a reason to go on. If death keeps them from recovering the kingdom, no one can say they failed for want of trying."
     }
   },
   "words": {
@@ -38,7 +38,7 @@
       "word": "لاحِقانِ",
       "head": "لاحِق",
       "root": "ل ح ق",
-      "meaning": "Bound to reach someone. The dual ending includes both the speaker and his companion."
+      "meaning": "The two of us will reach him. The Arabic ending marks the two travellers."
     },
     "1.2.4": {
       "word": "بِقَيصَرا",
@@ -60,7 +60,7 @@
       "word": "فَنُعذَرا",
       "head": "عُذِرَ",
       "root": "ع ذ ر",
-      "meaning": "Be held excused if death prevents us from achieving what we set out to do."
+      "meaning": "Be excused. If they die before winning the kingdom, they will have done all they could."
     }
   }
 }

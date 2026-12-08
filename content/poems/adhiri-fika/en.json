@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Who will defend me over you against a critic?",
-  "intro": "Al-Buhturi has gone east to Iraq while Alwa's people remain near Aleppo. The poem passes from his fidelity to her to a declaration of loyalty to the Abbasid caliph Ja'far al-Mutawakkil. It ends on the ground outside Samarra where the caliph's new city, al-Mutawakkiliyya, is taking shape among fields of flowers. Al-Sayrafi tentatively places the poem around 246 AH.",
+  "intro": "Al-Buhturi is in Iraq. Alwa is in Aleppo, and he looks for travellers who might carry her his greeting. He turns from her to the Abbasid caliph Ja'far al-Mutawakkil and the city the caliph built near Samarra. Even if the rain failed there, he imagines, the caliph himself could take the place of a raincloud.",
   "abyat": {
     "1": {
       "translation": [
         "Who will defend me over you against a critic who,",
         "whenever I complain of love, burns me with blame?"
       ],
-      "sharh": "The man to whom he might complain only adds a burn of his own. A defender is wanted because even the act of giving pain a voice attracts censure."
+      "sharh": "Whenever he speaks of his love, he gets a scolding that burns. He is looking for someone to take his side."
     },
     "2": {
       "translation": [
@@ -74,7 +74,7 @@
         "We crossed the night in kisses and embraces,",
         "spent it all in clasping and holding one another."
       ],
-      "sharh": "Little changes in the vocabulary because the lovers have little wish to change what they are doing. Repetition carries them through the night."
+      "sharh": "He remembers a night spent kissing and holding Alwa. He keeps finding words for the embrace, as if nothing else filled the hours."
     },
     "11": {
       "translation": [
@@ -88,12 +88,12 @@
         "Though our camp today lies eastward in Iraq",
         "and hers lies in Syria,"
       ],
-      "sharh": "The two camps now go on an actual map. The statement remains suspended until he can say what the change in location has done to affection."
+      "sharh": "He is in Iraq, east of Alwa in Syria. In the next line he tells her what the distance has done to his love."
     },
     "13": {
       "translation": [
-        "I have found nothing new for her but affection",
-        "and grown in nothing towards her but love."
+        "all I have gained for her is affection,",
+        "all that has grown in me is love."
       ],
       "sharh": "He supplies the answer to the preceding condition twice. Distance has changed his feeling in one direction only, towards greater attachment."
     },
@@ -109,14 +109,14 @@
         "Extraordinary in his noble ways, he lets you see",
         "the very neck of wealth brought low before him."
       ],
-      "sharh": "Wealth acquires an anatomy and the posture of a captive. Its defeat will be seen in how readily it leaves his possession."
+      "sharh": "He pictures wealth as a captive bowing its head to the caliph. He can give it away as freely as he chooses."
     },
     "16": {
       "translation": [
         "When he gives away full purses, you see a face",
         "whose beauty makes you think of the full moon."
       ],
-      "sharh": "The plural can suggest purses of money or moon-faced beauties. Its sound prepares the full moon that the giver's own face calls to mind."
+      "sharh": "As he gives away purses of money, his face shines like the full moon. An early reader also understood the gifts as people beautiful enough to be called full moons."
     },
     "17": {
       "translation": [
@@ -158,7 +158,7 @@
         "If all the leaders assembled in a place",
         "where you were present, you would be their leader."
       ],
-      "sharh": "A single imagined gathering makes the claim of precedence visible. The title that belongs to each man individually belongs to al-Mutawakkil over them all."
+      "sharh": "Even if all the other leaders met in one place, al-Mutawakkil would be the one they followed."
     },
     "23": {
       "translation": [
@@ -186,21 +186,21 @@
         "You went forward, though going forward was hard,",
         "into perils that must be plunged into by force."
       ],
-      "sharh": "The Arabic presses the words for advancing and plunging into peril into repeated service. The effort of saying them echoes the resistance to be overcome."
+      "sharh": "He praises the Abbasids for pressing on into danger despite the hardship it brings. The repeated words for advancing and plunging in give their movement force."
     },
     "27": {
       "translation": [
-        "God's trustee, may you remain safe for us",
-        "and be granted the long enjoyment of safety and continuance."
+        "God’s trustee, may you stay safe for us.",
+        "May you live long and enjoy that safety."
       ],
       "sharh": "The plural family address contracts to a prayer for the caliph himself. Enjoying safety over time is asked for as a gift in its own right."
     },
     "28": {
       "translation": [
-        "I see al-Mutawakkiliyya's beauties rising.",
-        "The city has brought completeness itself to completion."
+        "I see how beautiful al-Mutawakkiliyya has grown.",
+        "It has reached the height of perfection."
       ],
-      "sharh": "The caliph's name becomes the name of a visible place. The following details of buildings and planting give content to the extravagant claim of completeness."
+      "sharh": "After wishing the caliph a long life, he looks at the city that bears his name. To his eyes its beauty is complete."
     },
     "29": {
       "translation": [
@@ -228,7 +228,7 @@
         "in wonders of many kinds of growth, among them",
         "a harvest of flowers borne singly and in pairs."
       ],
-      "sharh": "The sentence finds its object after the verse break. Looking into the patterned field, he can distinguish even the difference between one flower and a pair."
+      "sharh": "Morning rainclouds and the gentle wind dress the ground in many kinds of flowers. Looking closely, he can see single blooms and pairs."
     },
     "33": {
       "translation": [
@@ -554,7 +554,7 @@
       "word": "كُرهٌ",
       "head": "إِقدَام",
       "root": "ق د م",
-      "meaning": "The courage to advance towards something difficult."
+      "meaning": "Hardship, the difficulty of advancing into danger."
     },
     "26.2.2": {
       "word": "الغَمَراتِ",
@@ -576,7 +576,7 @@
     "28.1.2": {
       "word": "المُتَوَكِّلِيَّةَ",
       "head": "المُتَوَكِّلِيَّة",
-      "meaning": "The city founded by al-Mutawakkil near Samarra, also called al-Ja'fariyya."
+      "meaning": "Al-Mutawakkiliyya, the city al-Mutawakkil built near Samarra. He named a palace there al-Ja'fari."
     },
     "28.2.3": {
       "word": "التَّماما",

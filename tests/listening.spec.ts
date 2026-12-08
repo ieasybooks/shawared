@@ -11,6 +11,27 @@ const slider = (page: Page) => page.getByRole("slider").first();
 /** A word of a verse, however much kashida it is shown with. */
 const verseWord = (page: Page, word: string) => page.getByText(new RegExp(`^${[...word].join("ـ*")}$`));
 
+test("the poem introduction opens its edition at the cited page in either language", async ({ page }) => {
+  const edition = "https://archive.org/details/20221025_20221025_1513/page/n66/mode/1up";
+  await page.context().route(edition, (route) => route.fulfill({ contentType: "text/html", body: "<title>Edition</title>" }));
+  for (const [prefix, about, heading, citation] of [
+    ["", "عن القصيدة", "مصادر النص والشرح", "محمد التونجي"],
+    ["/en", "About the poem", "Sources for the text and commentary", "Muhammad al-Tunji"],
+  ] as const) {
+    await page.goto(`${prefix}/poems/lamiyyat-abi-talib`);
+    await pressPoemAction(page, about);
+    await expect(page.getByRole("heading", { name: heading }).filter({ visible: true })).toBeVisible();
+    const link = page.getByRole("link", { name: new RegExp(citation) }).filter({ visible: true });
+    await expect(link).toHaveAttribute("href", edition);
+    await expect(link).toHaveAttribute("target", "_blank");
+    const opened = page.context().waitForEvent("page");
+    await link.click();
+    const source = await opened;
+    await expect(source).toHaveURL(edition);
+    await source.close();
+  }
+});
+
 test("a sung blessing is labelled between verses and clears when the poem resumes", async ({ page }) => {
   await watchMediaSession(page);
   await page.goto("/en/poems/nahj-al-burda");

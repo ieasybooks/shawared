@@ -20,7 +20,7 @@ Tawil, with ra as rawiy and a sustained u in the rhyme. In 1.1, «أماويّ �
 
 ## Readings and word evidence
 
-At 1.2.3 the kinsmen’s excuses concern his pursuit of Mawiyya. The short crop has f at 6.87 s followed by i at 6.95, agreeing with «في» in al-Zajjaji and Ibn Aydamur. Dar Sadir has «من». At 8.1 the performer says «وحيد أمّه», the mother’s only son, against the print’s «واحد أمّه». At 13.1 narrow Cohere and the longer context retain an initial ayn in «عُنينا», while the anthology has ghayn in «غنينا».
+At 1.2.3 the excuses concern his pursuit of Mawiyya. The Dar Sadir note identifies those who excuse him without specifying a family relationship. Al-Jawhari cites the line under a different sense of the word (below). The short crop has f at 6.87 s followed by i at 6.95, agreeing with «في» in al-Zajjaji and Ibn Aydamur. Dar Sadir has «من». At 8.1 the performer says «وحيد أمّه», the mother’s only son, against the print’s «واحد أمّه». At 13.1 narrow Cohere and the longer context retain an initial ayn in «عُنينا», while the anthology has ghayn in «غنينا».
 
 At 14.1 the complete half only separates «كستنا» and «كسينا» by 0.46. The word alone gives 6.02 points to «كستنا». A fresh phone pass from 126.50 to 128.05 s gives k–a–s–a–t–n–a, with t at 127.39 and n at 127.51. Narrow Cohere also returns «كستنا». Dar Sadir prints «كسينا» and Ibn Aydamur «لبسنا». At 15.1 both full transcripts give «بغياً», oppression towards a kinsman. The printed «بأواً» means pride. The paired cards identify each of these differences at the word it affects.
 
@@ -64,3 +64,11 @@ Release `52d9c752739bb361` has 34 timed half-occurrences, 177 timed words and 9 
 | 17.2 | 160.86–166.00 | يجاورون ألا يكون له ستر | من يجاورني ألا يكون له ستار | Audar takes the vowel before يجاورني into the wide clip. The two finite verbs describe this neighbour and the screen he lacks. Dar Sadir supplies ستر and ends this bayt here. |
 
 This is the only archived textual release. The gap scan found no interval requiring a further verse. The one verifier edge is recorded separately at 8.2 above. [Gap review](../../../media/work/t4Q_sza24t0/gap-review/7c57b37d7b95ec50/gaps.json)
+
+## Bilingual reading
+
+In al-Zajjaji the suitors give a disguised petitioner half or all the provisions she asks of them. Mawiyya then says «ليصف كل واحد منكم نفسه في شعره». The poet is introduced with «وأنشأ حاتم يقول», and her answer to him ends «وقد زوجتك نفسي». [Al-Amali p. 106](https://shamela.ws/book/1336/107) · [p. 108](https://shamela.ws/book/1336/109) · [p. 109](https://shamela.ws/book/1336/110)
+
+In 1, the diwan’s n. 1 says «الواحد عاذر … رفع عنه اللوم». Al-Jawhari quotes the opening with «في طلابكم عُذْر» and explains «العذير: الحال التي يحاولها المرء يعذر عليها». The sources establish no kinship between those offering excuses and Hatim. At 5–7 the diwan has «حشرجت نفس», «الذين أحبّهم» and «قد دمّى أناملنا الحفر». The latest words in this imagined scene are the diggers’ own. [Dar Sadir p. 50](https://archive.org/details/20191019_20191019_1551/page/n49/mode/1up) · [Al-Sihah II, p. 741, عذر](https://shamela.ws/book/23235/1466)
+
+At 13–15 Ibn Aydamur has «غَنينا زماناً»، «لَبِسنا صروف الدهر» and «بأواً», beside the packet’s «عُنينا»، «كستنا» and «بغياً». Dar Sadir p. 51 prints «كَسَينا» and glosses «البأو: الافتخار والتكبّر». At 17 the printed continuation «بعيني عن جارات قومي غفلة … وفي السمع منّي عن حديثهم وقر» answers what protects the neighbour’s privacy. [Al-Durr al-farid IV, p. 232](https://shamela.ws/book/20762/1660) · [Dar Sadir p. 51](https://archive.org/details/20191019_20191019_1551/page/n50/mode/1up)

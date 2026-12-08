@@ -4,42 +4,42 @@
     "name": "Shawared"
   },
   "title": "Anxieties and Sorrows Keep Sleep Away",
-  "intro": "Abd Allah ibn al-Ziba'ra addresses the Prophet after opposing him in Mecca. A sleepless night opens into an account of what the poet regrets and an acknowledgement of the mission he once opposed. The fourteen verses carry the appeal through to its close.",
+  "intro": "Ibn Ishaq attributes this apology to Abd Allah ibn al-Ziba'ra on his return from Najran, when he embraced Islam after the conquest of Mecca. The speaker learns that the Prophet has reproached him and asks forgiveness for the poetry he composed against him. Ibn Hisham says some authorities on poetry disputed the attribution.",
   "abyat": {
     "1": {
       "translation": [
         "Anxieties and cares kept sleep away.",
         "Night's curtain was a tangle of utter darkness."
       ],
-      "sharh": "The word for night's curtain makes darkness feel enclosed. Unease has already begun before he names its cause."
+      "sharh": "His cares keep him awake. The dark folds round him like the hangings of a tent, with no light coming through."
     },
     "2": {
       "translation": [
         "Word came to me that Ahmad blamed me",
         "over it. I passed the night as though in a fever."
       ],
-      "sharh": "Ahmad is the Prophet. The reported reproach gives the opening sleeplessness a bodily expression."
+      "sharh": "Word of the Prophet’s reproach is what has kept him awake. His anxiety feels like a fever."
     },
     "3": {
       "translation": [
-        "Best of men ever carried upon the frame",
-        "of a strong she-camel, long in stride and headlong,"
+        "Best of all who ever rode on the back",
+        "of a strong she-camel, swift and unswerving,"
       ],
-      "sharh": "The address takes the familiar travelling camel as its measure. Of everyone such a mount ever bore, he singles out his listener."
+      "sharh": "He calls the Prophet the best rider ever borne by a she-camel. He pictures a powerful, sure-moving animal that nothing can turn aside."
     },
     "4": {
       "translation": [
-        "I come to excuse myself to you for what",
-        "I did when I wandered blindly in error,"
+        "I ask your forgiveness for what I did",
+        "when I wandered lost in error,"
       ],
-      "sharh": "He describes his past as movement without a destination. His present speech at last has a definite addressee."
+      "sharh": "He asks forgiveness for what he did when he wandered in error. The commentary understands this as the verse he composed before his conversion."
     },
     "5": {
       "translation": [
         "in the days when Sahm urged the most misguided course on me",
         "and Makhzum urged it too."
       ],
-      "sharh": "Naming the two Meccan clans makes the social pressure precise. It also identifies the loyalties he has left behind."
+      "sharh": "His own clan, Sahm, urged him on, and so did Makhzum. What they pressed him to do then he now calls the worst course of all."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "Today my heart believes in the Prophet Muhammad.",
         "Whoever misses this is deprived."
       ],
-      "sharh": "“Today” answers “in the days when”. The change he claims has taken place in the heart."
+      "sharh": "His own heart now believes in Muhammad. He sees anyone who misses out on that faith as deprived."
     },
     "8": {
       "translation": [
@@ -71,15 +71,15 @@
     },
     "10": {
       "translation": [
-        "Upon you is a sign of the Sovereign's own mark,",
-        "a shining light and a seal impressed."
+        "You bear a sign from the Sovereign’s knowledge,",
+        "a shining light and an imprinted seal."
       ],
-      "sharh": "Light can be seen and a seal can be recognised. Both are images of testimony to the Prophet's commission."
+      "sharh": "He sees on the Prophet a sign from God. It shines like a light and carries the authority of a seal."
     },
     "11": {
       "translation": [
-        "Out of love He gave you His proof",
-        "as an honour, and God's proof is great."
+        "After loving you, He gave you His proof",
+        "as an honour, and God’s proof is great."
       ],
       "sharh": "The gift of proof is itself a distinction. The giver's greatness lends weight to the testimony."
     },
@@ -88,14 +88,14 @@
         "I have borne witness that your faith is true",
         "and right, and that your standing among men is great."
       ],
-      "sharh": "What began as a change of heart has become a public testimony by the former opponent."
+      "sharh": "The man who once spoke against the Prophet now bears witness to the truth of his faith and to his standing among people."
     },
     "13": {
       "translation": [
         "God bears witness that Ahmad is chosen,",
-        "honoured and welcomed among the righteous,"
+        "one who welcomes others, a man of honour among the righteous,"
       ],
-      "sharh": "The authority changes between the two declarations. The poet's declaration is followed by God's choosing of the Prophet."
+      "sharh": "God bears witness that Ahmad is chosen. The performance caption describes him as one who welcomes others. The Sira reads a passive participle, making him the one to whom the righteous look and whom they hold in honour."
     },
     "14": {
       "translation": [
@@ -145,7 +145,7 @@
       "word": "غَشومُ",
       "head": "غَشوم",
       "root": "غ ش م",
-      "meaning": "An unjust person heedless of whom he wrongs."
+      "meaning": "A she-camel that cannot be turned aside. Other readings describe her stamina or the deep tracks her feet leave."
     },
     "5.1.4": {
       "word": "خُطَّةٍ",
@@ -174,13 +174,13 @@
       "word": "فِدىً",
       "head": "فَدى",
       "root": "ف د ي",
-      "meaning": "Ransomed or saved someone by offering a substitute."
+      "meaning": "A ransom. He offers both his parents for the Prophet’s sake."
     },
     "10.2.2": {
       "word": "أَغَرُّ",
       "head": "أَغَرّ",
       "root": "غ ر ر",
-      "meaning": "Radiant in appearance and distinguished in deeds."
+      "meaning": "Bright and shining, describing the light."
     },
     "14.1.1": {
       "word": "قَرمٌ",

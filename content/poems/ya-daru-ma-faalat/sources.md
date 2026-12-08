@@ -38,3 +38,7 @@ Kamil, with mim as rawiy. In bayt 1 the sadr scans ––⏑– / ⏑⏑–⏑�
 ## Final timing check
 
 The final highlight for 20.2 ends at 164.65 s on the app master. The 10 half-lines whose end times changed were transcribed again. The final per-half check flags 3 halves.
+
+## Reading the audience
+
+Wagner I pp. 126–128 prints the empty-house opening, the leading mount and the final return of the days. He records the report of the reward «فوصله بألف دينار». At 13 his gloss gives the speaker’s continuing reverence for the king. Al-Ghazali p. 409 describes اعتسر as taking a difficult, unbroken she-camel in hand, then applying the verb to affairs; he explains «رأيه أنفذ من السيف». The garment at 16 represents kingship worn by a boy. [Wagner I pp. 126–128](https://archive.org/details/20211008_20211008_1501/page/n141/mode/1up) · [Al-Ghazali p. 409](https://archive.org/details/20200914_20200914_1734/page/n448/mode/1up)

@@ -34,7 +34,7 @@ const EMAIL = `[${CONTACT}](mailto:${CONTACT})`;
 
 // The App Store, Google Play and AppGallery link the support page and the privacy policy for
 // the apps. Change a page's date with it.
-export const PRIVACY_UPDATED: Record<UiLang, string> = { ar: "٦ ديسمبر ٢٠٢٦", en: "6 December 2026" };
+export const PRIVACY_UPDATED: Record<UiLang, string> = { ar: "٨ ديسمبر ٢٠٢٦", en: "8 December 2026" };
 export const TERMS_UPDATED: Record<UiLang, string> = { ar: "٢٠ نوفمبر ٢٠٢٦", en: "20 November 2026" };
 
 export const ABOUT: Record<UiLang, PageText> = {
@@ -52,7 +52,9 @@ export const ABOUT: Record<UiLang, PageText> = {
       },
       {
         title: "مصدر المحتوى",
-        body: ["نص كل قصيدة مطابق لما يقوله مُلقيها، ومُقابَل بمصادرها من الدواوين والكتب، ومضبوط بالشكل كاملًا. ويُنسب كل تسجيل إلى مُلقيه."],
+        body: [
+          "نقابل القصيدة بمصادرها في الدواوين والكتب، ونضبط نصّها على ما نسمعه من مُلقيها. فإذا وقع في الإلقاء خطأ بيّن، أثبتنا قراءة المصادر وذكرنا في شرح الكلمة ما قاله المُلقي. وننسب كل تسجيل إلى مُلقيه.",
+        ],
       },
       {
         title: "مَن يطوّر شوارد",
@@ -72,14 +74,14 @@ export const ABOUT: Record<UiLang, PageText> = {
       {
         title: "What's in Shawared",
         body: [
-          "Arabic poems from before Islam to today, each with a recording that highlights the verse being recited. Explanations of the verses and their words, notes on each poem and poet, and an English translation. Browse by poet, reciter and meter, or search; keep favorites, make playlists and download recordings to listen offline.",
+          "Arabic poems from before Islam to today, each with a recording that highlights the verse being recited. Explanations of the verses and their words, notes on each poem and poet, and an English translation. Browse by poet, reciter and metre, or search; keep favourites, make playlists and download recordings to listen offline.",
           "Its interface is in Arabic and English.",
         ],
       },
       {
         title: "Where the content comes from",
         body: [
-          "Each poem's text follows what its reciter says, checked against its sources in diwans and books, and is fully vowelled. Every recording is credited to its reciter.",
+          "We check each poem against its editions and add vowel marks to reflect the recitation. When the reciter makes a clear slip, we print the reading from the editions and give the recited word in its word note. Each recording credits its reciter.",
         ],
       },
       {
@@ -137,7 +139,7 @@ export const PRIVACY: Record<UiLang, PageText> = {
       {
         title: "Information stored on your device",
         body: [
-          "Shawared saves on your device your language and appearance choices, whether the next poem plays by itself, the poems you've opened, and your library: favorite poems, poets and reciters, and playlists. Recordings you download in the apps are stored there too, so you can listen offline.",
+          "Shawared saves on your device your language and appearance choices, whether the next poem plays by itself, the poems you've opened, and your library: favourite poems, poets and reciters, and playlists. Recordings you download in the apps are stored there too, so you can listen offline.",
           "None of this is sent to us, and you can remove it by clearing the app's or the site's data.",
           "When you share verses as an image, the image is made on your device and goes only where you send it.",
         ],

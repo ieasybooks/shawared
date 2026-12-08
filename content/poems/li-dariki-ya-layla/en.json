@@ -72,16 +72,16 @@
     "10": {
       "translation": [
         "They persist. If they persist in their crooked course,",
-        "their standing crop will soon be theirs to reap."
+        "their standing crop will soon be cut down."
       ],
-      "sharh": "The harvest threatens the very people raising it. The interval between a standing stalk and a cut one measures how little time remains."
+      "sharh": "The men themselves are the standing crop. If the tribe persists in its injustice, he warns, war will soon cut them down."
     },
     "11": {
       "translation": [
         "Neither their Dayyan nor their Yazid would accept",
         "what they have agreed to for themselves."
       ],
-      "sharh": "Ancestry becomes an argument against the living tribe. Earlier leaders would refuse the very course their descendants now accept."
+      "sharh": "He calls the ruling house of Banu al-Harith to witness against the course the tribe has chosen. Al-Sayrafi identifies al-Dayyan as Yazid ibn Qatan."
     },
     "12": {
       "translation": [
@@ -200,7 +200,7 @@
         "The people of green palms in the valley of Ha'il,",
         "of striped gourds and colocynth seed at Falaj."
       ],
-      "sharh": "The tribal lands include both cultivated palms and wild plants with usable seeds. The names recognise the people through their intimate knowledge of the terrain."
+      "sharh": "He names the people by the plants of their homeland. Green palms grow in the valley of Ha'il. Falaj in al-Yamama has the striped gourds of the colocynth and the seeds inside them."
     },
     "29": {
       "translation": [
@@ -260,8 +260,8 @@
     },
     "37": {
       "translation": [
-        "Would you tear down its banks, your mountain being its mountain,",
-        "hew away its branches, your wood being its wood?"
+        "Would you pull down their banks when their mountain is yours,",
+        "hew off their branches when you grow from the same wood?"
       ],
       "sharh": "He asks the commander to imagine cutting away the structure that supports him. The two parties share both the mountain and the family tree."
     },
@@ -270,7 +270,7 @@
         "The wonder is that you plot against their chiefs",
         "while plunging your sword into men who plot against them."
       ],
-      "sharh": "Murr has already punished other men for precisely the hostility he now contemplates. His ordinary role is to be these chiefs' defender."
+      "sharh": "These are the very chiefs Murr defends whenever someone plots against them. The repeated verb sets the harm he is considering beside the harm he once warded off."
     },
     "39": {
       "translation": [
@@ -281,8 +281,8 @@
     },
     "40": {
       "translation": [
-        "Yours to kindle war at the beginning.",
-        "Once it is fully alight, its extinction is not yours."
+        "You can kindle a war.",
+        "Once it is fully ablaze, you cannot put it out at will."
       ],
       "sharh": "Murr can give the initial order. Once deaths create new claims on both sides, no single commander has an equal power to call everything off."
     },
@@ -295,8 +295,8 @@
     },
     "42": {
       "translation": [
-        "Choose for yourself among the tribes of Madhhij:",
-        "will you force them out of their will or lead them?"
+        "Choose what you want among the tribes of Madhhij.",
+        "Will you force them to do your will, or will you lead them?"
       ],
       "sharh": "He can overpower the tribes or win their acknowledgement as a leader. Those two kinds of authority have different futures."
     },
@@ -445,12 +445,12 @@
       "word": "حَصيدُها",
       "head": "حَصيد",
       "root": "ح ص د",
-      "meaning": "A crop cut down at the harvest."
+      "meaning": "A crop cut down, or one that has dried out while still standing. The warning is about the tribe’s own men."
     },
     "11.2.2-3": {
       "word": "دَيّانُها وَيَزيدُها",
       "head": "الدَّيّان وَيَزيد",
-      "meaning": "Al-Dayyan and Yazid, names in the ruling lineage of Banu al-Harith."
+      "meaning": "Al-Dayyan and Yazid are named as authorities of old. Al-Sayrafi identifies the man called al-Dayyan as Yazid ibn Qatan of Banu al-Harith ibn Ka'b."
     },
     "12.1.4-5": {
       "word": "وَعَبدُ يَغوثِها",
@@ -723,7 +723,7 @@
     "34.1.3": {
       "word": "جَلدٌ",
       "head": "جَلد",
-      "meaning": "Jald, the clan of Jald ibn Malik ibn Udad."
+      "meaning": "The clan of Jald ibn Malik ibn Udad. Another reading names Bakr, losing the echo between Jald (جَلد) and jalid (جليد), “steadfast.”"
     },
     "34.2.5": {
       "word": "جَليدُها",

@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "She who claimed your heart had tired of her",
-  "intro": "These verses move from mutual love to a search for an excuse when the beloved withholds her greeting. Abu al-Faraj al-Isfahani relates in al-Aghani that Abu al-Sa'ib al-Makhzumi admired the ending for its willingness to think well of her. Osama al-Nahari recites all nine verses in the order collected by Yahya al-Jabburi in Shi'r Urwa ibn Udhayna, with several phrases that follow alternative transmissions rather than the edition’s main text.",
+  "intro": "Urwa ibn Udhayna approaches his beloved with a greeting. She gives him none in return. His companion suggests she may have a reason, and Urwa answers with a single word, “Perhaps.” In al-Aghani, Abu al-Sa'ib al-Makhzumi hears the poem and hopes that God will forgive Urwa for thinking so well of her. Osama al-Nahari sings the nine verses collected by Yahya al-Jabburi.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,49 +18,49 @@
         "You feel the longing she says she feels; and each of you",
         "has shown the other all that yearning."
       ],
-      "sharh": "He shares the longing she says she feels, and each has shown the other its full strength. He continues to address himself. The performance uses the past tense abda, “has shown”; al-Jabburi’s main text has yubdi, “shows”."
+      "sharh": "He tells himself that he feels the very longing she complains of. Each has let the other see it all."
     },
     "3": {
       "translation": [
         "Within my ribs there dwells a love for her",
         "that, placed beneath her bed, would make her tremble."
       ],
-      "sharh": "He turns from self-address to a direct account of his own feeling. Love becomes an agitated force that would shake her if it lay beneath her bed. Al-Jabburi and the note in al-Aghani explain aqalla here as making someone tremble, though the verb can also mean lifting or carrying."
+      "sharh": "Love spends the night beneath his ribs. If it lay beneath her bed instead, she would feel its force in her own body and tremble."
     },
     "4": {
       "translation": [
         "By her life, if your love were spread above her",
         "one day when she stood in the sun, it would give her shade."
       ],
-      "sharh": "Swearing by her life, he reverses the preceding image: the love that could shake her from below could also shelter her from the sun if placed above her. Its imagined size conveys the extent of his devotion."
+      "sharh": "He swears by her life and moves the love from beneath her bed to a place above her. What could shake her in bed is wide enough to shade her from the sun."
     },
     "5": {
       "translation": [
         "Whenever thoughts of forgetting her come to you,",
         "your mind pleads with your heart, which draws them out."
       ],
-      "sharh": "He resumes addressing himself: thoughts of forgetting her meet resistance as the inner mind pleads with the heart. The performance gives wajadta, “you find”, supported by two acoustic comparisons and the independent phone sequence; al-Jabburi and the card have wajadtu, “I find”. The recorded order makes damir the intercessor and fuad the recipient, reversing the main lines of al-Jabburi and al-Aghani. What is removed is the thought of forgetting, not his love."
+      "sharh": "Still addressing himself, he imagines what happens at the first thought of forgetting her. His own mind pleads her cause with his heart, until every such thought is drawn out."
     },
     "6": {
       "translation": [
         "Fair-skinned, she knew ease from the first; it shaped her",
         "with skill, making her slender here and full there."
       ],
-      "sharh": "A life of ease becomes a craftsman shaping the beloved. The commentators explain the paired verbs through bodily proportion: a slender waist and appropriately full hips and limbs. “Made her full” therefore describes physical form, rather than greater rank or dignity."
+      "sharh": "Ease came to her early in life. Urwa gives it the deft hands of a goldsmith, fashioning a slender waist and full hips."
     },
     "7": {
       "translation": [
         "When I approached with a greeting and a request,",
         "I feared its difficulty and hoped it would be easy."
       ],
-      "sharh": "He approaches with a greeting and a request, fearing that the request will prove difficult and hoping it will be easily granted. The pronouns refer to the request. This recorded wording differs from the hope for help and fear of humiliation in the main texts of al-Jabburi and al-Aghani."
+      "sharh": "He has plucked up the courage to greet her. He hopes his request will be easy to grant, but first he must wait to see if she will even return his greeting."
     },
     "8": {
       "translation": [
         "She withheld her greeting; I said to my companion,",
-        "“How much it means to us, and how little we receive!”"
+        "“How much it means to us, and how little there is to it!”"
       ],
-      "sharh": "She withholds her greeting, prompting a complaint to his companion. Following al-Jabburi’s explanation, the translation contrasts the greeting’s great value to him with its small quantity. Another traditional explanation contrasts plentiful greetings in the past with their present scarcity."
+      "sharh": "A greeting takes so few words, yet hearing them from her would mean so much. An older reading hears a change over time. Once she greeted him often, now hardly at all."
     },
     "9": {
       "translation": [
@@ -124,7 +124,7 @@
     },
     "4.2.3": {
       "word": "ضَحِيَت",
-      "meaning": "Was exposed to the sun. The edition supplies the i vowel; the close acoustic comparison does not independently settle that short vowel.",
+      "meaning": "Stood exposed to the sun. If his love were above her, it could shelter her.",
       "head": "ضَحِيَ",
       "root": "ض ح و"
     },
@@ -138,7 +138,7 @@
       "word": "وَجَدتَ",
       "head": "وَجَدَ",
       "root": "و ج د",
-      "meaning": "You found or felt: he addresses himself as in “your love” in the preceding verse. Two acoustic comparisons and the phone sequence support the second-person vowel; al-Jabburi and the studio card have wajadtu, “I found”."
+      "meaning": "You felt. He speaks to himself. Al-Jabburi and the studio caption have wajadtu, “I felt.”"
     },
     "5.1.4-5": {
       "word": "وَساوِسَ سَلوَةٍ",
@@ -151,13 +151,13 @@
     },
     "5.2.2": {
       "word": "الضَّميرُ",
-      "meaning": "The inner mind. In the performance it pleads with the heart; the main texts of al-Jabburi and al-Aghani reverse the two nouns.",
+      "meaning": "The inner mind. Here it pleads with his heart on her behalf. In the main texts of al-Jabburi and al-Aghani the heart pleads with the mind.",
       "head": "الضَّمير",
       "root": "ض م ر"
     },
     "5.2.5": {
       "word": "فَسَلَّها",
-      "meaning": "Drew out, removed: the thoughts of forgetting her, not the beloved or his love.",
+      "meaning": "Drew the thoughts of forgetting her out of his heart. His love remains.",
       "head": "سَلَّ",
       "root": "س ل ل"
     },
@@ -168,7 +168,7 @@
     },
     "6.1.2": {
       "word": "باكَرَها",
-      "meaning": "Reached her early: she grew up in ease. Both editions and the studio card write the long-vowel form; the acoustic scorer does not distinguish it from bakkara.",
+      "meaning": "Reached her early. She grew up in ease from the start.",
       "head": "باكَرَ",
       "root": "ب ك ر"
     },
@@ -186,11 +186,11 @@
     },
     "6.2.2-3": {
       "word": "فَأَدَقَّها وَأَجَلَّها",
-      "meaning": "“Made her fine and full”: gave her the slender waist and fuller hips and limbs admired by the commentators. The contrast concerns physical proportion."
+      "meaning": "Made her slender at the waist and full at the hips. Urwa credits ease with a craftsman’s skill."
     },
     "7.1.2": {
       "word": "عَرَضتُ",
-      "meaning": "Approached, presented himself. Some clip decodings give aradtu with d; the scorer does not distinguish d from the written emphatic consonant. The editions and card support aradtu with dad, while the precise performed consonant remains uncertain.",
+      "meaning": "I came before her to greet her.",
       "head": "عَرَضَ",
       "root": "ع ر ض"
     },
@@ -214,7 +214,7 @@
     },
     "8.2.3-5": {
       "word": "أَكثَرَها لَنا وَأَقَلَّها",
-      "meaning": "“How much, and how little”: great in value to him, though little in quantity. The phrase can also contrast former abundance with present scarcity."
+      "meaning": "A great deal to gain from so few words. Another reading contrasts how often she used to greet him with how seldom she does now."
     },
     "9.1.1": {
       "word": "فَدَنا",

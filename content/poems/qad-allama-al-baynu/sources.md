@@ -50,3 +50,7 @@ Scores are sums of frame log probabilities from the repository’s `variants.py`
 | 14.2 | ولو حملت الي الدهرم الانام | ولو حملتا إلي الدهر ملآن | Keep الدهر ملآناً in each occurrence. Both wider clips recover these words, as do the Mu'jiz, the Lami' and even al-Wahidi’s explanation. The same sadr and ajuz recur, so both passes point to the same printed bayt. |
 
 Checked against alignment signature `b178f032c701b884`. The clip index, word confidences and both continuous original-clock transcripts are in `media/work/SrniNpX19FY/`.
+
+## Notes on the explanations
+
+Muʿjiz explains «فلا تلتقي بكاء وسهراً» and hears the separation of the lids beside the gathering of grief in the heart. The last sung verse places the desired praise with the giver: «إنما أسر بما أعطي غيري». [Muʿjiz, p. 155](https://shamela.ws/book/753/155) · [Muʿjiz, p. 156](https://shamela.ws/book/753/156).

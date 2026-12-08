@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { Animated, Pressable, StyleSheet, Text, View, type HostInstance } from "react-native";
 import { Chip, IconButton, Nuqta, Tag } from "../../components/ui/controls";
 import { Dir } from "../../components/ui/Dir";
+import { TextLink } from "../../components/ui/TextLink";
 import { Half } from "../../components/ui/Measure";
 import { t } from "../../lib/i18n";
 import { ease } from "../../lib/motion";
@@ -101,6 +102,27 @@ export function Explanation({ onCollapse }: { onCollapse?: () => void }) {
                     .join(lang === "ar" ? "، " : ", "),
                 })}
               </Text>
+            )}
+            {!!bundle.poem.references?.length && (
+              <View style={styles.references}>
+                <Text accessibilityRole="header" style={[type.labelStrong, { color: palette.fg, textAlign: start }]}>
+                  {t(lang, "textReferences")}
+                </Text>
+                {bundle.poem.references.map(({ citation, url, note }) => (
+                  <View key={citation} style={styles.reference}>
+                    {url ? (
+                      <TextLink href={url}>
+                        <Text style={[type.proseSmall, { color: palette.accentInk, textAlign: start, textDecorationLine: "underline" }]}>
+                          {citation}
+                        </Text>
+                      </TextLink>
+                    ) : (
+                      <Text style={[type.proseSmall, { color: palette.fg, textAlign: start }]}>{citation}</Text>
+                    )}
+                    {note && <Text style={[type.proseSmall, { color: palette.muted, textAlign: start }]}>{note}</Text>}
+                  </View>
+                ))}
+              </View>
             )}
             {recitation.source && <RecordingLink url={recitation.source} onOpen={playback.pause} />}
           </>
@@ -209,6 +231,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: space.l,
   },
   body: { gap: space.l },
+  references: { gap: space.m },
+  reference: { gap: space.s },
   verse: { borderRadius: 12, borderWidth: 1, paddingVertical: space.m, paddingHorizontal: 14 },
   sources: { flexDirection: "row", gap: space.s, flexWrap: "wrap" },
   wordsTitle: { paddingBottom: space.m },

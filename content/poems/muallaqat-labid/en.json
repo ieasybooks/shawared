@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Labid's Muallaqa",
-  "intro": "Labid opens his Muallaqa at abandoned camps, where rain has brought back plants and animals. His recollection of Nawar leads to departure on a camel whose description unfolds into stories of wild asses and a bereaved cow resisting hunters. The later verses bring together convivial pleasures, protection and generosity before closing in praise of his tribe's judgement and trustworthiness. Osama al-Nahari recites eighty-eight bayts in the order of al-Zawzani's edition, with wording variants also documented by al-Tabrizi and Ibn al-Anbari.",
+  "intro": "Labid stands where Nawar’s people once camped. Rain uncovers their traces and brings new life to the valley. As he rides away, his camel’s pace recalls first two wild asses in search of water, then a wild cow who has lost her calf. He closes with the welcome and protection his own people offer.",
   "abyat": {
     "1": {
       "translation": [
         "The camps have vanished, their brief stays and settled homes;",
         "at Mina, Ghawl and Rijam have fallen to the wild."
       ],
-      "sharh": "Both temporary camps and longer settlements have lost their people. The opening distinguishes the vanished human community from the landscape, which will shortly teem with other life."
+      "sharh": "The people have left Mina. Places they stayed for a season and places they settled for longer have alike fallen into ruin."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "Camp traces: since their companions left,",
         "years have run their course, sacred months and others."
       ],
-      "sharh": "Whole years have passed, including both the sacred months and those without their protection. Naming both parts of the year makes the duration complete rather than giving an exact date."
+      "sharh": "Whole years have passed, including both the sacred months and those without their protection."
     },
     "4": {
       "translation": [
@@ -46,21 +46,21 @@
         "The wild rocket's shoots rose tall;",
         "gazelles and ostriches bore young on both valley banks."
       ],
-      "sharh": "Rain raises the plants and brings new animal life. The single verb for bearing young embraces both gazelles and ostriches, although their young arrive differently."
+      "sharh": "After the rain the plants grow tall. On either side of the valley gazelles have fawns and ostriches have chicks."
     },
     "7": {
       "translation": [
         "Wide-eyed cows rest beside their calves, newly delivered;",
         "their young gather in herds across the open ground."
       ],
-      "sharh": "The wild cows and their calves are safe enough to rest and gather openly. Their calm turns the poet's deserted human home into an undisturbed animal nursery."
+      "sharh": "The wild cows and their calves are safe enough to rest and gather openly."
     },
     "8": {
       "translation": [
         "Floods laid the ruins bare, as though they were",
         "pages whose pens renew their surfaces."
       ],
-      "sharh": "The floods uncover rather than simply erase. The comparison imagines pens retracing a faded page, making the old marks visible again."
+      "sharh": "Floodwater strips off the soil and brings back the outlines of the camp, like a pen tracing over old writing."
     },
     "9": {
       "translation": [
@@ -95,7 +95,7 @@
         "Each curtained litter had its poles shaded",
         "by a patterned cloth, a fine veil and its cover."
       ],
-      "sharh": "Layered textiles cover the wooden litter and its passengers. The fine curtain and patterned cloth make the women's presence visible through the elaborate means used to conceal them."
+      "sharh": "Cloth shades the wooden poles of each litter. The curtains hide the women riding inside."
     },
     "14": {
       "translation": [
@@ -144,7 +144,7 @@
         "Abandon longing for one whose bond has swerved;",
         "the worst friend is the one who keeps breaking friendship."
       ],
-      "sharh": "The performed reading condemns the habitual breaker of friendship. His own withdrawal is presented as a response to a wavering bond, rather than an ideal of faithlessness."
+      "sharh": "He counsels leaving a friend whose affection has changed. As recited, the line condemns the man forever breaking ties. The other reading, “the best”, praises someone who cuts off a friend who has already broken faith."
     },
     "21": {
       "translation": [
@@ -172,7 +172,7 @@
         "she still springs against the rein, as though",
         "a tawny cloud, emptied, sped with the south wind."
       ],
-      "sharh": "Her leanness becomes lightness. The emptied cloud moves swiftly before the south wind, just as the exhausted camel can still spring forward against her rein."
+      "sharh": "For all her weariness she springs against the rein, light as a cloud sweeping away after shedding its rain."
     },
     "25": {
       "translation": [
@@ -200,7 +200,7 @@
         "When they passed six months of Jumada,",
         "living on moist plants, their abstinence from water lengthened."
       ],
-      "sharh": "The commentaries differ over how the six months and Jumada are counted. The essential point is that moist winter grazing has allowed the pair to go without visiting water."
+      "sharh": "The pair could go without drinking while the winter pasture was moist. Jumada can mean the cold season here, or the particular month that completed a span of six."
     },
     "29": {
       "translation": [
@@ -221,7 +221,7 @@
         "They pulled a long dust-cloud between them, its shadows flying,",
         "like smoke from a fire whose kindling is fed."
       ],
-      "sharh": "Their running stretches a plume of dust between them. The image of a continually stoked fire gives that dust both density and restless movement."
+      "sharh": "Their hooves draw out a long plume of dust like smoke rising from a freshly fed fire."
     },
     "32": {
       "translation": [
@@ -235,7 +235,7 @@
         "He went on, making her lead; it was his habit,",
         "whenever she turned aside, to push her ahead."
       ],
-      "sharh": "He keeps the female ahead of him whenever she veers away. The verse describes his control of their route as they approach the water, not a permanent reversal of their relative speed."
+      "sharh": "He keeps the female ahead of him whenever she veers away."
     },
     "34": {
       "translation": [
@@ -249,7 +249,7 @@
         "ringed with reeds, shaded among their stems",
         "by a thicket's fallen growth and standing stalks."
       ],
-      "sharh": "Bent and upright reeds together shade the pool. The calm, enclosed image answers the exposed heat and dust of the preceding run."
+      "sharh": "Reeds ring the pool, some upright, others bent over the water."
     },
     "36": {
       "translation": [
@@ -270,7 +270,7 @@
         "for a pale calf in the dust, its limbs torn between",
         "grey hunters whose food is no one's gift."
       ],
-      "sharh": "The calf has already been torn by wolves. Calling their food no one's gift stresses their predatory self-sufficiency, while the mother continues a search whose outcome the reader knows."
+      "sharh": "Grey wolves have pulled the pale calf apart and left it in the dust. His mother is still circling and calling for him."
     },
     "39": {
       "translation": [
@@ -284,7 +284,7 @@
         "She passed the night beneath a steady cloud's downpour,",
         "its unceasing rain soaking the thickets."
       ],
-      "sharh": "The rain nourishes the landscape but burdens the solitary animal. What was a sign of renewal at the poem's opening now deepens her exposure after the loss of her calf."
+      "sharh": "The cow spends the night in steady rain. The same rain that waters the thickets keeps soaking the solitary mother."
     },
     "41": {
       "translation": [
@@ -326,7 +326,7 @@
         "When she grew distracted and her swelling udder withered,",
         "though suckling and weaning had not worn it away,"
       ],
-      "sharh": "The decline of her udder follows bereavement rather than normal suckling and weaning. The performed “grew distracted” is a transmitted alternative to “despaired”."
+      "sharh": "Time passes and her udder shrinks. It is the loss of her calf that dries up her milk."
     },
     "47": {
       "translation": [
@@ -368,21 +368,21 @@
         "She struck Kasab from among them, staining her",
         "with blood; Sukham lay abandoned where they fought."
       ],
-      "sharh": "Two named hounds bear the force of her counterattack. The scene closes with the cow capable of resistance, despite the grief and exposure that preceded it."
+      "sharh": "Her horn finds Kasab and stains her with blood. Sukham lies abandoned where the cow turned to fight."
     },
     "53": {
       "translation": [
         "On that camel, when bright mirages dance at morning",
         "and the hills put on robes of shimmering haze,"
       ],
-      "sharh": "The long animal comparisons now return to the camel. Mirage dresses the hills in moving robes, establishing the harsh conditions in which he relies on her."
+      "sharh": "He is riding his camel again. Through the shimmer of the morning mirage, the hills themselves seem to dance."
     },
     "54": {
       "translation": [
         "I fulfil my purpose, neglecting nothing through misgiving",
         "or fear that someone may blame my pursuit."
       ],
-      "sharh": "The sentence completes the previous verse. The camel enables decisive action, carrying him beyond hesitation and the pressure of other people's criticism."
+      "sharh": "He rides on to do what he set out to do, despite his own misgivings and the blame he may incur."
     },
     "55": {
       "translation": [
@@ -417,14 +417,14 @@
         "I pay dearly for wine from every dark, aged skin,",
         "or black jar broached, its seal broken,"
       ],
-      "sharh": "Wine comes in both skins and sealed jars. Breaking the seal and drawing the drink make the scene tangible, while the high price continues his claim to lavish spending."
+      "sharh": "Wine comes in both skins and sealed jars."
     },
     "60": {
       "translation": [
         "and morning draughts of clear wine, a singer plucking",
         "a stringed instrument her thumb sets right."
       ],
-      "sharh": "The pleasure is musical as well as convivial. The thumb's precise movement gives a close view of the player at work, rather than treating the music as background noise."
+      "sharh": "Over a clear morning draught, he watches the singer’s thumb at work on the strings."
     },
     "61": {
       "translation": [
@@ -459,7 +459,7 @@
         "until the sun laid a hand in the concealing night",
         "and darkness hid the frontier's exposed places."
       ],
-      "sharh": "The sun begins to set, imagined as extending a hand into darkness. Once the exposed approaches are hidden, the lookout can no longer serve its daytime purpose."
+      "sharh": "He holds his lookout until sunset. The sun seems to stretch a hand into the dark as the approaches to the camp disappear."
     },
     "66": {
       "translation": [
@@ -473,7 +473,7 @@
         "I urged her into an ostrich's driven flight,",
         "until she warmed and her bones grew light,"
       ],
-      "sharh": "He drives her into the pace of fleeing ostriches. Warming up makes her movement feel lighter, with the next verse showing the physical consequences of the run."
+      "sharh": "He drives her into the pace of fleeing ostriches."
     },
     "68": {
       "translation": [
@@ -508,7 +508,7 @@
         "I rejected its false claims and acknowledged its rightful ones",
         "as I saw them; its nobles could not outboast me."
       ],
-      "sharh": "His claim to superiority includes recognising what is right in other people's claims. The pride depends on judgement rather than indiscriminate denial of his rivals."
+      "sharh": "He rejects what is false in the gathering, but owns the truth of another man’s claim. None of the chiefs can talk him down."
     },
     "73": {
       "translation": [
@@ -529,7 +529,7 @@
         "Guest and stranger-neighbour seemed",
         "to have descended into Tabala, its hollows lush."
       ],
-      "sharh": "Hospitality makes the guest and the outsider feel they have arrived in fertile country. The comparison extends belonging beyond kin to those who depend on the household's welcome."
+      "sharh": "A guest or a neighbour from outside the tribe eats as well with him as if he had come to the green valleys of Tabala."
     },
     "76": {
       "translation": [
@@ -543,21 +543,21 @@
         "When the winds meet howling, they crown with meat",
         "great bowls like channels, replenished as orphans gather."
       ],
-      "sharh": "The bowls become channels of nourishment, continually supplied. Their size and replenishment matter most when winter makes ordinary subsistence difficult."
+      "sharh": "When the winter winds howl back and forth, his people heap meat on the dishes. Food keeps flowing to the orphans like water in channels."
     },
     "78": {
       "translation": [
         "Whenever the assemblies meet, there is always",
         "one of us to face a great task and undertake it."
       ],
-      "sharh": "Individual achievement widens into a claim about the tribe. Their representative is the person who stays with a difficult responsibility and accepts its burden."
+      "sharh": "When people gather to face a serious matter, someone from his clan will take it on and see it through."
     },
     "79": {
       "translation": [
         "He gives the tribe its rights and rightful due;",
         "another firmly manages its claims, reducing them,"
       ],
-      "sharh": "The leader can uphold the tribe's claims and negotiate concessions with its trust. Some commentators understand the surrendered share as his own; Ibn al-Anbari also records this performed opening half."
+      "sharh": "One man sees the clan gets its due. Another has their trust to settle claims by giving something up. Some take the share he forgoes to be his own."
     },
     "80": {
       "translation": [
@@ -571,7 +571,7 @@
         "From a people whose fathers set their ways;",
         "every people has a practice and a model."
       ],
-      "sharh": "The virtues are presented as inherited practice. Fathers provide a model that subsequent generations can follow, giving present conduct a longer history."
+      "sharh": "The virtues are presented as inherited practice."
     },
     "82": {
       "translation": [
@@ -606,7 +606,7 @@
         "They strive when the tribe is struck by calamity;",
         "they are its horsemen and its judges."
       ],
-      "sharh": "Service takes several forms: resolving calamity, defending the tribe and judging its affairs. The final praise unites practical effort, military protection and trusted authority."
+      "sharh": "They take charge in a calamity, ride out in the tribe’s defence, and settle its disputes."
     },
     "87": {
       "translation": [
@@ -779,7 +779,7 @@
       "word": "فَغَلا",
       "head": "غَلا",
       "root": "غ ل و",
-      "meaning": "Rose and grew tall; the transmitted alternative fa-ala has a similar sense. Both full transcriptions give gh; the acoustic comparison alone is inconclusive."
+      "meaning": "Rose and grew tall. Another reading uses a different verb for the same growth."
     },
     "6.1.3": {
       "word": "الأَيهُقانِ",
@@ -905,6 +905,311 @@
       "head": "ثُمام",
       "root": "ث م م",
       "meaning": "Thumam: grass used around and over shelters for protection and shade."
+    },
+    "70.1.1": {
+      "word": "وَكَثيرَةٍ",
+      "head": "كَثيرَة",
+      "root": "ك ث ر",
+      "meaning": "Describes an unstated gathering; al-Tabrizi favours this sense because the following verses concern public argument."
+    },
+    "70.2.2": {
+      "word": "نَوافِلُها",
+      "head": "نَوافِل",
+      "root": "ن ف ل",
+      "meaning": "Its gifts and hoped-for rewards."
+    },
+    "70.2.4": {
+      "word": "ذامُها",
+      "head": "ذام",
+      "root": "ذ أ م",
+      "meaning": "Its censure or disparagement of someone who fails there."
+    },
+    "71.1.1": {
+      "word": "غُلبٌ",
+      "head": "غُلب",
+      "root": "غ ل ب",
+      "meaning": "Thick-necked, powerful men."
+    },
+    "71.1.2": {
+      "word": "تَشَذَّرُ",
+      "head": "تَشَذَّرَ",
+      "root": "ش ذ ر",
+      "meaning": "Threaten one another with forceful gestures."
+    },
+    "71.1.3": {
+      "word": "بِالذُّحولِ",
+      "head": "ذُحول",
+      "root": "ذ ح ل",
+      "meaning": "With old blood-feuds or grudges."
+    },
+    "71.2.2": {
+      "word": "البَدِيِّ",
+      "head": "البَدِيّ",
+      "root": "ب د و",
+      "meaning": "The open desert; also identified as a valley belonging to Banu Amir."
+    },
+    "71.2.3": {
+      "word": "رَواسِياً",
+      "head": "رَواسٍ",
+      "root": "ر س و",
+      "meaning": "Firmly planted and unmoving."
+    },
+    "72.1.3": {
+      "word": "وَبُؤتُ",
+      "head": "باءَ",
+      "root": "ب و أ",
+      "meaning": "Acknowledged and accepted the rightful claim; also explained as returning with it victoriously."
+    },
+    "73.1.1-2": {
+      "word": "وَجَزورِ أَيسارٍ",
+      "head": "جَزور أَيسار",
+      "root": "ي س ر",
+      "meaning": "A camel whose meat is divided by participants using gaming arrows."
+    },
+    "73.1.4": {
+      "word": "لِحَتفِها",
+      "head": "حَتف",
+      "root": "ح ت ف",
+      "meaning": "To its slaughter so that its meat can be distributed."
+    },
+    "73.2.1": {
+      "word": "بِمَغالِقَ",
+      "head": "مَغالِق",
+      "root": "غ ل ق",
+      "meaning": "Gaming arrows that determine shares and the participants' liability for the cost."
+    },
+    "73.2.2-3": {
+      "word": "مُتَشابِهٍ أَجسامُها",
+      "head": "مُتَشابِه أَجسامُها",
+      "root": "ش ب ه",
+      "meaning": "Alike in shape despite their different allocations; al-Tabrizi's main text has “marks” instead of “bodies”."
+    },
+    "74.1.3": {
+      "word": "لِعاقِرٍ",
+      "head": "عاقِر",
+      "root": "ع ق ر",
+      "meaning": "A she-camel that does not bear young."
+    },
+    "74.1.5": {
+      "word": "مُطفِلٍ",
+      "head": "مُطفِل",
+      "root": "ط ف ل",
+      "meaning": "A she-camel with a young calf."
+    },
+    "74.2.4": {
+      "word": "لِحامُها",
+      "head": "لِحام",
+      "root": "ل ح م",
+      "meaning": "Its meat, using a plural form of lahm."
+    },
+    "75.1.2-3": {
+      "word": "وَالجارُ الجَنيبُ",
+      "head": "الجار الجَنيب",
+      "root": "ج ن ب",
+      "meaning": "The outsider-neighbour who has no kinship tie to the household."
+    },
+    "75.2.2": {
+      "word": "تَبالَةَ",
+      "head": "تَبالَة",
+      "meaning": "Tabala: a place proverbial here for fertility and abundant palms."
+    },
+    "75.2.4": {
+      "word": "أَهضامُها",
+      "head": "أَهضام",
+      "root": "ه ض م",
+      "meaning": "Its low-lying hollows, where floodwater collects."
+    },
+    "76.1.3": {
+      "word": "الأَطنابِ",
+      "head": "أَطناب",
+      "root": "ط ن ب",
+      "meaning": "Tent-ropes, standing for the tents and the households within them."
+    },
+    "76.1.5": {
+      "word": "رَذِيَّةٍ",
+      "head": "رَذِيَّة",
+      "root": "ر ذ ي",
+      "meaning": "A woman worn down by poverty; originally a term for an exhausted camel abandoned on the road."
+    },
+    "76.2.2": {
+      "word": "البَلِيَّةِ",
+      "head": "بَلِيَّة",
+      "root": "ب ل ي",
+      "meaning": "Baliyya: a camel traditionally tied beside its owner's grave and left without food or water to die."
+    },
+    "76.2.3-4": {
+      "word": "قالِصٍ أَهدامُها",
+      "head": "قالِص أَهدامُها",
+      "root": "ق ل ص",
+      "meaning": "Her ragged clothes drawn short, leaving her poorly covered."
+    },
+    "77.1.1": {
+      "word": "وَيُكَلِّلونَ",
+      "head": "كَلَّلَ",
+      "root": "ك ل ل",
+      "meaning": "Crown the serving bowls with layers of meat."
+    },
+    "77.1.4": {
+      "word": "تَناوَحَت",
+      "head": "تَناوَحَ",
+      "root": "ن و ح",
+      "meaning": "Blew against one another, describing winter winds."
+    },
+    "77.2.1": {
+      "word": "خُلُجاً",
+      "head": "خُلُج",
+      "root": "خ ل ج",
+      "meaning": "Broad food-bowls likened to channels or inlets of water."
+    },
+    "77.2.3-4": {
+      "word": "شَوارِعاً أَيتامُها",
+      "head": "شَوارِع أَيتامُها",
+      "root": "ش ر ع",
+      "meaning": "With orphans approaching them as people approach water to drink."
+    },
+    "78.2.2-3": {
+      "word": "لِزازُ عَظيمَةٍ",
+      "head": "لِزاز عَظيمَة",
+      "root": "ل ز ز",
+      "meaning": "One who stays with a great responsibility, likened to a bar that secures a door."
+    },
+    "78.2.4": {
+      "word": "جَشّامُها",
+      "head": "جَشّام",
+      "root": "ج ش م",
+      "meaning": "Someone who takes on an arduous task."
+    },
+    "79.1.3-4": {
+      "word": "حَقَّها وَحَقيقَها",
+      "head": "حَقّ وَحَقيق",
+      "root": "ح ق ق",
+      "meaning": "Its rights and the interests that must be protected. Ibn al-Anbari records this half as al-Asma'i's reading."
+    },
+    "79.2.1": {
+      "word": "وَمُغَذمِرٌ",
+      "head": "مُغَذمِر",
+      "root": "غ ذ م ر",
+      "meaning": "A leader whose people trust him to settle claims."
+    },
+    "79.2.3": {
+      "word": "هَضّامُها",
+      "head": "هَضّام",
+      "root": "ه ض م",
+      "meaning": "One who reduces claims by consent for a purpose, or surrenders his own entitlement in the alternative explanation."
+    },
+    "80.1.6": {
+      "word": "النَّدى",
+      "head": "نَدى",
+      "root": "ن د و",
+      "meaning": "Generosity and giving."
+    },
+    "80.2.3": {
+      "word": "رَغائِبٍ",
+      "head": "رَغائِب",
+      "root": "ر غ ب",
+      "meaning": "Valuable possessions that people desire."
+    },
+    "80.2.4": {
+      "word": "غَنّامُها",
+      "head": "غَنّام",
+      "root": "غ ن م",
+      "meaning": "One who repeatedly wins those valuable gains."
+    },
+    "81.1.3": {
+      "word": "سَنَّت",
+      "head": "سَنَّ",
+      "root": "س ن ن",
+      "meaning": "Established a practice for others to follow."
+    },
+    "81.2.4": {
+      "word": "وَإِمامُها",
+      "head": "إِمام",
+      "root": "أ م م",
+      "meaning": "Its model to follow, or the person who establishes the way."
+    },
+    "82.1.2": {
+      "word": "يَطبَعونَ",
+      "head": "طَبِعَ",
+      "root": "ط ب ع",
+      "meaning": "Incur disgrace or a stain on their reputation; the negation denies this of them."
+    },
+    "82.1.4": {
+      "word": "يَبورُ",
+      "head": "بارَ",
+      "root": "ب و ر",
+      "meaning": "Perish, lose value or fail to have lasting effect."
+    },
+    "82.2.6": {
+      "word": "أَحلامُها",
+      "head": "أَحلام",
+      "root": "ح ل م",
+      "meaning": "Their judgement and understanding, not dreams during sleep."
+    },
+    "83.1.4": {
+      "word": "المَليكُ",
+      "head": "مَليك",
+      "root": "م ل ك",
+      "meaning": "The Sovereign: God as the one who allots people's shares."
+    },
+    "83.2.2": {
+      "word": "الخَلائِقَ",
+      "head": "خَلائِق",
+      "root": "خ ل ق",
+      "meaning": "Natural dispositions and qualities of character."
+    },
+    "84.2.1": {
+      "word": "أَوفى",
+      "head": "أَوفى",
+      "root": "و ف ي",
+      "meaning": "Granted fully or generously increased the share."
+    },
+    "84.2.4": {
+      "word": "قَسّامُها",
+      "head": "قَسّام",
+      "root": "ق س م",
+      "meaning": "The distributor of trustworthiness among people: God."
+    },
+    "85.1.3": {
+      "word": "بَيتاً",
+      "head": "بَيت",
+      "root": "ب ي ت",
+      "meaning": "A house of honour or standing, imagined as a building containing the community."
+    },
+    "85.1.5": {
+      "word": "سَمكُهُ",
+      "head": "سَمك",
+      "root": "س م ك",
+      "meaning": "Its height or raised roof."
+    },
+    "86.1.2": {
+      "word": "السُّعاةُ",
+      "head": "سُعاة",
+      "root": "س ع ي",
+      "meaning": "Those who work to resolve the tribe's difficulties and attend to its affairs."
+    },
+    "86.1.5": {
+      "word": "أُفظِعَت",
+      "head": "أُفظِعَ",
+      "root": "ف ظ ع",
+      "meaning": "Was struck by a grave misfortune."
+    },
+    "87.2.1": {
+      "word": "وَالمُرمِلاتِ",
+      "head": "مُرمِلات",
+      "root": "ر م ل",
+      "meaning": "Women whose provisions are exhausted, including widows in need."
+    },
+    "88.1.4": {
+      "word": "يُبَطِّئَ",
+      "head": "بَطَّأَ",
+      "root": "ب ط أ",
+      "meaning": "Delays aid; alternatively, accuses them of slowness out of envy to turn others away."
+    },
+    "88.2.6": {
+      "word": "لِئامُها",
+      "head": "لِئام",
+      "root": "ل أ م",
+      "meaning": "Base or disloyal people who may side with opponents."
     },
     "12.1.2": {
       "word": "ظُعنُ",
@@ -1192,6 +1497,12 @@
       "root": "ج ه م",
       "meaning": "A cloud emptied of its rain and therefore moving lightly."
     },
+    "13.1.4": {
+      "word": "يُظِلُّ",
+      "head": "أَظَلَّ",
+      "root": "ظ ل ل",
+      "meaning": "Shades the litter poles."
+    },
     "25.1.2": {
       "word": "مُلمِعٌ",
       "head": "مُلمِع",
@@ -1338,7 +1649,7 @@
       "word": "سَبِطاً",
       "head": "سَبِط",
       "root": "س ب ط",
-      "meaning": "A long, trailing plume of dust; the noun “dust” is understood. Both editions and the narrow transcript support it, while the wider transcript suggests q; the consonant remains acoustically uncertain."
+      "meaning": "A long trailing plume of dust."
     },
     "31.2.2": {
       "word": "مُشعَلَةٍ",
@@ -1423,6 +1734,12 @@
       "root": "ص ر ع",
       "meaning": "The bent or fallen reeds of the thicket and those still standing."
     },
+    "31.2.3": {
+      "word": "يُشَبُّ",
+      "head": "شَبَّ",
+      "root": "ش ب ب",
+      "meaning": "Is kindled and fed."
+    },
     "36.1.4": {
       "word": "مَسبوعَةٌ",
       "head": "مَسبوعَة",
@@ -1493,13 +1810,13 @@
       "word": "شِلوَهُ",
       "head": "شِلو",
       "root": "ش ل و",
-      "meaning": "Its body or the remains of its limbs after the attack. The acoustic outputs render sh close to s; the editions’ reading is retained for the torn body."
+      "meaning": "The mangled body of the calf."
     },
     "38.2.1": {
       "word": "غُبسٌ",
       "head": "غُبس",
       "root": "غ ب س",
-      "meaning": "Grey or dusky wolves; the plural of aghbas. The initial consonant is unclear acoustically, and both clip transcripts give abs; the editions support gh and the wolves’ grey colour."
+      "meaning": "Grey or dusky wolves."
     },
     "38.2.3-5": {
       "word": "لا يُمَنُّ طَعامُها",
@@ -1730,7 +2047,7 @@
     "52.1.3": {
       "word": "كَسابَ",
       "head": "كَساب",
-      "meaning": "Kasab: one of the hunting dogs; transmitted with either a final a or i vowel. Both clip transcripts give Kathab, but the s reading fits better; the vowel after b remains uncertain."
+      "meaning": "Kasab, one of the hounds."
     },
     "52.1.4": {
       "word": "فَضُرِّجَت",
@@ -1777,7 +2094,7 @@
       "word": "أُفَرِّطُ",
       "head": "أَفرَطَ",
       "root": "ف ر ط",
-      "meaning": "Neglect or fail to complete the purpose, in the traditional explanation of this passage. The narrow transcript has q and the wider one t. The scores do not separate them, so the reading of both commentaries is retained."
+      "meaning": "I do not neglect it or leave it unfinished."
     },
     "54.1.5": {
       "word": "ريبَةً",
@@ -2096,323 +2413,6 @@
       "head": "أَجَدَّ",
       "root": "ج د د",
       "meaning": "Pressed on swiftly and earnestly."
-    },
-    "70.1.1": {
-      "word": "وَكَثيرَةٍ",
-      "head": "كَثيرَة",
-      "root": "ك ث ر",
-      "meaning": "Describes an unstated gathering; al-Tabrizi favours this sense because the following verses concern public argument."
-    },
-    "70.2.2": {
-      "word": "نَوافِلُها",
-      "head": "نَوافِل",
-      "root": "ن ف ل",
-      "meaning": "Its gifts and hoped-for rewards."
-    },
-    "70.2.4": {
-      "word": "ذامُها",
-      "head": "ذام",
-      "root": "ذ أ م",
-      "meaning": "Its censure or disparagement of someone who fails there."
-    },
-    "71.1.1": {
-      "word": "غُلبٌ",
-      "head": "غُلب",
-      "root": "غ ل ب",
-      "meaning": "Thick-necked, powerful men."
-    },
-    "71.1.2": {
-      "word": "تَشَذَّرُ",
-      "head": "تَشَذَّرَ",
-      "root": "ش ذ ر",
-      "meaning": "Threaten one another with forceful gestures."
-    },
-    "71.1.3": {
-      "word": "بِالذُّحولِ",
-      "head": "ذُحول",
-      "root": "ذ ح ل",
-      "meaning": "With old blood-feuds or grudges."
-    },
-    "71.2.2": {
-      "word": "البَدِيِّ",
-      "head": "البَدِيّ",
-      "root": "ب د و",
-      "meaning": "The open desert; also identified as a valley belonging to Banu Amir."
-    },
-    "71.2.3": {
-      "word": "رَواسِياً",
-      "head": "رَواسٍ",
-      "root": "ر س و",
-      "meaning": "Firmly planted and unmoving."
-    },
-    "72.1.3": {
-      "word": "وَبُؤتُ",
-      "head": "باءَ",
-      "root": "ب و أ",
-      "meaning": "Acknowledged and accepted the rightful claim; also explained as returning with it victoriously."
-    },
-    "73.1.1-2": {
-      "word": "وَجَزورِ أَيسارٍ",
-      "head": "جَزور أَيسار",
-      "root": "ي س ر",
-      "meaning": "A camel whose meat is divided by participants using gaming arrows."
-    },
-    "73.1.4": {
-      "word": "لِحَتفِها",
-      "head": "حَتف",
-      "root": "ح ت ف",
-      "meaning": "To its slaughter so that its meat can be distributed."
-    },
-    "73.2.1": {
-      "word": "بِمَغالِقَ",
-      "head": "مَغالِق",
-      "root": "غ ل ق",
-      "meaning": "Gaming arrows that determine shares and the participants' liability for the cost."
-    },
-    "73.2.2-3": {
-      "word": "مُتَشابِهٍ أَجسامُها",
-      "head": "مُتَشابِه أَجسامُها",
-      "root": "ش ب ه",
-      "meaning": "Alike in shape despite their different allocations; al-Tabrizi's main text has “marks” instead of “bodies”."
-    },
-    "74.1.3": {
-      "word": "لِعاقِرٍ",
-      "head": "عاقِر",
-      "root": "ع ق ر",
-      "meaning": "A she-camel that does not bear young."
-    },
-    "74.1.5": {
-      "word": "مُطفِلٍ",
-      "head": "مُطفِل",
-      "root": "ط ف ل",
-      "meaning": "A she-camel with a young calf."
-    },
-    "74.2.4": {
-      "word": "لِحامُها",
-      "head": "لِحام",
-      "root": "ل ح م",
-      "meaning": "Its meat, using a plural form of lahm."
-    },
-    "75.1.2-3": {
-      "word": "وَالجارُ الجَنيبُ",
-      "head": "الجار الجَنيب",
-      "root": "ج ن ب",
-      "meaning": "The outsider-neighbour who has no kinship tie to the household."
-    },
-    "75.2.2": {
-      "word": "تَبالَةَ",
-      "head": "تَبالَة",
-      "meaning": "Tabala: a place proverbial here for fertility and abundant palms."
-    },
-    "75.2.4": {
-      "word": "أَهضامُها",
-      "head": "أَهضام",
-      "root": "ه ض م",
-      "meaning": "Its low-lying hollows, where floodwater collects."
-    },
-    "76.1.3": {
-      "word": "الأَطنابِ",
-      "head": "أَطناب",
-      "root": "ط ن ب",
-      "meaning": "Tent-ropes, standing for the tents and the households within them."
-    },
-    "76.1.5": {
-      "word": "رَذِيَّةٍ",
-      "head": "رَذِيَّة",
-      "root": "ر ذ ي",
-      "meaning": "A woman worn down by poverty; originally a term for an exhausted camel abandoned on the road."
-    },
-    "76.2.2": {
-      "word": "البَلِيَّةِ",
-      "head": "بَلِيَّة",
-      "root": "ب ل ي",
-      "meaning": "Baliyya: a camel traditionally tied beside its owner's grave and left without food or water to die."
-    },
-    "76.2.3-4": {
-      "word": "قالِصٍ أَهدامُها",
-      "head": "قالِص أَهدامُها",
-      "root": "ق ل ص",
-      "meaning": "Her ragged clothes drawn short, leaving her poorly covered."
-    },
-    "77.1.1": {
-      "word": "وَيُكَلِّلونَ",
-      "head": "كَلَّلَ",
-      "root": "ك ل ل",
-      "meaning": "Crown the serving bowls with layers of meat."
-    },
-    "77.1.4": {
-      "word": "تَناوَحَت",
-      "head": "تَناوَحَ",
-      "root": "ن و ح",
-      "meaning": "Blew against one another, describing winter winds."
-    },
-    "77.2.1": {
-      "word": "خُلُجاً",
-      "head": "خُلُج",
-      "root": "خ ل ج",
-      "meaning": "Broad food-bowls likened to channels or inlets of water."
-    },
-    "77.2.3-4": {
-      "word": "شَوارِعاً أَيتامُها",
-      "head": "شَوارِع أَيتامُها",
-      "root": "ش ر ع",
-      "meaning": "With orphans approaching them as people approach water to drink."
-    },
-    "78.2.2-3": {
-      "word": "لِزازُ عَظيمَةٍ",
-      "head": "لِزاز عَظيمَة",
-      "root": "ل ز ز",
-      "meaning": "One who stays with a great responsibility, likened to a bar that secures a door."
-    },
-    "78.2.4": {
-      "word": "جَشّامُها",
-      "head": "جَشّام",
-      "root": "ج ش م",
-      "meaning": "One who readily undertakes its hardships. The clips and phone trace sound closer to s; sh is retained from both editions for the sense of undertaking hardship."
-    },
-    "79.1.3-4": {
-      "word": "حَقَّها وَحَقيقَها",
-      "head": "حَقّ وَحَقيق",
-      "root": "ح ق ق",
-      "meaning": "Its rights and the interests that must be protected. Ibn al-Anbari records this half as al-Asma'i's reading."
-    },
-    "79.2.1": {
-      "word": "وَمُغَذمِرٌ",
-      "head": "مُغَذمِر",
-      "root": "غ ذ م ر",
-      "meaning": "A trusted leader authorised to negotiate claims; also understood as one who freely gives his own share to the tribe. Both transcripts and the phone trace suggest d. The commentaries give dh in the established word for this sense, retained here with the difference disclosed."
-    },
-    "79.2.3": {
-      "word": "هَضّامُها",
-      "head": "هَضّام",
-      "root": "ه ض م",
-      "meaning": "One who reduces claims by consent for a purpose, or surrenders his own entitlement in the alternative explanation."
-    },
-    "80.1.6": {
-      "word": "النَّدى",
-      "head": "نَدى",
-      "root": "ن د و",
-      "meaning": "Generosity and giving."
-    },
-    "80.2.3": {
-      "word": "رَغائِبٍ",
-      "head": "رَغائِب",
-      "root": "ر غ ب",
-      "meaning": "Valuable possessions that people desire."
-    },
-    "80.2.4": {
-      "word": "غَنّامُها",
-      "head": "غَنّام",
-      "root": "غ ن م",
-      "meaning": "One who repeatedly wins those valuable gains."
-    },
-    "81.1.3": {
-      "word": "سَنَّت",
-      "head": "سَنَّ",
-      "root": "س ن ن",
-      "meaning": "Established a practice for others to follow."
-    },
-    "81.2.4": {
-      "word": "وَإِمامُها",
-      "head": "إِمام",
-      "root": "أ م م",
-      "meaning": "Its model to follow, or the person who establishes the way."
-    },
-    "82.1.2": {
-      "word": "يَطبَعونَ",
-      "head": "طَبِعَ",
-      "root": "ط ب ع",
-      "meaning": "Incur disgrace or a stain on their reputation; the negation denies this of them."
-    },
-    "82.1.4": {
-      "word": "يَبورُ",
-      "head": "بارَ",
-      "root": "ب و ر",
-      "meaning": "Perish, lose value or fail to have lasting effect."
-    },
-    "82.2.6": {
-      "word": "أَحلامُها",
-      "head": "أَحلام",
-      "root": "ح ل م",
-      "meaning": "Their judgement and understanding, not dreams during sleep."
-    },
-    "83.1.4": {
-      "word": "المَليكُ",
-      "head": "مَليك",
-      "root": "م ل ك",
-      "meaning": "The Sovereign: God as the one who allots people's shares."
-    },
-    "83.2.2": {
-      "word": "الخَلائِقَ",
-      "head": "خَلائِق",
-      "root": "خ ل ق",
-      "meaning": "Natural dispositions and qualities of character."
-    },
-    "84.2.1": {
-      "word": "أَوفى",
-      "head": "أَوفى",
-      "root": "و ف ي",
-      "meaning": "Granted fully or generously increased the share."
-    },
-    "84.2.4": {
-      "word": "قَسّامُها",
-      "head": "قَسّام",
-      "root": "ق س م",
-      "meaning": "The distributor of trustworthiness among people: God."
-    },
-    "85.1.3": {
-      "word": "بَيتاً",
-      "head": "بَيت",
-      "root": "ب ي ت",
-      "meaning": "A house of honour or standing, imagined as a building containing the community."
-    },
-    "85.1.5": {
-      "word": "سَمكُهُ",
-      "head": "سَمك",
-      "root": "س م ك",
-      "meaning": "Its height or raised roof."
-    },
-    "86.1.2": {
-      "word": "السُّعاةُ",
-      "head": "سُعاة",
-      "root": "س ع ي",
-      "meaning": "Those who work to resolve the tribe's difficulties and attend to its affairs."
-    },
-    "86.1.5": {
-      "word": "أُفظِعَت",
-      "head": "أُفظِعَ",
-      "root": "ف ظ ع",
-      "meaning": "Was struck by a grave or terrible calamity. Both clip transcripts give d rather than z; independent phones do not settle the consonant, so the editions’ emphatic z is retained."
-    },
-    "87.2.1": {
-      "word": "وَالمُرمِلاتِ",
-      "head": "مُرمِلات",
-      "root": "ر م ل",
-      "meaning": "Women whose provisions are exhausted, including widows in need."
-    },
-    "88.1.4": {
-      "word": "يُبَطِّئَ",
-      "head": "بَطَّأَ",
-      "root": "ب ط أ",
-      "meaning": "Delays aid; alternatively, accuses them of slowness out of envy to turn others away."
-    },
-    "88.2.6": {
-      "word": "لِئامُها",
-      "head": "لِئام",
-      "root": "ل أ م",
-      "meaning": "Base or disloyal people who may side with opponents."
-    },
-    "13.1.4": {
-      "word": "يُظِلُّ",
-      "head": "أَظَلَّ",
-      "root": "ظ ل ل",
-      "meaning": "Shades and covers the poles. Both transcripts give an emphatic d, but independent phones support a sound closer to the editions’ emphatic z."
-    },
-    "31.2.3": {
-      "word": "يُشَبُّ",
-      "head": "شَبَّ",
-      "root": "ش ب ب",
-      "meaning": "Is kindled and fed. Both clip transcripts give s and the phone trace is close to it; the editions’ sh is retained for the intended meaning, with the difference disclosed."
     }
   }
 }

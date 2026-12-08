@@ -69,3 +69,7 @@ The fifteen windows below fall at held cadences, pauses or the tail after the fi
 | 1.1 → 1.2 | 122.98–125.74 | `(تحذير حرق)` | `المصدر: كتاب "الإنسان في الإسلام" لعبدالعزيز رفاعي` |
 | 2.1 → 2.2 | 138.30–140.16 | ∅ | ∅ |
 | 2.2 → end | 145.00–149.40 | ∅ | ∅ |
+
+## Editorial reading
+
+Baku reports «لا أجدها في كل ما في مكتبتي من طبعات لديوان ابن الفارض» and names three editions. Ibn Hijja’s story is limited to the two verses beginning «يا محرقاً», with «فسقط من الشمعة نقطة على وجهه». Al-Bataluni prints «واحرص على قلبي فإنك فيه» under Mujir al-Din ibn Tamim’s name. Neither report assigns the complete poem. Baku offers «وابن أبيه» as a possible continuation of the kinship metaphor. The closing card gives that possibility in full alongside the oath. [Ibn Hijja I, p. 32](https://shamela.ws/book/11056/31) · [Al-Bataluni, p. 11](https://shamela.ws/book/28175/9) · [Baku, 24 October 2019](https://alroya.om/post/248904)

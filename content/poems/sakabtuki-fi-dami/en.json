@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "You Are the Harbour of My Life",
-  "intro": "Faruq Juwayda called this poem “You Are the Harbour of My Life” in his collected poems. A dream in one lover’s blood becomes a child the two can see and carry. When one asks whether they might destroy what they have built, the other answers with an image of a voyage and its harbour. Ziad Ayman sings the complete poem, lingering over the question and its reply.",
+  "intro": "Faruq Juwayda takes the title from one lover’s answer to the other. Love begins as a dream in the speaker’s blood, then becomes a child they carry together. When one asks whether they might tear down what they have built, the other calls the beloved a harbour. Ziad Ayman repeats the question and its reply in the song.",
   "abyat": {
     "1": {
       "translation": [
         "I poured you into my blood as a dream",
-        "for the folds of my heart to tend."
+        "and the folds of my heart tend it."
       ],
-      "sharh": "The dream enters his body as something fluid. Once inside it becomes a living thing the innermost parts of his heart can look after."
+      "sharh": "The speaker pours the beloved into his own blood in the form of a dream. Once inside, the dream is alive enough for his heart to care for it."
     },
     "2": {
       "translation": [
-        "My heart went about in joy,",
-        "singing its secret confidence."
+        "And in its joy my heart began",
+        "to sing the secret it had whispered."
       ],
-      "sharh": "A confidence is usually spoken so that few can hear. The heart’s joy is too great for that and gives the secret a tune."
+      "sharh": "The joyful heart begins to sing. What had been a confidence whispered inwardly now has a tune someone else could hear."
     },
     "3": {
       "translation": [
@@ -36,10 +36,10 @@
     },
     "5": {
       "translation": [
-        "It came to believe in the dark of an age",
-        "stubborn in its wrongdoing."
+        "And my heart found faith, though the age was dark",
+        "and stubborn in its sins."
       ],
-      "sharh": "The heart finds faith even as the age around it persists in doing wrong. Giving the age sins of its own makes that darkness a moral one."
+      "sharh": "The heart that sees the beloved’s eyes everywhere has found something to believe in. The age around it is still dark and stubborn in its wrongdoing."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "I asked you, “Will we one day, I wonder,",
         "tear down what we have built?”"
       ],
-      "sharh": "The danger comes from the very hands that have made the relationship. Asking about it aloud is a sudden break in the couple’s happiness."
+      "sharh": "The singing gives way to a question about their future. The speaker imagines the very two people who built this love bringing it down."
     },
     "9": {
       "translation": [
@@ -79,9 +79,9 @@
     "11": {
       "translation": [
         "My love, our love is our fate.",
-        "However far it goes astray, we find it again.”"
+        "Whenever it is lost, we find it again.”"
       ],
-      "sharh": "The reply ends with a plural verb. Finding love again is something the two do together, just as together they once carried it."
+      "sharh": "The answering lover calls their love their fate. The two who once carried it together will find it together again whenever it is lost."
     }
   },
   "words": {
@@ -89,7 +89,7 @@
       "word": "سَكَبتُكَ",
       "head": "سَكَبَ",
       "root": "س ك ب",
-      "meaning": "Poured. Ayman addresses a man in the song. The printed poem opens with the feminine form of “you”."
+      "meaning": "“I poured you.” Ayman uses a masculine form for “you”. The book addresses a woman."
     },
     "1.2.1": {
       "word": "حَنايا",
@@ -124,7 +124,7 @@
       "word": "وَآمَنَ",
       "head": "آمَنَ",
       "root": "أ م ن",
-      "meaning": "Came to believe. The separate collection prints the long opening vowel. The release description instead doubles the middle consonant."
+      "meaning": "Found faith. The long opening vowel in the separate collection gives the verb its sense of believing."
     },
     "5.1.3": {
       "word": "دُجى",
@@ -141,7 +141,7 @@
       "word": "سَأَلتُكَ",
       "head": "سَأَلَ",
       "root": "س أ ل",
-      "meaning": "I asked you. Both sung passes favour the masculine form of address. The book gives the feminine form."
+      "meaning": "“I asked you.” The sung question uses the masculine “you”. The book has the feminine."
     },
     "8.1.3": {
       "word": "تُرى",

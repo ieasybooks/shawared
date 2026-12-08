@@ -95,3 +95,33 @@ All candidates within a group use the same interval plus 0.30 s margins. Values 
 | 74.2 | 562.68–563.84 | الرَّدِيَّة | -30.10 |
 
 The edition contains **100 bilingual explanations, 200 translated halves and 196 exact paired word cards**. Publication is handled with the batch.
+
+### Birth, family and the rebuilding of the Kaba, 1–21
+
+The poet presents the tenth and twelfth as two accounts in 3–4. [Al-Badr, Sharh al-Urjuza, printed p. 11](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=12)
+
+The second half of 19 makes Fatima the exception. The same page separates «أن دثر» at 20. [Al-Badr, Sharh al-Urjuza, printed p. 12](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=13)
+
+### The mission, the pledges and the migration, 22–41
+
+The Night Journey verse pairs the five prayers with the reward of fifty. The next group ends with the age on arrival. [Al-Badr, Sharh al-Urjuza, printed p. 12](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=13)
+
+The arrival on Monday introduces the ten years in Medina. The complete span is the same in the two forms of the word at 41. [Al-Badr, Sharh al-Urjuza, printed p. 13](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=14)
+
+### The first years in Medina, 42–67
+
+Verse 42 dates the completion of the resident’s prayer to the first year. The demonstrative in 44 points back to that year. [Al-Badr, Sharh al-Urjuza, printed p. 13](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=14)
+
+The pronoun in 65 refers back to the Confederates named in 64 as well as Banu Qurayza. [Al-Badr, Sharh al-Urjuza, printed p. 14](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=15)
+
+### The final years and the length of the last illness, 87–100
+
+At 98 the alternative durations refer to the last illness. The final blessing includes the companions. [Al-Badr, Sharh al-Urjuza, printed p. 15](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=16)
+
+Al-Badr’s commentary on 87 takes the last word as removing the harm for which the mosque was built. [Al-Badr, Sharh al-Urjuza, printed p. 97](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=98)
+
+### The fifth through eighth Medinan years, 68–86
+
+The disagreement in 73 concerns the year when pilgrimage was prescribed. This page prints the adjective with dal at 74 and names the Negus as paying the dower at 75. [Al-Badr, Sharh al-Urjuza, printed p. 14](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=15)
+
+Al-Badr derives the adjective at 74 from the root ر د أ. The recited form lightens its hamza. [Al-Badr, Sharh al-Urjuza, printed p. 89](https://d1.islamhouse.com/data/ar/ih_books/single4/ar_syarh_urjuzah_alme3yah.pdf#page=90)

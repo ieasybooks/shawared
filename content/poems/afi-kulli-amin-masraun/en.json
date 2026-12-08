@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Must a Great Man Fall Every Year?",
-  "intro": "Abu Amir ibn Shuhayd mourns the vizier Abu Abda Hassan ibn Malik, whose death Ya'qub Zaki places in Shawwal 416 AH (1025 CE). Ibn Shuhayd also puts part of this elegy into his own mouth in The Spirits and the Whirlwinds, when he is asked to recite some of his laments. He begins with a generation of losses and ends at the house where he used to seek one man’s judgement.",
+  "intro": "Ibn Shuhayd mourns the vizier Abu Abda Hassan ibn Malik, who died in Shawwal 416 AH (1025 CE), according to Ya'qub Zaki. In his own book The Spirits and the Whirlwinds, someone asks him for more of his elegies, and he recites this opening. He mourns a generation before turning to the man whose door he once sought out for learning and advice.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "That radiant generation is gone, save for a remnant",
         "like a white blaze on a beast with a jet-black coat."
       ],
-      "sharh": "A blaze is the small white patch on an animal’s forehead. Its brightness makes the black around it more conspicuous, just as the survivors bring home how many are gone."
+      "sharh": "The few still living stand out like a blaze on a black horse. That small patch of white brings home how many others have gone."
     },
     "6": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "I would show discerning minds something of my inner life",
-        "and offer a defence against the blame that meets the eye."
+        "I would show people of judgement what lies hidden in me",
+        "and offer an excuse for what they see and blame."
       ],
-      "sharh": "An audience sees the conduct that drew criticism. The poem offers it access to the hidden circumstances on which a fair verdict would depend."
+      "sharh": "People have seen enough to blame him. He wants those whose judgement he trusts to know what he has kept to himself."
     },
     "8": {
       "translation": [
@@ -116,7 +116,7 @@
         "Abu Abda, we held you blameless when",
         "we turned back and left you there without reproach."
       ],
-      "sharh": "A funeral divides those who can return home from the man left behind. The collective “we” brings the mourners into what had been one man’s private account."
+      "sharh": "The mourners go home and leave Abu Abda in the grave, with nothing to reproach him for. Another version has “we betrayed you”. There the mourners reproach themselves for leaving, which leads into their question about forsaking him."
     },
     "17": {
       "translation": [
@@ -137,14 +137,14 @@
         "As though no wind of understanding from you had quickened",
         "barren nests with something fruitful."
       ],
-      "sharh": "A fertilising wind and an empty nest cross two images of sterility. The point is what his understanding could bring to life in other minds."
+      "sharh": "Abu Abda’s understanding could bring new ideas to minds that had run dry. The poet pictures a fertilising wind blowing through barren nests. Another version speaks directly of barren thoughts."
     },
     "20": {
       "translation": [
         "As though we had never sought your house at daybreak.",
         "We kept coming to a wise man’s door for judgement."
       ],
-      "sharh": "The first half looks back on a habit death has ended. The second recalls what they actually did, coming again and again to have their disputes settled."
+      "sharh": "Death makes all those morning visits seem as though they never happened. Yet time after time they went to his house to have him settle a dispute."
     }
   },
   "words": {
@@ -216,7 +216,7 @@
       "word": "لومي",
       "head": "لَوم",
       "root": "ل و م",
-      "meaning": "The blame directed at him. Zaki prints lūm without a written final y. The singer sustains the final i at the rhyme."
+      "meaning": "The blame others direct at him for what they can see."
     },
     "8.2.1": {
       "word": "صَرومٌ",

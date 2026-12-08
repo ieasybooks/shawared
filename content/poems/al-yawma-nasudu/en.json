@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Today We Rule in Our Valley",
-  "intro": "At the end of Shawqi’s “The Sphinx”, the statue’s breast opens and a young man and woman step out to sing. After a poet’s conversation with an ancient monument, the valley’s children speak in the first person about the country they want to build. The watching temple and pyramid give way to a call for work and a last line sung twice, exactly as printed. Osama Al-Waaedh recites the entire closing song.",
+  "intro": "At the opening of the Azbakiyya Garden theatre in Shawqi’s “The Sphinx”, a man stands before the statue and addresses it. At the close, a young man and woman step out of its breast to sing for the people of the Nile Valley. Osama al-Waaedh performs their song. When the pair turn to their own generation, even Karnak and the Pyramid seem to be watching.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,17 +15,17 @@
     },
     "2": {
       "translation": [
-        "And through our hands glory is raised",
-        "by a homeland we would ransom, and which ransoms us."
+        "And through our hands a homeland builds its glory,",
+        "one we would give ourselves for, as it would for us."
       ],
-      "sharh": "Only in the second half do we hear the subject that raises glory through their hands. People and country then exchange the roles of rescuer and rescued."
+      "sharh": "The country builds its glory with its people’s hands. They would give what is dearest to them to save it, and it in turn would save them."
     },
     "3": {
       "translation": [
         "A homeland we uphold with justice",
         "and build under God’s eye."
       ],
-      "sharh": "The singers pick up “a homeland” from the previous line. Upholding it has a moral condition, and building it takes place under a watchful eye."
+      "sharh": "The young singers speak of justice as something they can uphold their country with, and of God’s care as they build it."
     },
     "4": {
       "translation": [
@@ -46,7 +46,7 @@
         "the gardens of eternity and its river Kawthar,",
         "our forebears suffice us for fragrant herbs."
       ],
-      "sharh": "Gardens and the river of Paradise lend their colours to the valley. For the fragrance of the garden, the singers have the memory of their ancestors."
+      "sharh": "They picture Egypt as the gardens of Paradise with its river Kawthar. Remembering their forebears is enough to fill those gardens with fragrance."
     },
     "7": {
       "translation": [
@@ -74,7 +74,7 @@
         "Children of these lands, have you no ambitions",
         "to build us up as the ancients built?"
       ],
-      "sharh": "The monuments suggest a building project for the living. What ambition can build now is the people themselves."
+      "sharh": "The temple and pyramid are still in view. The singers ask the living to show as much ambition in building up their people as their ancestors did in building those monuments."
     },
     "11": {
       "translation": [
@@ -88,7 +88,7 @@
         "And let us make Egypt our whole world.",
         "And let us make Egypt our whole world."
       ],
-      "sharh": "The two halves are identical on the printed page. The singers leave their audience with a complete sentence it can immediately sing back."
+      "sharh": "After the crown, the throne and the gardens, the singers can say everything they wish for Egypt in a single line. They sing it twice."
     }
   },
   "words": {

@@ -92,3 +92,7 @@ A second reader checked the text against Faisal's page images (leaves 461–464)
 - **Intro:** the ending now names the closing abyat on the fair-weather friend, which the recording ends on.
 - **sources.md:** al-Salman's other departures (24, 37.2) and Ibn Abi al-Dunya's order (no 41) recorded; 13.1 added to the halves that lengthen the pronoun; the word-alone scores added.
 - **Checked after the review:** the new 21.1.1 note claimed that form VIII means building for oneself; *Lisan al-Arab* (shamela 1687/7218) has «وابتنى دارًا وبنى بمعنًى», and the note now says so.
+
+### From the father and brother to the friend
+
+Faisal, no. 439, pp. 421–424, sets «يسلم المرء أخوه» beside «أسلموه» in the funeral and ends by testing the friend at the first hour of need. Ibn Abi al-Dunya, no. 314, pp. 252–253, has «فإن أملق أقصاه ذووه» against the sons in the diwan and gives the last two lines together. Al-Jahiz p. 239 names Abu al-Atahiya with the pair. The comparison with other poetry and the philologists’ admiration are kept under Editions above. [Faisal](https://archive.org/details/0017pdf_202002/page/n461/mode/1up) · [Ibn Abi al-Dunya](https://shamela.ws/book/12994/315) · [Al-Jahiz](https://shamela.ws/book/10501/231)

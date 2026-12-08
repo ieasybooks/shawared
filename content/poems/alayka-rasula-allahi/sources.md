@@ -42,3 +42,7 @@ The first score comes from decoding the isolated word with 0.30 s of padding at 
 | 6.2.4 · تَدَكدَكُ | 60.62–61.54 | «تَدَكدَكُ» −20.92 · «تُدَكدَكُ» −19.82 | «تَدَكدَكُ» −24.40 · «تُدَكدَكُ» −28.24 |
 
 The isolated waveform and full-recording acoustic context are listed separately. The author’s own written question fixes the speaker change at 6.
+
+## Bilingual editorial review
+
+At 4 the rite gathers people coming from different directions. At 6 the poet prints a question mark, and at 7 «بلى» answers it. «الشافع القوّام والناس تبرك» sets the intercessor on his feet while others fall to their knees. Verse 8 addresses the objector directly with «عيناك». Verse 9 broadens this to «لمن كان يأفك». The speaker pictures the Prophet’s face as a recited verse with proofs that even a habitual liar can hear. [Salim al-Tamimi, post 885, verses 4 and 6–9](https://t.me/sha3r_tamim/885)

@@ -12,7 +12,7 @@ YAMNet’s 95th-percentile instrument score across the recording was 0.010 on a 
 
 ## Text and commentary
 
-The six-verse diwan text supplies the extent. The study «جماليات التشكيل الفني في شعر أبي البقاء الرندي» in Annales de l’Université de Guelma, no. 25 (2018), p. 274, quotes the first three and describes their repetitions and address. It gives «جرت الأقدار» where the circulating sung text uses «جارت الأقدار». The two forms scarcely separate under consonant scoring. The final plea begins «انظر إلي» in the performance. The image of the mountain in verse 5 recalls Qurʾan 7:143.
+The six-verse diwan text supplies the extent. The study «جماليات التشكيل الفني في شعر أبي البقاء الرندي» in Annales de l’Université de Guelma, no. 25 (2018), p. 274, quotes the first three and describes their repetitions and address. It gives «جرت الأقدار» where the sung text and the printed Diyala quotation use «جارت الأقدار». The two forms scarcely separate under consonant scoring. The final plea begins «انظر إلي» in the performance. The image of the mountain in verse 5 recalls Qurʾan 7:143.
 
 - [ديوان أبي البقاء الرندي](https://dawawin.ir/ar/%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%B1%D9%86%D8%AF%D9%8A/2/)
 - [دراسة في شعر الرندي، جامعة قالمة](https://asjp.cerist.dz/en/downArticle/96/12/2/72046#page=8)
@@ -36,3 +36,11 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | Half | Isolated recognition difference | Basis for the displayed text |
 | --- | --- | --- |
 | 5.2 | extra «و» | Both whole-track transcripts match. |
+
+### Two printed quotations and the sung close
+
+In «جماليات التشكيل الفني في شعر أبي البقاء الرندي», Hanaa Naili prints the first three verses on p. 274. Her «جرت الأقدار» at 3 makes fate take its course. Footnote 22 on p. 284 cites Hayat Qara’s 2010 edition of the diwan, p. 179. Note 23 distinguishes the look from «بقية الروح». The diwan page is cited here through the article. [Guelma, no. 25, printed p. 274](https://dpu.univ-guelma.dz/sites/dpu.univ-guelma.dz/files/Article%2012%20-%2025.pdf#page=8) · [p. 284, notes 22–24](https://dpu.univ-guelma.dz/sites/dpu.univ-guelma.dz/files/Article%2012%20-%2025.pdf#page=18)
+
+Ziyad Tariq Lafta’s Diyala study «أبو البقاء الرندي – حياته وشعره» (2017), printed p. 13, quotes all six verses. It has «وإنما جارت الأقدار فاتفقا», supporting the sung text’s charge of injustice, and «فصيّرني دكّاً وهزّ فؤادي عندما صعقا». At 5 the two roles come from «جعله دكّاً وخرّ موسى صعقاً» (Quran 7:143). Footnote 3 of the study cites its diwan p. 37, identified on p. 34 as Rif‘at Barham Hasan’s edition. The final half there opens «رفقاً عليّ» and ends «رهقا». The Dawawin six-verse text ends «وارفق عليّ فإنّ الروح قد زهقا». [Diyala study, printed p. 13](https://basicedu.uodiyala.edu.iq/uploads/work%202018/sport%20department/%D8%A8%D8%AD%D9%88%D8%AB/%D8%AF.%20%D8%B2%D9%8A%D8%A7%D8%AF/%D8%AF.%20%D8%B2%D9%8A%D8%A7%D8%AF2.pdf#page=13) · [bibliography, p. 34](https://basicedu.uodiyala.edu.iq/uploads/work%202018/sport%20department/%D8%A8%D8%AD%D9%88%D8%AB/%D8%AF.%20%D8%B2%D9%8A%D8%A7%D8%AF/%D8%AF.%20%D8%B2%D9%8A%D8%A7%D8%AF2.pdf#page=34) · [Quran 7:143](https://quran.com/7/143)
+
+The close was checked in the app master at 61.12–65.28 s, with 0.30 s on either side. The assigned «وارفق عليّ فإنّ الروح قد زهقا» scores −46.41 against −64.75 for the full Diyala wording. Holding the opening fixed, changing «زهقا» to «رهقا» gives −53.43. Both cues, the full comparison at 6.2 and the source pages are in evidence/. The older comparison at 3.2 is close enough that it does not settle the vowel length by itself. [3.2 at 29 s](https://www.youtube.com/watch?v=RfTWro5Etug&t=29s) · [6.2 at 61 s](https://www.youtube.com/watch?v=RfTWro5Etug&t=61s)

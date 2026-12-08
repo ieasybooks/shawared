@@ -18,7 +18,7 @@
         "At every halt the ruins spill my tears in vain,",
         "and the standing remnants mutilate my patience."
       ],
-      "sharh": "The ruins do two kinds of harm. The tears they draw achieve nothing, and the patience with which he might have borne the loss bears the marks of the encounter."
+      "sharh": "At every halt his tears are spent without bringing anyone back. On one reading the surviving walls keep the memory alive and wear his patience away. On another it is the sight of everything effaced that breaks him."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "The clouds trailed their skirts through the place",
         "and blossoms gave the soft meadow ground the pile of velvet."
       ],
-      "sharh": "The train dragged by clouds becomes rain. Flowers then give the ground the soft pile of a rich fabric, clothing the empty place after the people have gone."
+      "sharh": "Clouds draw their skirts of rain across the site. The flowers give the soft ground the raised pile of velvet, or grow so thick that they hide the ground entirely."
     },
     "5": {
       "translation": [
@@ -207,7 +207,7 @@
         "Their reins have never ceased leaning towards you",
         "and tugging your way since official letters first addressed you."
       ],
-      "sharh": "The offices have reins and lean as horses lean in a familiar direction. The flow of correspondence identifies the official around whom government business now turns."
+      "sharh": "The affairs of the caliphate have inclined towards him ever since he took charge of its correspondence, like horses turning towards the hand on their reins. Another reading makes the letters themselves turn to him."
     },
     "30": {
       "translation": [
@@ -221,7 +221,7 @@
         "Its own are the private sessions, without whose confidant",
         "those public assemblies would never gather for the realm."
       ],
-      "sharh": "The pen is the vizier’s confidant when no audience is present. Its private exchanges make possible the very public proceedings of the court."
+      "sharh": "The pen shares the vizier’s private counsels. What he writes there makes the great public gatherings of the court possible."
     },
     "32": {
       "translation": [
@@ -298,14 +298,14 @@
         "Free-born, never cut short and disgraced by a favour owed,",
         "never made to bow his proud nose for a gift received."
       ],
-      "sharh": "His independence is figured first as a birth brought to full term, then as a proud face kept upright. Obligations that could make another man dependent have no hold on him."
+      "sharh": "No gift has diminished his standing or made him bow his head. One reading evokes a child born short of term. The other recalls a woman’s camel litter and likens him to a people who never bowed to a king or had their women carried off into captivity."
     },
     "43": {
       "translation": [
-        "His rope of honour hungers for every kind of treachery",
-        "when snares are laid beneath the ropes of pledged protection."
+        "His bond has never tasted treachery,",
+        "even when snares lie hidden beneath the ropes of protection."
       ],
-      "sharh": "A rope can bind a pledge, while closely related words name a snare. Others can use a show of protection as a trap, but his own bond has never been fed on treachery."
+      "sharh": "His pledge is a rope that has never been fed a single act of treachery. Other men may stretch out a reassuring rope only to hide a snare beneath it."
     },
     "44": {
       "translation": [
@@ -508,7 +508,7 @@
       "word": "وُشُحاً",
       "head": "وُشُح",
       "root": "و ش ح",
-      "meaning": "Shoulder sashes. The recording sounds like wushuman, also in al-Tabrizi’s text. Al-Suli explains wushuhan and identifies the m as a copying error."
+      "meaning": "Sashes worn from the shoulder to the waist. The sound may also be washman, a tattoo mark. The sash circles the body, which lets the poet test an anklet against it."
     },
     "9.2.1-2": {
       "word": "قَنا الخَطِّ",
@@ -588,7 +588,7 @@
       "word": "الشَّملَ",
       "head": "شَمل",
       "root": "ش م ل",
-      "meaning": "A scattered company brought back together. Al-Suli defends this reading against “wax”."
+      "meaning": "A company of people scattered apart."
     },
     "17.1.4": {
       "word": "المُلِمّاتِ",
@@ -850,7 +850,7 @@
       "word": "غَرثانَ",
       "head": "غَرثان",
       "root": "غ ر ث",
-      "meaning": "Hungry, here entirely empty of treachery."
+      "meaning": "Famished. His promise has never had a single act of treachery to feed on."
     },
     "43.2.5": {
       "word": "الحَبائِلُ",

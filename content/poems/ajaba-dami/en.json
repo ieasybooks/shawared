@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "My Tears Answered the Call of a Ruined Camp",
-  "intro": "Ibn al-Iflili dates this poem of reconciliation with Sayf al-Dawla to Sha'ban 341 AH (952–953 CE). He relates that the prince received al-Mutanabbi again, dressed him in robes of honour and sent more gifts after him. A sword intrudes on a lovers’ embrace, then carries the poem from the abandoned camp to the man who gave it. Once in the prince’s presence, the poet can ask for pardon, a horse and a smile in the space of a single verse.",
+  "intro": "Ibn al-Iflili says that al-Mutanabbi returned to Sayf al-Dawla’s court after nineteen nights away and was welcomed with robes of honour and perfume. In Sha'ban 341 AH (952–953 CE) he recited this poem in praise and apology. He begins in tears at an empty camp. Then he remembers a sword that got in the way when he embraced a girl. Only when he names its giver does the prince enter the poem.",
   "abyat": {
     "1": {
       "translation": [
@@ -46,7 +46,7 @@
         "Estrangement is deadlier than the men I watch for.",
         "I am drowning. Why should I fear getting wet?"
       ],
-      "sharh": "He weighs the risk of visiting her against the grief he already lives with. To a drowning man, the threat of getting wet has come too late."
+      "sharh": "He fears the men guarding her, but separation from her has already done him greater harm. A drowning man has gone past the point of fearing a little water."
     },
     "7": {
       "translation": [
@@ -60,12 +60,12 @@
         "Other glances obey hers. She is their sovereign.",
         "Her two eyes hold mighty sway over all eyes."
       ],
-      "sharh": "Her eyes govern what other eyes can do. Once a gaze meets hers it has lost the freedom to turn away, an interpretation al-Wahidi records from Ibn Furraja."
+      "sharh": "In Ibn Furraja’s reading, people who meet her eyes cannot look away. Al-Wahidi also gives another possibility. Anyone she looks at falls under her spell and obeys her."
     },
     "9": {
       "translation": [
-        "The shy, companionable girls take after her",
-        "in their walk, and win their beauty by artifice."
+        "The shy, companionable girls imitate",
+        "the way she walks and win their beauty by art."
       ],
       "sharh": "The other women watch how she moves. A walk can be studied and copied, so that the very success of their imitation points back to the woman who needed no practice."
     },
@@ -277,14 +277,14 @@
         "I slept only on the knowledge",
         "that your judgement gives error no way in."
       ],
-      "sharh": "He lays his trust in the prince’s judgement beneath him like bedding. Al-Wahidi takes the sleep literally. Earlier readers heard an admission that trust had made the poet careless."
+      "sharh": "He pictures his trust in the prince’s judgement as a bed. Al-Wahidi thinks he slept soundly despite their quarrel. He also records a reading in which sleep means that his trust made him careless enough to reproach the prince."
     },
     "40": {
       "translation": [
         "Pardon, give, grant land, give a mount, raise me, console, restore.",
         "Give more, welcome, smile, be gracious, draw me close, gladden, reward."
       ],
-      "sharh": "Seven imperatives fit into each half, from the gift of an estate to a smile of welcome. Al-Wahidi recounts that the prince wrote his responses beneath the petitions, word by word."
+      "sharh": "He fits seven requests into each half. Al-Wahidi tells how the prince wrote “We have pardoned you” beneath “Pardon”, and named an estate outside Aleppo beneath “Grant land”."
     },
     "41": {
       "translation": [
@@ -547,7 +547,7 @@
     "18.2.3-4": {
       "word": "وَالعَسّالَةِ الذُّبُلِ",
       "head": "العَسّالَة الذُّبُل",
-      "meaning": "“Quivering, slender ones” describes spear shafts that flex when shaken. The ending is hard to hear here. The written l is the poem’s rhyme."
+      "meaning": "Slender spear shafts that flex when shaken."
     },
     "20.1.3": {
       "word": "جَذَلٍ",
@@ -787,7 +787,7 @@
       "word": "فَرَسٌ",
       "head": "فَرَس",
       "root": "ف ر س",
-      "meaning": "A horse. The onset sounds close to th in the recording. Both commentators identify the horse as the animal treading the battlefield."
+      "meaning": "A horse. Both commentaries describe what lies beneath the horses’ hooves."
     },
     "46.2.2": {
       "word": "السَّنَوَّرِ",

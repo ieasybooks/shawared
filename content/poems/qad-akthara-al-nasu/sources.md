@@ -34,3 +34,9 @@ The isolated pass transcribed all twenty halves. Eight differed in the first cut
 | 7.2 | A short-window extra «من» precedes كفر. The continuous transcription crosses straight from أولي to كفرٍ. The joined phrase, two independent verse copies and the graphic supply no intervening word. In the app, 7.1 ends at 61.58 and كفر begins at 61.76 seconds. |
 | 9.1, 10.1 | ASR gives plural آيات at each, although the whole source tradition and the screen identify one verse for a private audience and one for permission to enter. The forced scores for āya/āyāt tie because their normalised labels coincide. The same reciter holds the vowel before t in singular آية at 10.2. Phone landmarks put it at about 0.24 s in 9.1 and 0.22 s in 10.2. The misheard «ملاكه» at the end of 10.1 is addressed above. |
 | 10.2 | The initial short and expanded passes give «القِسمات». The final cut gives «وآيةُ القسمةِ الفضلى لمن حضروا». Both authorial editions, both quoted texts and the video card print the singular القِسمة, the particular division of inheritance in Quran 4:8. Its second foot is فاعلن. Adding ā to make القسمات spoils that foot. |
+
+### Al-Suyuti’s count and its two disputed additions, 1–10
+
+The author’s own arithmetic makes the prayer-direction example conditional and leaves the last two proposed additions in force. [Al-Suyuti, Mutarak al-aqran, vol. 1, p. 91](https://shamela.ws/book/1417/90)
+
+The author gives the total after including the reading attributed to Ibn Abbas. His text of 3 uses the longer form of the word for family. [Al-Suyuti, al-Itqan, vol. 3, p. 77](https://shamela.ws/book/11728/841)

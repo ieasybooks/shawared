@@ -7,6 +7,26 @@
   "rawiy": "د",
   "abyat_in_full": 99,
   "added": "2026-11-17",
+  "references": [
+    {
+      "citation": {
+        "ar": "محمد المرزوقي والجيلاني بن الحاج يحيى، يا ليل الصبّ ومعارضاتها، الطبعة الثانية، ص ١٢–١٣.",
+        "en": "Muhammad al-Marzuqi and al-Jilani ibn al-Hajj Yahya, Ya layla al-sabb and the Poems Written in Reply, 2nd ed., pp. 12–13."
+      },
+      "url": "https://archive.org/details/ar103anda192/page/n10/mode/1up"
+    },
+    {
+      "citation": {
+        "ar": "عبد الخالق جبريل، دراسة بلاغية نقدية لقصيدة «يا ليل الصبّ» ومعارضاتها، ص ٥١.",
+        "en": "Abd al-Khaliq Jibril, study of Ya layla al-sabb and its poetic replies, p. 51."
+      },
+      "url": "https://archive.org/details/gebreila_yahoo_488./page/n67/mode/1up",
+      "note": {
+        "ar": "يشرح جبريل صورة النوم شَرَكاً يطلب به المحبّ طيف محبوبه في البيت الخامس.",
+        "en": "Jibril explains the snare in verse 5. The lover hopes to catch sight of his beloved in a dream."
+      }
+    }
+  ],
   "abyat": [
     { "n": 1,  "sadr": "يا لَيلُ الصَّبُّ مَتى غَدُهُ", "ajuz": "أَقِيامُ السّاعَةِ مَوعِدُهُ" },
     { "n": 2,  "sadr": "رَقَدَ السُّمّارُ فَأَرَّقَهُ", "ajuz": "أَسَفٌ لِلبَينِ يُرَدِّدُهُ" },

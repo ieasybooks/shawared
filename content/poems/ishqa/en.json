@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Ishqa",
-  "intro": "Tamim al-Barghouti calls this poem Ishqa and recites it in his programme With Tamim. A woman claims victory over her lover, who is quite willing to lose on these terms. Love later takes the part of an unruly child. The song ends with an appeal on behalf of a boy who has yet to discover what loving someone can cost him.",
+  "intro": "Tamim al-Barghouti recited Ishqa on his programme With Tamim. This sung setting opens with a woman claiming victory over her lover. He is content to lose. Love goes on to appear as a child who complains of injustice and does wrong the moment he gets to judge. The poem ends with an appeal for gentleness towards a boy still delighted to be in love.",
   "abyat": {
     "1": {
       "translation": [
@@ -46,7 +46,7 @@
         "The two return to a well-aged wine",
         "of affection that drives out doubt and accusations."
       ],
-      "sharh": "Time gives this love the strength of a wine laid down long ago. Once they drink from it again, the suspicions that kept them apart lose their hold."
+      "sharh": "After their quarrel the lovers return to an affection that has aged like good wine. It can still dispel the doubts and accusations that have come between them."
     },
     "7": {
       "translation": [
@@ -116,14 +116,14 @@
         "Her hair is longer than my night when she leaves.",
         "Her face is lovelier than my luck when it smiles."
       ],
-      "sharh": "Time supplies a measure for the length of her hair. His own good fortune has to borrow a smile before it can compete with her face."
+      "sharh": "He measures her hair against a night drawn out by her absence, and her face against his own good fortune on a day when it smiles on him."
     },
     "17": {
       "translation": [
         "In her beauty there is angry desire, fettered",
         "by her modesty. Should it get loose, it would take revenge."
       ],
-      "sharh": "The grammar carries the image of restraint across the break between halves. Only then do we discover that modesty is holding desire prisoner."
+      "sharh": "Desire is already angry at being kept in chains. Modesty holds it fast, and he imagines what it might do if it broke free."
     },
     "18": {
       "translation": [
@@ -137,14 +137,14 @@
         "Love is a child. If you judge him he says,",
         "“You wronged me.” Make him judge and he does wrong."
       ],
-      "sharh": "Two Arabic verbs built from the same letters put the child first before the judge and then on the bench. His claim to be fair disappears as soon as he has authority."
+      "sharh": "Love complains like a child when someone else judges his case. Give him the judge’s seat and he is the one who does the wrong."
     },
     "20": {
       "translation": [
         "Disobey him and he cries. Obey him and he oversteps.",
-        "He gives you no rest as subject or as judge."
+        "He gives you no peace, whether he is judged or sits in judgement."
       ],
-      "sharh": "Both ways of dealing with the child lead to trouble. The judgement from the preceding verse has now been tried from either side."
+      "sharh": "The child cries if disobeyed and turns tyrant if obeyed. Love wears his companion out whichever part the child plays."
     },
     "21": {
       "translation": [
@@ -246,7 +246,7 @@
       "word": "لِطَيفٍ",
       "head": "طَيف",
       "root": "ط ي ف",
-      "meaning": "An apparition visiting the sleeper. The initial l means “for”."
+      "meaning": "The beloved’s image, visiting the lover in a dream."
     },
     "13.1.4": {
       "word": "بِالفِداءِ",
@@ -286,7 +286,7 @@
     "18.2.4": {
       "word": "أَحيا",
       "root": "ح ي ي",
-      "meaning": "Gave life. The poet’s AJ+ version and Qafiyah have “lives”. The selected performance uses the causative verb."
+      "meaning": "Gave life through imagination. In the poet’s own version, yahya (يحيا) means that he himself lives by what he has imagined."
     },
     "19.2.3": {
       "word": "حَكَّمتَهُ",

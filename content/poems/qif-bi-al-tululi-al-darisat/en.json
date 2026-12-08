@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "Stop at the Faded Campsites, Ulath",
-  "intro": "Al-Tabrizi introduces the poem as praise of Malik ibn Tawq and a complaint that he is slow to return. A camel carries Abu Tammam away from the deserted campsite towards Malik, whose family counts the poet Amr ibn Kulthum among its ancestors. The delay has left Abu Tammam waiting in country towns where, he says, even a poet would take to the plough.",
+  "intro": "Abu Tammam praises Malik ibn Tawq and wants him back. From an abandoned campsite, care drives the poet to saddle his camel and set out for him. Only after praising Malik’s generosity and the honour of his family does he say how long the wait has felt. He is stuck in farming country where, he says, even a poet would end up behind a plough.",
   "abyat": {
     "1": {
       "translation": [
         "Stop at the faded campsites, Ulath.",
         "The ties of those who lived there have worn thin."
       ],
-      "sharh": "He calls to a companion by a shortened name. The worn cords evoke both a dismantled camp and the ties that once held him to its people."
+      "sharh": "He calls to a companion to stop with him. The frayed ropes recall the ties that once bound him to the people of the camp. Ulath is usually taken as the name he gives his companion."
     },
     "2": {
       "translation": [
-        "Time divided her camping grounds among the east wind,",
-        "the welcoming wind and the west wind, a third to each."
+        "Time divided her campgrounds among the east wind,",
+        "the gentle breeze and the west wind, a third to each."
       ],
-      "sharh": "Time parcels out the empty ground. Three named winds take the shares that people might once have claimed."
+      "sharh": "The winds inherit the ground where people once lived. Time parcels it out to them in three equal shares."
     },
     "3": {
       "translation": [
@@ -39,7 +39,7 @@
         "until autumn pitched its canopy",
         "and she sniffed the arak tree’s fruit, its dark berries."
       ],
-      "sharh": "Autumn makes camp where summer has been. The doe’s nose, brought close to the fruit, marks a change both of season and of food."
+      "sharh": "Autumn sets up its tent where the doe spent the summer. She puts her nose to the arak berries. The verb can also suggest that she smells the fruit before eating it."
     },
     "6": {
       "translation": [
@@ -130,7 +130,7 @@
         "His face lies open to noon heat and to lance points.",
         "In the dust of battle you would take him for a fire poker."
       ],
-      "sharh": "He exposes his face to the heat and to the lances alike. In the swirling dust he recalls the poker thrust into a fire to stir it up."
+      "sharh": "Malik meets the noon heat and the lance points face on. Through the dust of battle he looks like a poker stirring the embers into flame."
     },
     "19": {
       "translation": [
@@ -276,7 +276,7 @@
     "1.1.4": {
       "word": "عُلاثا",
       "head": "عُلاثَة",
-      "meaning": "Ulatha, the companion addressed by a shortened form of his name."
+      "meaning": "Usually taken as Ulatha, a companion addressed by a shortened name. He may be imagined."
     },
     "1.2.3": {
       "word": "قَطينِهِنَّ",
@@ -300,7 +300,7 @@
       "word": "وَقَبولِها",
       "head": "قَبول",
       "root": "ق ب ل",
-      "meaning": "A welcome wind that meets the face, counted here alongside two other winds."
+      "meaning": "A gentle, welcome wind. Accounts differ about its direction."
     },
     "2.2.2": {
       "word": "وَدَبورِها",
@@ -560,7 +560,7 @@
       "word": "وَالخُبّاثا",
       "head": "خابِث",
       "root": "خ ب ث",
-      "meaning": "Evildoers, paired here with camel thieves. Al-Tabrizi explains the rare plural of khabith. A nasal is audible before the b in the singing, and both transcriptions render it with an n."
+      "meaning": "Evildoers, paired here with the thieves."
     },
     "18.1.3": {
       "word": "لِلهَجيرِ",
@@ -767,7 +767,7 @@
       "word": "تَصدا",
       "head": "صَدِئَ",
       "root": "ص د أ",
-      "meaning": "To rust after being polished. Both commentaries give the verb here without its usual hamza. Al-Tabrizi spells the ending with alif, al-Suli with alif maqsura."
+      "meaning": "To rust after being polished."
     },
     "37.2.2-4": {
       "word": "وَطَلَّقتُ السُّرورَ ثَلاثا",

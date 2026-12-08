@@ -11,6 +11,26 @@
   ],
   "abyat_in_full": 66,
   "added": "2026-11-29",
+  "references": [
+    {
+      "citation": {
+        "ar": "ديوان أبي الشيص وأخباره، تحقيق عبد الله الجبوري، المكتب الإسلامي، ١٩٨٤م، ص ١٣٣–١٤٥.",
+        "en": "Diwan Abi al-Shis wa-akhbaruhu, edited by Abd Allah al-Juburi, al-Maktab al-Islami, 1984, pp. 133–145."
+      },
+      "url": "https://archive.org/details/3187pdf_202001/page/n132/mode/1up",
+      "note": {
+        "ar": "أثبت الجبوري القصيدة في ديوان أبي الشيص بعد عرض الخلاف في نسبتها، وإليه ينسبها ناشر التسجيل أيضًا.",
+        "en": "Al-Juburi includes the poem in Abu al-Shis’s collection after discussing its disputed authorship. The recording also credits him."
+      }
+    },
+    {
+      "citation": {
+        "ar": "عبد العزيز الميمني، بحوث وتحقيقات، «القصيدة اليتيمة ومن صاحبها؟»، ج ١، ص ٤٥٥–٤٥٧.",
+        "en": "Abd al-Aziz al-Maymani, Buhuth wa-tahqiqat, “Who Wrote al-Qasida al-yatima?”, vol. I, pp. 455–457."
+      },
+      "url": "https://shamela.ws/book/19234/445"
+    }
+  ],
   "abyat": [
     {
       "n": 1,

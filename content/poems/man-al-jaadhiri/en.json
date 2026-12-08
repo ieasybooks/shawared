@@ -3,8 +3,8 @@
   "source": {
     "name": "Al-Wahidi, Mu'jiz Ahmad and al-Lami' al-Azizi"
   },
-  "title": "Who are these wild calves dressed as desert Arabs",
-  "intro": "Al-Mutanabbi praises Kafur al-Ikhshidi in this poem of 346 AH (957 CE), dated to Shawwal by al-Wahidi and to the end of Ramadan by Mu'jiz Ahmad. He begins with the women of the desert and their supposedly uncontrived beauty, then connects honest appearance with grey hair and mature judgement before turning to his patron. Images of power and generosity lead to an account of his journey, ambition and hope for acceptance. Osama al-Nahari performs all forty-six bayts, with differences from the printed commentaries explained in the word notes.",
+  "title": "Who Are These Wild Calves in Bedouin Dress?",
+  "intro": "Al-Mutanabbi praises Kafur al-Ikhshidi in 346 AH (957 CE). Al-Wahidi dates the poem to Shawwal, while Mu'jiz Ahmad places it at the end of Ramadan. The desert women he admires have no need to dye their brows. His liking for their natural beauty helps explain why he keeps his own grey hair undyed. When his hope for office brings him to Kafur, he takes up the language of love again and asks whether his affection will be returned.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "If you ask because you doubt who they are,",
         "who has afflicted you with sleeplessness and torment?"
       ],
-      "sharh": "He answers his own feigned uncertainty: the women are already known through the suffering they cause him. The question establishes intimacy beneath the opening’s appearance of discovery."
+      "sharh": "He catches himself asking who these women are. They are the ones who have kept him awake at night. His own lost sleep answers his question."
     },
     "3": {
       "translation": [
@@ -109,7 +109,7 @@
         "Nor have they emerged from the bathhouse, their hips",
         "prominent, their heels polished smooth."
       ],
-      "sharh": "Their beauty is presented as independent of bathhouse grooming. The recorded mathila means standing out or prominent; the inspected commentaries instead have ma’ila, swaying or inclining."
+      "sharh": "He pictures townswomen stepping out of the baths with their heels polished smooth. What pleases him in the desert women is that they need none of this attention."
     },
     "16": {
       "translation": [
@@ -123,7 +123,7 @@
         "Because I love and practise truth in speech,",
         "I reject hair on my head that tells a lie."
       ],
-      "sharh": "Dyed hair is treated as a false statement about age. The recording says “on the head”, where the commentaries give “on the face”, referring to the beard."
+      "sharh": "Dye would let his hair tell a lie about his age. He wants to be as truthful in his appearance as he is in his speech."
     },
     "18": {
       "translation": [
@@ -200,7 +200,7 @@
         "Every request that reaches his ears is like",
         "Joseph’s shirt upon Jacob’s eyes."
       ],
-      "sharh": "Joseph’s shirt restored Jacob’s sight in the Qur’anic story. A petitioner’s voice brings the patron a comparable joy and relief, reversing the idea that a request is a burden."
+      "sharh": "Joseph’s shirt restored Jacob’s sight in the Qur'anic story. A petitioner’s voice brings the patron a comparable joy and relief, reversing the idea that a request is a burden."
     },
     "29": {
       "translation": [
@@ -326,7 +326,7 @@
         "You are the beloved; yet in him I seek refuge",
         "from being a lover who is not loved."
       ],
-      "sharh": "The praise ends as an appeal for affection and acceptance. Calling the patron “the beloved” returns to the opening’s language of love and exposes the uncertainty beneath the poem’s confidence."
+      "sharh": "The “him” he turns to is Kafur, the very man he is addressing. Only Kafur can save him from loving someone who does not love him back."
     }
   },
   "words": {
@@ -536,7 +536,7 @@
       "word": "ماثِلَةً",
       "head": "ماثِل",
       "root": "م ث ل",
-      "meaning": "Standing out or prominent. This is the recording and card’s wording; the compared commentaries have ma’ila, inclining or swaying."
+      "meaning": "Prominent or standing out. The commentaries read ma'ila (مائلة), “swaying.”"
     },
     "15.2.2": {
       "word": "صَقيلاتِ",
@@ -683,7 +683,7 @@
     "28.2.1-2": {
       "word": "قَميصُ يوسُفَ",
       "head": "قَميص يوسُف",
-      "meaning": "Joseph’s shirt, placed on Jacob’s face when his sight returned in Qur’an 12:93–96."
+      "meaning": "Joseph’s shirt, placed on Jacob’s face when his sight returned in Qur'an 12:93–96."
     },
     "28.2.5": {
       "word": "يَعقوبِ",
@@ -907,18 +907,18 @@
       "word": "فَالحَمدُ",
       "head": "الحَمد",
       "root": "ح م د",
-      "meaning": "Praise and thanks. The short-clip transcripts omit the connective fa; complete Cohere, the card and the commentaries retain it, while complete Audar also omits it. Its consonant is less distinct acoustically than the rest of the word."
+      "meaning": "Praise and thanks. The opening fa, “so,” links his thanks to his arrival at Kafur’s court. It is hard to distinguish in the chanting."
     },
     "35.2.4-5": {
       "word": "أَحَمِّ النَّقعِ",
       "head": "أَحَمّ النَّقع",
-      "meaning": "Black battle dust. Naq’ is the dust raised in battle; ahamm takes the genitive vowel in this annexed construction. The transcripts divide the joined sounds as “ahamm min naq’”, but the phone trace also fits the doubled m and the assimilated article n. The printed and displayed wording is retained; the acoustic word boundary is not conclusive."
+      "meaning": "Black battle dust. The commentaries join the words this way. In the chanting, they can sound as though min (“from” or “than”) comes between them."
     },
     "39.2.3": {
       "word": "وَمَأكولٍ",
       "head": "مَأكول",
       "root": "أ ك ل",
-      "meaning": "Something eaten. The sources, card and narrow clip have ma’kul, with an u-like vowel after k in the phone trace. Other transcripts give ma’kal; chanting makes duration alone unreliable evidence for a long vowel."
+      "meaning": "Food, something to eat. The word can also sound like ma'kal (مَأكَل), “a meal.” The rider has more in mind than his daily bread."
     }
   }
 }

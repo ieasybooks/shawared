@@ -22,3 +22,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | --- | --- | --- |
 | 3.1 · 15.80 s | «ترد» → «تلد» | Cohere, Audar recover the edited words. |
 | 17.1 · 113.56 s | «وان سفه» → «وانس فيها» | Cohere, Audar agree after normalising stretched vowels and endings. |
+
+### Bilingual review, verses 1–21
+
+At 2 the exhibited «أضمرتُ … وطويتُ» puts the lover in the first person with a second-person beloved. The main print has «أنكرتُ» and records «أضمرت» in the apparatus, p. 163 n. 1. The earlier English made the addressee the person hiding the love. At 4 the forgotten party is the person whose tongue repeats the name. At 10 the excuse itself deepens the injury. At 15 «ليس ببالغ» and «ليس بصائد» give two negatives. At 21 he meets a resentful person and draws the grudge out of that person’s chest. The body and its owner are distinct in the English.
+
+Ibn Khalawayh’s recension, pp. 162–164. Page 162 introduces the parting from his older brother. Page 163 has the change of voice and the falcon. Page 164 gives «مضطغن الفؤاد … فسللت ما في صدره». Images in evidence/. [p. 162](https://archive.org/details/3210pdf_202001/page/n153/mode/1up) · [p. 163](https://archive.org/details/3210pdf_202001/page/n154/mode/1up) · [p. 164](https://archive.org/details/3210pdf_202001/page/n155/mode/1up)

@@ -37,3 +37,7 @@ Every final half was transcribed separately and compared with its Arabic text. 2
 | 7.2 | «دوي» → «ذوي» | The complete half matches Cohere in the continuous transcription. |
 | 8.1 | «الفوارس» → «الفوارش» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 8.2 | «المزاد» → «المجادين» | The complete half matches Cohere in the continuous transcription. |
+
+## The address to Abla and the waterskins
+
+Tammas p. 96 prints the challenge «وإن أبصرت مثلي فاهجريني» before «وإلا فاذكري», making the two verses a single choice put to Abla. His note on «أفواه المزاد» explains «طعناً متتابعاً تتابع انصباب الماء من أفواه المزاد». P. 97 keeps the women captured and the fettered prisoners distinct. [Tammas, pp. 96–97](https://www.bookleaks.com/files/ketab/ketab2/217.pdf#page=96)

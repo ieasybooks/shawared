@@ -81,7 +81,7 @@ export function ListeningProvider({
   const hasTranslation = useMemo(() => sources.some((s) => Object.values(s.abyat).some((a) => a.translation)), [sources]);
   const [trOn, setTrOn] = useState(true);
   const intro = source?.intro ?? sources.find((s) => s.intro)?.intro;
-  const hasAbout = Boolean(intro || (bundle.poem.themes?.length ?? 0) > 1);
+  const hasAbout = Boolean(intro || bundle.poem.references?.length || (bundle.poem.themes?.length ?? 0) > 1);
   // A poem opens on its introduction, before the recitation; a link to one bayt, or a
   // recitation already under way, opens on the verses.
   const [held, setHeld] = useState<Held>(initialBayt ?? (hasAbout && !playback.active ? "intro" : null));

@@ -4,14 +4,14 @@
     "name": "Shawared commentary"
   },
   "title": "When we reached the Prophet’s courtyard",
-  "intro": "Ibn Abd al-Malik al-Marrakushi places Ibn Jubayr’s ode on the approach to Medina. The studio selection starts fourteen verses into the journey, just as the travellers reach the Prophet’s precinct. After a collective greeting, one pilgrim speaks of the seas and deserts he has crossed and the welcome he hopes for. Mustafa Abu Steit repeats the final verse.",
+  "intro": "Ibn Abd al-Malik al-Marrakushi says Ibn Jubayr composed the ode as he approached Medina. This selection opens after fourteen verses on the road, just as the travellers reach the Prophet’s courtyard. We hear them offer their greeting together before one pilgrim speaks of the seas and deserts he crossed to come here.",
   "abyat": {
     "1": {
       "translation": [
         "When we reached the Prophet’s courtyard,",
-        "we lodged beside the noblest neighbour of all creation."
+        "we lodged beside the noblest of neighbours."
       ],
-      "sharh": "The longer poem has been travelling towards this point. To lodge in the Prophet’s precinct is to receive the honour owed a guest by a great host."
+      "sharh": "The travellers have reached the Prophet’s own courtyard. They speak as guests who could hope for no nobler host."
     },
     "2": {
       "translation": [
@@ -22,24 +22,24 @@
     },
     "3": {
       "translation": [
-        "We stole whatever glances we could,",
-        "and raised our eyes only in humility."
+        "We steal our glances",
+        "and lift our eyes only in humility."
       ],
-      "sharh": "They can raise their eyes without losing their lowered bearing. The stolen glance holds desire and reverence together."
+      "sharh": "Longing makes them steal a look. Even when they lift their eyes, their bearing is humble."
     },
     "4": {
       "translation": [
-        "Even in showing our feeling, we held ourselves in check.",
-        "When we spoke, it was only in whispers."
+        "We show our longing only under restraint.",
+        "When we speak, it is only in whispers."
       ],
-      "sharh": "The sung word suggests a body held in check. Both early texts give “in concealment”, which makes the parallel with whispering explicit."
+      "sharh": "The visitors hold their longing in check as though their hands were bound. A second reading has them conceal it, just as they keep their voices to a whisper."
     },
     "5": {
       "translation": [
         "Only our eyes were beyond our power.",
         "Their tears broke out and overcame us."
       ],
-      "sharh": "The pilgrims have disciplined their feet, glances and voices. Tears are the one part of the greeting they cannot govern."
+      "sharh": "They could control their steps, their glances and their voices. Their tears are the one thing they cannot hold back."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "With our visit we brought our pilgrimage to fulfilment.",
         "With the two caliphs we closed our lesser pilgrimage."
       ],
-      "sharh": "The two figures are Abu Bakr and Umar, buried beside the Prophet. The poet uses the language of the two pilgrimages for the devotional shape he gives his journey."
+      "sharh": "The visitors feel their pilgrimage is complete with this visit. The “two Umars” are Abu Bakr and Umar. In a second reading the visitors speak of two lesser pilgrimages."
     },
     "9": {
       "translation": [
@@ -81,12 +81,12 @@
         "How could we claim a favour over one through whom",
         "we hope to win forgiveness for our wrongs?"
       ],
-      "sharh": "The hoped-for benefit runs from the Prophet to the visitor. The pilgrim invokes the Prophet’s intercession as the ground of his hope for forgiveness."
+      "sharh": "He is the one who has come hoping for forgiveness through the Prophet’s intercession. He could hardly claim that his journey has done the Prophet a favour."
     },
     "12": {
       "translation": [
         "A love hidden in me called me to you.",
-        "It stirred what longing it stirred."
+        "What longing it stirred in me."
       ],
       "sharh": "A hidden inclination becomes a voice calling the traveller out. Repeating “stirred” lets him leave the measure of the longing open."
     },
@@ -95,7 +95,7 @@
         "I called back, “Here I am, summons of love.”",
         "I could never bear to stay away from you."
       ],
-      "sharh": "“Here I am” echoes the pilgrim’s ritual response. The person to whom he cannot bear to be absent is still the Prophet."
+      "sharh": "He answers love’s call with the words a pilgrim uses to answer God’s call. He then tells the Prophet how hard it is to stay away."
     },
     "14": {
       "translation": [
@@ -106,8 +106,8 @@
     },
     "15": {
       "translation": [
-        "I wade through darkness and school myself to night travel.",
-        "I taste sleep only in little snatches."
+        "I wade through darkness and tame the long night’s journey.",
+        "I taste sleep only in snatches."
       ],
       "sharh": "Darkness becomes water to ford and night travel a mount to train. Sleep too is bodily, tasted a little at a time."
     },
@@ -116,7 +116,7 @@
         "Had I been unable to take the road,",
         "I would have flown, even with nowhere to fly."
       ],
-      "sharh": "The ground route could vanish and he would invent flight. Even the absence of airspace cannot make him imagine giving up the journey."
+      "sharh": "He imagines every road closed and still sees a way to travel. He would fly, even with nowhere to fly."
     },
     "17": {
       "translation": [
@@ -137,7 +137,7 @@
         "Whoever follows your guidance has never gone astray.",
         "Whoever sought refuge in your heights has never been brought low."
       ],
-      "sharh": "Guidance answers the danger of going astray, refuge the fear of humiliation. The twice-sung close returns to the protection promised by the opening."
+      "sharh": "He asks for the same shelter the travellers rejoiced in on arrival. Following the Prophet’s guidance keeps a person from losing the way, and seeking his protection preserves their dignity."
     }
   },
   "words": {
@@ -151,7 +151,7 @@
       "word": "خَلقٍ",
       "head": "خَلق",
       "root": "خ ل ق",
-      "meaning": "Creation or created beings. Al-Dhayl and the singer have this reading. Al-Ihata prints “glory” and records the alternative."
+      "meaning": "Created beings. Another reading has “glory”."
     },
     "2.2.2": {
       "word": "الخُطى",
@@ -169,13 +169,13 @@
       "word": "نَرفَعُ",
       "head": "رَفَعَ",
       "root": "ر ف ع",
-      "meaning": "To lift the gaze. Ibn Abd al-Malik and the performance have “raise”, where the main text of al-Ihata gives “turn back”."
+      "meaning": "We lift our gaze. A variant has “we turn our eyes back”."
     },
     "4.1.5": {
       "word": "اِكتِتافاً",
       "head": "اِكتِتاف",
       "root": "ك ت ف",
-      "meaning": "Restraint or binding, the consonant in the studio text. Both early accounts give iktitam, concealment."
+      "meaning": "Under restraint, as though bound. The other reading means “in concealment”."
     },
     "4.2.5": {
       "word": "سِرارا",
@@ -205,7 +205,7 @@
       "word": "بِزَورَتِنا",
       "head": "زَورَة",
       "root": "ز و ر",
-      "meaning": "A visit. “With our visit” is the reading of al-Dhayl and the singer."
+      "meaning": "With our visit. A variant says “with the visit to him”."
     },
     "8.2.1": {
       "word": "وَبِالعُمَرَينِ",
@@ -270,7 +270,7 @@
       "word": "ذُراكَ",
       "head": "ذُرى",
       "root": "ذ ر و",
-      "meaning": "Heights or eminences, from the word for a summit. Al-Dhayl gives the dh spelling. Al-Ihata has “your earth”. With an opening a vowel the similar word means shelter."
+      "meaning": "Your heights, here the Prophet’s exalted station. A variant says “your earth”."
     },
     "18.2.5": {
       "word": "القَرارا",
@@ -282,7 +282,7 @@
       "word": "بِهُداكَ",
       "head": "هُدى",
       "root": "ه د ي",
-      "meaning": "Guidance, as in al-Dhayl and the recording. Al-Ihata’s main text refers to the night journey."
+      "meaning": "By your guidance. Another reading refers to the Prophet’s night journey."
     },
     "19.2.4": {
       "word": "بِذُراكَ",

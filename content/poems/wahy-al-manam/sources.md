@@ -32,3 +32,29 @@ Each comparison uses equal word counts on the same PCM excerpt. [Candidate input
 | --- | --- | --- | --- |
 | 72.2.4 | 588.08–589.08 | سِنًّا −5.45 · سَنا −8.00 | سِنّا |
 | 73.2.4 | 595.38–597.38 | المُوَجِّهانِ −19.25 · المُوَجَّهانِ −20.75 | المُوَجَّهانِ |
+
+### The vowels and letters that mark case, 26–45
+
+The dual examples in 37 contrast nominative alif with accusative or genitive ya. Verse 38 gives an accusative feminine plural after inna. [Al-Uyuni, Wahy al-manam, printed p. 3](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=4)
+
+### What changes after kana and inna, 46–55
+
+The example in 48 puts the person envied in the grammatical subject’s place. Verse 52 supplies the laysa sentence. [Al-Uyuni, Wahy al-manam, printed p. 4](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=5)
+
+The example after inna reverses the case pattern heard in the preceding verse. [Al-Uyuni, Wahy al-manam, printed p. 5](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=6)
+
+### Two clauses after two different nouns, 56–78
+
+The two clauses at 68 follow a proper name and an indefinite noun. In 74 the restricted expression retains its grammatical role in the underlying sentence. [Al-Uyuni, Wahy al-manam, printed p. 6](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=7)
+
+### Recognising a noun and hearing its ending, 1–25
+
+At 12 the article must affect definiteness. At 18 the author distinguishes a changing word ending from a fixed one. The parallel sentences make this audible. [Al-Uyuni, Wahy al-manam, printed p. 2](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=3)
+
+### Annexation and a speaker who corrects himself, 79–91
+
+Verse 82 illustrates material and time through annexation and describes the dropped endings. In 88 the speaker corrects one name and then narrows speech down to the greeting. [Al-Uyuni, Wahy al-manam, printed p. 7](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=8)
+
+### The two verbs of a condition and the poet’s dream, 92–100
+
+The same closing page contains the two jussive verbs in the example at 95 and the author’s precise claim that part of the poem came in a dream. [Al-Uyuni, Wahy al-manam, printed p. 8](https://archive.org/download/20260223_20260223_2210/%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85.pdf#page=9)

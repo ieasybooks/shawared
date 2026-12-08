@@ -41,3 +41,11 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 42.1 · 324.94 s | «القاءك ال» → «القي اكل» | The continuous transcript recovers the words across the word or half-line boundary. |
 | 50.1 · 388.18 s | «لا اوحشت» → «لاوحشت» | The words are present in full Cohere. |
 | 50.2 · 392.24 s | «ولا خلا» → «ولخلا» | The words are present in full Cohere. |
+
+## Bilingual editorial review
+
+Ibn al-Adim names «جعفر بن علي بن المهذب» and quotes the opening. The edition heads the poem «يرثي جعفر بن علي بن المهذب» and opens «أحسن بالواجد من وجده / صبر يعيد النار في زنده». Al-Razi defines *zand* as «العود الذي تقدح به النار». At 3 the permission to weep is for Jaʿfar, «إذ كان لم يُفتح على نده». [Ibn al-Adim, III, p. 24](https://shamela.ws/book/1160/1218) · [Saqt al-zand, p. 24](https://archive.org/details/3487pdf_202001/page/n23/mode/1up) · [Mukhtar al-sihah, under زند](https://arabiclexicon.hawramani.com/?p=7228#0b3c3c)
+
+At 27, «ومجده أفعاله» follows parents, children and grandfather in 25–26. At 32 the note explains «جند الله» as «أعضاء النفس وقواها». The examples in 33 are the lover's eye and the sword’s edge. [P. 26](https://archive.org/details/3487pdf_202001/page/n25/mode/1up)
+
+At 44 the note explains «مبيضه ومسوده» as «محبوب الدهر ومكروهه». At 45 its syntax is explicit: «إن في أولاد أخيك الخمسة ما يسليك عن فقد والدهم». The addressee is the uncle, the five are his late brother's children, and their presence can console him. At 49 the house is lonely while «تؤنسه الرحمة في لحده». [P. 27](https://archive.org/details/3487pdf_202001/page/n26/mode/1up) · [P. 28](https://archive.org/details/3487pdf_202001/page/n27/mode/1up)

@@ -4,14 +4,14 @@
     "name": "Shawared commentary"
   },
   "title": "Every living thing will die",
-  "intro": "Al-Barudi’s diwan introduces this poem as an exercise in detachment from worldly things. He addresses someone once given to speech and receives silence for an answer. The empty seat of a single speaker gives way to empty thrones, then to the provisions a human being can actually carry away. Anas Bouziga sings all fifteen verses.",
+  "intro": "Al-Barudi addresses a man who once spoke and wielded power. Now he waits in vain for an answer. From that silence his gaze passes to empty thrones and newly inhabited graves, then to the one provision a traveller can take with him.",
   "abyat": {
     "1": {
       "translation": [
         "Every living thing will die.",
         "Nothing in this world stays put."
       ],
-      "sharh": "Death is first stated as the fate of living things. The second half extends impermanence to the world in which they live."
+      "sharh": "He begins with a fact that applies as much to a king as to anyone else."
     },
     "2": {
       "translation": [
@@ -32,35 +32,35 @@
         "You who drift on heedlessly, tell me,",
         "where is that overbearing power now?"
       ],
-      "sharh": "The command to answer sets a test the once mighty speaker cannot pass. His former power has left no voice behind."
+      "sharh": "He asks the once overbearing man to show what has become of his power. The silence is answer enough."
     },
     "5": {
       "translation": [
         "You were born to speak.",
         "What is this utter silence now?"
       ],
-      "sharh": "The Arabic word for speech itself runs across the half-line break. For a moment the reader has to keep speaking precisely where the verse turns towards silence."
+      "sharh": "He remembers how naturally words used to come to this man. Even the Arabic word for speech runs across the pause between the halves."
     },
     "6": {
       "translation": [
         "If only I knew whether what I see",
         "is lifelessness or silent devotion."
       ],
-      "sharh": "A worshipper in still devotion and a motionless body can look alike from a distance. The question is moving because the earlier lines have already given the answer."
+      "sharh": "The stillness might be that of someone deep in prayer. He lingers on that possibility before facing what death looks like."
     },
     "7": {
       "translation": [
         "Where are the kings who held",
         "dominion on every horizon?"
       ],
-      "sharh": "The scale expands from a single body to kingdoms. Power once visible in every direction cannot tell him where its former owners have gone."
+      "sharh": "He looks for the kings who once seemed to rule every place in sight."
     },
     "8": {
       "translation": [
         "Their crowns have fallen from them.",
         "Those thrones stand empty."
       ],
-      "sharh": "A crown needs a head and a throne needs an occupant. Each surviving object now marks the absence of its ruler."
+      "sharh": "The crowns and thrones are still there. It is the rulers who are missing."
     },
     "9": {
       "translation": [
@@ -74,14 +74,14 @@
         "No hearer there understands speech,",
         "no living voice calls out."
       ],
-      "sharh": "Listener and speaker disappear in turn. The question addressed to the heedless man can now find neither a voice nor an ear."
+      "sharh": "In all that empty country there is no one to call and no one to hear."
     },
     "11": {
       "translation": [
         "Graves filled with them,",
         "and homes emptied of them."
       ],
-      "sharh": "Graves acquire the inhabitants that houses lose. The two short halves make the change of address stark."
+      "sharh": "The people who once filled the houses are all in the graves now."
     },
     "12": {
       "translation": [
@@ -109,7 +109,7 @@
         "A human being has no provision in it",
         "except reverence for God."
       ],
-      "sharh": "Provision is something a traveller takes along. Reverence for God answers the opening assertion of universal mortality without promising the traveller any worldly permanence."
+      "sharh": "Reverence for God is what he can take with him when everything else slips away."
     }
   },
   "words": {
@@ -247,7 +247,7 @@
       "word": "حانَت",
       "head": "حانَ",
       "root": "ح ي ن",
-      "meaning": "Came due, of the misfortunes. Both editions have the long vowel. The performance can sound like ḥannat and the isolated scores are tied."
+      "meaning": "The time for misfortune came. The printed حانت has a long a. The sung word can sound like hannat (حنّت), with a doubled n."
     }
   }
 }

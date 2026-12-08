@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "The Jamharah Ode of Adi ibn Zayd",
-  "intro": "Ibn Sallam singles out this opening among Adi ibn Zayd's verses, and Abu Zayd al-Qurashi includes the ode among the poems called the Mujamharat. Adi stops at Umm Ma'bad's abandoned home, where longing leaves him unsteady and a woman's reproaches call for an answer. A private exchange grows into advice about the company one keeps and the claims friends have on one another. It ends with the sound of voices mourning the speaker himself.",
+  "intro": "At the remains of Umm Ma'bad’s home, Adi ibn Zayd weeps until the neck of his shirt is wet. A woman rises in the night to reproach him. His answer draws on the reversals he has lived through, and leads him to speak of choosing friends, asking for help and giving it. At the end he imagines the voices of women mourning him. Abu Zayd al-Qurashi included this ode among the Mujamharat in his anthology.",
   "abyat": {
     "1": {
       "translation": [
@@ -30,9 +30,9 @@
     "4": {
       "translation": [
         "A woman rose in the night to blame me.",
-        "When she went too far, I told her, “Keep some measure.”"
+        "When she went too far, I told her, “Go easy.”"
       ],
-      "sharh": "Night gives the rebuke a human voice. His first answer asks her to limit how far she goes."
+      "sharh": "He lets her say her piece. Only when the reproach grows excessive does he ask her to ease off."
     },
     "5": {
       "translation": [
@@ -95,7 +95,7 @@
         "My death has been appointed its time.",
         "I shall be left, laid on a pillow or without one."
       ],
-      "sharh": "The appointed hour reduces a great question to the smallest kindness. Whether someone is there to cushion his head cannot change the outcome."
+      "sharh": "He pictures a small kindness at his deathbed, someone slipping a pillow under his head. His hour will come whether that person is there or not."
     },
     "14": {
       "translation": [
@@ -130,7 +130,7 @@
         "I am no first among men for whom events",
         "have brought good fortune in the wake of hardship."
       ],
-      "sharh": "The densely packed nouns make the construction difficult. Its thread is the familiar reversal of men's fortunes, hardship giving way to happier times."
+      "sharh": "Others before him have lived through hardship and then found good fortune. His life has taken a turn they would recognise."
     },
     "19": {
       "translation": [
@@ -158,7 +158,7 @@
         "If a man can look for no leniency from you,",
         "expect none from him, nor protection in a dangerous hour."
       ],
-      "sharh": "Someone who has learned to expect no concession will remember it when their places are reversed. The second test comes in a situation where one person needs another's protection."
+      "sharh": "If you showed a man no mercy when he needed it, do not count on him for mercy or protection when your own turn comes."
     },
     "23": {
       "translation": [
@@ -228,21 +228,21 @@
         "Ask about a man's companion instead of the man.",
         "Every companion takes his fellow as an example."
       ],
-      "sharh": "He makes the companion evidence of character. The repeated sounds of the words for keeping company enact the likeness that grows between the two."
+      "sharh": "To learn what someone is like, look at the friend he spends his days with. An example that close shapes how he acts."
     },
     "33": {
       "translation": [
         "If the man is given to evil, leave his side at once.",
         "If he is good, keep his company and find your way."
       ],
-      "sharh": "The preceding observation becomes a decision about where to stand. Good company can teach simply by remaining close at hand."
+      "sharh": "Choose your companion accordingly. Walk away from someone who does harm and stay close to the person whose example will guide you."
     },
     "34": {
       "translation": [
         "A wrong done by one's own kin cuts deeper",
         "than the stroke of a keen Indian sword."
       ],
-      "sharh": "A man looks to his family for protection, which gives a kinsman's wrong its second sting. The Jamhara preserves the verse under both poets. In Tarafa's ode the blow falls “on a man”, the wording heard here. In Adi's it falls “on the soul”."
+      "sharh": "A wrong from his own family hurts more than a sword cut. He had looked to that same hand for protection. The verse is transmitted under both Adi and Tarafa."
     },
     "35": {
       "translation": [
@@ -277,7 +277,7 @@
         "Someone who comes to you in need, whom you deny",
         "what he asks today, may grieve you tomorrow."
       ],
-      "sharh": "Today's applicant may be in a position to cause hurt tomorrow. A parallel tradition imagines the same reversal as the applicant's new prosperity."
+      "sharh": "A man you turn away today may have the power to hurt you tomorrow. A second reading has his fortunes improve."
     },
     "40": {
       "translation": [
@@ -312,7 +312,7 @@
         "When you detest a trait in someone,",
         "shun it yourself and strike elsewhere with the mourner's cloth."
       ],
-      "sharh": "The advice begins with the difference between judging a trait and practising it. The striking-cloth image that follows is obscure. A parallel version tells the listener to aim for a different course."
+      "sharh": "Shun the very trait that you dislike in someone else. Adi then mentions the cloth a mourner beats with. Its point here is elusive, though the Hamasa reading gives a clear direction to seek another way."
     },
     "45": {
       "translation": [
@@ -606,7 +606,7 @@
       "word": "مَضاضَةً",
       "head": "مَضاضَة",
       "root": "م ض ض",
-      "meaning": "The smart of a wound. Al-Tabrizi comments on the line under Tarafa and records the attribution to Adi."
+      "meaning": "A sharp, lingering hurt. Al-Qurashi gives “on the soul” in Adi’s poem and “on a man”, as heard here, in Tarafa’s ode."
     },
     "34.2.5-6": {
       "word": "الحُسامِ المُهَنَّدِ",

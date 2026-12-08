@@ -24,3 +24,9 @@ For release f48258d130b89a75, the sixteen half-line clips produced two flags. Wi
 | 5.2 | فلما مضي الالفس تردت عنانها | فلما مضى الإلفوس تردت عنانها | Both split connected speech across «الإلف استردّت». Cohere gets the two words in the complete recording. The companion dies and pleasure takes back its reins. Al-Suli records «الآن» in an individual witness. That word leads the brief fit by only 2.39 points, while both printed main texts and the connected consonants support «الإلف». |
 
 Extra first- and last-half clips recover «خليت نفسي وشانها» and «من حر اللجين بنانها». Disputed sounds were assessed from the recordings’ independent transcriptions and word fits.
+
+## Editorial readings
+
+The rubric «يرثي جارية له توفيت» supplies the occasion. At 1 «خلّيت نفسي وشأنها» is something a companion has seen. At 4 «أبكي زماناً زمانها» brings the mourning to come up against the time she lived. At 5 the pleasures themselves «استردّت عنانها». [Al-Tabrizi IV, p. 142](https://archive.org/details/3901pdf/page/n1458/mode/1up)
+
+Al-Tabrizi calls «محسنة» a woman «تجيد الغناء» and adds «ويجوز أن يكون هذا اللفظ مؤكداً». At 7–8 the comforters’ «عشراً مكانها» meets «من خمس كفّه». Al-Suli’s complete text corroborates «خمس». [Al-Tabrizi IV, p. 143](https://archive.org/details/3901pdf/page/n1459/mode/1up) · [Al-Suli III, p. 359](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%203.pdf#page=360)

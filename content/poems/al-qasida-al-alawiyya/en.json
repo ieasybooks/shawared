@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "The Ode in Praise of Ali",
-  "intro": "Husayn Abu al-Faraj wrote this ode for Ali ibn Abi Talib. Alqimmah Studio released Khalid al-Sharafi's recitation in 2023, with section announcements by Riyad al-Nu'man. From the desert of time separating the speaker from Ali, the poem moves through Ali's ancestry and family, his life with Muhammad, and the civil wars of his caliphate. It takes a Sunni view of the first civil war and occasionally names a transmitter whose account it follows, as it does for Ali's pledge to Abu Bakr. After recounting Ali's death, the poet turns to the listener and asks what it means to follow a man one loves.",
+  "intro": "Husayn Abu al-Faraj sees a desert of centuries between himself and Ali ibn Abi Talib and sends his poems across it like a caravan. He follows Ali from Muhammad’s household into the civil wars of his caliphate. He tells that history from a Sunni perspective. After Ali’s death he turns to those who love him and asks which of his deeds they will follow.",
   "abyat": {
     "1": {
       "translation": [
         "I walk proudly, exulting among people,",
         "for I fashion pearls in praise of Ali."
       ],
-      "sharh": "The speaker's pride comes from the person he celebrates. He imagines each word as a pearl that takes work to set."
+      "sharh": "Ali is the source of the poet’s pride. He pictures himself as a jeweller choosing and setting each word of praise."
     },
     "2": {
       "translation": [
         "To the noble father of Hasan and Husayn they set out,",
         "the caravans of praise, with reverence singing them on."
       ],
-      "sharh": "Praises become caravans travelling to Ali. Reverence takes the camel driver's place and sings to keep them moving."
+      "sharh": "His poems set off for Ali like a caravan. The voice singing to keep the camels moving is reverence itself."
     },
     "3": {
       "translation": [
         "Between us lie deserts whose sand is ages,",
         "and awe as vast, beyond anyone's power to match."
       ],
-      "sharh": "Centuries stretch out like grains of desert sand. Awe places the speaker just as far from the man he addresses."
+      "sharh": "Each grain of sand between the poet and Ali stands for an age. His awe adds a second desert just as wide."
     },
     "4": {
       "translation": [
@@ -39,7 +39,7 @@
         "You are more to us than stories of times gone by.",
         "Your warning rings truest in whatever comes anew."
       ],
-      "sharh": "Ali's life speaks to new events. A story about the past can still tell the listener what to look for in the present."
+      "sharh": "When something new happens in his own time, an old story of Ali can open the poet’s eyes to it."
     },
     "6": {
       "translation": [
@@ -67,7 +67,7 @@
         "You are closer in blood to the Chosen One,",
         "and his daughter is your wife, your affection freely shared."
       ],
-      "sharh": "Ali is both Muhammad's cousin and his son-in-law. The second half brings the family relationship down to the affection between husband and wife."
+      "sharh": "Ali was Muhammad’s cousin and the husband of his daughter Fatima. To these family ties the poet adds the love husband and wife shared."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "Abu Turab, by God, our hearts have drunk in love.",
         "We water them with the traditions we tell."
       ],
-      "sharh": "Narrated traditions keep love alive. The Arabic verb for watering also evokes the telling of a report, so the hearts drink what the narrators pass on."
+      "sharh": "Abu Turab, “father of dust”, is Ali’s nickname. The Arabic for telling his story also suggests giving drink to the hearts that love him."
     },
     "12": {
       "translation": [
@@ -95,7 +95,7 @@
         "Glory to him who made lineages branch and spread.",
         "The root unites them and the branch takes them apart."
       ],
-      "sharh": "A family tree shows kinship and distance at once. However far the tips of its branches spread, they still share a root."
+      "sharh": "The family begins as a single tree. The further apart its branches grow, the more striking it is that they share a root."
     },
     "14": {
       "translation": [
@@ -116,7 +116,7 @@
         "Ancestry does not of itself confer pride on anyone,",
         "nor does it defeat the ambitions of one who builds honour."
       ],
-      "sharh": "Descent gives no automatic claim to honour. The building image leaves room for someone to establish a reputation through their own effort."
+      "sharh": "An illustrious ancestry cannot make a person great. A humble one leaves room for someone with ambition to rise."
     },
     "17": {
       "translation": [
@@ -158,7 +158,7 @@
         "He died without asking the Merciful for forgiveness.",
         "Guidance has decrees that favour it."
       ],
-      "sharh": "The poet follows the Sunni account of Abu Talib's death. Shi'i tradition understands his public reserve as concealment of a faith he already held."
+      "sharh": "In the Sunni account followed here, Abu Talib protected his nephew but died in his ancestral faith. In Shi'i tradition he had believed and kept that faith to himself."
     },
     "23": {
       "translation": [
@@ -172,7 +172,7 @@
         "When Quraysh reckons up its chiefs, is there anyone",
         "like Shaybat al-Hamd to see it through a crisis?"
       ],
-      "sharh": "The measure of a chief is what he can do when trouble comes. The name Shaybat al-Hamd draws the praise back to the grandfather just introduced."
+      "sharh": "Shaybat al-Hamd is Abd al-Muttalib, grandfather to both Muhammad and Ali. Quraysh had seen what it could count on him to do in a crisis."
     },
     "25": {
       "translation": [
@@ -186,7 +186,7 @@
         "He went to Abraha to recover his she-camels",
         "and entrusted the Kaaba to the Almighty to protect."
       ],
-      "sharh": "The Elephant story in the prophetic biography distinguishes the camels, for which their owner speaks, from the sanctuary, whose protection he leaves to God."
+      "sharh": "In the Meccan story Abd al-Muttalib goes to Abraha to claim his own camels back. He entrusts the Kaaba to the God whose house it is."
     },
     "27": {
       "translation": [
@@ -221,7 +221,7 @@
         "He fathered those exceptional chiefs who concluded",
         "their people's treaties for protection and ease."
       ],
-      "sharh": "The sons' alliances have practical consequences for Quraysh. Travellers gain protection, and the community can trade and live more easily."
+      "sharh": "Abd Manaf’s sons secured agreements for Quraysh. A merchant under their protection could travel and trade."
     },
     "32": {
       "translation": [
@@ -249,7 +249,7 @@
         "He held the standard and kept the House,",
         "fed and watered pilgrims, and presided over the council."
       ],
-      "sharh": "Qusayy's authority consists of several offices. Carrying a standard, keeping a sanctuary and supplying pilgrims bring different responsibilities into one household."
+      "sharh": "Qusayy kept the standard and the keys of the sanctuary. He saw that the pilgrims had food and water and that Quraysh had a place to meet."
     },
     "36": {
       "translation": [
@@ -270,7 +270,7 @@
         "He established “to proceed” among the Arabs, and they followed,",
         "composing that turn of speech on his model."
       ],
-      "sharh": "“To proceed” marks the turn from a speaker’s opening to the subject at hand. The poet gives Ka'b credit for the formula. Al-Subki records attributions to Quss ibn Sa'ida, Ka'b and David."
+      "sharh": "“To proceed” is how an orator turns from an opening to the matter at hand. The poet credits Ka'b with starting the custom. Early sources also give the distinction to others."
     },
     "39": {
       "translation": [
@@ -305,7 +305,7 @@
         "He embodies the tribe, for from his loins descended",
         "Quraysh, rising to distinction and renown."
       ],
-      "sharh": "The poet locates Quraysh's common ancestry in al-Nadr. A competing genealogical reckoning places the boundary of Quraysh at Fihr."
+      "sharh": "The poet calls all the descendants of al-Nadr Quraysh. Other genealogists trace the name to al-Nadr’s grandson Fihr."
     },
     "44": {
       "translation": [
@@ -340,7 +340,7 @@
         "In the line of Ma'add son of Adnan their deeds",
         "endure like an engraving. Who could erase them?"
       ],
-      "sharh": "The scent of the previous line spreads, while engraving stays where it was made. The two images suggest different ways a name survives."
+      "sharh": "The deeds of those forebears endure in the line of Ma'add son of Adnan like an engraving no one can erase."
     },
     "49": {
       "translation": [
@@ -354,7 +354,7 @@
         "When groves thrive and the rain visits them early",
         "in torrents, say how good their fruit is."
       ],
-      "sharh": "After looking backwards to ancestors, the poem looks forwards to children. A grove watered early prepares the image of a family's harvest."
+      "sharh": "Before naming Ali’s children, he asks us to picture the fruit of a well-watered garden."
     },
     "51": {
       "translation": [
@@ -375,7 +375,7 @@
         "By God's command the Chaste One joined",
         "the Prophet's line to a cord of her descendants."
       ],
-      "sharh": "Fatima carries the connection between the Prophet and her descendants. A cord replaces the tree and makes the maternal link visible."
+      "sharh": "It is through his daughter Fatima and her children with Ali that Muhammad’s line continues. The poet sees each generation holding onto the same cord."
     },
     "54": {
       "translation": [
@@ -389,7 +389,7 @@
         "God's Prophet wrapped you all in his cloak,",
         "and our mother lovingly relates it to the world."
       ],
-      "sharh": "The cloak gathers the four named family members into a single visible group. Aisha transmits a version of the scene, and Umm Salama figures in other versions."
+      "sharh": "“Our mother” is Aisha. She tells of Muhammad gathering Hasan, Husayn, Fatima and Ali under his cloak."
     },
     "56": {
       "translation": [
@@ -410,7 +410,7 @@
         "A unifier, a chief, a leader wedded to generosity,",
         "he gives away the caliphate as he gives away wealth."
       ],
-      "sharh": "Hasan's settlement with Mu'awiya gives generosity an unusually costly object. He parts with political authority to reunite two camps."
+      "sharh": "Hasan handed the caliphate to Mu'awiya and brought two opposing camps together. Giving up power is a greater act of generosity here than parting with wealth."
     },
     "59": {
       "translation": [
@@ -438,7 +438,7 @@
         "With a handful of illustrious kin he faced the army",
         "and met its horsemen, hurling his courage at them."
       ],
-      "sharh": "At Karbala the small company and the opposing cavalry are set against one another. Courage becomes the thing Husayn can throw back at them."
+      "sharh": "At Karbala a few of Husayn’s family stood with him before an army. In the poet’s image it is courage itself that Husayn hurls at the approaching riders."
     },
     "63": {
       "translation": [
@@ -473,7 +473,7 @@
         "Zaynab was won in marriage by a sea of generosity,",
         "and Umm Kulthum by al-Faruq, who gained her hand."
       ],
-      "sharh": "The generous husband is Abd Allah ibn Ja'far. The poet accepts the reported marriage of Umm Kulthum to Umar. The Shi'i scholar al-Milani argues that, if the reports are accepted, they describe a contract made under pressure and give no proof of friendship between Ali and Umar."
+      "sharh": "Zaynab married Abd Allah ibn Ja'far. The poet also accepts the marriage of her sister Umm Kulthum to Umar. Al-Milani, a Shi'i scholar, argues that if such a contract took place it was under pressure and tells us little about the two men’s friendship."
     },
     "68": {
       "translation": [
@@ -487,7 +487,7 @@
         "You fathered children whose support went to the right.",
         "Their names undo the claim and disprove it."
       ],
-      "sharh": "The ensuing names, some shared with the early caliphs, carry a polemical argument for the poet. A shared name alone cannot establish a father's private motive."
+      "sharh": "Some of Ali’s children bore the names of earlier caliphs. The poet reads the names as signs of affection. They cannot by themselves tell us why each child was named."
     },
     "70": {
       "translation": [
@@ -515,21 +515,21 @@
         "Most of them indeed met their end by the sword.",
         "So a free man feels its fire and makes others feel it."
       ],
-      "sharh": "Two closely related verbs give the closing line its movement. The free man endures the fire of battle and can bring others into it."
+      "sharh": "He looks back over Ali’s children and grieves for those killed in conflict. Two similar verbs let him say that a free man feels the fire of war and can make others feel it too."
     },
     "74": {
       "translation": [
         "Ahmad raised you in his own household. How fine,",
         "how fine an upbringing commended by revelation."
       ],
-      "sharh": "Ahmad is Muhammad. A doubled expression of admiration straddles the pause, drawing attention to the household in which Ali grew up."
+      "sharh": "Ali grew up in Muhammad’s household. The poet delights in the good fortune of a boy who had the Prophet himself for a teacher."
     },
     "75": {
       "translation": [
         "You were the close companion of God's Messenger, following",
         "his bearing in the traits you showed."
       ],
-      "sharh": "The saddlecloth in the Arabic image hardly leaves its place. Constant companionship makes Muhammad's bearing recognisable in Ali's behaviour."
+      "sharh": "A saddlecloth stays close against the animal that bears it. Ali stayed that close to Muhammad and learned his ways at first hand."
     },
     "76": {
       "translation": [
@@ -550,7 +550,7 @@
         "Though young, you were among the earliest to embrace Islam,",
         "with the three, the Merciful their guide."
       ],
-      "sharh": "The “three” evoke the company of the first believers. Accounts distinguish categories such as first woman, adult man or boy, and give different orders."
+      "sharh": "Ali was still a boy when he embraced Islam. Accounts differ over the order in which the first converts joined Muhammad, often distinguishing the first child from the first adults."
     },
     "79": {
       "translation": [
@@ -564,7 +564,7 @@
         "On the day he emigrated, he entrusted his charge to you,",
         "and you lay in the Chosen One's bed as a decoy."
       ],
-      "sharh": "The traditional migration account gives Ali both a trust to discharge and a bed to occupy. His presence conceals Muhammad's departure."
+      "sharh": "When Muhammad left Mecca, Ali stayed to return what had been entrusted to him. He slept in Muhammad’s bed that night so that anyone looking in would think the Prophet was still there."
     },
     "81": {
       "translation": [
@@ -603,10 +603,10 @@
     },
     "86": {
       "translation": [
-        "You stood to him as Aaron stood in kinship",
+        "You stood to him as Aaron stood",
         "to the one God spoke to. That likeness is enough for me."
       ],
-      "sharh": "The one God spoke to is Moses. The Tabuk tradition compares Ali to Aaron in relation to his brother and expressly reserves prophethood."
+      "sharh": "When Muhammad left Ali in charge at Medina, he compared Ali’s place beside him to Aaron’s beside Moses. Muhammad added that there would be no prophet after him."
     },
     "87": {
       "translation": [
@@ -627,7 +627,7 @@
         "At last you took the message to the assembled pilgrims,",
         "casting its words upon their ears like stones."
       ],
-      "sharh": "The hardness of stone gives weight to a spoken announcement. The assembly has to hear terms that change its former arrangements."
+      "sharh": "Ali proclaims the disavowal to the pilgrims. Its words land on their ears with the weight of stones."
     },
     "90": {
       "translation": [
@@ -641,7 +641,7 @@
         "At the pool the Chosen One clothed you in honour,",
         "with kin to whom the Lord enjoined devotion."
       ],
-      "sharh": "At Ghadir Khumm a prophetic declaration singles Ali out. Sunni and Shi'i traditions understand the authority conveyed there differently, a distinction central to this passage."
+      "sharh": "At Ghadir Khumm Muhammad declared Ali’s standing. Sunni tradition generally reads the declaration as a call to love and support him. Shi'i tradition understands it as designating him to succeed Muhammad."
     },
     "92": {
       "translation": [
@@ -669,7 +669,7 @@
         "You went down into his grave, carrying him to the burial niche,",
         "bidding farewell in tears to a companionship you mourn."
       ],
-      "sharh": "The niche is the recess where the body is laid. A lifetime of proximity ends in the intimate act of lowering a companion into his grave."
+      "sharh": "Ali goes down into the grave carrying Muhammad to the burial niche. The companionship that began when he was a child in Muhammad’s home ends here."
     },
     "96": {
       "translation": [
@@ -683,7 +683,7 @@
         "There you travelled with God's Messenger, taking turns",
         "on the camel that covered the distance to each goal."
       ],
-      "sharh": "To share a camel was to take one's turn walking too. The recollection brings the grand description of the company down to the road beneath their feet."
+      "sharh": "On the road to Badr, Muhammad and Ali took turns riding the same camel. The account of the battle begins with the way they shared the journey."
     },
     "98": {
       "translation": [
@@ -697,7 +697,7 @@
         "Had faith not been kept with Abd al-Dar, no one",
         "but you would have borne the standard when the summons came."
       ],
-      "sharh": "Abd al-Dar stands for a clan traditionally entrusted with the standard. Keeping faith with it explains, in the poet's account, why another man could bear it."
+      "sharh": "The clan of Abd al-Dar had a traditional claim to carry the standard. In the poet’s view only respect for that claim explains why someone other than Ali ever carried it."
     },
     "100": {
       "translation": [
@@ -718,7 +718,7 @@
         "“These two are adversaries” came down about you that day.",
         "Each reader brings its events to life again."
       ],
-      "sharh": "A report associates Quran 22:19 with the opposing champions at Badr. The present-tense reader gives the remembered event a new hearing."
+      "sharh": "A report in Bukhari connects “these two adversaries” in Quran 22:19 with the opposing champions at Badr. For the poet every recitation lets the encounter be heard again."
     },
     "103": {
       "translation": [
@@ -732,7 +732,7 @@
         "Amr ibn Wudd forced his way across the dug trench, chanting rajaz,",
         "urging on a short-coated mare."
       ],
-      "sharh": "The collective army gives way to a mounted individual. His short rhythmic chant makes an audible challenge before the encounter with Ali."
+      "sharh": "A single rider comes into view from the allied army, chanting as he approaches. The poem shortens his name. In the early biography he is Amr ibn Abd Wudd."
     },
     "105": {
       "translation": [
@@ -774,7 +774,7 @@
         "“Call Ali.” They said, “He has been suffering",
         "since yesterday with an inflammation that hurts his eye.”"
       ],
-      "sharh": "The urgent call meets an unexpected answer about an inflamed eye. The bodily weakness makes the choice of standard-bearer appear all the more surprising."
+      "sharh": "Muhammad asks for Ali so he can give him the standard. The men tell him that Ali has been laid up with a sore eye since the day before."
     },
     "111": {
       "translation": [
@@ -795,7 +795,7 @@
         "At Hunayn the people’s very numbers did them harm.",
         "The fierce onslaught taught them that."
       ],
-      "sharh": "The line recalls Quran 9:25 on confidence in numbers at Hunayn. The attack itself delivers the lesson."
+      "sharh": "At Hunayn the Muslims took heart from the size of their army. The sudden panic showed how little numbers could do for them, as in Quran 9:25."
     },
     "114": {
       "translation": [
@@ -816,7 +816,7 @@
         "A little band fought devotedly in front of its leader,",
         "offering him their lives in love, as he offers his for them."
       ],
-      "sharh": "The second half turns its own syntax around. The little band's willingness to give their lives is answered by the leader's concern for theirs."
+      "sharh": "The few who stay will give their lives for Muhammad. The verse turns the same words back on them to say he would do as much for them."
     },
     "117": {
       "translation": [
@@ -844,14 +844,14 @@
         "God gave mastery over Nasr and Jusham",
         "and over Thaqif when they were led by their forelocks."
       ],
-      "sharh": "The names specify tribal opponents, and the forelock is an image of subjection. The close compresses a campaign whose aftermath continued beyond the battle."
+      "sharh": "Nasr, Jusham and Thaqif are tribes. The poet gives God the credit for victory over them and pictures their defeat as being led by the forelock."
     },
     "121": {
       "translation": [
         "After the backbreaking blow that came close",
         "to effacing the faith through its terrible consequences,"
       ],
-      "sharh": "Muhammad's death was first a personal bereavement. The poem now returns to it as a crisis in the public life of the community."
+      "sharh": "Muhammad’s death has broken the community’s back. In the uncertainty that follows, the poet fears for the survival of the faith itself."
     },
     "122": {
       "translation": [
@@ -865,14 +865,14 @@
         "It was a sudden decision that took precedence once occasion arose",
         "for a pledge the Helpers had intended."
       ],
-      "sharh": "The word for a sudden decision echoes Umar's later description of the pledge. The Helpers of Medina had already gathered to discuss leadership."
+      "sharh": "The Helpers of Medina had gathered at the portico to discuss who would lead them. Abu Bakr’s pledge was made there in haste. The word for its suddenness echoes Umar’s later account."
     },
     "124": {
       "translation": [
         "You gave your pledge the day after the first pledge,",
         "alongside al-Zubayr. We relate this from al-Khudri."
       ],
-      "sharh": "Abu al-Faraj names Abu Sa'id al-Khudri as his source for an early pledge. In Aisha's account in Bukhari, Ali pledges after Fatima dies, six months after Muhammad. Some scholars reconcile the two reports by distinguishing a first pledge from a renewal."
+      "sharh": "The poet follows Abu Sa'id in placing Ali’s pledge beside al-Zubayr’s the next day. In Aisha’s account it came after Fatima died, six months after Muhammad. Some readers take that later occasion as a renewal."
     },
     "125": {
       "translation": [
@@ -886,7 +886,7 @@
         "What grieved you was to have no say in their deliberations,",
         "when you had sought their counsel and given them yours."
       ],
-      "sharh": "The poet places Ali’s grievance in being left out of the decision. The exchange of advice in the second half recalls the voice he had expected to have."
+      "sharh": "What hurt Ali, in this telling, was being left out of the consultation. He had been accustomed both to asking their advice and to giving his."
     },
     "127": {
       "translation": [
@@ -900,7 +900,7 @@
         "you made peace when al-Siddiq came to you, and out burst",
         "a spring of affection, flooding its channels."
       ],
-      "sharh": "A spring breaking out makes reconciliation visible. In the poet's reading, the course of the water was there even while affection was obstructed."
+      "sharh": "Abu Bakr comes to Ali after Fatima’s death. In the poet’s picture their renewed affection is a spring finding its old course and overflowing."
     },
     "129": {
       "translation": [
@@ -921,7 +921,7 @@
         "You continued to acknowledge a place for the two elders",
         "below the Messenger, one no living man could approach."
       ],
-      "sharh": "The “two elders” are Abu Bakr and Umar. The poet attributes to Ali the order of merit familiar from Sunni tradition."
+      "sharh": "The two elders are Abu Bakr and Umar. The poet says Ali gave them the highest places after the Prophet."
     },
     "132": {
       "translation": [
@@ -942,14 +942,14 @@
         "You were the first to give him your pledge,",
         "and the grandson the last in the house to defend him."
       ],
-      "sharh": "The grandson is Hasan. “First” and “last” link the father's allegiance to the son's defence of Uthman, whose final siege is reported in differing detail."
+      "sharh": "The poet sets two generations at opposite ends of Uthman’s reign. He calls Ali the first to pledge to him and Hasan, Muhammad’s grandson, the last to defend him at home."
     },
     "135": {
       "translation": [
         "You are their fourth in rule and rank,",
         "degrees of honour built upon devotion."
       ],
-      "sharh": "Ali was historically fourth in succession. Ranking him fourth in merit expresses the Sunni evaluation adopted by the poet."
+      "sharh": "Ali was the fourth caliph, after Abu Bakr, Umar and Uthman. The poet also ranks them in that order by merit, following the Sunni tradition he espouses."
     },
     "136": {
       "translation": [
@@ -991,7 +991,7 @@
         "They bring plenty when people's hands are barren",
         "and turn away from the world and all it holds."
       ],
-      "sharh": "Other hands are imagined as land in drought. These men can restore plenty because the things they give are things they do not cling to."
+      "sharh": "When other hands are empty, the caliphs have something to give. The poet praises their ability to bring plenty to others while asking little for themselves."
     },
     "142": {
       "translation": [
@@ -1005,7 +1005,7 @@
         "In the heady days of conquest the horizons smiled,",
         "time itself rejoiced and its days were glad."
       ],
-      "sharh": "The opening is deliberately bright. Even time seems to share the elation of success, making the darkening that follows more abrupt."
+      "sharh": "The news of conquest seems to have set the whole world smiling. The siege of Uthman is about to change the scene."
     },
     "144": {
       "translation": [
@@ -1019,7 +1019,7 @@
         "Delegations had alighted in the month of pilgrimage",
         "around Mecca, hoping for their Maker's favour."
       ],
-      "sharh": "The pilgrims gathering around Mecca supply a simultaneous scene. Uthman's siege in the next verse takes place in Medina."
+      "sharh": "Pilgrims have come to Mecca to worship. At the same moment, elsewhere, Uthman faces a siege at his house in Medina."
     },
     "146": {
       "translation": [
@@ -1033,7 +1033,7 @@
         "Brutes from the frontier came in a clamorous host,",
         "like snakes crawling to a hole."
       ],
-      "sharh": "The invective belongs to the poet's portrait of the besiegers. The snake image turns the arrival of a noisy force into a movement of menace."
+      "sharh": "The besiegers approach amid the noise of an army. In the poet’s hostile portrait their movement looks like snakes crawling back to a hole."
     },
     "148": {
       "translation": [
@@ -1047,7 +1047,7 @@
         "They forged letters in your name which you never wrote,",
         "their scribe wielding the pen while the Devil dictated."
       ],
-      "sharh": "The siege narratives include competing accounts of letters and their authorship. The poet accepts forgery and imagines the Devil dictating the words."
+      "sharh": "The poet accuses Ali’s opponents of forging letters in his name. He imagines the Devil dictating to their scribe."
     },
     "150": {
       "translation": [
@@ -1068,14 +1068,14 @@
         "Remember Hudhayfa's account of a door that held trials back.",
         "Once broken, they spread far and wide."
       ],
-      "sharh": "Hudhayfa's famous report identifies the door as Umar. Its appearance in the account of Uthman's murder links successive crises without changing the door's original identity."
+      "sharh": "In Hudhayfa’s account a door holds back civil strife. The door stands for Umar. Recalling the broken door at Uthman’s death connects two losses a generation lived through."
     },
     "153": {
       "translation": [
         "The mill of evil turned. The days stood silent,",
         "bereaved, longing for their former joys."
       ],
-      "sharh": "A mill moves relentlessly while the bereaved can only stand still. The days themselves seem to mourn for the happiness with which the previous section opened."
+      "sharh": "After Uthman’s death the strife grinds on like a mill. The days themselves mourn the happiness they once knew, like a mother mourning her child."
     },
     "154": {
       "translation": [
@@ -1089,21 +1089,21 @@
         "People's eyes looked to you in longing.",
         "Like a star in the black of night, you guided them."
       ],
-      "sharh": "The people look up together as travellers do when seeking a star. The comparison presents Ali as a point by which they can find their bearings."
+      "sharh": "The people of Medina turn their eyes to Ali as travellers in darkness look for a guiding star."
     },
     "156": {
       "translation": [
         "They pledged to you upon the ruins of a realm,",
         "and there among them you began to rebuild it on the ruins."
       ],
-      "sharh": "Rubble appears in both halves. The same place in which allegiance is given is the site where governing has to begin."
+      "sharh": "They pledge allegiance to Ali in the middle of the ruins. The place where they ask him to rule is the very place he must begin rebuilding."
     },
     "157": {
       "translation": [
         "You thought affairs should settle down in peace",
         "until the judge could exercise his authority."
       ],
-      "sharh": "The poet makes a functioning court a condition for punishment. That sequencing of political order and legal redress frames the coming disagreement."
+      "sharh": "As the poet understands Ali’s decision, Medina had to be brought to order before a judge could hear the case of Uthman’s murder and enforce a judgement."
     },
     "158": {
       "translation": [
@@ -1117,14 +1117,14 @@
         "In all you attempted you exercised your judgement.",
         "God sets his wisdom at work in what he decrees."
       ],
-      "sharh": "A ruler has to form a judgement under pressure. The poet leaves the outcome within a divine order that the human decision-maker cannot command."
+      "sharh": "Ali must choose what seems best for his people amid the disorder. The poet leaves the outcome in God’s hands."
     },
     "160": {
       "translation": [
         "Groups opposed you, seeking swift retribution",
         "against the offenders, a claim they would not defer."
       ],
-      "sharh": "The poet gives the opposition a specific legal demand and stresses its urgency. Accounts of the political opposition also describe wider disagreements."
+      "sharh": "Ali’s opponents want Uthman’s killers brought to justice immediately. As this poet tells it, Ali shares their aim and disputes their timing."
     },
     "161": {
       "translation": [
@@ -1145,7 +1145,7 @@
         "And our mother, the Guide’s pearl and his delight.",
         "How gracious and noble she is. Ruin to whoever hates her."
       ],
-      "sharh": "“Our mother” identifies Aisha through the Quranic designation for the Prophet's wives. Her place in his household shapes how the poet asks the audience to regard her."
+      "sharh": "“Our mother” is Aisha, Muhammad’s widow. The poet pauses to honour her before telling how she set out with Ali’s opponents."
     },
     "164": {
       "translation": [
@@ -1159,7 +1159,7 @@
         "That day you all made the same claim for justice.",
         "Your differences lay in the paths that led to it."
       ],
-      "sharh": "The poet reconciles the parties by assigning them one end and different means. Historians also describe disagreements over political authority itself."
+      "sharh": "In the poet’s view the two sides want the same justice. What divides them is how to obtain it."
     },
     "166": {
       "translation": [
@@ -1180,7 +1180,7 @@
         "Without intrigues the dust would never have risen,",
         "nor lives ebbed away once the keen swords came out."
       ],
-      "sharh": "The poet makes intrigue decisive. The sources disagree about how close the parties came to peace and about who set the fighting in motion."
+      "sharh": "The poet lays the fighting at the door of people who wrecked an imminent settlement. The sources disagree about who started the battle and how close the parties had come to peace."
     },
     "169": {
       "translation": [
@@ -1215,7 +1215,7 @@
         "Talha fell to a taut-drawn bow.",
         "What a shot, bringing ruin upon the archer."
       ],
-      "sharh": "The arrow kills Talha, while the moral consequence falls on its archer. A strand of the historical tradition names Marwan, whom the verse leaves unnamed."
+      "sharh": "The arrow kills Talha. It is the archer, the poet says, whom the shot ruins. The verse leaves him unnamed, though some accounts identify Marwan."
     },
     "174": {
       "translation": [
@@ -1229,14 +1229,14 @@
         "Seventy champions lost their lives",
         "at the halter, and the mother's eye wept for them."
       ],
-      "sharh": "Holding the halter meant staying at the centre of the battle. Seventy is the poem's count, while accounts of the losses around the camel vary."
+      "sharh": "Men die holding the halter of Aisha’s camel, and she weeps for them. Seventy is the poet’s figure. Accounts differ over the number who fell there."
     },
     "176": {
       "translation": [
         "When the dust cleared you finished off no fallen man.",
         "Instead you turned to tend the wounded."
       ],
-      "sharh": "The clearing air marks a change in obligation towards the fallen. The defeated are presented as wounded people entitled to care."
+      "sharh": "When the dust clears, Ali turns to the wounded. In the poet’s account he tends the very people who have just fought him."
     },
     "177": {
       "translation": [
@@ -1257,7 +1257,7 @@
         "In Syria a party broke away from you.",
         "It withheld its pledge and carried out its governor's orders."
       ],
-      "sharh": "The scene shifts from Basra to Syria. Withholding allegiance leaves the governor's authority set against that claimed by the new caliph."
+      "sharh": "The Syrians in this passage stand by their governor Mu'awiya and withhold their pledge to Ali. The dispute leads the poem to Siffin."
     },
     "180": {
       "translation": [
@@ -1285,7 +1285,7 @@
         "A man of Abd Shams, whose knee-band no rashness loosened",
         "when other men's bands flew loose with them."
       ],
-      "sharh": "A seated man could bind his knees up with a cloth. Keeping it in place while others spring up in agitation conveys the composure attributed to Mu'awiya."
+      "sharh": "Mu'awiya sits with a cloth binding his knees to his chest. Others may leap up in agitation. He keeps his seat, the picture of composure the poet wants us to see."
     },
     "184": {
       "translation": [
@@ -1320,7 +1320,7 @@
         "People fought for religion and conviction,",
         "as one who knows the gardens of Paradise and seeks them."
       ],
-      "sharh": "The poet gives conviction to people on both sides. Paradise is what each believes he is seeking, an explanation of motive supplied by the poem."
+      "sharh": "The poet credits people in both armies with believing they were fighting for a place in Paradise."
     },
     "189": {
       "translation": [
@@ -1355,14 +1355,14 @@
         "What their spearheads spill dyes the earth.",
         "In pity the earth's eyes well over."
       ],
-      "sharh": "The earth receives blood and seems to answer with tears. Its surface becomes a face capable of pity for the people fighting upon it."
+      "sharh": "The earth is stained with the dead men’s blood. Then it seems to have a face of its own and eyes wet with pity for them."
     },
     "194": {
       "translation": [
         "At last Ammar fell, and the state of the rightly guided",
         "became distinct from that of the transgressing party."
       ],
-      "sharh": "A prophetic report says a transgressing party would kill Ammar. His death while fighting for Ali becomes the poet's criterion for judging the two sides."
+      "sharh": "Ammar ibn Yasir dies fighting for Ali. A prophetic report says a transgressing party will kill him. For the poet his death identifies which side has overstepped."
     },
     "195": {
       "translation": [
@@ -1383,7 +1383,7 @@
         "They called for judgement by God's verses. The soldiers raised",
         "copies of the Quran high on their spears."
       ],
-      "sharh": "Spears acquire a second function as supports for copies or leaves of the Quran. Accounts differ about the calculations behind the appeal."
+      "sharh": "Copies of the Quran rise on spears as an appeal to let scripture decide between the armies. Accounts differ about the intentions of those who made the appeal."
     },
     "198": {
       "translation": [
@@ -1404,14 +1404,14 @@
         "Amr represented the Syrians, and the two agreed",
         "to seek consultation, anxious to pursue it."
       ],
-      "sharh": "The poem gives the negotiations a common aim. The terms and outcome of the arbitration are contested, and this closing couplet offers no transcript of an agreement."
+      "sharh": "Amr ibn al-As represents the Syrians and Abu Musa speaks for Ali’s camp. The poet says they agreed to seek counsel. Accounts differ over what the arbitration settled."
     },
     "201": {
       "translation": [
         "Judgement belongs to God. People are entrusted",
         "with his laws and carry them out as best they can."
       ],
-      "sharh": "Muslim records the seceders' cry, “Judgement belongs to God alone.” Abu al-Faraj echoes it and adds that people bear responsibility for applying divine law."
+      "sharh": "The seceders objected that judgement belongs to God alone. The poet agrees that it belongs to God, then points out that people have been entrusted with putting it into practice."
     },
     "202": {
       "translation": [
@@ -1425,14 +1425,14 @@
         "Harshest are those who go to extremes, sacrificing",
         "God’s law for a severity at odds with it."
       ],
-      "sharh": "In the recited wording, excessive strictness comes at the cost of divine law itself. The studio card says the law was replaced. Both readings explain why the next half calls this severity an enemy of the law."
+      "sharh": "The sung word means the zealot sacrifices the law to his harshness. In the written version he replaces the law with that harshness. Either way, he loses the very thing he set out to defend."
     },
     "204": {
       "translation": [
         "Most ignorant of the Quran are those who recite it",
         "and its verses go no further than their collarbones."
       ],
-      "sharh": "A prophetic description of recitation going no farther than the throat underlies the image. The listener hears words that, in the poet's judgement, have not shaped the speaker's understanding."
+      "sharh": "They recite scripture aloud. In the image the poet borrows from a hadith, the words stop at their throats before reaching their hearts."
     },
     "205": {
       "translation": [
@@ -1453,7 +1453,7 @@
         "Al-Rasibi, their ill-guiding leader, kept vigil",
         "through the hours of the night, remembering God."
       ],
-      "sharh": "Al-Rasibi's night-long devotion is conceded even in a hostile portrait. For the poet, intense worship and sound judgement can come apart."
+      "sharh": "Abd Allah al-Rasibi spent his nights in worship. The poet acknowledges his devotion even while condemning the direction in which he led his followers."
     },
     "208": {
       "translation": [
@@ -1474,7 +1474,7 @@
         "They take verses revealed about unbelievers",
         "and apply them to the Companions, pressing on astonishingly far."
       ],
-      "sharh": "The fault is a change of referent. A judgement originally directed at unbelievers is transferred to fellow Muslims."
+      "sharh": "The poet spells out his objection. They took verses about unbelievers and applied them to Muhammad’s own Companions."
     },
     "211": {
       "translation": [
@@ -1488,7 +1488,7 @@
         "Ibn Abbas stood among them and silenced their objections.",
         "He brought a third back from their misleader's views."
       ],
-      "sharh": "Ibn Abbas persuades some of the seceders to return. The third in the verse fits the account in al-Nasa'i, where two thousand return out of six thousand. Other accounts give different totals."
+      "sharh": "Ibn Abbas persuades some of the seceders to come back. In al-Nasa'i’s account two thousand of six thousand return, the third in this verse. Other reports give different numbers."
     },
     "213": {
       "translation": [
@@ -1502,7 +1502,7 @@
         "You denied them neither public revenue nor assistance,",
         "nor barred those who came to God's houses."
       ],
-      "sharh": "The often-reported policy concerns both a share in public revenues and access to mosques. The disagreement did not by itself cancel either."
+      "sharh": "Even in disagreement, Ali continued to give them their share of public revenue and let them worship in the mosques."
     },
     "215": {
       "translation": [
@@ -1544,14 +1544,14 @@
         "You pierced them with the army's spears, reaping them",
         "like ears of grain bent towards the harvester."
       ],
-      "sharh": "The spears discarded in the preceding verse are answered by the other army's spears. Bending grain gives the deaths an image of terrible ease."
+      "sharh": "The scene at Nahrawan ends in a harvest. In the poet’s image those who fall are ears of grain bending toward the reaper."
     },
     "221": {
       "translation": [
         "Man of Murad, may God curse you for a traitor.",
         "What a wretched offering you make to God."
       ],
-      "sharh": "The addressee changes to Ali's assassin. The bitter irony lies in calling a murder an offering meant to bring its giver close to God."
+      "sharh": "The poet turns on Ibn Muljam, calling him by the name of his tribe, Murad. What the killer took for devotion the poet condemns as betrayal."
     },
     "222": {
       "translation": [
@@ -1572,14 +1572,14 @@
         "When seventeen nights of the fasting month had passed,",
         "you made hearts bleed by striking their shepherd's head."
       ],
-      "sharh": "The poet dates the blow to 17 Ramadan. Other accounts place it on the nineteenth. The shepherd's bodily wound becomes a wound shared by his people."
+      "sharh": "The poet dates the blow to 17 Ramadan. Other accounts give the nineteenth. It struck Ali’s head, yet the people he cared for felt the wound in their own hearts."
     },
     "225": {
       "translation": [
         "A blow from a wretch who wanted nothing by it",
         "except to efface the face of faith and disfigure it."
       ],
-      "sharh": "An old verse attributed to Imran ibn Hittan praised a blow by a “pious man”. Replacing that word with “wretch” reverses the force of the borrowed opening."
+      "sharh": "A verse attributed to Imran ibn Hittan celebrates a blow struck by a “pious man”. Abu al-Faraj answers it almost word for word, changing “pious man” to “wretch”."
     },
     "226": {
       "translation": [
@@ -1600,14 +1600,14 @@
         "With his death and the few months that followed",
         "under the pledge to Hasan, its much-praised ruler,"
       ],
-      "sharh": "Hasan's brief tenure is counted along with his father's. The grammatical conclusion waits until the next verse."
+      "sharh": "Hasan received the pledge after his father’s death and ruled for a few months. The poet adds those months to the terms of his predecessors."
     },
     "229": {
       "translation": [
         "a rightly guided caliphate came to its close. A company passed away",
         "whose endeavours had followed the Chosen One's footsteps."
       ],
-      "sharh": "Counting Hasan's months is a Sunni interpretation of the tradition assigning thirty years to the caliphate. Footsteps unite the successive rulers in the poet's account."
+      "sharh": "Counting Hasan’s months brings the total to thirty years, the span assigned in the Sunni tradition to the caliphate modelled on the Prophet."
     },
     "230": {
       "translation": [
@@ -1621,7 +1621,7 @@
         "Follower of the radiant Sunna, you champion it",
         "with a life that shows it plainly to the world."
       ],
-      "sharh": "The conclusion addresses Ali as a follower of Muhammad's example. His own life is presented as a way of making that example legible."
+      "sharh": "He turns back to Ali. In the way he lived, the poet sees a practice Muhammad left behind made visible again."
     },
     "232": {
       "translation": [
@@ -1642,14 +1642,14 @@
         "Imran said, “This man has called to our minds",
         "Ahmad's prayer as we used to perform it.”"
       ],
-      "sharh": "Imran ibn Husayn recalled the Prophet's prayer when he saw Ali lead worship. The report mentions the way Ali marked the movements with the takbir."
+      "sharh": "Imran ibn Husayn prayed behind Ali. Hearing him say “God is greatest” as he moved through the prayer brought back the way Muhammad prayed."
     },
     "235": {
       "translation": [
         "You differed openly with Uthman of the Two Lights",
         "over combining the pilgrimage rites, declaring your intent aloud."
       ],
-      "sharh": "The dispute concerns how the lesser and greater pilgrimages may be performed together. Ali makes his position audible in the pilgrim's ritual invocation."
+      "sharh": "Ali and Uthman differed about combining the pilgrimage and the lesser pilgrimage. Ali declared aloud his intention to perform both, following the practice he had learned from Muhammad."
     },
     "236": {
       "translation": [
@@ -1670,14 +1670,14 @@
         "You were the one who burned the extremists when they disbelieved",
         "and made a god of you alongside the Merciful."
       ],
-      "sharh": "Bukhari reports the burning and Ibn Abbas's objection to the method. The identification of those punished as people who deified Ali belongs to a particular account."
+      "sharh": "The poet identifies the people put to death as men who had deified Ali. Bukhari recounts the burning and Ibn Abbas’s objection to it. That report leaves their precise belief unspecified."
     },
     "239": {
       "translation": [
         "You never claimed infallibility for the Prophet's family.",
         "Indeed we relate from you explicit words against it."
       ],
-      "sharh": "The poet argues against a doctrine of infallibility. Twelver Shi'i teaching understands the infallibility of the imams differently, so this is an argument within a historical disagreement."
+      "sharh": "The poet reads the reports about Ali as evidence for his Sunni view of infallibility. Twelver Shi'i teaching holds that the imams are protected from error."
     },
     "240": {
       "translation": [
@@ -1691,7 +1691,7 @@
         "In your sheath was a curse on those who sacrificed",
         "to anyone but my Lord. That reminder is enough for me."
       ],
-      "sharh": "The object in the sheath is a document. A transmitted version of its contents condemns making a sacrificial offering to anyone other than God."
+      "sharh": "Ali kept a written sheet in the sheath of his sword. The curse in the verse is a sentence on that sheet concerning sacrifice offered in worship to anyone other than God."
     },
     "242": {
       "translation": [
@@ -1726,7 +1726,7 @@
         "Through your cousin we trace the report back to you across the ages,",
         "and also name your distinguished son whose mother came from Banu Hanifa."
       ],
-      "sharh": "Ali's son Muhammad ibn al-Hanafiyya bears a name taken from his mother’s tribe, Banu Hanifa. Bukhari records him asking his father about the standing of Abu Bakr and Umar."
+      "sharh": "The cousin is Ibn Abbas. The son is Muhammad ibn al-Hanafiyya, who in Bukhari asks his father Ali whom he considers best after the Prophet."
     },
     "247": {
       "translation": [
@@ -1754,7 +1754,7 @@
         "Lover of the Commander of the Faithful, now",
         "that you know the noble man's traits, imitate them."
       ],
-      "sharh": "The addressee changes one final time. The reader who has followed the biography is asked to reproduce something of its subject's conduct."
+      "sharh": "Having addressed Ali for much of the ode, he now speaks to the person who loves him. He asks the listener to carry some of Ali’s qualities into everyday conduct."
     },
     "251": {
       "translation": [
@@ -1768,7 +1768,7 @@
         "A truth shining like the light of the sun.",
         "Let whoever denies it deny the sun as much as he pleases."
       ],
-      "sharh": "The final image gives a visible form to the poet's conviction. The repeated sun leaves the denier speaking in the very light he disputes."
+      "sharh": "To the poet the truth of what he says is as plain as the sun. Whoever denies it is still standing in its light."
     }
   },
   "words": {
@@ -1887,6 +1887,396 @@
       "head": "عِترَة",
       "root": "ع ت ر",
       "meaning": "A person's close family, here Muhammad's household."
+    },
+    "96.1.2": {
+      "word": "بَدرٍ",
+      "head": "بَدر",
+      "meaning": "Badr, the site of the encounter between the Medinan Muslims and Quraysh in 2 AH (624 CE)."
+    },
+    "96.1.3-4": {
+      "word": "وَأَيمُ اللَّهِ",
+      "head": "أَيمُ اللَّه",
+      "meaning": "“By God”, an old oath formula."
+    },
+    "97.1.1": {
+      "word": "زامَلتَ",
+      "head": "زامَل",
+      "root": "ز م ل",
+      "meaning": "To share a mount or travel as someone's riding companion."
+    },
+    "97.1.5": {
+      "word": "تَعقُبُهُ",
+      "head": "عَقَب",
+      "root": "ع ق ب",
+      "meaning": "To succeed another rider in taking a turn."
+    },
+    "99.1.3-4": {
+      "word": "لِعَبدِ الدّارِ",
+      "head": "عَبد الدّار",
+      "meaning": "Abd al-Dar, the Quraysh clan associated with bearing the standard."
+    },
+    "99.1.7": {
+      "word": "ال",
+      "head": "اللِّواء",
+      "root": "ل و ي",
+      "meaning": "The article of al-liwa', the standard, joins the rest of its word across the pause."
+    },
+    "100.1.2": {
+      "word": "سَخينَةُ",
+      "head": "سَخينَة",
+      "meaning": "Sakhina, a derisive nickname for Quraysh, originally the name of a dish."
+    },
+    "101.1.2": {
+      "word": "نَزالِ",
+      "root": "ن ز ل",
+      "meaning": "“Come down and fight”, a challenge to single combat."
+    },
+    "101.2.2": {
+      "word": "بِأَبيَضَ",
+      "head": "أَبيَض",
+      "root": "ب ي ض",
+      "meaning": "A bright, polished sword."
+    },
+    "102.1.1-2": {
+      "word": "هَذانِ خَصمانِ",
+      "head": "هَذانِ خَصمان",
+      "meaning": "“These two are adversaries”, the opening of Quran 22:19, linked in hadith to the champions at Badr."
+    },
+    "103.1.3": {
+      "word": "الأَحزابُ",
+      "head": "الأَحزاب",
+      "meaning": "Al-Ahzab, the confederates who besieged Medina at the Trench."
+    },
+    "104.1.4": {
+      "word": "مُرتَجِزاً",
+      "head": "اِرتَجَز",
+      "root": "ر ج ز",
+      "meaning": "Chanting rajaz, a verse metre often used for challenges and boasts."
+    },
+    "104.2.1-3": {
+      "word": "عَمرو بنُ وُدٍّ",
+      "head": "عَمرو بن وُدّ",
+      "meaning": "Amr ibn Abd Wudd, the Qurayshi horseman who fought Ali at the Trench in Ibn Ishaq’s account. The poet shortens his name to Amr ibn Wudd."
+    },
+    "104.2.5": {
+      "word": "جَرداءَ",
+      "head": "جَرداء",
+      "root": "ج ر د",
+      "meaning": "A smooth, short-coated mare."
+    },
+    "105.1.1-2": {
+      "word": "شاكي السِّلاحِ",
+      "head": "شاكي السِّلاح",
+      "root": "ش و ك",
+      "meaning": "“Bristling with arms”, fully armed."
+    },
+    "107.1.2": {
+      "word": "بِخَيبَرَ",
+      "head": "خَيبَر",
+      "meaning": "Khaybar, a fortified oasis north of Medina."
+    },
+    "107.2.4": {
+      "word": "صَياصيها",
+      "head": "صَياصٍ",
+      "root": "ص ي ص",
+      "meaning": "Fortified refuges or strongholds."
+    },
+    "109.2.2": {
+      "word": "آيَتُهُ",
+      "head": "آيَة",
+      "meaning": "His distinguishing sign. Here the word describes how the bearer of the standard can be recognised."
+    },
+    "110.1.5": {
+      "word": "رَمَداً",
+      "head": "رَمَد",
+      "root": "ر م د",
+      "meaning": "Soreness and inflammation of the eye."
+    },
+    "111.1.2": {
+      "word": "يُهادى",
+      "head": "هادى",
+      "root": "ه د ي",
+      "meaning": "To be led forward with someone supporting one's steps."
+    },
+    "111.1.5": {
+      "word": "عَمَشٌ",
+      "head": "عَمَش",
+      "root": "ع م ش",
+      "meaning": "Dim, watery or bleary sight."
+    },
+    "112.1.3-4": {
+      "word": "عَلى رِسلٍ",
+      "head": "عَلى رِسل",
+      "root": "ر س ل",
+      "meaning": "“At your ease”, proceeding deliberately."
+    },
+    "113.1.2": {
+      "word": "حُنَينٍ",
+      "head": "حُنَين",
+      "meaning": "Hunayn, the valley of the encounter with Hawazin and Thaqif after the conquest of Mecca in 8 AH (630 CE)."
+    },
+    "113.1.5": {
+      "word": "كَثرَتُهُم",
+      "head": "كَثرَة",
+      "root": "ك ث ر",
+      "meaning": "Their great numbers at Hunayn. Al-Sharafi sings kathratuhum, “their numbers”. The studio card has kathratuha, taking the force as a single body."
+    },
+    "113.2.3": {
+      "word": "الشَّعواءُ",
+      "head": "الشَّعواء",
+      "root": "ش ع و",
+      "meaning": "A sweeping, devastating assault."
+    },
+    "114.1.1": {
+      "word": "تَضَعضَعَ",
+      "root": "ض ع ض ع",
+      "meaning": "To waver or lose cohesion, here of ranks breaking under the assault."
+    },
+    "115.1.4-5": {
+      "word": "ذَوي قَدَمٍ",
+      "head": "ذَوو قَدَم",
+      "root": "ق د م",
+      "meaning": "“People of prior standing”, those with a record of early service."
+    },
+    "116.1.2": {
+      "word": "ثُلَّةٌ",
+      "head": "ثُلَّة",
+      "root": "ث ل ل",
+      "meaning": "A group, here the few who held firm."
+    },
+    "117.2.1": {
+      "word": "تَكيلُ",
+      "head": "كال",
+      "root": "ك ي ل",
+      "meaning": "To measure out by volume, transferred here from the market to battle."
+    },
+    "118.1.1": {
+      "word": "عَرقَبتَ",
+      "head": "عَرقَب",
+      "root": "ع ر ق ب",
+      "meaning": "To disable a mount by wounding its hock."
+    },
+    "118.1.3": {
+      "word": "ذَلولاً",
+      "head": "ذَلول",
+      "root": "ذ ل ل",
+      "meaning": "A tractable riding animal."
+    },
+    "119.2.4": {
+      "word": "ناضيها",
+      "head": "ناضٍ",
+      "root": "ن ض و",
+      "meaning": "What flashes out uncovered, here understood as the cloud's lightning."
+    },
+    "120.1.4": {
+      "word": "نَصرٍ",
+      "head": "نَصر",
+      "meaning": "Nasr, a branch of Hawazin named among the participants at Hunayn."
+    },
+    "120.1.6": {
+      "word": "جُشَمٍ",
+      "head": "جُشَم",
+      "meaning": "Jusham, another branch of Hawazin."
+    },
+    "120.2.2": {
+      "word": "ثَقيفٍ",
+      "head": "ثَقيف",
+      "meaning": "Thaqif, the tribe of Ta'if involved in the Hunayn campaign."
+    },
+    "121.1.5": {
+      "word": "كَرَبَت",
+      "head": "كَرَب",
+      "root": "ك ر ب",
+      "meaning": "To come close to doing something."
+    },
+    "122.1.3": {
+      "word": "بِالصِّدّيقِ",
+      "head": "الصِّدّيق",
+      "meaning": "Al-Siddiq, a title of Abu Bakr, the first caliph."
+    },
+    "122.2.2": {
+      "word": "السَّقيفَةِ",
+      "head": "السَّقيفَة",
+      "meaning": "The Saqifa, the portico of Banu Sa'ida in Medina where the succession was discussed."
+    },
+    "122.2.4": {
+      "word": "دَياجيها",
+      "head": "دَياجٍ",
+      "root": "د ج و",
+      "meaning": "Deep stretches of darkness."
+    },
+    "123.1.2": {
+      "word": "فَلتَةٍ",
+      "head": "فَلتَة",
+      "root": "ف ل ت",
+      "meaning": "A sudden, unplanned event, echoing Umar's wording about the pledge."
+    },
+    "123.2.3": {
+      "word": "الأَنصارُ",
+      "head": "الأَنصار",
+      "meaning": "The Ansar or Helpers, the Medinans who received and supported Muhammad and the emigrants."
+    },
+    "124.2.2": {
+      "word": "الزُّبَيرِ",
+      "head": "الزُّبَير",
+      "meaning": "Al-Zubayr ibn al-Awwam, an early Companion and a cousin of Muhammad."
+    },
+    "124.2.4": {
+      "word": "الخُدرِيِّ",
+      "head": "الخُدرِيّ",
+      "meaning": "Al-Khudri, Abu Sa'id, the Companion cited for the early pledge."
+    },
+    "125.1.2": {
+      "word": "نَفِستَ",
+      "head": "نَفِس",
+      "root": "ن ف س",
+      "meaning": "To begrudge another person what he has received."
+    },
+    "125.2.2": {
+      "word": "اِفتَأَتَّ",
+      "head": "اِفتات",
+      "root": "ف و ت",
+      "meaning": "To act unilaterally in a matter concerning others. The studio spells the form with a hamza."
+    },
+    "126.1.2": {
+      "word": "وَجَدتَ",
+      "head": "وَجَد",
+      "root": "و ج د",
+      "meaning": "To feel aggrieved or hurt."
+    },
+    "127.2.6": {
+      "word": "ناعيها",
+      "head": "ناعٍ",
+      "root": "ن ع ي",
+      "meaning": "A bearer of news of someone's death."
+    },
+    "128.1.1": {
+      "word": "أَعتَبتَ",
+      "head": "أَعتَب",
+      "root": "ع ت ب",
+      "meaning": "To be reconciled after a grievance."
+    },
+    "128.1.5": {
+      "word": "فَانبَجَسَت",
+      "head": "اِنبَجَس",
+      "root": "ب ج س",
+      "meaning": "To burst forth, as water from a spring."
+    },
+    "130.2.2": {
+      "word": "بِالقِسطاسِ",
+      "head": "القِسطاس",
+      "meaning": "An even balance, used here for judicial fairness."
+    },
+    "131.1.3": {
+      "word": "لِلشَّيخَينِ",
+      "head": "الشَّيخان",
+      "meaning": "The two elders, here Abu Bakr and Umar."
+    },
+    "132.1.4": {
+      "word": "التَّفضيلِ",
+      "head": "التَّفضيل",
+      "root": "ف ض ل",
+      "meaning": "Giving Ali precedence over Abu Bakr and Umar in merit."
+    },
+    "133.1.3-4": {
+      "word": "ذا النّورَينِ",
+      "head": "ذو النّورَين",
+      "meaning": "Dhu al-Nurayn, “possessor of the two lights”, Uthman, who married two of Muhammad's daughters in succession."
+    },
+    "134.2.1": {
+      "word": "وَالسِّبطُ",
+      "head": "السِّبط",
+      "root": "س ب ط",
+      "meaning": "A daughter's son, here Hasan as the Prophet's grandson."
+    },
+    "135.2.3": {
+      "word": "شيدَت",
+      "head": "شادَ",
+      "root": "ش ي د",
+      "meaning": "Were built or raised. The passive verb makes the ranks of honour into buildings."
+    },
+    "136.2.6": {
+      "word": "داجيها",
+      "head": "داجٍ",
+      "root": "د ج و",
+      "meaning": "The darkest part of the night."
+    },
+    "138.2.5": {
+      "word": "مَواميها",
+      "head": "مَوامٍ",
+      "root": "م و ه",
+      "meaning": "Desolate, waterless expanses."
+    },
+    "140.1.5": {
+      "word": "سَبَقٍ",
+      "head": "سَبَق",
+      "root": "س ب ق",
+      "meaning": "A race to take the lead in good deeds."
+    },
+    "141.1.1": {
+      "word": "المُخصِبونَ",
+      "head": "أَخصَب",
+      "root": "خ ص ب",
+      "meaning": "Those who bring plenty, pictured as fertile ground."
+    },
+    "142.1.1-2": {
+      "word": "أَصهارُ أَحمَدَ",
+      "head": "صِهر",
+      "root": "ص ه ر",
+      "meaning": "Ahmad’s relatives by marriage. His wives included daughters of Abu Bakr and Umar. Uthman and Ali were his sons-in-law."
+    },
+    "153.1.2-3": {
+      "word": "رَحى الشَّرِّ",
+      "head": "رَحى الشَّرّ",
+      "meaning": "“The mill of evil”, a conflict that grinds down those caught in it."
+    },
+    "153.1.5": {
+      "word": "واجِمَةٌ",
+      "head": "واجِمَة",
+      "root": "و ج م",
+      "meaning": "Stricken into silence by grief or fear."
+    },
+    "154.1.4": {
+      "word": "لِشِرذِمَةٍ",
+      "head": "شِرذِمَة",
+      "root": "ش ر ذ م",
+      "meaning": "A handful of people, used contemptuously."
+    },
+    "154.2.4": {
+      "word": "مَواليها",
+      "head": "مَوالٍ",
+      "root": "و ل ي",
+      "meaning": "Clients or dependants, here set opposite their patrons."
+    },
+    "155.2.3": {
+      "word": "سُدفَةِ",
+      "head": "سُدفَة",
+      "root": "س د ف",
+      "meaning": "Darkness, one of two opposite senses recorded for the word."
+    },
+    "157.1.3": {
+      "word": "يَستَتِبَّ",
+      "head": "اِستَتَبّ",
+      "root": "ت ب ب",
+      "meaning": "To become settled after disorder."
+    },
+    "158.1.3": {
+      "word": "أَوباشاً",
+      "head": "أَوباش",
+      "root": "و ب ش",
+      "meaning": "A motley crowd, used here as an insult."
+    },
+    "158.2.3": {
+      "word": "لِلأَمصارِ",
+      "head": "مِصر",
+      "root": "م ص ر",
+      "meaning": "Provincial garrison cities such as Basra and Kufa."
+    },
+    "159.1.6": {
+      "word": "مُجتَهِدٌ",
+      "head": "مُجتَهِد",
+      "root": "ج ه د",
+      "meaning": "Someone exercising considered judgement about what is right."
     },
     "13.2.4": {
       "word": "يُنئيها",
@@ -2539,343 +2929,6 @@
       "root": "ل ح د",
       "meaning": "The lateral burial niche cut into the side of a grave."
     },
-    "96.1.2": {
-      "word": "بَدرٍ",
-      "head": "بَدر",
-      "meaning": "Badr, the site of the encounter between the Medinan Muslims and Quraysh in 2 AH (624 CE)."
-    },
-    "96.1.3-4": {
-      "word": "وَأَيمُ اللَّهِ",
-      "head": "أَيمُ اللَّه",
-      "meaning": "“By God”, an old oath formula."
-    },
-    "97.1.1": {
-      "word": "زامَلتَ",
-      "head": "زامَل",
-      "root": "ز م ل",
-      "meaning": "To share a mount or travel as someone's riding companion."
-    },
-    "97.1.5": {
-      "word": "تَعقُبُهُ",
-      "head": "عَقَب",
-      "root": "ع ق ب",
-      "meaning": "To succeed another rider in taking a turn."
-    },
-    "99.1.3-4": {
-      "word": "لِعَبدِ الدّارِ",
-      "head": "عَبد الدّار",
-      "meaning": "Abd al-Dar, the Quraysh clan associated with bearing the standard."
-    },
-    "99.1.7": {
-      "word": "ال",
-      "head": "اللِّواء",
-      "root": "ل و ي",
-      "meaning": "The article of al-liwa', the standard, joins the rest of its word across the pause."
-    },
-    "100.1.2": {
-      "word": "سَخينَةُ",
-      "head": "سَخينَة",
-      "meaning": "Sakhina, a derisive nickname for Quraysh, originally the name of a dish."
-    },
-    "101.1.2": {
-      "word": "نَزالِ",
-      "root": "ن ز ل",
-      "meaning": "“Come down and fight”, a challenge to single combat."
-    },
-    "101.2.2": {
-      "word": "بِأَبيَضَ",
-      "head": "أَبيَض",
-      "root": "ب ي ض",
-      "meaning": "A bright, polished sword."
-    },
-    "102.1.1-2": {
-      "word": "هَذانِ خَصمانِ",
-      "head": "هَذانِ خَصمان",
-      "meaning": "“These two are adversaries”, the opening of Quran 22:19, linked in hadith to the champions at Badr."
-    },
-    "103.1.3": {
-      "word": "الأَحزابُ",
-      "head": "الأَحزاب",
-      "meaning": "Al-Ahzab, the confederates who besieged Medina at the Trench."
-    },
-    "104.1.4": {
-      "word": "مُرتَجِزاً",
-      "head": "اِرتَجَز",
-      "root": "ر ج ز",
-      "meaning": "Chanting rajaz, a verse metre often used for challenges and boasts."
-    },
-    "104.2.1-3": {
-      "word": "عَمرو بنُ وُدٍّ",
-      "head": "عَمرو بن وُدّ",
-      "meaning": "Amr ibn Abd Wudd, the Qurayshi horseman who fought Ali at the Trench in Ibn Ishaq’s account. The poet shortens his name to Amr ibn Wudd."
-    },
-    "104.2.5": {
-      "word": "جَرداءَ",
-      "head": "جَرداء",
-      "root": "ج ر د",
-      "meaning": "A smooth, short-coated mare."
-    },
-    "105.1.1-2": {
-      "word": "شاكي السِّلاحِ",
-      "head": "شاكي السِّلاح",
-      "root": "ش و ك",
-      "meaning": "“Bristling with arms”, fully armed."
-    },
-    "107.1.2": {
-      "word": "بِخَيبَرَ",
-      "head": "خَيبَر",
-      "meaning": "Khaybar, a fortified oasis north of Medina."
-    },
-    "107.2.4": {
-      "word": "صَياصيها",
-      "head": "صَياصٍ",
-      "root": "ص ي ص",
-      "meaning": "Fortified refuges or strongholds."
-    },
-    "109.2.2": {
-      "word": "آيَتُهُ",
-      "head": "آيَة",
-      "meaning": "His distinguishing sign. Here the word describes how the bearer of the standard can be recognised."
-    },
-    "110.1.5": {
-      "word": "رَمَداً",
-      "head": "رَمَد",
-      "root": "ر م د",
-      "meaning": "Soreness and inflammation of the eye."
-    },
-    "111.1.2": {
-      "word": "يُهادى",
-      "head": "هادى",
-      "root": "ه د ي",
-      "meaning": "To be led forward with someone supporting one's steps."
-    },
-    "111.1.5": {
-      "word": "عَمَشٌ",
-      "head": "عَمَش",
-      "root": "ع م ش",
-      "meaning": "Dim, watery or bleary sight."
-    },
-    "112.1.3-4": {
-      "word": "عَلى رِسلٍ",
-      "head": "عَلى رِسل",
-      "root": "ر س ل",
-      "meaning": "“At your ease”, proceeding deliberately."
-    },
-    "113.1.2": {
-      "word": "حُنَينٍ",
-      "head": "حُنَين",
-      "meaning": "Hunayn, the valley of the encounter with Hawazin and Thaqif after the conquest of Mecca in 8 AH (630 CE)."
-    },
-    "113.1.5": {
-      "word": "كَثرَتُهُم",
-      "head": "كَثرَة",
-      "root": "ك ث ر",
-      "meaning": "Their great numbers at Hunayn. Al-Sharafi sings kathratuhum, “their numbers”. The studio card has kathratuha, taking the force as a single body."
-    },
-    "113.2.3": {
-      "word": "الشَّعواءُ",
-      "head": "الشَّعواء",
-      "root": "ش ع و",
-      "meaning": "A sweeping, devastating assault."
-    },
-    "114.1.1": {
-      "word": "تَضَعضَعَ",
-      "root": "ض ع ض ع",
-      "meaning": "To waver or lose cohesion, here of ranks breaking under the assault."
-    },
-    "115.1.4-5": {
-      "word": "ذَوي قَدَمٍ",
-      "head": "ذَوو قَدَم",
-      "root": "ق د م",
-      "meaning": "“People of prior standing”, those with a record of early service."
-    },
-    "116.1.2": {
-      "word": "ثُلَّةٌ",
-      "head": "ثُلَّة",
-      "root": "ث ل ل",
-      "meaning": "A group, here the few who held firm."
-    },
-    "117.2.1": {
-      "word": "تَكيلُ",
-      "head": "كال",
-      "root": "ك ي ل",
-      "meaning": "To measure out by volume, transferred here from the market to battle."
-    },
-    "118.1.1": {
-      "word": "عَرقَبتَ",
-      "head": "عَرقَب",
-      "root": "ع ر ق ب",
-      "meaning": "To disable a mount by wounding its hock."
-    },
-    "118.1.3": {
-      "word": "ذَلولاً",
-      "head": "ذَلول",
-      "root": "ذ ل ل",
-      "meaning": "A tractable riding animal."
-    },
-    "119.2.4": {
-      "word": "ناضيها",
-      "head": "ناضٍ",
-      "root": "ن ض و",
-      "meaning": "What flashes out uncovered, here understood as the cloud's lightning."
-    },
-    "120.1.4": {
-      "word": "نَصرٍ",
-      "head": "نَصر",
-      "meaning": "Nasr, a branch of Hawazin named among the participants at Hunayn."
-    },
-    "120.1.6": {
-      "word": "جُشَمٍ",
-      "head": "جُشَم",
-      "meaning": "Jusham, another branch of Hawazin."
-    },
-    "120.2.2": {
-      "word": "ثَقيفٍ",
-      "head": "ثَقيف",
-      "meaning": "Thaqif, the tribe of Ta'if involved in the Hunayn campaign."
-    },
-    "121.1.5": {
-      "word": "كَرَبَت",
-      "head": "كَرَب",
-      "root": "ك ر ب",
-      "meaning": "To come close to doing something."
-    },
-    "122.1.3": {
-      "word": "بِالصِّدّيقِ",
-      "head": "الصِّدّيق",
-      "meaning": "Al-Siddiq, a title of Abu Bakr, the first caliph."
-    },
-    "122.2.2": {
-      "word": "السَّقيفَةِ",
-      "head": "السَّقيفَة",
-      "meaning": "The Saqifa, the portico of Banu Sa'ida in Medina where the succession was discussed."
-    },
-    "122.2.4": {
-      "word": "دَياجيها",
-      "head": "دَياجٍ",
-      "root": "د ج و",
-      "meaning": "Deep stretches of darkness."
-    },
-    "123.1.2": {
-      "word": "فَلتَةٍ",
-      "head": "فَلتَة",
-      "root": "ف ل ت",
-      "meaning": "A sudden, unplanned event, echoing Umar's wording about the pledge."
-    },
-    "123.2.3": {
-      "word": "الأَنصارُ",
-      "head": "الأَنصار",
-      "meaning": "The Ansar or Helpers, the Medinans who received and supported Muhammad and the emigrants."
-    },
-    "124.2.2": {
-      "word": "الزُّبَيرِ",
-      "head": "الزُّبَير",
-      "meaning": "Al-Zubayr ibn al-Awwam, an early Companion and a cousin of Muhammad."
-    },
-    "124.2.4": {
-      "word": "الخُدرِيِّ",
-      "head": "الخُدرِيّ",
-      "meaning": "Al-Khudri, Abu Sa'id, the Companion cited for the early pledge."
-    },
-    "125.1.2": {
-      "word": "نَفِستَ",
-      "head": "نَفِس",
-      "root": "ن ف س",
-      "meaning": "To begrudge another person what he has received."
-    },
-    "125.2.2": {
-      "word": "اِفتَأَتَّ",
-      "head": "اِفتات",
-      "root": "ف و ت",
-      "meaning": "To act unilaterally in a matter concerning others. The studio spells the form with a hamza."
-    },
-    "126.1.2": {
-      "word": "وَجَدتَ",
-      "head": "وَجَد",
-      "root": "و ج د",
-      "meaning": "To feel aggrieved or hurt."
-    },
-    "127.2.6": {
-      "word": "ناعيها",
-      "head": "ناعٍ",
-      "root": "ن ع ي",
-      "meaning": "A bearer of news of someone's death."
-    },
-    "128.1.1": {
-      "word": "أَعتَبتَ",
-      "head": "أَعتَب",
-      "root": "ع ت ب",
-      "meaning": "To be reconciled after a grievance."
-    },
-    "128.1.5": {
-      "word": "فَانبَجَسَت",
-      "head": "اِنبَجَس",
-      "root": "ب ج س",
-      "meaning": "To burst forth, as water from a spring."
-    },
-    "130.2.2": {
-      "word": "بِالقِسطاسِ",
-      "head": "القِسطاس",
-      "meaning": "An even balance, used here for judicial fairness."
-    },
-    "131.1.3": {
-      "word": "لِلشَّيخَينِ",
-      "head": "الشَّيخان",
-      "meaning": "The two elders, here Abu Bakr and Umar."
-    },
-    "132.1.4": {
-      "word": "التَّفضيلِ",
-      "head": "التَّفضيل",
-      "root": "ف ض ل",
-      "meaning": "Giving Ali precedence over Abu Bakr and Umar in merit."
-    },
-    "133.1.3-4": {
-      "word": "ذا النّورَينِ",
-      "head": "ذو النّورَين",
-      "meaning": "Dhu al-Nurayn, “possessor of the two lights”, Uthman, who married two of Muhammad's daughters in succession."
-    },
-    "134.2.1": {
-      "word": "وَالسِّبطُ",
-      "head": "السِّبط",
-      "root": "س ب ط",
-      "meaning": "A daughter's son, here Hasan as the Prophet's grandson."
-    },
-    "135.2.3": {
-      "word": "شيدَت",
-      "head": "شادَ",
-      "root": "ش ي د",
-      "meaning": "Were built or raised. The passive verb makes the ranks of honour into buildings."
-    },
-    "136.2.6": {
-      "word": "داجيها",
-      "head": "داجٍ",
-      "root": "د ج و",
-      "meaning": "The darkest part of the night."
-    },
-    "138.2.5": {
-      "word": "مَواميها",
-      "head": "مَوامٍ",
-      "root": "م و ه",
-      "meaning": "Desolate, waterless expanses."
-    },
-    "140.1.5": {
-      "word": "سَبَقٍ",
-      "head": "سَبَق",
-      "root": "س ب ق",
-      "meaning": "A race to take the lead in good deeds."
-    },
-    "141.1.1": {
-      "word": "المُخصِبونَ",
-      "head": "أَخصَب",
-      "root": "خ ص ب",
-      "meaning": "Those who bring plenty, pictured as fertile ground."
-    },
-    "142.1.1-2": {
-      "word": "أَصهارُ أَحمَدَ",
-      "head": "صِهر",
-      "root": "ص ه ر",
-      "meaning": "Ahmad’s relatives by marriage. His wives included daughters of Abu Bakr and Umar. Uthman and Ali were his sons-in-law."
-    },
     "143.2.4": {
       "word": "هانيها",
       "head": "هانٍ",
@@ -2946,59 +2999,6 @@
       "word": "حُذَيفَةَ",
       "head": "حُذَيفَة",
       "meaning": "Hudhayfa ibn al-Yaman, the Companion associated with the report about Umar and the door holding back trials."
-    },
-    "153.1.2-3": {
-      "word": "رَحى الشَّرِّ",
-      "head": "رَحى الشَّرّ",
-      "meaning": "“The mill of evil”, a conflict that grinds down those caught in it."
-    },
-    "153.1.5": {
-      "word": "واجِمَةٌ",
-      "head": "واجِمَة",
-      "root": "و ج م",
-      "meaning": "Stricken into silence by grief or fear."
-    },
-    "154.1.4": {
-      "word": "لِشِرذِمَةٍ",
-      "head": "شِرذِمَة",
-      "root": "ش ر ذ م",
-      "meaning": "A handful of people, used contemptuously."
-    },
-    "154.2.4": {
-      "word": "مَواليها",
-      "head": "مَوالٍ",
-      "root": "و ل ي",
-      "meaning": "Clients or dependants, here set opposite their patrons."
-    },
-    "155.2.3": {
-      "word": "سُدفَةِ",
-      "head": "سُدفَة",
-      "root": "س د ف",
-      "meaning": "Darkness, one of two opposite senses recorded for the word."
-    },
-    "157.1.3": {
-      "word": "يَستَتِبَّ",
-      "head": "اِستَتَبّ",
-      "root": "ت ب ب",
-      "meaning": "To become settled after disorder."
-    },
-    "158.1.3": {
-      "word": "أَوباشاً",
-      "head": "أَوباش",
-      "root": "و ب ش",
-      "meaning": "A motley crowd, used here as an insult."
-    },
-    "158.2.3": {
-      "word": "لِلأَمصارِ",
-      "head": "مِصر",
-      "root": "م ص ر",
-      "meaning": "Provincial garrison cities such as Basra and Kufa."
-    },
-    "159.1.6": {
-      "word": "مُجتَهِدٌ",
-      "head": "مُجتَهِد",
-      "root": "ج ه د",
-      "meaning": "Someone exercising considered judgement about what is right."
     },
     "160.1.2": {
       "word": "فِئامٌ",

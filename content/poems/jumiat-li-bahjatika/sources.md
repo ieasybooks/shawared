@@ -53,3 +53,9 @@ At 4.2.3 the shorter «أنّي» of both printed editions leads the sung transc
 ## Local evidence
 
 The page extracts are in `media/research/jumiat-li-bahjatika/scans/` and the recording credit is in `recording-metadata.json` beside that directory. The cut is in `media/work/1a5oBvYgp3I/audio.json`. Under `media/work/1a5oBvYgp3I/releases/88b1dc2f263485ed/`, `verify.log` lists the differences, `narrow-asr/` and `widened/asr/` supply the two clip readings, and `alignment.json` and `phone-audit.json` give the word and unprompted phone events. The full original-recording decodes are in `media/work/1a5oBvYgp3I/asr/audio16k.json` (Cohere) and `media/work/approved-38-2026-11-30/full-audar/1a5oBvYgp3I.json` (Audar). The four between-verse clips and their transcripts are in `gap-review/25e7e47da32aeb53/` alongside `audio.json`.
+
+## Editorial readings
+
+Both pages head the poem «وقال فيمن اسمه علي». In the performed second verse the eyes imitate «سيف سميّه», while the model the lover wants for Ali’s conduct is «عدله إذ يحكم». Mazlum’s note 2 to the neighbouring, unsung line identifies the allusion to Ibn Muljam. [Dar Sadir, p. 490](https://archive.org/details/3509pdf/page/n489/mode/1up) · [Mazlum, I, p. 565, n. 2](https://archive.org/download/1_20260318_20260318_1716/%D8%AF%D9%8A%D9%88%D8%A7%D9%86%20%D8%B5%D9%81%D9%8A%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%84%D9%8A%201.pdf#page=566)
+
+The beloved’s actual words at 4 are «أنت بعذر بعدي عالم», followed in each edition by «والله يعلم أنّي لا أعلم». No explanation of the absence is offered. The sung «أنّني» differs only in form, as the card now says. The printed ending «أو كنت تدري فالمصيبة أعظم» supplies the second of the two fears. [Dar Sadir, p. 490](https://archive.org/details/3509pdf/page/n489/mode/1up)

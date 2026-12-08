@@ -30,3 +30,7 @@ Every final half was transcribed separately and compared with its Arabic text. 4
 | 8.1 | «موده» → «مودتي» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 13.1 | «واللوي» → «واللوار» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 16.1 | «صادحات» → «صالحات» | The complete half matches Cohere in the continuous transcription. |
+
+## Abla’s farewell and the scene she leaves behind
+
+Tarad no. 82, pp. 97–98, moves from «وناحت وقالت» to «فقلت لها». It is the rider who sets out. «العلم: الجبل» and «الأراجع ... وهو نبات الربيع» identify the mountain and spring growth at 11. At 20 the reading from longing fits «نار الهوى» at the close, while Tarad's note gives «أهفو: أخطئ». [Tarad, p. 97](https://archive.org/details/3926pdf/page/n96/mode/1up) · [p. 98](https://archive.org/details/3926pdf/page/n97/mode/1up)

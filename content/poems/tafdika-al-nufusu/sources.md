@@ -82,3 +82,11 @@ Scores are sums of frame log probabilities from the repository’s `variants.py`
 | 56.1 | فان تقبل فذاك هواء ناسك | فإن تقبل فذاك هوى أناس | Widened Audar restores «فذاك هوى أناس». The indistinct junction is between the final vowel of «هوى» and the initial hamza of the indefinite plural «أناسٍ». The relatives who have urged him home stand behind that deliberately modest “some people”. |
 
 Checked against alignment signature `d6ff7dec9ed5adb7`. The clip index, word confidences and both continuous original-clock transcripts are in `media/work/H_oolnl4XJ4/`.
+
+## Notes on the explanations
+
+At 4 al-Batalyawsi understands a heart that «يصغي إلى الوعظ والتذكير», while al-Khwarazmi gives «فؤاد حبيب ... حبيباً مثلنا». The family’s reply weighs the profit of a journey against both counsel and affection. [Cairo, *Shuruh*, II, p. 772](https://archive.org/details/4034pdf/page/n798/mode/1up)
+
+At 24 al-Khwarazmi calls the nearer rivers wide enough to spare him his far western journey. At 25 he reports the alternative «ماء تشبه في صفائها العين» and «لاحتجت في التمييز بينها إلى إجالة نظر». At 26 al-Tabrizi has the people at home unwilling to endure his absence. Al-Khwarazmi also reads «فليس الصديق هناك كما أراد الغريب». The English and Arabic give the local friend and the friend sought abroad their separate readings. [Cairo, pp. 786–789](https://archive.org/details/4034pdf/page/n812/mode/1up)
+
+The explained words at 29 and 41 are «ظعنت», departure, and «السفين», ships taken together. The printed text has «السفين تخال فيها», with al-Tabrizi explaining their dark hulls as «تقير وتسود». The existing source checks retain the evidence concerning the recited sounds. At 52 «المستقيد: المنقاد المطاوع لمن قاده» makes Ali the one who lets his friends lead. [Cairo, p. 791](https://archive.org/details/4034pdf/page/n817/mode/1up) · [p. 799](https://archive.org/details/4034pdf/page/n825/mode/1up) · [p. 807](https://archive.org/details/4034pdf/page/n833/mode/1up) · [Beirut, p. 216](https://archive.org/details/3487pdf_202001/page/n215/mode/1up)

@@ -149,3 +149,11 @@ Higher scores fit better. Each set uses the actual interval listed, with identic
 | 37.2 | 335.90–336.94 | الحُطَمِ | -18.98 |
 
 Both phone passes and their timings are preserved in `phones-initial.json` and `phones.json`. Scoped content and house-style checks pass; the only content warning is the pending audio upload.
+
+## Notes on the explanations
+
+The heading says the poet recalled his departure from Egypt and elegised Fatik, and specifies «إلى الكوفة وأنشدها بها». Al-Wahidi dates the composition to the ninth of Shaʿban. The foot and eyelid at 1–2 are the traveller’s complaint against a fellow traveller free of bodily fatigue. [Muʿjiz, p. 423](https://shamela.ws/book/753/423) · [Al-Wahidi, p. 355](https://shamela.ws/book/754/355).
+
+Al-Wahidi’s account of 13 has «أنفسهم طابت بالقتال». At 15 he explains the white lips as foam, «بيض المشافر باللغام», and passes on Ibn Jinni’s account that the camels cannot stop to feed. Muʿjiz names raghl and yanam as the two plants, and explains «عدمته» at 20 by «لما فقدته طلبت له مثلاً». [Al-Wahidi, pp. 356–357](https://shamela.ws/book/754/356) · [The white lips](https://shamela.ws/book/754/357) · [Muʿjiz, p. 424](https://shamela.ws/book/753/424).
+
+The animals’ own journey has bloodied their feet at 21, «وأدميت أخفاف إبلي بسيري إليهم». Their imaginary laughter and the pens’ reply in 23–26 can now be read without the account of transcription or syntax. [Muʿjiz, p. 425](https://shamela.ws/book/753/425).

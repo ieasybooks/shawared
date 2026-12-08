@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "She spends the night reproaching me over Thadiq",
-  "intro": "Both the Mufaddaliyyat and the Asma’iyyat attribute these ten verses about the horse Thadiq to Hajib ibn Habib al-Asadi. The Mufaddaliyyat’s editors explain his companion’s insistence on selling through the household’s need and rising horse prices. His answer makes the horse’s courage, build, sure footing and lasting speed reasons to keep him. The recording contains all ten verses in the anthologies’ order; the edition follows their attribution while recording the competing reports.",
+  "intro": "Horse prices have risen and the household needs money. She wants to sell Thadiq. He answers by describing the very horse she means him to give up. The Mufaddaliyyat and Asma'iyyat attribute the poem to Hajib ibn Habib al-Asadi. Other attributions also circulated.",
   "abyat": {
     "1": {
       "translation": [
         "She spends the night reproaching me over Thadiq,",
         "wanting him sold; my refusal has grown firm."
       ],
-      "sharh": "She urges him to sell his horse. The possessive in “her disobedience” means his disobedience to her, as al-Jawhari explains, rather than her refusal to obey him."
+      "sharh": "She has spent the night trying to make him sell Thadiq. The more she presses him, the firmer he is in refusing."
     },
     "2": {
       "translation": [
@@ -53,21 +53,21 @@
         "They press forward like sandgrouse coming to drink",
         "in Oman, though spears are levelled towards them."
       ],
-      "sharh": "The rush towards battle becomes a flock’s eager approach to water. The Mufaddaliyyat explains the difficult passive verb as spears being directed or levelled; another transmitted reading pictures them filling the horizon."
+      "sharh": "The horses press towards the spears as eagerly as a flock of sandgrouse flying to water. The direction of the charge is what makes the comparison startling."
     },
     "8": {
       "translation": [
         "Long of rein, seldom stumbling,",
         "with a full, well-fleshed back."
       ],
-      "sharh": "Long reins suggest a long, high neck. The Arabic word for stumbling crosses the division between the two halves; the translation keeps its sense together while the displayed text preserves that division."
+      "sharh": "The long reins suit his high neck, and his back is full of muscle. For the rider who depends on him, there is also the sureness of his step."
     },
     "9": {
       "translation": [
         "I say, “Do you not know that he",
         "is handsome to behold, splendid in appearance?”"
       ],
-      "sharh": "The repeated question returns the description to their conversation. The final adjective intensifies his beauty; it does not name a person."
+      "sharh": "He brings his companion back to the horse in front of them. Thadiq’s beauty is one more reason he cannot bear to sell him."
     },
     "10": {
       "translation": [
@@ -114,7 +114,7 @@
     },
     "3.1.2": {
       "word": "أَغِثنا",
-      "meaning": "Brought relief in hardship; she asks him to help the household through the sale. The Asma’iyyat reads “help me” instead of the recorded “help us.”",
+      "meaning": "Help us out of our difficulty by selling him. The Asma'iyyat gives “help me”.",
       "head": "أَغاثَ",
       "root": "غ و ث"
     },
@@ -148,13 +148,13 @@
     },
     "5.1.4": {
       "word": "زَفرَةٍ",
-      "meaning": "An exhaled breath: the horse seems drawn in around a single breath. The recording and studio card support a; the Mufaddaliyyat prints u.",
+      "meaning": "A breath breathed out. The horse seems to have stayed drawn in as it was at that moment. The word is also read zufra.",
       "head": "زَفرَة",
       "root": "ز ف ر"
     },
     "5.2.2": {
       "word": "القَوائِمِ",
-      "meaning": "A leg of a four-footed animal.",
+      "meaning": "The horse’s legs.",
       "head": "قائِمَة",
       "root": "ق و م"
     },
@@ -171,7 +171,7 @@
     },
     "6.2.4": {
       "word": "أَقرانُها",
-      "meaning": "A rope joining two animals together; aqran is its plural, as the studio card explains.",
+      "meaning": "The ropes that tether the horses in pairs.",
       "head": "قَرَن",
       "root": "ق ر ن"
     },
@@ -193,7 +193,7 @@
     },
     "7.2.3": {
       "word": "سُدَّ",
-      "meaning": "Directed or levelled, in the Mufaddaliyyat editors’ interpretation. The s is supported; the card and phone trace favour u, though acoustic scoring scarcely separates u from a. Other readings give shudda or sadda, the latter describing spears filling the horizon.",
+      "meaning": "The Mufaddaliyyat editors understand sudda to mean that the spears were levelled. Another reading, sadda, pictures the spears filling the horizon. The Asma'iyyat has shudda, “made fast”, without specifying how.",
       "head": "سَدَّ",
       "root": "س د د"
     },
@@ -237,7 +237,7 @@
     },
     "9.2.2": {
       "word": "الطُّلالَةِ",
-      "meaning": "Visible appearance or outline. The commentary allows a and u; the studio card and phone trace support u, while acoustic scores do not distinguish them.",
+      "meaning": "The horse’s appearance as it catches the eye. Both tallala and tulala are recorded.",
       "head": "طُلالَة",
       "root": "ط ل ل"
     },
@@ -273,7 +273,7 @@
     },
     "10.2.2-3": {
       "word": "وَيُبلَغُ إِمكانُها",
-      "meaning": "The rider’s leg obtains the running it calls for. The recorded passive agrees with both editions; the explanation follows the Mufaddaliyyat commentary.",
+      "meaning": "The rider urges with his leg and gets all the speed he asks for.",
       "head": "بَلَغَ إِمكانَها"
     }
   }

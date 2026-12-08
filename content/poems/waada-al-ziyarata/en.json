@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "His Flattering Glance Promised a Visit",
-  "intro": "Baha al-Din Zuhayr begins with speaking eyes and ends by tethering his camels in Egypt. The destination is the court of al-Salih Najm al-Din Ayyub, whose name lets the poet ask a star to step aside. Anas Bouziga sings the opening variant in which the speaking eyelids are the ruin of the lover’s heart.",
+  "intro": "Baha al-Din Zuhayr begins with a glance that promises a visit. By the time he reaches Egypt it is the stars that gaze at him, and he has found the court where he will tether his camels. His patron is al-Salih Najm al-Din Ayyub. When Najm al-Din, the “Star of the Faith”, comes into view, the poet asks the star in heaven to step aside.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,16 +16,16 @@
     "2": {
       "translation": [
         "I love beauty wherever I find it.",
-        "I lose myself in a slender, graceful figure."
+        "I lose my heart to a graceful figure."
       ],
-      "sharh": "His profession of love begins broadly, then settles on a figure in motion."
+      "sharh": "He moves from beauty wherever he meets it to the graceful figure that draws his eye. The printed Diwan calls it a slender branch."
     },
     "3": {
       "translation": [
-        "My trial is a curve of hip with a lock above it,",
-        "like a dune with a hooded serpent resting there."
+        "My trial is a hip with a lock of hair hanging over it,",
+        "like a dune with a snake on it, head bowed."
       ],
-      "sharh": "The dune’s smooth outline and the dark line of hair give the image its two contours."
+      "sharh": "The curve of the hip makes the dune. The lock of hair that hangs over it is a snake with its head bent."
     },
     "4": {
       "translation": [
@@ -74,7 +74,7 @@
         "He wears me down, and I speak of what he does,",
         "like musk that releases its scent beneath the grinding hands."
       ],
-      "sharh": "Being crushed makes musk advertise itself more strongly. Suffering likewise brings praise to the lover’s lips."
+      "sharh": "The more the beloved makes him suffer, the more he talks of it, like musk giving off its scent as it is crushed. The printed Diwan instead has him thank the beloved for what he does."
     },
     "11": {
       "translation": [
@@ -102,7 +102,7 @@
         "If I promise my eyes a nap while thinking of you,",
         "bear witness against me that my word is false."
       ],
-      "sharh": "The speaker knows his own eyelids well enough to testify in advance against such a promise."
+      "sharh": "He tells his own eyes they will get some sleep, then calls on the beloved to testify against him. Longing will keep him awake."
     },
     "15": {
       "translation": [
@@ -162,10 +162,10 @@
     },
     "23": {
       "translation": [
-        "A king relating from his father and grandfather,",
-        "a chain in high distinction no one can match."
+        "A king who tells what he received from father and grandfather,",
+        "a chain, by your life, unmatched in honour."
       ],
-      "sharh": "A chain of transmitters is the scholarly form behind this picture of inherited distinction."
+      "sharh": "A scholar traces a report through the people who handed it down. This king can name his father and grandfather as the men from whom honour came to him."
     },
     "24": {
       "translation": [
@@ -225,10 +225,10 @@
     },
     "32": {
       "translation": [
-        "Inside his armour is a courageous lion.",
-        "Beneath his gentle disposition shines a full moon."
+        "Inside his armour is a valiant lion.",
+        "In his nature shines a full moon."
       ],
-      "sharh": "The two images bring forth qualities that the poet sees together in one man."
+      "sharh": "The king in his armour has the courage of a lion. In his nature the poet sees the brightness of a full moon."
     },
     "33": {
       "translation": [
@@ -331,9 +331,9 @@
     "47": {
       "translation": [
         "People knew for certain that after this",
-        "no one would get ahead of me to the ranks of honour."
+        "I would never outstrip others in the race for honour."
       ],
-      "sharh": "The race implied in his earlier ambition now has a claimed outcome."
+      "sharh": "As sung, people are sure he will never outstrip others in the race for honour. The Ma'arif edition reverses who leads the race. There he boasts that no one will ever outstrip him."
     },
     "48": {
       "translation": [
@@ -366,7 +366,7 @@
       "word": "أَيَسومُني",
       "head": "سامَ",
       "root": "س و م",
-      "meaning": "Does he impose on me or demand of me."
+      "meaning": "Do they demand of me, or make me do something against my will?"
     },
     "7.1.2": {
       "word": "العُذّالُ",
@@ -543,7 +543,7 @@
     "45.1.3": {
       "word": "مِصرٍ",
       "head": "مِصر",
-      "meaning": "Misr: Egypt."
+      "meaning": "Misr, Egypt, where the poet ends his travels."
     },
     "45.1.5": {
       "word": "رَكائِبي",
@@ -566,6 +566,12 @@
       "word": "وَالأَبلَقُ",
       "head": "الأَبلَق",
       "meaning": "Al-Ablaq, the famously impregnable fortress at Tayma."
+    },
+    "47.2.6": {
+      "word": "أَسبِقُ",
+      "head": "سَبَقَ",
+      "root": "س ب ق",
+      "meaning": "I get ahead of others. With the passive vowel, others get ahead of me. The preceding “never” applies to either reading."
     }
   }
 }

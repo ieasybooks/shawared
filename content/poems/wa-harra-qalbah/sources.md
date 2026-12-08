@@ -60,3 +60,9 @@ All **76 halves** were independently transcribed by Cohere. The comparison flagg
 | 38.2 | [21] قد ضُمِّن الدر إلا أنه كَرِمٌ | قد ضم من الدرء إلا أنه كلم | The narrow l/r substitution is corrected by widened Audar, both full transcripts, all three definitions and the independent k e l i m u phone sequence. Retain كلم, “words”. |
 
 Final review: 38 individual Arabic and English explanations, 76 individually translated English halves, 98 paired notes with exact spans, 397 aligned words. The integrity check compared all 76 narrow and 15 widened PCM excerpts byte for byte with the edited master. House harakat and the scoped content check pass; its only warning is the deliberately deferred batch audio upload. All typesetting-report halves were proofed at mobile and desktop widths with no wrapping. Local logs, `transcript.txt`, `integrity.json` and the two proof images preserve the review.
+
+## Notes on the explanations
+
+Ibn al-Iflili describes the delayed praise, the remarks at court and the public recitation, «فقال وأنشدها في محفل من العرب والعجم». Al-Badiʿi puts «سيعلم الجمع ممن ضم مجلسنا» immediately before «أنا الذي نظر الأعمى إلى أدبي». [Ibn al-Iflili, II, p. 42](https://shamela.ws/book/37065/271) · [Al-Badiʿi, I, p. 68](https://shamela.ws/book/21498/67).
+
+At 6 al-Wahidi places a regret inside the victory and relief from fighting inside that regret. At 12 the prince is the only judge. At 34 blame for the separation falls on those who could have kept the poet, and at 38 «عتاب مني إليك» fixes the direction of the reproach. [Al-Wahidi, p. 242](https://shamela.ws/book/754/242) · [Al-Wahidi, p. 244](https://shamela.ws/book/754/244).

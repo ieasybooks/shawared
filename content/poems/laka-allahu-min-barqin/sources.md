@@ -63,3 +63,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 25.2 | «وقد» → «فقد» | Audar matches in the whole-track context. |
 | 26.1 | «ذوابه» → «ذو ابات» | The singer lengthens vowels here. The diwan and the grammar supply the word ending. The recogniser also hears longer endings elsewhere in the poem. |
 | 26.2 | «الشبيبه» → «الشابيبات» | The singer lengthens vowels here. The diwan and the grammar supply the word ending. The recogniser also hears longer endings elsewhere in the poem. |
+
+### The two hands, the thirsty face and the white raven
+
+Sanda p. 274 prints «وضعت على قلبي يديّ» at 3. His p. 275 n. 5 explicitly glosses 9 «أهيم: عطشان، ظمآن» after explaining the three hearthstones. This accounts for the thirsty campsite’s face. Soot is not the gloss for the adjective. At 12 «فأفصح سرّ» makes the secret itself speak. Sanda p. 276 n. 5 glosses the raven verb «عفت: زجرت» and says there is no real raven, «وليس ثمة غراب». The white bird works as an omen of parting through grey hair. [P. 274](https://archive.org/details/3256pdf_202001/page/n273/mode/1up) · [p. 275](https://archive.org/details/3256pdf_202001/page/n274/mode/1up) · [p. 276](https://archive.org/details/3256pdf_202001/page/n275/mode/1up) · [p. 277](https://archive.org/details/3256pdf_202001/page/n276/mode/1up).

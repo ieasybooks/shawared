@@ -90,7 +90,7 @@ Scores come from `scripts/variants.py` (through `/tmp/shw/b3/tools/vbatch.py`, w
   - al-Maydani, *Majma' al-Amthal*, vol. 2, p. 3, no. 2382 (shamela 12929/2451; `maydani.txt`), for the proverb «عند الصباح يحمد القوم السُّرى» behind 2;
   - the Qur'an: 22:10 (5), 75:26 (9), 20:78 (16).
 - **The occasion:** the intro gives both headings, Palmer's and the Beirut edition's «يرثي ولده» and Dar al-Ma'arif's «يرثي بعض من يعزّ عليه». Nothing found names the dead or dates the poem.
-- **Al-Hashimi's choice** of eleven abyat for his elegies is the intro's last sentence.
+- **Al-Hashimi’s choice.** The eleven-bayt anthology excerpt includes the contrasting reading of 15.
 
 ## Review
 
@@ -102,3 +102,11 @@ A second reader checked the text letter by letter against the page images of Dar
 - **Notes:** 30.2 «يَرِفُّ» now gives the reading of both prints, «يَرِقُّ»; 22.2 «بَلاكا» gives Palmer's «بِلاكا» and the sense of decay (both languages); added 12.2 «قَبلُ», 20.2 «وَلَيسَ يَزالُ», 29.1 «وَإِلّا», and an English note for 18.1 «يَعِزُّ عَلَيَّ».
 - **Intro:** the Cairo heading «وقال يرثي بعض من يعزّ عليه» is the heading in their edition, not a verdict of the editors (both languages).
 - **sources.md:** the encyclopedia's agreements with the reciter listed correctly (23.1 and 30.2 are against both prints, not where they differ); وِداد credited to Palmer, not Dar al-Ma'arif; Palmer's damma in 7.1 added; the new scores added.
+
+## Editorial readings
+
+Palmer p. 177 heads the poem «يرثي ولده». Dar al-Maʿarif p. 192 heads it «يرثي بعض من يعز عليه» and attributes the more specific heading to Beirut in its footnote. The listener hears the speaker address his heart at 5 and 8, the absent beloved at 10 («فيا من غاب عنّي»), then finally names «المنية» at 16. At 2 compare al-Maydani’s proverb «عند الصباح يحمد القوم السرى». [Palmer, pp. 177–178](https://archive.org/details/poeticalworksofb01zuha/page/n157/mode/1up) · [Cairo, pp. 192–193](https://archive.org/details/3303pdf_202001/page/n191/mode/1up) · [Al-Maydani, II, p. 3, no. 2382](https://shamela.ws/book/12929/2451)
+
+Both edited texts have «ما حاولت عذراً … يُعذر» at 15 and «أفتّش في مكانك» at 18. Al-Hashimi prints «ما حاولت غدراً … يغدر», a vindication of the loved one. Cairo p. 194 and Palmer p. 179 contrast «من بكى» and «من قد تباكى» without counting those whose tears are forced. Cairo n. 2 records «يرفّ» in the lithograph against «يرقّ» in the main text. [Cairo, pp. 193–194](https://archive.org/details/3303pdf_202001/page/n192/mode/1up) · [Palmer, pp. 178–179](https://archive.org/details/poeticalworksofb01zuha/page/n156/mode/1up) · [Al-Hashimi, II, p. 390](https://shamela.ws/book/21505/598)
+
+The printed oath «وحقّ هواك» differs from «وحقّ الله» in the performance at 23. The verb at 26 is the intention to make a journey («قد نوى سفراً بعيداً»). At 22 the sense of bodily decay beside affliction is supported by Ibn Manzur’s «بلي الثوب يبلى بِلًى وبَلاء». [Cairo, pp. 193–194](https://archive.org/details/3303pdf_202001/page/n193/mode/1up) · [Lisan al-Arab, XIV, p. 85](https://shamela.ws/book/1687/7209)

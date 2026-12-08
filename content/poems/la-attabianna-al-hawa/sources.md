@@ -44,3 +44,7 @@ Release `4b60dcda29878224` compares a fresh narrow Cohere cut at every occurrenc
 | 46 | 22.2 | 172.62–175.60 | يصبر على تين | يصبر على تيم | Another take of the same half; see the occurrence above. |
 
 Earlier verification snapshots are preserved locally. Release `98a04b43d97ddf60` flagged or marked the boundary of 1.2, 3.2, 5.2, 7.1, 7.2, 8.2, 12.1, 12.2, 13.1, 15.1, 16.2, 22.2. Release `eeda56fed0f8b8bc` flagged or marked the boundary of 1.2, 3.2, 5.2, 7.1, 7.2, 8.2, 12.1, 12.2, 13.1, 15.1, 16.2, 22.2.
+
+### The lovers and the reply
+
+Ibn Sa‘id, I, p. 276, juxtaposes «لولاك يا يحيى» and «وتارة أحيا», names the watcher’s only companion «نجم ضعيف الرمق», and gives the change of voice explicitly in «فعند ذلك قال … قولوا له عني». The M’sila study reproduces the opening and colloquial closing on its printed p. 112 (PDF p. 115). Its «يصبر على تيهي» also ends the performed, differently worded reply. The transmitted text leaves the last vowel of «شئت» open. The sung text’s first-person wording is retained, without evidence about the historical identity of Yahya. [Ibn Sa‘id, I, pp. 275–276](https://shamela.ws/book/6633/238) · [M’sila study, p. 112](https://depot.univ-msila.dz/server/api/core/bitstreams/c4174750-4854-4619-b54c-72045f55cfd5/content#page=115).

@@ -26,3 +26,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | Half | Isolated recognition difference | Basis for the displayed text |
 | --- | --- | --- |
 | 2.2 | «واضحه» → «واضحا» | Both whole-track transcripts match. |
+
+### Reading the poem
+
+Abu Hilal gives all three verses, attributes the proverb to Tarafa, and glosses the curse «الواضحة المال وقيل الواضحة السن». The English translation retains the tooth and both languages also give the wealth reading. [Abu Hilal, Jamharat al-amthal, II, p. 247, no. 1628](https://shamela.ws/book/6897/832)

@@ -18,7 +18,7 @@
         "I stopped there towards evening to question it.",
         "It could give no answer. No one was in the camp"
       ],
-      "sharh": "For a moment the dwelling seems to struggle for an answer. The empty ground accounts for the silence and leads his eye to the few things he can still recognise."
+      "sharh": "Towards evening he stops and speaks to Mayya’s home. Nobody is there to answer."
     },
     "3": {
       "translation": [
@@ -67,7 +67,7 @@
         "My saddle, as the day wore past its height,",
         "seemed at al-Jalil to ride a lone, watchful bull,"
       ],
-      "sharh": "No change of mount has taken place. The speed of the camel carries his imagination to a solitary wild bull, alert to the slightest sign of danger."
+      "sharh": "As the day wears on, to ride his camel feels like riding a lone wild bull."
     },
     "10": {
       "translation": [
@@ -130,7 +130,7 @@
         "When Washiq saw his companion killed outright,",
         "with no blood payment due and no life to claim,"
       ],
-      "sharh": "The surviving hound watches its companion die. Blood money and retaliation belong to human society, and the poet lends the hound that vocabulary to express the finality of the loss."
+      "sharh": "Washiq sees the other hound, Dumran, lying dead. The poet lets him reckon like a bereaved kinsman who can neither exact vengeance nor collect blood money."
     },
     "19": {
       "translation": [
@@ -242,21 +242,21 @@
         "She said, “If only we had these doves,",
         "with our own dove, and half as many more. Enough.”"
       ],
-      "sharh": "She words the calculation as a wish. The three quantities are the flying flock, half that flock again and the single dove already hers."
+      "sharh": "In her head she adds the flying flock to half as many again, then remembers the single dove she has at home."
     },
     "35": {
       "translation": [
         "They reckoned it and found it as she had reckoned,",
         "ninety-nine, neither one fewer nor one more."
       ],
-      "sharh": "The ninety-nine include the extra half flock in her wish. Al-Tibrizi works the sum out as sixty-six birds in the air plus another thirty-three."
+      "sharh": "There were sixty-six birds in the flock. Half as many again made another thirty-three. When the listeners checked, the number was exactly ninety-nine."
     },
     "36": {
       "translation": [
         "With her own dove she made a hundred.",
         "How swiftly she had reckoned that number."
       ],
-      "sharh": "Her single dove completes the hundred. The point for the king is how quickly an exact judgment can be made by someone who sees clearly."
+      "sharh": "Her own dove makes a hundred. She had done the sum in the time it took the flock to pass."
     },
     "37": {
       "translation": [
@@ -326,7 +326,7 @@
         "while the frightened boatman clings to his pole,",
         "worn out and streaming with sweat,"
       ],
-      "sharh": "The view moves into a boat. The pole in the exhausted boatman's hands brings the force of all that water down to what one man can barely hold."
+      "sharh": "Amid the flood a boatman clings to his steering pole, exhausted and sweating with fear."
     },
     "47": {
       "translation": [
@@ -378,7 +378,7 @@
       "word": "أُصَيلاناً",
       "head": "أُصَيلان",
       "root": "أ ص ل",
-      "meaning": "Towards evening. Al-Tibrizi also transmits a wording meaning “at evening, to question it”."
+      "meaning": "Towards evening. Al-Tabrizi also transmits a wording meaning “at evening, to question it”."
     },
     "2.2.1": {
       "word": "عَيَّت",
@@ -778,7 +778,7 @@
       "word": "بِالصُّفّاحِ",
       "head": "الصُّفّاح",
       "root": "ص ف ح",
-      "meaning": "Broad, flat slabs of building stone. The reciter uses the form with an initial u given by al-Tibrizi. The form with i has the same meaning."
+      "meaning": "Broad, flat slabs of building stone. The reciter uses the form with an initial u given by al-Tabrizi. The form with i has the same meaning."
     },
     "23.2.4": {
       "word": "وَالعَمَدِ",
@@ -882,7 +882,7 @@
       "word": "فانَقَها",
       "head": "فانَقَ",
       "root": "ف ن ق",
-      "meaning": "Kept them in comfort. The first consonant belongs to the verb. Al-Tibrizi gives another form of the same root with the same sense."
+      "meaning": "Kept them in comfort. The first consonant belongs to the verb. Al-Tabrizi gives another form of the same root with the same sense."
     },
     "30.2.2": {
       "word": "الهَواجِرِ",
@@ -923,7 +923,7 @@
       "word": "شِراعٍ",
       "head": "شِراع",
       "root": "ش ر ع",
-      "meaning": "Heading for a watering place, also glossed as gathering together. Al-Nahari reads shira'. Another text has sira', swift."
+      "meaning": "Heading for water, also explained as gathered together. Another reading means swift."
     },
     "32.2.5": {
       "word": "الثَّمَدِ",
@@ -945,7 +945,7 @@
     },
     "34.1.3": {
       "word": "لَيتَما",
-      "meaning": "If only. The particle ma allows two traditional case readings for the doves and their half share."
+      "meaning": "If only. She is counting the birds in her wish."
     },
     "34.2.4": {
       "word": "فَقَدِ",

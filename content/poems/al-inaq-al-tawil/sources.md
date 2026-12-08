@@ -39,3 +39,9 @@ The 3 comparisons use the signed alignment above and candidate set `0fc5eb8569c7
 | 5.2.2 | 1 | 54.88–56.08 | ذِكراكَ -20.69 · ذِكرَكَ -20.69 |
 | 7.1.4 | 1 | 73.20–73.80 | الشَّقا -20.91 · الشَّقاءَ -30.41 |
 | 8.2.2 | 1 | 87.28–88.66 | أَضُمَّكَ -20.40 · أَضُمُّكَ -22.44 |
+
+## Bilingual editorial review
+
+Al-Hakim dates the text «samedi 3 mai 2008». Lines 1–4 set the passing image next to «وقلبي مسجّىً كئيب عليل» and the movement of «وغصني يميل». In lines 7–10 the whisper gives off fragrance, then «تشرّبتُ ذكراك كالسلسبيل». The English half now names Salsabil, and the explanation gives the allusion, «عيناً فيها تسمّى سلسبيلاً». [Al-Hakim’s signed poem](https://poetsgate.com/poem.php?pm=53578) · [Qur’an 76.18](https://quran.com/76/18)
+
+Lines 13–18 set «يومي يزفّ الشقا» against the darkness of «قبر كحيل». The day brings bad tidings. In «فيا طهر حلم» the address is to the dream’s purity. «قبل الرحيل» leaves open which lover departs. The continuing invitation «وعانق فؤادي» makes it her heart she asks him to hold. [Al-Hakim’s signed poem](https://poetsgate.com/poem.php?pm=53578)

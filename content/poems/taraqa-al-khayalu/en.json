@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "The Vision Came by Night. What a Night for a Traveller",
-  "intro": "A woman’s image reaches the travellers by night after a crossing that exhausted their camels. Al-Harith then recalls a hunt and the welcome his people offer when milk runs short. Charles Lyall reads this short poem preserved in the Mufaddaliyyat as three passages placed together, moving from a night visit to a hunter’s memories and a tribe’s boasts.",
+  "intro": "A woman’s image finds the travellers after a crossing that has exhausted their camels. Al-Harith ibn Hilliza remembers hunting on his long-backed horse. The horse becomes a hawk and the gazelles doves taking cover in thorns. At the close, even in a winter when milk runs short, his people find meat for a guest.",
   "abyat": {
     "1": {
       "translation": [
         "The vision came by night. What a night for a traveller,",
         "drawn to our saddles, yet unwilling to stay."
       ],
-      "sharh": "The saddles stand for a camp which will itself move on. The visitor’s attachment lasts just long enough to bring her there. The last verb takes away the hope that she will pause."
+      "sharh": "Her image finds their saddles in the night, as though drawn there by attachment, then passes on without staying."
     },
     "2": {
       "translation": [
@@ -25,56 +25,56 @@
         "The travellers had slowed, their mounts were spent,",
         "save one still swift beneath the litter."
       ],
-      "sharh": "The exhausted mounts give a measure of what the apparition has travelled. The exception is a working animal still carrying the weight of a passenger’s litter."
+      "sharh": "The caravan has slowed to a crawl. Only the she-camel carrying the litter is still quick on her feet."
     },
     "4": {
       "translation": [
         "Many a draught of wine I have followed with another,",
         "many a gazelle at a valley bend I have startled on a long-backed horse."
       ],
-      "sharh": "An Arabic construction meaning “many a” carries across both halves. He pairs two pleasures of a past life, cups taken in succession and a horse long in the back for hunting."
+      "sharh": "He remembers one cup of wine following another and the gazelles he startled at the bend of a valley on his long-backed horse."
     },
     "5": {
       "translation": [
         "They looked like pearls, and he",
         "like a hawk whose doves seek refuge in boxthorn."
       ],
-      "sharh": "The plural points to the gazelles, the singular to his horse. The change of pronoun begins a second picture in which frightened doves take their chances among thorns."
+      "sharh": "The pale gazelles shine like pearls. His horse bears down on them like a hawk driving doves to shelter in boxthorn."
     },
     "6": {
       "translation": [
         "A hawk that hunts with talon and wing.",
         "Once he strikes a dove, she takes no further step."
       ],
-      "sharh": "The hawk from the preceding comparison now has a whole verse to itself. After the sweep of wings, the smallest movement a bird might make on the ground is enough to mark the end of the hunt."
+      "sharh": "The hawk has wings to chase a dove and talons to catch it. Once it strikes, the dove does not move again."
     },
     "7": {
       "translation": [
         "If you ask when the battalion shrinks back",
         "and the rash coward’s fear shows through,"
       ],
-      "sharh": "The woman may inquire at the moment when bluster ceases to pass for courage. The conditional opens here and holds its answer back until she has seen the tribe in another kind of trial."
+      "sharh": "He invites the woman to ask after his people when others draw back and a blustering coward’s fear shows. “You will find us” in the last verse can answer her, though Lyall thought an answer had dropped out after this passage."
     },
     "8": {
       "translation": [
         "and you take the strokes of our swords on their heads",
         "for rain beating on a laced leather tent,"
       ],
-      "sharh": "The comparison depends on hearing. Rain on a stretched hide is louder and more distinct than rain on sand. The lacing explains the taut surface that produces that sound."
+      "sharh": "The swords strike their opponents’ heads so thick and fast that she could take the sound for rain beating on the stretched hide of a tent."
     },
     "9": {
       "translation": [
         "and when the milk camels come home at dusk,",
         "trotting like ostriches to the arfaj-brush shelter,"
       ],
-      "sharh": "The animals hurry to a brushwood windbreak on short, quick steps. Their being milk camels matters to the next line, since the cold season brings them home with little to offer."
+      "sharh": "In the cold of evening the milk camels hurry back to the brushwood shelter, taking short, quick steps like ostriches."
     },
     "10": {
       "translation": [
         "you will find no clan better to a guest.",
         "If there is no milk, we turn to the polished lot-arrow."
       ],
-      "sharh": "The polished arrow belongs to the drawing of lots over a slaughter animal. The fellowship takes on the cost of meat when even the usual bowl of milk is unavailable."
+      "sharh": "Their guest still eats well when the camels have no milk. The men draw lots for shares in a camel, slaughter it and serve the meat."
     }
   },
   "words": {
@@ -105,7 +105,7 @@
     "2.2.5": {
       "word": "السَّجسَجِ",
       "head": "السَّجسَج",
-      "meaning": "Sajsaj, a place reached by crossing ridges. Lyall distinguishes it from a similarly named well on the Mecca–Medina route."
+      "meaning": "Sajsaj, a place on the travellers’ route. Lyall doubts it was the well of that name between Mecca and Medina."
     },
     "3.1.3": {
       "word": "آنَوا",
@@ -140,13 +140,13 @@
       "word": "لَآلِئٌ",
       "head": "لَآلِئ",
       "root": "ل أ ل أ",
-      "meaning": "Pearls, a comparison for the white gazelles. The studio writes a shorter plural with the same meaning."
+      "meaning": "Pearls. The caption uses a shorter plural of the same word."
     },
     "5.2.1": {
       "word": "صَقرٌ",
       "head": "صَقر",
       "root": "ص ق ر",
-      "meaning": "A hawk, the counterpart of the hunting horse. The middle consonant is easily heard as kh, which yields “rock”. Doves taking cover and a hunter with talons and wings identify the bird."
+      "meaning": "A hawk. Its name can sound like “rock” in the singing. The doves, talons and wings identify the bird."
     },
     "5.2.4": {
       "word": "بِالعَوسَجِ",
@@ -192,7 +192,7 @@
     "9.2.4-5": {
       "word": "كَنيفِ العَرفَجِ",
       "head": "كَنيف العَرفَج",
-      "meaning": "A windbreak or enclosure made of arfaj brush."
+      "meaning": "A shelter of arfaj brush. The diwan instead names boxthorn."
     },
     "10.1.4": {
       "word": "عِمارَةٍ",

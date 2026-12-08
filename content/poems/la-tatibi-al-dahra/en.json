@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Spare Time Your Reproach for the Plight It Dealt You",
-  "intro": "Baha al-Din Zuhayr's diwan says these verses went to a friend whose property was lost at sea. He invites the survivor to reckon up the good years as carefully as he has counted the damage. The freshly trimmed candle makes the prospect of recovery visible.",
+  "intro": "Ibn Khallikan heard Baha al-Din Zuhayr recite these verses. The poet wrote them to a friend who survived a shipwreck and lost everything he had aboard. He offers comfort in the language of accounts. Set against the loss is everything the man has ever received, and his life is the capital he still has.",
   "abyat": {
     "1": {
       "translation": [
         "Spare time your reproach for the plight it dealt you.",
-        "If it took something back, how long it gave before."
+        "If it took something back, think how long it went on giving."
       ],
-      "sharh": "Time has lent what the shipwrecked man considers lost. The verb asks him to remember receiving it."
+      "sharh": "Calling the loss something time has taken back reminds the man that time once gave it to him."
     },
     "2": {
       "translation": [
@@ -30,7 +30,7 @@
     "4": {
       "translation": [
         "Your capital, your very life, has come through safe.",
-        "Do not grieve over what went after that."
+        "Do not grieve for anything else that was lost."
       ],
       "sharh": "The surviving passenger still has the capital from which any fresh beginning must come."
     },
@@ -39,14 +39,14 @@
         "You are not the first to earn praise in adversity.",
         "Time has always gone this way, and I speak the truth."
       ],
-      "sharh": "The poet gives his friend credit for his endurance and calls time itself as witness. The Dar Sadir edition calls the friend “tried by misfortune.”"
+      "sharh": "In the sung wording the man deserves praise for bearing the loss. Others have been through this too, and the poet assures him that he speaks from knowledge of how time deals with people."
     },
     "6": {
       "translation": [
         "Many a fortune has grown after a loss.",
         "See how a candle burns after its wick is trimmed."
       ],
-      "sharh": "Trimming takes material away and restores brightness. The candle makes the prospect of recovery visible."
+      "sharh": "The friend has only to look at a candle. A piece of the wick is cut off, and the flame burns up again. A fortune, too, can grow after a loss."
     }
   },
   "words": {
@@ -54,13 +54,13 @@
       "word": "حالٍ",
       "head": "حال",
       "root": "ح و ل",
-      "meaning": "A plight or circumstance. The singer and the Dar al-Ma’arif edition have hal. The Dar Sadir edition gives khatb, a calamity."
+      "meaning": "A plight or circumstance. The singer and the Dar al-Ma'arif edition have hal. The Dar Sadir edition gives khatb, a calamity."
     },
     "5.1.4": {
       "word": "مَمدوحٍ",
       "head": "مَمدوح",
       "root": "م د ح",
-      "meaning": "Praised for his bearing in adversity. The singer follows the Dar al-Ma’arif text. Dar Sadir prints mamnuww, someone tried by misfortune."
+      "meaning": "Praised for bearing the loss. Dar Sadir has mamnuww (ممنوّ), “afflicted”. Ibn Khallikan gives mafduh (مفدوح), “weighed down by misfortune”."
     },
     "5.2.5": {
       "word": "بِدعاً",
@@ -79,6 +79,12 @@
       "head": "قَطّ",
       "root": "ق ط ط",
       "meaning": "Trimming the burnt tip of a wick so the candle burns brighter."
+    },
+    "5.2.7": {
+      "word": "كَذِبا",
+      "head": "كَذِب",
+      "root": "ك ذ ب",
+      "meaning": "A lie or falsehood. Dar Sadir and Ibn Khallikan have “nor any wonder”, meaning that time has done nothing surprising."
     }
   }
 }

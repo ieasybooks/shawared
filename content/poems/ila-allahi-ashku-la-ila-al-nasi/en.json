@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "To God I Complain of My Love for Her",
-  "intro": "The diwan and Ibn Aydamur ascribe the complaint to Kuthayyir, while al-Suyuti quotes several of its verses under Jamil Buthayna. Every attempt at forgetting calls forth an advocate for the beloved in the speaker’s own heart. Abd Allah al-Majarish closes where the poem began, with an appeal to God.",
+  "intro": "The diwan and Ibn Aydamur ascribe the complaint to Kuthayyir, while al-Suyuti quotes several of its verses under Jamil Buthayna. Every attempt at forgetting calls forth an advocate for the beloved in the speaker’s own heart. Abdullah Almjaresh closes where the poem began, with an appeal to God.",
   "abyat": {
     "1": {
       "translation": [
@@ -32,7 +32,7 @@
         "A stranger, driven on, engrossed in memories of you,",
         "and every man far from home is given over to longing."
       ],
-      "sharh": "The recording uses the same word for being absorbed at the end of both halves, joining his personal exile to a more general experience."
+      "sharh": "The same word ends both halves. It is memories of the beloved that possess him, and longing that possesses everyone far from home."
     },
     "5": {
       "translation": [
@@ -79,7 +79,7 @@
     "11": {
       "translation": [
         "Tell me, heart, though you will never answer,",
-        "what will you do when refused and taken captive?"
+        "what will you do if you gain nothing and give yourself up as a captive?"
       ],
       "sharh": "Captivity here wins him no nearness to the beloved. The heart has neither an answer nor the freedom to move."
     },
@@ -88,7 +88,7 @@
         "The tale-bearers have struck the staff as a warning to you about her.",
         "Even a man of judgement once needed the staff struck."
       ],
-      "sharh": "Striking a stick recalls a proverbial warning given even to a discerning man. He has received warnings enough."
+      "sharh": "The talebearers have given him a warning he can hardly miss. The proverb recalls a judge who arranged to have a staff struck if he made a mistake, so that he could reconsider."
     },
     "13": {
       "translation": [
@@ -108,7 +108,7 @@
       "word": "مولَعُ",
       "head": "مولَع",
       "root": "و ل ع",
-      "meaning": "Absorbed in something. The word also closes the first half in the recording."
+      "meaning": "Deeply absorbed, here in remembering you."
     },
     "5.1.2": {
       "word": "غَداةَ",
@@ -161,7 +161,7 @@
       "word": "الحِلمِ",
       "head": "الحِلم",
       "root": "ح ل م",
-      "meaning": "Forbearance, restraining oneself under provocation."
+      "meaning": "Sound judgement and the patience to reconsider."
     }
   }
 }

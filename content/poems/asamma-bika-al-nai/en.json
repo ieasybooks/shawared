@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Your death’s herald deafened us, though he made us hear",
-  "intro": "Abu Tammam mourns Abu Nasr Muhammad ibn Humayd al-Tusi in this ten-bayt elegy, preserved in the commentaries of al-Suli and al-Tabrizi. Al-Zirikli identifies him as one of al-Ma’mun’s commanders, killed fighting Babak al-Khurrami’s followers in 214 AH (829 CE). Shock at the announcement and a blessing upon the grave lead into praise of generosity and courage, ending with a sword that breaks only after striking its target. The recording performs all ten bayts once.",
+  "intro": "Abu Tammam mourns Abu Nasr Muhammad ibn Humayd al-Tusi. Al-Zirikli identifies him as one of al-Ma'mun’s commanders, killed fighting Babak al-Khurrami’s men in 214 AH (829 CE). The poet remembers a man to whom people came for sustenance, then pictures him as a sword that reaches its mark before it breaks.",
   "abyat": {
     "1": {
       "sharh": "The news reaches the ear with such force that it seems to destroy hearing. The opening paradox leads straight to another loss: the home of generosity stands empty after its giver’s death.",
@@ -21,7 +21,7 @@
       ]
     },
     "3": {
-      "sharh": "Each hour of the farewell seems as long as an ordinary day. Grief distorts the measure of time, making a short interval carry an entire day’s burden.",
+      "sharh": "On the day of farewell, one hour felt as long as a whole day of his own life. Another reading simply says “a day”.",
       "translation": [
         "Never have I seen a day whose hour so resembled",
         "my whole day as the day he departed."
@@ -35,14 +35,14 @@
       ]
     },
     "5": {
-      "sharh": "No quantity of weeping can discharge what is owed to him. Even the eyes dissolving entirely into tears would leave their debt unpaid.",
+      "sharh": "Even if the mourners’ eyes melted into tears, they would still owe him more.",
       "translation": [
         "By God, eyes cannot repay what they owe him,",
         "even if they turn, with their tears, to tears."
       ]
     },
     "6": {
-      "sharh": "He was water and pasture to those seeking help; now swords feed upon him. Repeating the grazing image transforms his life-giving generosity into the violence inflicted upon his body.",
+      "sharh": "He once gave people what water and pasture give the thirsty and hungry. Now the swords graze on him. The same word for pasture carries the whole change.",
       "translation": [
         "A man who was drink and pasture for petitioners",
         "became a feeding-ground for bright Indian swords."
@@ -63,10 +63,10 @@
       ]
     },
     "9": {
-      "sharh": "Life becomes a bow whose range has shortened and whose draw can carry him no further. The end of his allotted span, rather than any failure of courage, prepares the final comparison.",
+      "sharh": "His life is a bow that has reached the limit of its draw. The next line answers this image with a sword that does its work before it breaks.",
       "translation": [
-        "If you were shot from a life whose range shortened,",
-        "betraying you till it could draw you no further,"
+        "If you were shot from a life whose range fell short,",
+        "which failed you, with no further draw to find in you,"
       ]
     },
     "10": {
@@ -129,7 +129,7 @@
       "word": "بِيَومي",
       "head": "يَوم",
       "root": "ي و م",
-      "meaning": "An ordinary day of his life; one hour of bereavement feels that long. The text follows al-Tabrizi and the reciter’s card in “my day”; al-Suli prints “a day”. The acoustic distinction remains uncertain."
+      "meaning": "A day of my own life. The other reading says “a day”. Both are possible by ear."
     },
     "4.1.1": {
       "word": "مَصيفٌ",
@@ -188,7 +188,7 @@
       "word": "مَرتَعا",
       "head": "مَرتَع",
       "root": "ر ت ع",
-      "meaning": "A feeding-ground for swords: his body receives their blows. The performance and studio card support initial mar-; al-Tabrizi prints mur- here."
+      "meaning": "A grazing ground. The swords feed on the man who once sustained others."
     },
     "7.1.3": {
       "word": "اِرتادَ",

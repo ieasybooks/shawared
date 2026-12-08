@@ -40,3 +40,7 @@ The lead compared every app half with isolated Cohere recognition, then widened 
 Full Audar mangles the beginning of the question on both passes. The timed repeat, the wide clips, and the printed word جلال discriminate it from an intervening new verse.
 
 Working evidence is in `media/research/tarnu-ilayya/` (reader drafts, images and collation) and `media/work/pNTj5yk_TC4/` (cut, phones or word alignment, whole transcripts, final `verify.log` and `audited-flags/asr`). The timings and ASR strings document this performance. Where clipped or stretched sounds admit more than one reading, the discussion above gives the grounds for the editorial choice.
+
+## Editorial reading
+
+The opening of the poem names «عيون نجمك» before printed verses 3–4, «ترنو إلينا وهي سا / هية عن الدنيا الخؤون» and «أتراه أذهلها جلا / ل الله أم مر القرون». The excerpt therefore looks through the stars’ eyes, and the passing centuries are an alternative explanation for their absorption. The translation now gives the performed *sāliya* the sense “untroubled”. Both word cards retain the differences between the singular address and the printed plural, and between *sāliya* and the printed *sāhiya*. [Diwan al-tabi'a, 1972, p. 190](https://archive.org/details/20250416_20250416_1939/page/n192/mode/1up)

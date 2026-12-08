@@ -38,3 +38,7 @@ The table includes every flagged address, each widened repeat and the opening or
 | 24 · 12.2 | 131.54–135.90 | صَبورٌ عَلى طَعنِ القَنا لَو عَلِمتُم | صَبُورٌ عَلَى طَعْنِ الْقَنَى لَوْ عَلِمْتُمْ | صبور على طعن القنا لو علمتموه | Closing control. The lover addresses a group in لو علمتم. He who wept at parting bears the thrusts of lances, طعن القنا, without flinching. |
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+## The messenger in the night
+
+The Beirut printing moves directly from «نار حرب تضرم» to the visiting image and its return, «إذا عاد عني». At 5 the threatened blood becomes the blood he says separation has already cost him. Tarad p. 140 and the Beirut printing p. 74 both print «واسألي». The sung «وسليه» names the image as the one to ask. [Beirut, p. 74](https://archive.org/details/AAlexandrina-027929/page/n77/mode/1up) · [Tarad, p. 140](https://archive.org/details/3926pdf/page/n139/mode/1up)

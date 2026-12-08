@@ -25,7 +25,7 @@
         "Whenever you long for her, a memory of her returns.",
         "A tear wells up from it, then streams down."
       ],
-      "sharh": "The same sequence can begin again whenever he misses her. Even the tear has a history, from the shimmer in the eye to its course down the face."
+      "sharh": "Whenever he misses Tuktam, her memory returns. His tear glistens for a moment before it runs down his cheek."
     },
     "4": {
       "translation": [
@@ -46,7 +46,7 @@
         "It is the dwelling, except that it cannot speak.",
         "One landmark has faded and another stands abandoned."
       ],
-      "sharh": "There are two distinct kinds of loss among the landmarks. One feature can scarcely be discerned, while another survives but has no inhabitants to answer him."
+      "sharh": "He recognises the camp in spite of its silence. Some landmarks have vanished altogether. Others are still there for him to see, empty of people."
     },
     "7": {
       "translation": [
@@ -57,8 +57,8 @@
     },
     "8": {
       "translation": [
-        "All that my ribs contain is held in trust for the love",
-        "of a woman withdrawn, who keeps away to hurt me and breaks with me."
+        "All that my ribs hold is pledged to the love",
+        "of a woman who renounces the world, shuns me to hurt me and cuts me off."
       ],
       "sharh": "The language of dedication reserves his whole breast for one person. Her distance answers his attachment with a decision of her own."
     },
@@ -99,8 +99,8 @@
     },
     "14": {
       "translation": [
-        "The man who tries to match him spends the night with a weary gaze, still short of it.",
-        "The pupil following his example falls short as well."
+        "The man who would match him strains his eyes all night.",
+        "Even the pupil who follows his lead falls short."
       ],
       "sharh": "Two sorts of imitation are put to the test. Rivalry exhausts the eye, and even the more modest ambition of learning from him encounters a limit."
     },
@@ -120,8 +120,8 @@
     },
     "17": {
       "translation": [
-        "He bore the full burdens of high endeavour.",
-        "Whenever one liability was set down, another came back."
+        "He shouldered every burden that greatness brings.",
+        "As soon as one was lifted, another took its place."
       ],
       "sharh": "Glory is measured by a succession of obligations. Removing one burden creates no interval of rest before the next."
     },
@@ -193,7 +193,7 @@
         "Grave in bearing, his pardon holds back the excess of his power to hurt,",
         "though the men before him vary, blameworthy or guilty."
       ],
-      "sharh": "The people before him provide different degrees of occasion for punishment. His ability to forgive puts a limit on the use of a capacity he plainly possesses."
+      "sharh": "Al-Fath could punish the men before him. Some deserve blame and others have committed an offence. His willingness to pardon stays his hand."
     },
     "28": {
       "translation": [
@@ -267,10 +267,10 @@
     },
     "38": {
       "translation": [
-        "How often they have gone out for me in the morning as travelling verse",
-        "and come back to me at evening as money to distribute."
+        "How often my poems have gone out in the morning as words on the road",
+        "and come home by evening as wealth to share out."
       ],
-      "sharh": "He gives a poem a morning departure and an evening return. The change on its way home makes the patron's generosity a tangible fact of the poet's livelihood."
+      "sharh": "In the morning his poems are words on people’s lips. By evening they are wealth to share out. Another reading sends them home as livestock out to graze."
     }
   },
   "words": {
@@ -365,7 +365,7 @@
       "word": "مُبَتَّلَةٍ",
       "head": "مُبَتَّلَة",
       "root": "ب ت ل",
-      "meaning": "A woman withdrawn or set apart."
+      "meaning": "A woman withdrawn from worldly life. He has devoted his heart to someone beyond his reach."
     },
     "8.2.3": {
       "word": "ضِراراً",
@@ -739,7 +739,7 @@
       "word": "مُقَسَّمُ",
       "head": "مُقَسَّم",
       "root": "ق س م",
-      "meaning": "Distributed in shares, the form in which travelling verse returns."
+      "meaning": "Divided into shares. A variant, musawwam, means grazing livestock."
     }
   }
 }

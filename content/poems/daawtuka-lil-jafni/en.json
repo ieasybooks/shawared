@@ -4,7 +4,7 @@
     "name": "Abu Firas’s diwan and commentaries"
   },
   "title": "I call on you for my wounded, sleepless eye",
-  "intro": "Abu Firas addresses Sayf al-Dawla from Byzantine captivity, pressing him to arrange his ransom. Ibn Khalawayh’s recension connects the poem with a proposed prisoner exchange; the accounts collected in the diwan disagree about the capture’s date and circumstances. Sleeplessness and confinement give way to assertions of courage and sharp reproaches, before renewed allegiance and a prayer for reunion. The recording follows the fifty-two-bayt sequence in al-Dahhan’s edition; the notes distinguish performed variants from ambiguities caused by the chant’s sustained vowels.",
+  "intro": "Abu Firas calls on his cousin Sayf al-Dawla from captivity in Byzantine territory. Ibn Khalawayh connects the poem with a proposed exchange of prisoners. The captive’s eyes are sore from lying awake, and his companions are in chains. He reminds the prince what he has risked for him, then asks for what he wants most in the world, to see him and be near him again.",
   "abyat": {
     "1": {
       "sharh": "He asks Sayf al-Dawla to answer the suffering of his wounded, sleepless eye. The appeal begins with the bodily cost of captivity, before he insists that it has not broken his courage.",
@@ -42,7 +42,7 @@
       ]
     },
     "6": {
-      "sharh": "He wants the death of his fighting forebears, mounted in battle rather than laid on a pillow. His distinction concerns how he dies, not whether he can escape death.",
+      "sharh": "He chooses the death of the men of his family, on horseback. He sets the horse’s back against the pillow on which he fears he may die a captive.",
       "translation": [
         "But I choose the death of my father’s sons,",
         "on horseback, with no pillow beneath me."
@@ -77,7 +77,7 @@
       ]
     },
     "11": {
-      "sharh": "Each direction offers another friend in chains. The people who might ordinarily help him are themselves imprisoned.",
+      "sharh": "Whichever way he looks, he sees a friend in irons. No one beside him is free to help.",
       "translation": [
         "I turn my eyes between a fettered friend",
         "and a dear companion chained in iron."
@@ -93,8 +93,8 @@
     "13": {
       "sharh": "A great emergency calls for a man of Sayf al-Dawla’s standing. Abu Firas also claims that his own rank warrants exchanging any distinguished captive for him.",
       "translation": [
-        "Such as you are called for every great ordeal;",
-        "such as I are ransomed with any lord."
+        "A man like you is called on in every great ordeal,",
+        "and a man like me is ransomed with any lord."
       ]
     },
     "14": {
@@ -147,7 +147,7 @@
       ]
     },
     "21": {
-      "sharh": "If he dies now that ransom is possible, the failure will stain his kinsman’s reputation. The fate of Ma'bad provides a warning about help withheld until too late.",
+      "sharh": "He reminds the prince of Ma'bad, the captive who died before his family ransomed him. If Abu Firas dies, the shame of leaving it too late will fall on Sayf al-Dawla.",
       "translation": [
         "If I die now, my death will shame you",
         "as Ma'bad’s death shamed the sons of Zurara."
@@ -205,14 +205,14 @@
     "29": {
       "sharh": "Ransom would preserve both his existing honour and his ability to win more. The language of returning makes glory a place he knows how to reach repeatedly.",
       "translation": [
-        "Ransom me, and you ransom honour’s height,",
-        "its swiftest returning visitor, practised in returning."
+        "If you ransom me, you ransom the height of honour",
+        "and the man most practised and swiftest in returning to it."
       ]
     },
     "30": {
       "sharh": "His freedom would restore an effective defender to his people. Tongue and hand prepare the next bayt’s pairing of poetry with armed action.",
       "translation": [
-        "Ransom me, and you ransom for your glory",
+        "If you ransom me, you win back for your glory",
         "a man whose tongue and hand cannot be checked."
       ]
     },
@@ -252,7 +252,7 @@
       ]
     },
     "36": {
-      "sharh": "He recalls facing a thousand Byzantine soldiers with seventy men whom he condemns as ill-fated and unhelpful. The numerical imbalance belongs to his own account of the encounter.",
+      "sharh": "In his telling, he faced a thousand Byzantines with seventy men. There is bitterness in the way he calls the men who rode with him ill-omened.",
       "translation": [
         "Nor would I have faced a thousand blue-eyed men",
         "with seventy, each ill-omened and of little use."
@@ -294,17 +294,17 @@
       ]
     },
     "42": {
-      "sharh": "His patron’s favours are splendid clothes that have worn out. He asks for renewed help suited to his present need, rather than denying the worth of earlier generosity.",
+      "sharh": "Sayf al-Dawla’s earlier favours once clothed him. Captivity has worn those clothes thin, and he asks the prince to clothe him afresh.",
       "translation": [
         "You clothed me in favours of such great worth;",
         "those clothes are worn: renew them."
       ]
     },
     "43": {
-      "sharh": "For his patron he met sword edges at close quarters and drank deeply of death. The drinking image rejects the idea that he experienced only a small taste of danger.",
+      "sharh": "He reminds the prince of what he endured for him. He met a sword edge as one hand meets another in greeting, and drank his fill of death.",
       "translation": [
-        "For you I clasped their cutting edge;",
-        "for you I drank death, no mere sip."
+        "Do you not see how for you I shook hands with the blade,",
+        "and for you drank death in more than sips?"
       ]
     },
     "44": {
@@ -446,7 +446,7 @@
       "word": "بِسَومٍ",
       "head": "سَوم",
       "root": "س و م",
-      "meaning": "At a price named in bargaining. The recording appears to transpose s and w into “bi-wasm”. Both editions give “bi-sawm”; price supplies the contrast with “cheap”, whereas a mark does not."
+      "meaning": "At a price. The recited word sounds like bi-wasm, “with a mark”. Both editions give bi-sawm, the price set against “cheap”."
     },
     "5.2.5": {
       "word": "مُزَوَّدِ",
@@ -511,7 +511,7 @@
       "word": "بِالسَّلامَةِ",
       "head": "سَلامَة",
       "root": "س ل م",
-      "meaning": "With safety or deliverance. The chant sustains the ending, which some transcripts render as a plural; the witnesses agree on this singular."
+      "meaning": "With safe deliverance from captivity."
     },
     "10.1.5": {
       "word": "واعِدٍ",
@@ -559,7 +559,7 @@
       "word": "تُرتَجُ",
       "head": "أَرتَجَ",
       "root": "ر ت ج",
-      "meaning": "Are shut. The sustained vowel can produce “turtaj” in transcription; the witnessed verb is turtaj without an added long alif."
+      "meaning": "Are shut. The doors stand closed against the prisoners."
     },
     "12.2.5": {
       "word": "مُنجِدِ",
@@ -582,7 +582,7 @@
     "14.1.2-3": {
       "word": "لا أَنّي",
       "head": "لا أَنّي",
-      "meaning": "“Not because I”: he denies fear as his motive. Merging the Arabic into “because I” reverses the meaning."
+      "meaning": "“Not because I.” He rules out fear of death as his reason for calling."
     },
     "15.1.3": {
       "word": "الخَطِّيُّ",
@@ -623,7 +623,7 @@
       "word": "ميتَةَ",
       "head": "ميتَة",
       "root": "م و ت",
-      "meaning": "A manner of dying. The chant’s sustained syllable does not require the plural “deaths”; the phrase describes one captive’s death."
+      "meaning": "A manner of dying. He pictures himself wasting away in captivity."
     },
     "17.2.3": {
       "word": "التَّسآلَ",
@@ -635,7 +635,7 @@
       "word": "تَقعُدَن",
       "head": "قَعَدَ",
       "root": "ق ع د",
-      "meaning": "Hold back from helping me. The lightly emphatic n is faint in the recording and omitted by the transcripts; it is retained on the evidence of the written text and metre."
+      "meaning": "Do not hold back from helping me. The light final n that gives the command emphasis is clear in print and hard to hear here."
     },
     "18.1.5-6": {
       "word": "سيمَ فِديَتي",
@@ -763,7 +763,7 @@
       "word": "نِجادِ السَّيفِ",
       "head": "نِجاد السَّيف",
       "root": "ن ج د",
-      "meaning": "The sword’s shoulder belt; its length suggests a tall warrior. Decoders recover an r-like initial in the recording; the witnessed technical term nijad is retained with that qualification."
+      "meaning": "A sword belt worn from the shoulder. A long belt suggests a tall man. The first sound of nijad is indistinct in the recitation."
     },
     "27.2.4-5": {
       "word": "رَحبَ المُقَلَّدِ",
@@ -927,7 +927,7 @@
       "word": "النُّعمى",
       "head": "نُعمى",
       "root": "ن ع م",
-      "meaning": "Beneficence or prosperity. The transcripts vary at its ending; the vowel evidence and the written witnesses support nu'ma."
+      "meaning": "Favour or prosperity. He wears the prince’s generosity like a garment."
     },
     "42.2.2": {
       "word": "أَخلَقَت",
@@ -1008,7 +1008,7 @@
       "word": "بِعيشَةِ",
       "head": "عيشَة",
       "root": "ع ي ش",
-      "meaning": "With a life of a particular kind. The sustained vowel produces plural “lives” in transcription; the singular agrees with both editions and with the parallel “blessing” below."
+      "meaning": "With a happy life, as he wishes for the prince."
     },
     "50.2.2": {
       "word": "مَغبوطٍ",
@@ -1031,13 +1031,13 @@
     "51.2.1-2": {
       "word": "نِهايَةُ آمالي",
       "head": "نِهايَة الآمال",
-      "meaning": "“The end of my hopes”: their ultimate fulfilment. Transcripts turn the sustained endings here and in “ghaya” into plurals; the singulars follow the witnesses and the same chant pattern as “life” and “blessing” in the preceding bayt."
+      "meaning": "“The end of my hopes.” His greatest wish is to see the prince again."
     },
     "52.1.4": {
       "word": "قُربَكَ",
       "head": "قُرب",
       "root": "ق ر ب",
-      "meaning": "Closeness to you. The chant lengthens the syllable, producing “qurbaka” in transcripts; the witnessed masculine qurb also supplies the referent of “it” in the next clause."
+      "meaning": "Being near you again."
     },
     "52.2.5": {
       "word": "وَسُؤدُدي",

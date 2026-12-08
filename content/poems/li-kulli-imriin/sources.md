@@ -61,3 +61,9 @@ Eleven of 85 clips were flagged for internal differences, plus one edge. Numberi
 | 33.2 | ليحسد | Both clips merge «لِيَ حُسَّدا». The card and continuous text distinguish the preposition and the plural noun. The prince has made them envious of the poet. |
 | 38.1 edge | initial لا | Both full transcriptions proceed from «مغرّدا» to «أجزني» without another negative. The imperative is also on the card at 348 s. The preceding bayt already has «لا يغنّي». The clipping artefact supplies no extra syllable to the displayed sadr. |
 | 40.2 | وإن علت | Widened Audar restores «وأنعلت أفراسي». The causative verb puts shoes on the horses and takes gold as the material. |
+
+## Notes on the explanations
+
+Al-Wahidi explains «هرب في اليوم الذي أسر فيه ابنه» and names Constantine in the later half where the son serves as ransom. Captivity gives the son his imagined death. Escape gives his father a birthday. [Al-Wahidi, p. 265](https://shamela.ws/book/754/265).
+
+At 24 he supplies the healthy and sick eye, then the sunlight common to feast days and ordinary days. At 38 he hears «إذا أنشدك شاعر شعراً بمدحك فأعطني», a demand for the fee a rival’s recitation would ordinarily earn. [Al-Wahidi, p. 266](https://shamela.ws/book/754/266) · [Al-Wahidi, p. 267](https://shamela.ws/book/754/267).

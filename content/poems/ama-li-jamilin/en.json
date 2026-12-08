@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Have you no reward for kindness",
-  "intro": "Ibn Khalawayh places this poem in Abu Firas's captivity after news that his ransom had been delayed; al-Tha'alibi explicitly identifies Sayf al-Dawla as its recipient. An opening on love and dignity leads to the generosity and military service that imprisonment has interrupted, then to praise mingled with reproach for his kinsman. The famous closing wishes for lasting affection address the prince in this setting. Al-Nahari performs forty-seven verses; the written recensions differ at the ending, and Bencherifa identifies an additional, unperformed verse in another edition as al-Mutanabbi's.",
+  "intro": "Abu Firas wrote from captivity to his cousin Sayf al-Dawla. Ibn Khalawayh relates that the prince would release the Byzantine ruler’s nephew only in a general exchange of prisoners. Abu Firas opens by reproaching the women he loves, then turns to his cousins. He used to feed and defend his neighbours. Now he waits for someone to come forward for him. It is to Sayf al-Dawla that he makes his closing wish for the bond between them to endure.",
   "abyat": {
     "1": {
       "translation": [
         "Have you no reward for kindness,",
         "no pardon for one who has wronged you?"
       ],
-      "sharh": "The opening addresses women who neither repay kindness nor forgive injury. This imbalance in love prepares the later complaint against a kinsman and patron."
+      "sharh": "He asks the women to reward his kindness and to let him make amends when he does wrong."
     },
     "2": {
       "translation": [
@@ -46,14 +46,14 @@
         "If a friend leaves you merely out of boredom,",
         "parting is the only reproach he deserves."
       ],
-      "sharh": "A friend who simply tires of him deserves departure rather than pleading. Separation itself becomes the reproach."
+      "sharh": "If your friend has tired of your company, take your leave. Parting says all you need to say."
     },
     "7": {
       "translation": [
         "If a town cannot give me what I seek,",
         "I have resolve and mounts to reach another."
       ],
-      "sharh": "He has both the will and the means to leave an unrewarding place. This freedom to travel will acquire a painful contrast when he describes his captivity."
+      "sharh": "If one town disappoints him, he has the will to leave and the camels to take him elsewhere."
     },
     "8": {
       "translation": [
@@ -88,7 +88,7 @@
         "Whom can a person trust when trouble strikes?",
         "Where can a noble, free man find companions?"
       ],
-      "sharh": "The boast of clear sight turns into isolation. The question concerns dependable companions in adversity, not a shortage of casual acquaintances."
+      "sharh": "For all his skill in judging people, he still longs for someone he can trust in trouble."
     },
     "13": {
       "translation": [
@@ -113,8 +113,8 @@
     },
     "16": {
       "translation": [
-        "Not every deed is repaid in kind;",
-        "not every speaker gets an answer from me."
+        "Not everyone who acts is repaid for his deed,",
+        "and not everyone who speaks gets an answer from me."
       ],
       "sharh": "He chooses which actions and words merit a response. Silence is presented as discrimination, continuing the defence of his deliberate restraint."
     },
@@ -123,7 +123,7 @@
         "Many words have passed above my ears",
         "like a fly buzzing in the midday heat."
       ],
-      "sharh": "Hostile talk is reduced to a fly's passing buzz. The comparison dismisses both the speaker's importance and the words' power to hurt him."
+      "sharh": "He hears what people say about him and lets it pass. To his ears it has all the weight of a fly buzzing in the midday heat."
     },
     "18": {
       "translation": [
@@ -165,7 +165,7 @@
         "I am the neighbour whose food reaches them promptly,",
         "whose wealth has no gate against misfortune."
       ],
-      "sharh": "His food arrives without delay, and need meets no closed gate. The second image presents wealth as a refuge that misfortune may freely enter."
+      "sharh": "When his neighbours need food, he gets it to them quickly. He pictures his wealth as a house where anyone in trouble can walk straight in."
     },
     "24": {
       "translation": [
@@ -176,10 +176,10 @@
     },
     "25": {
       "translation": [
-        "I strike, yet their love remains firm in their hearts;",
-        "I forbear with their fools, yet still inspire awe."
+        "I strike, yet they still love me,",
+        "and I bear with their fools, yet they hold me in awe."
       ],
-      "sharh": "Severity does not destroy affection, and forbearance does not invite contempt. Both halves describe authority held without losing the people's attachment."
+      "sharh": "His people love him even when he comes down hard on them. They still hold him in awe when he lets their fools go unpunished."
     },
     "26": {
       "translation": [
@@ -302,10 +302,10 @@
     },
     "43": {
       "translation": [
-        "After I risk my life for what you want,",
-        "am bitter reproaches all the reward I receive?"
+        "After I have risked my life for what you want,",
+        "is bitter reproach all I get in return?"
       ],
-      "sharh": "The promised logic of service and reward has been inverted: he receives blame after risking his life. Repeating the verb for recompense intensifies the grievance."
+      "sharh": "He risked his life in the prince’s service, only to be rewarded with bitter blame."
     },
     "44": {
       "translation": [
@@ -319,7 +319,7 @@
         "May what lies between us remain inhabited,",
         "though between me and all the world lie ruins."
       ],
-      "sharh": "A living relationship becomes an inhabited place; alienation becomes a ruin. The image adapts the deserted-camp language of poetry to an enduring personal bond."
+      "sharh": "He pictures the bond between himself and Sayf al-Dawla as a house. Let it stay lived in, even if every other house stands empty."
     },
     "46": {
       "translation": [
@@ -535,7 +535,7 @@
     },
     "19.2.3": {
       "word": "لِلمُعتَفينَ",
-      "meaning": "A petitioner seeking a generous person's help or gifts.",
+      "meaning": "Petitioners who come to ask for help.",
       "head": "المُعتَفي",
       "root": "ع ف و"
     },
@@ -547,7 +547,7 @@
     },
     "20.1.4": {
       "word": "سَرجٌ",
-      "meaning": "A saddle. Several transcriptions recover a d-like ending, but widened Audar gives sarj. Both editions print “saddle”; the precise consonant remains uncertain.",
+      "meaning": "A saddle. Both editions print sarj. The last consonant is hard to make out in the recitation.",
       "head": "سَرج",
       "root": "س ر ج"
     },
@@ -577,7 +577,7 @@
     },
     "21.1.6": {
       "word": "قَواطِعٌ",
-      "meaning": "Keen, cutting swords. The clip decoders disagree over q and t; one full transcript gives qawaqi'. Flashing swords fit the verse and both editions, but the consonant is not acoustically certain.",
+      "meaning": "Keen swords, flashing in battle. Both editions give this reading. The word is hard to make out in the recitation.",
       "head": "قَواطِع",
       "root": "ق ط ع"
     },
@@ -715,7 +715,7 @@
     },
     "28.1.5": {
       "word": "وَالظُّبا",
-      "meaning": "Sword edges, plural of zuba.",
+      "meaning": "Sword edges. The singular is zuba.",
       "head": "الظُّبا",
       "root": "ظ ب ي"
     },

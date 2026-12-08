@@ -36,3 +36,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 8.1 · 56.60 s | «ان تواقفنا» → «انت وقفنا» | أن precedes the reciprocal verb تواقفنا. The two companies halted opposite each other. The apparent أنت is a word boundary error. |
 | 11.2 · 84.44 s | «قينا» → «قينه» | The words are present in full Cohere. |
 | 15.2 · 116.24 s | «الكلمي» → «الكلمه» | The three transcriptions and the score favour سلينا. Al-Azhari records سَلِيت as a form of finding consolation. Ibn Tabataba and al-Jundi give سرينا, travelling by night. The word card records both. See the scored comparison. |
+
+## Bilingual reading
+
+Ibn Sa'id calls the verses «من منصفات العرب». At 2 Ibn Tabataba has «احتوينا» while al-Jundi explains «اختوينا: أي لم نطعم شيئاً». Al-Jundi reads the scout’s report as «بشارة لهم بقلة عدد عدوهم» and comments on the rider, «فلم نحبسه عندنا». At 9 he specifies «ففنيت السهام وانكسرت القسي». [Ibn Sa'id, p. 176](https://shamela.ws/book/28174/127) · [Ibn Tabataba, pp. 101–102](https://shamela.ws/book/6911/97) · [Al-Jundi, p. 434](https://shamela.ws/book/12046/515)
+
+For 12 and 14 al-Jundi is explicit, «ورموا جويناً أي قتلوه» and «رجعوا برماحنا مكسّرة في أجسامهم». At 15 he explains «سرينا: ذهبنا ليلاً». Ibn Tabataba has that verb too. The established sung reading is «سلينا» and al-Azhari gives «سَلِيتُ عنه أَسْلَى سُلِيّاً بمعنى سَلَوْت». [Al-Jundi, p. 435](https://shamela.ws/book/12046/516) · [Ibn Tabataba, p. 103](https://shamela.ws/book/6911/99) · [Al-Azhari XIII, p. 48](https://shamela.ws/book/7031/3678)

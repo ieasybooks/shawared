@@ -4,7 +4,7 @@
     "name": "Abu al-Atahiya, Shukri Faisal's edition and Al-Anwar al-zahiya"
   },
   "title": "Why do I see you riding your desires?",
-  "intro": "Abu al-Atahiya rebukes a person who follows desire while overlooking death; these sources establish no particular occasion. The warning moves from preparing for departure to the cost of greed and the contradiction between teaching others and neglecting oneself. Wishes become masters, and the self-neglecting instructor becomes a wick that illuminates others while burning away. Abd al-Rahman al-Humayn performs all twenty-four bayts in Faisal and the Beirut printing, including the final two absent from al-Salman's selection.",
+  "intro": "Abu al-Atahiya addresses someone who can see another person’s failings more clearly than his own. He has lost his parents and gone grey, yet hears each warning as though it were meant for someone else. He is like the wick of a lamp, burning away as it gives light to the person who lit it.",
   "abyat": {
     "1": {
       "translation": [
@@ -151,7 +151,7 @@
         "Like a lamp's wick that burns itself",
         "and lights its kindler's way: that is you."
       ],
-      "sharh": "The wick illuminates another person's surroundings by consuming itself. Here the image criticises self-neglect, continuing the contrast between instructing others and failing to act."
+      "sharh": "His servant sees better for the advice he gives. The adviser himself is like the wick that lights the room for someone else even as the flame consumes it."
     },
     "22": {
       "translation": [
@@ -163,14 +163,14 @@
     "23": {
       "translation": [
         "Time makes us feel safe from calamities, though we see",
-        "nets set for them in every direction."
+        "their nets in every direction."
       ],
-      "sharh": "Habitual safety encourages trust in time, while visible traps contradict that assurance. Calamities are imagined as hunters whose nets surround the unwary."
+      "sharh": "Time has left him undisturbed long enough to feel safe. All around him the calamities have already set their nets."
     },
     "24": {
       "translation": [
         "Time, how great a lesson you have given us",
-        "through generations beneath whose lives your millstone turned."
+        "in the generations your millstone has ground down."
       ],
       "sharh": "The millstone makes historical change destructive and relentless. The warning expands from the listener's family to successive generations."
     }
@@ -455,13 +455,13 @@
       "word": "تُكذَبَنَّ",
       "head": "كَذَب",
       "root": "ك ذ ب",
-      "meaning": "Do not be deceived; passive. Faisal’s pointing and the independent vowels support this form, while the video card has the active “do not lie”."
+      "meaning": "Do not let yourself be deceived. With different vowels, the warning is “do not lie”."
     },
     "17.1.3": {
       "word": "توعَظُ",
       "head": "وَعَظ",
       "root": "و ع ظ",
-      "meaning": "Are admonished or reminded of what would improve your conduct. The continuous transcription gives this verb, but the final consonant is unclear in short clips; the edition retains the printed/card reading without claiming acoustic certainty."
+      "meaning": "Someone is urging you to take heed."
     }
   }
 }

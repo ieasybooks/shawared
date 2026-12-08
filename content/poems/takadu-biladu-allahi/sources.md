@@ -65,3 +65,7 @@ Additional widened checks covered 1.1, 14.2.
 The gap audit found no interval meeting its review threshold.
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/clW6TLwEUnU/releases/3bed610faa7ef0b9/`.
+
+## Bilingual editorial review
+
+At p. 33 al-Mastawi prints Khalid ibn Kulthum’s «فقالت لهم لتدفعهم عن نفسها» and the narrative wording «سوام النفس». The main text at p. 101 and al-Jirawi II, p. 922 both give «سوام الطرف», the eye in place of the soul. The latter has «إلى أحد إلا إليك». At 1 «تكاد» supplies “almost”; at 6 the feared harm remains prospective. At 8 and 10 p. 102 gives «كما قد تعلمين» and «ما لا أراك تطيق». The displayed 14 has the beloved among the visiting women. Khalid’s telling at p. 33 has «ويثني بها الداعي لها فأفيق», a second call of her name. [p. 33](https://archive.org/details/3566pdf/page/n32/mode/1up) · [p. 101](https://archive.org/details/3566pdf/page/n100/mode/1up) · [p. 102](https://archive.org/details/3566pdf/page/n101/mode/1up) · [Al-Jirawi, II, p. 922](https://shamela.ws/book/6902/864)

@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "What keeps your eye from sleep, as though",
-  "intro": "After Muhammad’s death in Medina, Hassan ibn Thabit asks himself why his eye will not sleep. His grief comes to include the Helpers who had welcomed the Prophet to the city. Ibn Hisham’s Sira (II, pp. 669–670) gives the eighteen bayts sung here, ending with a blessing. W. Arafat’s diwan (no. 131, pp. 269–270) gives nineteen, with a different early sequence and one more bayt after the blessing.",
+  "intro": "After the Prophet Muhammad’s death, Hassan ibn Thabit asks himself what keeps his eye from sleep. Looking up from his own grief, he sees its mark on the faces of the Helpers of Medina. The eighteen verses sung here end with a blessing, as in Ibn Hisham’s Sira. The diwan adds a nineteenth.",
   "abyat": {
     "1": {
       "translation": [
         "What keeps your eye from sleep, as though",
         "its corners had been darkened with kohl for inflamed eyes?"
       ],
-      "sharh": "He speaks to himself as someone looking into his own sleepless eye. The kohl here belongs to the treatment of sore eyes. The next line gives the grief that afflicts his."
+      "sharh": "Hassan asks himself about his sleepless eye. Its corners feel as though someone had lined them with the kohl used to treat sore eyes. In the next breath he names the man he grieves for."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "May my face shield you from the earth. If only I",
         "had been buried before you in Baqi al-Gharqad."
       ],
-      "sharh": "He would put his own face between Muhammad and the earth. The grave he imagines in Medina’s cemetery is his own, there before the day he has had to witness."
+      "sharh": "He would put his own face between Muhammad and the earth. The grave he wishes for in Medina’s cemetery is his own."
     },
     "4": {
       "translation": [
@@ -67,7 +67,7 @@
         "Firstborn of Amina, blessed is her firstborn.",
         "A chaste woman bore him in the greatest good fortune."
       ],
-      "sharh": "Calling him Amina’s firstborn turns the elegy back to his birth. The repeated family word lets the son’s blessing fall within his mother’s story too."
+      "sharh": "He calls to Muhammad as Amina’s firstborn, then repeats “her firstborn” to bless him. For a moment the mourner sees the day of Muhammad’s birth."
     },
     "10": {
       "translation": [
@@ -116,14 +116,14 @@
         "He was born of our people, and his grave is among us.",
         "The abundance of his kindness to us has never been denied."
       ],
-      "sharh": "The Helpers claim kinship through the women of Banu al-Najjar in Muhammad’s paternal ancestry. With his grave now also among them, the singer says that the extent of his favour has never been denied."
+      "sharh": "Hassan speaks for the Helpers. Salma bint Amr, mother of Muhammad’s grandfather Abd al-Muttalib, came from their clan of Banu al-Najjar. He belonged to them by birth, and his grave now lies among them."
     },
     "17": {
       "translation": [
         "Through him God honoured us, and through him guided",
-        "his Helpers whenever they stood as witnesses."
+        "his Helpers whenever they stood beside him."
       ],
-      "sharh": "The repeated “through him” names Muhammad as the means by which God reached the Helpers. They recognise that guidance on each occasion when they stood beside him."
+      "sharh": "The Helpers remember the honour God showed them through Muhammad, and the guidance they received whenever they stood beside him."
     },
     "18": {
       "translation": [
@@ -294,19 +294,19 @@
       "word": "وَلَدناهُ",
       "head": "وَلَدَ",
       "root": "و ل د",
-      "meaning": "Gave birth to him, invoking his ancestors’ ties on the female side to Banu al-Najjar."
+      "meaning": "Muhammad’s grandfather Abd al-Muttalib was born to a woman of Banu al-Najjar, a clan of the Helpers."
     },
     "16.2.5": {
       "word": "يُجحَدِ",
       "head": "جَحَدَ",
       "root": "ج ح د",
-      "meaning": "Was denied. In the sung passive, “the abundance” stands in the nominative. Arafat records this reading. Ibn Hisham has an active verb, “we have never denied”, with “the abundance” as its object."
+      "meaning": "“Has never been denied.” Ibn Hisham’s text has “we have never denied” his favour."
     },
     "17.2.5": {
       "word": "مَشهَدِ",
       "head": "مَشهَد",
       "root": "ش ه د",
-      "meaning": "An occasion at which people are present to witness or take part."
+      "meaning": "An occasion when the Helpers stood with the Prophet."
     },
     "18.1.4": {
       "word": "يَحُفُّ",

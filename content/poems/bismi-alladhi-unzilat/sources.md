@@ -14,14 +14,19 @@ App verses follow the recording's order. Relative to the 49-bayt text the sequen
 
 ## Readings against the recording
 
-Each pair was compared on the same sung half with a 0.28 s margin. A higher CTC score favours that reading. Small gaps and differences of vowel length need support from the editions and the clip in context.
+Candidates were scored on the same sung half. The original comparisons use a 0.28 s margin. The checks on 5.2, 6.2, 29.2, 44.2 and 46.2 use the 0.30 s margin of `scripts/variants.py`. A higher CTC score favours that reading. Small gaps and differences of vowel length need support from the editions and the clip in context.
 
 | Half | First reading and score | Second reading and score | Edited reading |
 | --- | --- | --- | --- |
+| 5.2 | الخَبَرُ (-54.75) | البَصَرُ (-62.10) | الخَبَرُ |
 | 6.1 | هَفوَتِهِ (-73.52) | هَفَواتِهِ (-80.66) | هَفوَتِهِ |
+| 6.2 | وَالغِيَرُ (-44.27) | وَالعِبَرُ (-55.23) | وَالغِيَرُ |
 | 18.2 | الرَّوحاتُ (-74.96) | الرَّوحَةُ (-74.96) | الرَّوحَةُ |
+| 29.2 | يَنعَصِرُ (-47.39) | يَنعَقِرُ (-54.78) | يَنعَصِرُ |
 | 35.1 | آجالَها (-55.05) | آجِلَها (-64.30) | آجالَها |
 | 43.2 | مِنّي (-79.72) | مِنها (-72.97) | مِنها |
+| 44.2 | وَالحَبلُ (-69.65) | وَالماءُ (-84.13) | وَالحَبلُ |
+| 46.2 | وَهَيضُ (-87.82) | وَوَهنُ (-94.74), وَكَسرُ (-95.65) | وَهَيضُ |
 
 ## Recording check
 
@@ -80,3 +85,13 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 46.2 · 456.74 s | «ينجبر» → «ينجامر» | Cohere gives «طول السقام وهيض العظم ينجاني سامع». Retained «طولُ السَّقامِ وَهَيضُ العَظمِ يَنجَبِرُ». |
 
 The 0.05 s clip margins produced the following edge words. 12.2 · 116.56 s begins with «هو» in the isolated transcript. The timeline follows the aligned words of the verse.
+
+### The caliph’s request, the rope and the second fracture
+
+Ibn al-Adim, IX, p. 302, reports that Umar wrote to Sabiq «أن عظني، فكتب إليه بهذه». Al-Baladhuri, VIII, p. 142, leaves the mode of delivery open («كتب إليه سابق … أو أنشده»). Abu Nu'aym, II, pp. 188–189, names Ubayd Allah ibn Abd Allah ibn Utba as the writer of the four verses that follow, ending «صفوه كدر». His account does not give him the whole poem. [Ibn al-Adim](https://shamela.ws/book/1160/5195) · [Al-Baladhuri](https://shamela.ws/book/9773/3162) · [Abu Nu'aym, p. 188](https://shamela.ws/book/10495/570) and [p. 189](https://shamela.ws/book/10495/571)
+
+In app verse 5, Dayf prints «قد يجلو العمى البصر» on p. 109 and records al-Buhturi’s *Hamasa* reading «يجلو العمى الخبر» on p. 111. The latter makes the knowledge of other people the ruler’s borrowed sight. At 27 the king spreads brocade beneath him («مفترش الديباج» in al-Salman) and keeps out of public view. The next verse leaves his cheeks in the dust. Al-Salman’s «إذا قضت زمر آجالها» at 35 places successive groups in the same dwellings. [Dayf, p. 109](https://archive.org/details/sapiq_202408/page/n109/mode/1up) and [p. 111](https://archive.org/details/sapiq_202408/page/n111/mode/1up) · [Al-Salman, I, p. 478](https://shamela.ws/book/38155/476)
+
+At app verse 44 Dayf prints «والماء في الحجر القاسي له أثر» (his verse 24, p. 109) and records «والحبل في» at that verse in Ibn al-Jawzi’s *al-Misbah al-Mudi’* (p. 113). With either reading, the stone that resists the preacher at app verse 17 can still be worn away, while the speaker sees no change in himself. At 46 Dayf’s «ووهن العظم ينجبر» (his verse 26, p. 110) and al-Salman’s «وكسر العظم ينجبر» differ from «وهيض العظم» in the app. A fresh Cohere pass on 436.12–440.54 and 456.74–461.52 seconds returns «والحبل» and «وهيض العظم». At 45.24–49.76, Cohere and Audar are inconclusive on the last word of verse 5. The direct comparison favours «الخبر» over «البصر» by 7.35, agreeing with the variant in Dayf’s apparatus and the echo of «استخبر». Al-Mubarrad explains «هيض العظم إذا جبر ثم أصابه شيء» and adds that a second break is its commonest sense, «وأكثر ما يستعمل في كسره ثانية». [Dayf, pp. 109](https://archive.org/details/sapiq_202408/page/n109/mode/1up), [110](https://archive.org/details/sapiq_202408/page/n110/mode/1up) and [113](https://archive.org/details/sapiq_202408/page/n113/mode/1up) · [Al-Salman, I, p. 480](https://shamela.ws/book/38155/478) · [Al-Mubarrad, *al-Kamil*, I, p. 12](https://shamela.ws/book/8505/8)
+
+Dayf has «الأيام والعبر» at app verse 6 (p. 109) and «حين ينعقر» at 29 (p. 110). Al-Salman has the lessons and the severed root too (I, pp. 477, 479). Against these, the full-half comparisons favour «الغِيَر», reversals, and «ينعصر», is crushed. Al-Salman and Dayf both give the plural «الرّوحات» at 18 where the two scored forms tie. Bahraq glosses a single *rawha* as «الخروج آخر النهار». Both printed witnesses have «في الخد مني» at 43, placing the inclination in the speaker’s own cheek. The app text’s «منها» gives the world a part in turning his face. [Dayf, pp. 109](https://archive.org/details/sapiq_202408/page/n109/mode/1up) and [110](https://archive.org/details/sapiq_202408/page/n110/mode/1up) · [Al-Salman, I, pp. 477](https://shamela.ws/book/38155/475), [478](https://shamela.ws/book/38155/476) and [479](https://shamela.ws/book/38155/477) · [Bahraq, p. 242 n. 3](https://shamela.ws/book/9795/229) · [Ibn Manzur on cutting a palm, IV, p. 595](https://shamela.ws/book/1687/2555)

@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "I Hear That After You a Fire Was Lit",
-  "intro": "Al-Muhalhil mourns his brother Kulayb, killed by Jassas ibn Murra. He discovers how much the dead man held together by listening to his people quarrel and to a poor man looking for help. Tha'lab preserves the passage about the mourners and the brother’s revenge with a different first half-line.",
+  "title": "I Was Told That After You a Fire Was Lit",
+  "intro": "Al-Muhalhil mourns his brother Kulayb, killed by Jassas ibn Murra. He tells his brother what has become of the gathering Kulayb once ruled, then wishes the dead man could hear what he has done in revenge. Kulayb used to tease him for always keeping women’s company. In his last line he answers that old nickname.",
   "abyat": {
     "1": {
       "translation": [
-        "I hear that after you a fire was lit,",
+        "I was told that after you a fire was lit,",
         "that after you, Kulayb, the gathering traded insults."
       ],
-      "sharh": "Others can now light a fire where Kulayb’s guest-fire once fed everyone, one explanation preserved by al-Bakri. Another takes it for the fire of war. The repeated “after you” measures the disturbance in an ordinary meeting."
+      "sharh": "He brings Kulayb two pieces of news. Someone has lit a fire, and people are trading insults where he once presided. Al-Bakri says Kulayb’s fire used to feed the whole camp. He also records a reading in which the killing kindled a war."
     },
     "2": {
       "translation": [
@@ -32,14 +32,14 @@
         "After you, the poor man cries out for his mother",
         "when others depend on him. “Where is the gathering?” he asks."
       ],
-      "sharh": "The needy man has just been spoken of. Now we hear the voice of someone with others of his own to support. A meeting place once recognizable by the help it offered has effectively disappeared with its patron."
+      "sharh": "Now the poor man speaks for himself. With a family depending on him, he looks for the gathering where he used to find help."
     },
     "5": {
       "translation": [
         "Look where you will, you see a tender face,",
-        "a weeping woman’s arm with a hooded cloak upon it,"
+        "the arm of a weeping woman in a hooded cloak,"
       ],
-      "sharh": "Face, forearm and cloak give brief glimpses of individual mourners. Tha'lab connects the hooded garments with the Christian women of the tribe."
+      "sharh": "A face comes into view, then the arm of a weeping woman. Tha'lab says the women were Christians and wore these hooded cloaks."
     },
     "6": {
       "translation": [
@@ -50,24 +50,24 @@
     },
     "7": {
       "translation": [
-        "I have eased my heart against their chiefs",
+        "I eased my heart by taking vengeance on their chiefs",
         "while horses stumble in blood and grimace."
       ],
-      "sharh": "His remedy for grief lies in retaliation against the other side’s leading men. The stumbling, grimacing horses leave the listener with a physical cost quite different from the relief he claims."
+      "sharh": "Al-Muhalhil claims he has eased his grief by taking revenge on their chiefs. As he tells of that relief, the horses around him stumble in blood and grimace."
     },
     "8": {
       "translation": [
         "I left Jassas struggling under a spear,",
         "a brown shaft with a thrusting point out in front."
       ],
-      "sharh": "He finally names his brother’s killer. The construction lets us see the spear before its bearer, and Jassas is the man weighed down by it in the avenger’s telling."
+      "sharh": "He picks out Jassas from among the enemy chiefs. The last glimpse he gives of his brother’s killer is of a man struggling under the weight of the spear."
     },
     "9": {
       "translation": [
         "Kulayb, if word had reached you of my retaliation,",
         "your very bones beneath the grave-soil would know"
       ],
-      "sharh": "The opening “I hear” is now turned back towards the dead. He imagines a report so powerful that the buried bones themselves could grasp what the next verse will tell them."
+      "sharh": "The poem began with news reaching the living brother. Now he imagines news reaching the dead one, so that even Kulayb’s buried bones would know the man his brother became."
     },
     "10": {
       "translation": [
@@ -110,7 +110,7 @@
       "word": "الصُّعلوكُ",
       "head": "الصُّعلوك",
       "root": "ص ع ل ك",
-      "meaning": "A man without resources, here one of Kulayb’s dependants."
+      "meaning": "A poor man with no resources of his own."
     },
     "4.2.2": {
       "word": "اِستَعالَ",
@@ -120,7 +120,7 @@
     "5.2.4": {
       "word": "بُرنُسُ",
       "head": "بُرنُس",
-      "meaning": "Burnus, a cloak with an attached hood."
+      "meaning": "Burnus, the hooded cloak the mourning woman wears."
     },
     "7.1.5": {
       "word": "سَرَواتِهِم",
@@ -137,7 +137,7 @@
     "8.1.2": {
       "word": "جَسّاساً",
       "head": "جَسّاس",
-      "meaning": "Jassas ibn Murra of Bakr ibn Wa’il, remembered as Kulayb’s killer in the Basus war."
+      "meaning": "Jassas ibn Murra of Bakr ibn Wa'il, remembered as Kulayb’s killer in the Basus war."
     },
     "8.1.4": {
       "word": "بِصَعدَةٍ",
@@ -178,6 +178,12 @@
       "head": "تَنَفَّسَ",
       "root": "ن ف س",
       "meaning": "To draw breath under distress. The recited verb is a shortened form of the feminine “she draws breath”."
+    },
+    "1.1.3": {
+      "word": "النّارَ",
+      "head": "النّار",
+      "root": "ن و ر",
+      "meaning": "The guests’ fire, or the fire of war. Tha'lab’s version opens “The best of all the clans have perished” and keeps the quarrelling gathering in the second half."
     }
   }
 }

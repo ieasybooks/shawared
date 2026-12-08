@@ -51,3 +51,9 @@ Release `76e06b4365709b9a` has 8 timed half-occurrences, 39 timed words and 0 fl
 | 2.2 | 60.98–68.32 | نبي الهدي والمكرمات الفواضل | نبي الهدى والمكرمة الفاضل | Cohere gives both plurals. Audar gives singular spellings. The initial w–a–l and the later w in الفواضل agree with the narrow text and the two full literary witnesses. The signed trace reaches l–i at 68.23–68.31 s. |
 
 The archive contains a single release. Its verifier reported zero flags across 39 words, including all three returns. The gap-only check at 68.52–70.70 s yields «إي» from Cohere and «الله أكبر» from Audar. An independent pass over the untrimmed original from 66.00 to 72.12 s reaches l at 68.233 and a weak i at 68.553, then returns no further phones. There is no evidenced third distinct bayt. [Independent comparison of the sung form](../../../media/work/approved-38-2026-11-30/reviews/form-and-performance.md) [Gap review](../../../media/work/8uB4Y1JsF1s/gap-review/e6311afbf4eb5073/gaps.json)
+
+## Editorial readings
+
+Al-Bukhari’s Masruq hears the opening bayt in Aisha’s presence and her reply «لكنّك لست كذلك». Ibn ʿAsakir introduces the poem «وهو يبرّئ عائشة مما قيل فيها، ويعتذر إليها في الشعر» and places «حليلة خير الناس» immediately after the opening. This identifies the speaker, addressee and occasion in both introductions. [Bukhari no. 4146, V, p. 121](https://shamela.ws/book/1681/6168) · [Ibn ʿAsakir, p. 41](https://shamela.ws/book/26735/6)
+
+Al-Barquqi glosses the hunger as restraint about other people’s reputations, «لا ترتع في أعراض الناس», then identifies «الحليلة الزوجة». The second verse names the Prophet and celebrates his qualities. Arafat’s no. 348 goes straight from the first verse to «عقيلة حيّ» and contains seven verses. The dossier retains the separate counts for the transmitted poems. [Al-Barquqi, p. 324](https://archive.org/details/3914pdf/page/n380/mode/1up) · [Arafat, p. 510](https://archive.org/details/diwan-hassan-ibn-thabit/page/n558/mode/1up)

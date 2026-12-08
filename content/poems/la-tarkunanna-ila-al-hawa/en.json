@@ -11,14 +11,14 @@
         "Do not put your trust in desire.",
         "Beware the day you leave the open air."
       ],
-      "sharh": "Desire is something one carries inside, air the space one lives in. The final catch of the voice moves the listener from the first to the second, and from living to burial."
+      "sharh": "Hawa (هَوَى) is desire. Add the final catch of the voice and hawa' (هَواء) is the air we breathe. The warning moves from yielding to an impulse to the day one leaves the open air for the grave."
     },
     "2": {
       "translation": [
         "One day you will pass into damp earth,",
         "and someone else will come into the wealth."
       ],
-      "sharh": "The estate has two destinations. Its owner goes underground, while someone who outlives him enjoys what he amassed. The near-identical nouns are assigned to different people."
+      "sharh": "The dying man gets the earth of his grave, thara (ثَرى). Someone who outlives him gets his wealth, thara' (ثَراء)."
     },
     "3": {
       "translation": [
@@ -291,7 +291,7 @@
         "Many a well has water in abundance,",
         "yet there is still need for a rope."
       ],
-      "sharh": "There is water enough, yet a rope is still needed to draw or carry it. Another commentary takes the second word as deliberation, something even a person with ample means may need."
+      "sharh": "Water may be plentiful and you may still need the rope, riwa' (الرِّواء), that secures the waterskins. The word has also been understood here as taking time to consider before acting."
     },
     "42": {
       "translation": [
@@ -396,7 +396,7 @@
         "I see you gazing at a bat.",
         "There is no good in watching a bat."
       ],
-      "sharh": "The eye stays on the same bat through the change of vowel and ending. Ibn Sida records both names for the animal. The printed commentary also gives a writing sheet for the first word and bark for the second."
+      "sharh": "Both names can mean a bat. The opening vowel changes and the second name ends in a hamza, but the eye stays on the same animal. The printed commentary also records other senses for the pair."
     },
     "57": {
       "translation": [
@@ -410,7 +410,7 @@
         "How often dreams come to nothing",
         "for someone so fine to look at."
       ],
-      "sharh": "The two words turn sight in different directions. A handsome person may be pleasant for others to see and still find that his own dreams amount to nothing."
+      "sharh": "A person’s dreams are what he sees. His good looks are what others see in him. The closing pair allows a handsome dreamer to wake with his hopes unfulfilled."
     }
   },
   "words": {
@@ -636,6 +636,12 @@
       "root": "س ف و",
       "meaning": "Earth or windblown dust. The verse repeats this noun."
     },
+    "20.2.2": {
+      "word": "السَّفا",
+      "head": "السَّفا",
+      "root": "س ف و",
+      "meaning": "The second use of dust, set against the abstract noun for folly."
+    },
     "20.2.4": {
       "word": "السَّفاءِ",
       "head": "السَّفاء",
@@ -815,6 +821,11 @@
       "root": "أ ن ي",
       "meaning": "An hour or watch of the night."
     },
+    "36.1.4": {
+      "word": "الإِنا",
+      "root": "أ ن ي",
+      "meaning": "Another span of time following the one before it."
+    },
     "36.2.4": {
       "word": "الإِناءِ",
       "head": "الإِناء",
@@ -940,6 +951,12 @@
       "head": "رِوى",
       "root": "ر و ي",
       "meaning": "A plentiful drink that quenches thirst."
+    },
+    "47.2.2": {
+      "word": "لِلمُحَلَّإِ",
+      "head": "المُحَلَّأ",
+      "root": "ح ل أ",
+      "meaning": "Someone driven back from the watering place."
     },
     "47.2.3": {
       "word": "بِالرَّواءِ",
@@ -1071,23 +1088,6 @@
       "head": "الرُّواء",
       "root": "ر و ي",
       "meaning": "A goodly appearance or handsome bearing, with initial u."
-    },
-    "20.2.2": {
-      "word": "السَّفا",
-      "head": "السَّفا",
-      "root": "س ف و",
-      "meaning": "The second use of dust, set against the abstract noun for folly."
-    },
-    "36.1.4": {
-      "word": "الإِنا",
-      "root": "أ ن ي",
-      "meaning": "Another span of time following the one before it."
-    },
-    "47.2.2": {
-      "word": "لِلمُحَلَّإِ",
-      "head": "المُحَلَّأ",
-      "root": "ح ل أ",
-      "meaning": "Someone driven back from the watering place."
     }
   }
 }

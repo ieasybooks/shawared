@@ -40,3 +40,9 @@ The retained track runs 385.05 s after a gain of −8.8 dB to −20.0 LUFS. In a
 | 33.1 | The half-clip substitutes n or m for initial b in «بوّابة». Both full-bayt passes recover «بوابة الظلماء». The candidate test is indecisive, −62.32 for «بوابة» and −60.58 for «نوابة». The gate and its locks are explicit in both written texts. |
 
 Cohere also inserted «وإن» at the start of 25.2. Both full-bayt passes recover the single continuous sequence «بأن تتفاضل», and the aligned end of «بأن» is at 259.88 s, before «تتفاضل» begins at 260.10 s. The three weak word alignments are initial «في» at 9.1 (0.008) and 23.1 (0.001), and «كلّ» at 32.1 (0.002). Each appears in its own independent clip. The remaining uncertainty at 32.1 concerns the following noun.
+
+### Reading the poem
+
+The signed 2015 post dedicates the poem «إلى روح ذلك الشاب». At 9 its singular ankle becomes «كواحل الغبراء» in the later text. The earlier sequence passes from the orphaned cloud to the gate, while the later poem inserts the verse about «اغتراب مجالس الجهلاء» between them. At 21 the pools and sipping suggest turbid water, although «الكدراء» does not name its referent. The vine and the bride’s hand at 17–18 are clear even though the woman or vision that is near and far remains unnamed.
+
+[Signed early posting](https://www.mnaabr.com/vb/showthread.php?t=18754) · [Poet’s publication](https://www.aldiwan.net/poem118593.html) · [Later ending](https://www.youtube.com/watch?v=18xIEhwwX1E&t=327s)

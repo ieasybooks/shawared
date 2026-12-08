@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "In the Depth of Night",
-  "intro": "Hamza al-Malik Tumbul called this meditation “In the Depth of Night” in his Diwan al-Tabi'a. Human eyes close in sleep, while the eyes of the stars remain open above a world of human strife. Osama Al-Waaedh takes verses three and four and repeats the fourth, lingering over a question that the longer poem pursues into the waking lives of people. In the recitation the watching stars look towards one person.",
+  "intro": "In “In the Depth of Night”, Hamza al-Malik Tumbul speaks to God while human eyes close in sleep and the eyes of the stars stay open. This excerpt begins in the third verse, just after he names the stars. It ends with his question about what holds their gaze.",
   "abyat": {
     "1": {
       "translation": [
-        "They gaze at me, all unmindful",
-        "of the treacherous world."
+        "They gaze at me, untroubled",
+        "by the treacherous world."
       ],
-      "sharh": "The eyes belong to the stars in the preceding, unrecited verse. They stay open while human eyes sleep, yet seem untouched by the world they look down on."
+      "sharh": "The stars gaze straight at him. They are awake, as he is, yet the world and its betrayals seem unable to trouble them."
     },
     "2": {
       "translation": [
         "Is it the majesty",
         "of God that holds them spellbound, or the passing of the centuries?"
       ],
-      "sharh": "He wonders whether the stars are lost in the sight of divine majesty or in the sheer duration of what they have witnessed. The reciter gives the question a second hearing."
+      "sharh": "He wonders what so absorbs the stars. Perhaps it is God’s majesty, or perhaps the long passage of the centuries has left them beyond the reach of earthly cares."
     }
   },
   "words": {
@@ -26,7 +26,7 @@
       "word": "تَرنو",
       "head": "رَنا",
       "root": "ر ن و",
-      "meaning": "Gazes steadily. The eyes of the stars, named immediately before this excerpt, are the subject."
+      "meaning": "Gaze steadily."
     },
     "1.1.2": {
       "word": "إِلَيَّ",
@@ -54,7 +54,7 @@
       "word": "جَلا",
       "head": "جَلال",
       "root": "ج ل ل",
-      "meaning": "Majesty or awe-inspiring greatness. The l opening the next half completes the word."
+      "meaning": "Majesty. The word for it, jalal, runs across the break between the two halves."
     },
     "2.2.4-5": {
       "word": "مَرُّ القُرونِ",

@@ -25,3 +25,9 @@ The verifier flagged 2 of 14 halves (2 of 63 words). At 4.1 it appended an r to 
 ## Final timing check
 
 The final highlight for 7.2 ends at 59.85 s on the app master. That half-line was transcribed again. The final per-half check flags 2 halves.
+
+## Bilingual review of 1–7
+
+Al-Mu'aybid, no. 15, pp. 82–83, quotes al-Aghani's question «أتدري ما تقول هذه المقابر» and gives the full poem ending «في طلاب العيش حالاً بعد حال». The footnote to 1 compares the edge to a blade or spear point, «مستعار من قرن السيف أو السنان». On p. 83 the main text reads «عمِروا دهراً», with «عمِروا الدهر» among the variants. [Diwan, pp. 82–83](https://archive.org/details/diwan-adi-ibn-zayd/page/n82/mode/2up)
+
+Al-Mubarrad, II, p. 70, gives the corresponding question as «أتدري ما تقول هذه الشجرة» and says the account spoilt the king’s enjoyment. His editor identifies the bracketed material, «كل ما كان بين المربعين من زيادات ر». Ibn Abi al-Dunya, report 150, pp. 133–134, makes the graves speak on two outings. The first has «يا أيها الركب» and the second has «رب ركب» and «ثم بادوا». The introduction follows the diwan's graveyard account and names al-Mubarrad's different speaker. [Al-Kamil, II, p. 70](https://shamela.ws/book/8505/534) · [Al-Qubur, pp. 133–134](https://shamela.ws/book/10628/151)

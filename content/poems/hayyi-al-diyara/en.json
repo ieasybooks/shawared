@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Salute the homes, when days were truly days",
-  "intro": "Abu Nuwas praises Harun al-Rashid in an ode that begins with remembered homes and Umayma, then rides a white camel towards its patron. Insight, reconciliation, pilgrimage and warfare lead into images of fear and generosity. A report preserved in Wagner's edition says that the Banu Nibakht suggested the poem after the poet returned from Egypt, and that Harun rewarded him with twenty thousand dirhams. Osama al-Nahari recites all twenty-four bayts in order; the word notes explain the readings that differ from print.",
+  "intro": "Abu Nuwas greets Umayma’s home near Safwan, then rides a white camel to Harun al-Rashid. The caliph of this praise poem reads secrets in a glance, goes on pilgrimage and campaign, and cannot say no to anyone who asks a gift. The Banu Nibakht related that Harun rewarded the poet with twenty thousand dirhams.",
   "abyat": {
     "1": {
       "translation": [
         "Salute the homes, when days were truly days,",
         "when al-Shibak was soft ground, a home to us."
       ],
-      "sharh": "He greets the remembered homes and a time when life felt worth living. Al-Bustani explains the recorded hawa as soft ground and ma'an as a dwelling; two other editions instead print Hara and discuss it as a place-name."
+      "sharh": "He greets the homes of happier days, when al-Shibak was somewhere he could return to."
     },
     "2": {
       "translation": [
@@ -22,8 +22,8 @@
     },
     "3": {
       "translation": [
-        "When you pass the homes and greet them,",
-        "let abandonment fall on homes other than Umayma's."
+        "When you pass the houses and greet them,",
+        "pass any house by but Umayma’s."
       ],
       "sharh": "He asks the traveller to keep greeting Umayma's home. Other houses may be neglected, but hers has a special claim on remembrance."
     },
@@ -39,7 +39,7 @@
         "When I turned away from folly and young desire,",
         "an obedient Shadani camel trotted off with me."
       ],
-      "sharh": "He leaves youthful desire behind and mounts a responsive riding camel. The journey provides the traditional bridge from the love prelude to praise."
+      "sharh": "He gives up the pleasures of his youth and rides off on a camel quick to obey him."
     },
     "6": {
       "translation": [
@@ -67,7 +67,7 @@
         "A king whose image takes shape in hearts,",
         "as though no place were empty of him."
       ],
-      "sharh": "The ruler inhabits people's minds so completely that he seems omnipresent. His image, rather than his body, fills the imagined space."
+      "sharh": "Harun has such a hold on people’s thoughts that they feel his presence wherever they go."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "As he seeks their secrets, he seems",
         "an eye upon what secrecy has hidden."
       ],
-      "sharh": "His inquiry seems to penetrate concealment itself. The eye is a metaphor for perception, continuing the previous verse's image of involuntary disclosure."
+      "sharh": "When Harun asks what people are hiding, the poet pictures him as an eye that sees the secret itself."
     },
     "12": {
       "translation": [
@@ -120,10 +120,10 @@
     },
     "17": {
       "translation": [
-        "for a radiant man whose face parts the dark,",
-        "just in rule, whose love is faith."
+        "for a man so radiant that darkness parts before his face,",
+        "just in his rule, a man whom it is faith to love."
       ],
-      "sharh": "His face dispels darkness as his justice dispels disorder. Calling love for him faith is the poem's praise of the ruler, not a statement imposed on the reader."
+      "sharh": "In the poet’s praise, darkness parts before Harun’s face. To love this just ruler, he declares, is an act of faith."
     },
     "18": {
       "translation": [
@@ -158,7 +158,7 @@
         "in dread of one whose hands are reserved for foes,",
         "like time itself, both harsh and gentle."
       ],
-      "sharh": "The recorded wording confines his force to enemies; he also possesses gentleness. Wagner's reading instead says his hands are granted victory, retaining the same contrast of severity and mildness."
+      "sharh": "Harun can be harsh or gentle, like time itself. One reading reserves his force for his enemies. In another he is given victory over them."
     },
     "23": {
       "translation": [
@@ -169,8 +169,8 @@
     },
     "24": {
       "translation": [
-        "From both his hands generosity sets things moving;",
-        "no stillness can ever reach that motion."
+        "Both his hands are moved to give,",
+        "and nothing can bring that movement to rest."
       ],
       "sharh": "Both hands remain in motion through giving. Motion and stillness become rivals, and the poem closes by making generosity impossible to stop."
     }
@@ -184,13 +184,13 @@
     },
     "1.2.2": {
       "word": "الشِّباكُ",
-      "meaning": "Al-Shibak: a place near Safwan on the Basra road in one account preserved by the commentaries, rather than fishing or hunting nets here."
+      "meaning": "A place near Safwan on the Basra road, according to one account."
     },
     "1.2.4": {
       "word": "حَوىً",
       "head": "حَوى",
       "root": "ح و ي",
-      "meaning": "Soft ground, following al-Bustani's explanation and the probable recorded reading, also printed on the studio card. Wagner and al-Ghazali have Hara, whose identification and relation to the next word are disputed."
+      "meaning": "Soft ground in al-Bustani’s explanation. Another reading, Hara, is taken as a place-name."
     },
     "1.2.5": {
       "word": "وَمَعانُ",
@@ -270,7 +270,7 @@
       "word": "وَخَدَت",
       "head": "وَخَدَ",
       "root": "و خ د",
-      "meaning": "Trotted at a brisk, close-stepping pace. Both transcribers return dh rather than d; the editions' verb for this gait is retained, with that audible ambiguity disclosed."
+      "meaning": "The camel set off at a brisk trot. The d may sound like dh in the recitation."
     },
     "5.2.3": {
       "word": "الشَّدَنِيَّةُ",
@@ -287,7 +287,7 @@
       "word": "سَبطٌ",
       "head": "سَبط",
       "root": "س ب ط",
-      "meaning": "Smooth and supple, treating the lips and surrounding muzzle collectively. The recording favours the singular adjective with an initial a vowel; the printed main reading subut is plural."
+      "meaning": "Smooth and supple, describing the camel’s lip and the flesh around it. Another reading has the plural subut."
     },
     "6.1.2": {
       "word": "مَشافِرُها",
@@ -316,7 +316,7 @@
     "7.2.2-3": {
       "word": "كَقِرطاسِ الوَليدِ",
       "head": "قِرطاس الوَليد",
-      "meaning": "“A child's sheet”: unwritten paper, according to an explanation attributed to Abu Nuwas. Another account identifies al-Walid as the Umayyad caliph who improved paper-making."
+      "meaning": "A child’s page before he has written on it, in an explanation attributed to Abu Nuwas. Another reading takes al-Walid as the caliph’s name."
     },
     "7.2.4": {
       "word": "هِجانُ",
@@ -354,7 +354,7 @@
     "9.2.1": {
       "word": "فَكَأَنَّهُ",
       "head": "كَأَنَّ",
-      "meaning": "The recorded wording, also printed by al-Ghazali; Wagner has fa-ka'annama, with much the same overall sense."
+      "meaning": "As though his image were present everywhere."
     },
     "10.1.5": {
       "word": "بِفَجرَةٍ",
@@ -510,7 +510,7 @@
     "18.1.3-4": {
       "word": "بِغُرَّةٍ مَهدِيَّةٍ",
       "head": "غُرَّة مَهدِيَّة",
-      "meaning": "“A Mahdi-derived brow”: a face recalling Harun's father al-Mahdi, following al-Bustani's explanation, rather than a forehead given as a gift."
+      "meaning": "A brow recalling Harun’s father, the caliph al-Mahdi, in al-Bustani’s explanation."
     },
     "18.2.4": {
       "word": "أَديمَها",
@@ -575,7 +575,7 @@
       "word": "قُصِرَت",
       "head": "قُصِرَ",
       "root": "ق ص ر",
-      "meaning": "Were confined or reserved, following al-Ghazali's q reading. The sound favours qasurat; the passive vowels supplied here make the force reserved for foes rather than unable to reach them. Wagner and the studio card have n; the exact sound remains qualified."
+      "meaning": "His hands were reserved for his foes. The recitation may say “fell short of them”. Another written reading gives them victory."
     },
     "22.2.3": {
       "word": "شَراسَةٌ",

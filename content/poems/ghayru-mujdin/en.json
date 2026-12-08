@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "Of No Avail, in My Faith and My Belief",
-  "intro": "Al-Ma'arri mourns Abu Hamza al-Hasan, a Hanafi jurist whom Ibn al-Adim identifies as a judge of Manbij. Before the friend is named in the twenty-third bayt, a dove calls, enemies succeed one another in the same grave, and two stars look down on generations of travellers. The poet brings the scholar's working hand into view as it dips a reed into ink, then speaks to him after the last visitor has gone. The consolation offered to his brother al-Muhassin and his sons reaches back to the question of what becomes of the living.",
+  "intro": "Al-Ma'arri mourns Abu Hamza al-Hasan, a Hanafi jurist whom Ibn al-Adim identifies as a judge of Manbij. Before he names his friend in verse 23, we hear a dove that could be singing or weeping, see enemies buried in the same grave and look up at two stars that have watched generations pass. He remembers Abu Hamza dipping his pen in ink and speaks to him after the last visitor has gone. He also offers comfort to al-Muhassin, the dead man's brother, and to Abu Hamza's sons.",
   "abyat": {
     "1": {
       "translation": [
         "Of no avail, in my faith and my belief,",
         "are a mourner's wail and a singer's song."
       ],
-      "sharh": "The verdict comes before the sounds it concerns. Neither the mourner nor the singer can change what happens to the people listening."
+      "sharh": "A mourner can do nothing for the dead by weeping. The poet hears little promise in a song of joy either, when joy itself passes so soon."
     },
     "2": {
       "translation": [
         "The sound of a death announcement, when weighed",
         "against glad news, is much the same in every gathering."
       ],
-      "sharh": "He moves from a solitary voice to news brought before an assembly. Even the verb “weighed” runs across the break before the listener hears the other side of the comparison."
+      "sharh": "A voice rises in a gathering to announce a death, another to bring good news. For all the difference in what they say, they sound alike to him."
     },
     "3": {
       "translation": [
         "Did that dove weep or did she sing",
         "on the tip of her swaying branch?"
       ],
-      "sharh": "The same call can be heard as grieving or singing. The swaying branch gives the ear an accompanying movement without settling which it is."
+      "sharh": "On its swaying branch the dove makes a single call. One listener might hear it as a lament, another as a song."
     },
     "4": {
       "translation": [
@@ -319,7 +319,7 @@
         "Those who kept watch about your sickbed have fallen asleep.",
         "Alas for the eyes of the sleepers."
       ],
-      "sharh": "Those tired eyes can at last close. His pity is for the sleepers, since the event that allowed them to rest was the death of the person they tended."
+      "sharh": "The people who nursed Abu Hamza finally sleep when they have lost all hope for him. He pities those eyes. They had less cause for sorrow when they were tired from keeping watch."
     },
     "46": {
       "translation": [
@@ -368,14 +368,14 @@
         "Go, then, you two, the best of those who go, deserving",
         "rain clouds that come at evening and morning,"
       ],
-      "sharh": "Both the young man and his youth depart. The old prayer for rain on a grave becomes a blessing for two, and the sentence has one more gift to give them."
+      "sharh": "He bids farewell to both Abu Hamza and the youth that went with him. The old prayer for rain to water a grave becomes a blessing for two."
     },
     "53": {
       "translation": [
         "and elegies which, if they were tears,",
         "would wash the lines away as they were recited."
       ],
-      "sharh": "The elegies depend on “deserving” in the previous line. If their grief became liquid, the poet would lose the very lines he was reading aloud."
+      "sharh": "Both the man and his lost youth deserve to be mourned. If the words of their elegies turned to tears, they would wash away their own ink as they were spoken."
     },
     "54": {
       "translation": [
@@ -386,8 +386,8 @@
     },
     "55": {
       "translation": [
-        "For the fire of Mars the accidents of time",
-        "hold an extinguisher, however high it blazes."
+        "Even the fire of Mars will one day",
+        "be quenched by time, however high it blazes."
       ],
       "sharh": "The red light of Mars becomes an actual fire in his imagination. Time can extinguish even so bright and distant a flame."
     },
@@ -400,8 +400,8 @@
     },
     "57": {
       "translation": [
-        "May al-Muhassin have a long span of life,",
-        "to the spite of every envious nose."
+        "May al-Muhassin live long,",
+        "to the chagrin of all who envy him."
       ],
       "sharh": "The surviving brother is now addressed by name. The wish for many years gives the household a future after the preceding images of universal loss."
     },
@@ -788,7 +788,7 @@
       "word": "وَاتلوا",
       "head": "اُتلُ",
       "root": "ت ل و",
-      "meaning": "Follow the bier, addressed to the two burial attendants. The dual is utluwa. The mention of the Qur’an also recalls the verb’s other meaning, to recite."
+      "meaning": "Follow the bier, addressed to the two burial attendants. The dual is utluwa. The mention of the Qur'an also recalls the verb’s other meaning, to recite."
     },
     "34.2.4": {
       "word": "وَالتَّعدادِ",
@@ -800,7 +800,7 @@
       "word": "أَسَفٌ",
       "head": "أَسَف",
       "root": "أ س ف",
-      "meaning": "Grief. The isolated sound can suggest ‘asf, harsh treatment. Both continuous transcriptions give asaf, the grief named in both diwans and taken up in the next line."
+      "meaning": "Grief at losing someone."
     },
     "35.2.4": {
       "word": "غَناءِ",
@@ -937,7 +937,7 @@
       "word": "خِلَّ الصِّبا",
       "head": "خِلّ الصِّبا",
       "root": "خ ل ل",
-      "meaning": "“Youth’s close friend.” The commentaries also give khidn, another word for an intimate. One continuous transcription gives safa, affection, but the other gives “youth”, the companion addressed with Abu Hamza at 52."
+      "meaning": "“Youth’s close friend.” Youth is the companion who leaves with Abu Hamza. Another reading, khidn, also means an intimate friend."
     },
     "50.2.3": {
       "word": "شيمَةِ",
@@ -966,7 +966,7 @@
       "word": "وَمَراثٍ",
       "head": "مَراثٍ",
       "root": "ر ث ي",
-      "meaning": "Elegies, governed with the preceding rain by “deserving of”. The isolated clip suggests marrat, “times”. Both continuous transcriptions give marath, the poems whose tears could wash away their lines."
+      "meaning": "Elegies, poems of mourning for the dead."
     },
     "54.1.1": {
       "word": "زُحَلٌ",

@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared commentary"
   },
-  "title": "If only I knew: will I spend another night",
-  "intro": "Al-Baghdadi connects this poem with Malik ibn al-Rayb's illness and exile in Khurasan after joining Sa'id ibn Uthman ibn Affan; the accounts he preserves differ over the cause of Malik's death. Longing for al-Ghada leads into regret over departure, instructions for burial and the imagined grief of his womenfolk. The warrior's former strength stands beside the sick man's dependence, as mount, cloak and weapons acquire their final uses. Osama al-Nahari performs an expanded sixty-two-bayt recension and repeats its opening half; the notes distinguish it from al-Qaysi's fifty-eight numbered bayts and the additions and variants in his apparatus.",
+  "title": "If only I knew whether I would spend another night",
+  "intro": "Al-Baghdadi relates that Malik ibn al-Rayb went to Khurasan with Sa'id ibn Uthman. He preserves different accounts of Malik’s death there. In the poem Malik mourns himself. He imagines his horse trailing its rein to water without him and asks his companions to lift him for a glimpse of Suhayl, the star he remembers from home. The recitation includes verses preserved outside the main text of the diwan.",
   "abyat": {
     "1": {
       "translation": [
         "If only I knew: will I spend another night",
         "beside al-Ghada, driving the swift young camels?"
       ],
-      "sharh": "He longs for an ordinary night at home and the familiar work of driving camels. The modest wish acquires its force from the distance and approaching death that now make it uncertain."
+      "sharh": "He asks for one more night doing what he used to do at home, driving his camels beside al-Ghada."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "Would that, leaving al-Ghada, the distances had shrunk,",
         "as al-Ghada stretched, till I saw what lay behind me."
       ],
-      "sharh": "He imagines distance shrinking while the beloved landscape stretches enough to remain in sight. The compressed wording is difficult; this is an interpretive rendering. Yaqut transmits the bayt, while al-Qaysi questions its attribution."
+      "sharh": "He seems to wish the journey could shrink and al-Ghada stretch so far that he could still see the country behind him. The wording leaves the picture uncertain."
     },
     "4": {
       "translation": [
@@ -37,7 +37,7 @@
     "5": {
       "translation": [
         "Have you not seen me trade error for guidance",
-        "and become a fighter in Ibn Affan's army."
+        "and join Ibn Affan’s army on campaign?"
       ],
       "sharh": "He presents his change of life as exchanging wrongdoing for a better course. Al-Baghdadi relates that Sa'id ibn Uthman recruited him after asking him to abandon raiding travellers."
     },
@@ -60,7 +60,7 @@
         "I answer longing's call with a sigh;",
         "to escape reproach, I draw my cloak over my face."
       ],
-      "sharh": "A sigh escapes before he can restrain it. Covering his face protects him from his companions' reproach but cannot undo the grief that caused it."
+      "sharh": "He answers the call of home with a sigh and pulls his cloak over his face. Al-Baghdadi says he wants to hide his tears from his companions."
     },
     "9": {
       "translation": [
@@ -109,14 +109,14 @@
         "And those gazelles crossing at evening,",
         "telling me that death lay ahead."
       ],
-      "sharh": "He remembers the gazelles' crossing as an omen he failed to heed. This belongs to the speaker's retrospective reading of signs, not a claim that the animals foretold his death."
+      "sharh": "Looking back on the gazelles crossing his path that evening, he sees a warning of the death that lay ahead."
     },
     "16": {
       "translation": [
         "And my two elders, both",
         "tender and well-meaning toward me, if only they had stopped me."
       ],
-      "sharh": "He wishes his parents' care had prevented the journey. The regret concerns the decision that escaped their restraint, not an absence of affection."
+      "sharh": "Both parents cared for him. Here he wishes they had warned him against leaving. Another version says they did warn him."
     },
     "17": {
       "translation": [
@@ -144,14 +144,14 @@
         "and a sturdy chestnut horse dragging its rein",
         "toward water, with death leaving nobody to water it."
       ],
-      "sharh": "The horse's trailing rein makes absence visible. Death takes away not only a warrior but the person who cared for the animal's ordinary needs."
+      "sharh": "There is no one holding the chestnut horse’s rein. Malik pictures his own absence in the ordinary task of watering his horse."
     },
     "21": {
       "translation": [
         "Led meekly after its master dies,",
         "sold cheaply after being prized."
       ],
-      "sharh": "The horse loses its standing along with its owner and becomes something to be sold. Al-Qaysi records this bayt from the Basran Hamasa in a note and doubts its attribution; the recitation includes it."
+      "sharh": "Now he imagines someone taking the horse away and selling it for a pittance. Al-Qaysi gives this verse in a note and questions whether Malik wrote it."
     },
     "22": {
       "translation": [
@@ -176,10 +176,10 @@
     },
     "25": {
       "translation": [
-        "I tell my companions, “Lift me, for",
-        "it comforts my eyes that Suhayl has appeared to me.”"
+        "I tell my companions, “Lift me up.",
+        "It would gladden my eyes to see Suhayl.”"
       ],
-      "sharh": "The star offers a remembered connection with home. Al-Baghdadi explains the longing through Suhayl's visibility in the poet's homeland and absence from the Khurasan sky."
+      "sharh": "He asks to be lifted towards Suhayl. Al-Baghdadi reads this as a wish for a glimpse of a star he used to see at home."
     },
     "26": {
       "translation": [
@@ -193,7 +193,7 @@
         "Stay beside me today, or part of a night;",
         "do not hurry me: my condition is plain."
       ],
-      "sharh": "He asks for a little more company and immediately reduces the request. That shrinking demand makes the need for companionship more affecting."
+      "sharh": "He asks for their company for a day, then lowers his request to part of a night. They can see for themselves how little time is left."
     },
     "28": {
       "translation": [
@@ -207,7 +207,7 @@
         "Mark my resting place with spearheads,",
         "and draw my cloak's loose edge over my eyes."
       ],
-      "sharh": "The travellers' weapons become grave-digging tools, and his cloak becomes a final covering. Familiar possessions acquire their last uses."
+      "sharh": "His companions are to use their spearheads to prepare his grave. The cloak he once pulled over his tears will cover his eyes again."
     },
     "30": {
       "translation": [
@@ -270,7 +270,7 @@
         "that you left me in a wilderness,",
         "where wind heaps drifting dust upon me."
       ],
-      "sharh": "The message is a stark image of abandonment to wind and dust. Its plainness carries more weight than a list of achievements would."
+      "sharh": "This is what his companions must tell the women at the well. They left him in open country with the wind piling dust over him."
     },
     "39": {
       "translation": [
@@ -284,7 +284,7 @@
         "Those who care for me will not lack grief,",
         "nor my kin lack an inheritance from me."
       ],
-      "sharh": "He leaves emotional loss as well as property. The balanced phrasing holds mourning and inheritance side by side without making them the same kind of legacy."
+      "sharh": "Those who care for him will have grief enough, and his relatives an inheritance. He imagines the two shares being handed out after his death."
     },
     "41": {
       "translation": [
@@ -324,9 +324,9 @@
     "46": {
       "translation": [
         "they grazed, with darkness sheltering them,",
-        "cropping lavender, then daisies."
+        "sniffing the lavender, then the daisies."
       ],
-      "sharh": "The remembered scene opens into sheltered grazing among fragrant flowers. It extends the previous animal imagery without requiring every detail to stand for a separate act of courtship."
+      "sharh": "The women of his memory still appear as dark-eyed wild cattle. In the shelter of night the animals graze and nose first the lavender, then the daisies."
     },
     "47": {
       "translation": [
@@ -389,7 +389,7 @@
         "I saw the Mazini women's fire late at night,",
         "on a height where the gaze turns back, still watching."
       ],
-      "sharh": "A distant fire concentrates his longing into something he can imagine seeing. The returning gaze remains attached to a scene the body cannot reach."
+      "sharh": "Late at night he sees in memory the fire of his people’s women. It burns on high ground where, in this reading, his gaze turns back even as he keeps looking."
     },
     "56": {
       "translation": [
@@ -424,7 +424,7 @@
         "Among the sands are our women: if they saw me,",
         "they would weep and offer themselves for the healing physician."
       ],
-      "sharh": "He imagines the care his womenfolk would give if they could see him. Their willingness to sacrifice for the physician expresses desperate hope for his recovery."
+      "sharh": "He imagines his kinswomen at his bedside, weeping and telling the doctor they would give their own lives for him. Their appeal measures how much they want Malik to live."
     },
     "61": {
       "translation": [
@@ -435,10 +435,10 @@
     },
     "62": {
       "translation": [
-        "Among them are my mother, my two daughters, my aunt,",
-        "and another mourner whose tears stir the rest."
+        "Among them are my mother, my two daughters, my mother’s sister,",
+        "and another mourner whose tears set the others weeping."
       ],
-      "sharh": "The final image is of particular people rather than an anonymous group of mourners. One woman's identity remains unstated; her grief is imagined as awakening the others' tears."
+      "sharh": "He names his mother, his two daughters and his mother’s sister. One more woman goes unnamed. When she weeps, the others weep with her."
     }
   },
   "words": {
@@ -497,7 +497,7 @@
       "word": "تَقاصَرَت",
       "head": "تَقاصَرَ",
       "root": "ق ص ر",
-      "meaning": "Became shorter, understood here of the distances travelled, though the wording is difficult. Yaqut transmits this bayt; al-Qaysi questions its attribution to Malik."
+      "meaning": "Grew shorter, perhaps of the distance he has travelled. Yaqut quotes the verse and al-Qaysi doubts its attribution to Malik."
     },
     "3.2.1-2": {
       "word": "بِطولِ الغَضا",
@@ -517,7 +517,7 @@
     },
     "5.1.3-5": {
       "word": "بِعتُ الضَّلالَةَ بِالهُدى",
-      "meaning": "“I sold error for guidance”: exchanging wrongdoing for a better life. The chant stretches the singular ending, which the transcribers render as a plural; the sources and metre support the singular."
+      "meaning": "“I sold error for guidance.” Joining the army means giving up his former life of raiding."
     },
     "5.2.4-5": {
       "word": "اِبنِ عَفّانَ",
@@ -559,7 +559,7 @@
       "word": "فَالتَفَتُّ",
       "head": "اِلتَفَتَ",
       "root": "ل ف ت",
-      "meaning": "I turned to look behind me. The initial alif belongs to the verb, not the definite article; its first t is not doubled."
+      "meaning": "I turned to look behind me."
     },
     "8.1.5": {
       "word": "بِزَفرَةٍ",
@@ -589,7 +589,7 @@
     },
     "9.2.3": {
       "word": "عَمراً",
-      "meaning": "Amr: a man for whom he asks a good reward. The sources used here do not securely identify him or his particular kindness."
+      "meaning": "Amr, a man the traveller remembers in a prayer for his reward."
     },
     "10.1.6-7": {
       "word": "لا أُرى",
@@ -756,7 +756,7 @@
       "word": "رَبُّهُ",
       "head": "رَبّ",
       "root": "ر ب ب",
-      "meaning": "Its owner or master. Al-Qaysi records this bayt in his note on p. 91 from the Basran Hamasa, with an attribution doubt."
+      "meaning": "The horse’s master."
     },
     "21.2.2": {
       "word": "بِبَخسٍ",
@@ -773,13 +773,13 @@
     "22.1.3": {
       "word": "السُّمَينَةِ",
       "head": "السُّمَينَة",
-      "meaning": "Al-Sumayna: a locality near Ud in his people's territory. The chant's prolonged ending is sometimes transcribed as a plural-looking form."
+      "meaning": "Al-Sumayna, a place near Ud in his people’s country."
     },
     "22.2.3": {
       "word": "العَشِيَّةَ",
       "head": "عَشِيَّة",
       "root": "ع ش و",
-      "meaning": "This evening. The recitation prolongs the ending, but the written sources give the singular, not “evenings”."
+      "meaning": "This evening."
     },
     "23.1.1": {
       "word": "صَريعٌ",
@@ -855,7 +855,7 @@
       "word": "تُعجِلاني",
       "head": "أَعجَلَ",
       "root": "ع ج ل",
-      "meaning": "Do not hasten my death or burial. Al-Qaysi prints this verb, while both clip transcribers give a d in place of j; the recorded consonant remains uncertain."
+      "meaning": "Do not hurry me on. The consonant in the recitation can sound like d. The written verb with j means to hurry someone."
     },
     "27.2.5": {
       "word": "شانِيا",
@@ -1086,7 +1086,7 @@
     "44.2.5": {
       "word": "بِفَلجٍ",
       "head": "فَلج",
-      "meaning": "At Falj: a locality on the Basra–Mecca route in Banu Mazin's territory, not thalj, snow, as some transcriptions suggest."
+      "meaning": "Falj, a place in Banu Mazin’s country on the road from Basra to Mecca."
     },
     "45.2.2": {
       "word": "بَقَراً",
@@ -1119,7 +1119,7 @@
       "word": "يَسُفنَ",
       "head": "سافَ",
       "root": "س و ف",
-      "meaning": "Sniff and crop the plants close to the ground."
+      "meaning": "Sniff, catch the scent of."
     },
     "46.2.2": {
       "word": "الخُزامى",
@@ -1227,7 +1227,7 @@
     },
     "52.1.1-2": {
       "word": "رَهينَةَ أَحجارٍ",
-      "meaning": "“A hostage of stones”: captive within the grave. Its connected ending is prolonged in performance without securely establishing a plural."
+      "meaning": "“A hostage of stones.” He imagines himself held captive in the grave."
     },
     "52.2.1": {
       "word": "قَرارَتُها",
@@ -1297,7 +1297,7 @@
       "word": "رانِيا",
       "head": "رَنا",
       "root": "ر ن و",
-      "meaning": "Gazing steadily, supported by the independent comparisons, though the consonant is not conclusive; al-Qaysi has “near”, and al-Baghdadi “weary”."
+      "meaning": "Keeping his eyes fixed on it. The sound is uncertain. Al-Qaysi has daniyan, “near”, and al-Baghdadi waniyan, “weary”."
     },
     "56.1.2": {
       "word": "أَلَنجوجٍ",
@@ -1338,7 +1338,7 @@
     },
     "57.2.4-6": {
       "word": "بِأَن لا تَدانِيا",
-      "meaning": "That no meeting or drawing near will return. The written an la follows the sources; performance may assimilate n into l."
+      "meaning": "That the separation will last and they will never meet again."
     },
     "58.1.1": {
       "word": "تَحَمَّلَ",

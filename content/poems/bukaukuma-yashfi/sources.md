@@ -48,3 +48,9 @@ Final release **`24cb6593a779b69b`**, with **82 timed halves and 457 aligned wor
 | 37.1 | فَمَا فِيهِ مَالِي سَلْوَةٌ بَلْ حَزَازَةٌ | فما فيه ما ليس الوة بل حزازة | فيهما لي is repartitioned as فيه مالي in the narrow clip and فيه ما ليس الوة in the wider one. The two boys are the antecedent, and both full editions clearly give فيهما لي سلوة. No syllable requires a different text. |
 
 The edition contains **41 individual Arabic and English explanations, 82 half-translations and 102 paired word notes**. The scoped content and house-diacritics checks pass; audio upload is deferred to publication of the complete batch. The kashida proofs were inspected at mobile and desktop sizes, with no wrapped halves. Source scans, enlarged crops, collations, full transcripts, variant scores and phone traces remain in the local research and work directories.
+
+### Bilingual review, verses 1–41
+
+Nassar II, no. 456, p. 624 opens «وقال يرثي ابنه» and gives the middle son at 4. Abu Hilal al-Askari calls it «في موت الولد». At 6 «عنّي» makes the separation the father’s own. At 18 بابنيّ is dual. At 20 the brother belongs in the second half. At 22 retain the oath «لعمري», at 23 the fading desire for ordinary pleasures, and at 28 the word for sleep after the pause. At 34 «تُوُهِّمَ» leaves the person imagining a consolation unnamed. At 40 the child’s dream-visit is the father’s request.
+
+[Scan n154](https://archive.org/details/ibn-al-rumi-2/page/n154/mode/1up) · [Scan n155](https://archive.org/details/ibn-al-rumi-2/page/n155/mode/1up) · [Scan n156](https://archive.org/details/ibn-al-rumi-2/page/n156/mode/1up) · [Scan n157](https://archive.org/details/ibn-al-rumi-2/page/n157/mode/1up) · [Al-Askari II, p. 184](https://shamela.ws/book/6909/539)

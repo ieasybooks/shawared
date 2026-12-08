@@ -4,35 +4,35 @@
     "name": "Shawared"
   },
   "title": "The Homeland",
-  "intro": "This fable appears as ‘The Homeland’ in the children's section of Shawqi's collected poems. A wind from Yemen offers two sparrows in the Hijaz a journey to richer, lovelier gardens, but one replies that no destination can replace home. The lesson emerges from a conversation between a traveller and a settled bird, without denying the beauty of other lands. Osama al-Waaedh reads all thirteen bayts; some Arabic words cross the metrical divisions, with their complete forms supplied in the notes.",
+  "intro": "Two sparrows are talking on a branch in the Hijaz when a wind comes by from Yemen. It thinks their little garden beneath them and offers to carry them to the groves it has seen. Shawqi included this fable in his collection for children.",
   "abyat": {
     "1": {
       "translation": [
         "Two sparrows in the Hijaz",
         "had settled on a branch."
       ],
-      "sharh": "Two sparrows perch in their familiar home. The story will contrast their attachment to it with a visitor's judgement of its worth."
+      "sharh": "The sparrows have settled on a branch in the Hijaz. This is where the wind finds them."
     },
     "2": {
       "translation": [
-        "In an obscure corner of the gardens,",
-        "neither fresh nor beautiful."
+        "in a little-known garden,",
+        "neither dewy nor beautiful."
       ],
-      "sharh": "Their garden is unremarkable and lacks freshness and beauty. Its poverty makes the later choice of home more telling."
+      "sharh": "Their garden attracts little notice. It has neither the freshness of dew nor any particular beauty."
     },
     "3": {
       "translation": [
         "While they were talking quietly together",
         "on the branch before dawn,"
       ],
-      "sharh": "Their quiet conversation gives the modest setting a sense of intimacy. The visiting wind interrupts this familiar moment."
+      "sharh": "Just before dawn the two birds are deep in a quiet conversation."
     },
     "4": {
       "translation": [
         "a wind passed through their grove,",
-        "travelling from Yemen."
+        "having travelled by night from Yemen."
       ],
-      "sharh": "The wind arrives as a traveller from Yemen. Personified as a speaker, it brings the promise of somewhere better."
+      "sharh": "A wind from Yemen reaches the sparrows’ grove after travelling through the night."
     },
     "5": {
       "translation": [
@@ -46,14 +46,14 @@
         "“Around Sanaa I have seen,",
         "and in the shade of Aden,"
       ],
-      "sharh": "The wind names Sanaa and Aden as evidence of its travels. The object of “I have seen” follows in the next bayt."
+      "sharh": "The wind tells the birds what it has seen around Sanaa and in the shade of Aden."
     },
     "7": {
       "translation": [
         "“groves that seem",
         "a remnant of Dhu Yazan's realm."
       ],
-      "sharh": "Lush groves seem to preserve the splendour of ancient Yemeni royalty. The allusion adds historical grandeur to the promised landscape."
+      "sharh": "To the wind the groves look splendid enough to have belonged to the ancient kings of Yemen."
     },
     "8": {
       "translation": [
@@ -71,31 +71,31 @@
     },
     "10": {
       "translation": [
-        "“Come, ride on me; we shall reach it",
+        "“Come, ride on me and we shall reach them",
         "within an hour.”"
       ],
-      "sharh": "The wind offers transport as well as a destination. By making the journey effortless, it removes the last practical obstacle to leaving."
+      "sharh": "The birds need only climb aboard. The wind promises to have them in those groves within an hour."
     },
     "11": {
       "translation": [
         "One of them replied",
         "—among birds, too, some are wise—"
       ],
-      "sharh": "One bird answers, with the narrator crediting birds with discernment. The travelled visitor is about to learn something from the one who stays."
+      "sharh": "One sparrow takes it upon herself to answer. The narrator gives her credit for good judgement before she speaks."
     },
     "12": {
       "translation": [
         "“Wind, you are a wayfarer;",
         "you have never known what home means."
       ],
-      "sharh": "The bird does not dispute Yemen's attractions. It questions the restless wind's ability to understand belonging and settled life."
+      "sharh": "Perpetually on the road, the wind has never had a home. It has missed what this branch means to the bird."
     },
     "13": {
       "translation": [
         "“Suppose Yemen were paradise itself:",
         "nothing equals one's homeland.”"
       ],
-      "sharh": "Even granting the wind its highest possible claim, the bird refuses the exchange. The fable places belonging beyond a comparison of comfort and beauty."
+      "sharh": "The sparrow grants the wind everything it has claimed. Even if Yemen were paradise, she would still choose home."
     }
   },
   "words": {
@@ -220,7 +220,7 @@
     "7.2.3-4": {
       "word": "ذي يَزَن",
       "head": "ذو يَزَن",
-      "meaning": "Dhu Yazan: a name evoking ancient Yemeni royalty; the groves seem remnants of its splendour."
+      "meaning": "Dhu Yazan, a title borne by kings of ancient Yemen."
     },
     "8.1.1": {
       "word": "الحَبُّ",
@@ -232,7 +232,7 @@
       "word": "شَهدٌ",
       "head": "شَهد",
       "root": "ش ه د",
-      "meaning": "Honey, or honey in its comb. The a vowel follows the evidence of the performance; both printings use u, an alternative with the same meaning."
+      "meaning": "Honey, including honey in the comb. Both shahd here and shuhd in the two editions mean honey."
     },
     "9.2.4": {
       "word": "اِفتَتَن",

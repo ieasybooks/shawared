@@ -44,3 +44,7 @@ Of 58 separately transcribed halves, 14 showed a difference. Widened Audar indep
 | 16.2, 17.2 | The wider 16.2 restores the complete «إلى الموت إرقال الجمال المصاعب». In 17.2 the recognisers move the joined mim from «بأيديهمُ» to «بيض». The source card, both books and the individually timed words preserve the pronoun and the white blades. |
 | 21.1 | The second transcript restores المضاعف نسجه but renders السلوقي as السلوك. The doubled weave and the Saluqi mail are glossed together on p. 46 and written on the plate at 219 s. |
 | 28.1, 28.2 | The two recognisers give بعدهم or شرّ أبعده in place of «شرّ بعده», and ضربات لازب for «ضربة لازب». The two parallel halves on the 297 s card and p. 48 distinguish a good turn from a stroke of ill fortune thought permanent. |
+
+### Reading the poem
+
+Ibrahim p. 46 gives both the iron and hoof explanations of «وتوقد بالصفاح», and glosses the «ضوارب» at 22 as the she-camels that kick when approached. P. 48 explains either Syrian cloth «أبيض ... منكباه خضراً» or «لملازمتهم حمل السلاح» for the shoulder colour at 27. At 28 he writes «عرفوا تصرّف الدهر وتقلّبه», explaining why apparent good or ill fortune cannot govern them. [Ibrahim, pp. 44–45](https://archive.org/details/Dnabkh/page/n43/mode/1up) · [p. 46](https://archive.org/details/Dnabkh/page/n45/mode/1up) · [p. 48](https://archive.org/details/Dnabkh/page/n47/mode/1up)

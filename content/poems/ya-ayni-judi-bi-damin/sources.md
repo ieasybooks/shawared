@@ -44,3 +44,7 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 13.2.4 · 116.38–117.26 | القائِمُ -20.80 · القائِدُ -25.73 |
 
 Disputed sounds were compared through the full recordings’ transcriptions and the actual audio intervals. Direct listening was unavailable during this edit.
+
+## Editorial reading
+
+Arafat’s Diwan I, no. 258, pp. 436–437, records «قال العدوي: هي مصنوعة» and prints the single eye at 1 followed by «دمعكما» and «أفيضا». At 5 «ساق يحمّله ساق» calls up two water drawers. The prayer runs into «على رسول» before the qualities the community misses. At 12 the diwan has «أنّى أرى الدهر» against Ibn Sa'd’s «إني أرى الدهر», and at 13 the diwan’s «القائم» means one who fulfils a charge where Ibn Sa'd reads «القائد». The English and Arabic distinguish the question from the declaration at 12. [Arafat, p. 436](https://archive.org/details/diwan-hassan-ibn-thabit/page/n484/mode/1up) · [p. 437](https://archive.org/details/diwan-hassan-ibn-thabit/page/n485/mode/1up) · [Ibn Sa'd II, pp. 323–324](https://shamela.ws/book/9351/820)

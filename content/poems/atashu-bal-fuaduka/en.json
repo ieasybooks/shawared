@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Do You Come to Your Senses? Your Heart Has Not",
-  "intro": "Muhammad ibn Habib relates that Jarir came to Abd al-Malik ibn Marwan with an Iraqi delegation. The caliph knew him as a poet of al-Hajjaj, his governor, and was slow to give him a hearing. Jarir moves from a departing caravan to Umm Hazra giving her hungry children water, then asks the caliph for a gift and celebrates the Umayyad victory over Ibn al-Zubayr. In the account preserved with the diwan, Abd al-Malik gives him a hundred camels.",
+  "intro": "Ibn Habib relates that Jarir came to Abd al-Malik with a delegation from Iraq. The caliph hesitated to hear a poet so closely associated with his governor, al-Hajjaj. In the poem Jarir’s wife gives their hungry children water, and he promises to seek help from the caliph. The account says that Abd al-Malik heard his praise and gave him a hundred camels.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,14 +18,14 @@
         "The women who chide me say, “You’ve gone grey.”",
         "Must this grey hair put an end to my high spirits?"
       ],
-      "sharh": "The women read his hair as an instruction about how to behave. His reply distinguishes what age has done to his appearance from what he still feels free to do."
+      "sharh": "The women expect grey hair to sober him. He still feels the same delight in life."
     },
     "3": {
       "translation": [
         "My heart, following its own desire, sets me the task",
         "of pursuing the women crossing Rumah in their litters."
       ],
-      "sharh": "The lover is at the orders of his own heart. Its demand becomes harder even as he speaks, since the people he longs for are already crossing a stretch of country."
+      "sharh": "His heart sends him after the women he loves just as their litters are taking them farther away."
     },
     "4": {
       "translation": [
@@ -50,24 +50,24 @@
     },
     "7": {
       "translation": [
-        "With powerful shoulders he takes command of the road,",
-        "as a ruined gambler throws himself on the arrows."
+        "He shoulders ahead of the other camels on the road",
+        "as a ruined gambler bends over his gaming arrows."
       ],
-      "sharh": "The gambler is desperate to win back what the divining arrows have cost him. That headlong concentration captures the camel’s shoulders driving into its journey."
+      "sharh": "The camel thrusts its shoulders forward to get ahead of the herd. Its drive reminds Jarir of a gambler bending over the gaming arrows, desperate to win back his losses."
     },
     "8": {
       "translation": [
         "Umm Hazra took heart, then said,",
-        "“I’ve seen people go to water and come away with gifts.”"
+        "“I’ve seen people come to water and receive gifts.”"
       ],
-      "sharh": "The watering place is where she has seen people have something to spare for others. Her observation brings a family need into the poem before anyone makes a direct request."
+      "sharh": "Umm Hazra takes comfort in having seen people receive gifts at the water. In Ibn Habib’s version she watches herders bringing milk camels to drink, while her own children have only water."
     },
     "9": {
       "translation": [
         "Hungry herself, she keeps her children quiet",
         "with swallows of cold, plain water."
       ],
-      "sharh": "Water was an image of distinction a moment ago. In this house its very purity tells us what is missing from the children’s meal."
+      "sharh": "Hungry herself, Umm Hazra gives her children one drink after another to keep their minds off their hunger."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "“Trust in God, who has no partner,",
         "and look for success from the caliph.”"
       ],
-      "sharh": "A family conversation identifies its absent third party. Once the caliph is named the poem can turn to him in person."
+      "sharh": "Jarir asks his wife to put her trust in God. He hopes the caliph will supply what their family needs."
     },
     "12": {
       "translation": [
@@ -102,7 +102,7 @@
         "I shall thank you for giving back my feathers",
         "and setting the flight feathers firmly in my wing."
       ],
-      "sharh": "The image gives the gift a future beyond the meal it could buy today. With its main feathers back in place the bird can carry its own weight again."
+      "sharh": "Without money he is like a bird that has lost its flight feathers. The caliph’s gift would put him back on the wing."
     },
     "15": {
       "translation": [
@@ -116,7 +116,7 @@
         "Many a people you advanced against submitted",
         "before your great host, massed rank on rank."
       ],
-      "sharh": "He turns from the ruler’s open hand to the other source of his authority. The succession of words for bulk and close formation makes the force seem to fill the field."
+      "sharh": "Peoples submit as Abd al-Malik advances with a mass of troops. Ibn Habib takes duhm to mean a great host. The Beirut edition sees black horses in its ranks."
     },
     "17": {
       "translation": [
@@ -134,10 +134,10 @@
     },
     "19": {
       "translation": [
-        "You summoned the dissenters, Abu Khubayb,",
-        "in defiance. Have you had your fill of defiance?"
+        "You called out to the dissenters, Abu Khubayb,",
+        "in defiance. Are you cured of your defiance now?"
       ],
-      "sharh": "Abu Khubayb is the defeated rival, suddenly addressed as if present. The offer of a “cure” lets the victor’s poet speak of the outcome with studied cruelty."
+      "sharh": "Jarir turns to the defeated Ibn al-Zubayr and addresses him by name. Asking if he is ‘cured’ is a taunt directed at a man killed in defeat."
     },
     "20": {
       "translation": [
@@ -178,7 +178,7 @@
       "word": "يَقولُ",
       "head": "قالَ",
       "root": "ق و ل",
-      "meaning": "Says. The recording and the Beirut and al-Sawi editions use yaqulu before the group of women. Ibn Habib and the studio caption give the feminine taqulu."
+      "meaning": "Another reading has taqulu. In both readings the women are speaking."
     },
     "2.1.2": {
       "word": "العاذِلاتُ",
@@ -196,13 +196,13 @@
       "word": "ظَعائِنَ",
       "head": "ظَعينَة",
       "root": "ظ ع ن",
-      "meaning": "A woman travelling in a camel litter, also the litter itself."
+      "meaning": "Women travelling in camel litters. The word can also mean the litters themselves."
     },
     "3.2.2": {
       "word": "يَجتَزِعنَ",
       "head": "اِجتَزَعَ",
       "root": "ج ز ع",
-      "meaning": "Crossed or traversed a stretch of ground."
+      "meaning": "They cross a stretch of ground."
     },
     "3.2.4": {
       "word": "رُماحِ",
@@ -235,7 +235,7 @@
     "6.1.3": {
       "word": "أَرحَبِيٌّ",
       "head": "أَرحَبِيّ",
-      "meaning": "Arhabi, a camel of the stock associated with Arhab in Yemen."
+      "meaning": "Arhabi, from Arhab in Yemen. Ibn Habib takes the mount as a camel, the Beirut edition as a horse."
     },
     "6.2.1": {
       "word": "هِجانُ",
@@ -275,13 +275,13 @@
       "word": "اِمتِناحِ",
       "head": "اِمتِناح",
       "root": "م ن ح",
-      "meaning": "Seeking a gift. The recording and the Beirut diwan have people coming to water in search of gifts. Ibn Habib has herders bringing their milk camels to water."
+      "meaning": "Receiving a gift. In the other reading, dhawi liqah, the men own milk camels."
     },
     "9.1.3": {
       "word": "ساغِبَةٌ",
       "head": "ساغِب",
       "root": "س غ ب",
-      "meaning": "Hungry, short of food."
+      "meaning": "Hungry herself."
     },
     "9.2.3-4": {
       "word": "الشَّبِمِ القَراحِ",
@@ -321,7 +321,7 @@
       "word": "بِدُهمٍ",
       "head": "دُهم",
       "root": "د ه م",
-      "meaning": "An army seen as a great dark mass."
+      "meaning": "A great host in Ibn Habib’s commentary. The Beirut edition reads it as black horses."
     },
     "16.2.3-4": {
       "word": "مُلَملَمَةٍ رَداحِ",

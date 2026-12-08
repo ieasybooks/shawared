@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Su'ad Has Gone and Her Bond Has Snapped",
-  "intro": "Al-Nabigha sends the person asking about his standing to Dhubyan, where people remember his hospitality in bitter weather. Scenes at the fair of Dhu al-Majaz give way to a wild animal weathering a rainy night. Ammar Muhsin sings through the bull’s run across the stony ground of Nayyan.",
+  "intro": "Al-Nabigha sends the person asking about his standing to Dhubyan, where people remember his hospitality in bitter weather. Scenes at the fair of Dhu al-Majaz give way to a wild animal weathering a rainy night. Ammar Mohsen sings through the bull’s run across the stony ground of Nayyan.",
   "abyat": {
     "1": {
       "translation": [
-        "Suad is gone, and the cord that bound her has snapped.",
+        "Su'ad is gone, and the cord that bound her has snapped.",
         "She has settled at al-Shara, in the bends of Idam."
       ],
-      "sharh": "A broken cord gives separation a physical shape. He can still follow Suad on a map more readily than he can reach her."
+      "sharh": "Su'ad has left and their bond has snapped like a cord. He still knows the names of the places where she stopped."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "Her heels are no darkened heels as she turns away,",
         "nor does she sell cooking pots along the sides of Nakhla."
       ],
-      "sharh": "The contrast comes from an old social hierarchy. He imagines Suad spared the dusty feet and market work he associates with a different station."
+      "sharh": "The contrast comes from an old social hierarchy. He imagines Su'ad spared the dusty feet and market work he associates with a different station."
     },
     "4": {
       "translation": [
@@ -60,14 +60,14 @@
         "Ask Banu Dhubyan what my standing is,",
         "when smoke envelops the grey-haired miser at his fire,"
       ],
-      "sharh": "The smoke announces the winter fires. The man too mean to join the communal game is a foil for the speaker."
+      "sharh": "He tells Su'ad to ask his people how he behaves in winter, when a miser huddles in the smoke of his fire and contributes nothing to the common meal."
     },
     "9": {
       "translation": [
-        "and wind from the direction of Dhu Ural",
-        "drives flocks of bitter gusts along with the night,"
+        "and the wind rises from the direction of Dhu Ural,",
+        "driving banks of cold cloud through the night,"
       ],
-      "sharh": "Dhu Ural gives even the wind a point of origin. The blasts come in separate bodies like a passing herd."
+      "sharh": "The wind from Dhu Ural drives banks of cold cloud across the night sky. In Ibn Qutayba’s version they come at dawn."
     },
     "10": {
       "translation": [
@@ -85,10 +85,10 @@
     },
     "12": {
       "translation": [
-        "I complete my companions' stakes and grant them",
-        "favours twice over, and cover the great bowl with relish."
+        "I make up my companions’ stakes and give them",
+        "share after share. I heap the great dish with relish."
       ],
-      "sharh": "In the old game, portions of a slaughtered camel could feed a gathering. His part is to make up what others cannot provide."
+      "sharh": "He makes up his companions’ stakes. The commentary describes him buying the remaining shares of the camel so that even those who took no part could eat. His great dish comes heaped with relish."
     },
     "13": {
       "translation": [
@@ -165,7 +165,7 @@
         "At dawn he went out, darting like a drawn blade,",
         "ranging the stony tracks and hillocks of Nayyan."
       ],
-      "sharh": "Daylight releases the bull into a landscape of gravel and low hills. Al-Bakri identifies Nayyan by this verse."
+      "sharh": "At dawn the bull shoots out like a sword drawn from its sheath and ranges over the rocky ground and hillocks of Nayyan."
     }
   },
   "words": {
@@ -289,7 +289,7 @@
     "23.2.4": {
       "word": "نَيّانَ",
       "head": "نَيّان",
-      "meaning": "Nayyan, a place known for game. Al-Bakri quotes this line when spelling the name. Some electronic texts give Lebanon."
+      "meaning": "Nayyan, a place rich in wild game. Al-Bakri quotes this verse under its name."
     }
   }
 }

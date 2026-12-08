@@ -77,3 +77,11 @@ The figures are MMS forced-alignment log scores on the same stretches of the mas
 | 61.1 | 682.40–683.34 | السّامي -16.04 | السّاري -23.22 |
 | 63.1 | 707.78–708.30 | تَزَل -3.30 | يَزَل -8.29 |
 | 67.2 | 753.74–755.02 | الغَليلِ -17.91 | القَليلِ -21.95 |
+
+## Editorial readings, verses 1–67
+
+The Beirut headnote names «والدته فاطمة بنت الناصر» (I, p. 26). Al-Thaʿalibi introduces his selection «ومن قصيدة رثى بها والدته» (III, p. 171). The opening is a pair of wishes, «لو نقع الغليل بكائي» and «لو ذهب المقال بدائي». The Beirut notes explain «الغليل: حرارة الحزن» and the dark ground of the march at 9 as «الغوامض من الأرض». [Diwan I, p. 26](https://archive.org/details/20191017_20191017_2122/page/n25/mode/1up) · [Yatimat al-dahr III, p. 171](https://shamela.ws/book/6743/1173)
+
+The Beirut print sets «أنضيت عيشك» immediately after the rider resumes the night journey (p. 27). The card at 23 preserves that image and the established uncertainty about the sung verb. The text at 31–34 distinguishes money, sickbed care and prayer, «الممول لي إذا ضاقت يدي»، «المعلل لي من الأدواء»، «يلط عليّ ستر دعائه». Its count of two losses is independently quoted in al-ʿUmari XXIII, p. 584, «فناؤها وبقائي». At 38 she fears the very order of deaths he had hoped for, «وتشفق أن تكون ورائي». [Diwan I, p. 27](https://archive.org/details/20191017_20191017_2122/page/n26/mode/1up) · [p. 28](https://archive.org/details/20191017_20191017_2122/page/n27/mode/1up) · [Masalik al-absar XXIII, p. 584](https://shamela.ws/book/30189/8055)
+
+At 53 the Beirut note gives «وعاء المسك» for لطيمة. The poet then contrasts his own tears with the rain due in its season, «لَلَؤُمتُ إن لم أسقها بمدامعي». The adjacent printed rhymes are «البيداء» and «الصهباء» (p. 29 and the older print p. 12). At 63 the older edition has «لا تزل» and Beirut «لا يزل». At 67 the old edition and Ibn Sinan's full quotation establish «ركض الغليل عليك في أحشائي». The final bodily image deliberately repeats the first subject's movement. [Diwan I, p. 29](https://archive.org/details/20191017_20191017_2122/page/n28/mode/1up) · [p. 30](https://archive.org/details/20191017_20191017_2122/page/n29/mode/1up) · [1306 edition, p. 12](https://archive.org/details/3349pdf1306/page/n14/mode/1up) · [Ibn Sinan, p. 166](https://shamela.ws/book/11239/158)

@@ -53,3 +53,13 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 42.2 | «صلات» → «صلاه» | Wider Audar clip matches. |
 
 At the clip edges the isolated recogniser also reported 41.2 starts with «لا». Both whole-track transcripts give «فما أقدر» across 41.1–41.2. They supply no second negative particle.
+
+## Readings checked in al-Wahidi
+
+- The opening question is the majority reading («والذي عليه أكثر الناس الاستفهام»). Al-Wahidi's own preference is a statement of how far the women have gone («أبعد شيء فارقك جواري هذه الدار»). He prefers the hand being cooked at 2. [p. 3](https://shamela.ws/book/754/3) · [p. 4](https://shamela.ws/book/754/4)
+- At 10 the person apparently most receptive to blame is the furthest from it. At 12 darkness can help the nights last («ولليالي من الظلام») or help the channels of tears by gathering the lover's anxieties («عون للشؤون»). The shield at 16 depicts ascent and descent. [p. 5](https://shamela.ws/book/754/5)
+- At 19 the active printed in this packet, «أَعُدّ», is the reading on which he «يعد بعض أياديه ولا يأتي على جميعها بالعد». The passive «أُعَدّ» makes the poet the product of the patron’s care («غذيّ نعمته وربيب إحسانه»). At 23 a long arm «امتدت يده بالكرم». [p. 6](https://shamela.ws/book/754/6)
+- At 26 «ليتني فديته من تلك الضربة» and «فتمنى المتنبي رتبته في الشجاعة» are distinct readings. At 29 the heart can be the attacker's «يجازيه بما فعل ضربةً في قلبه». At 34 the edges reach the earth and strike sparks («تصير إلى الأرض لشدة الضرب»). [p. 7](https://shamela.ws/book/754/7)
+- The form «تَنشُدها» at 35 seeks vengeance («تطلب ثأر الملوك»). Announcing a lost object belongs to another form («الإنشاد تعريف الضالة»). At 38 the benefactor follows a gift with others «بأن قرنتها بأمثالها». At 40–41 the clothing al-Wahidi infers, «ثياباً أنفذها», makes the skin a visible witness «بظهور ما عليه من الخلع واللباس للناظرين». The last request is for repetition. [p. 8](https://shamela.ws/book/754/8)
+
+At 13 al-Wahidi reads «لا ناقتي تقبل الرديف», “my she-camel accepts no passenger”. At 26 he explains «أضاف محمداً إلى الضربة ... أنها كسبته الحمد», linking Muhammad’s name to the praise the blow earns him. [p. 5](https://shamela.ws/book/754/5) · [p. 7](https://shamela.ws/book/754/7)

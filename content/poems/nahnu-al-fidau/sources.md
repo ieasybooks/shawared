@@ -8,9 +8,9 @@ The text contains 33 distinct verses from 33 numbered positions in the reference
 
 ## Text and commentary
 
-The printed *Diwan al-Buhturi*, no. 57, pp. 169–172, and the older printing, pp. 203–204, give the poem to Abu Ayyub Sulayman ibn Wahb. The editor’s note on p. 171 explains «عافوك» (v. 15) as the people who come asking his favour and identifies صاعد as Sa'id ibn Makhlad (v. 16). Al-Zamakhshari quotes the comparison of favour after disgrace to health after sickness. The note on «هذي مخايل برق» distinguishes the herald of the rain from the rain itself. [Text, p. 169](https://archive.org/details/3300pdf_202001/page/n233/mode/1up) · [Commentary, p. 171](https://archive.org/details/3300pdf_202001/page/n235/mode/1up) · [Older printing, p. 203](https://archive.org/details/3301pdf1300/page/n462/mode/1up) · [Al-Zamakhshari, II, pp. 97–98](https://shamela.ws/book/10668/562)
+The printed *Diwan al-Buhturi*, no. 57, pp. 169–172, and the older printing, pp. 203–204, give the poem to Abu Ayyub Sulayman ibn Wahb. The editor’s note on p. 171 explains «عافوك» (v. 15) as the people who come asking his favour and identifies صاعد as Sāʿid ibn Makhlad (v. 16). Al-Zamakhshari quotes the comparison of favour after disgrace to health after sickness. The note on «هذي مخايل برق» distinguishes the herald of the rain from the rain itself. [Text, p. 169](https://archive.org/details/3300pdf_202001/page/n233/mode/1up) · [Commentary, p. 171](https://archive.org/details/3300pdf_202001/page/n235/mode/1up) · [Older printing, p. 203](https://archive.org/details/3301pdf1300/page/n462/mode/1up) · [Al-Zamakhshari, II, pp. 97–98](https://shamela.ws/book/10668/562)
 
-At 26.1 the sword’s fire dies down, «خبت». At 31.2 the pairing «قرائن الدهر» agrees with the sound and sense. Both repair corrupt spellings in the electronic text. «وافى» (8.1) means that time brought a calamity, and «عافوك» (15.1) is a plural noun with a possessive suffix.
+In the sung line at 26.1–2, «خبت» belongs to «قلوبهم» across the half-verse break. The opponents lose heart. The edition prints «نخبت», glossed «جبن». At 31.2 the pairing «قرائن الدهر» agrees with the sound and sense. Both repair corrupt spellings in the electronic text. «وافى» (8.1) means that time brought a calamity, and «عافوك» (15.1) is a plural noun with a possessive suffix.
 
 The electronic text used for collation is available at [دواوين](https://dawawin.ir/ar/البحتري/875/).
 
@@ -47,3 +47,7 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 27.1 · 358.44 s | «يتحظي كما» → «يتحظاك ما» | The words are present in expanded Audar, full Cohere, full Audar. |
 | 29.1 · 385.18 s | «لولا» → «لو لا» | The words are present in expanded Audar, full Cohere, full Audar. |
 | 29.2 · 391.68 s | «حدثوا» → «حدثوه» | The words are present in full Cohere. |
+
+## Listening edition review
+
+Al-Sayrafi, p. 169, identifies Abu Ayyub as Sulayman ibn Wahb. The well-rope is defined at p. 170 n. 5. At p. 171 n. 16 he identifies «صاعد بن مخلد», proposes a part for him in the reconciliation and traces his and Sulayman’s descent to «بني الحارث بن كعب». P. 172 n. 26 glosses the printed «نخبت» as «جبن»; the next half begins «قلوبهم». The same page records witnesses differing on 27 and 32. [p. 169](https://archive.org/details/3300pdf_202001/page/n233/mode/1up) · [p. 170](https://archive.org/details/3300pdf_202001/page/n234/mode/1up) · [p. 171](https://archive.org/details/3300pdf_202001/page/n235/mode/1up) · [p. 172](https://archive.org/details/3300pdf_202001/page/n236/mode/1up)

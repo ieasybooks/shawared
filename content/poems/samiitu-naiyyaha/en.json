@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "I Heard the Tidings of Her Death",
-  "intro": "News of his mother's death reached al-Ma'arri on his return from Baghdad. He first imagines himself unweaned, then seeks in birds, wild animals and the hardships of travel a language adequate to loss. All sixty-four verses of the elegy in Saqt al-zand are sung here, down to the prayer for rain over her grave.",
+  "title": "I Heard the News of Her Death. Fall Silent, Calamity",
+  "intro": "Al-Batalyawsi says al-Ma'arri’s mother died before he came home from Iraq. A grown man, he feels as helpless at the news as a child still at the breast. He looks for a messenger to take his greeting to her and remembers the dangers he crossed in the hope of seeing her. By the close, it would take a sea of rain to satisfy his wish for her grave.",
   "abyat": {
     "1": {
       "translation": [
-        "I heard the tidings of her death. Fall hard, calamity,",
+        "I heard the news of her death. Fall silent, calamity,",
         "though those who blame me say, “Put grief aside.”"
       ],
-      "sharh": "The old expressions of catastrophe and consolation collide. His mother's death leaves little for the consolers to say."
+      "sharh": "He speaks to the calamity as if he could silence it and never hear such news again. The people telling him to put grief aside can already hear how much it has cost him."
     },
     "2": {
       "translation": [
@@ -114,9 +114,9 @@
     "16": {
       "translation": [
         "Had they limited separation even to an eagle's lifetime,",
-        "I would start counting out the lifetimes of snakes."
+        "I would count it in the lives of little birds."
       ],
-      "sharh": "The long-lived creatures of traditional lore provide a fanciful calendar for an otherwise immeasurable wait."
+      "sharh": "Even the eagle’s famously long life would seem short if it gave him a date for their reunion. He would reckon it in the lifetimes of little birds whose lives were proverbially brief."
     },
     "17": {
       "translation": [
@@ -277,7 +277,7 @@
         "For whom did I cross, while fate went hungry,",
         "the tribes of Amir? May you cease to be, Amir."
       ],
-      "sharh": "He once survived those crossings to get back to his mother. Fate stalks the road like a hungry beast. The last word calls the tribe by its shortened name."
+      "sharh": "He crossed the country of Amir in the hope of reaching his mother. Now he grieves that the tribe let him through alive. In that bitter wish, death on the road would have spared him the news."
     },
     "40": {
       "translation": [
@@ -288,10 +288,10 @@
     },
     "41": {
       "translation": [
-        "A lance seems an extra finger on the hand,",
-        "with a shaft that does not stand stiffly straight."
+        "As if another finger had been added to his hand,",
+        "a spear of no small length."
       ],
-      "sharh": "The image goes beyond easy handling to give the hand an additional jointed member."
+      "sharh": "The spear feels so much a part of its bearer’s hand that it might be another finger, an extraordinarily long one."
     },
     "42": {
       "translation": [
@@ -393,10 +393,10 @@
     },
     "56": {
       "translation": [
-        "An ocean whose shore is the deep of calamity,",
+        "An ocean whose depths are the shore of calamity,",
         "whose broad face is sudden death."
       ],
-      "sharh": "The Arabic for a shore sounds like the word for sword. The blade carries its own destructive sea."
+      "sharh": "The sword is an ocean. In its depths a man reaches the shore of calamity. The Arabic words for a sword and a shore differ by a single vowel."
     },
     "57": {
       "translation": [
@@ -459,7 +459,7 @@
     "1.1.3-4": {
       "word": "صَمّي صَمامِ",
       "root": "ص م م",
-      "meaning": "A cry for deafness on hearing dreadful news. He wishes his ear had been closed to the announcement."
+      "meaning": "An old cry on hearing dreadful news. Al-Tabrizi takes it as a wish to hear no more of the calamity. The commentators also say a calamity deafens the person it strikes."
     },
     "2.1.1": {
       "word": "وَأَمَّتني",
@@ -546,7 +546,7 @@
       "word": "السِّمامِ",
       "head": "سِمّ",
       "root": "س م م",
-      "meaning": "Snakes, set beside the proverbially long-lived eagle."
+      "meaning": "Simam, small birds whose proverbially short lives are set against the eagle’s long one."
     },
     "17.2.2": {
       "word": "الرِّمامُ",
@@ -716,7 +716,7 @@
       "word": "أَثرَيهِ",
       "head": "أَثَر",
       "root": "أ ث ر",
-      "meaning": "The two faces of a blade where its watering shows. The commentaries explicitly explain the dual."
+      "meaning": "The two faces of the blade where the rippling pattern of the steel shows."
     },
     "52.2.5": {
       "word": "القَتامِ",

@@ -35,3 +35,7 @@ Release **`49b4f5d8a8ff1f18cdd3f6e0e09d912064474532d66bd835e3a6d96994319cd0`** s
 | 10.2 | Full and isolated outputs muddle لعمري | وهي تلك العمر كافية | Both the scan and studio have لعمري. Independent phones recover `t e l k a l a a m e r i k a v i a`; retain the conventional oath. |
 
 All 22 performed halves and all aligned words match the manifest and final text. Every narrow and wider clip was compared byte for byte with the mastered file. Eleven paired explanations, 22 separate English half-translations and 19 paired word cards have matching addresses and exact Arabic spans. The content and house-style checks pass. The mobile and desktop typesetting proofs were inspected with no wrapping or overlap. Audio upload is deferred to the batch publication step.
+
+### The delayed comparison
+
+The Beirut diwan, p. 488, and al-Salman II, p. 315, place «خير من الساعات» at 7 after six verses of provisions and reading. The palace hours are followed by «عقوبة». The printed «تُصلى» at 8 addresses the person subjected to the fire; the displayed «تُصلي» gives the punishment the active role. [Diwan, p. 488](https://archive.org/details/3192pdf_202001/page/n487/mode/1up) · [Al-Salman](https://shamela.ws/book/38155/900)

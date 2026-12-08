@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Why Have My Loved Ones Judged Me So Unjustly?",
-  "intro": "Ibn al-Khatib says that Ibn Mushtamil recited these lines to him and that the last bayt was borrowed. The deserted house and the camel drivers give separation a physical shape. Muhammad Adil sings seven of the eight bayts preserved in al-Katiba al-kamina and uses the manuscript reading in which separation itself has won.",
+  "intro": "Ibn Mushtamil recited these verses to Ibn al-Khatib, who tells us the last verse was another poet’s. The lover opens by accusing the people who left him and ends by asking God to keep them safe. Muhammad Adil sings seven of the eight verses Ibn al-Khatib recorded.",
   "abyat": {
     "1": {
       "translation": [
         "Why have my loved ones judged me so unfairly?",
         "They have all gone far away. I have neither friend nor neighbour."
       ],
-      "sharh": "The opening sounds like a complaint before a judge. The Arabic brings “acted unjustly” up against “neighbour” in the rhyme, so that the sound of the complaint returns as a measure of his solitude."
+      "sharh": "He hears their departure as a judgment against him. Jaru (جاروا), “they did me wrong”, finds its echo at the far end of the line in jar (جار), the neighbour he no longer has."
     },
     "2": {
       "translation": [
@@ -25,11 +25,11 @@
         "The drivers of their camels have carried off my heart.",
         "If only they had taken my body when they went."
       ],
-      "sharh": "The camel drivers have unwittingly taken part of their load from him. His body, the one thing they might literally have transported, is what has been left behind."
+      "sharh": "The drivers took his heart away with the camels. He wishes they had made room for his body too, so that all of him could have gone with those he loves."
     },
     "4": {
       "translation": [
-        "Time has wronged us in parting us",
+        "Time wronged us by parting us from them",
         "before the lover’s wishes could be fulfilled."
       ],
       "sharh": "Time takes over the role of the unjust judge from the opening. Separation comes as an interruption while the lover still has things to say and do."
@@ -39,7 +39,7 @@
         "They left, and longings pitched camp in their place.",
         "Against them I have only the corners of my eyes."
       ],
-      "sharh": "The campsite is occupied again, this time by longing. The supposed allies he summons against it are the very eyes that betray his grief."
+      "sharh": "The travellers have struck their tents, and longing has come to pitch its own. All he has to help him bear it is the relief of tears."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "I entrust to God those whom separation has won.",
         "They left me with tears pouring from my eyes."
       ],
-      "sharh": "The prayer entrusts to God the people whom he cannot keep. With the sung reading, separation has actually won them, and the defeated speaker is left with his tears."
+      "sharh": "He asks God to keep the people he has lost. Separation is the rival who has won them, leaving him with his tears."
     }
   },
   "words": {
@@ -61,13 +61,13 @@
       "word": "جاروا",
       "head": "جارَ",
       "root": "ج و ر",
-      "meaning": "To act unjustly or commit aggression."
+      "meaning": "Judged him unjustly."
     },
     "1.2.1": {
       "word": "نَأَوا",
       "head": "نَأى",
       "root": "ن أ ي",
-      "meaning": "To move far away."
+      "meaning": "They went far away."
     },
     "1.2.4": {
       "word": "خِلٌّ",
@@ -120,7 +120,7 @@
     "7.1.4": {
       "word": "فازَ",
       "root": "ف و ز",
-      "meaning": "Won or carried off. The sung word agrees with al-Ihata and a manuscript reading in al-Katiba."
+      "meaning": "Carried them off as its prize. Al-Ihata and a variant in al-Katiba give the sung faza (فاز). Al-Katiba’s main text has jaza (جاز), “passed on with them”."
     },
     "7.2.4": {
       "word": "مِدرارُ",

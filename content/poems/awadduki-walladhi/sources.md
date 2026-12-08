@@ -29,3 +29,7 @@ Release `91a74990f4396c26` compares a fresh narrow Cohere cut at every occurrenc
 | 3 | 2.1 | 9.44–13.06 | وَأَهْوَاءً وَهَبْتُ لَكُمْ فُؤَادِي | وأهوى أن وهبت لكم فؤادي | The wider clip separates «وأهوى أن وهبت». The narrow segment merges the hamza and the nasal at the junction, losing the complement introduced by أن. |
 | 10 | 5.2 | 39.88–43.72 | هو من أنا مكثر في الناس حمده | ومن أنا مكثر في الناس حمده | The wider clip begins ومن أنا and agrees with the writer’s relative clause. Passing the first vowel to the previous half produces the spurious introductory هو. |
 | 12 | 6.2 | 48.56–52.28 | فإني هالك لا شك بعده | فإني هان كل شك بعد | Cohere gives the whole final line. The other model loses the central consonants in هالك لا شك, which the text and caption retain. |
+
+## Bilingual editorial review
+
+The poet writes the feminine singular «أودّكِ» and the plural address «وهبت لكم فؤادي», before speaking of «الذي بيديه قلبي». The framing identifies the woman in the opening. At 2 «وأهوى … وأني عاجز» makes his inability to take the heart back a further object of pleasure. Verses 3–4 hinge on «وإن كان». At 6 «لو أراد اليوم بيناً» leaves parting hypothetical and «فإني هالك لا شك بعده» puts death after the possible separation. [Author’s full text, post 2043](https://t.me/iissalemm/2043)

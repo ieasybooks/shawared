@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "My two friends, why does love grow fresh again?",
-  "intro": "Khalil Mardam places these ten verses among the poems Ali ibn al-Jahm wrote in prison. Layla finds her way past guards who scarcely sleep, and answers the prisoner in her own voice. The iron on his ankles draws from him first a joke meant to comfort her, then an expression of hope in the caliph.",
+  "intro": "Khalil Mardam places this poem among those Ali ibn al-Jahm wrote in prison. Layla comes to him at night. When she sees the iron on his ankle, he tries to comfort her by calling it jewellery. His last words to her also carry an appeal to the caliph.",
   "abyat": {
     "1": {
       "translation": [
         "My two friends, why does love grow fresh again",
         "with time, when days wear out all that is new?"
       ],
-      "sharh": "He appeals to the traditional pair of travelling companions. Love grows newer by the very process that wears everything else away."
+      "sharh": "He asks his two friends how the passing days can make his love grow fresh when they wear everything else out. The word for “fresh” returns in “all that is new”."
     },
     "2": {
       "translation": [
@@ -25,7 +25,7 @@
         "She came as night let down its curtains,",
         "while the prison guards took little sleep."
       ],
-      "sharh": "The curtain seems to promise the lovers a room of their own. The second half reveals where they really are and how little protection darkness affords."
+      "sharh": "Layla comes under cover of night to a prison whose guards scarcely sleep. Darkness draws a curtain for her while she risks being seen."
     },
     "4": {
       "translation": [
@@ -36,17 +36,17 @@
     },
     "5": {
       "translation": [
-        "She said, “I held out, then did as longing bade.",
+        "She said, “We held out, then we obeyed our longing.",
         "The worst heart a lover can have is a stout one.”"
       ],
-      "sharh": "She claims the visit as her choice. A quality usually admired, the strength to hold out, would have kept her away from the person she loves."
+      "sharh": "Layla says she held out as long as she could before obeying her longing. A stout heart would have let her bear the separation, precisely what she faults in a lover."
     },
     "6": {
       "translation": [
         "She spoke her grief aloud. Her tears ran",
         "down her cheek as her neck twined round mine."
       ],
-      "sharh": "She has finished justifying the visit and can finally give way to distress. The repeated Arabic word for neck brings their two bodies together."
+      "sharh": "Layla gives voice to her grief and weeps as she embraces him. The Arabic brings their necks together by repeating the same word for each."
     },
     "7": {
       "translation": [
@@ -94,7 +94,7 @@
       "word": "الغانِياتِ",
       "head": "غانِيَة",
       "root": "غ ن ي",
-      "meaning": "A beautiful woman whose gifts of nature suffice for adornment."
+      "meaning": "Beautiful women whose beauty is said to need no adornment."
     },
     "2.1.4": {
       "word": "ذَميمَةٌ",

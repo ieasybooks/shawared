@@ -4,7 +4,7 @@
 
 Alqimmah Studio published «حكايات أحمد شوقي» on 3 March 2023, crediting Osama Al-Waaedh with recitation and editing. The source lasts 966.844 seconds. Chapter 6 keeps **549.87–607.88 seconds of the original compilation** in one continuous cut. The source voice measurements place the first and last pitched sound of this chapter at approximately 550.41 and 606.49 seconds. The cut admits the entry and the decay of the final rhyme. [Compilation, chapter 6](https://www.youtube.com/watch?v=r6VpT0Lid0E&t=550s)
 
-All eight couplets occur. The last is performed twice. It first begins near 593.85 seconds and begins again near 600.11, both on the original source clock. The independent source-end clip recovers the close of the first «إذ ربما ينخدع الثعلب» and the entire new «فلا تثق يوماً بذي حيلة / إذ ربما ينخدع الثعلب». This accounts for 18 halves, even though the long Audar transcription condenses the ending. There is no ninth printed couplet.
+All eight couplets occur. The last is performed twice. The two performances begin near 593.85 and 600.11 seconds on the source clock and run 43.98–49.80 and 50.24–56.69 on the app track. The independent source-end clip recovers the close of the first «إذ ربما ينخدع الثعلب» and the entire new «فلا تثق يوماً بذي حيلة / إذ ربما ينخدع الثعلب». This accounts for 18 halves, even though the long Audar transcription condenses the ending. There is no ninth printed couplet.
 
 ## Printed text and interpretation
 
@@ -13,9 +13,13 @@ All eight couplets occur. The last is performed twice. It first begins near 593.
 
 The first edition of *al-Shawqiyyat* (part I, Cairo, Matbaʿat al-Adab wa-l-Muʾayyad, 1898) provides an earlier text. Cairo begins 6.1 with «فقصد القوم» after the fox imagines his reception. The two later printings have «وقصد». Both independent transcriptions of the continuous recording give the wāw, also present in the 574–599-second source clip. On the aligned half (31.48–34.20 seconds of the app track) «وقصد القوم وحياهم» scores −51.47 against −57.47 for «فقصد القوم وحياهم». The eighth couplet appears once on the page and twice in the recording. [p. 195](https://books.google.com/books?id=QIyl-Nj9R6UC&pg=RA1-PA195)
 
-Beirut and Hindawi put the whole fable on a single page. The fox hears a human being addressed «يا ثعلب» before he imagines a village fête arranged for the animal himself. «الديك أو الأرنب» lets an appetite intrude into the fantasy. Once the villagers act, «أُخذ» and «أُعطي» pass the visitor from hand to hand. That grammatical reversal informs the commentary and the translation. Arslan discusses the light diction of Shawqi’s fables and quotes a *different* fox poem, the story set aboard Noah’s ship. [Arslan, §8](https://www.safahat.org/books/96809026/24/)
+Beirut and Hindawi each put the whole fable on one page. At 1–3 the fox hears a man called «يا ثعلب» and takes his own name on people’s lips for «غاية في الفخر». His boast «أصبحت فيهم مثلاً يُضرب» refers to the words he has just misunderstood. At 4–5 «أُريهم» and «لعلهم» belong to the fox’s plans. The imagined guests, «الديك أو الأرنب», suggest what he might like to eat. At 6 he greets the villagers and stands «يخطب». At 7 Shawqi still calls him «الزائر», but «فأُخذ» and «وأُعطي» put him on the receiving end of both actions. The English uses two passives here. The last «ينخدع الثعلب» brings back the name from the opening call. [Dar al-Awda, IV, p. 180](https://archive.org/details/BBib-Alex-02915/page/n375/mode/1up) · [Hindawi, p. 899](https://archive.org/details/alshawkeyat/page/n899/mode/1up)
 
-The two printings transmit the same diwan tradition. The page reproductions and the word-by-word output from `scripts/collate.py` are in `media/research/al-thalab-alladhi-inkhada/`. The studio captions are performance evidence. The glosses and bilingual commentary are editorial close readings of the cited text.
+The card at 2.2.4 reads «تُؤتى» from «آتى», to give. At 5.1.4 the everyday meaning of «زينة» is adornment. The dictionary glosses «يوم الزينة» as «يوم العيد». Here the fox imagines an occasion his guests can attend. At 8.2.3 «انخدع» names what happens to the person who is fooled. [Ahmad Mukhtar Umar, *معجم اللغة العربية المعاصرة*, I, p. 59](https://shamela.ws/book/29511/159) · [II, p. 1018](https://shamela.ws/book/29511/12329) · [I, p. 619](https://shamela.ws/book/29511/7066)
+
+Arslan discusses the light diction of Shawqi’s fables and quotes a *different* fox poem, the story set aboard Noah’s ship. [Arslan, §8](https://www.safahat.org/books/96809026/24/)
+
+The two printings transmit the same diwan tradition. The original collation used `scripts/collate.py` to compare them word by word. The studio captions are performance evidence. The glosses and bilingual commentary are editorial close readings of the cited text.
 
 ## Metre and rhyme
 
@@ -23,7 +27,7 @@ Sariʿ, with مستفعلن مستفعلن فاعلن as the underlying sequence
 
 ## Readings against the performance
 
-At 5.2 the Hindawi electronic text explicitly points «الديكَ». The Beirut page does not clearly mark a case ending there. The cock and the rabbit are the alternative subjects of «يحضرها», with the pronoun standing for the festivity. The performed half gives the nominative a 3.27-point advantage over the accusative. The free phoneme trace also gives /k u/ at 579.72–579.78 seconds before the onset of «أو», and a second /u/ after the b of «الأرنب» at 580.94. The coordinated noun supplies the other possible subject. The text and word card keep «الديكُ». At 7 the subject of the passive action is the visitor the villagers seized, and the dog gets him as a plaything. The 574–599-second window transcribes the full reception and the first warning.
+At 5.2 the Beirut printing has a ḍamma over the final kāf of «الديكُ» (IV, p. 180). Hindawi prints a fatḥa, «الديكَ» (p. 899), as in its electronic text. The cock and the rabbit are the alternative subjects of «يحضرها», with the pronoun standing for the festivity. The performed half gives the nominative a 3.27-point advantage over the accusative. The free phoneme trace also gives /k u/ at 579.72–579.78 seconds before the onset of «أو», and a second /u/ after the b of «الأرنب» at 580.94. The coordinated noun supplies the other possible subject. The text and word card keep «الديكُ». At 7 the subject of the passive action is the visitor the villagers seized, and the dog gets him as a plaything. The 574–599-second window transcribes the full reception and the first warning.
 
 Same-word-count alternatives were scored on the performed half with the repository’s `scripts/variants.py`. Times below are seconds in the full compilation. Equal scores can reflect identical romanisation.
 

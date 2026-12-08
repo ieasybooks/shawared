@@ -3,29 +3,29 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Have You Forsaken Me Along With Those Who Did?",
-  "intro": "Akhbar Abi al-Atahiya preserves this brief reproach to al-Fadl ibn al-Rabi'. Three verses place a friend's early assurances beside his conduct in adversity. The final line turns an abstract change of fortune into a choice of sides.",
+  "title": "Have You Too Turned Away from Me?",
+  "intro": "The Book of Songs relates that Abu al-Atahiya had fallen out of favour with the caliph Harun al-Rashid. He hoped al-Fadl ibn al-Rabi' would speak to the caliph on his behalf. When al-Fadl was slow to act, the poet wrote to him.",
   "abyat": {
     "1": {
       "translation": [
-        "Have you forsaken me along with those who did,",
-        "and made your cause a different one from mine?"
+        "Have you too turned away from me,",
+        "and made my troubles no concern of yours?"
       ],
-      "sharh": "The reproach is sharper because the two once seemed to have a common cause."
+      "sharh": "He had counted on al-Fadl to treat his troubles as his own."
     },
     "2": {
       "translation": [
-        "How often you once reassured me",
-        "against what I now see, with every hope."
+        "How often you reassured me,",
+        "giving me every hope I would be spared what I now face."
       ],
-      "sharh": "Past reassurance supplies the standard by which the present desertion is judged."
+      "sharh": "What al-Fadl once told him he need never fear is now happening to him."
     },
     "3": {
       "translation": [
         "Then when time turned against me,",
         "you took time's side."
       ],
-      "sharh": "The friend need say nothing against him. Simply siding with fortune is betrayal enough."
+      "sharh": "Time has become the poet's adversary. Just when he needs al-Fadl beside him, he finds him on time's side."
     }
   },
   "words": {
@@ -33,13 +33,19 @@
       "word": "أَجَفَوتَني",
       "head": "جَفا",
       "root": "ج ف و",
-      "meaning": "Turned away from a friend after former affection."
+      "meaning": "Turned away from someone once held dear."
     },
     "2.1.2": {
       "word": "أَمَّنتَني",
       "head": "أَمَّنَ",
       "root": "أ م ن",
-      "meaning": "You reassured me or gave me security."
+      "meaning": "You reassured me, put my fears to rest."
+    },
+    "2.2.4": {
+      "word": "الأَماني",
+      "head": "أُمنِيَّة",
+      "root": "م ن ي",
+      "meaning": "Hopes or wishes. One edition reads al-aman, “safety”. In that reading his friend gave him every assurance of safety."
     }
   }
 }

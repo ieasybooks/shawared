@@ -96,3 +96,13 @@ Scores are relative evidence, not probabilities. Close vowel scores remain quali
 ## Checks
 
 Sixteen individual bilingual explanations, 32 half-translations and 44 paired word notes with exact Arabic spans. The final audit checks release snapshots, text/manifest signatures, every aligned word, all 32 timeline occurrences, note spans and actual PCM equality for every narrow and widened excerpt. Content and house-style checks pass; audio publication is pending.
+
+## Editorial readings
+
+At 1 al-Barquqi reads «الوحي الكتابة» and «القشيب الجديد». Al-Suhayli allows wear or dirt in the writing surface, «إما من دنس وإما من قدم». At 3 al-Barquqi’s «خلقا أي بالياً» and «اليباب الذي ليس فيه أحد» give the remaining traces and the departed beloved. [Al-Barquqi, pp. 14–15](https://archive.org/details/3914pdf/page/n70/mode/1up) · [Ibn Hisham, I, p. 639 n. 3](https://shamela.ws/book/23833/662)
+
+At 4–7 the mourning speaker turns to what God granted at Badr. Arafat prints «حرارة الصدر» and «جنح الغروب». Al-Barquqi explains the army as like a mountain and the sunset variant as «حين تميل الشمس للغروب». At 9 his notes give the alternate dust reading in addition to the heat. [Arafat, I, p. 82](https://archive.org/details/diwan-hassan-ibn-thabit/page/n130/mode/1up) · [Al-Barquqi, pp. 15–16](https://archive.org/details/3914pdf/page/n72/mode/1up)
+
+At 10–11 the sira notes «الكعوب: عقد القناة» and «الصليب: الشديد». Al-Zabidi quotes «وكلّ مجرّب خاظي الكعوب» in خظو. The lexical gloss and real uncertainty in the performance remain on the card. [Taj al-ʿarus, XXXVII, p. 561](https://shamela.ws/book/7030/19872) · [Ibn Hisham, I, p. 640](https://shamela.ws/book/23833/663)
+
+At 12–16 Ibn Ishaq records «يا عتبة بن ربيعة، ويا شيبة بن ربيعة» and «ويا أبا جهل» in the address. The poem closes «فما نطقوا، ولو نطقوا لقالوا». The verse itself supplies the condition on the reply. [Ibn Hisham, I, pp. 639–640](https://shamela.ws/book/23833/662) · [Al-Barquqi, p. 17](https://archive.org/details/3914pdf/page/n73/mode/1up)

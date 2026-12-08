@@ -53,3 +53,11 @@ The final Cohere report compares 94 clips and marks 23, with 37 differences amon
 | 47.2 | قد فالغريبه | قد فالغريبة | Both put a boundary inside قذف and lose the interdental. The video prints the noun, and the visible gloss describes driving off a strange she-camel. Abu Ubayda's quotation independently gives «قذف الغريبة». These clips give little independent evidence for the dental articulation. |
 
 Editorial review complete.
+
+## Editorial readings
+
+At 1–2 al-Baghdadi locates Wasit across from al-Raqqa and explains the next plural as the river Balikh «وجمعه باعتبار أجزائه». The woman in the opening and the confederation al-Ribab in 24 retain their different first vowels. At 4 the primary gloss is «هفواتهن: جهلهن» and the last adjective describes the long cord. [Khizanat al-adab, VI, pp. 12–13](https://shamela.ws/book/12732/2412) · [Al-Sukkari, p. 84](https://archive.org/details/4054pdf/page/n85/mode/1up)
+
+At 25 al-Sukkari says «أحد بني كوز من ضبة» and calls Nadra «منصورة امرأة شقيق». Qabawa’s footnote gives the alternative «هي ابنة شقيق أخت عامر بن شقيق». At 35 the following page identifies the two men as «رجلان من قيس», and note 7 on p. 89 explains «قُتل ولم يثأروا به». [Al-Sukkari, p. 88](https://archive.org/details/4054pdf/page/n89/mode/1up) · [Pp. 89–90](https://archive.org/details/4054pdf/page/n90/mode/2up)
+
+At the close al-Sukkari glosses the water as «كثرته وصفوه». His passive «ترمى حميره عن الماء» matters for the insult. Jarir holds his animals back because they meet the fate of the unfamiliar she-camel driven away when she tries to drink. [Al-Sukkari, p. 92](https://archive.org/details/4054pdf/page/n93/mode/1up)

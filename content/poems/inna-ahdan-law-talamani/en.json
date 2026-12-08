@@ -3,7 +3,7 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "A poor keeping of faith, if you two only knew",
+  "title": "How poorly you keep faith, if you two only knew",
   "intro": "Abu Tammam welcomes Abu Sa'id Muhammad ibn Yusuf back from Mecca. A wakeful night and the first white streaks in his hair give way to lightning over Najd. The cloud turns out to be a man whose gifts reach tribe after tribe. The rest of the ode brings his fighting, his pilgrimage and the poet’s own long experience of his hospitality into the same portrait.",
   "abyat": {
     "1": {
@@ -18,7 +18,7 @@
         "I used to keep watch over full moons, until",
         "they left me. Now I spend my evenings watching stars."
       ],
-      "sharh": "The full moons had human faces, as the personal pronoun in “they left me” reveals. The same verb for watching now takes literal stars and records the length of his sleepless nights."
+      "sharh": "He once stayed awake gazing at faces as bright as full moons. Now that his loved ones are gone, he has only the stars to watch. Another reading has him watching over their curtained quarters before they left."
     },
     "3": {
       "translation": [
@@ -39,7 +39,7 @@
         "A flame at the partings of my hair has lodged",
         "a true bereavement in the very core of my heart."
       ],
-      "sharh": "The flame is a streak of white hair. Its little flare at the surface deposits the grief of a bereavement deep inside him, as if youth were a person he had lost."
+      "sharh": "The first streak of grey leaves him mourning his youth as if he had lost someone dear. Its brightness suggests a flame, or the splash of white found in a horse’s tail."
     },
     "6": {
       "translation": [
@@ -95,7 +95,7 @@
         "No youth will win distinction as his special share",
         "unless his bounty reaches everyone."
       ],
-      "sharh": "The honour goes to one person precisely because the giving reaches so many. The recording uses an adjective meaning all-embracing where both principal editions use a noun for universality."
+      "sharh": "Honour singles a man out because his generosity reaches everyone. What is his alone comes from what he has shared with others."
     },
     "14": {
       "translation": [
@@ -312,7 +312,7 @@
         "In open, sweet ground struck by rain,",
         "the fresh green meadow kept company with the clouds."
       ],
-      "sharh": "Meadow and cloud become convivial companions. After the war cloud’s strange rain, the ground takes natural rainfall again and answers it with green growth."
+      "sharh": "After the heat of battle comes a green meadow, with the rainclouds keeping it company. A second reading sets this scene on a showery morning."
     },
     "45": {
       "translation": [
@@ -333,7 +333,7 @@
         "If I did ask, I would be like someone who asks",
         "a man already standing to stand up."
       ],
-      "sharh": "The final comparison reduces a large claim about providence to an ordinary, visible action. Asking for more would be as redundant as asking someone on his feet to rise."
+      "sharh": "It sounds like asking someone already on his feet to stand up. Al-Tabrizi hears another sense of “stand” here. God already stands over his servants and cares for them, so asking him to see to the poet’s needs would be asking him to do what he has done through Abu Sa'id."
     }
   },
   "words": {
@@ -434,7 +434,7 @@
     "10.1.5": {
       "word": "صامِتِيّاً",
       "head": "صامِتِيّ",
-      "meaning": "Of the line of al-Samit, an ancestor of Muhammad ibn Yusuf al-Ta’i."
+      "meaning": "Of the line of al-Samit, an ancestor of Muhammad ibn Yusuf al-Ta'i."
     },
     "10.2.4": {
       "word": "وَالحُزوما",
@@ -466,7 +466,7 @@
       "word": "عَميما",
       "head": "عَميم",
       "root": "ع م م",
-      "meaning": "All-embracing. Both commentaries use an adverb here, “universally”."
+      "meaning": "All-embracing, reaching everyone."
     },
     "14.1.4": {
       "word": "نَفَحاتٌ",
@@ -739,7 +739,7 @@
     "42.2.3": {
       "word": "الإِثنَينِ",
       "head": "الإِثنَين",
-      "meaning": "Monday, with a pronounced initial glottal stop in the metre."
+      "meaning": "Monday."
     },
     "43.2.3": {
       "word": "الشّاهينِ",
@@ -750,7 +750,7 @@
       "word": "عَذاةٍ",
       "head": "عَذاة",
       "root": "ع ذ و",
-      "meaning": "Good, fertile ground. Both commentators record this reading beside their main text, which has “morning”."
+      "meaning": "A stretch of good soil far from water. The reading ghadah means “morning”."
     },
     "44.1.3": {
       "word": "مَهضوبَةٍ",
@@ -762,7 +762,7 @@
       "word": "ناضِرُ",
       "head": "ناضِر",
       "root": "ن ض ر",
-      "meaning": "Fresh and green, of the meadow. The reciter gives the middle consonant a z-like sound. Both editions spell it with the Arabic letter dad, as in the word for freshness."
+      "meaning": "Fresh green growth."
     },
     "45.1.4": {
       "word": "رِهاماً",
@@ -785,7 +785,7 @@
       "word": "يَقوما",
       "head": "قامَ",
       "root": "ق و م",
-      "meaning": "To rise or stand upright."
+      "meaning": "To stand up. With the preposition ala (على), the verb also means to take charge of something or look after someone. Al-Tabrizi takes it here as God caring for his servants."
     }
   }
 }

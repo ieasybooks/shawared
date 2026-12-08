@@ -3,7 +3,7 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Treat Sorrow with Golden Wine",
+  "title": "Treat Your Sorrows with Golden Wine",
   "intro": "Ibn al-Mu'tazz sets a golden wine against a pitch-black jar until it resembles Mars on a dark night. Pouring it brings the evening gathering into view, and evening shelters a pair of lovers. The stars return as eyes watching after the human lookout has fallen asleep.",
   "abyat": {
     "1": {
@@ -11,14 +11,14 @@
         "Treat sorrow with golden wine.",
         "Mix the fire of wine with the light of water."
       ],
-      "sharh": "The old word for wine is now used for coffee. Its colour makes fire the natural partner for the light of water."
+      "sharh": "Golden wine gleams like fire. As water is mixed into it, the poet sees light being poured into flame."
     },
     "2": {
       "translation": [
         "What has deceived you about its long years",
         "in the jar, a mere remnant of golden life?"
       ],
-      "sharh": "A jar shelters the faint remaining life the poet attributes to the wine."
+      "sharh": "The wine has grown so delicate with age that its golden colour seems the last flicker of its life. Here he asks what deceived his listeners. In al-Umari’s version he says directly how little the years have left."
     },
     "3": {
       "translation": [
@@ -39,7 +39,7 @@
         "and it blazed in the night of its pitch",
         "like Mars blazing in the dark,"
       ],
-      "sharh": "The jar's dark pitch supplies the night sky for a red planet inside it."
+      "sharh": "The black pitch inside the jar becomes a night sky, with the wine glowing like Mars. Al-Umari’s version pictures the wine blazing with its own fire."
     },
     "6": {
       "translation": [
@@ -50,15 +50,15 @@
     },
     "7": {
       "translation": [
-        "In place of a stamped seal of clay",
-        "an apple now sits on the mouth of every vessel."
+        "It exchanged a stamped seal of clay",
+        "for an apple on the lip of every vessel."
       ],
       "sharh": "One detail at the mouth of each vessel marks the change from cellar to banquet."
     },
     "8": {
       "translation": [
-        "Spare me talk of the morning draught.",
-        "Pass me the cup of wine each evening."
+        "Spare me talk of the morning draught. Pass me",
+        "a cup of wine each evening."
       ],
       "sharh": "The preference for evening moves the poem from the wine jar to a lovers' night."
     },
@@ -81,14 +81,14 @@
         "Then as morning rose they parted",
         "with sighs, regret and tears."
       ],
-      "sharh": "The list of sighs, regret and tears draws out the parting after the sudden arrival of light."
+      "sharh": "Dawn loosens their embrace. The parting takes as long as the sighs, regrets and tears that he counts out."
     },
     "12": {
       "translation": [
         "Nothing alarmed us under cover of dark",
         "except how the stars resembled watchers' eyes."
       ],
-      "sharh": "The real watcher slept. The lovers' own uneasiness filled the sky with watching eyes."
+      "sharh": "The human lookout is asleep. It is the lovers themselves who look up and see watchers’ eyes in the stars."
     }
   },
   "words": {
@@ -96,7 +96,7 @@
       "word": "بِقَهوَةٍ",
       "head": "قَهوَة",
       "root": "ق ه و",
-      "meaning": "Wine, the older sense of qahwa. Its golden colour and the mixing water are described here."
+      "meaning": "Wine. Qahwa had this meaning long before it came to mean coffee."
     },
     "1.2.3": {
       "word": "الرّاحِ",

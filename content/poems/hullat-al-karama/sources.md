@@ -74,3 +74,87 @@ The checks below use signed release `38e385c1675d1f65`. Cohere transcribed all 4
 | 182.2 | «رفعت» → «الرفعت» | «محمد رفعت من القاهرة واشتهر» | The Egyptian reciter named in the print is محمد رفعت. The broader sample restores that name exactly. Its local phone trace reaches r at 1301.96 and i at 1302.02 after the end of محمد. There is no separate article. The word comparison likewise favours the proper name. |
 | 194.2 | «شنقيط» → «شنقي طين» | «وأكرم بأهل الفضل من شنقيطي» | The author praises the people of شنقيط. The two original transcripts give the single place name, and the expanded excerpt also preserves the q and emphatic t together. The narrow model divides those sounds into three words. |
 | 197.2 | «ليله» → «ليلتي» | «يسرى عليه فجأة في ليلة لا شيء يمسه» | The wider excerpt and the source Cohere utterance give في ليلة, “in a single night”, as in the book. The narrow sample treats the case vowel of ليلة in connected delivery as a first-person suffix. There is no first-person possessor in the account. |
+
+### Verses 1–7 and framing
+
+In the signed preface al-Mutayri writes «انتخبت أبياتها من نظمي الكبير في الأمة المحمدية». His subject in verse 5 is Muhammad’s community. On the same page the report of Abu Hurayra gives the title image, «فيلبس حلة الكرامة». Printed p. 9 moves from «انتخبتها» at 4 to «من نظمي الكبير» at 5.
+
+[Author’s booklet, p. 7](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=6) · [Author’s booklet, p. 9](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=8) · [Al-Tirmidhi, report 2915](https://sunnah.com/tirmidhi:2915)
+
+### Verses 8–19
+
+On p. 10 the books appear in succession, «صحف إبراهيم», «التوراة», «الزبور», «الإنجيل» and «القرآن». At 17 «حتى الروم والإشمام» includes an almost inaudible vowel and a silent indication of it. At 19 «إلى أمد … إلى الأبد» presents the poet’s view of the duration of their laws.
+
+[Author’s booklet, p. 10](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=9)
+
+### Verses 20–27
+
+The page heads the passage «عجز الخلق عن سورة من مثله». «بل الوليد مدح البيانا» introduces the reported words of al-Walid ibn al-Mughira. Their sweetness and sheen turn into «لمثمر أعلاه / ومغدق أسفله».
+
+[Author’s booklet, p. 11](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=10)
+
+### Verses 28–45
+
+P. 12 sets «بمعنى النفي … أو للنهي» beside the passage about the hidden book (Quran 56:77–79). It gives both stages of descent and both kinds of collecting, «بحفظ الصدر … بخط السطر». On p. 13 the footnote explains the writing materials and verses 40–42 qualify the explanation of the seven ahruf.
+
+[Author’s booklet, p. 12](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=11) · [Author’s booklet, p. 13](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=12)
+
+### Verses 46–57
+
+P. 14 gives both motives explicitly, «جمع أبي بكر لحفظ الذكر / وجمع عثمان لحسم الأمر». In al-Bukhari 4986 Zayd reports «فتتبعت القرآن أجمعه» and the sheets passed from Abu Bakr to Umar and then Hafsa. In 4987 Uthman asks Hafsa for the sheets to make copies. The verse also describes dispatching a reciter with each copy.
+
+[Author’s booklet, p. 14](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=13) · [Zayd’s account, al-Bukhari 4986](https://sunnah.com/bukhari:4986) · [Account of copying, al-Bukhari 4987](https://sunnah.com/bukhari:4987)
+
+### Verses 58–69
+
+On p. 15 «من في الرسول … مواجهة» makes the companions hear from the Prophet’s own lips. «بختمة عرضاً» places the pupil before a teacher, and «بالنص تفصيلاً على ما حازه» limits the authorisation to what the learner has actually acquired.
+
+[Author’s booklet, p. 15](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=14)
+
+### Verses 70–106
+
+The author’s heading on p. 16 is «خدمة تفسيره وما يتصل به». Verses 75–77 distinguish accepting, rejecting and simply recounting earlier reports. Page 17 separates words that look alike from «ما على الفهوم اشتبها». P. 18 closes with the poet’s theological objections. The second verb at 104 is causative, «فشكّكوا», whereas the first half is passive.
+
+[Author’s booklet, p. 16](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=15) · [Author’s booklet, p. 17](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=16) · [Author’s booklet, p. 18](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=17)
+
+### Verses 107–111
+
+The heading is «فتنة القول بخلق القرآن». The sequence names al-Ma’mun at 107, Ibn Abi Du’ad at 108, Ahmad at 109 and al-Mutawakkil at 110. «ألزم الناس بقول الخلق» makes the disputed formula an imposed profession. «بوأد الفتنة» gives the poet’s closing image.
+
+[Author’s booklet, p. 19](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=18)
+
+### Verses 112–120
+
+P. 20 distinguishes the inherited «رسم الصحب» from «الشكل والإعجام» supplied to make reading clearer. It passes through «للورد والختمة والقيام» to the verse divisions and the decorating of the binding, «تزيين جلد المصحف».
+
+[Author’s booklet, p. 20](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=19)
+
+### Verses 121–133
+
+P. 21 heads this «خدمة تجويده». It distinguishes individual points of articulation from «ما لدى التركيب» and sets «بالحدر دون هدر» over against تدْوير, the intermediate pace. The plain dal in هدر is visible beside الحدر on the same line. At 132–133 it names the Jazariyya and Tuhfat al-Atfal.
+
+[Author’s booklet, p. 21](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=20)
+
+### Verses 134–157
+
+P. 22 gives recognition, transmission, rasm and Arabic usage in 134–136. It names Ibn Mujahid’s «السبعة» and distinguishes a reader, transmitter, and route. P. 23 names «الدرة المضية» and three augmenting the seven. At 157 a different ten, Ibn Ghazi’s ten routes of Nafiʿ, closes the chapter.
+
+[Author’s booklet, p. 22](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=21) · [Author’s booklet, p. 23](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=22)
+
+### Verses 158–162
+
+At p. 24 «بنسبة الطرق إلى أصحابها» supplies the test for combinations, and the author’s note quotes Ibn al-Jazari on assigning each form to a route. The last line gives the scope of the exception, «في جائز الخلاف لا الرواية».
+
+[Author’s booklet, p. 24](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=23)
+
+### Verses 163–195
+
+P. 25 brings the reader to «تقنيات العصر في الجيوب» and a text read by «أنامل الكفوف». At 182 the reference is to Muhammad Rifʿat’s opening recitation for Egyptian radio. P. 26 n. 1 explains Moroccan use of the Uthmanic spelling on writing boards. P. 27 n. 1 illustrates «يخمّسون» with five thousand or five hundred repetitions. It calls this a figure for abundant repetition, «كناية عن كثرة التكرار».
+
+[Author’s booklet, p. 25](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=24) · [Author’s booklet, p. 26](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=25) · [Author’s booklet, p. 27](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=26)
+
+### Verses 196–200
+
+The last page sets «لا شيء يبقى منه في الصدور» against «يمحى من السطور». The last request is collective, «وخصّنا اللهم … أهل القرآن», and returns to the robe of honour of verse 7.
+
+[Author’s booklet, p. 28](https://books.quranonlinelibrary.com/books/5970/Halat-alkaramat-manzumat-fi-marahil-aleinayat-bialquran-alkarim-mundh-nuzulih-iilaa-rafeih-qabl-yawm-alqiama.pdf#page=27)

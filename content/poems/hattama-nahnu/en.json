@@ -3,8 +3,8 @@
   "source": {
     "name": "Al-Wahidi and Mu'jiz Ahmad"
   },
-  "title": "How long must we travel with stars through the darkness",
-  "intro": "Al-Wahidi dates this ode to 9 Sha'ban 352 AH (963 CE), after al-Mutanabbi left Baghdad; Mu'jiz Ahmad records its delivery in Kufa. Looking back on his departure from Egypt, the poet mourns Abu Shuja Fatik and contrasts that lost generosity with his disappointment in other patrons. An exhausting journey and its daring companions lead to a dialogue between the poet and his pens, then to reflections on distrust, endurance and time. Osama al-Nahari performs all thirty-nine bayts in the commentaries’ order, with the recorded variants explained in the notes.",
+  "title": "How Long Must We Travel with the Stars through the Dark?",
+  "intro": "Travelling through the night, al-Mutanabbi watches the stars keep pace. They have no feet to tire and no eyelids to ache for sleep. He drives his hungry camels past green pasture in search of a generous host, only to remember the man whose door he can no longer seek, Abu Shuja Fatik. He recited the poem in Kufa in 352 AH (963 CE), looking back on his journey from Egypt.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "They have no eyelids through which to feel",
         "the sleeplessness of a stranger who spends the night awake."
       ],
-      "sharh": "The stars have neither weary feet nor sleepless eyes. The stranger is the speaker, though the description embraces any traveller kept awake far from home."
+      "sharh": "The traveller far from home has eyelids that ache for sleep. The star keeping him company all night has none."
     },
     "3": {
       "translation": [
@@ -67,7 +67,7 @@
         "Among young men who stake their lives and accept",
         "what those lives meet as gamblers accept the arrows."
       ],
-      "sharh": "His companions accept danger as players accept the outcome of a draw. The feminine plural in ‘what they meet’ refers back to their lives, rather than changing the speaker to ‘we’."
+      "sharh": "The young men stake their lives on the journey. They accept whatever happens to them as gamblers accept the share they draw."
     },
     "10": {
       "translation": [
@@ -109,7 +109,7 @@
         "The camels hurry us along, their lips white,",
         "their footpads green among raghl and yanam."
       ],
-      "sharh": "Their feet are stained by the plants they cross, while their mouths remain white. Al-Wahidi explains the whiteness as foam; both commentaries also connect it with being kept from grazing. The spoken vowel behind the transcribers’ alternative spelling is discussed in the word note."
+      "sharh": "The camels brush green plants with their feet as they hurry on. Al-Wahidi pictures white foam on their lips. Another explanation is that the riders never let them stop and crop the greenery."
     },
     "16": {
       "translation": [
@@ -151,7 +151,7 @@
         "I keep making my camels laugh whenever they see",
         "those for whom their footpads have been dyed with blood."
       ],
-      "sharh": "The camels would laugh at the paltry patrons for whose sake their feet have bled. ‘For whom’ supplies the relationship compressed in the Arabic: the blood comes from the journey, not from killing those patrons."
+      "sharh": "The journey has made the camels’ feet bleed. The poet imagines them laughing when they see the sorry hosts for whom they have come so far."
     },
     "22": {
       "translation": [
@@ -179,14 +179,14 @@
         "You have made me hear; your advice is my cure.",
         "If I neglect it, poor understanding is my disease."
       ],
-      "sharh": "He answers the pens as a single feminine addressee, the normal agreement for this non-human plural. The medical language turns acceptance of their advice into a cure, and neglect into a failure of understanding."
+      "sharh": "He tells his pens their advice is the cure he needed. If he knows the cure and still ignores it, the fault lies in his own understanding."
     },
     "26": {
       "translation": [
         "Whoever seeks his need through anything but an Indian blade",
         "answers every “Have you?” with “I have not.”"
       ],
-      "sharh": "The compressed exchange is ‘Have you obtained what you sought?’—‘I have not obtained it.’ Al-Wahidi defends this construction against a critic who mistook it for an incorrect substitution of one negative particle for another."
+      "sharh": "People will ask whether he got what he wanted, and he will have to say he did not. The speaker imagines how that same short exchange would sound every time."
     },
     "27": {
       "translation": [
@@ -242,7 +242,7 @@
         "Keep an inward caution towards other people;",
         "let no smiling mouth of theirs deceive you."
       ],
-      "sharh": "The speaker recommends caution that remains unannounced, because a friendly expression may conceal hostility. The performed ‘keep inward’ conveys the same guardedness as ‘conceal’, the wording in both commentaries and the video card."
+      "sharh": "Keep your misgivings to yourself, he says. Someone who smiles at you may be hiding what they really think."
     },
     "35": {
       "translation": [
@@ -436,7 +436,7 @@
       "word": "لَقينَ",
       "head": "لَقِيَ",
       "root": "ل ق ي",
-      "meaning": "Met or encountered. The subject is ‘their lives’, a feminine plural in the transmitted wording. Some transcriptions write ‘we met’; the sustained final vowel alone cannot establish that change."
+      "meaning": "What their lives encountered. He has just said that his companions have put their lives at risk."
     },
     "9.2.4": {
       "word": "الأَيسارِ",
@@ -505,7 +505,7 @@
     "13.2.2-3": {
       "word": "طيبِهِنَّ بِهِ",
       "head": "طيب النَّفس",
-      "meaning": "‘Contentment of soul’: their ease in battle. The joined consonants of taybihinna bihi are misdivided in some clip transcriptions; both words remain present."
+      "meaning": "The ease they feel even in battle."
     },
     "13.2.5-6": {
       "word": "الأَشهُرِ الحُرُمِ",
@@ -540,7 +540,7 @@
       "word": "بيضاً",
       "head": "بيض",
       "root": "ب ي ض",
-      "meaning": "White, explained as foam or as mouths kept from grazing. Both commentaries and the card retain the y. Transcribers write buddan, but the independent phone trace has an i vowel; the fixed-window scores do not decisively distinguish the readings."
+      "meaning": "White. The whiteness may be foam, or the lips may show no green because the camels cannot stop to graze. The length of the vowel is hard to distinguish here."
     },
     "15.1.5": {
       "word": "مَشافِرُها",
@@ -627,7 +627,7 @@
       "word": "عَدِمتُهُ",
       "head": "عَدِمَ",
       "root": "ع د م",
-      "meaning": "Lost or was deprived of. The commentaries and card read adamtu-hu; some clips substitute ‘I knew him’, but the independent consonant trace supports d."
+      "meaning": "I lost him. The person he misses is Fatik."
     },
     "21.2.3": {
       "word": "اِختَضَبَت",
@@ -645,7 +645,7 @@
       "word": "أُسيرُها",
       "head": "أَسارَ",
       "root": "س ي ر",
-      "meaning": "Drove or set in motion. The commentaries also allow asiruha, ‘I travel on them’; the recorded initial vowel favours usiruha, though the score gap is small."
+      "meaning": "I drive my camels. Another reading means “I ride on them”. The opening vowel is hard to distinguish."
     },
     "22.2.4-5": {
       "word": "عِفَّةَ الصَّنَمِ",
@@ -772,7 +772,7 @@
       "word": "تُضمِرُهُ",
       "head": "أَضمَرَ",
       "root": "ض م ر",
-      "meaning": "Kept concealed within. The performance has this verb where both commentaries and the card have ‘conceal it’; both readings describe hidden caution."
+      "meaning": "You keep it hidden inside. Another wording has “conceal it”."
     },
     "34.2.4": {
       "word": "ثَغرٌ",

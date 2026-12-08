@@ -20,3 +20,11 @@ Al-Murtada quotes this three-verse passage in his Amali, I, 139. Shawqi Dayf's a
 3 distinct verse pairs and 6 timed half-verse occurrences. The first cue begins at 0.34 s and the last ends at 35.82 s of the 38.35 s master.
 
 Every final half was transcribed separately and compared with its Arabic text. 6 clips, 0 with differences, 0 of 32 words differ (0.0%). 2 wider clips were transcribed with both Cohere and Audar. The full source was transcribed with Cohere and the complete master with Audar.
+
+### Bilingual review, verses 1–3
+
+The variation extends across two verses. Dayf p. 135 gives «وقصّر علمي» and «وعلمي مقصّر». Al-Murtada I, p. 139 has «وغيّب عنّي» and «وعلمي مبصر». The speaker’s understanding is limited in the first version and clear-sighted in the second. The Arabic passive «فأُصرف» supplies no agent.
+
+[Dayf, p. 135](https://shamela.ws/book/8666/145) · [Al-Murtada I, p. 139](https://shamela.ws/book/20937/168)
+
+The opening title now includes «غير مخيّر», present in both witnesses. [Dayf, p. 135](https://shamela.ws/book/8666/145) · [Al-Murtada I, p. 139](https://shamela.ws/book/20937/168)

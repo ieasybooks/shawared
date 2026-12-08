@@ -4,7 +4,7 @@
     "name": "Al-Tabrizi and al-Suli"
   },
   "title": "Tears answer grief's summons, pouring down",
-  "intro": "Abu Tammam mourns Idris ibn Badr al-Shami al-Qurashi, the name given in al-Tabrizi's heading. The elegy moves from a world overturned by death to the grief of dependants and kinsmen, then imagines Generosity itself walking behind the bier and praying over him. Al-Tabrizi explains its five funeral takbirs as an adoption of the dead man's Shi'i practice. Recollections of protection, bounty and courage lead back to the obligation to grieve. Osama al-Nahari performs all thirty-one bayts; the notes distinguish textual variants from sounds the acoustic evidence cannot securely settle.",
+  "intro": "Abu Tammam mourns Idris ibn Badr al-Shami al-Qurashi. The poor have lost the man who looked after them. Among those following his bier, the poet imagines he can see Generosity itself, limping with grief. Even its prayer is a last act of loyalty. It says “God is greatest” five times, following Idris’s own practice.",
   "abyat": {
     "1": {
       "translation": [
@@ -53,7 +53,7 @@
         "Sorrows now, with no kindness intended,",
         "greet us askance, while high aspirations take their leave."
       ],
-      "sharh": "Sorrows arrive as hostile visitors while noble aspirations depart. The gestures of greeting and farewell make bereavement a reversal of the household's former welcome."
+      "sharh": "Sorrow comes to greet them with a hostile glance as all they honoured in Idris takes its leave. Another reading gives that sidelong look to the departing virtues."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "Wounded hearts now, from their inward anguish,",
         "endure summer heat, while tear ducts receive spring rain."
       ],
-      "sharh": "Grief gives the body two seasons at once: summer's heat in the heart and spring's rainfall in the eyes. The abundance of tears does not cool the inward wound."
+      "sharh": "Grief gives them two seasons at once. Summer burns in their wounded hearts while spring rain pours from their eyes. The summer image can also mean a fall of hot rain."
     },
     "10": {
       "translation": [
@@ -95,7 +95,7 @@
         "Idris has a day whose memory still brings",
         "tears that branch out, however you calm them."
       ],
-      "sharh": "The memory of the day renews tears that spread like restless branches. This follows the performed r-reading; the alternative with z makes the tears take fright instead."
+      "sharh": "At the memory of Idris’s death, tears run down in branching paths. Trying to still them only sets them moving again. In another reading, the tears start up as if in fright."
     },
     "14": {
       "translation": [
@@ -137,7 +137,7 @@
         "Nor its five proclamations of God's greatness over him, aloud,",
         "though those praying made four."
       ],
-      "sharh": "The subject remains the personified Generosity. Al-Tabrizi explains its five funeral takbirs as loyalty to Idris's Shi'i practice, contrasting them with the four voiced by the other mourners."
+      "sharh": "Generosity says “God is greatest” five times over Idris, while the mourners say it four times. Al-Tabrizi explains the fifth by saying that Idris was Shi'i. Even at the grave, Generosity follows his practice."
     },
     "20": {
       "translation": [
@@ -186,7 +186,7 @@
         "The seeker's wish brings Generosity before you;",
         "it pleads for gifts vast as plains, and is heard."
       ],
-      "sharh": "A petitioner's wish summons Generosity as an intercessor. It asks for a gift as extensive as open country, and the patron grants its request."
+      "sharh": "A petitioner’s hope brings Generosity itself before Idris to plead his case. It asks for a gift as vast as a plain, and Idris grants it."
     },
     "27": {
       "translation": [
@@ -235,19 +235,19 @@
       "word": "هُمَّعُ",
       "head": "هُمَّع",
       "root": "ه م ع",
-      "meaning": "Flowing copiously; plural of hami'. Some transcriptions incorrectly divide the word into two."
+      "meaning": "Pouring down in abundance, said of tears."
     },
     "1.2.1": {
       "word": "تَوَصَّلُ",
       "head": "تَوَصَّل",
       "root": "و ص ل",
-      "meaning": "To continue without a break. Here the opening ta of tatawassalu is omitted; the printed and acoustic evidence supports an initial a-vowel."
+      "meaning": "Flow on without a break."
     },
     "1.2.5": {
       "word": "تَقَطَّعُ",
       "head": "تَقَطَّع",
       "root": "ق ط ع",
-      "meaning": "To break apart: the hearts break with grief while the tears flow continuously."
+      "meaning": "Break apart with grief."
     },
     "2.1.1": {
       "word": "عَفاءٌ",
@@ -259,13 +259,13 @@
       "word": "اِبتَدَت",
       "head": "اِبتَدى",
       "root": "ب د أ",
-      "meaning": "To begin; the hamza of ibtada'a is softened in the form used by both editions and the performance."
+      "meaning": "Began."
     },
     "3.1.4": {
       "word": "لَخِلتُها",
       "head": "خالَ",
       "root": "خ ي ل",
-      "meaning": "To suppose. The performance and al-Tabrizi include an emphatic la before the verb, absent from the inspected al-Suli main text."
+      "meaning": "I would surely have thought it."
     },
     "3.2.1": {
       "word": "سَتُثني",
@@ -293,7 +293,7 @@
       "word": "أَضيَعُ",
       "head": "أَضيَع",
       "root": "ض ي ع",
-      "meaning": "More lost or misguided. The lengthened rhyme vowel does not add the h-pronoun suggested by some transcripts."
+      "meaning": "Still further astray in judging things."
     },
     "6.1.1": {
       "word": "وَغودِرَ",
@@ -358,7 +358,7 @@
       "word": "تُقاظُ",
       "head": "قاظَ",
       "root": "ق ي ظ",
-      "meaning": "To undergo summer heat. Transcripts spell a dad, while the phone trace gives an interdental sound; the editions, card and seasonal image support za. The consonant is not acoustically certain."
+      "meaning": "Undergo the heat of summer, or receive its hot rain."
     },
     "9.2.3": {
       "word": "المَدامِعَ",
@@ -370,13 +370,13 @@
       "word": "تُربَعُ",
       "head": "رُبِعَ",
       "root": "ر ب ع",
-      "meaning": "To receive spring rain, here an abundance of tears. The retained passive has a; al-Tabrizi's apparatus records an i-vowel variant."
+      "meaning": "Receive spring rain, here the flood of tears."
     },
     "10.1.2": {
       "word": "حَفِظنَ",
       "head": "حَفِظَ",
       "root": "ح ف ظ",
-      "meaning": "To keep watch. The feminine plural refers to the eyes; it is not the first-person plural suggested by some transcripts."
+      "meaning": "The eyes kept watch through the night."
     },
     "10.1.5": {
       "word": "مُجَرَّماً",
@@ -388,7 +388,7 @@
       "word": "وَأَعطَينَهُ",
       "head": "أَعطى",
       "root": "ع ط و",
-      "meaning": "To give; the pronoun refers to the night, filled by the eyes with tears. The performance supports this against the recorded textual variant “and gave you”."
+      "meaning": "The eyes gave their tears to the night. Another reading has them give the tears to Idris."
     },
     "11.1.4-5": {
       "word": "لابِسُ الصَّبرِ",
@@ -423,7 +423,7 @@
       "word": "تَتَفَرَّعُ",
       "head": "تَفَرَّع",
       "root": "ف ر ع",
-      "meaning": "To branch or spread like moving boughs. The performance and card have r, also discussed in both editions' apparatus; al-Tabrizi's main text has z, making the tears take fright."
+      "meaning": "Branch out. In another reading the tears start up in fright."
     },
     "14.1.2": {
       "word": "نَضا",
@@ -445,12 +445,12 @@
     "15.2.1": {
       "word": "دَرى",
       "root": "د ر ي",
-      "meaning": "To know. The tears' knowledge contrasts with their owner's confusion. The performance supports d; both editions record a dh-variant."
+      "meaning": "Knew. The tears seem to know their way down the poor man’s cheek. In the reading dhara dam'ahu (ذَرى دمعَه), it is the poor man who sheds his tears."
     },
     "16.1.3": {
       "word": "الغالِبِيّينَ",
       "head": "الغالِبِيّون",
-      "meaning": "The descendants of Ghalib ibn Fihr, an ancestor of Quraysh. Al-Tabrizi prints the nisba syllable required by the metre; the transcriptions shorten it, and the phone trace does not securely resolve its length."
+      "meaning": "The descendants of Ghalib ibn Fihr, an ancestor of Quraysh."
     },
     "16.2.3": {
       "word": "الغالِبِيّينَ",
@@ -466,7 +466,7 @@
     "17.2.1-2": {
       "word": "قُرَيشٌ قُرَيشٌ",
       "head": "قُرَيش",
-      "meaning": "Quraysh, repeated in the performance and al-Tabrizi to identify the present mourners with the tribe at Qusayy's death. The inspected al-Suli main text prints the name once."
+      "meaning": "Quraysh around Idris’s bier recalls Quraysh mourning its ancestor Qusayy."
     },
     "17.2.5": {
       "word": "المُجَمِّعُ",
@@ -489,7 +489,7 @@
       "word": "وَيَظلَعُ",
       "head": "ظَلَعَ",
       "root": "ظ ل ع",
-      "meaning": "To limp. Some transcripts use dad; the editions, card and widened transcript support za, while the acoustic comparison remains inconclusive."
+      "meaning": "Limps."
     },
     "19.1.1-2": {
       "word": "وَتَكبيرَهُ خَمساً",
@@ -538,7 +538,7 @@
       "word": "آمالِنا",
       "head": "أَمَل",
       "root": "أ م ل",
-      "meaning": "A hope. The performance supports “our hopes”; the apparatus also records “our days” and “our wealth”."
+      "meaning": "Our hopes. Other readings have “our days” or “our wealth”."
     },
     "23.2.2": {
       "word": "العِرضِ",
@@ -602,7 +602,7 @@
     "26.1.3-4": {
       "word": "تُحضِرُكَ النَّدى",
       "head": "أَحضَر النَّدى",
-      "meaning": "To bring Generosity before the patron. The two transcribers incorrectly split the final k-pronoun off as the beginning of “like dew”."
+      "meaning": "Brings Generosity to you to plead a petitioner’s case."
     },
     "26.2.4": {
       "word": "المَلا",
@@ -671,7 +671,7 @@
       "word": "يُمسِ",
       "head": "أَمسى",
       "root": "م س و",
-      "meaning": "To become or find oneself in a state. The performance and al-Tabrizi have “lam yumsi”; the inspected al-Suli print reads “lam yuhiss”."
+      "meaning": "Be or become. A second reading means “did not feel”."
     },
     "31.1.6": {
       "word": "مُفَجَّعاً",
@@ -683,13 +683,13 @@
       "word": "بِمَجلودِهِ",
       "head": "مَجلود",
       "root": "ج ل د",
-      "meaning": "Fortitude that prevents its possessor from grieving. The performed h-ending agrees with al-Tabrizi; al-Suli prints “bi-majluda” and explains majluda as a noun for endurance."
+      "meaning": "Through his fortitude in the face of loss."
     },
     "31.2.3": {
       "word": "عَقلِهِ",
       "head": "عَقل",
       "root": "ع ق ل",
-      "meaning": "Reason or judgement. One cropped transcript gives an r, but widened Audar and both editions support the l of “reason”; the unprompted phone trace is inconclusive."
+      "meaning": "His power of judgement."
     }
   }
 }

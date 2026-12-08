@@ -35,3 +35,7 @@ Every final half was transcribed separately and compared with its Arabic text. 2
 | Half | Difference in the isolated clip | Evidence for the reading |
 | --- | --- | --- |
 | 5.2 | «اسد الفلا» → «اسدل فلا» | The consonants agree after rejoining differently divided words. |
+
+## The changing names and the visitor
+
+«يا ابن زبيبة ... يا ابن الأطايب» (Tammas p. 81) gives a different address in peace and in war. The last wish is for «خيالاً منك ... طارقاً», an image of Abla visiting at night. The same page glosses «تطرح» with «ترميه وتبعده وتهجره». [Tammas, pp. 80–81](https://www.bookleaks.com/files/ketab/ketab2/217.pdf#page=80)

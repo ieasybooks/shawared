@@ -123,3 +123,9 @@ Scores are comparative, not probabilities. Ordinary candidates have equal word c
 ## Release checks
 
 Twenty-four individual Arabic and English explanations, 48 half-translations, 66 paired word notes with exact spans, and a new bilingual poet profile. The local final audit checks current text/manifest signatures, saved snapshots, every timeline address, every aligned word, all note spans, and byte equality of all 48 narrow and 48 widened clips with the app master. House-style and scoped content checks pass; audio publication remains pending.
+
+## Editorial reading
+
+Al-Ayni reports the journey («فبلغه أنها مريضة فترك ميرته وكر نحوها»). The Khalidis introduce their selection under al-Awwam’s name and print «أرى الأرض تطوى لي». Al-Murtada transmits the central passage under al-Husayn ibn Mutayr and explains the self-sustaining fire at 9 («لكانت كافية»), the hands («من الخضاب») and the colour at the throat («من الطيب», with jewellery in the apparatus). Al-Marzuqi describes the ground still wet from the previous rain at 11 («ولما تقدمه عهد باق لم يذهب») and the fresh brightness of the flowers at 16. [Al-Ayni II, p. 902](https://shamela.ws/book/16714/880) · [Al-Khalidis, electronic pp. 53–54](https://shamela.ws/book/10806/40) · [Al-Murtada I, pp. 434–435](https://shamela.ws/book/20937/463) · [Al-Marzuqi, pp. 861–862](https://shamela.ws/book/26536/838)
+
+Al-Hamasa al-basriyya, pp. 1198–1199, has «لتصرّمت» in its fire verse. Its gloss of the calamity at 19 is «تذهل الأم عن ولدها فلا تناديه», and its last verse gives the thumam stalk. The text uses the already documented sung readings. The old auditory ambiguity between child and father at 19.2 remains on its card. [pp. 1198–1199](https://archive.org/details/20240828_20240828_0618/page/n1197/mode/1up)

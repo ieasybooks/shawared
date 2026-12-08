@@ -77,3 +77,15 @@ A second reader checked the text against al-Qasim, al-Daya (his page images) and
 - **Notes:** eleven added (13.2, 18.2, 31.1, 41.1, 49.2, 58.2, 63.1, 72.2, 101.1, 109.2, 112.1); Abu Bakr's identity given both ways; imperative heads in their plain form; initial ʿayn dropped in six romanizations.
 - **Intro:** al-Himyari quoted exactly, al-Ethiopi named for "his son", both intros cut to five sentences.
 - **Poet:** the nisba no longer put down to the exile; the Sanhaja's rising against the vizier added from al-A'lam.
+
+### The answer Abu Bakr is asked to give, 61–85
+
+The opening «وقل لي يا نصيح» and the call «أبا بكر» after the reply are in al-Daya pp. 31 and 33. His prefatory outline, p. 23, alternatively has the poet make himself an example at his 66–69 and then return to addressing Abu Bakr. At our 66 al-Ethiopi IV, p. 560, explains «الدفر: النتن». At 76 and 78 al-Daya p. 32 compares the light scales with Quran 101:8–9 and gives «من خبط الناقة التي ضعف بصرها». [Al-Daya](https://archive.org/details/menhagmuslim-book-5312-0e852aad05eb/page/n31/mode/1up) · [Al-Ethiopi](https://shamela.ws/book/17132/2210)
+
+### The elder’s acknowledgment and final count, 86–113
+
+Al-Daya pp. 33–35 prints «أبا بكر كشفت أقل عيبي». His p. 34 explains the Samaritan through Quran 20:97, «أن تقول لا مساس», and p. 35 gives the count of 106 plus six. Al-Qasim ends at 112 (p. 53). Al-Ethiopi, IV, p. 562, prints «تسعاً» and the separate blessing which follows the count in the performance. [Al-Daya](https://archive.org/details/menhagmuslim-book-5312-0e852aad05eb/page/n33/mode/1up) · [Al-Qasim](https://shamela.ws/book/573/45) · [Al-Ethiopi](https://shamela.ws/book/17132/2212)
+
+### The teacher’s invitation, 1–60
+
+Al-Daya pp. 23 and 25, n. 6, presents the addressee as a critic of the poet and says «لم أهتد إليه يقيناً». Al-Ethiopi IV, p. 557, calls him «ولده المدعو أبا بكر». At 12 al-Daya p. 25 gives «خفيف الحمل يوجد حيث كنتا». At 20–21 p. 26 contrasts «علمت فهل عملتا» and «رأس العلم» with «رأستا». His note to his 56 (here 55), p. 30, defines «غلق الرهن» as the lender acquiring it if it is not redeemed on time. [Al-Daya, pp. 23–30](https://archive.org/details/menhagmuslim-book-5312-0e852aad05eb/page/n23/mode/1up) · [Al-Qasim](https://shamela.ws/book/573/27) · [Al-Ethiopi](https://shamela.ws/book/17132/2207)

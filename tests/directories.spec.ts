@@ -155,11 +155,11 @@ test("the poem opens its rhyme and meter, and both indexes sort", async ({ page,
     await expect(page.getByRole("navigation").getByRole("link", { name: "Rhymes", exact: true })).toHaveAttribute("aria-current", "page");
   }
   await page.goto("/en/poems/aya-umma-al-asir");
-  await page.getByRole("link", { name: "Meter: al-Wāfir", exact: true }).click();
+  await page.getByRole("link", { name: "Metre: al-Wafir", exact: true }).click();
   if (info.project.name === "desktop") {
-    await expect(page.getByRole("link", { name: "All meters" })).toBeHidden();
-    await page.getByRole("navigation").getByRole("link", { name: "Meters", exact: true }).click();
-  } else await page.getByRole("link", { name: "All meters" }).click();
+    await expect(page.getByRole("link", { name: "All metres" })).toBeHidden();
+    await page.getByRole("navigation").getByRole("link", { name: "Metres", exact: true }).click();
+  } else await page.getByRole("link", { name: "All metres" }).click();
   const meters = page.locator('a[href^="/en/meters/"]').filter({ visible: true });
   await expect(meters.first()).toContainText(Math.max(...Object.values(c.meters)) + " poems");
   await page.getByRole("button", { name: "By poem count" }).click();

@@ -44,3 +44,9 @@ Release `2293e01045c89cd93acc6c96d6e030a722813afc7041ccff119c43ba901afd39`. **18
 | 9.2 | صليل البيض يقدع بالذكور | من صليل البيض يقدع بالذكور | Extra consonant check. Both clipped outputs retain يقدع; the wider prefix is the preceding حجر tail. |
 
 Nine individual explanations in each language, eighteen English half-translations and **28 paired exact-span word notes** were checked. Content, card-span, alignment and typesetting checks pass; the two rendered proofs were inspected without wraps or collisions. Notices concern conventional بنَ and the audio upload pending the batch export. Local research, collation, cards and acoustic evidence remain under `media/research/a-laylatana/` and `media/work/YFzjMEqeW6U/`.
+
+## Editorial reading, verses 1–9
+
+Shakir and Harun quote al-Qali’s account of the taunt «إنما أنت زير نساء» and supply the missing «أنا» in 3. Kulayb is the one who would hear. Al-Muhalhil answers to his old name, and the conditional finds its answer in «لقرّ» in 4. The first note glosses «أنيري» as «أسفري عن صبحك». On the short night the editors cite «فقد أبكى على السرور، لأنها قصيرة». Their citation of a thirty-verse recension also distinguishes the anthology selection from the longer ode. [Al-Asma'iyyat, no. 53, p. 154](https://archive.org/details/Alasmaeyat/page/n151/mode/1up)
+
+Verse 5 has «تركتُ» and 6 has «تركنا». The gloss on the saffron in the perfume and the collective sense of «القشعمان» both stand on the same page. On al-Sha'thamayn the editors report al-Qali’s place-name and al-Bakri’s two men. In 9 the note gives «يقدع، بالدال: أي يضرب». Dayf identifies the struck objects as helmets and explains that turning the millstones in 8 wears down each of them. [Al-Asma'iyyat, p. 155](https://archive.org/details/Alasmaeyat/page/n152/mode/1up) · [Dayf, I, p. 367, notes 5–6](https://shamela.ws/book/11996/363)

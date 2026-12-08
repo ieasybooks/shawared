@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "In the Name of Him from Whom the Suras Came Down",
-  "intro": "Al-Baladhuri transmits Sabiq al-Barbari's counsel to Umar ibn Abd al-Aziz. Abu Nu'aym attributes the opening four verses to Ubayd Allah ibn Abd Allah ibn Utba. It begins as a letter to the caliph and becomes an examination of the counsellor himself. Abd al-Aziz al-Ahmad moves several passages and brings the performance to rest on the hope that a broken bone can knit again.",
+  "intro": "Ibn al-Adim relates that the caliph Umar ibn Abd al-Aziz wrote to Sabiq al-Barbari asking for advice and received these verses in reply. Abu Nu'aym attributes the first four to Ubayd Allah ibn Abd Allah ibn Utba. At the close of Abd al-Aziz al-Ahmad’s rendition, the counsellor turns to his own conduct. He wishes the thought of the hereafter kept him awake the way his worldly cares do.",
   "abyat": {
     "1": {
       "translation": [
         "In the name of Him from whom the suras came down,",
         "and praise to God. Now, Umar, to my purpose."
       ],
-      "sharh": "The first hemistich begins a letter. The praise and the formula “now, to my purpose” bring the caliph directly into earshot."
+      "sharh": "He opens his address like a letter, invoking the God who revealed the chapters of the Quran. After praising God he turns to the caliph and calls him by name."
     },
     "2": {
       "translation": [
@@ -37,9 +37,9 @@
     "5": {
       "translation": [
         "Ask people about what you do not know.",
-        "When sight fails you, a report may clear it."
+        "When you cannot see, what they tell you may restore your sight."
       ],
-      "sharh": "A ruler can borrow another person's sight by asking for an account."
+      "sharh": "He asks the caliph to listen to people who know what he does not. Their account can let him see the matter for himself."
     },
     "6": {
       "translation": [
@@ -50,7 +50,7 @@
     },
     "7": {
       "translation": [
-        "Reverence is the best provision you can carry.",
+        "Reverence for God is the best provision you can carry.",
         "Goodness is the finest thing a person can gain."
       ],
       "sharh": "The opening image equips the traveller for a journey whose length he cannot know."
@@ -78,10 +78,10 @@
     },
     "11": {
       "translation": [
-        "Right judgment comes as a gift to its possessor.",
-        "Error is bitter at the watering place and on leaving."
+        "Sound judgement is a gift to whoever receives it.",
+        "On the path of error, going to water and returning are both bitter."
       ],
-      "sharh": "Going down to water and coming back covers the whole course of an error, from beginning to consequence."
+      "sharh": "He pictures a journey to water and back. On the path of error both stages are bitter, from the first step to its consequences."
     },
     "12": {
       "translation": [
@@ -95,7 +95,7 @@
         "Nothing satisfies the soul once it gains it.",
         "Already it has a wish for something else."
       ],
-      "sharh": "Possession releases desire to fasten onto a new object."
+      "sharh": "As soon as the soul has what it wanted, it begins to want something else."
     },
     "14": {
       "translation": [
@@ -107,7 +107,7 @@
     "15": {
       "translation": [
         "Remembrance gives life to hearts,",
-        "as rain brings a dead country back to life."
+        "as rain brings dead land back to life."
       ],
       "sharh": "The rain image returns, this time with a whole dead landscape waiting to be revived."
     },
@@ -127,8 +127,8 @@
     },
     "18": {
       "translation": [
-        "A man soon wears away as",
-        "evenings and mornings take turns upon him."
+        "A man soon wears away",
+        "as evenings and mornings come and go."
       ],
       "sharh": "The smallest unit of wear is an ordinary day going by."
     },
@@ -144,14 +144,14 @@
         "You see a branch supple on its stock,",
         "full of sap. Then it is splinters, rotten within."
       ],
-      "sharh": "The cut between the two views suppresses the years that turned living wood to fragments."
+      "sharh": "In one glance the branch is supple and full of sap. In the next it has rotted and broken apart. The years between the two pass in a single verse."
     },
     "21": {
       "translation": [
-        "Every house ends in ruins after its newness.",
+        "Every house, however new, will fall into ruin.",
         "Beyond youth lie death and old age."
       ],
-      "sharh": "A dwelling's collapse gives a human lifespan its architectural equivalent."
+      "sharh": "The house looks new today and will one day stand in ruins. Youth gives its possessor no more shelter from old age or death."
     },
     "22": {
       "translation": [
@@ -165,14 +165,14 @@
         "Everyone crosses it. Then one abode gathers them,",
         "the destination of nomads and townspeople alike."
       ],
-      "sharh": "The two populations constitute a conventional pair encompassing the whole community."
+      "sharh": "Death brings people who lived far apart to the same destination, whether they made their homes in towns or travelled with their herds."
     },
     "24": {
       "translation": [
         "How many a company has time scattered.",
         "Every company gathered now will come apart."
       ],
-      "sharh": "A remembered parting supplies the future tense of every present gathering."
+      "sharh": "Time has scattered whole communities. The poet sees the fate of those gathered around him in these earlier partings."
     },
     "25": {
       "translation": [
@@ -193,7 +193,7 @@
         "He lies on brocade, screened from view.",
         "Royal cupolas and chambers rise above him."
       ],
-      "sharh": "Brocade beneath him and chambers around him build up successive layers of protection."
+      "sharh": "The king rests on brocade with the chambers and domes of his palace sheltering him from view. All this luxury sets up the next glimpse of him with dust on his cheeks."
     },
     "28": {
       "translation": [
@@ -205,7 +205,7 @@
     "29": {
       "translation": [
         "After Adam do you hope to endure?",
-        "Can branches live when their root gives way?"
+        "Can branches live when their root is crushed?"
       ],
       "sharh": "Human descent becomes the branching of a single tree whose root already failed."
     },
@@ -249,7 +249,7 @@
         "As one company reaches its appointed end,",
         "another company settles in its dwellings."
       ],
-      "sharh": "Continuity belongs to the houses while their populations keep changing."
+      "sharh": "When one generation dies, another moves into its homes. The same word for a group is heard at the beginning and again at the end, each time with different people in view."
     },
     "36": {
       "translation": [
@@ -270,7 +270,7 @@
         "Give up arrogance and leave the world behind.",
         "Its reckoning is grim. Arrogance denies a blessing."
       ],
-      "sharh": "The wrong consists in how prosperity is received. Pride makes a gift into a cause of ruin."
+      "sharh": "When prosperity makes people arrogant, they repay a gift with ingratitude. That is the bitter consequence he asks them to foresee."
     },
     "39": {
       "translation": [
@@ -295,24 +295,24 @@
     },
     "42": {
       "translation": [
-        "They miss through ignorance what their faith has lost,",
-        "yet notice what they lose of worldly goods."
+        "In their ignorance they miss what they neglect in their faith,",
+        "yet they feel any loss in their worldly goods."
       ],
-      "sharh": "The same loss produces two different degrees of attention."
+      "sharh": "They notice at once when their possessions dwindle and overlook what they have neglected in their faith. The man rebuking them is about to put the same question to himself."
     },
     "43": {
       "translation": [
         "How long must I be so taken with this world,",
         "my cheek tilted by it towards its pleasures?"
       ],
-      "sharh": "The world itself now has a hand in inclining the speaker's face towards what he desires."
+      "sharh": "He has been chiding others for their attachment to this world. Now he feels that attachment in his own cheek, turned towards its pleasures as though the world itself had turned his face."
     },
     "44": {
       "translation": [
         "I see no trace of remembrance on my body,",
         "yet a rope leaves a mark in hard stone."
       ],
-      "sharh": "Repeated friction cuts stone. The speaker looks in vain for as deep a mark from repeated prayer."
+      "sharh": "Earlier he asked whether a stone could soften at a preacher’s words. Now he sees that even hard stone bears the mark of a rope rubbing against it, and looks in vain for such a mark on his own body from remembering God."
     },
     "45": {
       "translation": [
@@ -323,10 +323,10 @@
     },
     "46": {
       "translation": [
-        "then I might treat a heart long illness has harmed.",
-        "Even a broken bone can knit again."
+        "then I would tend a heart worn down",
+        "by long illness. Even a bone broken twice can heal."
       ],
-      "sharh": "The closing image allows recovery. A long-standing injury may heal like a bone that sets."
+      "sharh": "If the thought of the hereafter kept him awake, he would tend his ailing heart. Even a bone that breaks a second time can heal, so he still sees hope for himself."
     }
   },
   "words": {
@@ -335,11 +335,23 @@
       "head": "عُمَر اِبن عَبد العَزيز",
       "meaning": "Umar ibn Abd al-Aziz, the Umayyad caliph addressed by the poet."
     },
+    "5.2.6": {
+      "word": "الخَبَرُ",
+      "head": "خَبَر",
+      "root": "خ ب ر",
+      "meaning": "What others tell you. The diwan reads “sight”, pairing blindness with the return of sight. Its editor also records “news” in al-Buhturi’s anthology."
+    },
     "6.1.2": {
       "word": "يَرعَوي",
       "head": "اِرعَوى",
       "root": "ر ع و",
       "meaning": "Draws back from error after taking heed."
+    },
+    "6.2.4": {
+      "word": "وَالغِيَرُ",
+      "head": "غِيَر",
+      "root": "غ ي ر",
+      "meaning": "Life’s changes and reversals. The diwan and al-Salman have “lessons” in place of “reversals”."
     },
     "7.1.4": {
       "word": "زادٍ",
@@ -383,6 +395,12 @@
       "root": "و ط ر",
       "meaning": "A wish one seeks to fulfil."
     },
+    "18.2.4": {
+      "word": "الرَّوحَةُ",
+      "head": "رَوحَة",
+      "root": "ر و ح",
+      "meaning": "A single journey late in the day, paired here with going out early. The printed texts have the plural, “evening journeys”. The two forms are hard to distinguish here."
+    },
     "20.1.6": {
       "word": "أَرومَتِهِ",
       "head": "أَرومَة",
@@ -419,6 +437,12 @@
       "root": "ج ن د ل",
       "meaning": "Cast to the ground and lying there."
     },
+    "29.2.5": {
+      "word": "يَنعَصِرُ",
+      "head": "اِنعَصَرَ",
+      "root": "ع ص ر",
+      "meaning": "Is crushed. The diwan and al-Salman read “is cut away”. In both readings the branches depend on the root."
+    },
     "30.2.6": {
       "word": "مَدَرُ",
       "head": "مَدَر",
@@ -435,7 +459,7 @@
       "word": "زُمَرٌ",
       "head": "زُمرَة",
       "root": "ز م ر",
-      "meaning": "Companies advancing together."
+      "meaning": "Groups or companies of people."
     },
     "38.2.1": {
       "word": "غِبّاً",
@@ -448,17 +472,27 @@
       "head": "الأُلى",
       "meaning": "Those who, an older relative pronoun."
     },
+    "43.2.3": {
+      "word": "مِنها",
+      "meaning": "“From it”, meaning from this world, as though the world itself turns his face. Both printed texts have “from me”, describing the tilt of his own cheek."
+    },
     "43.2.6": {
       "word": "صَعَرُ",
       "head": "صَعَر",
       "root": "ص ع ر",
       "meaning": "A turning of the cheek or neck, here towards worldly pleasures."
     },
+    "44.2.1": {
+      "word": "وَالحَبلُ",
+      "head": "حَبل",
+      "root": "ح ب ل",
+      "meaning": "A rope can score the stone it keeps rubbing. The diwan has water in place of the rope, wearing the stone away over time."
+    },
     "46.2.3": {
       "word": "وَهَيضُ",
       "head": "هَيض",
       "root": "ه ي ض",
-      "meaning": "A fracture, especially a bone broken again as it heals."
+      "meaning": "A fresh injury to a bone that has already been set, usually a second break. The diwan has “the weakness of the bone”, and al-Salman “a broken bone”."
     }
   }
 }

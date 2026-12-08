@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "The Factions Have Gathered Around Me",
-  "intro": "Ibn Ishaq attributes these verses to Khubayb ibn Adi as his captors assembled to kill him near Mecca. Ibn Hisham records that some authorities on poetry disputed the attribution. Al-Bukhari transmits two verses in which Khubayb speaks of the side he will fall on and of God's power to bless his torn body. The longer poem brings the crowd and the solitary captive face to face, then lets him speak of a fear the crowd cannot see.",
+  "intro": "Ibn Ishaq attributes these verses to Khubayb ibn Adi as his captors gathered to kill him near Mecca. Ibn Hisham records that some authorities on poetry disputed the attribution. Al-Bukhari transmits two of the ten verses, one about the side on which Khubayb falls and the other about his hope that God may bless his torn body. In the longer poem whole families come to witness his death. He stands alone among them.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,14 +25,14 @@
         "They have brought their sons and women together,",
         "and I have been brought up to a tall, unscalable trunk."
       ],
-      "sharh": "The families gather as spectators. The switch from “they have brought” to “I have been brought” registers how little command the prisoner has over his own movements."
+      "sharh": "His captors bring their families to watch. Then he says “I have been brought”. The people around him go where they please, but they decide where he must stand."
     },
     "4": {
       "translation": [
         "To God I complain of my exile, then my anguish,",
         "and what the factions have prepared where I shall fall."
       ],
-      "sharh": "He turns away from his audience to name what it feels like to be alone among them. The place prepared for his death is close enough for him to point to it."
+      "sharh": "He tells God how far he is from home, how distressed he is and what the crowd has prepared for him at the place of his death."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "They offered me unbelief, with death as the alternative.",
         "My eyes ran over, though no panic moved me."
       ],
-      "sharh": "The choice imposed on him gives his tears an obvious interpretation to the onlookers. He acknowledges the tears and reserves their explanation for the next verse."
+      "sharh": "He is given a choice between renouncing his faith and being killed. Anyone watching could take his tears for fear of death. He is about to explain what he dreads."
     },
     "8": {
       "translation": [
@@ -100,7 +100,7 @@
       "word": "بِمَضيَعِ",
       "head": "مَضيَع",
       "root": "ض ي ع",
-      "meaning": "A place where he is abandoned to his fate. Some manuscripts give a different consonant here."
+      "meaning": "A place where he is left without protection. Most of Ibn Hisham’s manuscripts have بمصيع. One gives بمضيع, the word heard here."
     },
     "3.2.3": {
       "word": "جِذعٍ",
@@ -192,7 +192,7 @@
       "word": "جَنبٍ",
       "head": "جَنب",
       "root": "ج ن ب",
-      "meaning": "Either side of the body. Al-Bukhari has the equivalent word shiqq."
+      "meaning": "Either side of the body. Al-Bukhari transmits a synonym, شِقّ."
     },
     "10.1.4": {
       "word": "تَخَشُّعاً",

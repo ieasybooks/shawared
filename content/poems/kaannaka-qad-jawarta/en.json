@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "As If You Already Lived among the Graves",
-  "intro": "Abu al-Atahiya measures the short distance to the cemetery against the impossibility of a return journey. He remembers seeing a buried king in the pulpit only yesterday, then tests what patience and gratitude would require of the living. Ammar Muhsin sings the line about the graves as preachers that survives in print and drops out of a shorter digital text.",
+  "intro": "Abu al-Atahiya asks the listener to stand among nearby graves from which no one returns. He remembers a king in the pulpit only yesterday, now buried under the earth. Then he turns to the living and asks what gratitude costs when a gift arrives, and patience when desire runs against duty.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,7 +16,7 @@
     "2": {
       "translation": [
         "Listen closely to the days, if you will hear.",
-        "from them come voices that forbid and command."
+        "They have warnings for you and commands."
       ],
       "sharh": "Some events warn a person off a course of action and others call him to it. The days become voices worth listening to."
     },
@@ -53,14 +53,14 @@
         "I have seen no one farther off than the dead,",
         "though their dwellings are close to their neighbours’."
       ],
-      "sharh": "The inconsistency disappears once two kinds of distance are distinguished. A grave can be nearby while its occupant is unreachable."
+      "sharh": "A neighbour’s grave may be only a few steps from home. What has become immeasurable is the distance between the neighbour and the living."
     },
     "8": {
       "translation": [
         "I have seen no more desolate sight than tombs,",
         "no preachers to their visitors like graveyards."
       ],
-      "sharh": "The silence that separates the dead from the living also makes them teachers. This bayt appears both in the recording and in the printed diwan."
+      "sharh": "A visitor can sit among the graves and hear no voice. The graves themselves bring home the warning a preacher would have to put into words."
     },
     "9": {
       "translation": [
@@ -81,7 +81,7 @@
         "If with every fresh blessing you do not grow",
         "more thankful to the One who gave it, you are no grateful man."
       ],
-      "sharh": "The giver enters the verse through a pronoun packed into a single Arabic word. Each fresh gift puts its recipient under a fresh obligation."
+      "sharh": "Each fresh blessing calls for more thanks to its giver. Another reading speaks instead of the particular blessing with which the listener has been favoured."
     },
     "12": {
       "translation": [
@@ -248,7 +248,7 @@
       "word": "لِموليكَها",
       "head": "مولي",
       "root": "و ل ي",
-      "meaning": "To the One who bestowed it on you. The shorter anthology reads “with which you were favoured”."
+      "meaning": "To the one who bestowed it on you. One Arabic word includes the giver, the recipient and the gift."
     },
     "25.2.5": {
       "word": "نَغبَةِ",

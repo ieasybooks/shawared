@@ -10,6 +10,19 @@
   "abyat_in_full": 124,
   "added": "2026-12-01",
   "rawiy": "ب",
+  "references": [
+    {
+      "citation": {
+        "ar": "سلطان السبهان، حادية أولي الفهم في نظم حلية طالب العلم، ص ١٨.",
+        "en": "Sultan al-Sabhan, Hadiyat uli al-fahm fi nazm Hilyat talib al-ilm, p. 18."
+      },
+      "url": "https://archive.org/download/nadhm_helya/%25D8%25AD%25D8%25A7%25D8%25AF%25D9%258A%25D8%25A9%20%25D8%25A3%25D9%2588%25D9%2584%25D9%258A%20%25D8%25A7%25D9%2584%25D9%2581%25D9%2587%25D9%2585%20%25D9%2581%25D9%258A%20%25D9%2586%25D8%25B8%25D9%2585%20%25D8%25AD%25D9%2584%25D9%258A%25D8%25A9%20%25D8%25B7%25D8%25A7%25D9%2584%25D8%25A8%20%25D8%25A7%25D9%2584%25D8%25B9%25D9%2584%25D9%2585.pdf#page=19",
+      "note": {
+        "ar": "ذكر الناظم بعد البيت الأخير أنه أتمّ القصيدة في ٢٦ رجب ١٤١٧هـ.",
+        "en": "After the last verse the poet dates the completion of his poem to 26 Rajab 1417 AH."
+      }
+    }
+  ],
   "abyat": [
     {
       "n": 1,

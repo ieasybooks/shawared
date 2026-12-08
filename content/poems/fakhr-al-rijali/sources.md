@@ -34,3 +34,7 @@ The final release `156e74f7a13d164a`, with the corrected 2.1.5 «رُواقَه�
 | 13.1 | فَسَقَى عَلَيَّ الدهرُ سَقْوَةَ غَادِرٍ | فسقى علي الدهر سطوة غادر | The wider cut recovers the second occurrence of the root in «سطوة». Full Cohere gives «فسطى» and full Audar «فسقط». All three editions print the verb and its cognate noun. The stop inside the first word is indistinct in both isolated transcriptions. |
 
 The earlier release `3d18f5455b152f1a` had the same four flags. The corrected vowel at 2.1.5 preserved every cue, all 26 narrow transcriptions and all six widened transcriptions. At 1.1.3 and 1.2.3 the independent phoneme traces give a nasal before the conjunction. At 5.1.2, 6.1.2, 7.1.2 and 12.1.2 the four isolated comparisons favour the shortened «عبلَ» over the fully articulated name by 8.29, 6.88, 8.72 and 7.23. At 8.2.2 «عنترَ» leads «عنترةَ» by 3.88. The consonant in «شهود» at 11.2 remains less clear in the recording than in the three printings.
+
+## Reading the captive’s address
+
+The Beirut rubric supplies Abla’s captivity, «وكانت عبلة من جملة السبايا». It belongs to the printed narrative. In the poem the possibility that she will remain a captive is conditional, «إذا بقيت سبية». Tarad glosses «جنى العنقود» as «الخمر» and «صرف الزمان» as «نوائبه». The iron at 10 belongs to the warriors whom the Persian ranks encounter. [Beirut, p. 32](https://archive.org/details/AAlexandrina-027929/page/n35/mode/1up) · [Tarad, no. 40, p. 56](https://archive.org/details/3926pdf/page/n55/mode/1up)

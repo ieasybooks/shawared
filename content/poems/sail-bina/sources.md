@@ -20,3 +20,9 @@ The two full transcripts, the original recording, the editions and the widened A
 | --- | --- | --- | --- |
 | 2.2 | ففي مجمع باق شناع | أنا في مجمع باق شناعه | The opening is في after the previous لنا. The wider clip returns the full possessive ending of شناعه, as do the editions. في scores −23.35 against ففي −33.23. |
 | 4.2 | ان اذا همو لمحوا شعاعه | الذين إذا هم لمحوا شعاعه | Initial نَ completes الناظرين across the metrical division. The continuous transcripts and Usaylan restore the complete word. همُ is joined to لمحوا, and both clips retain شعاعه. |
+
+## Editorial readings
+
+The Hamasa heading is «وقالت عاتكة بنت عبد المطلب». Ibn Tayfur gives «ويقال صفية». Al-Farisi explicitly identifies Qays, Quraysh and Kinana, and the direction of the invitation, «سل عنا قيساً». At 1 al-Marzuqi hears «توجع مما نالهم» and «اكتف … بالسماع دون العيان». The opening can carry both a boast and the pain of what happened among kin. [Usaylan, no. 262, p. 381](https://archive.org/download/WAQ120493/01_120493.pdf#page=381) · [Ibn Tayfur, p. 191](https://shamela.ws/book/12848/189) · [Al-Farisi, II, p. 356](https://shamela.ws/book/16435/347) · [Al-Marzuqi, p. 526](https://shamela.ws/book/26536/505)
+
+At 3 al-Tabrizi identifies «الجيش الذي جمعوه لنا» and «بيضة الحديد على رأسه». At 4 he also allows the «شعاع أسلحته» of the whole assembly. Al-Marzuqi p. 527 gives «شعاعه يرتفع بيعشي» and makes the gleam that of the helmet or of the scene at Ukaz. At 5 he glosses «قصداً» and those who «انضموا إليه فخذلوه». At 6 he reads the singular «وغادرن مجدّلاً غادرنه» with «الضمير في الفعل للخيل». The hyenas belong to the plain. He prints «تنهسه» and records «تنهشه» with shīn. [Al-Tabrizi, I, p. 310](https://shamela.ws/book/6907/293) · [Al-Marzuqi, pp. 527–528](https://shamela.ws/book/26536/506)

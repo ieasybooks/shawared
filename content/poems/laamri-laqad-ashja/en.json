@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "By My Life, Tamim Is Bowed with Grief",
-  "intro": "Jarir mourns al-Farazdaq, the poet with whom he had exchanged satires for decades. A funeral procession gives way to a series of questions about who will now help an orphan, release a captive or speak for Tamim. The fourteen verses are collected in Muhammad ibn Habib’s edition of Jarir.",
+  "intro": "Tamim carries al-Farazdaq to his grave. Who will pay a debtor’s debt, protect a neighbour or free a prisoner now? Jarir’s diwan attributes the elegy to the dead poet’s old rival, Jarir. Yaqut gives its opening to Abu Layla al-Mujashi'i.",
   "abyat": {
     "1": {
       "translation": [
-        "By my life, the death of al-Farazdaq has grieved Tamim",
-        "and shaken it amid all the blows of time."
+        "By my life, Tamim has been grieved and shaken,",
+        "amid all the blows of time, by the death of al-Farazdaq."
       ],
-      "sharh": "The lifelong rival speaks here as a member of the same tribe. The loss belongs to both men’s people."
+      "sharh": "Tamim had borne many blows. This death shakes the whole tribe."
     },
     "2": {
       "translation": [
         "That evening they bore his bier away in farewell",
         "to a grave dug deep in the hollow earth."
       ],
-      "sharh": "The elegy moves from the whole tribe to the narrow downward path of the body."
+      "sharh": "At evening the mourners carry al-Farazdaq out, down to the deep grave dug for him."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "There lies the bearer of every debtor's load,",
         "the man who crushed the insolent tyrant's devil."
       ],
-      "sharh": "His standing shows in the financial burdens he lifted as much as in the bullies he confronted."
+      "sharh": "Al-Farazdaq took burdens off debtors and broke the power of men who bullied others."
     },
     "5": {
       "translation": [
@@ -50,17 +50,17 @@
     },
     "7": {
       "translation": [
-        "Who now looks after an orphan, a mother",
-        "with a hungry household and little children?"
+        "Who will care for an orphan now that Ibn Ghalib is dead,",
+        "or for a mother with hungry mouths and little children?"
       ],
-      "sharh": "The public loss can be measured at the level of one household struggling for food."
+      "sharh": "The orphan and the mother with hungry children have lost someone they could turn to."
     },
     "8": {
       "translation": [
-        "Whose hands will loose captives and spare blood,",
-        "and soothe a heart burning with anger?"
+        "Who will free the captives, who will stop the bloodshed",
+        "with his own two hands and soothe a heart burning with anger?"
       ],
-      "sharh": "Releasing a prisoner and quietening vengeance are complementary acts of peacemaking."
+      "sharh": "The same man could free a captive, avert bloodshed and calm someone bent on vengeance."
     },
     "9": {
       "translation": [
@@ -85,10 +85,10 @@
     },
     "12": {
       "translation": [
-        "Let humankind and jinn, west and east,",
-        "weep for the champion of Mudar now laid to rest."
+        "Let humankind and jinn weep for him now he lies buried,",
+        "for the champion of Mudar, in every land east and west."
       ],
-      "sharh": "Tribe, ancestry and finally the inhabited world form widening circles of mourning."
+      "sharh": "The poet calls on humans and jinn everywhere to mourn the man whom Mudar has lost."
     },
     "13": {
       "translation": [
@@ -99,10 +99,10 @@
     },
     "14": {
       "translation": [
-        "When he died he left no serpent of the valley",
-        "with force to strike who had escaped his thunderbolt."
+        "By the time he died he had left behind",
+        "no power to strike in any valley serpent his thunderbolt had spared."
       ],
-      "sharh": "The valley’s formidable serpents stand for rivals. Even a fellow satirist remembers the force that once overwhelmed them."
+      "sharh": "His rivals are the valley’s striking serpents. The mourner imagines al-Farazdaq taking the force out of every one of them before he died."
     }
   },
   "words": {
@@ -141,9 +141,9 @@
     },
     "4.1.6": {
       "word": "مُغرَمٍ",
-      "head": "مَغرَم",
+      "head": "مُغرَم",
       "root": "غ ر م",
-      "meaning": "A crushing liability or debt."
+      "meaning": "Someone weighed down by a debt or payment."
     },
     "4.2.3": {
       "word": "الغَشومِ",
@@ -155,7 +155,7 @@
       "word": "السَّمَلَّقِ",
       "head": "السَّمَلَّق",
       "root": "س م ل ق",
-      "meaning": "An epithet of abuse for the oppressor. The doubled form also describes an outright lie."
+      "meaning": "A word of abuse for the oppressor whom al-Farazdaq subdued."
     },
     "5.2.2": {
       "word": "البَذّاخُ",
@@ -199,10 +199,10 @@
       "meaning": "Mudar, the larger tribal grouping to which Tamim belonged."
     },
     "14.2.3": {
-      "word": "صَولَةٍ",
+      "word": "صَولَةً",
       "head": "صَولَة",
       "root": "ص و ل",
-      "meaning": "A forceful charge or attack."
+      "meaning": "A forceful spring at an opponent. It is the rival’s power to strike that he left undone."
     }
   }
 }

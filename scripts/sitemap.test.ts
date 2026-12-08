@@ -24,6 +24,8 @@ it("pairs public Arabic and English pages while excluding private pages and rout
     "+not-found.html",
     "(tabs)/index.html",
     "poems/[id].html",
+    "poets/sultan-al-subhan.html",
+    "en/poets/sultan-al-subhan.html",
     "_expo/loader.html",
   ]) {
     const path = join(dist, file);

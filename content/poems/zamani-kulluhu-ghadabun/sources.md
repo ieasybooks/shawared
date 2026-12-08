@@ -53,3 +53,9 @@ Every final half was transcribed separately and compared with its Arabic text. 3
 | 11.1 | «بي» → «به» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 12.2 | «بلصفر» → «بل اصفر» | The consonants agree after rejoining differently divided words. |
 | 15.1 | «حالت» → «حانت» | The complete half matches Cohere and Audar in the continuous transcription. |
+
+### Bilingual review, verses 1–18
+
+Ibn Aydamur VI, p. 365 labels the addressee «سيف الدولة وهو في الأسر». At 4 the absence of wrongdoing is the prisoner’s claim. At 5 the drink was tasteless in Syria itself. The Beirut text has شهد in that spot, the displayed half has شرب. At 10 the poem says literally «فرعي فرعك» and assigns الزاكي to the branch in the reading on screen. The Beirut edition places the adjectives in the reverse order. At 12 «بلصفر» refers to the Byzantines. At 13 the prince is the source of the speaker’s distinction while «ترب» makes glory his age-mate.
+
+Beirut Adabiyya pp. 49–50 are in evidence/beirut-adabiyya-leaf48.jpg and leaf49.jpg. Both early selections are in evidence/thaalibi-yatimat-al-dahr.txt and durr-ibn-aydamur.txt. [Beirut p. 49](https://upload.wikimedia.org/wikisource/ar/f/f5/%D8%AF%D9%8A%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D8%AD%D9%85%D8%AF%D8%A7%D9%86%D9%8A.pdf#page=48) · [Al-Tha’alibi I, p. 98](https://shamela.ws/book/6743/75) · [Ibn Aydamur VI, p. 365](https://shamela.ws/book/20762/2823)

@@ -37,3 +37,7 @@ Full kamil, dal as rawiy. In bayt 1 the sadr scans مُتْفاعلن / مُتَ
 The final highlight for 10.2 ends at 101.27 s on the app master. The 3 half-lines whose end times changed were transcribed again. The final per-half check flags 1 half.
 
 The longer clip at 3.2 recovers the printed and recited words. The uncertain vowel at 2.2 is discussed above.
+
+## Bilingual editorial review
+
+Al-Wahidi introduces the address «عند الوداع» and explains «لا أعيش بعد فراقكم». At 2 he records «مطلباً» alongside the claw and gives two prayers, «لا هلاككم» and «لا فرق بيني وبينكم». The two vowels remain possible. At 4 her sigh supplies his answer «الفاعل بي هذا الشخص أو الإنسان المتنهّد». At 8 the alternative on هَواجل is «النوق ... لأن ذكر النوق مع الخيل أشبه». At 10 al-Wahidi quotes Ibn Jinni «عنى بالممرض جفنها» and Ibn Furraja’s view that the lover’s trouble sickens his doctor and visitors, and supports the latter from the following verse of the complete poem. [Al-Wahidi, pp. 72–73](https://archive.org/details/carminacumcommen00muta/page/n828/mode/1up) · [p. 73](https://archive.org/details/carminacumcommen00muta/page/n827/mode/1up) · [p. 74](https://archive.org/details/carminacumcommen00muta/page/n826/mode/1up) · [Al-Ukbari I, p. 328](https://archive.org/details/20240104_20240104_1855/page/n353/mode/1up) · [p. 330](https://archive.org/details/20240104_20240104_1855/page/n355/mode/1up)

@@ -77,3 +77,7 @@ The ordinary romanizer strips tanwin, explaining the exactly tied 4.1 scores. Th
 ## Checks
 
 Twelve individual Arabic and English explanations, 24 translated halves and 42 paired word notes. Release snapshots and signatures, all 127 aligned words, the 24 timeline occurrences, paired note spans and actual PCM for all 24 narrow and 24 widened excerpts are checked against the current edition. Content and house-style checks pass. Audio upload is pending.
+
+### Reading the poem
+
+Abu Suwaylim p. 417 prints «غداة غدت» and «غيثاً», with «غداة غد» and «عيشاً» in the apparatus. The gift enables a bride to leave, «دفع مهورهن فتزوجن وارتحلن». Both rain and livelihood remain intelligible on the cards. On p. 418 the sitting-band is «ثوب أو عمامة كانت العرب تحتبي به عند الجلوس». The final four are quoted after the eighth in its apparatus. [Ibn al-Sikkit’s recension, p. 416](https://archive.org/details/KnSSa_TH/page/n415/mode/1up) · [p. 417](https://archive.org/details/KnSSa_TH/page/n416/mode/1up) · [p. 418](https://archive.org/details/KnSSa_TH/page/n417/mode/1up)

@@ -110,3 +110,7 @@ Each candidate group uses the same audio window, padded by 0.30 s. Negative tota
 | 20.2 | 128.22–129.50 | لِشَحوَتِيَه | -26.94 |
 
 The edition has 26 Arabic and English explanations, 52 individually translated halves and 62 paired word cards with exact Arabic spans. Audio publication is handled with the batch.
+
+### The eye’s tear and its lesson
+
+Faisal, pp. 435–436, prints «بِعَبْرَتِيَه» at the opening and «بِعِبْرَتِيَه» at 10, with the same eye addressed in each. The diwan prints «فدعي» at 11 and «إذ» at 15. For the variant «إن», see the Beirut *Anwar*, p. 303. Ibn Rajab introduces four lines as verses Abu al-Atahiya says «يبكي على نفسه». [Faisal](https://archive.org/details/0017pdf_202002/page/n475/mode/1up) · [Beirut](https://archive.org/details/in.ernet.dli.2015.361423/page/n317/mode/1up) · [Ibn Rajab](https://shamela.ws/book/10900/144)

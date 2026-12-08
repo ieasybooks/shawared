@@ -195,3 +195,11 @@ Scores below use the actual aligned word window with a 0.3 s margin and equal wo
 | 44.2.4 | 342.84–343.68 | ساقَيهِ | -15.24 | السّاقَينِ | -27.11 | 11.87 |
 
 Phone traces are preserved in `phones-variants.json`, `phones-flags.json` and `phones.json`. The scoped content check and house-style check pass; audio publication remains part of the batch upload.
+
+## Notes on the explanations
+
+The rubric records the 342 AH campaign and identifies the Byzantine commander and his captured son. The opening «شكول» makes the nights alike, while the two full moons at 2 distinguish the visible moon from the beloved. The lover’s vengeance on darkness gives way to the praise of Sayf al-Dawla. [Muʿjiz, p. 297](https://shamela.ws/book/753/297) · [Dawn and vengeance](https://shamela.ws/book/753/298).
+
+The mourning at Arqa belongs to the captives. «لبسن الدجى» at 38 gives the horses darkness for clothing. At 44 and 46 Muʿjiz is explicit about «قسطنطين: ابن الدمستق» and «خلفت مهجتك الأخرى: يعني ولده». Ibn Jinni reads wasting in captivity. Al-Wahidi prefers the poet’s imagined killing, «والمعنى أنه يقتل فيسيل دمه», rather than attesting a historical death. [Al-Wahidi, p. 260](https://shamela.ws/book/754/260). [The captives](https://shamela.ws/book/753/300) · [The horses](https://shamela.ws/book/753/301) · [Father and son](https://shamela.ws/book/753/302).
+
+At 59 the poet addresses a listener with «ولا تطمعن» and «وإن كنت تبديها له». The explanations keep that advice in the second person. Muʿjiz reads «ما في قلبه من الحسد يمنعه من مودته لك». [Muʿjiz, p. 303](https://shamela.ws/book/753/303) · [Al-Wahidi, p. 261](https://shamela.ws/book/754/261).

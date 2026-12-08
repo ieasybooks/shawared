@@ -34,3 +34,11 @@ The table includes every flagged address, each widened repeat and the opening or
 | 16 · 8.2 | 61.16–64.66 | عَلى المَرءِ إِلّا رَنقَها وَسِمالَها | على المرء إلا رنقها وسمالها | على المرء إلا رنها وسما لها | Closing control. The two diwan editions give رنقها وسمالها, the turbid water and the dregs that are all life leaves to him. |
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+### Bilingual review, verses 1–8
+
+Nassar V, p. 1911, no. 1481, heads all eight verses «وقال في آل وهب». Al-Askari introduces six with «لقوم استعان بهم فأعانوا خصمه». Al-Raghib prefaces the opening alone with «قال إبراهيم بن العباس». Both introductions keep the different extents of those attributions. The English title now gives the purpose in «لتدفعوا».
+
+At 2 «خذلان اليمين شمالها» makes the right hand desert the left. The owed loyalty at 3 opens the second half with «ذماماً». At 4 the poet hands the fighting back to the two sides, «وخلّوا نبالي والعدا ونبالها». Ibn Dawud’s anonymous excerpt agrees here, while al-Askari reads «للعدى». At 6 humiliation accompanies solitude. The either/or at 7 follows «إمّا … وإلّا» and the tap gives al-Askari’s «عزيزة» alongside the diwan’s «بغبطة». Verse 8 invokes oblivion for «ذِكر الحياة» itself. Its closing pair, «رنقها وسمالها», leaves him muddy water and the last remnant at the bottom. [Scan n107](https://archive.org/details/ibn-al-rumi-5/page/n107/mode/1up) · [Al-Askari I, p. 162](https://shamela.ws/book/6909/156) · [Ibn Dawud, p. 220](https://shamela.ws/book/738/220) · [Al-Raghib I, p. 335](https://shamela.ws/book/9078/331)
+
+The Beirut edition gives verses 1–6 on printed p. 73, and 7–8 at the top of p. 74. Its opening on p. 74, «هي النفس إمّا أن تعيش بغبطة», confirms the either/or and the reading on the 7.1.6 card. The footnote on that page defines the water remaining in the basin. Both leaves are in evidence/. [Basaj III, p. 73](https://archive.org/download/Diwan_Ibn_Rumi/03_74347.pdf#page=73) · [p. 74](https://archive.org/download/Diwan_Ibn_Rumi/03_74347.pdf#page=74)

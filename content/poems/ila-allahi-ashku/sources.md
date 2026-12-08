@@ -26,3 +26,7 @@ The final log has **18 halves, four flags, five differing words out of 100**. Th
 | 8.1 | لأهل محلته | لأهل محلك | Both clips add different possessor endings. The full transcript, al-Khatib's unpossessed محلة, al-Murtada's text and the plural description مقيمين agree. The endings vary between decoders. Scores are −7.54 for محلّة, −30.18 for محلّته and −28.41 for محلّتك. |
 
 Editorial review complete.
+
+## Bilingual editorial review
+
+Al-Khatib’s no. 39 prints nine verses together and lists the different extents of the witnesses. Al-Murtada gives 2–8 as Salih’s, while the two in al-Maʿarri belong to a son of Salih. At 7 al-Murtada compares «فنغشى ولا نغشى» with «ويزار فيه ولا يزور». The manuscript marginal comment printed at p. 146 n. 1 explains the competing negative construction. Both the main explanations and the paired card now tell listeners whether someone visits in each reading. [Al-Khatib, no. 39, p. 137](https://archive.org/details/saleh-bin-abdolghoddus/page/n136/mode/1up) · [Al-Murtada, I, p. 145](https://shamela.ws/book/20937/174) · [p. 146 n. 1](https://shamela.ws/book/20937/175) · [Al-Maʿarri, p. 142](https://shamela.ws/book/1589/137)

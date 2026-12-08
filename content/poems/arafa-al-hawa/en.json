@@ -2,7 +2,7 @@
   "lang": "en",
   "source": {"name": "Shawared"},
   "title": "He Read Love in My Glance and Warned Me",
-  "intro": "A friend catches a look in al-Barudi’s eyes and sees the love he has tried to hide. The poet looks back to the day the women rode away, then follows a flash of lightning towards the place where their company might gather again. Muhammad Shafiq Ma'ruf, the diwan’s editor, connects the storm with the travellers through the pasture that springs up after rain and draws the tribes to camp there. The recitation ends among the curtained tents, one line before the poem’s call to make the most of youth.",
+  "intro": "A tear gives away the love al-Barudi has kept from his closest friend. Remembering the day the women left, he marvels that gazelles could make prey of lions. Then he sees lightning and asks his friend to watch the clouds with him. Where the rain falls, the travellers may gather again. The recitation ends at the tent curtains, one verse before the diwan’s call to make the most of youth.",
   "abyat": {
     "1": {"translation": ["He read love in my glance and warned me,", "a dear friend whose affection I cherished, who cared for me in turn."], "sharh": "Only in the second half do we learn who recognised that look. The same Arabic verb describes the care the speaker has taken of their friendship and the care his friend shows him now."},
     "2": {"translation": ["I hid my secret from him. What gave it away", "was a tear that breached the bounds of my silence."], "sharh": "The tear acts as an informer. He imagines his silence as land set aside and guarded against entry, yet his friend gains access to it without his saying a word."},
@@ -13,11 +13,11 @@
     "7": {"translation": ["It will hardly return now, caught as it is", "by the glances of that beguiling young gazelle."], "sharh": "Her sidelong looks make him think of a young gazelle. His heart has slipped its rein only to be caught by her gaze."},
     "8": {"translation": ["On the saddles ride Arab women", "who can beguile even a wary man of sound judgement."], "sharh": "The scene widens from a single pair of eyes to the women riding out. Even a man who keeps his wits about him can have his judgement stolen by the sight."},
     "9": {"translation": ["Until parting came so suddenly, I never knew", "that lions could be the prey of gazelles."], "sharh": "The lions are the men, the gazelles the women. Only when the women leave does he realise which of the two has been at the other’s mercy."},
-    "10": {"translation": ["They left. How the tears poured down,", "how my hand pressed against my pounding heart."], "sharh": "After the lions and gazelles, he shows what parting looks like in a single body. A hand presses against the chest as if it could steady the heart inside."},
+    "10": {"translation": ["They left. How the tears poured down,", "how my hand pressed against my pounding heart."], "sharh": "He presses a hand to his chest as if he could steady his heart. A moment ago he pictured himself as a lion."},
     "11": {"translation": ["How I longed for that flash of lightning", "that held our gaze at Abraq al-Hannan."], "sharh": "The lightning gives longing a direction and holds the watchers’ eyes. A flash above a desert watering place raises the prospect of rain and of a camp gathering there."},
     "12": {"translation": ["It races through the heart of the clouds,", "a flame darting back and forth in a sky of smoke."], "sharh": "The flash races in and out of sight. For an instant the clouds look like smoke and the lightning like the flame that keeps showing through it."},
     "13": {"translation": ["Look. Perhaps you can make out its caravan", "and see where the winds will send its rain."], "sharh": "The lightning now has a caravan of its own, the clouds carrying the rain. The friend is asked to follow that caravan with his eyes and see where the rain will fall."},
-    "14": {"translation": ["That is where the tribes gather, where", "tent fringes meet over branches of the ban tree."], "sharh": "Rain brings the scattered tribes to the same pasture. Behind the fringed curtains, the slender branches bring the women’s figures back into view at the moment he imagines finding their camp."}
+    "14": {"translation": ["That is where the tribes gather, where", "tent fringes meet over branches of the ban tree."], "sharh": "Rain brings the tribes to the same pasture. He pictures the curtain fringes meeting over women as tall and supple as the branches of the ban tree."}
   },
   "words": {
     "1.2.1": {"word": "خِلٌّ", "head": "خِلّ", "root": "خ ل ل", "meaning": "An intimate friend, someone whose affection can be trusted."},
@@ -39,7 +39,7 @@
     "7.1.1": {"word": "هَيهاتَ", "meaning": "An expression meaning “far from likely”. It makes the heart’s return seem all but impossible."},
     "7.2.1": {"word": "لَحَظاتُ", "head": "لَحظَة", "root": "ل ح ظ", "meaning": "A glance, especially a sidelong look. The plural here means glances."},
     "7.2.3": {"word": "الشّادِنِ", "head": "شادِن", "root": "ش د ن", "meaning": "A young gazelle strong enough to do without its mother. Its eyes and grace make it a figure for the beloved."},
-    "8.1.2": {"word": "الرَّحائِلِ", "head": "رِحالَة", "root": "ر ح ل", "meaning": "A riding saddle. Raha'il is the plural of rihala, distinct from rahhala, a traveller."},
+    "8.1.2": {"word": "الرَّحائِلِ", "head": "رِحالَة", "root": "ر ح ل", "meaning": "Riding saddles. Here they carry the women of the departing camp."},
     "8.2.2": {"word": "لُبَّ", "head": "لُبّ", "root": "ل ب ب", "meaning": "The core or kernel of a thing, hence a person’s discerning mind."},
     "9.1.5-6": {"word": "بادِرَةِ النَّوى", "head": "بادِرَة النَّوى", "meaning": "“The onset of separation” is the moment the sudden departure takes him unawares."},
     "9.2.3": {"word": "فَرائِسُ", "head": "فَريسَة", "root": "ف ر س", "meaning": "Prey seized by a beast of prey. The lions themselves occupy that place here."},

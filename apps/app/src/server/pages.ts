@@ -1,4 +1,13 @@
-import { SITE, themeOf, type Catalog, type CatalogPerson, type CatalogPoem, type PersonKind, type UiLang } from "@shawared/contracts";
+import {
+  POET_ALIASES,
+  SITE,
+  themeOf,
+  type Catalog,
+  type CatalogPerson,
+  type CatalogPoem,
+  type PersonKind,
+  type UiLang,
+} from "@shawared/contracts";
 import type { Metadata } from "expo-router/server";
 import { ABOUT, PRIVACY, SUPPORT, TERMS } from "../features/about/texts";
 import { abyatCount, METER_FEET, METER_IDS, meterName, poemsCount, rhymeName, t } from "../lib/i18n";
@@ -40,7 +49,16 @@ function slice(c: Catalog, poems: CatalogPoem[], extra: Partial<Catalog> = {}): 
 /** Every page's params, for rendering ahead of time. */
 export const staticParams = {
   poems: () => catalog().poems.map((p) => ({ id: p.id })),
-  people: (kind: PersonKind) => Object.keys(catalog()[kind]).map((id) => ({ id })),
+  people: (kind: PersonKind) => {
+    const people = catalog()[kind];
+    const ids = Object.keys(people);
+    if (kind === "poets") {
+      for (const [alias, poet] of POET_ALIASES) {
+        if (people[poet]) ids.push(alias);
+      }
+    }
+    return ids.map((id) => ({ id }));
+  },
   rhymes: () => Object.keys(rhymeCounts(catalog().poems)).map((id) => ({ id })),
   meters: () => METER_IDS.map((id) => ({ id })),
   themes: () => Object.keys(catalog().themes ?? {}).map((id) => ({ id })),
@@ -200,7 +218,8 @@ export const pageMeta = {
     const description = bundle.person.bio
       ? clip(bundle.person.bio)
       : t(lang, "metaPerson", { name, count: poemsCount(bundle.poems.length, lang) });
-    return describe(lang, kind === "poets" ? paths.poet(id) : paths.reciter(id), titled(lang, name), description, { type: "profile" });
+    const path = kind === "poets" ? paths.poet(bundle.person.id) : paths.reciter(id);
+    return describe(lang, path, titled(lang, name), description, { type: "profile" });
   },
   meter: (id: string, lang: UiLang) => {
     if (!METER_FEET[id]) return notFound(lang);

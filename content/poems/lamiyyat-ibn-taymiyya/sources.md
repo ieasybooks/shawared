@@ -39,3 +39,7 @@ Cohere transcribed all 32 timed halves one at a time. Audar transcribed the 4 cl
 The earlier checked text `d0134cba272002fb` had 4 flagged clips. Its flagged addresses are the same as those above.
 
 The signed source, exact PCM windows and per-cue transcripts are stored in `media/work/6KlAC0t2Xso/releases/6519ef80cc27a6ff/`.
+
+### The questioner and the disputed verse about speech
+
+Al-Hammadi, pp. 7–9, sets out both views on the ascription, including the testimony of al-Alusi and the poem’s absence from printed collections of Ibn Taymiyya’s works. Al-Mardawi, pp. 31–32, prints «القديم المنزل» at 5, while al-Aql, p. 8, reads «الكريم». The marginal note in al-Alusi, p. 74, gives the allusion in 9 as «إن الكلام لفي الفؤاد وإنما / جعل اللسان على الفؤاد دليلاً». Al-Hammadi, p. 51, discusses that line and the doubts about its attribution. [Al-Hammadi, pp. 7–9](https://cdn.sh-khaleel.com/books/files/5jwNEDMqRrJsZ4HUj1ZGxshtkzDfjKN3tpbqfDDv.pdf#page=7) · [Al-Alusi, p. 74](https://shamela.ws/book/9943/73) · [Al-Mardawi, p. 31](https://www.aqidah.com/creed/assets/docs/sharh-laamiyyah-mardawi.pdf#page=31) · [Al-Aql, p. 8](https://shamela.ws/book/45/4)

@@ -60,3 +60,13 @@ Every final half was transcribed separately and compared with its Arabic text. 1
 | 58.1 | «بنو سام ابن» → «بنوسي مبن» | The complete half matches Cohere and Audar in the continuous transcription. |
 | 59.1 | missing «ان» | The complete half matches Cohere in the continuous transcription. |
 | 63.2 | «بالجهام» → «بالجه» | The isolated transcript is inconclusive. The displayed wording is retained from the cited text. |
+
+## Notes on the explanations
+
+The rubric reports the mother’s death «قبل قدومه من العراق». At 1 al-Tabrizi takes the old cry as «أي لا يُسمع لك بذكر». Al-Batalyawsi also records the account «الإنسان يصمّ منها». Both explanations address the terrible news. The title now includes the second phrase of the first half. [*Shuruh Saqt al-zand*, p. 1413](https://archive.org/details/AAlexandrina-106676/page/n8/mode/1up) · [pp. 1414–1415](https://archive.org/details/AAlexandrina-106676/page/n9/mode/1up)
+
+At 16 al-Tabrizi explains «السمام: ضرب من الطير يوصف بقصر العمر». Al-Batalyawsi likewise has «طير صغار» and says he would think even the long separation as brief as those lives. The two languages now name the birds and restore the contrast with the eagle. [p. 1429](https://archive.org/details/AAlexandrina-106676/page/n24/mode/1up)
+
+At 39 al-Batalyawsi understands the wish that Amir had killed him on the road, «إذ لم تقتله، تبرّماً بالحياة». At 41 al-Tabrizi explains «القناة الطويلة ... كأنها في كف أحدهم إصبع زائدة» and glosses «الجاذية: القصيرة». The comparison is to an extraordinarily long finger. [pp. 1453–1455](https://archive.org/details/AAlexandrina-106676/page/n48/mode/1up)
+
+At 52 al-Tabrizi has «صفحتاه اللذان يبين فيهما الأثر أي الفرند». The two patterned flats of the sword survived the heat. The digital spelling discussed on the old card belongs with the research on the dual. At 56 the Cairo lemma puts the shore first, but the apparatus gives the recorded order «لجّه سيف الرزايا». Both use «سِيف البحر: ساحله». The English now observes the order of the verse on screen. [p. 1463](https://archive.org/details/AAlexandrina-106676/page/n58/mode/1up) · [p. 1468](https://archive.org/details/AAlexandrina-106676/page/n63/mode/1up)

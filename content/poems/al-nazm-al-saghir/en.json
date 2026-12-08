@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "The Short Poem on the Abridgement of al-Tahrir",
-  "intro": "Amir Bahjat drew this ninety-bayt introduction to Hanbali legal reasoning from Ibn al-Najjar al-Futuhi’s Abridgement of al-Tahrir. He arranges it around rulings, their sources, the interpretation of words and the qualifications of the person interpreting them. One of his questions is how a command can require a step it never mentions.",
+  "intro": "Amir Bahjat drew this ninety-verse introduction to Hanbali legal reasoning from Ibn al-Najjar al-Futuhi’s Abridgement of al-Tahrir. How can a jurist decide a case that a text does not name? How far do its words reach? One example is prayer. Once it is due, the worshipper must also do what is necessary to make it valid.",
   "abyat": {
     "1": {
       "translation": [
         "I praise my Lord, who gives us understanding.",
         "My Lord, bless the Messenger."
       ],
-      "sharh": "The faculty for understanding and the messenger who transmitted revelation both belong at the opening of a work on legal reasoning."
+      "sharh": "He gives thanks for the power to understand an argument, then prays for the Prophet."
     },
     "2": {
       "translation": [
@@ -32,7 +32,7 @@
         "Legal theory covers four things. Rulings,",
         "proofs, how they signify and who judges."
       ],
-      "sharh": "The last category concerns the jurist who reasons from proof to ruling. These four topics supply the poem’s unwritten chapters."
+      "sharh": "The four questions are what the ruling is, what supports it, how the words yield it, and who is qualified to work it out."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "What is commanded becomes a duty",
         "if the demand is binding. Otherwise it is recommended."
       ],
-      "sharh": "The strength of the demand distinguishes a duty from an act a person is encouraged to perform."
+      "sharh": "A binding command makes an act a duty. A recommendation encourages someone to do it."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "What a duty cannot be completed without",
         "is itself required. Seek it out."
       ],
-      "sharh": "Once prayer is due, obtaining the purification needed to perform it becomes part of what the worshipper owes."
+      "sharh": "Once the prayer is due, the worshipper must also obtain the purification needed to perform it, if able."
     },
     "10": {
       "translation": [
@@ -109,7 +109,7 @@
         "A missing prerequisite means the effect is absent.",
         "An obstacle that is present does likewise. Learn this."
       ],
-      "sharh": "A prerequisite can be present without the act ever occurring. Its absence, or the presence of an impediment, can nevertheless defeat the legal effect."
+      "sharh": "Prayer is invalid without purification. Even when every prerequisite is met, a legal impediment can still prevent the effect."
     },
     "16": {
       "translation": [
@@ -144,7 +144,7 @@
         "These are the Book, the Sunna, consensus",
         "and analogy based on them. Other grounds are disputed."
       ],
-      "sharh": "The four are the Qur'an, prophetic precedent, juristic consensus and analogy. The poem next names grounds whose independent authority is disputed."
+      "sharh": "The four recognised grounds here are the Quran, the Prophet’s precedent, consensus among jurists, and reasoning from one case to another by analogy."
     },
     "21": {
       "translation": [
@@ -158,14 +158,14 @@
         "As for the Book, its transmission is mass-attested.",
         "A reading below that threshold can still serve as evidence for a ruling."
       ],
-      "sharh": "The threshold for establishing a Qur'anic reading and the threshold for using a transmitted reading as legal evidence are distinct in this Hanbali account."
+      "sharh": "A reading may fall short of the mass transmission required to establish Quranic wording. In this Hanbali account a reliably transmitted reading can still be evidence for a ruling."
     },
     "23": {
       "translation": [
         "Hadith too includes mass-attested reports",
         "and other reports. The latter have this rule."
       ],
-      "sharh": "A report called ahad can have several transmitters. The name means it falls below the threshold that conveys knowledge through mass transmission."
+      "sharh": "An ahad report can have several transmitters. Their number falls short of mass transmission."
     },
     "24": {
       "translation": [
@@ -179,7 +179,7 @@
         "What is transmitted from the Chosen One’s practice",
         "is a saying, a deed or tacit approval."
       ],
-      "sharh": "An observed act and silence in the face of a known act are evidence of different kinds. The following verses explain what each can establish."
+      "sharh": "The evidence may be something the Prophet said, something he did, or something he knew about and allowed to pass."
     },
     "26": {
       "translation": [
@@ -249,7 +249,7 @@
         "It requires their unanimous agreement,",
         "meaning the jurists of that age on a legal ruling."
       ],
-      "sharh": "The relevant community consists of qualified jurists of the generation. A dissenting jurist prevents a mere majority from satisfying this definition."
+      "sharh": "For this definition the qualified jurists of the generation must all agree. Even a large majority leaves room for dissent."
     },
     "36": {
       "translation": [
@@ -284,7 +284,7 @@
         "Its constituent parts, as scholars set them out,",
         "are a new case, a precedent, its ruling and the cause."
       ],
-      "sharh": "One begins with a ruling already established. The cause explains why that ruling should extend from its original case to the new one."
+      "sharh": "The precedent has a known ruling. A feature it shares with the new case explains why that ruling applies to the new case too."
     },
     "41": {
       "translation": [
@@ -319,7 +319,7 @@
         "testing and eliminating alternatives, suitability,",
         "resemblance and variation with the ruling."
       ],
-      "sharh": "Elimination tests rival explanations. Concomitant variation asks whether the ruling appears and disappears with a particular feature."
+      "sharh": "A jurist can list possible reasons and eliminate those that fail. Another test asks whether the ruling appears and disappears with the proposed reason."
     },
     "46": {
       "translation": [
@@ -354,7 +354,7 @@
         "As for people’s interests without a specific textual endorsement,",
         "they are no independent proof here. Others accept them."
       ],
-      "sharh": "The disagreement concerns public welfare as an independent ground when no particular text approves or rejects the benefit in question."
+      "sharh": "People may stand to benefit although no particular text endorses or rejects the benefit. Jurists differ over whether that alone can justify a ruling."
     },
     "51": {
       "translation": [
@@ -382,7 +382,7 @@
         "Presume the original freedom from liability",
         "until evidence shifts the matter."
       ],
-      "sharh": "If one person claims that another owes a debt, the mere claim does not displace the starting presumption."
+      "sharh": "If someone claims to be owed money, the starting point is that the other person owes nothing. Evidence is needed to establish the debt."
     },
     "55": {
       "translation": [
@@ -396,7 +396,7 @@
         "Third comes what wording signifies,",
         "as unequivocal, apparently determinate or in need of clarification."
       ],
-      "sharh": "These categories measure how firmly the words themselves determine a meaning. They govern how much further evidence the interpreter needs."
+      "sharh": "Some wording settles the meaning, some points most strongly to one of several meanings, and some needs further explanation."
     },
     "57": {
       "translation": [
@@ -410,7 +410,7 @@
         "A spoken request to act is a command.",
         "Its opposite is prohibition, as in “do not withhold milk”."
       ],
-      "sharh": "The example concerns leaving an animal unmilked before sale so its udder suggests a misleading milk yield. The prohibition addresses the seller."
+      "sharh": "A seller might leave a ewe unmilked so that a buyer overestimates her daily yield. “Do not withhold the milk” is an example of a prohibition."
     },
     "59": {
       "translation": [
@@ -466,7 +466,7 @@
         "Forms of generality include “all”, “entire”,",
         "“whoever”, “whatever”, the article al and “whichever”. Listen."
       ],
-      "sharh": "The same Arabic form may have other uses. Here each is being read in a context that extends a ruling across its full class."
+      "sharh": "Arabic has several ways to include a whole class. For example, “whoever came” includes everyone who came."
     },
     "67": {
       "translation": [
@@ -515,7 +515,7 @@
         "Suspend judgement on the undetailed until it is clarified.",
         "The unequivocal text bears no second meaning."
       ],
-      "sharh": "Here “text” has a technical, narrow meaning. It designates wording whose intended sense is unequivocal."
+      "sharh": "Where several meanings are equally possible, wait for clarification. In this chapter a “text” in the strict sense admits only one meaning."
     },
     "74": {
       "translation": [
@@ -543,7 +543,7 @@
         "If the ruling appears paired with an attribute,",
         "take it as a reason and call this indication ima’."
       ],
-      "sharh": "Mentioning a particular feature alongside a decision can draw attention to the reason for that decision."
+      "sharh": "A feature singled out alongside a ruling may be a clue to the reason for that ruling."
     },
     "78": {
       "translation": [
@@ -585,7 +585,7 @@
         "Fourth come the questions concerning the independent jurist",
         "and the counterpart known as the follower."
       ],
-      "sharh": "This last topic concerns the person making a legal judgement and the person relying on another’s judgement."
+      "sharh": "The final section turns to the jurist who can work out a ruling and the person who relies on that jurist."
     },
     "84": {
       "translation": [
@@ -606,14 +606,14 @@
         "Independent judgement can be exercised in part,",
         "in a chapter or a question within one’s learning."
       ],
-      "sharh": "Expertise may be local. Someone who masters the proofs and method for one question can qualify there without mastering every branch."
+      "sharh": "Someone can qualify to reason independently about one particular problem by mastering the evidence relevant to it."
     },
     "87": {
       "translation": [
         "When proofs seem to conflict, reconcile them,",
-        "then consider abrogation, weigh them, then suspend judgement."
+        "then consider abrogation and weigh the proofs. If still in doubt, stop and make no claim."
       ],
-      "sharh": "The order matters because reconciliation gives effect to both texts. Suspending judgement is the final response when the methods yield no answer."
+      "sharh": "When two proofs seem to conflict, first see whether both can stand. Then ask if one superseded the other, then weigh them. If the question is still open, suspend judgement."
     },
     "88": {
       "translation": [
@@ -634,7 +634,7 @@
         "The topics of legal theory are complete.",
         "My Lord, bless the Messenger."
       ],
-      "sharh": "The closing prayer returns to the Messenger named in the opening couplet, after all four groups of questions have been covered."
+      "sharh": "With all four topics complete, he returns to his opening prayer for the Prophet."
     }
   },
   "words": {
@@ -708,6 +708,66 @@
       "root": "س ك ت",
       "meaning": "Sukuti, tacit agreement inferred when other qualified jurists hear a ruling and raise no objection."
     },
+    "56.2.1": {
+      "word": "نَصّاً",
+      "head": "نَصّ",
+      "root": "ن ص ص",
+      "meaning": "Nass, wording that admits only one relevant interpretation here."
+    },
+    "56.2.4": {
+      "word": "مُجمَلا",
+      "head": "مُجمَل",
+      "root": "ج م ل",
+      "meaning": "Mujmal, wording whose intended sense needs clarification."
+    },
+    "60.2.5": {
+      "word": "الإِجزاءُ",
+      "head": "إِجزاء",
+      "root": "ج ز أ",
+      "meaning": "Ijza', fulfilling the obligation so the act need not be repeated."
+    },
+    "65.2.4": {
+      "word": "الإِطلاقِ",
+      "head": "إِطلاق",
+      "root": "ط ل ق",
+      "meaning": "Itlaq, reference to a kind without a qualifying restriction."
+    },
+    "66.2.5": {
+      "word": "فَاسمَعوا",
+      "head": "اِسمَعوا",
+      "root": "س م ع",
+      "meaning": "Listen. The printed verse ends with this word. The reciter stops after “whichever”."
+    },
+    "70.2.2": {
+      "word": "وَالاِستِثناءِ",
+      "head": "الاِستِثناء",
+      "root": "ث ن ي",
+      "meaning": "Istithna', excluding part of what the words would otherwise cover."
+    },
+    "72.2.4": {
+      "word": "بِالتَّأويلِ",
+      "head": "تَأويل",
+      "root": "أ و ل",
+      "meaning": "Ta'wil, adopting a less obvious reading because evidence supports it."
+    },
+    "73.1.2": {
+      "word": "أَوقِفهُ",
+      "head": "أَوقِف",
+      "root": "و ق ف",
+      "meaning": "Suspend judgement until the meaning is made clear."
+    },
+    "75.1.3": {
+      "word": "اِقتِضاءِ",
+      "head": "اِقتِضاء",
+      "root": "ق ض ي",
+      "meaning": "Iqtida', an implication needed to make an utterance true or legally coherent."
+    },
+    "80.2.1": {
+      "word": "لِغالِبٍ",
+      "head": "غالِب",
+      "root": "غ ل ب",
+      "meaning": "The usual situation. Mentioning it need not exclude less common cases."
+    },
     "39.1.2": {
       "word": "القِياسُ",
       "head": "قِياس",
@@ -747,66 +807,6 @@
       "word": "البَراءَةَ الأَصلِيَّه",
       "head": "البَراءَة الأَصلِيَّة",
       "meaning": "“Original freedom from liability”, the starting assumption that no obligation is owed."
-    },
-    "56.2.1": {
-      "word": "نَصّاً",
-      "head": "نَصّ",
-      "root": "ن ص ص",
-      "meaning": "Nass, wording that admits only one relevant interpretation here."
-    },
-    "56.2.4": {
-      "word": "مُجمَلا",
-      "head": "مُجمَل",
-      "root": "ج م ل",
-      "meaning": "Mujmal, wording whose intended sense needs clarification."
-    },
-    "60.2.5": {
-      "word": "الإِجزاءُ",
-      "head": "إِجزاء",
-      "root": "ج ز أ",
-      "meaning": "Ijza', fulfilling the obligation so the act need not be repeated."
-    },
-    "65.2.4": {
-      "word": "الإِطلاقِ",
-      "head": "إِطلاق",
-      "root": "ط ل ق",
-      "meaning": "Itlaq, reference to a kind without a qualifying restriction."
-    },
-    "66.2.5": {
-      "word": "فَاسمَعوا",
-      "head": "اِسمَعوا",
-      "root": "س م ع",
-      "meaning": "“Listen.” This completes the printed verse. Al-Rahhal stops after wa-ayy and starts the next line with nakira. The printed closing word is unvoiced."
-    },
-    "70.2.2": {
-      "word": "وَالاِستِثناءِ",
-      "head": "الاِستِثناء",
-      "root": "ث ن ي",
-      "meaning": "Istithna', excluding part of what the words would otherwise cover."
-    },
-    "72.2.4": {
-      "word": "بِالتَّأويلِ",
-      "head": "تَأويل",
-      "root": "أ و ل",
-      "meaning": "Ta'wil, adopting a less obvious reading because evidence supports it."
-    },
-    "73.1.2": {
-      "word": "أَوقِفهُ",
-      "head": "أَوقِف",
-      "root": "و ق ف",
-      "meaning": "Suspend judgement until the wording is clarified. Both impressions write an alif and waw before the qaf. The reciter’s initial vowel supports the causative imperative awqifhu."
-    },
-    "75.1.3": {
-      "word": "اِقتِضاءِ",
-      "head": "اِقتِضاء",
-      "root": "ق ض ي",
-      "meaning": "Iqtida', an implication needed to make an utterance true or legally coherent."
-    },
-    "80.2.1": {
-      "word": "لِغالِبٍ",
-      "head": "غالِب",
-      "root": "غ ل ب",
-      "meaning": "The usual situation. Mentioning it need not exclude less common cases."
     },
     "85.1.5": {
       "word": "بِالمَلَكَه",

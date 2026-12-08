@@ -12,7 +12,11 @@ YAMNet’s 95th-percentile instrument score was 0.043 on a 0–1 scale. A second
 
 ## Text and commentary
 
-Al-Aghani, III, 168, gives nine of these verses. It omits the second verse present in this recording and in the digital diwan. Abu Tammam's Wahshiyyat, p. 164, supplies an independent opening witness. At verse 4 al-Aghani gives the curtailed «الثّرى» for wealth and «خزوزا» for expensive cloth alongside brocade. The recogniser gives «خزورا» and the close acoustic comparison points the same way, but the textile in the source explains both the grammar and the purchase. That distinction is in the word note. Only the last half-line is shared with the separate poem by Amr ibn al-Ahtam.
+Al-Aghani, III, 168, gives nine of these verses. It omits the second verse present in this recording and in the digital diwan. Abu Tammam’s *al-Wahshiyyat*, p. 164, quotes the opening three verses. At verse 4 al-Aghani gives the curtailed «الثّرى» for wealth and «خزوزا» for expensive cloth alongside brocade. The recogniser gives «خزورا» and the close acoustic comparison points the same way, but the textile in the source explains both the grammar and the purchase. That distinction is in the word note. Only the last half-line is shared with the separate poem by Amr ibn al-Ahtam.
+
+At 1.1 *al-Wahshiyyat* and the 1948 Beirut anthology *منتقيات أدباء العرب في الأعصر العباسية* both print «يُفِيقُ». The anthology’s note 3 reads «يأتي بالخصب بعد الضيق». The audio comparison favours «يَفيقُ» with a short a in the first syllable. Ibn Manzur records «فَاقَ يَفِيقُ» under فيق for someone breathing his last. With hardship as its subject, the sung form can suggest that hardship itself is coming to an end. [Abu Tammam, p. 164](https://shamela.ws/book/36082/158) · [Beirut anthology, printed p. 26, note 3](https://mc.dlib.nyu.edu/files/books/aub_aco004562/aub_aco004562_hi.pdf#page=30) · [Lisan al-Arab, X, p. 321](https://shamela.ws/book/1687/4990)
+
+At 2.1 *al-Wahshiyyat* prints «ذَرَانِي أَشُبْ هَمِّي بِرَاحٍ». The imperative governs the jussive of «شابَ يَشوبُ», “to mix”. The short form without a vowel after b also gives the regular opening of the tawil half, فعولن مفاعيلن. The Beirut anthology glosses the verb as mixing in note 4. In 2.2 the anthology prints the recorded contrast «فُرجةٌ ومضيق» where *al-Wahshiyyat* has «كربةٌ ومضيق». [Abu Tammam, p. 164](https://shamela.ws/book/36082/158) · [Beirut anthology, printed p. 26, note 4](https://mc.dlib.nyu.edu/files/books/aub_aco004562/aub_aco004562_hi.pdf#page=30)
 
 - [ديوان بشار](https://dawawin.ir/ar/%D8%A8%D8%B4%D8%A7%D8%B1-%D8%A8%D9%86-%D8%A8%D8%B1%D8%AF/465/)
 - [الوحشيات لأبي تمام، شاهد للمطلع](https://shamela.ws/book/36082/158)
@@ -24,7 +28,13 @@ The following scores compare candidate words in the same acoustic window. A high
 
 | Half | Candidate words and scores |
 | --- | --- |
+| 1.1 | «يَفيقُ» -26.69, «يُفيقُ» -35.88 |
+| 2.1 | «أَشُب» -45.44, «أَشُبَّ» -51.08, «أَشُبُّ» -52.96 |
 | 4.2 | «خزورا» -25.31, «خزوزا» -30.10 |
+
+The opening comparison used the whole half at 0.54–5.34 s with the same surrounding words. The two candidates differ only in the vowel of the first syllable of «يفيق».
+
+The 2.1 comparison used the full performed half (11.42–16.18 s) and the same surrounding words for each candidate. The model favours the ending without a vowel by 7.52 points over the previous «أَشُبُّ». Its romanisation does not distinguish consonant doubling here. The jussive spelling in *al-Wahshiyyat*, the metre and the printed gloss independently identify the verb.
 
 ## Verse coverage and timing
 

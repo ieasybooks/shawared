@@ -87,3 +87,11 @@ The table gives actual model scores, with larger values fitting better. These do
 | 8.1.4 | يُحزِن | -15.09 | يُحزِنُ | -15.99 | 0.90 |
 
 The independent phone traces are retained in `phones-initial.json` and `phones.json`. The content and house-style checks pass with the documented shared-word notice and the pending batch audio upload.
+
+### Bilingual editorial review, verses 1–18
+
+Mardam p. 171 quotes the occasion, «فصلب يوماً إلى الليل مجرّداً ثمّ أنزل». The introduction names the speaker and the spectator’s viewpoint. The divided word for Monday at 1 needs only its reading across the break. At 3 Mardam p. 172 distinguishes «التنكيل به» and «الفرار عنه والإحجام». At 4 هل asks a question. At 7 the first half’s subject is the exposed poet and the comparison is the publicly visible moon. Both cards show fullness and the other vowel. Lisan al-Arab, entry تمم, lists «تمّاً … وتماماً». At 12 Mardam p. 173 explains «الوسامة أثر الحسن والقبول الحسن والشارة». At 17 the days trip him after he helped the people they had tripped. The first-edition and anthology differences remain in the dossier.
+
+[Mardam p. 171](https://archive.org/details/20201105_20201105_2037/page/n170/mode/1up) · [Mardam p. 172](https://archive.org/details/20201105_20201105_2037/page/n171/mode/1up) · [Mardam p. 173](https://archive.org/details/20201105_20201105_2037/page/n172/mode/1up) · [Mardam p. 174](https://archive.org/details/20201105_20201105_2037/page/n173/mode/1up) · [Lisan al-Arab XII, p. 67](https://shamela.ws/book/1687/5983) · [al-Muntahal pp. 266–267](https://shamela.ws/book/21105/256)
+
+At 3 «رفعة» continues the public honour of verse 2. At 12 «القبول» is a quality he retains. Mardam p. 173, n. 5 glosses it «الحسن والشارة». At 13 n. 6 explicitly calls «وبنانه» a copying error. The on-screen cards now give the gloss for eloquence and the rejected spelling stays in the source record.

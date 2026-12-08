@@ -16,7 +16,7 @@ The opening sadr scans in tawil as *i-dhaj-ta / ma-ʿat-yaw-man / qu-ray-shun / 
 
 ## Readings and verification
 
-The continuous readings support «فإن» at 2.1 and «وإن» at 3.1. The first agrees with al-Tunji, the second with the Sira. The word fits favour the displayed conjunctions by 2.17 and 3.40 points respectively. At 6.2 Ibn Hisham gives «أجحارها» and reports «أحجارها». Al-Tunji has «أحجارها» in the text, «أجحارها» in the notes. Al Yasin prints «أعجازها» with the other readings recorded. The isolated word at 50.68–51.50 on the edited clock scores −15.57 for «أجحارها», −19.07 for «أحجارها», −23.91 for the complete Audar transcript’s «أشجارها», and −32.32 for «أعجازها». The Sira’s reference to places of refuge underlies the card. The lead in the closest acoustic pair is modest.
+The continuous readings support «فإن» at 2.1 and «وإن» at 3.1. The first agrees with al-Tunji, the second with the Sira. The word fits favour the displayed conjunctions by 2.17 and 3.40 points respectively. At 6.2 Ibn Hisham gives «أجحارها» and reports «أحجارها». Al-Tunji p. 83 prints «أحجارها» and explains «أكنافها». His note on this page gives no second spelling. Al Yasin prints «أعجازها» with the other readings recorded. The isolated word at 50.68–51.50 on the edited clock scores −15.57 for «أجحارها», −19.07 for «أحجارها», −23.91 for the complete Audar transcript’s «أشجارها», and −32.32 for «أعجازها». The Sira’s reference to places of refuge underlies the card. The lead in the closest acoustic pair is modest.
 
 All fourteen halves went through the narrow verifier for release 3087a99af9034ba9. The first and last also received wider context, in addition to the two flags.
 
@@ -26,3 +26,9 @@ All fourteen halves went through the narrow verifier for release 3087a99af9034ba
 | 7.1 | بنا انتعش العود الدواء وانما | بأن تعشى العود الذوؤ وإنما | The clips disagree on the letters of «الذواء». The Sira explains that the branch has lost its moisture, and both printed collections give the same word. Its revival sets up «تندى» in the following half. |
 
 Widened 1.1 recovers «إذا اجتمعت يوماً قريش لمفخر». Widened 7.2 runs «تندى وتنمى» together. Its full length and the closing «أرومها» confirm the endpoint. The acoustic comparisons use transcriptions and aligned word scores.
+
+## Bilingual reading
+
+Ibn Ishaq’s framing at Ibn Hisham I:269 names both family groups and the exception of Abu Lahab. For 2 al-Tunji p. 82 gives «حصّلت: ميّزت» beside «حضرت» in another witness, while Ibn Hisham prints «حَصَلَت». The previously compared app window 13.18–13.84 s leaves the two vowels of حصل close. I:269 n. 3 explains the lean and fat at 4 by family standing, «لمن ليس نسبه هنالك». Note 4 makes the turned cheek the «فعل المتكبر». [Ibn Hisham I:269](https://shamela.ws/book/23833/292) · [al-Tunji p. 82](https://archive.org/details/20221025_20221025_1513/page/n81/mode/1up)
+
+For 6, Ibn Hisham’s editors assign «حصونها ومعاقلها» to أجحارها and «بيوتها ومساكنها» to أحجارها. Al-Suhayli, *al-Rawd al-unuf* III:60, expressly reverses them, «عن أحجارها … عن حصونها ومعاقلها» and «أجحارها بتقديم الجيم … عن بيوتها ومساكنها». Al-Tunji p. 83 n. 6 glosses his أحجارها with «أكنافها». Al Yasin p. 175 prints أعجازها and lists the other spellings. At 7 the Sira gives «الذي جفت رطوبته» and «الأرومة وهي الأصل». The established word cue for 6 is 50.68–51.50 s. [Al-Suhayli III:60](https://shamela.ws/book/6864/949) · [al-Tunji p. 83](https://archive.org/details/20221025_20221025_1513/page/n82/mode/1up) · [Al Yasin p. 175](https://archive.org/details/20191019_20191019/page/n174/mode/1up)

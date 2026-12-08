@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "A Song for the Discerning Student",
-  "intro": "In Rajab 1417 AH Sultan al-Sabhan finished this verse adaptation of Bakr Abu Zayd’s The Etiquette of Seeking Knowledge. He begins with a lover drunk on passion and invites him to turn that desire towards learning. Between the opening scene and the final prayer, the student chooses books and teachers, organises notes and tests what friends have learnt.",
+  "intro": "Sultan al-Shammari begins with a young man so drunk on love that he seems to have passed the stars. What heights might he reach if he loved learning that much? Completed in 1417 AH, the poem puts Bakr Abu Zayd’s Hilyat Talib al-Ilm into verse. It follows a pupil choosing a first book and teacher, organising a notebook and testing his memory with friends.",
   "abyat": {
     "1": {
       "translation": [
         "The woman in the sash sings and sways for joy,",
         "holding you with a glance that complains of weariness."
       ],
-      "sharh": "The sash, swaying figure and languid glance place the listener in a love poem before the course in study begins."
+      "sharh": "The woman in the sash sways with delight. It is her languid glance that catches the young man."
     },
     "2": {
       "translation": [
@@ -32,7 +32,7 @@
         "You never loved distinction or longed to seek it.",
         "Had you done so, you would have won honour and standing."
       ],
-      "sharh": "The rebuke redirects desire itself towards a different object."
+      "sharh": "The poet asks him to put the desire he lavishes on love into the pursuit of learning and honour."
     },
     "5": {
       "translation": [
@@ -46,21 +46,21 @@
         "I have come to string this Ornament in verse,",
         "leading it forth in gentle words in hope of God’s reward."
       ],
-      "sharh": "The work’s title means an ornament. The verb for versifying can also mean stringing its beads."
+      "sharh": "An ornament gives Bakr Abu Zayd’s book its title. Versifying the book and stringing the beads of a necklace take the same verb in Arabic."
     },
     "7": {
       "translation": [
         "In woven verse I clothe the best of prose,",
         "taken from what the accomplished scholar gathered."
       ],
-      "sharh": "The clothing belongs to the verse-maker, while the material comes from the earlier author."
+      "sharh": "The counsel is Abu Zayd’s prose. The clothing his admirer gives it is verse."
     },
     "8": {
       "translation": [
         "Sincerity is the foundation of foundations. Work for it.",
         "Give your heart wholly to the Lord and reach your aim."
       ],
-      "sharh": "The first decision concerns why the student studies at all."
+      "sharh": "Before choosing a book or a teacher, the student has to ask why he is studying."
     },
     "9": {
       "translation": [
@@ -81,7 +81,7 @@
         "“Fear of God is the root of knowledge” is a saying",
         "handed down from one who attained high rank,"
       ],
-      "sharh": "The speaker’s identity is delayed. The quotation supplies a test for the practical effect of learning."
+      "sharh": "He quotes a saying that makes awe of God the root of learning. The next line names the scholar to whom he attributes it."
     },
     "12": {
       "translation": [
@@ -130,7 +130,7 @@
         "Give up chasing the dinar. How strange",
         "to chase the very thing that brings you down."
       ],
-      "sharh": "The hunter pursues his own undoing when wealth becomes the governing aim."
+      "sharh": "The man chases money until the very thing he wants brings him down."
     },
     "19": {
       "translation": [
@@ -144,7 +144,7 @@
         "Do not make a habit of joking. It is a failing.",
         "How much mischief and sorrow it has brought."
       ],
-      "sharh": "The warning concerns jokes made into a habit, with consequences beyond the speaker’s intention."
+      "sharh": "Someone who is forever joking can hurt a friend or start a quarrel without meaning to."
     },
     "21": {
       "translation": [
@@ -165,7 +165,7 @@
         "Spread the greeting of peace, shun arrogance and smile",
         "at those you meet. Do not walk about looking wan."
       ],
-      "sharh": "A serious student can greet people warmly. A grim face is no measure of learning."
+      "sharh": "The student can carry himself with dignity and still greet people with a smile."
     },
     "24": {
       "translation": [
@@ -207,7 +207,7 @@
         "Think a matter over and you will grasp it. Do not rush.",
         "Refine your wording. That too is a duty."
       ],
-      "sharh": "Clear expression is a second task after careful thought."
+      "sharh": "First work out what you mean. Then find the words that will convey it."
     },
     "30": {
       "translation": [
@@ -221,7 +221,7 @@
         "Take the foundations and master them. Once they hold,",
         "you have driven a tent rope into the heights."
       ],
-      "sharh": "A tent stays up through ropes secured at their ends. The image gives ambition an anchor."
+      "sharh": "His ambition is a tent pitched in the heights. It stays up only if its ropes hold. Mastering the basics secures them."
     },
     "32": {
       "translation": [
@@ -242,7 +242,7 @@
         "Do not move without reason from one primer",
         "to the next. You will meet toil and exhaustion."
       ],
-      "sharh": "Repeatedly changing primers makes the pupil work through beginnings again without progressing."
+      "sharh": "A pupil who keeps changing primers has to begin again each time."
     },
     "35": {
       "translation": [
@@ -277,7 +277,7 @@
         "Then take the Four Principles, and after those two, the Removal of Doubts.",
         "Take your due share of learning in divine unity."
       ],
-      "sharh": "The Three Foundations and Four Principles are the first two works. Muhammad ibn Abd al-Wahhab’s Removal of Doubts follows them."
+      "sharh": "The Three Foundations comes first, then the Four Principles. Removal of Doubts is third. Muhammad ibn Abd al-Wahhab wrote all three."
     },
     "40": {
       "translation": [
@@ -340,7 +340,7 @@
         "For hadith terminology take a fine Selection,",
         "then seek your aim in al-Iraqi’s thousand-line poem."
       ],
-      "sharh": "The Selection is Ibn Hajar’s Nukhbat al-fikar. Al-Iraqi’s Alfiyya treats hadith terminology, a different subject from Ibn Malik’s grammar in bayt 43."
+      "sharh": "For hadith terminology he moves from Ibn Hajar’s Nukhbat al-Fikar to al-Iraqi’s thousand-line poem. The earlier Alfiyya, by Ibn Malik, taught grammar."
     },
     "49": {
       "translation": [
@@ -354,7 +354,7 @@
         "Umdat al-fiqh and then al-Muqni' complete",
         "a set of three. Master them and earn the name."
       ],
-      "sharh": "The two books by Ibn Qudama join Zad to make the three manuals being counted."
+      "sharh": "The two works by Ibn Qudama, Umdat al-Fiqh and al-Muqni', join the previously named Zad to make three legal manuals."
     },
     "51": {
       "translation": [
@@ -389,7 +389,7 @@
         "Repeat its problems, memorise their proofs,",
         "and learn addition, fractions and ratios."
       ],
-      "sharh": "Different heirs’ fractions make arithmetic part of the legal lesson."
+      "sharh": "To work out the heirs’ shares, the student has to practise adding fractions and calculating ratios."
     },
     "56": {
       "translation": [
@@ -417,7 +417,7 @@
         "The foundation of this is learning from someone",
         "whose experience cuts through a difficult point."
       ],
-      "sharh": "After the long reading list, a person with experience still has a job that a list cannot do."
+      "sharh": "After the long list of books comes the teacher, whose experience can untangle what a pupil struggled with on the page."
     },
     "60": {
       "translation": [
@@ -431,7 +431,7 @@
         "Do not interrupt him in a lesson and cut him off",
         "from his point. Stay clear of idle talk."
       ],
-      "sharh": "The repeated root connects interrupting a speaker with literally cutting his argument short."
+      "sharh": "A pupil who interrupts can break the teacher’s train of thought before the class hears the point."
     },
     "62": {
       "translation": [
@@ -445,7 +445,7 @@
         "If something occurs to you, advise him,",
         "showing neither resentment nor anger in your counsel."
       ],
-      "sharh": "A correction can be offered respectfully even to the person teaching the lesson."
+      "sharh": "A pupil may notice something the teacher ought to hear. He can say it without turning the correction into a quarrel."
     },
     "64": {
       "translation": [
@@ -459,7 +459,7 @@
         "He is a counsellor who shares his experience.",
         "From his counsel you gather pomegranates and fresh dates."
       ],
-      "sharh": "The ripe fruit makes accumulated experience something a younger student can gather."
+      "sharh": "The student gathers the fruit of an older teacher’s experience. Here it is pomegranates and fresh dates. In print the second fruit is grapes."
     },
     "66": {
       "translation": [
@@ -473,7 +473,7 @@
         "Write the lesson down and learn it with due care.",
         "One day you may need what was written."
       ],
-      "sharh": "The object of both writing and learning is the lesson. The student may one day need what they wrote today."
+      "sharh": "Write down the lesson and learn it. One day you may need the words you put on the page."
     },
     "68": {
       "translation": [
@@ -494,21 +494,21 @@
         "Beware the company of the self-interested and avoid",
         "the pleasure-seeker when you choose a companion."
       ],
-      "sharh": "A relationship built on advantage or entertainment can end as soon as its occasion does."
+      "sharh": "One companion disappears when the benefit ends, another when the fun is over."
     },
     "71": {
       "translation": [
         "Befriend the person of virtue. In their company",
         "you encounter generous conduct, good character and perseverance."
       ],
-      "sharh": "Steady work is one of the habits that can be acquired simply by keeping good company."
+      "sharh": "Choose a companion whose character you admire. Spending time together can teach generosity and perseverance."
     },
     "72": {
       "translation": [
         "People are like sandgrouse. Each draws something",
         "from finding its like and settling at ease beside it."
       ],
-      "sharh": "The flock illustrates affinity and the way companions acquire one another’s habits."
+      "sharh": "Sandgrouse settle with birds like themselves. People too find comfort in their companions and pick up their habits."
     },
     "73": {
       "translation": [
@@ -536,14 +536,14 @@
         "Keep yourself a notebook for research",
         "and protect your book from damage."
       ],
-      "sharh": "A research notebook is valuable both as a place to record findings and as an object that can be lost."
+      "sharh": "Keep a notebook for new findings and look after it so that you can go back to them."
     },
     "77": {
       "translation": [
         "Once you gather, dear brother, what will help",
         "your studies, organise everything that was written."
       ],
-      "sharh": "Written notes become usable when the learner can find them again."
+      "sharh": "Once the notes have accumulated, sort them so you can find the one you need."
     },
     "78": {
       "translation": [
@@ -557,7 +557,7 @@
         "Revisit what you memorise from time to time.",
         "Some matters slip away when neglected."
       ],
-      "sharh": "Learning a passage once gives no guarantee that it will still be there later."
+      "sharh": "Something you knew yesterday can slip away. Return to it from time to time."
     },
     "80": {
       "translation": [
@@ -571,7 +571,7 @@
         "Learn the rules of God’s law by examining",
         "general statements. Revelation’s spring has not run dry."
       ],
-      "sharh": "A general text may illuminate more than the first case a reader encountered."
+      "sharh": "A general statement can yield a rule for several cases. Revelation is a spring that keeps giving. In print the poet names its two sources, the Quran and the Sunna."
     },
     "82": {
       "translation": [
@@ -599,7 +599,7 @@
         "Half your learning is “I do not know”. Lose that",
         "and you drag your tail towards ruin."
       ],
-      "sharh": "Knowing where to stop is a scholarly skill. The image makes someone who claims every answer drag a tail towards disaster."
+      "sharh": "Part of learning is knowing when to say “I don’t know”. The man who always claims an answer drags his tail towards ruin."
     },
     "86": {
       "translation": [
@@ -620,7 +620,7 @@
         "Also set aside time to recover,",
         "with light pleasures that drive off fatigue."
       ],
-      "sharh": "Rest has a place in a schedule built for sustained concentration."
+      "sharh": "Take time to rest so you can come back to your studies refreshed."
     },
     "89": {
       "translation": [
@@ -669,7 +669,7 @@
         "Exchanging questions calls what was learnt to mind,",
         "provided you avoid triviality and quarrels."
       ],
-      "sharh": "Discussion serves memory when the participants keep the subject in view."
+      "sharh": "Friends take turns putting questions to one another. Each draws something back into memory."
     },
     "96": {
       "translation": [
@@ -683,7 +683,7 @@
         "Knowledge calls out for action. Keep",
         "what knowledge requires, whether restraint or a deed."
       ],
-      "sharh": "Learning calls for action in two directions, doing what is asked and leaving what is forbidden."
+      "sharh": "Learning calls to its possessor to act on it. Sometimes that means doing something, sometimes holding back."
     },
     "98": {
       "translation": [
@@ -697,7 +697,7 @@
         "Pay its alms by sharing knowledge, to purify it.",
         "Do not conceal it. Speak out when duty requires it."
       ],
-      "sharh": "The analogy makes sharing a due attached to possession, here the possession of knowledge."
+      "sharh": "Someone with wealth gives a portion in alms. What a scholar owes from the knowledge they possess is to share it."
     },
     "100": {
       "translation": [
@@ -718,7 +718,7 @@
         "Beware of flattering for some passing gain.",
         "Say what appears true to you. Do not take lying lightly."
       ],
-      "sharh": "Passing gain is the attraction that makes flattery tempting."
+      "sharh": "The poet warns against flattering someone for a passing gain. Here the pupil must not take lying lightly. In print the warning is against resorting to a lie."
     },
     "103": {
       "translation": [
@@ -739,14 +739,14 @@
         "On buying a book, go promptly over",
         "what it contains. Learn what the books can tell you."
       ],
-      "sharh": "A first survey builds a map for later reading."
+      "sharh": "Leaf through a new book when you buy it. Find out what it covers and where to look when you need it."
     },
     "106": {
       "translation": [
         "Learn the terminology used",
         "by the author, so you do not reap fatigue."
       ],
-      "sharh": "An author’s private convention can make a familiar word misleading until the convention is known."
+      "sharh": "An author may use a familiar word in a special sense. Finding out what it means there can save the reader a great deal of wasted effort."
     },
     "107": {
       "translation": [
@@ -760,14 +760,14 @@
         "Never claim something you lack,",
         "like someone in a garment of falsehood claiming wonders."
       ],
-      "sharh": "One garment appears in the poem. In the hadith reported by Asma in al-Bukhari 5219, someone claiming a gift they never received is like a person wearing two garments of falsehood."
+      "sharh": "Claiming learning one lacks is like dressing up in a false garment. The image comes from a report about someone pretending to have received a gift, where there are two such garments."
     },
     "109": {
       "translation": [
         "Fear taking the foremost seat before understanding.",
         "Occupy yourself with accuracy, research and revision."
       ],
-      "sharh": "The front of the circle is the teacher’s place. Sitting there too soon reverses the course of training."
+      "sharh": "The seat at the front belongs to the teacher. Take it too soon and you may be called on to explain what you have yet to learn."
     },
     "110": {
       "translation": [
@@ -802,7 +802,7 @@
         "Beware argument that casts people into valleys",
         "of error and leaves grief behind."
       ],
-      "sharh": "The valley of error recalls the lover’s fall into a valley at the beginning."
+      "sharh": "The lover at the opening fell into a valley of shame. Here a futile argument can take someone down into a valley of error."
     },
     "115": {
       "translation": [
@@ -837,7 +837,7 @@
         "disclosing your secrets, carrying tales or",
         "listening to an innovator intent on harm,"
       ],
-      "sharh": "The first dangers concern what a person tells others and to whom they are willing to listen."
+      "sharh": "Among the habits he warns against are betraying a confidence, passing on gossip and listening to someone he considers a religious innovator. In print he warns against sitting with that person."
     },
     "120": {
       "translation": [
@@ -872,10 +872,15 @@
         "Say, “My God, free the face of the maker of these verses.",
         "My Creator, keep him from the fires and flame.”"
       ],
-      "sharh": "The poet’s face stands for his whole person. The performance puts the prayer in the listener’s voice, while both written witnesses instruct the listener to pray for the poet indirectly."
+      "sharh": "The listener now speaks the prayer, asking God to save the poet from the fire. In the written version the poet asks the listener to pray for him and leaves the actual words to the listener."
     }
   },
   "words": {
+    "72.1.3": {
+      "word": "القَطا",
+      "root": "ق ط و",
+      "meaning": "Qata, sandgrouse, desert birds observed in flocks."
+    },
     "1.1.2": {
       "word": "الوِشاحِ",
       "head": "الوِشاح",
@@ -977,7 +982,7 @@
     "48.2.5": {
       "word": "الأَلفِيَّةِ",
       "head": "الأَلفِيَّة",
-      "meaning": "Alfiyya, here al-Iraqi’s thousand-line poem on hadith terminology. The recording supports alfiyyati, with the genitive ending after min. The print has a second i on the doubled y here, though it gives the usual a for Ibn Malik’s grammar at 43."
+      "meaning": "Al-Iraqi’s thousand-line poem on hadith terminology, al-Tabsira wa-l-Tadhkira. The reciter says alfiyyati. Here the booklet prints alfiyyiti."
     },
     "49.1.3": {
       "word": "الآدابَ",
@@ -1021,11 +1026,6 @@
       "head": "عَلِمَ",
       "root": "ع ل م",
       "meaning": "Know the lesson. The command pairs writing it down with understanding it."
-    },
-    "72.1.3": {
-      "word": "القَطا",
-      "root": "ق ط و",
-      "meaning": "Qata, sandgrouse, desert birds observed in flocks."
     },
     "73.1.5": {
       "word": "ذا",

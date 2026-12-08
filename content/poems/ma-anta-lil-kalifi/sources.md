@@ -51,3 +51,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 34.1 | «معموره» → «معمورات» | Both whole-track transcripts match. |
 | 40.1 | «محله» → «محلاته» | Cohere matches in the whole-track context. |
 | 41.1 | «وبسطت» → «وبسط» / «عنايه» → «عنايته» | Both whole-track transcripts match. |
+
+## Listening edition review
+
+Al-Sayrafi, p. 159 n. 5, says the rough ground shelters the animals «من جوارح الطير والسباع». P. 160 n. 19 gives both the longest night and the full moon. In n. 23 the repeated nouns evoke «العمد», clouds bearing signs of rain, and «السيوف وحدّها», while qualities of the forebears remain the context in 22. N. 24 identifies Kaʿb and Wahb; p. 162 n. 43 allows an excuse offered without good grounds. [p. 158](https://archive.org/details/3300pdf_202001/page/n222/mode/1up) · [p. 159](https://archive.org/details/3300pdf_202001/page/n223/mode/1up) · [p. 160](https://archive.org/details/3300pdf_202001/page/n224/mode/1up) · [p. 161](https://archive.org/details/3300pdf_202001/page/n225/mode/1up) · [p. 162](https://archive.org/details/3300pdf_202001/page/n226/mode/1up)

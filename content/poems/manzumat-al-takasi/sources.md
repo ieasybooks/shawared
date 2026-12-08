@@ -85,3 +85,9 @@ Final release **`f479c0e1e7c0cb0049827474094f43ddcb94798d3f8f4b1335bb1cfb9cf8e3c
 | 63.2 | مغيث كل مقتل أواه | الله مغيث كل مقتدر أواه | Neither automatic replacement agrees with the card. The r-like phone trace and modest score preference support the source reading المقتر as explained above. |
 
 The final snapshot keeps poem, cut plan, recitation, word alignment and report together. There are **64 Arabic explanations, 64 English explanations, 128 individual English half-translations and 100 exact paired word-note addresses**. `publication-audit.json` verifies every current text/word-note span and all 256 crop byte ranges. Upload publication changes only the recitation’s audio key; its independent hash check is recorded in the batch publication audit.
+
+### The taxi rider’s mock manual, 1–64
+
+The poet uses provisions for a harbour as the title in verse and stages formal disagreement over a hand gesture. [Al-Waaedh’s publication, heading and verses 8, 14–18](https://www.youtube.com/watch?v=wBBt8ibS7n4)
+
+The fare joke depends on the missing zero. The long warning about the car door belongs to the alighting chapter. After the skipped numeral in the description, printed labels are one ahead of the continuous performance. [Author’s text, fare and alighting chapters, performed verses 37–39 and 53–56](https://www.youtube.com/watch?v=wBBt8ibS7n4)

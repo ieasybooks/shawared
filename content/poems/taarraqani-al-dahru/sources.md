@@ -90,3 +90,7 @@ Equal-word candidates are compared within the stated app-clock windows. Scores a
 ## Checks
 
 Thirteen individual Arabic and English explanations, 26 distinct translated halves and 43 paired lexical notes. The final audit checks the release snapshots and signature, every word occurrence, all 27 timed halves including the opening repeat, exact note spans and actual PCM equality for all narrow and widened clips. Content and house-style checks pass; audio upload is pending.
+
+### Reading the poem
+
+At 1 p. 274 traces the image to «تعرّق العظم، وهو أخذ ما عليه». At 10 the gloss is explicit about capture and release, «جزوا نواصيهم، وأنعموا عليهم وخلّوهم». At 12 p. 277 prints «حقّ القرى» and also quotes «ونعرف حق الجوار», a duty to the protected neighbour. The two duties remain distinct on the card. [Tha’lab, p. 274](https://archive.org/details/KnSSa_TH/page/n273/mode/1up) · [p. 277](https://archive.org/details/KnSSa_TH/page/n276/mode/1up)

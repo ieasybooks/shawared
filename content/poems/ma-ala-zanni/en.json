@@ -3,8 +3,8 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "My Hope Can Bear Scrutiny",
-  "intro": "Ibn Zaydun addresses Abu Hafs ibn Burd from prison. Hope, suspicion and the small advantages of being overlooked pass quickly across the short lines. The cup his friend can still lift becomes a measure of the freedom one man possesses and the other lacks.",
+  "title": "I Have Good Reason to Hope",
+  "intro": "Ibn Zaydun writes from prison to his friend Abu Hafs ibn Burd. Some former friends shun him, and he pictures others asking after him like wolves prowling after prey. He wants Abu Hafs’s advice and asks to be remembered when the cup goes round.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "An oversight can be what saves you,",
         "and taking precautions what undoes you."
       ],
-      "sharh": "The compact parallel makes certainty about precautions difficult to sustain."
+      "sharh": "An oversight may let someone escape a danger that all his precautions would only bring upon him."
     },
     "4": {
       "translation": [
@@ -39,14 +39,14 @@
         "How often sitting still has helped,",
         "how often pursuit has come up empty."
       ],
-      "sharh": "The two Arabic verbs nearly rhyme even before the line reaches its rhyme word."
+      "sharh": "Sometimes sitting still pays off and all the effort of going after something comes to nothing. The Arabic sets two almost identical verbs against each other."
     },
     "6": {
       "translation": [
         "So the world goes. When some",
         "rise to honour, others are brought low."
       ],
-      "sharh": "The same moment in history has different occupants."
+      "sharh": "A turn of fortune can raise one person at the same moment that it brings another down."
     },
     "7": {
       "translation": [
@@ -81,7 +81,7 @@
         "My affection for you is an explicit text",
         "that no analogy has contradicted."
       ],
-      "sharh": "The jurist's text and analogy replace the arrow and bow heard earlier in the same rhyme."
+      "sharh": "He declares his love for his friend as plainly as a jurist cites a text. Even reasoning by analogy agrees with that declaration. The word for analogy sounds just like the word for bows in verse 4."
     },
     "12": {
       "translation": [
@@ -102,7 +102,7 @@
         "They looked at me as another Samiri,",
         "someone no one must touch."
       ],
-      "sharh": "The Samiri's sentence of “no contact” in Qur'an 20:97 makes avoidance vivid."
+      "sharh": "His former friends shrink from touching him. He compares himself to the Samiri in the story of Moses, condemned to go about saying “Do not touch me” (Qur'an 20:97)."
     },
     "15": {
       "translation": [
@@ -148,8 +148,8 @@
     },
     "21": {
       "translation": [
-        "Musk may crumble into the dust,",
-        "to be trodden underfoot and trampled."
+        "Musk is crumbled into the dust,",
+        "then trodden underfoot and trampled."
       ],
       "sharh": "A precious substance can occupy the lowest place and retain its fragrance."
     },
@@ -158,7 +158,7 @@
         "Do not let your pledge be a rose.",
         "Mine to you is evergreen myrtle."
       ],
-      "sharh": "Flowers represent different durations of friendship."
+      "sharh": "He asks his friend for a pledge that will stay green like myrtle. A rose would give him beauty for only a little while."
     },
     "23": {
       "translation": [
@@ -192,7 +192,7 @@
     "5.1.2": {
       "word": "أَجدى",
       "root": "ج د ي",
-      "meaning": "More beneficial, more useful."
+      "meaning": "Brought a benefit or proved worthwhile."
     },
     "7.2.2": {
       "word": "سَراةٌ",
@@ -238,6 +238,23 @@
       "head": "شِماس",
       "root": "ش م س",
       "meaning": "A mount’s shying and resistance. Time has long refused to be ridden."
+    },
+    "4.2.2": {
+      "word": "قِياسُ",
+      "head": "قِياس",
+      "root": "ق و س",
+      "meaning": "Bows, the weapons from which arrows are shot."
+    },
+    "9.2.4": {
+      "word": "إِياسُ",
+      "head": "إِياس",
+      "meaning": "Iyas ibn Muawiya, a judge proverbial for his quick understanding."
+    },
+    "11.2.3": {
+      "word": "قِياسُ",
+      "head": "قِياس",
+      "root": "ق ي س",
+      "meaning": "Reasoning by analogy, applying an established ruling to a similar case."
     }
   }
 }

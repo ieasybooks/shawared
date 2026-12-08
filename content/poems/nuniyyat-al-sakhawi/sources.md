@@ -84,3 +84,11 @@ The checks below use signed release `a54ab4e5c39ba88f`. Cohere transcribed all 1
 | 57.2 (2) | omits «للنا لكي ما يظهر الاخوان» | «لظللنا لكي ما يظهر الأخوان» | The repeated wider sample again recovers ظلّلنا and the complete purpose clause, matching the third printed sheet. Its ending الأخوان names the two like letters. The narrow clip again returned only punctuation. |
 | 60.1 | «رتل» → «بتل» | «لا تل ولا تسرف وأتق واجتنب» | The command is رتّل, immediately followed by the prohibition against excess and the command to read accurately. The complete Cohere utterance and each printed source give رتّل. The narrowed initial consonant produces another verb with no connection to this instruction. |
 | 62.2 | omits «در» | «در وفصل درها بجمان» | The expanded clip and both original utterances restore the opening دُرٌّ. The next two words وفصّل دُرّها vary the pearl image. The critical sheet places the first pearl at the beginning of this half. |
+
+### Al-Sakhawi’s examples for the ear, 1–64
+
+The balance measures the sound given to a letter. [Al-Bayjuri’s edition, sheet 1, verse 5](https://drive.usercontent.google.com/download?id=1PmisXb3OCBB4a3kP1KNT2mFHMI-RY0yX&export=download&confirm=t#page=1)
+
+The poem gives two accounts of mim before ba, the doubled m before another m, and the mnemonic of ten breathy letters. [Al-Bayjuri’s edition, sheet 3, verses 55–59](https://drive.usercontent.google.com/download?id=1PmisXb3OCBB4a3kP1KNT2mFHMI-RY0yX&export=download&confirm=t#page=3)
+
+The commentary explains the doubled consonant as two in succession. This underlies the audible example at 57. [Fath al-Majid, PDF leaf 42](https://files.quranpedia.net/attachments/documents/BOOK_19173_1.pdf#page=42)

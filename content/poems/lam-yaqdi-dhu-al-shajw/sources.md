@@ -22,3 +22,11 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 2.1 · 9.46 s | «تمس طيتها» → «تمسطيتها» | The words are present in full Cohere. |
 | 2.2 · 13.68 s | «المني امما» → «المناءم من» | The consonantal sequence is recovered in expanded Audar, full Audar after normalising vowel length and endings. |
 | 7.2 · 55.52 s | «يعلق هوي» → «يعلقها» | The words are present in full Cohere. |
+
+### Bilingual review, verses 1–8
+
+No. 33, p. 22 gives «يستوجب العطبا». It is the speaker’s sweeping assurance of ruin, stronger than “risks ruin”. At 4 «ترقرق … فانسكبا» separates gathering from falling. At 2 both taps now give the beauty sense and the other attested use of غانية. Lisan al-Arab XV, p. 138 records «غنيت بحسنها عن الزينة» and a separate account specifying a husband.
+
+[Scan n21](https://archive.org/details/3550pdf_202001/page/n21/mode/1up) · [Scan n49](https://archive.org/details/diwan_omar_ibn_abi_rabiaa/page/n49/mode/1up) · [Lisan al-Arab XV, p. 138](https://shamela.ws/book/1687/7750)
+
+At 6 the woman acts upon the lover in «جشّمته بالهوى تعباً». The verse and explanations now name her as the agent. Diwan no. 33, p. 22.

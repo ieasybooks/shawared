@@ -41,3 +41,15 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 17.2 · 212.82 s | «سناء وسنا» → «سنه وسنه» | Wider clip gives «فتنة تمت سنة وسنة». The edition retains «فِتنَةٌ تَمَّت سَناءً وَسَنا». |
 | 21.1 · 251.72 s | «بقضاء» → «بي قضي» | Wider clip recovers the edited half. |
 | 22.1 · 300.10 s | «اقدارنا» → «اقدام» | Full take recovers the edited half. |
+
+## Bilingual editorial review
+
+Naji describes the two survivors himself, «هي صارت أطلال جسد، وصار هو أطلال روح». This gives the title its two human referents. At 1 the explicit addressee is «يا فؤادي», so the requests in 2 address his heart. Naji p. 49 and Hindawi p. 41 both give «وارو عني». Haykal p. 350 also gives «وارو عني» but quotes «على أنغامه» for «على أطلاله». [Naji, p. 49](https://archive.org/details/hm4125/page/n50/mode/1up) · [Hindawi edition, p. 41](https://downloads.hindawi.org/books/60469752.pdf#page=41) · [Haykal, p. 350](https://shamela.ws/book/8641/349)
+
+At 5–8 the direct address «يا غراماً … في دمي» allows the eye and mouth of love in «ما انتزاعي دمعة من عينه / واغتصابي بسمة من فمه». The question at 8 returns to his own blood. At 9 both printings give «وقد أغريتني» where the app has «ناديتني». Both continue «بفم عذب المناداة رقيق» and leave the hand at 10 a hand held out *to* a drowning person, «مُدّت لغريق». [Naji, p. 50](https://archive.org/details/hm4125/page/n51/mode/1up) · [Hindawi edition, p. 41](https://downloads.hindawi.org/books/60469752.pdf#page=41) · [Hindawi edition, p. 42](https://downloads.hindawi.org/books/60469752.pdf#page=42)
+
+At 16 the mill effects the grinding, «يطحنني طحن الرحى». At 17 the edition’s notes spell out «السناء: الرفعة والشرف. السنا: ضوء البرق». The closing variants at 24 matter for the person addressed. Print reads «لا تقل شئنا! وقل لي الحظ شاء», Hindawi «لا تقل شيئاً! وقل لي: الحظ شاء», whereas the app gives «لا تقل شئنا فإن الحظ شاء». The longer poem continues beyond this stanza. [Naji, p. 52](https://archive.org/details/hm4125/page/n53/mode/1up) · [Naji, p. 54](https://archive.org/details/hm4125/page/n55/mode/1up) · [Naji, p. 63](https://archive.org/details/hm4125/page/n64/mode/1up) · [Hindawi edition, p. 47](https://downloads.hindawi.org/books/60469752.pdf#page=47)
+
+## Editorial review, 8 December 2026
+
+The commands in verse 2 continue the address to «يا فؤادي» in verse 1. The English explanation retains the echo between «اسقني» and «وارو عنّي … الدمع روى». The command to tell his story draws on the same root used for giving drink. [Naji, p. 49](https://archive.org/details/hm4125/page/n50/mode/1up)

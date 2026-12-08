@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "There Is the Malikiyya Campsite. Halt There",
-  "intro": "Ibn Hayyus's diwan identifies the patron of this poem as the sharif Fakhr al-Dawla. Summer and spring quarters echo each other at its opening before the traveller takes the road out of Syria. At the far end he finds gifts which arrive before a request, and whose scent makes them known before any report.",
+  "intro": "Ibn Hayyus asks his companion to stop with him at the Maliki woman’s old campsite. He bids farewell to the people of Syria to seek honour and finds a protector in the sharif Fakhr al-Dawla, whom the diwan names as his patron. The sharif gives before the poet can ask. When he tries to keep his kindness a secret, its fragrance gives him away.",
   "abyat": {
     "1": {
       "translation": [
@@ -127,10 +127,10 @@
     },
     "18": {
       "translation": [
-        "His favours are unclouded, the drink unbroken by",
-        "meagre sips, the company safe from fright."
+        "His favours come unspoiled, and the drink",
+        "is unstinted. His people live free of fear."
       ],
-      "sharh": "The open-handed welcome is experienced as a good drink taken in safety."
+      "sharh": "Under his protection one can accept a favour freely, drink one’s fill and live among people who have no cause for fear."
     },
     "19": {
       "translation": [
@@ -162,10 +162,10 @@
     },
     "23": {
       "translation": [
-        "and a hopeful giver whose gift came after praise,",
-        "so that he might never have given without the lure."
+        "and one to whom men look for gifts, who waits to hear their praise,",
+        "as though he would never have bestirred himself unless beguiled."
       ],
-      "sharh": "A gift elicited by a flattering prelude looks like the result of persuasion."
+      "sharh": "People look to this other man for gifts, but their praise has to come first. It is as though flattery had tricked him into making the effort. The sharif has already given before anyone asks."
     },
     "24": {
       "translation": [
@@ -184,9 +184,9 @@
     "26": {
       "translation": [
         "People turned back from it in fear",
-        "as a guide turns back from a road thick with lions."
+        "as a guide turns back from a road thick with beasts of prey."
       ],
-      "sharh": "If even the guide retreats, the solitude of the patron's route becomes intelligible."
+      "sharh": "Even an experienced guide draws back from a road haunted by beasts of prey. So others turn away from the difficult course the sharif has taken."
     },
     "27": {
       "translation": [
@@ -284,7 +284,7 @@
         "If I draw near, your hand's bounty is my homeland.",
         "If I go abroad, I still return to your kindness."
       ],
-      "sharh": "The patron's hand supplies a home capable of surviving geographical separation."
+      "sharh": "Near the sharif, the poet feels at home in what his hand gives. Distance still leaves him somewhere to turn when he needs kindness."
     },
     "41": {
       "translation": [
@@ -319,7 +319,7 @@
         "They visit me hurrying all day.",
         "When night grows black, they visit my bed."
       ],
-      "sharh": "The gifts follow a daily itinerary with the poet as their constant destination."
+      "sharh": "His gifts hurry to him all through the day and find him even in bed after dark."
     },
     "46": {
       "translation": [
@@ -368,14 +368,14 @@
         "You who alone possess such heights, your attributes",
         "are beyond another's claim, your rock beyond a blow."
       ],
-      "sharh": "With identical spelling the Arabic moves from his qualities to his hard rock."
+      "sharh": "A change in one vowel turns sifatuhu (صِفاتُهُ), his qualities, into safatuhu (صَفاتُهُ), his rock. No one can claim those qualities, and no one has struck that rock."
     },
     "53": {
       "translation": [
-        "For me to predict the end of your honour would be",
-        "to tell calamities, “Rule as you please, or leave off.”"
+        "Taking my midday rest in the court of your glory, I say",
+        "to misfortunes, “Do as you please, or leave off.”"
       ],
-      "sharh": "To imagine the end of the patron's standing is to imagine surrender to misfortune, an idea the following verse rejects."
+      "sharh": "Safe enough to take his midday rest in the court of the sharif’s glory, he tells misfortunes to do as they please. The first qa'il (قائل) means a man resting at noon, the second a man speaking."
     },
     "54": {
       "translation": [
@@ -387,16 +387,16 @@
     "55": {
       "translation": [
         "Let my people know that here, in this sanctuary,",
-        "I meet adversity with the bridge of my nose intact."
+        "I face adversity with the tip of my nose uncut."
       ],
-      "sharh": "An unmutilated nose marks an honour that has suffered no disfigurement."
+      "sharh": "A man whose nose had been cut bore a visible mark of humiliation. In the sharif’s keeping the poet can face adversity and appear before his own people with his honour intact."
     },
     "56": {
       "translation": [
         "Should our homes lie far apart tomorrow, I can spare you",
-        "if barren land can ever do without rich pasture."
+        "if barren land can ever take the place of rich pasture."
       ],
-      "sharh": "The impossible condition gives the apparent declaration of independence its real meaning."
+      "sharh": "A barren place could never take the place of rich pasture. The poet could no more dispense with his patron, however far away he travelled."
     },
     "57": {
       "translation": [
@@ -493,7 +493,13 @@
       "word": "ضافي",
       "head": "ضافٍ",
       "root": "ض ف و",
-      "meaning": "Ample or numerous, here describing the patron's following."
+      "meaning": "Ample, far-reaching. The patron’s protection is like shade broad enough to shelter those who come to him."
+    },
+    "17.2.5": {
+      "word": "التُّبَّعِ",
+      "head": "تُبَّع",
+      "root": "ت ب ع",
+      "meaning": "Shade. The sharif’s protection reaches everyone who takes shelter with him."
     },
     "18.2.2": {
       "word": "مُصَرَّدٍ",
@@ -511,7 +517,7 @@
       "word": "نَوالَهُ",
       "head": "نَوال",
       "root": "ن و ل",
-      "meaning": "His bounty, already bestowed before the poet's praise."
+      "meaning": "His gift. The man described here receives praise before he parts with it."
     },
     "31.1.2": {
       "word": "الصَّوارِمُ",
@@ -565,6 +571,30 @@
       "head": "نائِبَة",
       "root": "ن و ب",
       "meaning": "Calamities that befall a person."
+    },
+    "23.2.3": {
+      "word": "جَدَّ",
+      "head": "جَدَّ",
+      "root": "ج د د",
+      "meaning": "Bestirred himself to give. The diwan reads ma jada (ما جاد), “he would not have given.”"
+    },
+    "53.1.2": {
+      "word": "قائِلٌ",
+      "head": "قائِل",
+      "root": "ق ي ل",
+      "meaning": "A man taking his midday rest. The same sound returns at the end of the half with a different sense, “one who speaks.”"
+    },
+    "53.1.3": {
+      "word": "بِفِناءِ",
+      "head": "فِناء",
+      "root": "ف ن ي",
+      "meaning": "In the open court before a house. The sharif’s glory becomes a place where the visitor can rest in safety."
+    },
+    "55.2.3": {
+      "word": "بِمارِنٍ",
+      "head": "مارِن",
+      "root": "م ر ن",
+      "meaning": "The soft tip of the nose. To have it cut off was a mark of humiliation."
     }
   }
 }

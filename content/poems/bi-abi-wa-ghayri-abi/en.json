@@ -3,13 +3,13 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "My Father, and More Than My Father, as Ransom",
-  "intro": "Abu Tammam mourns the house of Humayd. He opens at a grave at al-Nibaj and later calls out to the day of Qahtaba’s death. The verse about the empty courtyards names two men called Muhammad and their brother. Both al-Tabrizi and al-Suli preserve conflicting accounts of how the name Qahtaba belongs in the family. By the end, time itself comes under the sentence it has passed on the brothers.",
+  "title": "My father and all besides as ransom, and that is little",
+  "intro": "Abu Tammam mourns the house of Humayd. He begins at a grave at al-Nibaj and later addresses the day of Qahtaba’s death. The commentaries give Qahtaba both as another name for Muhammad ibn Humayd and as the name of his brother. Looking at the empty homes, the poet names two Muhammads and a brother of theirs.",
   "abyat": {
     "1": {
       "translation": [
-        "My father, and more than my father, as ransom. Even that is little",
-        "for the man who lies under the heaped earth of al-Nibaj."
+        "My father and all besides as ransom, and that is little",
+        "for him who lies under the heaped earth of al-Nibaj."
       ],
       "sharh": "The opening offers a father’s life as ransom and immediately finds the price inadequate. The man to be ransomed is already in his grave."
     },
@@ -78,10 +78,10 @@
     },
     "11": {
       "translation": [
-        "If your day in the tumult of battle was long, you were seen",
-        "making that day long indeed for the heads you faced."
+        "If your day of battle was long, those who saw you",
+        "knew what a long day it was for the heads you struck."
       ],
-      "sharh": "A long day for the dead fighter was a long day for his adversaries’ heads. The second half turns sympathy back into an account of his prowess."
+      "sharh": "It was a hard day for him and harder still for those he fought. An alternative begins “if your sleep is long”. His sleep is death, and his enemies still bear the marks of the day he fought them."
     },
     "12": {
       "translation": [
@@ -123,7 +123,7 @@
         "How many a battalion had its very lives written down for it,",
         "on a day burnished red with blood."
       ],
-      "sharh": "The battalion’s lives have become the entries in a written reckoning. Another reading assigns those lives to the man who will take them. That is how the soldiers see him approaching in the next verse."
+      "sharh": "The battalion’s lives stand entered against its name on a day bright red with blood. Another reading enters the lives in his name. He is to receive credit for them, or to be the one who takes them."
     },
     "18": {
       "translation": [
@@ -144,7 +144,7 @@
         "A lion. Had a lion stood where he stood,",
         "it would have turned tail, a coward quick to flee."
       ],
-      "sharh": "The conventional comparison to a lion proves inadequate. The animal brought in to measure the man’s courage would itself have fled."
+      "sharh": "Even a real lion would bolt from the spot where Qahtaba stood his ground. The comparison leaves the lion looking the coward."
     },
     "21": {
       "translation": [
@@ -214,7 +214,7 @@
         "If treacherous time has bereaved me of them,",
         "time too will die and suffer loss."
       ],
-      "sharh": "The force that took the brothers will come to an end itself. The final passive word makes the agent of bereavement one of the bereaved."
+      "sharh": "Time took his loved ones from him. Now he imagines time itself bereaved and dying. A different reading turns that fate on death itself."
     }
   },
   "words": {
@@ -349,7 +349,7 @@
       "word": "يَراعَةٌ",
       "head": "يَراعَة",
       "root": "ي ر ع",
-      "meaning": "A hollow reed, hence a person without courage."
+      "meaning": "A reed, a figure for a coward."
     },
     "20.2.4": {
       "word": "إِجفيلُ",

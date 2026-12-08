@@ -60,7 +60,7 @@
         "Lean at the flanks though never in want,",
         "moist of palm, brave and sure of himself."
       ],
-      "sharh": "Dry flanks and moist hands are deliberately set together. He took little for himself and let others feel the benefit of what he owned."
+      "sharh": "His lean flanks and moist palms tell the same story. Al-Farisi says he gave his companions the provisions he could have eaten himself."
     },
     "9": {
       "translation": [
@@ -116,7 +116,7 @@
         "Hudhayl encountered in me a man bold in danger,",
         "who never tires of strife till they do."
       ],
-      "sharh": "The voice of the survivor returns. His claim to endurance makes his opponents' exhaustion the only imaginable end to the quarrel."
+      "sharh": "The nephew speaks of himself again. Hudhayl has felt the heat of his enmity. Al-Farisi takes the last words as a further threat. Even if they tire, he can go on."
     },
     "17": {
       "translation": [
@@ -130,7 +130,7 @@
         "The hyena laughs over Hudhayl's dead.",
         "You see the wolf raise its voice over them."
       ],
-      "sharh": "Human voices have gone silent. The hyena's apparent laughter and the howl of the wolf fill their place and make the aftermath audible."
+      "sharh": "The hyena has found food among the dead, and the poet calls its delight laughter. The wolf announces the same good fortune by howling."
     },
     "19": {
       "translation": [
@@ -151,7 +151,7 @@
         "They sipped a few breaths of sleep. As soon as",
         "they nodded off I startled them, and they sprang away."
       ],
-      "sharh": "Counting sleep in mouthfuls makes their rest seem almost too small to swallow. The speaker's cry reaches them at the instant wakefulness gives way."
+      "sharh": "A few breaths are all the sleep they get. The moment their heads begin to nod, their companion rouses them with a start and they are on the move again."
     },
     "22": {
       "translation": [
@@ -169,8 +169,8 @@
     },
     "24": {
       "translation": [
-        "We exacted our blood claim from them. Scarcely",
-        "a handful of Lihyan escaped."
+        "We took our vengeance on them. Of all Lihyan,",
+        "only a few escaped."
       ],
       "sharh": "Lihyan names the particular branch of Hudhayl caught in the fighting. The event is counted through the few who escaped."
     },
@@ -191,9 +191,9 @@
     "27": {
       "translation": [
         "Pour it for me, Sawad son of Amr.",
-        "Since my uncle's death my body has wasted to a stick."
+        "Since my uncle’s death I have wasted away."
       ],
-      "sharh": "The public reckoning ends in a request to one companion. The drink can be restored at once, but the survivor's thin body still bears the loss."
+      "sharh": "He asks Sawad to pour him wine and speaks at last of what has happened to his own body since his uncle died. Al-Farisi puts his thinness down to what he endured in the pursuit of vengeance."
     }
   },
   "words": {
@@ -451,7 +451,7 @@
       "word": "فَاجفَأَلّوا",
       "head": "اِجفَأَلَّ",
       "root": "ج ف أ ل",
-      "meaning": "Broke into a headlong retreat. The electronic transcripts suggest the shorter ajfalu. Al-Farisi’s longer form supplies the rhythm of this foot."
+      "meaning": "Rushed away in headlong flight."
     },
     "26.2.1": {
       "word": "وَبِلَأيٍ",
@@ -468,13 +468,13 @@
       "word": "لَخَلُّ",
       "head": "خَلّ",
       "root": "خ ل ل",
-      "meaning": "Thin and wasted with grief."
+      "meaning": "Wasted, thin. Al-Farisi says the pursuit of his uncle’s blood claim has worn him down."
     },
     "19.1.3": {
       "word": "تَمشي",
       "head": "مَشى",
       "root": "م ش ي",
-      "meaning": "Walk on their feet, too full to rise. Al-Farisi and al-Marzuqi have “flutter” and al-Tabrizi has “go out in the morning”."
+      "meaning": "Walk. Too heavy to rise, the birds step across the bodies. Al-Marzuqi has tahfu (تهفو) and pictures them flying low under their weight. Al-Tabrizi has taghdu (تغدو), “go out in the morning.”"
     },
     "23.1.1": {
       "word": "فَسَقَينا",

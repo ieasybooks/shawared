@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Neighbour of Our Two Houses, Your Father Guards You Jealously",
-  "intro": "Abu Nuwas praises al-Khasib, Egypt's tax administrator under Harun al-Rashid, making the journey to his patron central to the request for a gift. A difficult courtship and an eagle's searching gaze lead into a farewell conversation; Ibn al-Athir singles out the turn from that conversation to praise as an accomplished transition. The itinerary then follows exhausted camels towards their welcome in Egypt. Osama al-Nahari performs all forty verses, with several recorded variants explained in the word notes.",
+  "intro": "Abu Nuwas sets out for Egypt to seek a gift from al-Khasib, who administered its land tax under Harun al-Rashid. When the woman he is leaving tries to dissuade him, he replies, “Let my journey give you more people to envy you.” Ibn al-Athir admired the way that answer turns a farewell into praise of the giver. The poem then follows the camels from the Baghdad region to Fustat.",
   "abyat": {
     "1": {
       "translation": [
         "Neighbour of our two houses, your father guards you jealously;",
         "even the easy favours hoped from you are hard to obtain."
       ],
-      "sharh": "She is his neighbour in residence and kinship. Her father's vigilance makes even a modest hope of affection difficult; “easy” and “hard” set the terms of the frustrated courtship."
+      "sharh": "She lives nearby and belongs to his family. With her father watching over her, even the smallest favour is hard to come by."
     },
     "2": {
       "translation": [
@@ -46,7 +46,7 @@
         "Like one watching while the wind lies still around it:",
         "an eagle, bones jutting at its limb joints,"
       ],
-      "sharh": "His searching eye resembles an eagle's watch for prey. The still air favours its scrutiny, while the protruding joints suggest the need that drives it."
+      "sharh": "He searches another person’s eyes as keenly as an eagle watches for prey in the still air. The next line gives her a hungry chick to feed."
     },
     "7": {
       "translation": [
@@ -85,10 +85,10 @@
     },
     "12": {
       "translation": [
-        "I answer as sudden tears outrun her,",
-        "flowing with the perfume they wash away,"
+        "I said to her, as tears came before she could stop them",
+        "and perfume flowed with them,"
       ],
-      "sharh": "Her tears carry away the perfume on her face. The sensory detail preserves the intimacy of the farewell as he begins his answer about patronage."
+      "sharh": "Her tears outrun her words and carry the scent from her face. He begins his answer while they are still falling."
     },
     "13": {
       "translation": [
@@ -144,7 +144,7 @@
         "When one stands, an anklet sings against his shin;",
         "short is the step it permits him on rising."
       ],
-      "sharh": "The “ornament” is the prisoner's shackle, and its “song” the clink of iron. The short step confirms the restraint; the language of jewellery makes captivity bitterly ironic."
+      "sharh": "When the prisoner gets up, iron rings against his leg and cuts his stride short. His shackle is his anklet, its clink his music."
     },
     "21": {
       "translation": [
@@ -214,7 +214,7 @@
         "By morning they crush the Golan's rocks,",
         "their wounds run together, no separate patches left."
       ],
-      "sharh": "The rocky journey has wounded and worn down the camels. The recorded “wounds” gives a compressed image of damaged areas merging or wasting away; another recension has “bodies”, making their emaciation more direct."
+      "sharh": "The camels pound the Golan’s rocks despite their wounds. One commentary pictures the sores running together, another damage to the udders. A version that reads “bodies” instead shows the camels wasting away."
     },
     "31": {
       "translation": [
@@ -235,14 +235,14 @@
         "They bear their riders towards Hashim's Gaza,",
         "with further needs awaiting them at al-Farama."
       ],
-      "sharh": "The mounts “seek” Gaza and have business at al-Farama, although the needs belong to their riders. This personification carries the itinerary towards the Egyptian destination."
+      "sharh": "The riders make for Hashim’s Gaza and have business at al-Farama. Abu Nuwas gives their camels the concerns that are really on the riders’ minds."
     },
     "34": {
       "translation": [
-        "When they reach Egypt's Fustat, a protector shields them",
-        "from being worn down by their own riders."
+        "When the camels reach Egypt’s Fustat, a protector shelters them",
+        "from their own riders, so they need not be afraid."
       ],
-      "sharh": "The patron's hospitality releases the exhausted mounts from further demands by their riders. Their protection completes the long account of the journey's hardships."
+      "sharh": "At Fustat the camels find a protector in al-Khasib. After all those miles he gives them shelter even from their own riders, so that they can rest without fear."
     },
     "35": {
       "translation": [
@@ -274,10 +274,10 @@
     },
     "39": {
       "translation": [
-        "Having reached you, I deserve my hopes fulfilled;",
-        "you merit all I have hoped from you."
+        "Now that I have reached you, I deserve my wishes,",
+        "and you are worthy of all I have hoped from you."
       ],
-      "sharh": "The repeated “deserving” joins the petitioner's hope to the patron's worth. The recorded “hopes” differs from the printed “wealth”, but keeps the balance between expectation and generosity."
+      "sharh": "Now that he has reached al-Khasib, he claims to deserve what he hopes for and calls his host worthy of those hopes."
     },
     "40": {
       "translation": [
@@ -291,7 +291,7 @@
     "1.1.1-2": {
       "word": "أَجارَةَ بَيتَينا",
       "head": "جارَةُ بَيتَينا",
-      "meaning": "“Neighbour of our two houses”: close both in residence and in family lineage, according to the commentary preserved in Wagner's edition."
+      "meaning": "They are neighbours by residence and kin by birth."
     },
     "1.1.4": {
       "word": "غَيورُ",
@@ -303,7 +303,7 @@
       "word": "خِلماً",
       "head": "خِلم",
       "root": "خ ل م",
-      "meaning": "An intimate friend or companion; unrelated to hulm, a dream."
+      "meaning": "A close companion."
     },
     "2.2.1-2": {
       "word": "فَلا بَرِحَت",
@@ -315,13 +315,13 @@
       "word": "وَجاوَزتُ",
       "head": "جاوَزَ",
       "root": "ج و ز",
-      "meaning": "Passed or went beyond. The editions have jawartu, “I lived beside”; the transcriptions and phonetic evidence support the recorded z, “I passed”."
+      "meaning": "I passed them by. The printed reading has “I lived beside them”."
     },
     "3.2.6": {
       "word": "نُشورُ",
       "head": "نُشور",
       "root": "ن ش ر",
-      "meaning": "Resurrection of the dead; the point at which the people separated in their graves might meet again."
+      "meaning": "The raising of the dead."
     },
     "4.1.3": {
       "word": "بِالمَشغوفِ",
@@ -343,17 +343,17 @@
       "word": "زاجِرٌ",
       "head": "زاجِر",
       "root": "ز ج ر",
-      "meaning": "A reader of signs, from the diviner's interpretation of birds; here someone who detects intentions in a glance."
+      "meaning": "One who reads signs, as a diviner once read the movements of birds."
     },
     "6.2.1": {
       "word": "عُقابٌ",
       "head": "عُقاب",
-      "meaning": "An eagle. Wagner prints uqanbat, a word for a female eagle; the recording agrees with al-Ghazali's simpler uqab."
+      "meaning": "An eagle. Another version calls the bird an uqanbat, a name for a female eagle."
     },
     "6.2.2-3": {
       "word": "بِأَرساغِ اليَدَينِ",
       "head": "أَرساغُ اليَدَين",
-      "meaning": "“The joints of the limbs”: anatomical language transferred to the eagle. Dar Sadir's commentary understands the image as protruding bones at the joints."
+      "meaning": "The joints of the bird’s limbs."
     },
     "6.2.4": {
       "word": "نَدورُ",
@@ -417,7 +417,7 @@
     "9.1.4-5": {
       "word": "حَجاجَي مَغارَةٍ",
       "head": "حَجاجا مَغارَة",
-      "meaning": "The two bony rims of a deep eye socket. The editions and card have the dual; the connected performance makes its ending difficult to distinguish from the singular."
+      "meaning": "The bony rims of a deep eye socket. The line may sound singular or dual. The editions give two rims."
     },
     "9.2.6": {
       "word": "ذَرورُ",
@@ -502,13 +502,13 @@
     "18.2.1-2": {
       "word": "خَصيبيَّةِ التَّصميمِ",
       "head": "خَصيبيَّةُ التَّصميم",
-      "meaning": "“With al-Khasib's resolve”: the serpent's determination is his. Some short transcripts begin the name with q; the independent phones support kh, while the fit scores alone are inconclusive."
+      "meaning": "The serpent strikes with al-Khasib’s own resolve."
     },
     "18.2.4": {
       "word": "تَسورُ",
       "head": "سارَ",
       "root": "س و ر",
-      "meaning": "Springs or attacks, from the surge of anger and force, rather than ordinary walking."
+      "meaning": "Springs to attack."
     },
     "19.2.4": {
       "word": "الوَثاقِ",
@@ -520,7 +520,7 @@
       "word": "حِليَةٌ",
       "head": "حِليَة",
       "root": "ح ل ي",
-      "meaning": "The prisoner's iron shackle, ironically called jewellery. The preceding bonds and the shortened step establish this meaning; a brief commentary's identification as a sword does not fit the sequence."
+      "meaning": "An ornament, the poet’s mocking name for the shackle."
     },
     "21.2.2-3": {
       "word": "أَميرَ المُؤمِنينَ",
@@ -555,13 +555,13 @@
       "word": "بِالكِفاءِ",
       "head": "الكِفاء",
       "root": "ك ف أ",
-      "meaning": "Someone equal to the task. Al-Ghazali, the card and the transcripts have kifa'; Wagner has kufa, a plural meaning capable people."
+      "meaning": "A person equal to the task. Another reading uses the plural, capable people."
     },
     "24.1.4": {
       "word": "هوجٌ",
       "head": "هوج",
       "root": "ه و ج",
-      "meaning": "Swift, headlong camels, plural of hawja'. The recorded consonant is d-like and the decoders write hud; the attested camel term is retained, with this pronunciation difference disclosed."
+      "meaning": "Camels that charge ahead. The final consonant can sound like a d."
     },
     "24.2.3": {
       "word": "الحِجاجِ",
@@ -572,7 +572,7 @@
     "25.1.4": {
       "word": "عَقرَقوفَ",
       "head": "عَقرَقوف",
-      "meaning": "Aqarquf: a place near Baghdad, the departure point of this itinerary. The commentaries differ over its distance from the city."
+      "meaning": "Aqarquf, the starting point near Baghdad."
     },
     "25.2.3-4": {
       "word": "مَفتوقُ الأَديمِ",
@@ -589,7 +589,7 @@
       "word": "نَجَدَت",
       "head": "نَجَدَ",
       "root": "ن ج د",
-      "meaning": "Sweated from exertion. Al-Nihaya and al-Majmu' al-Mughith attest this sense; the commentary in Wagner instead interprets the verb as finding or recognising water."
+      "meaning": "Sweated from exertion. Another commentary takes the verb as recognising water."
     },
     "26.2.4-5": {
       "word": "عَينَي أَباغَ",
@@ -606,18 +606,18 @@
       "word": "وَغُمِّرنَ",
       "head": "غُمِّرَ",
       "root": "غ م ر",
-      "meaning": "Were given a scant drink, short of quenching thirst, associated with a small vessel. The card and phonetic sequence support the passive verb and doubled m."
+      "meaning": "The camels were given a drink just short of quenching their thirst."
     },
     "27.1.4": {
       "word": "النُّقَيبِ",
       "head": "النُّقَيب",
-      "meaning": "Al-Nuqayb: a watering place, pronounced as a diminutive here. Its identification and position in the itinerary are disputed; it is not securely the familiar Negev or the distant site between Tabuk and Ma'an."
+      "meaning": "Al-Nuqayb, a watering place on the route. Its location is disputed."
     },
     "27.2.6": {
       "word": "زَميرُ",
       "head": "زَمير",
       "root": "ز م ر",
-      "meaning": "The cock's crowing. The wider transcription and phonetic trace support z, despite a short transcript's dh."
+      "meaning": "A cock’s crow."
     },
     "28.1.3": {
       "word": "كَنائِسَ",
@@ -628,7 +628,7 @@
     "28.1.4": {
       "word": "تَدمُرٍ",
       "head": "تَدمُر",
-      "meaning": "Palmyra, the Syrian desert city. The reciter gives the name a nunated ending, a poetic use permitted for an otherwise diptotic proper noun."
+      "meaning": "Palmyra, a city in the Syrian desert."
     },
     "28.2.3": {
       "word": "رَعنِ",
@@ -651,7 +651,7 @@
       "word": "يَؤمُمنَ",
       "head": "أَمَّ",
       "root": "أ م م",
-      "meaning": "Make for or head towards. The two m sounds arise when the verb takes the feminine plural ending; some transcripts collapse them."
+      "meaning": "They make for their destination."
     },
     "29.1.3": {
       "word": "الغوطَتَينِ",
@@ -667,7 +667,7 @@
     "30.1.2": {
       "word": "بِالجَولانِ",
       "head": "الجَولان",
-      "meaning": "The Golan: the rocky country associated with Hauran, on the poem's route. The printed and card text has bi-, though some decoding blurs it with f."
+      "meaning": "The Golan, a rocky region near Hauran."
     },
     "30.1.3": {
       "word": "يَرضَخنَ",
@@ -679,13 +679,13 @@
       "word": "أَجراحِهِنَّ",
       "head": "أَجراح",
       "root": "ج ر ح",
-      "meaning": "Wounds, as in al-Ghazali, the card and the audio evidence. Wagner instead has ajram, “bodies”, making the image one of emaciation."
+      "meaning": "The camels’ wounds."
     },
     "30.2.5": {
       "word": "شُطورُ",
       "head": "شُطور",
       "root": "ش ط ر",
-      "meaning": "Halves or portions. Dar Sadir explains wounds running into one another; al-Ghazali relates the word to damaged parts of the udders. The precise image is disputed."
+      "meaning": "Portions or halves. The word can also refer to part of an udder."
     },
     "31.1.1": {
       "word": "وَقاسَينَ",
@@ -747,10 +747,10 @@
       "meaning": "Needs or purposes, grammatically assigned to the camels but belonging to their riders."
     },
     "33.2.5": {
-      "word": "شُؤورُ",
-      "head": "شُؤور",
-      "root": "ش أ ر",
-      "meaning": "Affairs or needs, as the transmitted commentary explains. The middle consonant is indistinct: the decoders suggest k or other sounds. The attested word is retained without claiming a clear pronunciation."
+      "word": "شُقورُ",
+      "head": "شُقور",
+      "root": "ش ق ر",
+      "meaning": "Concerns or needs that weigh on the mind."
     },
     "34.1.3-4": {
       "word": "فُسطاطَ مِصرَ",
@@ -764,10 +764,9 @@
       "meaning": "Gave protection or shelter; the object is the camels exhausted by the journey."
     },
     "34.2.4": {
-      "word": "تُذالَ",
-      "head": "أُذيلَ",
-      "root": "ذ ي ل",
-      "meaning": "Be worn down or treated as drudges. The performance sounds z-like and is transcribed tuzal; the attested tudhal is retained because protection from further mistreatment fits the camels and their riders."
+      "word": "تَزالَ",
+      "head": "زالَ",
+      "meaning": "Take fright. Wagner reads tudhal, which makes the camels suffer rough treatment from their riders."
     },
     "34.2.5": {
       "word": "مُجيرُ",
@@ -779,7 +778,7 @@
       "word": "بَسّامٌ",
       "head": "بَسّام",
       "root": "ب س م",
-      "meaning": "Readily smiling. The decoding and phone trace have an h-like ending rather than a clear m; the meaningful, unanimously attested word bassam is retained."
+      "meaning": "A man quick to smile."
     },
     "36.1.1": {
       "word": "زَها",
@@ -789,7 +788,7 @@
     "36.1.6": {
       "word": "الوَغى",
       "root": "و غ ي",
-      "meaning": "The din of battle, and hence battle itself. Some decoding blurs the final word, but the widened transcript recovers the attested reading."
+      "meaning": "The din of battle, and hence battle itself."
     },
     "36.2.4-5": {
       "word": "مِنبَرٌ وَسَريرُ",
@@ -828,7 +827,7 @@
       "word": "بِالمُنى",
       "head": "المُنى",
       "root": "م ن ي",
-      "meaning": "Hopes or wishes. The recording and card have this word; the printed editions have “wealth”, narrowing the request to material reward."
+      "meaning": "The fulfilment of his hopes. Another reading has “wealth”, asking specifically for money."
     },
     "39.2.5": {
       "word": "جَديرُ",
@@ -840,7 +839,7 @@
       "word": "تولِني",
       "head": "أَولى",
       "root": "و ل ي",
-      "meaning": "Grant or bestow on me; the conditional construction shortens the verb's ending in Arabic."
+      "meaning": "You grant or bestow on me."
     },
     "40.1.5": {
       "word": "فَأَهلُهُ",

@@ -57,3 +57,27 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 50.1 | «اللاتي» → «التي» | See the compared readings above. The isolated clip is inconclusive. |
 | 57.1 | «فاستغوتهم ظنن» → «فاستغوته موضنا» | Wider Cohere clip matches. |
 | 72.2 | «وابت لانتقل» → «وابتلا انتقل» | Audar matches in the whole-track context. |
+
+## The lightning, the beloved and the travelling companions
+
+For verse 1 al-Tabrizi explains «والسمر شجر، ورقوده يبسه» and «بالاخضرار والإيراق». The preceding explanation also pictures a sleeping fellow traveller, «لتوقظه من نومه». The title and the principal rendering keep the acacias. [Cairo, *Shuruh*, I, p. 115](https://archive.org/details/4034pdf/page/n131/mode/1up)
+
+At 3 al-Batalyawsi writes «لا يحتمل وقوع الأنظار عليه لضعفه» and al-Khwarazmi «أنت بجمالك مستغنية عن تجمّلك». At 4 al-Tabrizi gives «السُّرى: سير الليل، والتأويب: سير النهار كله إلى الليل». Al-Batalyawsi also records a return from the journey. [Cairo, pp. 117–118](https://archive.org/details/4034pdf/page/n133/mode/1up)
+
+At 8 the physical distance is ten nights, «ونحن على عشر ليال من العشر», from the ushar trees or the place they grow. Al-Batalyawsi takes the homeward longing as exceptionally late, «هلا حنّت إليه ونحن على عشر منه». The direct explanation at 16 names the two riders addressed across 16–19. [Cairo, pp. 121–122](https://archive.org/details/4034pdf/page/n137/mode/1up)
+
+## The patron, his ancestors and their horses
+
+At 23 al-Khwarazmi gives fate knowledge of the poet’s future, «قد علم القدر ... أن الممدوح سيرضيني عنه». Al-Tabrizi takes «تبيّن» as «بيّن ... بمعنى أظهر». The paired occurrences of *qadar* both concern the poet’s lot. For 25 al-Tabrizi gives «غني وفقير، وشريف ووضيع». The Cairo numbering runs one ahead from an additional verse printed after 25. [Cairo, *Shuruh*, I, p. 135](https://archive.org/details/4034pdf/page/n151/mode/1up) · [p. 138](https://archive.org/details/4034pdf/page/n154/mode/1up)
+
+At 38 al-Tabrizi explains «أي يحصلها نهباً لجريه» and al-Khwarazmi «ناهباً للحادث، أي متلفاً له». At 39 al-Tabrizi glosses the throat hollow, «وهي النقرة فيه», and al-Batalyawsi locates it «بين الترقوتين». At 41 the latter says the patron’s glory stands so high that «لا تصل إليها عيون البشر». At 43 al-Tabrizi reads «كم استنقذت طريدة من يد الأعداء». [Cairo, pp. 147–148](https://archive.org/details/4034pdf/page/n163/mode/1up) · [p. 151](https://archive.org/details/4034pdf/page/n167/mode/1up)
+
+At 45 al-Tabrizi gives the ass’s fear at water, «فإن وجد ريح صائد ... وقف». At 47 al-Khwarazmi has «بمحفوظه ومكنونه لنفاسته». At 48 al-Tabrizi defines *juman* as «خرز يُعمل من فضة يشبه اللؤلؤ». At 50 both forms of the relative return to the lances as pens. The Egyptian *Saqt* prints the plural «اللاتي» and the existing recording comparison preserves the shorter possibility. [Cairo, pp. 153–155](https://archive.org/details/4034pdf/page/n169/mode/1up) · [Egyptian *Saqt*, p. 14](https://mc.dlib.nyu.edu/files/books/columbia_aco000324/columbia_aco000324_lo.pdf#page=18)
+
+## The camels and the returning feast
+
+At 59 the printed construct «فهم ذوي الأفهام» makes the patron a rain to human understanding. Al-Khwarazmi says «الأفهام أبداً تحيا بندى الممدوح». In the other reading, with tanwin, «فالمراد به قبيلة». He describes the camels’ cure as «رؤية الممدوح شافية لها من السدر». [Cairo, *Shuruh*, I, p. 164](https://archive.org/details/4034pdf/page/n180/mode/1up)
+
+Al-Tabrizi explains 65 «الكبر والحمد لا يجتمعان» and calls youth and age the beginning and end of life, «أولها ... آخرها». The difference between *kibr* (pride) and *kibar* (age) is audible in the verse. At 66 the lengthening night shows one quantity increasing at the other’s expense. [Cairo, p. 167](https://archive.org/details/4034pdf/page/n183/mode/1up)
+
+At 70 al-Tabrizi says the patron had been away and «وافق رجوعه قبل العيد». At 72 he names the two months, «لو غبت ذا الحجة والمحرم لأخّروا العيد إلى صفر». At 73 his declarative paraphrase is «فكلّ يوم نراك فيه يوم عيد لنا». The poem gives Abd Allah’s journey to the feast itself. [Cairo, pp. 169–170](https://archive.org/details/4034pdf/page/n185/mode/1up)

@@ -3,15 +3,15 @@
   "source": {
     "name": "Al-Buhturi's Diwan, al-Sayrafi and al-Barquqi editions"
   },
-  "title": "She came; but what good can her visit do you",
-  "intro": "Al-Buhturi praises al-Fath ibn Khaqan, the man of letters and commander close to the caliph al-Mutawakkil. Al-Sayrafi tentatively dates the poem to 234 AH (848–849 CE); a dream-visit and tears that betray a lover's secret lead into praise of generosity, courage and discreet planning. The poet closes by offering his poems as repayment for al-Fath's kindness, promising them the reach of night and the endurance of stars. Osama al-Nahari performs all forty-two bayts in al-Sayrafi's order, including one preserved by al-Amidi but absent from the Cairo edition.",
+  "title": "She Came, but What Good Can Her Visit Do You?",
+  "intro": "Alwa comes to al-Buhturi in a dream, and his tears betray the love he tries to hide. He turns to al-Fath ibn Khaqan, a close companion of the caliph al-Mutawakkil, whose gifts have freed him from asking other men for help. In return he offers poems that will travel as far as night itself.",
   "abyat": {
     "1": {
       "translation": [
-        "She came; but what good can her visit do you,",
-        "visiting as a dream while eyes lie sleeping?"
+        "She came, but what good can her visit do you?",
+        "She came in a dream while all eyes slept."
       ],
-      "sharh": "Her visit is a dream rather than a waking reunion. Its arrival brings the beloved near in appearance while leaving the lover's actual separation unchanged."
+      "sharh": "The visit lasts only while he sleeps. Waking leaves him as far from Alwa as before."
     },
     "2": {
       "translation": [
@@ -32,7 +32,7 @@
         "The passing night-wind stirred my longing,",
         "and lightning flashed from the western horizon."
       ],
-      "sharh": "Wind and distant lightning stir remembrance. Their movement across space makes separation newly felt, even though neither can bring the beloved back."
+      "sharh": "A gust passes in the night and lightning flashes in the west. Both set him longing for Alwa."
     },
     "5": {
       "translation": [
@@ -46,7 +46,7 @@
         "but longing never rests, and anguish,",
         "whenever it blazes, has tears poured upon it."
       ],
-      "sharh": "Longing returns continually. Tears pour over its fire, but the repeated flare suggests that crying relieves rather than ends the pain."
+      "sharh": "Not a day passes without longing. Each time the pain catches fire, his tears spill over it."
     },
     "7": {
       "translation": [
@@ -67,7 +67,7 @@
         "Do not think, my friends, that I have turned away;",
         "I could not abandon a companion I still long for."
       ],
-      "sharh": "He distinguishes withdrawing from someone from being drawn towards them. The related Arabic words turn a small verbal difference into opposite movements of attachment."
+      "sharh": "He tells his friends not to think he has given her up. He could never leave someone he still yearns for. In Arabic the words for giving up and yearning sound almost alike."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "My hope was turned and drawn away from men",
         "in whom overnight hopes prove empty cravings,"
       ],
-      "sharh": "The agent that draws his hopes away is named in the next verse. This suspended syntax carries the poem from disappointed desire into praise of a dependable patron."
+      "sharh": "His hopes have turned away from men who leave him with nothing but hopes. He waits until the next line to name the man who drew him away."
     },
     "12": {
       "translation": [
@@ -109,7 +109,7 @@
         "How could people be equal, with such different qualities,",
         "when the fingers of two hands are not equal?"
       ],
-      "sharh": "Unequal fingers provide a familiar analogy for unequal abilities. The bodily comparison makes the poem's claim of distinction seem observable rather than merely asserted."
+      "sharh": "Anyone who doubts that human abilities differ need only hold out both hands and look at their fingers."
     },
     "16": {
       "translation": [
@@ -123,7 +123,7 @@
         "If he withdraws into silence, heads bow;",
         "if he speaks, necks incline submissively."
       ],
-      "sharh": "The assembly responds to both his silence and his speech. Lowered heads and inclined necks make attention and deference visible."
+      "sharh": "When al-Fath falls silent, heads bow. When he speaks, the men around him lean in to hear."
     },
     "18": {
       "translation": [
@@ -165,7 +165,7 @@
         "He plunges into war; his steeds remain exhausted,",
         "among them the spent and the limping."
       ],
-      "sharh": "Worn horses record the cost and frequency of his campaigning. Their fatigue testifies to sustained exertion rather than a commander content to direct others from safety."
+      "sharh": "He plunges into the thick of battle himself. The strain shows in the horses that carry him, some worn out, others limping."
     },
     "24": {
       "translation": [
@@ -177,9 +177,9 @@
     "25": {
       "translation": [
         "and to rout the dense ranks with a thrust,",
-        "his spearhead following it with another and another."
+        "the point of his spear pressing on in its wake."
       ],
-      "sharh": "A first thrust breaks the formation, and repeated work of the spearhead drives the breach onward. The crowded ranks contrast with the concentrated force directed at them."
+      "sharh": "Al-Fath is the man to break a close-packed rank with one thrust, the point of his spear pressing on in its wake."
     },
     "26": {
       "translation": [
@@ -200,7 +200,7 @@
         "His plans concealed, even the counsel he follows",
         "has no access to his secret."
       ],
-      "sharh": "The performed wording personifies even his chosen counsel as unable to penetrate his secret. Al-Amidi's variant says that the plan is not visible in his eyes; the recording follows al-Sayrafi's more compressed main text."
+      "sharh": "Al-Fath keeps his plans so close that even his chosen course seems unable to learn his secret. In al-Amidi’s reading nobody can read the plan in his eyes."
     },
     "29": {
       "translation": [
@@ -235,7 +235,7 @@
         "You made me honoured after my humiliation;",
         "my voice is no longer low, nor my gaze lowered."
       ],
-      "sharh": "Patronage restores dignity as well as material security. A firmer voice and an unlowered gaze show the change in his public bearing."
+      "sharh": "Al-Fath has restored his dignity. The man who used to lower his voice and his gaze can now speak with his head up."
     },
     "34": {
       "translation": [
@@ -263,7 +263,7 @@
         "Gratitude, in some men, is a trust",
         "discharged in varying measure; kindnesses are deposits in their keeping."
       ],
-      "sharh": "A kindness is entrusted to its recipient, who owes a return of gratitude. Men differ in discharging that trust; the next verse claims that the poet repays it faithfully."
+      "sharh": "A kindness is something left in another person’s keeping. What differs from one man to the next is how fully he repays it in thanks."
     },
     "38": {
       "translation": [
@@ -291,7 +291,7 @@
         "They reach as night reaches, in every direction,",
         "and endure as the rising stars endure."
       ],
-      "sharh": "Night provides the measure of their reach, the stars the measure of their duration. The promised reward is a name carried far beyond the first audience."
+      "sharh": "Wherever night falls, his poems can go. As long as the stars keep rising, al-Fath’s name will live in them."
     },
     "42": {
       "translation": [
@@ -707,7 +707,7 @@
       "word": "وَظالِعُ",
       "head": "ظالِع",
       "root": "ظ ل ع",
-      "meaning": "Limping or lame; both editions and the card have emphatic dh. The decoders differ between dh and d, and the short comparison is inconclusive."
+      "meaning": "A horse that limps."
     },
     "24.2.1-2": {
       "word": "ضَبابَةُ نَقعٍ",
@@ -772,7 +772,7 @@
       "word": "عَلى سِرِّهِ",
       "head": "سِرّ",
       "root": "س ر ر",
-      "meaning": "The recording and al-Sayrafi's main text have “his secret”. Al-Amidi gives “his eye”, where the plan remains unreadable. Cairo omits this bayt."
+      "meaning": "His secret is beyond reach. Al-Amidi has “in his eye,” so his gaze gives nothing away."
     },
     "29.2.3": {
       "word": "مَصبوبٌ",
@@ -842,7 +842,7 @@
       "word": "ضَنَّ",
       "head": "ضَنَّ",
       "root": "ض ن ن",
-      "meaning": "Begrudged or withheld. The two short transcriptions write zanna, but the meaning, both editions and the card require danna; the complete-bayt Cohere and phone trace support a d-like consonant."
+      "meaning": "Held back what he could have given."
     },
     "36.1.1": {
       "word": "وَأَقصَرتُ",
@@ -918,7 +918,7 @@
       "word": "خَلا",
       "head": "خَلا",
       "root": "خ ل و",
-      "meaning": "Except that. The transcriptions disagree over the opening consonant; both editions and the card give khala, which fits the syntax. The acoustic comparisons do not settle its precise articulation."
+      "meaning": "Except that. He has given up hope of seeing her, yet the longing persists."
     }
   }
 }

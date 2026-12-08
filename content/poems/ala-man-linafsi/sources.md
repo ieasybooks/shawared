@@ -44,3 +44,9 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 10.1 | «اين» → «اينا» | Cohere matches in the whole-track context. |
 | 11.2 | «رضراضا» → «رضرا» | Cohere matches in the whole-track context. |
 | 12.1 | «لي غير» → «لغير» | The wider evidence does not resolve this whole half word for word. The displayed reading follows the textual evidence above. |
+
+## Bilingual reading
+
+The collection's «إذا قلت قد مالت عن الجهل عادت» makes the speaker the observer who repeatedly misjudges his soul. Its «فلزمتُها» confirms the first-person actor at 4, also clear in the displayed «ولازمتُها». The two parts of the same admission are «عوّدت نفسي عادة» and «أفارق عادتي». The self-reckoning at 5–6 turns on «ولو صحّ لي عقلي لصحّت إرادتي» and «غَرسي … ثمارُه». For 8–11 the sequence runs from «راوحتْهنّ المنايا وغادت» through the generations that vanished to «مهادي رضرضاً ووسادتي». The shorter word in the edition still describes the gravel of his bed. At 12 the collection gives «إلى الله ربي شقوتي وسعادتي», beside the packet’s established «إلى الله أُنهي». [Majmu'at al-qasa'id al-zuhdiyya II, p. 240](https://shamela.ws/book/38155/825)
+
+Al-Tawhidi names Ibn Bahlul («على ابن بهلول … وغنّى») and quotes the tree, the mixed desires, and the people who fell out over worldly things. These are performed verses 6, 3 and 7. [Al-Imta' wa-l-mu'anasa, p. 275](https://shamela.ws/book/10521/268)

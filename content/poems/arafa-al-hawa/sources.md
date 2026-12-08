@@ -36,3 +36,11 @@ Cohere transcribed all 28 half-lines individually. The first pass flagged ten cl
 Other checks concerned the recordings’ consonants and inflections. At 2.2 «كِتماني» wins by 1.98. At 5.1 isolated «فَقَتُ» scores 3.81 above «فقدتُ», but the bordering full-source window has «فقدت الحلم», losing one’s composure, as in all editions. At 7.1 «يرجع» wins by 3.09 over the imperative. At 9.2 «الغِزلان» wins by 2.27. At 10.2 an overlapping window explicitly gives «وَيَدٍ», coordinated with «عبرةٍ», where case scoring ties. Both complete takes give «حشا», although «حسا» scores 2.31 higher. At 11.2 one full take shortens «منّا» to «من» and the two scores tie. The other full take, an overlapping window and Ma'ruf have «منّا».
 
 The verifier reported no extra word at a clip edge. At the very end, the final vowel of «البانِ» stays voiced through roughly 144.25 s in the app audio. The final release is at about 144.28 s.
+
+## Editorial readings
+
+Maʿruf’s fresh «وقال» introduces the ghazal after the preceding poem. At 1–3 the friend recognises the love from the glance and then from «دمع أباح له حمى كتماني». At 5 the explanation ends «فسقط طريح الحب، صريع الغرام». [Maʿruf, II, p. 729](https://archive.org/details/AAlexandrina-117931/page/n730/mode/1up) · [p. 730](https://archive.org/details/AAlexandrina-117931/page/n731/mode/1up) · [p. 731](https://archive.org/details/AAlexandrina-117931/page/n732/mode/1up)
+
+At 9–10 Maʿruf identifies the lions and gazelles as «الشجعان من الرجال» and «الحسان من النساء», and glosses «الحشا» as «يراد به هنا القلب». The translation and explanation follow the hand over the pounding heart. [Maʿruf, II, p. 732](https://archive.org/details/AAlexandrina-117931/page/n733/mode/1up) · [p. 733](https://archive.org/details/AAlexandrina-117931/page/n734/mode/1up)
+
+At 11 Yaqut calls Abraq al-Hannan «ماء لبني فزارة». For 13–14 Maʿruf asks where the cloud will go «فيمطر فيه», then explains «فالمطر في شبه الجزيرة العربية يصيب المكان، فيمرع ويزهر بالكلإ والنبات». The «غصون البان» are the women under the curtains. The next printed line begins «فاخلع عذارك» and lies outside the recording. [Yaqut, I, p. 67](https://shamela.ws/book/23735/62) · [Maʿruf, II, p. 733](https://archive.org/details/AAlexandrina-117931/page/n734/mode/1up) · [p. 734](https://archive.org/details/AAlexandrina-117931/page/n735/mode/1up)

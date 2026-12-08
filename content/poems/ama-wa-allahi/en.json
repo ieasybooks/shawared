@@ -4,28 +4,28 @@
     "name": "Abu al-Atahiya, Faisal and Al-Anwar al-zahiya, with al-Dinawari's report"
   },
   "title": "By God, wrongdoing is a disgrace",
-  "intro": "Al-Dinawari reports that Abu al-Atahiya wrote the opening on his prison wall under al-Rashid; Faisal records other versions of the story. The poem appeals against injustice before turning its admonition upon someone who criticises others and overlooks his own faults. Sleep, deep water and a mauling beast expose the dangers concealed by heedlessness, and the ending links conduct with habit. Abd al-Rahman al-Humayn performs Faisal's sixteen bayts, without the three appended in the Beirut printing.",
+  "intro": "Al-Dinawari relates that Abu al-Atahiya wrote the first two verses on his prison wall. Oppressor and victim, he wrote, would meet before God. When the words reached the caliph al-Rashid, he wept and asked the poet to forgive him. The poem turns from the injustice done to the speaker to the faults a person can see in others while overlooking his own.",
   "abyat": {
     "1": {
       "translation": [
         "By God, wrongdoing is a disgrace;",
         "the wrongdoer is always the oppressor."
       ],
-      "sharh": "The oath denies that power can turn a wrong into a right. The opening establishes responsibility before transferring the dispute to a court beyond worldly authority."
+      "sharh": "He swears that there is something base in the act of wronging another person. The disgrace belongs to the one who does the harm."
     },
     "2": {
       "translation": [
         "We go to the Judge of Judgement Day;",
         "before God the adversaries will gather."
       ],
-      "sharh": "Earthly opponents become parties before the same judge. The promise of a shared appearance answers the unequal power implied by the opening complaint."
+      "sharh": "Both parties to the quarrel are on their way to the same judge. Whatever power divides them here, they must meet before God."
     },
     "3": {
       "translation": [
-        "For a purpose the nights have changed;",
-        "for a purpose the stars have been appointed."
+        "For a purpose the nights change,",
+        "and for a purpose the stars are guided."
       ],
-      "sharh": "Changing nights and the ordered stars place the dispute within a larger account of time and purpose. The passive verb in the second half makes the stars subject to appointment, not independent governors."
+      "sharh": "The nights succeed each other and the stars move as God directs. The wait for judgement belongs to that same ordering of time."
     },
     "4": {
       "translation": [
@@ -39,14 +39,14 @@
         "Some will lose the respite",
         "this world affords, and sorrows too will end."
       ],
-      "sharh": "Death ends worldly respite as well as worldly troubles. The balance prepares the turn from accusing another person to examining one's own conduct."
+      "sharh": "Death brings an end to the relief that people find in this life, and to the troubles from which they sought relief."
     },
     "6": {
       "translation": [
         "You blame others for folly, while you yourself",
         "are greater in folly than those you blame."
       ],
-      "sharh": "The critic condemns in others a fault he displays more strongly himself. The contrast makes self-examination a condition of credible moral criticism."
+      "sharh": "He turns on the man who rebukes others for their folly. The fault he spots in them is worse in himself."
     },
     "7": {
       "translation": [
@@ -57,24 +57,24 @@
     },
     "8": {
       "translation": [
-        "You sleep, but deaths have not slept over you;",
-        "wake to mortality, you heavy sleeper."
+        "You sleep, but death keeps watch over you.",
+        "Wake up to death, you heavy sleeper."
       ],
-      "sharh": "Death is personified as a watcher who does not share the sleeper's rest. The call to wake concerns awareness and preparation, not a literal ban on sleep."
+      "sharh": "The man sleeps soundly while death stays awake and watches for him. The poet calls on him to wake up to what is coming."
     },
     "9": {
       "translation": [
-        "Tomorrow you die, with your eyes still content,",
+        "Tomorrow you die, quite at ease,",
         "swimming in the deep waters of heedlessness."
       ],
-      "sharh": "Contentment of the eyes is an idiom for being untroubled. Set beside deep water, that ease becomes precarious rather than reassuring."
+      "sharh": "He feels perfectly at ease with death so close. He is like a swimmer in deep water who has yet to sense the danger."
     },
     "10": {
       "translation": [
         "You turn from extinction while you are passing away;",
         "no living being endures in this world."
       ],
-      "sharh": "Distraction cannot suspend the process it ignores. The second half widens a personal accusation into a condition shared by all living beings."
+      "sharh": "Even as he puts death out of mind, his life is passing. No living thing stays here for ever."
     },
     "11": {
       "translation": [
@@ -113,10 +113,10 @@
     },
     "16": {
       "translation": [
-        "A habitual doer keeps to his accustomed course;",
-        "habits, my friend, are hard to leave."
+        "A man keeps to the course he knows,",
+        "and habits, my friend, hold fast."
       ],
-      "sharh": "Habit gives conduct continuity. The close makes the preceding warnings practical: approving an admonition is insufficient if the familiar pattern remains unchanged."
+      "sharh": "A man keeps doing what he is used to. After speaking of fairness and cruelty, the poet leaves him to consider which of them he is making a habit."
     }
   },
   "words": {
@@ -136,7 +136,7 @@
       "word": "دَيّانِ",
       "head": "دَيّان",
       "root": "د ي ن",
-      "meaning": "The Judge who requites people for their deeds. The final consonant is unclear in this recording and decodes as l; the edition retains the attested divine title with n."
+      "meaning": "God as judge, requiting people for their deeds. The end of the word is indistinct in the recording. The diwan gives dayyan, “judge”."
     },
     "2.2.4": {
       "word": "الخُصومُ",
@@ -154,7 +154,7 @@
       "word": "تُوُلِّيَتِ",
       "head": "تُوُلِّيَ",
       "root": "و ل ي",
-      "meaning": "Were placed under divine ordering; Faisal explicitly explains the passive vocalisation in his apparatus."
+      "meaning": "Were guided in their courses. Faisal explains that the stars move under God’s direction."
     },
     "4.2.5": {
       "word": "المَلومُ",
@@ -183,7 +183,7 @@
       "word": "حِلمٍ",
       "head": "حِلم",
       "root": "ح ل م",
-      "meaning": "Forbearance, self-control and deliberation under provocation."
+      "meaning": "Self-command and forbearance. The Beirut printing has “knowledge”, so he would be seeking right conduct without the knowledge it takes."
     },
     "7.2.4": {
       "word": "حُلومُ",

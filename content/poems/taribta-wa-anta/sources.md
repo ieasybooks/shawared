@@ -37,3 +37,7 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 13.1 · 101.40 s | «واغشي» → «واغشيها» | Cohere, Audar recover the edited words. |
 | 13.2 · 105.64 s | «مكارهها» → «مكارها» | Wider Cohere, Cohere, Audar recover the edited words. See the scored readings above. |
 | 15.1 · 118.30 s | extra «لوقت والنوايب قد تلوب علي ان المنيه قد توافي» | Cohere recovers the edited words. |
+
+## Editorial reading
+
+On verse 2 al-Bakri explains «عن» as «من أجل». The other hearts forget because of distance, while distance recalls the beloved to Hudba. On «دار بلوى» he places Hudba «في سجن عثمان بالمدينة». Al-Baghdadi IX p. 330 preserves «يؤرقني اكتئاب أبي نمير». The anthology’s printed p. 138 glosses «العاني: الأسير» and «دار بلوى: يعني السجن» and sets the two directions of the wind side by side. The explanation at 6 now says what each man hopes for. [Al-Bakri I, p. 249](https://shamela.ws/book/1586/247) · [Al-Baghdadi IX, p. 330](https://shamela.ws/book/12732/4448) · [Al-Hamasa al-basriyya, p. 138](https://archive.org/details/20240828_20240828_0618/page/n137/mode/1up)

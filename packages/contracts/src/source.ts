@@ -30,7 +30,7 @@ const Verse = z.string().regex(VERSE_RE, "use Arabic letters, harakat and single
 
 export const Bayt = z.strictObject({ n: z.int().positive(), sadr: Verse, ajuz: Verse });
 
-/** poem.json: the Arabic text, exactly as the recordings say it. */
+/** poem.json: the edited Arabic text and its reader-facing references. */
 export const Poem = z.strictObject({
   id: Slug,
   poet: Slug,
@@ -49,6 +49,16 @@ export const Poem = z.strictObject({
   abyat_in_full: z.int().positive(),
   /** The day the poem joined the library; the home page lists newest first. */
   added: z.iso.date(),
+  references: z
+    .array(
+      z.strictObject({
+        citation: BilingualText,
+        url: z.httpUrl().optional(),
+        note: BilingualText.optional(),
+      }),
+    )
+    .min(1)
+    .optional(),
   abyat: z.array(Bayt).min(1),
 });
 

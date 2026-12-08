@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "I Saw People Lean",
-  "intro": "Osama al-Waaedh opens with three pairs of verses that he credits to al-Shafi'i. Some of the lines also appear without an author’s name in al-Shirwani’s anthology. Al-Waaedh adds seventeen pairs of his own, making the crowd change direction with a preposition or a turn of sound. What begins with people gravitating to money ends with a crowd taking photographs.",
+  "intro": "In the recording description, Osama al-Waaedh credits the lines about money, gold and silver to al-Shafi'i and says, “The rest is my own verse.” Al-Shirwani recorded some of the opening lines anonymously. Al-Waaedh follows the crowd from the man who has what they want to the one who lacks it. By the end they are jostling to photograph a celebrity.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,7 +18,7 @@
         "And from the man with no money",
         "I saw them lean away."
       ],
-      "sharh": "The verb for leaning returns unchanged. The little word for “away from” turns the whole crowd in the opposite direction."
+      "sharh": "The verb for leaning stays the same. The little word for “away from” turns the whole crowd in the opposite direction."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "And from the man with no gold",
         "away they went."
       ],
-      "sharh": "They do just as much going in this verse as in the last. The man without gold sees only their departure."
+      "sharh": "The man with no gold sees the same people going, only this time they are leaving him."
     },
     "5": {
       "translation": [
@@ -60,7 +60,7 @@
         "For the man with no provisions",
         "they add nothing and give nothing."
       ],
-      "sharh": "There were more mouths where provisions were plentiful. When provisions run out, the visitors bring nothing of their own."
+      "sharh": "Guests multiply where food is plentiful. When someone else has none, they bring him nothing."
     },
     "9": {
       "translation": [
@@ -102,7 +102,7 @@
         "But the man with wealth in abundance",
         "they never turned away from."
       ],
-      "sharh": "They turn their backs on the poor and stay beside someone with plenty. The echo between the word for the man’s abundance and the verb for turning away binds the two scenes together."
+      "sharh": "They shun the poor and stay beside a man whose wealth is abundant. Another reading has them counting the man’s money and staying by him."
     },
     "15": {
       "translation": [
@@ -114,9 +114,9 @@
     "16": {
       "translation": [
         "As for anyone outside the leaders’ ranks,",
-        "the current draws people away from him."
+        "people are led away from him."
       ],
-      "sharh": "Even in deserting someone, the crowd is still being led. It takes its cue from the standing he has among other people."
+      "sharh": "They follow the leaders. With someone outside the leaders’ ranks they still follow, only now they are being led away from him."
     },
     "17": {
       "translation": [
@@ -165,14 +165,14 @@
         "I saw people leap",
         "towards a man with a clan behind him."
       ],
-      "sharh": "With a clan behind someone, a mere inclination becomes a leap. Laba is used in Arabian speech for the people one can call on for support."
+      "sharh": "They leap towards a man with people to back him. Laba can also mean a herd of black camels. On that reading it is his wealth that draws them."
     },
     "24": {
       "translation": [
         "And from the man without a clan",
         "they leap away."
       ],
-      "sharh": "They are just as quick on their feet the second time. The man without anyone to back him can measure their agility by the speed of their departure."
+      "sharh": "They are just as quick to leap away from someone without a clan to back him, or without a herd in the other sense of the word."
     },
     "25": {
       "translation": [
@@ -186,7 +186,7 @@
         "As for those worn down by worry,",
         "not a soul takes an interest."
       ],
-      "sharh": "Worry has become something that can wear a person down. At the point where concern might actually help, no one shows it."
+      "sharh": "When people really are worn down by worry, nobody takes an interest."
     },
     "27": {
       "translation": [
@@ -214,7 +214,7 @@
         "For those who have no money",
         "there is no one to show respect."
       ],
-      "sharh": "He turns from one conspicuously rich man to the people who have no money. The verb that honoured the first finds no one to perform it for them."
+      "sharh": "A rich man commands their respect. People with no money can find no one who will show them any."
     },
     "31": {
       "translation": [
@@ -233,7 +233,7 @@
     "33": {
       "translation": [
         "I saw people take pride",
-        "in the man whose robes are silk."
+        "in a man whose clothes are of costly silk cloth."
       ],
       "sharh": "The wealth now shows on the body. People wear an acquaintance with the well-dressed man as if the distinction of his clothes could rub off on them."
     },
@@ -256,7 +256,7 @@
         "For those without money",
         "they neither gathered nor thought of it."
       ],
-      "sharh": "He rules out even the intention to call. Staying away was no missed appointment. They never so much as thought of getting together."
+      "sharh": "They never gathered around the poor. They never even thought of doing so."
     },
     "37": {
       "translation": [
@@ -281,10 +281,10 @@
     },
     "40": {
       "translation": [
-        "And the person with no claim to fame",
-        "never had a picture taken."
+        "And as for someone who is not famous,",
+        "they took no photograph of him."
       ],
-      "sharh": "The last word brings a camera into the scene. The old pattern of who gets company and who goes unseen ends in a gesture anyone watching the recording can recognise."
+      "sharh": "Nobody takes a photograph of the person who is unknown. The camera catches the same choice the crowd has been making all along."
     }
   },
   "words": {
@@ -350,7 +350,7 @@
     },
     "14.1.2-3": {
       "word": "أَموالُهُ عَدُّ",
-      "meaning": "Most likely, “whose wealth is abundant”. The reciter gives the word for wealth a nominative ending. The next word sounds like add, while classical idd means abundance. Some listeners transcribe a verb instead, “whose money they counted”."
+      "meaning": "Probably “whose wealth is abundant”. The dictionary word for abundance is idd (عِدّ). Another hearing is “whose money they counted”."
     },
     "15.1.3": {
       "word": "مُنقادَةً",
@@ -384,7 +384,7 @@
     },
     "21.2.4-5": {
       "word": "ذا عازَةٍ",
-      "meaning": "“One in need.” Aza is a regional word for want or need."
+      "meaning": "Someone in need. In Arabian usage aza (عازة) means a need or want."
     },
     "23.1.3": {
       "word": "وَثّابَةً",

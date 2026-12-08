@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Different Kinds of People Love Different Things",
-  "intro": "Al-Mutanabbi begins his praise of Ali ibn Muhammad ibn Sayyar by asking what people love. A sleepless night and a journey mounted on hardships bring him to the patron and his family. Al-Wahidi also explains a late change of tone when the patron's steward arrives with poetry of his own.",
+  "intro": "Al-Mutanabbi opens his praise of Ali ibn Muhammad ibn Sayyar with a question about what people love. He gives a horseman’s surprising answer, then tells of a journey on which hardships themselves took the place of camels. Towards the end the mood changes. Ali’s steward visits the poet with verses of his own, and the poet answers with a joke.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,7 +15,7 @@
     },
     "2": {
       "translation": [
-        "I find no peace except in overcoming enemies in battle.",
+        "I find no solace except in killing my enemies.",
         "Will a visit from that beloved heal our hearts?"
       ],
       "sharh": "He retains the vocabulary of visiting a beloved while changing what a visit means to him."
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "We plied our lances in battle until",
-        "their shafts' joints mingled with the enemies' bones."
+        "We kept on stabbing and killing until",
+        "the joints of our spears mingled with their bones."
       ],
       "sharh": "The Arabic exploits the resemblance between the joints of a reed shaft and those of a body."
     },
@@ -51,9 +51,9 @@
     "7": {
       "translation": [
         "They passed over them without shying,",
-        "bearing us over skulls and the dust."
+        "carrying us over skulls and breastbones."
       ],
-      "sharh": "The mount's unbroken stride is the centre of the boast."
+      "sharh": "The horses carry their riders across the fallen men’s heads and chests without shying. The boast follows the image of what they drank from as foals."
     },
     "8": {
       "translation": [
@@ -151,7 +151,7 @@
         "They graze on us instead of grass,",
         "and I came away from them barren."
       ],
-      "sharh": "The traveller's own resources replace the pasture that feeds a real caravan."
+      "sharh": "The hardships they ride feed on the riders themselves. The poet comes away stripped bare, like pasture after the animals have finished with it."
     },
     "22": {
       "translation": [
@@ -232,10 +232,10 @@
     },
     "33": {
       "translation": [
-        "Between his bow and the mark his shaft",
-        "shows you the blaze of leaping fire."
+        "Between the bow he draws",
+        "and the target he strikes, you see a flash of flame."
       ],
-      "sharh": "The flash makes a movement too quick to follow momentarily visible."
+      "sharh": "The arrow crosses the space between the bow and the target so fast that the eye catches only what looks like a streak of flame."
     },
     "34": {
       "translation": [
@@ -270,14 +270,14 @@
         "your steward sought me out to praise me",
         "and recited strange poetry to me."
       ],
-      "sharh": "A specific visit interrupts the high praise. “Strange” leaves room for the joke to come."
+      "sharh": "Al-Wahidi tells of the steward coming to al-Mutanabbi and reciting his own rather odd verses of praise. The poet turns the visit into a joke at the steward’s expense."
     },
     "39": {
       "translation": [
         "May God reward you for the sick man",
         "you sent as a doctor to the Messiah."
       ],
-      "sharh": "The inversion gives the weak poet the doctor's role and the accomplished poet the part of a healer offered treatment."
+      "sharh": "The poet casts himself as the Messiah and the steward as a sick man who has come to treat him. The joke is that the would-be healer needs the help he is offering."
     },
     "40": {
       "translation": [
@@ -295,8 +295,8 @@
     },
     "42": {
       "translation": [
-        "that I may be as safe from disaster concerning you",
-        "as I am safe from finding faults in you."
+        "so I may be as free from fear of losing you",
+        "as I am from fear of finding fault in you."
       ],
       "sharh": "The closing prayer joins certainty about character to a wish about mortality."
     }
@@ -406,7 +406,7 @@
       "word": "كَنائِنُهُ",
       "head": "كِنانَة",
       "root": "ك ن ن",
-      "meaning": "Quivers. The commentary prints the singular. The two transcriptions favour the plural."
+      "meaning": "Quivers, the cases that hold arrows. Another version has the singular, “his quiver”."
     },
     "30.2.3": {
       "word": "نُدوبا",
@@ -435,6 +435,17 @@
       "head": "قَشيب",
       "root": "ق ش ب",
       "meaning": "Fresh or as good as new, set against something worn with age."
+    },
+    "7.2.4": {
+      "word": "وَالتَّريبا",
+      "head": "تَريب",
+      "meaning": "The bones of the upper chest."
+    },
+    "33.2.4": {
+      "word": "اللَّهيبا",
+      "head": "لَهيب",
+      "root": "ل ه ب",
+      "meaning": "Flame or blaze. The arrow seems to leave a streak of fire in the air."
     }
   }
 }

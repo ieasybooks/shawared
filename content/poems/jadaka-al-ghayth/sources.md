@@ -9,7 +9,7 @@ The sequence in the recording, in app numbers, is 11–16, 1–6, 6.2, 7–10, 1
 
 ## Text and commentary
 
-Al-Maqqari’s *Nafh al-tib*, edited by Ihsan Abbas, preserves the muwashshah and its changes of rhyme. The exchange of secrets between anemone and rose and the dew’s tears belong to a single garden scene. The rivers and flowers of Granada then yield to an apostrophe to the absent beloveds. Compare the digital text for the order of the paired lines. [Nafh al-tib, printed pp. 11–13 of the section](https://archive.org/details/5541pdf/page/n3824/mode/1up)
+Al-Maqqari’s *Nafh al-tib*, edited by Ihsan Abbas, preserves the muwashshah and its changes of rhyme. In the full garden passage the water whispers to the pebbles, while the rose grows jealous and the myrtle listens. The sung excerpt passes from the flowers seizing their chance to the people of the quarter. The rivers and flowers of Granada then yield to an apostrophe to the absent beloveds. Compare the digital text for the order of the paired lines. [Nafh al-tib, vol. VII, printed pp. 11–14](https://archive.org/details/5541pdf/page/n3823/mode/1up)
 
 The performance brings the call to the people of the quarter forward before returning to the famous opening. The rhyme changes with the stanza. At 26.2 the printed words فتح الخطب عقد play opening against binding. A stretched final vowel makes the noun resemble الخطبة in both decoders. The recording comparison favours الخطب.
 
@@ -49,3 +49,9 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 26.2 · 326.24 s | «الخطب» → «الخطبه» | See the scored readings above. |
 
 Single-word edge detections in the isolated clips were 14.2 starts with «يا». The timeline uses the continuous recording for these boundaries.
+
+### The garden, the endowed heart and the ruler
+
+The relevant passage in al-Maqqari’s *Nafh al-tib*, ed. Ihsan Abbas, runs from VII, printed p. 11 to p. 14. On p. 12 «تعتقوا عانيكم من كربه» precedes «حبس القلب عليكم كرماً … أفترضون عفاء الحبس». The singer asks the people he loves to free their captive, then treats his heart as property endowed to them. On p. 14 «مصطفى الله سمي المصطفى … الغني بالله عن كل أحد» names Muhammad by reference to the Prophet and gives his title. The page also reads «فتح الخطب عقد». [P. 11](https://archive.org/details/5541pdf/page/n3823/mode/1up) · [p. 12](https://archive.org/details/5541pdf/page/n3824/mode/1up) · [p. 14](https://archive.org/details/5541pdf/page/n3826/mode/1up)
+
+At 22 the upload caption spells the imperative «واصرف» and the plural «فلهم التوفيق» gives the favour “to them” without identifying the group. In connected speech before «القول» the two forms «واصرفِ» and «واصرفي» sound alike. The spelling follows the caption. Printed p. 13 carries forward «سلّمي يا نفس» with «واصرفي القول إلى المولى الرضى / ملهم التوفيق في أم الكتاب». There «مُلهَم» describes the praised ruler. At 23 the performance’s «أسد السرح» puts the lion among livestock out grazing. Ibn Manzur’s gloss «السرح: المال السائم» identifies the herd itself. The pasture is its setting. The page has «أسد السرج وبدر المجلس», a lion in the saddle paired with a full moon in council. The upload frames, short clips, examiner’s comparison and page scans are in evidence/. [Printed p. 13](https://archive.org/details/5541pdf/page/n3825/mode/1up) · [imperative, 268 s](https://youtu.be/tIpoDZQ3dPQ?t=268) · [plural, 275 s](https://youtu.be/tIpoDZQ3dPQ?t=275) · [Lisan al-Arab II, p. 478, printed page](https://archive.org/details/MNZOR1994AR/02_LissanAlArab/page/n477/mode/1up) · [lion, 285 s](https://youtu.be/tIpoDZQ3dPQ?t=285)

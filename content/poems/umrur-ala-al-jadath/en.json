@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Pass by the Grave Where She Lies",
-  "intro": "Al-Muwaylik mourns his wife, Umm al-Ala, and the small daughter she left behind. A greeting sent to a grave gives way to the child’s cries at night and the father digging a second grave. Nawaf sings the nine-verse telling preserved across the Hamasa text and its notes.",
+  "intro": "Al-Muwaylik sends a greeting to the grave of his wife, Umm al-Ala. At home their little girl cries for her mother in the night, and her father weeps when he hears her. Before long he carries the child to a grave beside her mother’s.",
   "abyat": {
     "1": {
       "translation": [
-        "Pass by the grave where Umm al-Ala has come to dwell,",
-        "and greet her, if only she could hear."
+        "Pass by the grave where she lies,",
+        "Umm al-Ala, and greet her, if only she could hear."
       ],
-      "sharh": "The mourner asks someone else to carry a greeting he knows cannot receive an answer. He uses her familiar name as a mother."
+      "sharh": "He entrusts the greeting to a passer-by. His “if only” says how much he wishes she could hear it."
     },
     "2": {
       "translation": [
@@ -23,23 +23,23 @@
     "3": {
       "translation": [
         "May God bless you in your grave,",
-        "for this desolate place is no companion for you."
+        "this desolate place does not suit you."
       ],
-      "sharh": "The prayer does the work the living man can still do. The emptiness of the graveyard recalls her need for company."
+      "sharh": "He remembers how easily she was frightened and asks God to bless her in this lonely place."
     },
     "4": {
       "translation": [
         "You left a little girl to be pitied,",
-        "too young to know what it is to grieve for you."
+        "who did not know what grief for you was, yet grieves."
       ],
-      "sharh": "Pity belongs to those who understand what the girl has lost. She experiences the loss before she can give it a name."
+      "sharh": "The girl has no idea what grief means, yet she grieves. Her father can hear it at night before she can put a name to it."
     },
     "5": {
       "translation": [
         "She misses the sweet ways of being always beside you.",
         "She spends her nights awake and aching with loss."
       ],
-      "sharh": "Her grief consists of missing familiar gestures. The domestic detail gives substance to the preceding verse."
+      "sharh": "What the child misses are her mother’s familiar ways at her side. She feels their absence when she lies awake at night."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "She lived only a little while after you before she saw",
         "an angel calling, whose summons all await."
       ],
-      "sharh": "The longer version now turns into a second bereavement. A summons shared by everyone comes early to this particular child."
+      "sharh": "The child survives her mother only a short while. Her father describes her death as an angel’s summons."
     },
     "8": {
       "translation": [
@@ -108,13 +108,18 @@
       "word": "شُؤونُ",
       "head": "شُؤون",
       "root": "ش أ ن",
-      "meaning": "The channels through which tears were thought to reach the eye."
+      "meaning": "The channels from which the tears flow, in the old description of the eye."
     },
     "7.1.3": {
       "word": "خِلافَكِ",
       "head": "خِلاف",
       "root": "خ ل ف",
-      "meaning": "After you, surviving your departure."
+      "meaning": "After your death."
+    },
+    "7.2.1": {
+      "word": "مَلَكاً",
+      "head": "مَلَك",
+      "meaning": "An angel who takes souls. Al-A'lam’s Hamasa reads “a summoner called, and his call was expected”."
     },
     "9.2.4": {
       "word": "عُلَيَّةُ",

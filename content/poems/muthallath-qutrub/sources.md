@@ -184,3 +184,31 @@ A second reader checked every half against the starting text, Uwayda's text and 
 - **Poet:** the bio no longer says he was a copyist before he was a jurist (the sources say only that he was a warraq); the appointment dated Rajab 680 and the loss of Cairo Jumada II 681, as Ibn Qadi Shuhba has them; al-Subki's anecdote explained (he gave «أربعة» a kasra in every case, so the judge asked who had made it indeclinable); the shadda of الدِّين in the name.
 
 After the review, the drafter settled 93.1 «يَهدُرُ»: the reader had kept «يَهدِرُ», but *al-Misbah al-Munir* (shamela 12145/3224) gives «هَدَرَ الحَمامُ يَهدُرُ ويَهدِرُ», so the recording, which the score and the starting text both favour, decides.
+
+### Beards, jawbones and other triplets, 43–82
+
+The poet’s prose identifies the jawbone and gives the spark to the u vowel. Ibn Zurayq’s glosses give the hair and the premature child respectively. [Al-Muhallabi, ed. Uwayda, entries لحى and سقط, pp. 21–22 and 34–35](https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0685SadidDinMuhallabi/0685SadidDinMuhallabi.MuthallathatLughawiyya/0685SadidDinMuhallabi.MuthallathatLughawiyya.ShamAY0037030-ara1)
+
+The sung gloss explicitly assigns the premature child to the u vowel. [Combined transcription, verses 67–70](https://poetry.coiod.com/2021/02/blog-post_33.html)
+
+### A vowel inside a verb, 83–118
+
+At 87–90 the middle vowel changes. The verse gloss expressly gives wealth for the i reading. At 91 the two vowels distinguish the bird from death. [Combined transcription, verses 87–94](https://poetry.coiod.com/2021/02/blog-post_33.html)
+
+Al-Muhallabi describes the houses filling with inhabitants and the land being cultivated. His prose is a separate witness to the lexical stanza. [Al-Muhallabi, ed. Uwayda, entry عمر, pp. 36–37](https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0685SadidDinMuhallabi/0685SadidDinMuhallabi.MuthallathatLughawiyya/0685SadidDinMuhallabi.MuthallathatLughawiyya.ShamAY0037030-ara1)
+
+### How the three vowels work, 1–42
+
+The author describes his thirty groups and explains the three readings of غمر. The introduction demonstrates the rule with the opening tears and grudge. [Al-Muhallabi, ed. Uwayda, opening and entry غمر, pp. 8–11](https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0685SadidDinMuhallabi/0685SadidDinMuhallabi.MuthallathatLughawiyya/0685SadidDinMuhallabi.MuthallathatLughawiyya.ShamAY0037030-ara1)
+
+The next stanza is Ibn Zurayq’s explanation. In this longer arrangement each triplet and its explanation can be heard together. [Combined transcription, verses 1–6](https://poetry.coiod.com/2021/02/blog-post_33.html)
+
+### The castaway and the brittle heart, 119–150
+
+The combined text supplies the castaway, glass and hospitality stanzas. The last half of 128 and the syntax of 139 are left open. Their wording is absent from the author’s shorter prose commentary. [Combined transcription, verses 119–142](https://poetry.coiod.com/2021/02/blog-post_33.html)
+
+### How the two poets sign off, 151–162
+
+The combined ending places al-Bahnasi’s closing complaint before the verse commentator’s signature and dedication. [Combined transcription, verses 151–160](https://poetry.coiod.com/2021/02/blog-post_33.html)
+
+The shorter authorial text closes with a variant in the couplet naming Qutrub. The performed halves are preserved. [Al-Muhallabi, ed. Uwayda, closing stanza, pp. 36–37](https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0685SadidDinMuhallabi/0685SadidDinMuhallabi.MuthallathatLughawiyya/0685SadidDinMuhallabi.MuthallathatLughawiyya.ShamAY0037030-ara1)

@@ -32,3 +32,11 @@ Every final half was transcribed separately and compared with its Arabic text. 4
 | 15.1 | «جنا» → «جنه» | The printed word continues across a metrical boundary. The isolated transcription is inconclusive. |
 | 15.2 | «ت عدن» → «ان الله» / «دخلناها» → «المومنون» | The printed word continues across a metrical boundary. The isolated transcription is inconclusive. |
 | 21.2 | «ح منا لبذلناها» → «ارحمنا لا بذلناها» | The printed word continues across a metrical boundary. The isolated transcription is inconclusive. |
+
+## Editorial reading
+
+Palmer’s Cambridge text, pp. 286–287, has «قرأنا سورة السلوان ... بل حفظناها», then «وكانت بيننا طاق» and «وقد ماتت وصلينا / عليها ودفناها». They give the joke its particular forms: a chapter memorised, a window walled up, and a funeral for the old attachment. At 13 «كلما اشتاقت» means each time the longing returns. The last offer answers the foot and eye the speaker held back. [Diwan, pp. 286–287](https://upload.wikimedia.org/wikisource/ar/7/7d/ديوان_الوزير_بهاء_الدين_زهير.pdf#page=309)
+
+At 5.1 the scanned edition reads «وقبحتم بأفعال» and the Dawawin text «وقبّحتم بأسماء». The published text gives names and the next half the things named. The original-clock full transcription also gives «وقبحتم بأسماء وحسنتم مسماها». The saved clip covers app 20.50–25.80 s, enclosing both halves. [Dawawin, no. 414](https://dawawin.ir/ar/بهاء-الدين-زهير/414/) · [App recording, verse 5](https://audio.shawared.com/tura-kam-qad-badat/abd-allah-al-majarish.d9cee2192a20.m4a#t=20.50,25.80)
+
+The coordinator retained «بأسماء» in the performed verse after checking its agreement with Dawawin, the full transcript and the following «مسمّاها». Both word cards at 5.1.2 record Palmer’s «بأفعال».

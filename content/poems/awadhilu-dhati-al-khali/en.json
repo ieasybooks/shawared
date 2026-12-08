@@ -3,13 +3,13 @@
   "source": {
     "name": "Classical commentaries on al-Mutanabbi"
   },
-  "title": "Her reproachers envy the beauty-spotted woman for my love",
-  "intro": "Al-Wahidi places this ode to Sayf al-Dawla at a planned march on Kharshana that snow prevented. Al-Mutanabbi moves from love and self-restraint through his mare and solitary ambition to his own distinction as a poet and his patron’s as a commander. The raids, fortresses and captives belong to the perspective of martial praise; the ending claims affection based on recognised merit rather than material comfort. The recording gives all forty-three bayts, including the maxim that one people’s calamities are another people’s gains.",
+  "title": "Those Who Scold the Girl with the Beauty Spot Envy Her My Love",
+  "intro": "Snow stopped Sayf al-Dawla’s march on Kharshana. The ode opens far from the army, at the home of the poet’s beloved. Even his black mare remembers the place. She is also the one companion he can count on when he sets out in pursuit of greatness. In recalling the prince’s earlier raids, he finds a saying in the fate of the women taken captive: “One people’s calamities are another people’s gains.”",
   "abyat": {
     "1": {
-      "sharh": "The women who blame his beloved for loving him are really jealous of her. He claims noble self-restraint: even as her bedfellow, he will not compromise her honour.",
+      "sharh": "The women who reproach his beloved for loving him would like to be in her place. He boasts that even if he shared her bed, he would respect her honour.",
       "translation": [
-        "Her reproachers envy the beauty-spotted woman for my love;",
+        "The women who scold the girl with the beauty spot envy her my love,",
         "the man who lies beside this beauty is indeed noble."
       ]
     },
@@ -35,24 +35,24 @@
       ]
     },
     "5": {
-      "sharh": "Illness has become his familiar companion, while his doctor and visiting women grow weary of him. Their withdrawal measures how long the suffering has lasted.",
+      "sharh": "He has been ill so long that he is used to the illness. His doctor and the women who came to visit have grown tired of sitting by his bed.",
       "translation": [
         "Sickness pressed me so long that I grew used to it;",
         "my doctor and the women visiting tired of my bedside."
       ]
     },
     "6": {
-      "sharh": "His mare recognises his beloved’s house and nickers. He momentarily gives the animal his own nostalgia; the next bayt explains the familiar kindness that makes her remember.",
+      "sharh": "His mare recognises the house. Hearing her whinny, he wonders if horses too can feel the ache of coming back to a place they once knew.",
       "translation": [
-        "I passed my beloved’s house, and she nickered,",
-        "my mare. Do familiar haunts grieve horses?"
+        "As I passed my beloved’s house, a soft whinny came",
+        "from my mare. Can old haunts make horses grieve too?"
       ]
     },
     "7": {
-      "sharh": "The black mare remembers the place where enslaved attendants gave her thick camel’s milk. The recollection answers the preceding question through an animal’s experience of care.",
+      "sharh": "The black mare has a memory of her own here. The enslaved women of the household used to give her thick camel’s milk.",
       "translation": [
         "The black mare does not fail to know the dwelling’s trace,",
-        "where the attendants gave her thick milk from late-lactation camels."
+        "where the serving girls gave her thick camel’s milk."
       ]
     },
     "8": {
@@ -77,7 +77,7 @@
       ]
     },
     "11": {
-      "sharh": "The mare turns readily with her rider’s thrusts. Her joints resemble the swivelling pins of bridle fittings; al-Wahidi rejects the alternative explanation involving kohl sticks.",
+      "sharh": "The mare turns wherever her rider needs her as he thrusts with his lance. Her joints swivel like a metal pin turning in a bridle ring.",
       "translation": [
         "She bends to meet the demands of spearfighting, as though",
         "her joints beneath the lances were swivelling pins."
@@ -196,7 +196,7 @@
       ]
     },
     "28": {
-      "sharh": "He wishes for more land and more time because neither can contain his ambitions. “His time” depends on “length” just as “the lands” does: he wants both extended.",
+      "sharh": "Sayf al-Dawla wishes the earth were wider and his life longer. The time he has and the country before him can scarcely hold all he means to do.",
       "translation": [
         "A young man craving longer lands and a longer span;",
         "his hours and destinations are too narrow for him."
@@ -224,7 +224,7 @@
       ]
     },
     "32": {
-      "sharh": "The famous maxim grows out of the captives’ situation: their families’ loss is their captors’ gain. It describes conflicting interests without making the suffering disappear.",
+      "sharh": "Families are mourning the very women the army counts as spoils. It is from their loss that the poet draws his saying about one people’s calamities and another’s gains.",
       "translation": [
         "Thus have the days judged between their people:",
         "one people’s calamities are another people’s gains."
@@ -234,7 +234,7 @@
       "sharh": "The praise reaches a deliberate paradox: even those he kills supposedly love him as though he were giving gifts. The claim expresses admiration for courage, rather than recording the victims’ feelings.",
       "translation": [
         "Such is the honour of courage that among them",
-        "you are loved for killing, as though you gave gifts."
+        "they love you even as you kill them, as though you gave them gifts."
       ]
     },
     "34": {

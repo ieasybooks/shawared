@@ -65,3 +65,9 @@ Every timed half was separately transcribed. The two columns quote the isolated 
 | --- | --- | --- |
 | 1.1 | وادى الملك معمور الحرى والمنازل | «غدا المُلك» begins the ode. The widening recognizes «الحرا والمنازل», with the same r that distinguishes the courtyard from «الحمى» in the variant test. |
 | 32.2 | وإن تغفلوا فالسيف ليس بغافل | Both speech and printed sequence close «وإن تغفلوا فالسيف ليس بغافل», taking up the imperative to the sleepers and balancing two forms of the verb for being heedless. |
+
+## Bilingual reading
+
+III 79 glosses «نوازع» by a camel that «تحنّ إلى الغائبين فتسير إليهم». III 82 says of the banners «شبّه البنود بالعقبان». On v. 18 al-Tabrizi offers both «جعل العوامل تحمي» and «السّمّ وسَوْرته»; al-Suli II 225 makes the sting explicit, «هي شوكة العقرب وشوكة الزنبور». The English uses the spears as protectors for the displayed reading. [III, p. 79](https://archive.org/details/3901pdf/page/n1035/mode/1up) · [III, pp. 82–83](https://archive.org/details/3901pdf/page/n1038/mode/1up) · [al-Suli II, p. 225](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%202/page/n226.jpg)
+
+At 21 the animal reaches the hunter «من قبل نصب الحبائل». At 24 «بأطراف المعاقل» locates the refuge at the strongholds’ extremities. At 26 al-Tabrizi first explains «ظهرت مقاتله», then allows «طعنة في المقتل تضيء لسعتها». [III, p. 84](https://archive.org/details/3901pdf/page/n1040/mode/1up) · [p. 85](https://archive.org/details/3901pdf/page/n1041/mode/1up) · [p. 86](https://archive.org/details/3901pdf/page/n1042/mode/1up)

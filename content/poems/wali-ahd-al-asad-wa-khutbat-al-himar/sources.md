@@ -41,3 +41,9 @@ The verifier transcribed 30 performed halves separately with Cohere. Its final r
 | --- | --- | --- | --- |
 | 7.1 | 121.57–124.31 | «فَنَهَضَ الْفِيلُ الْمُشِيرُ السَّامِيرُ» / «فانهض الفيل المشير السامين» | The second decoder substitutes n for the first decoder’s r after «السامي». The whole chapter, both printed pages and the parallel rank «المشير» establish the adjective “exalted”. The following half starts «وقال». |
 | 9.1 | 134.35–137.15 | «وَانْدَفَعَ الْقِرْدُ مُدِيرُ الْكَاسِيرِ» / «وأندفع القرد مدير الكاسين» | The terminal r of the first decoding becomes n in the second. Neither is a word following «الكاس». The full-take readings have the cupbearer and then «أبا نواس», which supplies the matching rhyme. |
+
+### Reading the poem
+
+Beirut IV, p. 137 puts the fox’s Jarir before the monkey’s Abu Nuwas and gives the donkey «باسم خالق الشعير / وباعث العصا إلى الحمير». The speech honours the creator with the objects of a working donkey’s life. «فأزعج الصوت ولي العهد / فمات من رعدته في المهد» identifies the voice as the cause of the cub’s death, then the crowd attacks the donkey. The fox’s mock eulogy is for him.
+
+[Beirut IV, p. 137](https://archive.org/details/BBib-Alex-02915/page/n332/mode/1up)

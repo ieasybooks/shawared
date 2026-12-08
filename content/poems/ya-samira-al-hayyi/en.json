@@ -4,7 +4,7 @@
     "name": "The diwan and al-Risala, collated with the recording"
   },
   "title": "I Rejoice at the Tyrant’s Fall",
-  "intro": "Badawi al-Jabal's diwan dates this poem to 1941; al-Risala published it in 1945 as ‘Companions of the Night’. It begins by calling for resistance, recalls Syria, and confronts occupied Paris with the suffering France had inflicted elsewhere. The final movement turns to the Arab Revolt and disappointed trust in allies, as the diwan's notes explain, before imagining a ship gathering the Arabs ahead of a flood. Abdullah al-Anazi recites all sixty-three bayts of the diwan version; the notes identify differences between his reading and the printed texts.",
+  "intro": "Badawi al-Jabal asks Paris, now under German occupation, whether she remembers what France did to the people of Syria. He recalls Sharif Hussein’s Arab Revolt and its disappointed hopes, then imagines a ship that might take nomads and townspeople to safety before a flood. His diwan dates the poem to 1941. Al-Risala published it in 1945.",
   "abyat": {
     "1": {
       "translation": [
@@ -46,7 +46,7 @@
         "They overlook humiliation, forgiving their oppressor;",
         "humiliation dresses elegantly until it passes for forgiveness."
       ],
-      "sharh": "He challenges the flattering name given to submission. Humiliation dresses itself up as forgiveness, concealing the continued power of the oppressor."
+      "sharh": "They endure humiliation in silence and give it the handsome name of forgiveness."
     },
     "7": {
       "translation": [
@@ -95,7 +95,7 @@
         "Our tears give freshness to roses and basil;",
         "our whispered talk pours out perfume and red wine."
       ],
-      "sharh": "Tears nourish flowers instead of merely expressing loss. Private recollection becomes perfume and wine, blending grief with the pleasure of remembered company."
+      "sharh": "Their tears water the roses and basil. The friends’ quiet talk seems to pour out perfume and wine."
     },
     "14": {
       "translation": [
@@ -116,7 +116,7 @@
         "Whoever sees Marwan's daughter bowed down, exhausted",
         "by chains, will pity Marwan's daughter."
       ],
-      "sharh": "Damascus becomes the daughter of its Umayyad past, bent beneath chains. Repeating the name joins remembered dignity to present suffering."
+      "sharh": "Marwan’s daughter is Damascus, once the Umayyad capital. The city bends under her chains like an exhausted woman."
     },
     "17": {
       "translation": [
@@ -137,7 +137,7 @@
         "Is there a mother in Syria or Jerusalem",
         "who does not lament bereavement with cries and wailing?"
       ],
-      "sharh": "The wounded city expands into the mothers of Syria and Jerusalem. The question presents bereavement as a shared condition rather than an isolated tragedy."
+      "sharh": "He asks whether a single mother in Syria or Jerusalem has escaped the loss of a child."
     },
     "20": {
       "translation": [
@@ -207,14 +207,14 @@
         "I heard Paris complain of her conqueror's arrogance;",
         "Paris, why did you not remember our grievance?"
       ],
-      "sharh": "The diwan identifies the conquest as the German occupation of Paris. He asks the suffering capital to recognise the same grievance in the people France ruled."
+      "sharh": "With Paris occupied by Germany, he asks whether she remembers how Syrians felt under French rule."
     },
     "30": {
       "translation": [
         "And the horses roamed through the grieving mosque,",
         "among worshippers, old men and youths."
       ],
-      "sharh": "He recalls cavalry invading a place of worship. The mosque shares the grief of its congregation, joining violated sanctuary to human vulnerability."
+      "sharh": "He reminds Paris of the horses that entered a mosque and ranged among the worshippers, young and old."
     },
     "31": {
       "translation": [
@@ -310,9 +310,9 @@
     "44": {
       "translation": [
         "The suns ransom, with one bright rising of theirs,",
-        "Sha’ban’s crescent, when it greeted us in Sha’ban."
+        "Sha'ban’s crescent, when it greeted us in Sha'ban."
       ],
-      "sharh": "The suns give their light to ransom a single crescent because it announces a new beginning. The diwan identifies the passage with Sharif Hussein’s Arab Revolt."
+      "sharh": "The crescent of Sha'ban recalls the start of Sharif Hussein’s Arab Revolt. To him it is worth the light of all the rising suns."
     },
     "45": {
       "translation": [
@@ -333,7 +333,7 @@
         "And with armoured troops of Fihr,",
         "laughing back at the sun in Indian steel and spear-shafts."
       ],
-      "sharh": "The valley also fills with armed troops. Shining swords and spears answer the sunlight like laughter, turning military movement into a brilliant spectacle."
+      "sharh": "The valley fills with troops. Sunlight glances off their swords and spears as if they were laughing back at the sun."
     },
     "48": {
       "translation": [
@@ -361,21 +361,21 @@
         "A volume of glory: time has gone on writing it,",
         "never weary of proclaiming it and pursuing it."
       ],
-      "sharh": "Time writes this glory without tiring of it. The recording has “grows weary”, where both printed witnesses have “withholds”; the book image prepares the next contrast between margin and heading."
+      "sharh": "Time keeps writing the book of their glory. It never tires of telling the story aloud and at length."
     },
     "52": {
       "translation": [
         "I read proud kings there as a marginal note,",
         "the Hashemites as its royal emblem and its heading."
       ],
-      "sharh": "Other rulers are pushed into the margin, while the Hashemites occupy the emblem and heading. This is the poem's hierarchy of honour, not a neutral historical ranking."
+      "sharh": "When he opens the book, other kings occupy the margin and the Hashemites its heading."
     },
     "53": {
       "translation": [
         "Hussein charged against tyranny, breaking through;",
         "God shook tyranny's edifice."
       ],
-      "sharh": "Hussein is the Sharif leading the Arab Revolt in this passage. The diwan's note establishes that context; this is not a reference to the battle of Karbala."
+      "sharh": "The leader is Sharif Hussein ibn Ali. As he advances, God shakes the very foundations of tyranny."
     },
     "54": {
       "translation": [
@@ -396,7 +396,7 @@
         "Victor on the battlefield, how did",
         "your victories in war become defeat at peace?"
       ],
-      "sharh": "Military success gives way to political disappointment. The diwan explains the following passage through Britain's unfulfilled promises of freedom and unity to Sharif Hussein."
+      "sharh": "He asks Hussein how peace undid what he had won in war. The coming lines recall Britain’s promises of freedom and unity."
     },
     "57": {
       "translation": [
@@ -410,14 +410,14 @@
         "Do not ask those people for embellished oaths;",
         "we have exhausted ourselves with their pledges and oaths."
       ],
-      "sharh": "He rejects further fine-sounding oaths after repeated disappointment. More pledges cannot create fidelity; the edition reads the plural “oaths”, required by the feminine adjective that follows it."
+      "sharh": "He asks Hussein to seek no more fine-sounding oaths from his allies. The poet and his people have had their fill of those allies’ pledges."
     },
     "59": {
       "translation": [
         "I held myself too high for a reproach I contemplated;",
         "if I wished, I could make it loud and plain."
       ],
-      "sharh": "He withholds a reproach despite being able to state it openly. The recorded “myself” makes the restraint a matter of self-respect; both printed texts instead protect the addressee's glory."
+      "sharh": "He holds back a reproach out of self-respect. In print he does so to protect Hussein’s glory."
     },
     "60": {
       "translation": [
@@ -438,7 +438,7 @@
         "Gather the Arabs, nomads and townspeople alike;",
         "I glimpse a flood beyond the clouds."
       ],
-      "sharh": "Nomads and townspeople must enter the same vessel before the approaching flood. Unity becomes a means of shared survival."
+      "sharh": "He sees a flood behind the clouds and calls on the ship to gather nomads and townspeople alike."
     },
     "63": {
       "translation": [
@@ -513,7 +513,7 @@
       "word": "تُغضي",
       "head": "أَغضى",
       "root": "غ ض و",
-      "meaning": "Overlooks or shuts its eyes to something. Both clip decoders write tughatti; the sound does not securely establish that consonant, so the printed reading is retained."
+      "meaning": "Turns a blind eye to the humiliation."
     },
     "6.2.1": {
       "word": "تَأَنَّقَ",
@@ -634,7 +634,7 @@
       "word": "تُنَضِّرُ",
       "head": "نَضَّرَ",
       "root": "ن ض ر",
-      "meaning": "Makes fresh or flourishing. Both clip decoders substitute ظ for ض, a distinction the phone trace does not securely establish; the printed word is retained."
+      "meaning": "Gives roses and basil freshness and colour."
     },
     "13.2.3": {
       "word": "وَالصَّهباءَ",
@@ -668,7 +668,7 @@
       "word": "اِنحَنَت",
       "head": "اِنحَنى",
       "root": "ح ن ي",
-      "meaning": "Bent or bowed. Both printed witnesses and both clip transcriptions support the initial n, omitted by one full transcript; the short acoustic window alone is inconclusive."
+      "meaning": "Bent under the weight of her chains."
     },
     "18.1.5": {
       "word": "وَغالِيَةً",
@@ -679,7 +679,7 @@
     "19.1.6": {
       "word": "القُدسِ",
       "head": "القُدس",
-      "meaning": "Jerusalem. Named in the diwan and recording; al-Risala instead inserts “may God protect you”."
+      "meaning": "Jerusalem. Al-Risala has a blessing here, “may God protect you”."
     },
     "19.2.3": {
       "word": "الثُّكلَ",
@@ -973,7 +973,7 @@
     "47.2.3": {
       "word": "هِندِيّاً",
       "head": "هِندِيّ",
-      "meaning": "Indian steel, meaning swords. Both clip transcripts give himdiyyan and the phone trace suggests m; the edition restores the printed n because the alternative does not name these swords."
+      "meaning": "Indian steel, meaning a sword. Both printings give this word. Its n is indistinct in the recitation."
     },
     "47.2.4": {
       "word": "وَمُرّانا",
@@ -1024,7 +1024,7 @@
       "word": "يَضيقُ",
       "head": "ضاقَ",
       "root": "ض ي ق",
-      "meaning": "Grows weary of. The recording has yadiqu; both printed texts have yadinnu, withholds. Both full and clip transcripts agree with the recorded form, supported by a q-like consonant in the phone trace."
+      "meaning": "With the negative, “never tires of it”."
     },
     "52.1.5": {
       "word": "حاشِيَةً",
@@ -1105,7 +1105,7 @@
       "word": "نَفسي",
       "head": "نَفس",
       "root": "ن ف س",
-      "meaning": "The recording has “myself”; both printed witnesses have “your glory”. The restraint protects the speaker's self-respect rather than the addressee's honour."
+      "meaning": "Myself, meaning my own dignity. Both printings give “your glory”, the honour of the man addressed."
     },
     "59.2.5": {
       "word": "وَتِبيانا",
@@ -1162,18 +1162,18 @@
       "word": "أَيماناً",
       "head": "يَمين",
       "root": "ي م ن",
-      "meaning": "Oaths. The plural agrees with the following feminine adjective and is also printed in Süleyman Can’s quotation (2025, p. 65). The diwan vowels the initial as i, as the recording seems to do; the scores are effectively tied."
+      "meaning": "Oaths. The first vowel might suggest iman, “faith”, but the next word, “embellished”, agrees with the plural “oaths”."
     },
     "30.1.1": {
       "word": "وَالخَيلُ",
       "head": "خَيل",
       "root": "خ ي ل",
-      "meaning": "Horses. Both clip transcripts give al-khayr, with an r-like phone; the printed al-khayl fits the feminine adjective and the cavalry scene, so it is retained."
+      "meaning": "The horses in the mosque. The ending can sound like khayr, “good”, but it is horses that roam here."
     },
     "10.1.2": {
       "word": "الشَّآمُ",
       "head": "الشَّآم",
-      "meaning": "Al-Sha’am: the poetic form of Syria with an internal hamza, printed in the diwan and required by the metre here."
+      "meaning": "Al-Sha'am: the poetic form of Syria with an internal hamza, printed in the diwan and required by the metre here."
     }
   }
 }

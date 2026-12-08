@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "You who leave for Mina with my reins",
-  "intro": "The printed collection of Abd al-Rahim al-Bura'i gives fifteen verses. Left behind, the speaker accompanies a pilgrimage in imagination, from the camel driver’s song to the sacrifice at Mina. Abd Allah Kamel introduces the song with a story of the poet falling ill on his way to Mecca, an occasion the collection leaves unmentioned. He moves the fourth printed verse to the close of his eleven-verse selection.",
+  "intro": "His companions have left for the Hajj. He can still hear the camel driver’s song and follows them in imagination to Arafat and Mina. When they offer their sacrifices, he makes an offering of his own heart. Abd Allah Kamel sings eleven of the fifteen verses in Abd al-Rahim al-Bura'i’s collection and closes by asking the pilgrims to carry his greetings. Kamel introduces the poem with a story that the poet fell ill on the way to Mecca. The printed collection gives no occasion.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,63 +25,63 @@
         "By going away you have robbed my eye of sleep,",
         "you who dwell at the bend and in the valley."
       ],
-      "sharh": "The ache of absence becomes visible in a single sleepless eyelid. Naming a bend and a valley gives his distant listeners a landscape."
+      "sharh": "Absence has kept him awake. He calls to his companions as though they could hear him at the bend and in the valley."
     },
     "4": {
       "translation": [
-        "When you arrive safely, give",
+        "When you arrive safely, please give",
         "my greetings to the dear people of that valley."
       ],
-      "sharh": "He asks the travellers to take his greetings to the valley’s people if they arrive safely. Kamel moves this verse to the close. In the printed collection it is fourth, and the greeting goes to the Prophet."
+      "sharh": "At the close of Kamel’s song, the travellers carry greetings to the people of the valley. In the printed collection the poet sends his greetings to the Prophet."
     },
     "5": {
       "translation": [
         "The space between Zamzam and Safa comes into view.",
         "At the Station I heard someone calling."
       ],
-      "sharh": "The voice draws him into a particular part of the sanctuary. The change from something glimpsed now to a sound already heard lets the imagined visit acquire the weight of memory."
+      "sharh": "He can picture the stretch between the well of Zamzam and the rise of Safa. Then he hears a caller at the Station of Abraham. The voice speaks in the next verse."
     },
     "6": {
       "translation": [
         "He tells me, “Sleeper, the night march is under way.",
-        "Arafat brings every thirsty heart to clarity.”"
+        "Arafat clears every thirsting heart.”"
       ],
-      "sharh": "The call wakes a traveller even though the thirsty organ is his heart. A pilgrimage station is made to answer an inward need."
+      "sharh": "The voice calls to the sleeper as the caravan makes its way through the night. At Arafat even a heart parched with longing can find relief."
     },
     "7": {
       "translation": [
         "Whoever gains a moment’s glimpse of Arafat",
         "gains joy and everything desired."
       ],
-      "sharh": "A moment of seeing is measured against a lifetime’s wishes. Repeating the verb for gaining something puts the small glimpse and the immense reward on the same scale."
+      "sharh": "One glimpse of Arafat would give him everything he desires. The same verb sounds three times, once for the glimpse and twice for what it brings."
     },
     "8": {
       "translation": [
         "By God, how sweet it is to spend the night at Mina,",
         "on a night of Eid, most blessed of feasts."
       ],
-      "sharh": "He imagines staying overnight as a joy in itself. The oath and the superlative suggest the intensity of the absent pilgrim’s wish."
+      "sharh": "One night with the pilgrims at Mina would be joy enough for him. In his longing he swears that theirs is the most blessed of feasts."
     },
     "9": {
       "translation": [
         "They offered their sacrifices, and their blood flowed.",
         "I, love’s captive, have slaughtered my own heart."
       ],
-      "sharh": "He follows the pilgrims’ act as far as he can in imagination. His counterpart to their sacrificial animals is the one thing he has wholly at his disposal, his heart."
+      "sharh": "He sees the animals the pilgrims have offered and the blood they have shed. Still far from Mina, he pictures himself making a sacrifice too, with his own heart as the offering."
     },
     "10": {
       "translation": [
         "They wore white garments, signs of meeting.",
         "I, tormented with longing, have put on my black."
       ],
-      "sharh": "The two groups both dress for the occasion, one in the colour of pilgrimage and the other in mourning. The clothes make an inward contrast immediately visible."
+      "sharh": "The pilgrims wear white for the meeting he longs for. He dresses in the black of mourning. The printed poem makes their white garments signs of favour."
     },
     "11": {
       "translation": [
         "Lord, you brought them near. Join me to them.",
         "For their sake, Lord, loosen my tether."
       ],
-      "sharh": "The reins from the opening return as a tether that could still be untied. What began as an appeal to the departing caravan now becomes a prayer."
+      "sharh": "He asks God to let him join those who have arrived. The reins they held at the start are now a tether he begs God to undo. The printed verse puts a lament in place of “join me to them”: “you have cut me off”."
     }
   },
   "words": {
@@ -179,7 +179,7 @@
       "word": "نَحَرتُ",
       "head": "نَحَرَ",
       "root": "ن ح ر",
-      "meaning": "Slaughtered as a sacrificial animal, an image here for what longing does to him."
+      "meaning": "I slaughtered. The verb is used of sacrificing an animal."
     },
     "10.1.4-5": {
       "word": "شاراتِ اللِّقا",

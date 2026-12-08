@@ -60,3 +60,9 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 46.1 | «وغنني» → «وغني لي» | Both whole-track transcripts match. |
 | 46.2 | «وشنف» → «وشن في» | Cohere matches in the whole-track context. |
 | 50.2 | missing «يا» | Both whole-track transcripts match. |
+
+## Bilingual editorial review
+
+The printed Sharh Diwan Ibn al-Farid, p. 149, distinguishes «لم أقض من قضيت فلاناً حقه» from the second verb «من قضى زيد مات». At p. 152 it treats the sleeper’s question as a possible retraction and identifies «شحّت وسحّت», the miserly eye and its pouring tears. Ibn Hujja introduces 26 as «مخاطباً لعاذله». The Dawawin text of 45 gives «مَغْنىً خَفي» (a dwelling), whereas the Sharh, p. 164, prints «إلى معنى خفي» and says that the eye sees the sensible form and the soul takes its essence. Both witnesses print «معنى» at 47. At p. 165 the commentary explains «أخت سعد» as «يا من هي من قبيلة سعد» and offers a spiritual reading of the messenger. P. 166 explicitly ties the final verse to the opening heart. [Sharh, p. 149](https://archive.org/details/AAlexandrina-209437/page/n152/mode/1up) · [p. 152](https://archive.org/details/AAlexandrina-209437/page/n155/mode/1up) · [Ibn Hujja, I, p. 248](https://shamela.ws/book/8675/248) · [Dawawin, poem 51, verse 45](https://dawawin.ir/ar/ابن-الفارض/51/) · [Sharh, pp. 164–166](https://archive.org/details/AAlexandrina-209437/page/n167/mode/1up)
+
+Card 2.1.2 now paraphrases both instances of «لم أقضِ» in the first person with the negative intact. [Sharh, p. 149](https://archive.org/details/AAlexandrina-209437/page/n152/mode/1up)

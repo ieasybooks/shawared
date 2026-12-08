@@ -219,3 +219,35 @@ Checked by the drafter, then read again independently on 2026-11-18: the whole t
 - **Intro:** the first-poem story is Abu Ja'far's as Ibn al-Anbari quotes him, not Ibn al-Anbari's own; both languages name him.
 - **Audio:** 65.1 started at 603.52 s, inside 64.2's drawn-out rhyme (both transcribers heard a syllable before «يا»); now 603.92, with 64.2 ending at 603.88.
 - **sources.md:** Z's pages were cited as leaf − 1; the printed page is leaf − 4 (pp. 381–420); 9.2 Z's page image has «طِلابُكِ» and 10.2 «أبيكِ» with the editors' note, now recorded; J is a 108-bayt recension, not just a witness of the shared abyat; T's three extra abyat after 72; the sources for «المذهبة» (al-Baghdadi on its vowels, Ibn Hamdun) and for Abla daughter of Malik (al-Ghalayini, with no classical source found); al-Bakri read directly; M's 28.2 «تَقِصُ».
+
+### The camp and the meadow, 1–24
+
+Ibn al-Anbari, pp. 293–294, transmits the exchange «أنا أشعر منك. قال: ستعلم ذلك». Al-Tibrizi, pp. 177, 184–187, glosses the opening «هل بقي الشعراء لأحد معنى إلا وقد سبقوا إليه؟», identifies the trader as a perfumer and explains why a fly rubbing its forelegs recalls a man working a fire-stick with his arms. His alternatives for «قسيمة» include «الجونة». [Ibn al-Anbari](https://shamela.ws/book/124335/288) · [Al-Tibrizi, p. 177](https://shamela.ws/book/37488/176) · [pp. 184–187](https://shamela.ws/book/37488/183)
+
+Al-Zawzani pp. 245 and 247, «ترجيع الصوت» and «حرف شرط ... حرف تأكيد». The opening tap preserves the musical sense in English, and both explanations at 13 preserve the distinction between a conditional address and a direct affirmation. [P. 245](https://shamela.ws/book/11253/268) · [P. 247](https://shamela.ws/book/11253/270)
+
+### The rider’s mounts, 25–39
+
+The camel gives way to the male ostrich at «قريب بين المنسمين», then resumes as the subject of «شربت». The cat is another comparison rather than an animal accompanying the traveller. Its actions extend over two verses. [Al-Tibrizi, pp. 190–193](https://shamela.ws/book/37488/189) · [pp. 193–194](https://shamela.ws/book/37488/192)
+
+### What the riders can tell Abla, 40–53
+
+At 47 al-Tibrizi glosses «تمكو: تصفر» and «الأعلم: المشقوق الشفة العليا». This is a wound at the shoulder. The request to ask the riders develops into the opposition «أغشى الوغى وأعف عند المغنم». [Al-Tibrizi, p. 198](https://shamela.ws/book/37488/197) · [pp. 199–201](https://shamela.ws/book/37488/198)
+
+Al-Tibrizi pp. 196–197, «حين ركدت الشمس ووقفت وقام كل شيء على ظله». Both explanations, the English halves and the first tap now put the drink at high noon. [Text](https://shamela.ws/book/37488/195)
+
+### The two fighters, 54–64
+
+Al-Tibrizi distinguishes the wound whose sound the hungry wolves follow («خرير الدم», p. 202) from the second warrior, described with his coat of mail and winter gaming arrows (pp. 203–204). At 62 «ثم علوته بمهند» follows the thrust directly without saying that the man fell from a horse. [Al-Tibrizi, p. 202](https://shamela.ws/book/37488/201) · [pp. 204–205](https://shamela.ws/book/37488/203)
+
+Al-Tibrizi p. 203, «ما بين قلّة رأسه والمعصم». The wrist tap in both languages distinguishes that extent from «يقضمن حسن بنانه». [Text](https://shamela.ws/book/37488/202)
+
+### The doe, 65–68
+
+Al-Tibrizi explains «يا شاة» as «كناية عن المرأة» and «الغرة: الغفلة». The explanation from an enemy tribe has support in the maid’s mention of the enemy. The commentary also records the suggestion that the woman was his father’s wife. [Al-Tibrizi, pp. 207–208](https://shamela.ws/book/37488/206)
+
+### The horse and the final vow, 69–86
+
+Al-Tibrizi glosses the well-ropes «الأشطان ... حبل البئر», then describes the horse’s sound as «صوت مقطّع ليس بالصهيل». This takes the reader into the rider’s wish for conversation. At the close the two brothers’ father is the prey and «القشعم: الكبير من النسور». [Al-Tibrizi, pp. 211–212](https://shamela.ws/book/37488/210) · [p. 215](https://shamela.ws/book/37488/214)
+
+The English tap now matches the Arabic at 85.2.3–4. The reading «إذا لقيتهما» changes when the brothers issue their threat. [Al-Tibrizi, pp. 214–215](https://shamela.ws/book/37488/213)

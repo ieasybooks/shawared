@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "Who Will Help a Weeping Eye",
-  "intro": "A woman secluded in Baghdad and a race that spectators cannot decide lead into an Abbasid prince’s argument with his relatives. Ibn al-Mu'tazz makes the caliphate alternately a guarded possession, a mount and a garment. Osama al-Qatawna sings the fortieth verse twice.",
+  "intro": "Ibn al-Mu'tazz longs for Shurayr in Baghdad, then describes two horses racing so closely that the onlookers cannot agree which won. The next dispute is one of kinship. Addressing the descendants of the Prophet’s daughter, the Abbasid prince makes his own family’s claim to the caliphate. He pictures the Prophet’s legacy as a robe his cousins are tugging by the hem.",
   "abyat": {
     "1": {
       "translation": [
         "Who will help an eye that pours out tears,",
         "complaining of grit, its own weeping the cause?"
       ],
-      "sharh": "The eye produces what irritates it. Its complaint begins a poem about the consequences of one’s own acts."
+      "sharh": "The eye complains as though a mote were lodged in it, yet its own weeping makes it smart. Al-Suli’s version gives the eye a different trouble, its own love."
     },
     "2": {
       "translation": [
-        "It longed for Shurayr far away.",
-        "Time has wronged her until she is worn down."
+        "My eye longed for Shurayr, far away.",
+        "Time has dealt harshly with her and worn her down."
       ],
-      "sharh": "The beloved has a name, Shurayr, but distance and the passage of time stand between them."
+      "sharh": "His eye longs for the distant Shurayr. Time has treated her harshly. The editor suggests that the unusual final word means it has overcome her."
     },
     "3": {
       "translation": [
@@ -39,21 +39,21 @@
         "She is taken up with someone other than you.",
         "How far your feelings are from hers."
       ],
-      "sharh": "Self-address introduces an unwelcome possibility. She may have concerns of her own elsewhere."
+      "sharh": "He turns on himself. Shurayr has someone else to occupy her, while he has been looking only towards her."
     },
     "6": {
       "translation": [
-        "No doe with a fawn at the far ends of the earth,",
-        "startled by the fear of hounds,"
+        "No doe with a fawn at the ends of the earth,",
+        "starting in fear of the huntsman with his hounds,"
       ],
-      "sharh": "A protective doe at the world’s edge supplies the first terms of a comparison suspended for two verses."
+      "sharh": "He asks us to picture a doe with her fawn, hidden at the far end of the earth and afraid of the huntsman who brings his hounds. For two lines he leaves us wondering how far away she is compared with Shurayr."
     },
     "7": {
       "translation": [
-        "resembling in the shadows of her covert",
-        "a maiden at the centre of her sanctuary,"
+        "looking there in the shade of her lair",
+        "like a heavenly maiden in her place of honour,"
       ],
-      "sharh": "The shade of a wild animal’s shelter becomes the seclusion of a sanctuary."
+      "sharh": "The doe is in the shade of her lair. He sees a maiden in a place of honour, secluded as Shurayr is in Baghdad."
     },
     "8": {
       "translation": [
@@ -72,9 +72,9 @@
     "10": {
       "translation": [
         "How often a man’s disaster comes from himself.",
-        "Do not let your own fangs devour you."
+        "Do not eat with your own self’s fangs."
       ],
-      "sharh": "The general warning grows out of the image of a person harmed by his own words."
+      "sharh": "The tongue in the last line could bring its owner to ruin. Now the self has fangs too. Al-Suli’s version warns that a man may be eaten by his own fangs."
     },
     "11": {
       "translation": [
@@ -123,7 +123,7 @@
         "Their bridle straps seem one,",
         "two stubborn rivals, each wearing the other out."
       ],
-      "sharh": "Their heads stay so close that even the leather on their cheeks appears shared."
+      "sharh": "Their heads run so close that the cheek straps seem to be one. The diwan’s note takes the word instead as the hair falling over their foreheads."
     },
     "18": {
       "translation": [
@@ -158,7 +158,7 @@
         "Some said, “Why not give it to him?”",
         "Others said, “Why not to her?”"
       ],
-      "sharh": "The crowd divides on the same boundary the horses kept erasing."
+      "sharh": "Even when the race is over, opinions are level. Listen for the change from bihi to biha. The two groups make the same case, one for the stallion and one for the mare."
     },
     "23": {
       "translation": [
@@ -193,7 +193,7 @@
         "We overthrew Umayya in her own house.",
         "We have the better claim to her spoils."
       ],
-      "sharh": "The implied hunters acquire historical names. The claim belongs to the Abbasid prince speaking."
+      "sharh": "The Abbasid prince gives his lions a name. His family overthrew the Umayyads, and he claims the caliphate for them as spoils of their victory."
     },
     "28": {
       "translation": [
@@ -225,10 +225,10 @@
     },
     "32": {
       "translation": [
-        "Like a mill’s pivot matched to its fellow stone,",
-        "we called in her name and prevailed through her."
+        "As at a mill’s pivot, one stone fits its fellow.",
+        "We called for the caliphate and through it prevailed."
       ],
-      "sharh": "The mill works when its parts fit. The speaker makes that fit an image of dynastic legitimacy."
+      "sharh": "An iron pivot fixed in the lower millstone lets the upper stone turn. To the prince his house and the caliphate fit as closely as the two stones."
     },
     "33": {
       "translation": [
@@ -249,7 +249,7 @@
         "Through him God washed away the drought of the Hijaz",
         "and healed it after its afflictions."
       ],
-      "sharh": "The allusion is to tradition about prayer for rain through al-Abbas in a time of drought."
+      "sharh": "“Through him” means through al-Abbas, the Prophet’s uncle. Anas relates that Umar prayed for rain through him in times of drought. In the poem the rain both washes the Hijaz clean and heals it."
     },
     "36": {
       "translation": [
@@ -284,7 +284,7 @@
         "I swear that you yourselves know",
         "we are the best stewards she could have."
       ],
-      "sharh": "He claims his opponents secretly recognise the right he has argued for. The singer gives this final verse twice."
+      "sharh": "He ends by claiming to know his cousins’ minds. The very people who dispute his family’s right, he swears, already know the Abbasids make the best rulers."
     }
   },
   "words": {
@@ -298,6 +298,10 @@
       "head": "نَأي",
       "root": "ن أ ي",
       "meaning": "Separation through distance."
+    },
+    "2.2.5": {
+      "word": "بَها",
+      "meaning": "Perhaps “overcame her”. The diwan’s editor relates the unusual verb to outdoing someone in beauty."
     },
     "4.1.3": {
       "word": "حادِثاتُ",
@@ -368,7 +372,7 @@
       "word": "عِذاريهِما",
       "head": "عِذار",
       "root": "ع ذ ر",
-      "meaning": "The cheek strap of a bridle."
+      "meaning": "Their two bridle straps, or, in the diwan’s note, the hair falling over the two foreheads."
     },
     "18.1.3": {
       "word": "جَلَمٍ",

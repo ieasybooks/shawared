@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "The Alfiyya of Ibn Malik",
-  "intro": "In the thirteenth century Ibn Malik condensed his longer grammar in verse, the Kafiya Shafiya, into a work he called the Khulasa, or Epitome. It moves from what makes an utterance complete to how words fit together, then turns to the sounds and patterns inside individual words. His examples do part of the teaching. The single command “Stand straight” illustrates a whole sentence because its subject, “you”, is understood. Yusuf al-Aynati recites all 1,002 verses, sings the final four twice, and returns once more to the last half-line.",
+  "intro": "In the thirteenth century Ibn Malik condensed his longer verse grammar, the Kafiya Shafiya, into a poem he called the Khulasa, or Epitome. It moves from how words make a sentence to how the sounds and patterns within a word can change. The examples often fit inside the verse itself. “Stand straight” is a complete sentence in a single Arabic word because its subject, “you”, is understood. In his preface Ibn Malik acknowledges Ibn Mu'ti's earlier verse grammar. Yusuf al-Aynati recites all 1,002 verses, repeats the final four and sings the last half-line once more.",
   "abyat": {
     "1": {
       "translation": [
         "Muhammad, the one called Ibn Malik, says,",
         "“I praise my Lord, God, the best of masters.”"
       ],
-      "sharh": "Malik first names an ancestor. In the second half the same sound means a master and belongs to the praise of God."
+      "sharh": "Malik is part of the poet's name. When he repeats it at the end of the verse, it means “master” and refers to God."
     },
     "2": {
       "translation": [
         "I ask blessings upon the chosen Messenger",
         "and upon his family, who attain honour in full."
       ],
-      "sharh": "The opening prayer extends to the Messenger’s family. The family attain honour, the object of “attain”."
+      "sharh": "Ibn Malik includes the Messenger's family in his prayer and describes them as possessing every honour."
     },
     "3": {
       "translation": [
-        "I seek God’s help with a thousand-line poem",
-        "that gathers the principal aims of grammar."
+        "I seek God's help with a thousand-line poem",
+        "that gathers the main subjects of grammar."
       ],
-      "sharh": "The title refers to the approximate number of verses. The things gathered inside the poem are the main questions of grammar."
+      "sharh": "An Alfiyya takes its name from alf, “a thousand”. Ibn Malik sets out to gather the essentials of grammar in about that many verses."
     },
     "4": {
       "translation": [
@@ -36,73 +36,73 @@
     },
     "5": {
       "translation": [
-        "It earns approval free of displeasure,",
+        "It seeks approval free of displeasure,",
         "surpassing the Alfiyya of Ibn Mu'ti."
       ],
       "sharh": "Two grammarians wrote mnemonic poems of roughly the same length. Ibn Malik claims the advantage for his own."
     },
     "6": {
       "translation": [
-        "Yet his priority earns him distinction",
-        "and entitles him to my unstinting praise."
+        "Yet he has the distinction of coming first",
+        "and deserves my warm praise."
       ],
       "sharh": "The pronoun changes the focus to Ibn Mu'ti. Ibn Malik credits his predecessor with opening the way for him."
     },
     "7": {
       "translation": [
-        "May God award abundant gifts",
+        "May God grant abundant gifts",
         "to me and him in the ranks of the life to come."
       ],
-      "sharh": "The two recipients are the author and his predecessor. The prayer brings their rivalry to a close."
+      "sharh": "The prayer is for both grammarians. Having claimed his own poem surpasses Ibn Mu'ti's, Ibn Malik asks God to honour them both."
     },
     "8": {
       "translation": [
-        "Our “speech” is meaningful wording, like “Stand straight.”",
-        "Nouns, verbs and particles make up words collectively."
+        "Our “speech” is a spoken expression that makes complete sense, like “Stand straight.”",
+        "Nouns, verbs and particles make up kalim, words taken together."
       ],
-      "sharh": "The command makes a complete statement to its hearer because “you” is understood. The second half begins a classification of individual words."
+      "sharh": "Istaqim is one spoken word. Its subject, “you”, is understood, so the command counts as kalam, complete speech. “If Zayd stands” has three words in Arabic, enough to count as kalim even though the listener still waits to hear what happens."
     },
     "9": {
       "translation": [
-        "A single member is a word. “Saying” covers them all.",
+        "A single word in kalim is a kalima. “Saying” covers them all.",
         "A “word” may even mean an entire utterance."
       ],
-      "sharh": "The terms overlap. A “word” can name one linguistic unit or, in ordinary usage, a whole address."
+      "sharh": "Kalima and kilma are two ways to say “word”. “Saying” can cover a single word, an unfinished phrase or a complete utterance. In Arabic, someone who “delivered a word” may have given a whole speech."
     },
     "10": {
       "translation": [
-        "Genitive case, nunation, direct address, al,",
-        "and having something predicated of it distinguish a noun."
+        "Genitive case, nunation, direct address and the article al-",
+        "mark a noun, as does having something said about it."
       ],
-      "sharh": "Any one sign suffices. A subject pronoun counts as a noun because something can be said about it, although it cannot take the article."
+      "sharh": "Any one sign suffices. In qumtu, “I stood”, the action is ascribed to the ending -tu, “I”, so the pronoun counts as a noun even though it cannot take the article."
     },
     "11": {
       "translation": [
         "The ta of fa'alta and atat, the ya of if'ali,",
         "and the nun of aqbilanna reveal a verb."
       ],
-      "sharh": "One ta supplies a subject, the other marks feminine agreement. The feminine addressee’s ya and the emphatic nun are two further tests."
+      "sharh": "If a word can take any one of these endings, it is a verb. In fa'alta, “you did”, -ta stands for the subject “you” when addressing one man, and the t in atat, “she came”, marks a feminine subject. If'ali tells one woman “Do it”, and the doubled n in aqbilanna adds force to “Come here”."
     },
     "12": {
       "translation": [
         "Everything else is a particle, like hal, fi and lam.",
-        "An imperfect verb follows lam, as in yashamm."
+        "An imperfect verb can follow lam, as in lam yashamm."
       ],
-      "sharh": "The question marker hal and the preposition fi illustrate particles. Lam provides a practical test for the imperfect verb."
+      "sharh": "Hal can introduce a question before a noun or a verb. Fi, “in”, takes a noun, and lam takes an imperfect verb, as in lam yashamm, “he caught no scent”."
     },
     "13": {
       "translation": [
         "Recognise a past verb by ta, and mark",
-        "a command verb by nun when an order is understood."
+        "an imperative by nun if the form itself gives a command."
       ],
-      "sharh": "Meaning and form work together. The imperative both directs someone to act and permits the emphatic ending."
+      "sharh": "Either ta from verse 11 can mark a past verb. The emphatic nun can also occur on an imperfect verb, so an imperative must both give a command and be able to take that ending."
     },
     "14": {
       "translation": [
-        "If a command has no place for that nun,",
-        "it is a verb-noun, like sah or hayyahal."
+        "If a command word cannot take that nun,",
+        "it is a verb-noun, like sah and hayyahal."
       ],
-      "sharh": "Sah means “Hush”, and hayyahal calls someone forward. Both do the work of commands while retaining a fixed form."
+      "sharh": "Sah means “Hush”. Hayyahal gives the same command as aqbil, “Come here”. Only the verb aqbil takes the emphatic ending in aqbilanna."
     },
     "15": {
       "translation": [
@@ -113,24 +113,24 @@
     },
     "16": {
       "translation": [
-        "Form supplies a resemblance in both pronouns of ji'tana,",
-        "and meaning in “when” and “here”."
+        "In “you came to us”, both pronouns resemble particles in form,",
+        "while “when” and “here” resemble them in meaning."
       ],
-      "sharh": "“You came to us” contains a one-letter subject and a two-letter object. “When” and “here” illustrate resemblance in meaning."
+      "sharh": "The -ta in ji'tana means “you”, the -na means “us”. A particle, too, can be just one or two letters long. “When” can ask a question, and “here” points to a place. Ibn Malik treats both as functions a particle might serve."
     },
     "17": {
       "translation": [
         "A noun may stand in for a verb without itself being governed,",
         "or have an inherent need for something beyond it."
       ],
-      "sharh": "A verb-noun can govern other words. A relative such as “the one who” illustrates a different dependence, since it always needs its relative clause."
+      "sharh": "Sah means “Be quiet” and can stand in for a command without changing its own ending. “The one who …” illustrates the other rule. It leaves you waiting to hear what the person did."
     },
     "18": {
       "translation": [
         "Inflected nouns escape resemblance to a particle,",
         "like “earth” and suma."
       ],
-      "sharh": "Earth provides a familiar example. Suma is a dialect form of the noun ism, “name”."
+      "sharh": "Ard, “earth”, changes its last sound with case. Suma is a form of ism, “name”. It too has case, though you cannot hear a case vowel on its final long a."
     },
     "19": {
       "translation": [
@@ -141,10 +141,10 @@
     },
     "20": {
       "translation": [
-        "of a directly attached emphatic nun and",
-        "the women’s nun, as in “They startle the infatuated man.”"
+        "of an emphatic nun attached directly to it, or",
+        "the feminine plural nun, as in “They startle whoever is smitten.”"
       ],
-      "sharh": "The emphatic nun fixes a directly preceding verb in a, while feminine plural nun fixes it in a consonant. In yaru'na the women perform the action."
+      "sharh": "With the emphatic nun the verb ends in short a just before the n. In yaru'na it has no vowel there. The -na itself means “they”, a group of women."
     },
     "21": {
       "translation": [
@@ -165,7 +165,7 @@
         "Assign raf' and nasb as inflections",
         "to nouns and verbs, as in “I shall not fear.”"
       ],
-      "sharh": "Raf' and nasb name noun cases as well as verb moods. Lan illustrates the subjunctive use of nasb on a verb."
+      "sharh": "For nouns, raf' and nasb are the nominative and accusative cases. For imperfect verbs they are the indicative and subjunctive moods. Lan, “will not”, puts “fear” in the subjunctive."
     },
     "24": {
       "translation": [
@@ -193,7 +193,7 @@
         "Use waw for the nominative, alif for the accusative,",
         "and ya for the genitive of the nouns I shall describe."
       ],
-      "sharh": "The changing long vowel carries the case distinction. The same possessed noun can thus appear as abuka, abaka or abika."
+      "sharh": "Listen to the vowel just before -ka in abuka, abaka and abika. All three mean “your father”. The long vowel changes with the noun’s place in the sentence."
     },
     "28": {
       "translation": [
@@ -218,17 +218,17 @@
     },
     "31": {
       "translation": [
-        "These endings require possession, and the possessor must not",
-        "be my ya, as in “Your father’s brother came, a man of rank.”"
+        "These nouns must be joined to a following possessor other",
+        "than the -i of “my”, as in “Your father’s brother came, a man of rank.”"
       ],
-      "sharh": "One sentence displays all three signs. Brother is the subject, father a possessive complement, and “possessing rank” describes the subject’s state."
+      "sharh": "Akhu, “brother”, is the subject. Abi, “father”, names whose brother he is. Dha, “possessing”, tells us in what state he came. Their long vowels give all three case signs in one sentence."
     },
     "32": {
       "translation": [
-        "Use alif for the nominative dual, and for kila",
-        "when joined in possession to a pronoun."
+        "Use alif for the nominative dual, and for kila, “both”,",
+        "when a possessive pronoun is attached to it."
       ],
-      "sharh": "Kila means “both”. Before a pronoun it changes case like a dual, whereas before an overt noun its alif remains."
+      "sharh": "“Both of them” is kilahuma as a subject and kilayhima as an object. Before a noun, as in “both men”, kila keeps its long a in either position."
     },
     "33": {
       "translation": [
@@ -246,15 +246,15 @@
     },
     "35": {
       "translation": [
-        "Use waw for the nominative and ya for the oblique cases",
-        "of sound plurals like those of Amir and mudhnib."
+        "Mark the nominative with waw, the genitive and accusative with ya,",
+        "in sound masculine plurals like those of Amir and mudhnib."
       ],
       "sharh": "Amir is a man’s name and mudhnib describes someone who has done wrong. Their singular stems survive intact in the plural."
     },
     "36": {
       "translation": [
-        "And treat their like the same. Twenty,",
-        "the other tens and ahlun are attached to this class."
+        "The same holds for similar nouns. Twenty,",
+        "the other multiples of ten up to ninety, and ahlun, “kin”, take these endings too."
       ],
       "sharh": "The tens change from -un to -in with case. They share the endings of the sound plural even though twenty is no plural of a singular stem."
     },
@@ -274,15 +274,15 @@
     },
     "39": {
       "translation": [
-        "Open the nun of this plural and its equivalents.",
+        "Give the n of this plural and related forms an a.",
         "Few speakers pronounce it with i."
       ],
       "sharh": "The case sign is the long vowel before n. The n itself normally bears a, even in the nominative."
     },
     "40": {
       "translation": [
-        "In the dual and its equivalents",
-        "they use the opposite distribution."
+        "For the n of the dual and of forms treated as duals,",
+        "they use the opposite pattern, so take note."
       ],
       "sharh": "The common dual ending has i on its n. The rarer pronunciation gives it the a normally heard in the plural."
     },
@@ -302,15 +302,15 @@
     },
     "43": {
       "translation": [
-        "Give a diptote a in the genitive,",
-        "unless it is possessed or follows the article al."
+        "A diptote takes a in the genitive,",
+        "unless another noun depends on it or it has the article al-."
       ],
-      "sharh": "A diptote has only two ordinary case endings. Possession or the definite article restores genitive i."
+      "sharh": "After bi-, “at”, the word for “mosques” ends in a in bi-masajida. Add “the city” and it ends in i in bi-masajidi al-madina, “at the city’s mosques”."
     },
     "44": {
       "translation": [
-        "Let nun mark raf' in forms like “the two do”,",
-        "“you, a woman, call” and “you all ask”."
+        "In forms like “the two do”, the final n",
+        "marks the indicative, as in “you call” to a woman and “you ask” to a group."
       ],
       "sharh": "In these imperfect verbs the final n signals the indicative. The dual, plural or feminine subject is already marked before that n."
     },
@@ -319,7 +319,7 @@
         "Its removal signals the jussive and subjunctive,",
         "as in “You would never seek an injustice.”"
       ],
-      "sharh": "One feminine addressee supplies both subjects. The first n disappears after lam, the second after the construction expressing denial."
+      "sharh": "Takunina, “you are”, and tarumina, “you seek”, both lose their final n here. Lam (لم), “not”, puts the first verb in the jussive. In the second, li- (لِـ) after a negated “be” introduces the subjunctive."
     },
     "46": {
       "translation": [
@@ -337,8 +337,8 @@
     },
     "48": {
       "translation": [
-        "The second is manqus. Its accusative shows;",
-        "its nominative and genitive are understood."
+        "The second is called manqus. Its accusative ending can be heard,",
+        "while its nominative and genitive endings are understood."
       ],
       "sharh": "The final y can bear audible accusative a. The nominative and genitive vowels are left unpronounced."
     },
@@ -347,26 +347,26 @@
         "Any verb ending in alif,",
         "waw or ya is known as weak-ended."
       ],
-      "sharh": "The successive examples end in the three weak letters. Their moods are marked differently from those of a sound-ended verb."
+      "sharh": "The next verse gives examples ending in w and y. A verb like yas'a, “he strives”, illustrates the third possibility, a final alif. Each loses its final letter in the jussive."
     },
     "50": {
       "translation": [
-        "With alif, supply mentally the moods other than jussive.",
-        "Show the subjunctive in verbs like yad'u and yarmi."
+        "If the verb ends in alif, its indicative and subjunctive endings are understood.",
+        "Let the subjunctive ending be heard in “he calls” and “he throws”."
       ],
       "sharh": "An alif cannot carry a short vowel. Waw and ya can carry the audible a of the subjunctive."
     },
     "51": {
       "translation": [
-        "Supply their indicative endings mentally. In the jussive",
-        "remove all three weak letters to give the required form."
+        "Their indicative endings too are understood. In the jussive, drop",
+        "whichever of the three weak letters ends the verb. That is the required rule."
       ],
-      "sharh": "The remaining short vowel points back to the missing letter. The three jussives end respectively in a, u and i."
+      "sharh": "After lam, “he strives” loses its final alif (يسعى، لم يسعَ), “he calls” its waw (يدعو، لم يدعُ), and “he throws” its ya (يرمي، لم يرمِ). What you hear at the end is a short a, u or i."
     },
     "52": {
       "translation": [
-        "An indefinite accepts al when al changes its meaning,",
-        "or stands in place of a word that does."
+        "An indefinite noun can take al-, “the”, and become definite,",
+        "or it can stand in place of a word that does."
       ],
       "sharh": "Adding al changes “a man” to “the man”. Dhu, “possessor”, qualifies by its equivalence to sahib, a noun that accepts al."
     },
@@ -386,8 +386,8 @@
     },
     "55": {
       "translation": [
-        "An attached pronoun cannot begin an utterance",
-        "or regularly come immediately after illa."
+        "An attached pronoun cannot open a sentence",
+        "or, in ordinary usage, come straight after “except”."
       ],
       "sharh": "An attached pronoun needs a host. “Except you” calls for the independent object form iyyaka."
     },
@@ -407,8 +407,8 @@
     },
     "58": {
       "translation": [
-        "Na can serve for nominative, accusative and genitive,",
-        "as in “Know us, for indeed we obtained the grants.”"
+        "The ending -na can be nominative, accusative or genitive,",
+        "as in “Recognise us, for we have received the gifts.”"
       ],
       "sharh": "The same “we/us” ending follows a preposition, then inna, then an active verb. Each position gives it a different grammatical function."
     },
@@ -422,9 +422,9 @@
     "60": {
       "translation": [
         "Some subject pronouns remain unspoken,",
-        "as in “Act”, “I agree”, “we rejoice” and “you give thanks”."
+        "as in “Act, and I’ll go along. We’ll rejoice when you give thanks.”"
       ],
-      "sharh": "The verb itself identifies an unspoken “you”, “I”, “we” or “you”. These are understood subjects."
+      "sharh": "Arabic needs no separate word for any of the four subjects. The command addresses “you”. The following verbs shift to “I”, then “we”, then back to “you”."
     },
     "61": {
       "translation": [
@@ -435,29 +435,29 @@
     },
     "62": {
       "translation": [
-        "For an independent object there is",
-        "iyyaya, with readily recognised variants."
+        "The independent object form for the speaker",
+        "is iyyaya, “me”. Its related forms follow the same pattern."
       ],
-      "sharh": "The iyyā- series supplies free-standing object forms, including “me”, “you” and “him”."
+      "sharh": "The iyya- series supplies free-standing object forms, including “me”, “you” and “him”."
     },
     "63": {
       "translation": [
-        "In ordinary usage the independent form is avoided",
-        "where the attached form is available."
+        "In ordinary usage the independent pronoun cannot stand",
+        "where the attached pronoun can be used."
       ],
       "sharh": "Use the suffix in an ordinary “I honoured you”. Fronting the object for emphasis gives the independent pronoun a reason to stand alone."
     },
     "64": {
       "translation": [
-        "Attach or detach the ha of salnihi and similar expressions.",
-        "Over kuntuhu there is disagreement."
+        "Attach or separate the final “it” in “Ask me for it”",
+        "and similar expressions. With kuntuhu, “I was him”, opinion differs."
       ],
-      "sharh": "“Ask me for it” can carry two suffixes or a separate “it”. Grammarians differ over a corresponding pronoun serving as the predicate of kana."
+      "sharh": "The question is whether “him” should be a suffix, as in kuntuhu, or a separate word, as in kuntu iyyahu. Both are possible."
     },
     "65": {
       "translation": [
-        "The same issue arises in khiltanihi. Attachment",
-        "is my preference; another prefers separation."
+        "So too with “You thought me to be him”. I prefer",
+        "to attach the pronoun. Another grammarian prefers to separate it."
       ],
       "sharh": "“You supposed me to be him” illustrates two objects whose relation was originally subject and predicate. The author expressly gives his preference."
     },
@@ -477,8 +477,8 @@
     },
     "68": {
       "translation": [
-        "Before first-person ya on a verb use",
-        "a protective nun. Laysi occurs in verse."
+        "Before the -i meaning “me”, a verb must take",
+        "a protective n. The form laysi occurs in poetry."
       ],
       "sharh": "The n protects the verbal ending from the i required by “me”. The shortened form with laysa is a poetic exception."
     },
@@ -498,8 +498,8 @@
     },
     "71": {
       "translation": [
-        "Ladunni rarely becomes laduni.",
-        "In qadni and qatni omission also occurs."
+        "The single n of laduni, “from me”, is rare beside ladunni.",
+        "Qadni and qatni can also lose their n."
       ],
       "sharh": "Ladun expresses a starting point or source. Qadni and qatni here mean “enough for me”."
     },
@@ -526,10 +526,10 @@
     },
     "75": {
       "translation": [
-        "If both are single nouns, put them in a possessive construction.",
-        "Otherwise let the second follow the first in case."
+        "If name and epithet are each one word, you must join them as a possessive pair.",
+        "Otherwise, give the second the same case as the first."
       ],
-      "sharh": "“Single” concerns the make-up of the name. An already compound name cannot be joined to the other by this simple possessive pattern."
+      "sharh": "In Sa'idu Kurzin, Sa'id is the man's name and Kurz his epithet. Ibn Malik treats the pair like a possessive phrase, so the second word stays in the genitive."
     },
     "76": {
       "translation": [
@@ -543,7 +543,7 @@
         "A whole sentence or a fused compound can be a name.",
         "The latter inflects if its ending is other than wayhi."
       ],
-      "sharh": "Someone named by a sentence keeps the sentence intact. The fused name Baalbek contrasts with Sibawayhi, whose last vowel is fixed."
+      "sharh": "Ta'abbata Sharran, “he tucked evil under his arm”, remains a whole sentence when used as a name. Baalbek combines two words and changes its ending with case. Sibawayhi keeps its final i."
     },
     "78": {
       "translation": [
@@ -554,10 +554,10 @@
     },
     "79": {
       "translation": [
-        "Some kinds of thing have a proper name",
-        "that behaves like a personal name but covers the kind."
+        "For some kinds of things the Arabs gave a name",
+        "that behaves like an individual’s proper name and applies to the whole kind."
       ],
-      "sharh": "A species name behaves grammatically as a definite proper name, although it can designate any member of that species."
+      "sharh": "For example, Usama can mean the lion as a species. You can also use that same name for a particular lion you see."
     },
     "80": {
       "translation": [
@@ -568,8 +568,8 @@
     },
     "81": {
       "translation": [
-        "Barra is similarly a name for goodness,",
-        "and Fajari a name for wickedness."
+        "Barra likewise names good conduct,",
+        "and Fajari names wickedness."
       ],
       "sharh": "The two coined names extend the rule to abstractions. The first names good conduct and the second wrongdoing."
     },
@@ -582,31 +582,31 @@
     },
     "83": {
       "translation": [
-        "Dhani and tani are for the nominative dual.",
-        "Use dhayni and tayni elsewhere."
+        "For “these two”, use dhani or tani in the nominative.",
+        "Use dhayni or tayni in the other cases and you will have followed the rule."
       ],
       "sharh": "One contrast marks gender, the other case. Compare masculine “these two” in nominative dhani and oblique dhayni."
     },
     "84": {
       "translation": [
-        "Point to any plural with ula.",
-        "The long form is preferred. For distance say it"
+        "Point to any plural with ula, “these”.",
+        "The longer form is preferred. When pointing farther away, say it"
       ],
-      "sharh": "Plural pointing no longer distinguishes masculine and feminine. The preferred ula'i ends in a long vowel and hamza."
+      "sharh": "Ula can point to men or to women. In the longer form, ula'i (أولاءِ), a hamza follows the long a."
     },
     "85": {
       "translation": [
-        "with the address kaf, with or without lam.",
-        "Lam is excluded when initial ha precedes."
+        "with the k that addresses the listener, alone or with an l.",
+        "If you have put ha- at the beginning, leave out the l."
       ],
-      "sharh": "Kaf addresses the listener. In dhalika it accompanies a lam of distance, which cannot accompany initial attention-getting ha."
+      "sharh": "Dhaka and dhalika both mean “that”. The l in dhalika rules out the attention-getting ha- you hear at the start of hadha, “this”."
     },
     "86": {
       "translation": [
         "Use huna or hahuna to point",
         "to a nearby place. Attach kaf to it"
       ],
-      "sharh": "Huna means “here”. Prefixing ha draws attention to that same near location."
+      "sharh": "Huna means “here”. Hahuna, “right here”, draws the listener’s attention to the spot. With the k added, huna becomes hunaka, “there”."
     },
     "87": {
       "translation": [
@@ -617,8 +617,8 @@
     },
     "88": {
       "translation": [
-        "The nominal relative is alladhi, feminine allati.",
-        "When forming their dual, leave out the ya."
+        "For “the one who”, use alladhi for a male and allati for a female.",
+        "When forming the dual, drop the final y."
       ],
       "sharh": "The singular endings do not simply take a dual suffix. First remove the final y."
     },
@@ -652,15 +652,15 @@
     },
     "93": {
       "translation": [
-        "Man, ma and al can replace those relatives.",
-        "Relative dhu is well known among Tayyi'."
+        "Man, ma and al- can do the work of those relative forms.",
+        "The use of dhu this way is well known among Tayyi'."
       ],
-      "sharh": "These are shared relative forms. The tribal relative dhu has a different use from the noun meaning “possessor”."
+      "sharh": "Man can mean “whoever” and ma “whatever”. Neither needs to change for gender or number. Tayyi' use dhu as a relative too, with a different sense from “possessor”."
     },
     "94": {
       "translation": [
-        "They also use dhatu like allati,",
-        "and dhawatu in place of allati in the plural."
+        "Among them dhatu can also mean “she who”,",
+        "and dhawatu can mean “the women who”."
       ],
       "sharh": "In this usage of Tayyi', dhatu means “she who” and dhawatu “the women who”."
     },
@@ -669,14 +669,14 @@
         "Dha behaves like relative ma after interrogative ma",
         "or man, provided it retains its own force."
       ],
-      "sharh": "“What did you make?” can be analysed as “What is that which you made?” Only the second analysis gives dha its own relative clause."
+      "sharh": "In madha sana'ta, “What did you make?”, you can treat madha as a single question word. You can also hear two words, “what” and “that which”, and take the question as “What is it that you made?”"
     },
     "96": {
       "translation": [
-        "Each relative must be followed by a completion",
-        "containing a pronoun appropriate to it."
+        "Every relative needs an expression after it",
+        "containing a pronoun that refers back to it."
       ],
-      "sharh": "The relative clause contains a link back to its antecedent. A visible “him” in “the one whom I saw” can supply that link in Arabic."
+      "sharh": "Arabic can say alladhi ra'aytuhu, literally “the one who I saw him”. The final -hu, “him”, points back to “the one”. Later verses explain when it may be left unspoken."
     },
     "97": {
       "translation": [
@@ -687,17 +687,17 @@
     },
     "98": {
       "translation": [
-        "A straightforward derivative adjective completes relative al.",
-        "Its occurrence with an inflected verb is rare."
+        "Relative al- takes a word that directly describes its bearer.",
+        "Only rarely does it take an inflected verb."
       ],
       "sharh": "The participle in al-darib, “the one who strikes”, supplies the equivalent of a clause. A finite verb in the same position is exceptional."
     },
     "99": {
       "translation": [
-        "Ayy behaves like ma and is inflected, except when possessed",
-        "with an omitted pronoun at the head of its clause."
+        "Ayy, “whichever”, works like ma and takes case endings, unless it has a following complement",
+        "and the pronoun that opens its relative clause has been omitted."
       ],
-      "sharh": "Both conditions matter for the fixed u. Ayy has a possessive complement, and the initial “he” of its clause is understood."
+      "sharh": "In ayyuhum ashadd, “whichever of them is stronger”, -hum means “of them”. The clause can be expanded to huwa ashadd, “he is stronger”. Those two features together give ayy its fixed u."
     },
     "100": {
       "translation": [
@@ -722,15 +722,15 @@
     },
     "103": {
       "translation": [
-        "of a suffixed returning pronoun in the accusative",
-        "of a verb or participle, as in “He whom we hope in gives.”"
+        "when the pronoun is an attached object",
+        "of a verb or a descriptive word, as in “The one we look to for a gift gives.”"
       ],
-      "sharh": "Arabic can say literally “the one we hope gives”. Restoring the object suffix to “hope” makes the link explicit."
+      "sharh": "Add -hu, “him”, to narju, “we look to”, and you hear the link to the giver. Arabic can leave that suffix out."
     },
     "104": {
       "translation": [
-        "Likewise omit one governed by a participle in possession,",
-        "as in “you will decree”, after the command from qada."
+        "The same goes for a genitive pronoun attached to a participle,",
+        "as in “what you are to decree” after the command “decree”."
       ],
       "sharh": "The cited phrase means “decree whatever you will decree”. Its missing “it” would be attached to the participle as a possessive complement."
     },
@@ -743,17 +743,17 @@
     },
     "106": {
       "translation": [
-        "The article is al, or the lam alone.",
-        "To make namat definite, say al-namat."
+        "The definite article is al-, or in another view just its l.",
+        "To make namat, “a rug”, definite, say al-namat, “the rug”."
       ],
-      "sharh": "The dispute concerns which part supplies definiteness. Both analyses produce precisely the same spoken definite noun."
+      "sharh": "The grammarians agree on how to say “the rug”. They differ over whether one letter of al- or both letters mark the noun as definite."
     },
     "107": {
       "translation": [
         "Al may be a permanent addition, as in al-Lat,",
         "al-ana, alladhina and then al-lati."
       ],
-      "sharh": "The article-shaped beginning is inseparable in these forms. The list spans a proper name, an adverb and relatives."
+      "sharh": "Al-Lat is a name, al-ana means “now”, and the other two words mean “those who”. In each of them al- is permanently attached."
     },
     "108": {
       "translation": [
@@ -778,8 +778,8 @@
     },
     "111": {
       "translation": [
-        "A possessive phrase or an article-bearing noun",
-        "may become a name by settled usage, like al-Aqaba."
+        "An expression can become a proper name through customary use,",
+        "whether it has a possessive complement or the article, as in al-Aqaba."
       ],
       "sharh": "A common description can become the conventional name for one place or person. “The pass” can mean one particular pass."
     },
@@ -799,10 +799,10 @@
     },
     "114": {
       "translation": [
-        "The first is a subject and the second",
-        "a sufficient agent in “Are these two travelling?”"
+        "The first word is the subject. The second names the travellers",
+        "and completes the question “Are these two travelling by night?”"
       ],
-      "sharh": "The singular participle opens the question. Its dual agent completes the statement without a separate predicate."
+      "sharh": "The word for “travelling by night” is singular. Dhani, “these two”, supplies its doers, so the question needs no further predicate."
     },
     "115": {
       "translation": [
@@ -837,12 +837,12 @@
         "It can be a single term or a clause",
         "containing a reference to the subject it describes."
       ],
-      "sharh": "A whole clause can occupy the predicate position. A pronoun referring back to Zayd tells the reader whose father is standing."
+      "sharh": "“Zayd is standing” has a one-word predicate in Arabic. In “Zayd, his father is standing”, the whole second clause tells us something about Zayd. “His” links it back to him."
     },
     "120": {
       "translation": [
-        "If the clause itself is the subject in meaning, it suffices,",
-        "as in “My utterance is ‘God is enough for me’.”"
+        "If the clause itself gives what the subject means, it suffices,",
+        "as in “What I say is ‘God is enough for me’, and that suffices.”"
       ],
       "sharh": "The quoted words give the very content of the utterance. An additional pronoun linking quotation to subject would do no work."
     },
@@ -851,14 +851,14 @@
         "A simple underived predicate holds no pronoun.",
         "A derivative contains an understood pronoun."
       ],
-      "sharh": "A concrete noun used as predicate has no internal agent. A participle such as “standing” has one."
+      "sharh": "In “Zayd is your brother”, “brother” simply names a relationship. In “Zayd is standing”, the Arabic word for “standing” implies someone doing the standing, namely Zayd."
     },
     "122": {
       "translation": [
         "Always make that pronoun explicit where the description follows",
         "a noun to which its meaning does not belong."
       ],
-      "sharh": "A participle can be grammatically placed after one noun while describing another. Naming its subject prevents misassignment."
+      "sharh": "Take “Hind, as for Zayd, she is the one who honours him”. The word for “honouring” follows Zayd, but Hind does the honouring. On the rule given here, Arabic must say “she” explicitly."
     },
     "123": {
       "translation": [
@@ -869,8 +869,8 @@
     },
     "124": {
       "translation": [
-        "A time noun cannot predicate a concrete individual,",
-        "unless it conveys something useful."
+        "A word for a time cannot by itself tell us about a person or thing.",
+        "If the time does tell us something, use it as the predicate."
       ],
       "sharh": "A date alone tells little about a person. With “the new moon tonight”, the understood event is its appearance."
     },
@@ -883,15 +883,15 @@
     },
     "126": {
       "translation": [
-        "Or “Is a young man among you?”, “We have no friend”,",
-        "and “A man of noble company is with us.”"
+        "Or “Is there a young man among you?”, “We have no friend”,",
+        "and “A man of noble character is here with us”."
       ],
       "sharh": "Questions and negation give an indefinite a clear role. A descriptive restriction can do the same."
     },
     "127": {
       "translation": [
-        "“Desire for good is good”, and “A good deed adorns”.",
-        "Judge unlisted cases on the same basis."
+        "“Desire for good is good”, and “An act",
+        "of kindness lends grace”. Judge other cases by these."
       ],
       "sharh": "A complement narrows “desire”, and possession narrows “deed”. They illustrate a criterion that extends beyond the listed examples."
     },
@@ -967,22 +967,22 @@
     },
     "138": {
       "translation": [
-        "After lawla the predicate usually must be omitted.",
-        "The rule also holds in an explicit oath."
+        "After lawla, “were it not for”, the predicate usually must be omitted.",
+        "So too in an explicit oath."
       ],
-      "sharh": "Lawla introduces a circumstance preventing something. An oath such as “by your life” likewise makes an explicit predicate unnecessary."
+      "sharh": "“Were it not for Zayd, I would visit you” leaves his presence understood. The oath «لَعَمْرُكَ» means “by your life”, with “is my oath” as its understood predicate."
     },
     "139": {
       "translation": [
         "Also after waw with the unambiguous meaning “together with”,",
         "as in “Every craftsman and what he made”."
       ],
-      "sharh": "The pairing of maker and work supplies the idea “go together”. That shared predicate is left unsaid."
+      "sharh": "The example pairs every craftsman with what he made. The understood predicate is “go together”."
     },
     "140": {
       "translation": [
-        "And before a circumstance that cannot be a predicate",
-        "of the subject whose predicate is understood,"
+        "And omit it before a description of someone’s state",
+        "if that description cannot itself be predicated of the subject,"
       ],
       "sharh": "A description of someone’s condition can supply the occasion of an action. It need not be a description of the action itself."
     },
@@ -1002,17 +1002,17 @@
     },
     "143": {
       "translation": [
-        "Kana raises the subject as its noun and gives",
-        "the predicate accusative, as in “Umar was a leader.”"
+        "Kana takes the old subject as its nominative noun. The predicate",
+        "it puts in the accusative, as in “Umar was a leader”."
       ],
-      "sharh": "The case endings identify the roles even when “a leader” comes before Umar."
+      "sharh": "In kana sayyidan Umaru, “a leader” comes before “Umar”. Its accusative -an tells us what Umar was. The nominative ending on “Umar” tells us who was a leader."
     },
     "144": {
       "translation": [
         "Like kana are zalla, bata, adha, asbaha,",
         "amsa, sara, laysa, zala and bariha,"
       ],
-      "sharh": "The list includes spending the day or night, becoming and negation. These verbs share a construction despite their different meanings."
+      "sharh": "Bata describes spending the night in some state, as in “he spent the night awake”. Sara means “became” and laysa “is not”. Each takes a subject and a word or phrase that says something about it."
     },
     "145": {
       "translation": [
@@ -1051,8 +1051,8 @@
     },
     "150": {
       "translation": [
-        "I prefer barring the predicate from preceding laysa.",
-        "A complete verb needs only its nominative dependent."
+        "The preferred rule bars the predicate from preceding laysa.",
+        "A verb is complete when its nominative subject suffices."
       ],
       "sharh": "Some verbs in the list can mean “happen” or “last” on their own. In that use a subject completes them."
     },
@@ -1068,12 +1068,12 @@
         "A dependent of the predicate cannot immediately follow the governing verb,",
         "apart from a place or time expression or a prepositional phrase."
       ],
-      "sharh": "The restriction concerns a word governed by the predicate. Arabic gives adjuncts of time and place more freedom of movement."
+      "sharh": "Take “Zayd was eating your food”. “Your food” belongs with “eating”. You cannot move it to the position immediately after kana, before Zayd. A phrase giving the time or place has more freedom."
     },
     "153": {
       "translation": [
-        "Supply an implicit pronoun of circumstance as the noun",
-        "if a passage seems to permit what was excluded."
+        "Supply an unspoken impersonal “it” as the subject",
+        "if an example seems to allow the order just ruled out."
       ],
       "sharh": "An impersonal “it” supplies the verb’s subject. The following words can then form an entire predicate clause."
     },
@@ -1086,8 +1086,8 @@
     },
     "155": {
       "translation": [
-        "They omit kana and retain its predicate.",
-        "After in and law this is especially common."
+        "They leave out kana and keep its predicate.",
+        "This is especially common after in, “if”, and law, “even if”."
       ],
       "sharh": "“Even if only a ring” leaves “it were” understood. The accusative can reveal the construction that has disappeared."
     },
@@ -1107,24 +1107,24 @@
     },
     "158": {
       "translation": [
-        "Ma governs like laysa without an added in,",
-        "with negation intact and the established word order."
+        "Negative ma works like laysa if no extra in follows it,",
+        "the negation holds and the usual word order is kept."
       ],
-      "sharh": "The Hijazi construction leaves Zayd nominative and makes “standing” accusative. An added particle or loss of negation can cancel that government."
+      "sharh": "In the Hijazi ma Zaydun qa'iman, “Zayd is not standing”, Zayd comes before “standing”. The -un and -an are the same endings the two words would take after laysa."
     },
     "159": {
       "translation": [
-        "An early prepositional phrase or adverbial is allowed,",
-        "as in “It is not me that you are concerned with.”"
+        "A prepositional phrase or an expression of time or place may come first,",
+        "as in “It isn’t me you’re concerned with”."
       ],
       "sharh": "The fronted “with me” belongs to the predicate “concerned”. It can precede the subject without upsetting ma’s government."
     },
     "160": {
       "translation": [
-        "Require the nominative after lakin or bal",
-        "following a predicate made accusative by ma."
+        "Use the nominative for a word joined by lakin, “but”, or bal, “rather”,",
+        "whenever it follows an accusative predicate after ma."
       ],
-      "sharh": "“But sitting” begins a fresh positive predication. The earlier negative no longer governs it."
+      "sharh": "“Zayd is not standing, but sitting” denies one thing and affirms the other. “Sitting” is short for a new statement, “he is sitting”, so it takes the nominative."
     },
     "161": {
       "translation": [
@@ -1142,8 +1142,8 @@
     },
     "163": {
       "translation": [
-        "Lata operates only on expressions of time.",
-        "Omission of its nominative is common, the reverse rare."
+        "Lata works this way only with a word for time.",
+        "Usually the nominative noun is left out. The reverse is rare."
       ],
       "sharh": "The surviving time expression in “no time for escape” is normally the predicate. One supplies the missing time noun from the sense."
     },
@@ -1159,7 +1159,7 @@
         "After asa its occurrence without an",
         "is rare. With kada the reverse holds."
       ],
-      "sharh": "The same infinitive marker is usual with “may well” and unusual with “nearly”."
+      "sharh": "Compare asa Zaydun an yaquma, “perhaps Zayd will stand”, with kada Zaydun yaqumu, “Zayd almost stood”. An is usual after asa and rare after kada."
     },
     "166": {
       "translation": [
@@ -1184,8 +1184,8 @@
     },
     "169": {
       "translation": [
-        "As in “The driver began chanting”. Tafiqa likewise,",
-        "as do ja'altu, akhadhtu and aliqa."
+        "As in “The camel-driver began to sing”. Tafiqa, “began”,",
+        "works the same way, as do ja'altu, akhadhtu and aliqa."
       ],
       "sharh": "The camel-driver is already chanting. Words which elsewhere mean “make” or “take” here mean “set about”."
     },
@@ -1208,25 +1208,25 @@
         "Leave asa bare or give it a pronominal subject",
         "when a noun has already been mentioned before it."
       ],
-      "sharh": "With an earlier dual noun, one can hear the difference between impersonal asa and the dual form carrying the subject pronoun."
+      "sharh": "After “the two Zayds”, the hope word can remain unchanged as asa, or take a dual ending, asaya. Both sentences express the hope that the two men will stand."
     },
     "173": {
       "translation": [
-        "Allow a or i on the sin",
-        "of forms like asaytu. Preference for a is established."
+        "Both a and i are allowed on the s",
+        "in forms like asaytu. The a is preferred."
       ],
-      "sharh": "Attaching the subject suffix exposes a dialect difference within the stem. Both vowels are recorded."
+      "sharh": "In «عَسَيْتُ» the s is followed by the sound ay. In «عَسِيتُ» it is followed by a long i. Ibn Malik prefers the first pronunciation."
     },
     "174": {
       "translation": [
         "Inna, anna, layta, lakinna, la'alla",
         "and ka'anna reverse kana’s government."
       ],
-      "sharh": "The particles serve different meanings but reverse the case pattern of kana. Their noun takes the accusative."
+      "sharh": "After kana it was the predicate that took the accusative. These particles put their noun in the accusative and the predicate in the nominative. The next verse shows both endings."
     },
     "175": {
       "translation": [
-        "“Inna Zayd knows that I",
+        "“Zayd certainly knows that I",
         "am his equal, but his son bears a grudge.”"
       ],
       "sharh": "Three of the particles occur inside one statement. Kif' means a match or equal, and dighn a concealed grievance."
@@ -1240,8 +1240,8 @@
     },
     "177": {
       "translation": [
-        "Give the hamza of inna an a if a verbal noun",
-        "can take its place. Elsewhere give it i."
+        "Give the opening vowel of inna an a when a verbal noun",
+        "can stand for the whole expression. Elsewhere give it i."
       ],
       "sharh": "The test substitutes “your presence” for “that you are present”. Where that substitution works, the opening is anna."
     },
@@ -1271,7 +1271,7 @@
         "After sudden idha or an oath",
         "without a following lam, both vowels are transmitted,"
       ],
-      "sharh": "Both analyses are possible when sudden idha introduces a surprise or an oath lacks the emphatic lam."
+      "sharh": "Say “I went outside and, to my surprise, there was Zayd standing”. After the word for this sudden discovery Arabic allows either inna or anna. The same choice occurs after an oath without the emphatic l."
     },
     "182": {
       "translation": [
@@ -1345,8 +1345,8 @@
     },
     "192": {
       "translation": [
-        "If a verb does not introduce a new predication,",
-        "you will seldom find it joined to this in."
+        "You will seldom find a verb following this light in",
+        "unless it is one that acts on a subject and predicate."
       ],
       "sharh": "The verbs favoured after light in include kana and zanna. Both normally govern a subject-predicate relation."
     },
@@ -1359,15 +1359,15 @@
     },
     "194": {
       "translation": [
-        "If that predicate is a verb, expresses no prayer,",
-        "and belongs to an inflecting verb paradigm,"
+        "If that clause begins with a verb, expresses no prayer,",
+        "and the verb can change its form,"
       ],
       "sharh": "This verse limits the rule in the next one. A prayer and a fixed verb such as laysa fall outside the usual condition."
     },
     "195": {
       "translation": [
-        "prefer separation by qad, negation, a future marker",
-        "or law. Mention of law is uncommon."
+        "it is best to insert qad, a negative, a future marker",
+        "or law, “if”. Few grammarians mention law here."
       ],
       "sharh": "The intervening marker makes the clause structure audible. Grammarians less often mention conditional law in this list."
     },
@@ -1383,12 +1383,12 @@
         "Give la the government of inna over an indefinite,",
         "whether la comes once or is repeated."
       ],
-      "sharh": "Categorical la denies every member of a class. One or more instances can occur in the same sentence."
+      "sharh": "La rajula fi al-dar says “there isn’t a single man in the house”. The denial covers everyone who would count as a man. A second la can introduce another class."
     },
     "198": {
       "translation": [
-        "Make a possessed noun or one resembling it accusative;",
-        "then give the predicate its nominative."
+        "Use the accusative for a noun with a possessive complement or another word that completes it.",
+        "Then give its predicate the nominative."
       ],
       "sharh": "A possessive complement or another essential dependent gives the noun a full accusative ending."
     },
@@ -1401,17 +1401,17 @@
     },
     "200": {
       "translation": [
-        "nominative, accusative or fused form.",
-        "If you raised the first, do not give the second accusative."
+        "a nominative, an accusative or a fixed ending.",
+        "If you use the nominative for the first, rule out the ordinary accusative for the second."
       ],
-      "sharh": "An audible final n distinguishes ordinary accusative from the fused form. A nominative first noun narrows the choice for the second."
+      "sharh": "After la hawla, “no power”, the word “strength” can sound like quwwatun, quwwatan or quwwata. If the first noun is nominative, the middle option drops out."
     },
     "201": {
       "translation": [
         "A simple adjective directly following a fixed noun",
         "may be fixed in a, accusative or nominative."
       ],
-      "sharh": "The adjective can join the unit, agree with its noun’s case position, or follow the nominative status of the wider construction."
+      "sharh": "In “no witty man”, the adjective can end in -a, -an or -un. The first joins it tightly to the noun, the second follows the noun’s case, and the third follows the position of la and its noun together."
     },
     "202": {
       "translation": [
@@ -1425,14 +1425,14 @@
         "When la is not repeated, give the coordinate",
         "the options of a separated adjective."
       ],
-      "sharh": "A second noun joined by “and” has a boundary before it. An ordinary accusative or nominative can cross that boundary."
+      "sharh": "With no second la in “no man or woman”, the word for “woman” may end in -an or -un. The “and” separating it from the first noun rules out the bare -a."
     },
     "204": {
       "translation": [
         "After an interrogative hamza, give la",
         "the same government as without the question."
       ],
-      "sharh": "The question asks about the negative proposition while leaving its internal case pattern in place."
+      "sharh": "Add a question sound to la rajula hadirun, “no man is present”, and you get “Is no man present?” The endings inside the question stay the same."
     },
     "205": {
       "translation": [
@@ -1443,10 +1443,10 @@
     },
     "206": {
       "translation": [
-        "Give both terms of an original nominal clause accusative",
-        "with mental verbs, including ra'a, khala, alima and wajada,"
+        "Verbs of the mind put both parts of a subject–predicate pair in the accusative.",
+        "I mean ra'a, khala, alimtu and wajada,"
       ],
-      "sharh": "Knowing concerns a whole proposition. Zayd and “truthful” are the two accusatives expressing its content."
+      "sharh": "Alimtu Zaydan sadiqan means “I knew Zayd to be truthful”. Before “I knew” was added, “Zayd” and “truthful” made the statement “Zayd is truthful”."
     },
     "207": {
       "translation": [
@@ -1457,8 +1457,8 @@
     },
     "208": {
       "translation": [
-        "also hab and ta'allam. With verbs like sayyara",
-        "likewise give subject and predicate accusative."
+        "and hab, “suppose”, and ta'allam, “know”. With verbs meaning “make into”,",
+        "put the original subject and predicate in the accusative too."
       ],
       "sharh": "“Suppose” and “know” introduce mental judgements. “Make into” instead describes a transformation, with the same two-object pattern."
     },
@@ -1481,7 +1481,7 @@
         "Allow cancellation except in initial position.",
         "Supply a pronoun of circumstance or an initial lam"
       ],
-      "sharh": "A medial “I think” can be parenthetical. An overtly initial verb calls for a different analysis if the following clause remains nominative."
+      "sharh": "In “Zayd, I think, is a scholar”, “I think” can be an aside, leaving the two nouns nominative. At the start of the sentence it cannot be an aside. If the nouns that follow are still nominative, grammarians supply an unspoken “it is the case that” or an emphatic l."
     },
     "212": {
       "translation": [
@@ -1509,7 +1509,7 @@
         "Give ra'a when it describes a dream",
         "the two-object treatment established for alima."
       ],
-      "sharh": "A dream presents someone as being in a certain state. That state can furnish a second object."
+      "sharh": "“I dreamed I was travelling” can be phrased in Arabic as “I saw myself a traveller”. The two objects are “myself” and “a traveller”."
     },
     "216": {
       "translation": [
@@ -1534,8 +1534,8 @@
     },
     "219": {
       "translation": [
-        "Sulaym treats saying like thinking without those restrictions,",
-        "as in “Say of this man that he is afraid.”"
+        "Sulaym use a verb of saying like “think” without these restrictions,",
+        "as in “Take this man to be afraid”."
       ],
       "sharh": "This dialect allows even a command to take the two-object construction. The verb need not be “you say” inside a question."
     },
@@ -1544,7 +1544,7 @@
         "Ra'a and alima take three objects",
         "when made causative as ara and a'lama."
       ],
-      "sharh": "Causation introduces someone made to know. The proposition about Zayd supplies the other two objects."
+      "sharh": "“I told Amr that Zayd was travelling” illustrates the three places. Amr is the one who learns the news. Zayd and “travelling” supply the statement he learns."
     },
     "221": {
       "translation": [
@@ -1565,14 +1565,14 @@
         "The second then resembles the second object of kasa,",
         "following it in its grammatical treatment."
       ],
-      "sharh": "The model is “I clothed Zayd in a garment”. Zayd and the garment stand in a transfer relation."
+      "sharh": "Compare “I clothed Zayd in a garment” with “I showed Zayd the crescent”. In each, the second object names something distinct from Zayd."
     },
     "224": {
       "translation": [
         "Like the three-object ara are nabba'a, akhbara,",
         "haddatha, anba'a and khabbara."
       ],
-      "sharh": "Verbs of informing can name a listener and the two parts of the information communicated."
+      "sharh": "“I told Zayd that your brother was generous” has three places in Arabic. Zayd receives the report, “your brother” identifies the person it is about, and “generous” says what was reported."
     },
     "225": {
       "translation": [
@@ -1583,10 +1583,10 @@
     },
     "226": {
       "translation": [
-        "The agent follows a verb. If overt, there it is;",
-        "otherwise supply an understood pronoun."
+        "The verb is followed by its subject. If one is expressed, that is the subject.",
+        "Otherwise, the verb has an understood pronoun."
       ],
-      "sharh": "The distinction explains why fronting the noun changes the analysis of a clause."
+      "sharh": "In qama Zaydun, “Zayd stood”, Zayd is the verb’s subject. Put his name first, Zaydun qama, and Zayd is the topic. The verb now has an understood “he”."
     },
     "227": {
       "translation": [
@@ -1597,10 +1597,10 @@
     },
     "228": {
       "translation": [
-        "One also hears sa'ida and sa'idu",
-        "with the following overt noun still the agent."
+        "Some speakers say sa'ida, “the two were happy”, or sa'idu, “they were happy”,",
+        "and still give the verb an explicit subject after it."
       ],
-      "sharh": "A dialect marks agreement twice. The ending can be analysed as a number marker while the following noun remains the agent."
+      "sharh": "In «سَعِدا أخواكَ», “your two brothers were happy”, the verb ends in the long a of the dual and the noun is dual too. In this usage the verb ending marks number and “your two brothers” is the subject."
     },
     "229": {
       "translation": [
@@ -1611,8 +1611,8 @@
     },
     "230": {
       "translation": [
-        "A feminine ta follows the past verb of a female,",
-        "as in “Hind rejected injury.”"
+        "The past verb takes a feminine t when its subject",
+        "is female, as in “Hind refused to suffer harm”."
       ],
       "sharh": "The final t marks agreement. Hind herself supplies the overt subject."
     },
@@ -1670,7 +1670,7 @@
         "The reverse order also occurs,",
         "and an object may even come before its verb."
       ],
-      "sharh": "An accusative ending can identify the object in either displaced position."
+      "sharh": "In Arabic you can say “the book” before “the student”, or even before “read”. Its accusative ending still identifies it as the thing read."
     },
     "239": {
       "translation": [
@@ -1695,15 +1695,15 @@
     },
     "242": {
       "translation": [
-        "An object replaces the agent in its functions,",
-        "as in “A splendid gift was obtained.”"
+        "An object takes the grammatical subject’s place and assumes its functions,",
+        "as in “The best of gifts was received”."
       ],
       "sharh": "The recipient is unexpressed. The gift moves from object position to grammatical subject of the passive."
     },
     "243": {
       "translation": [
-        "Give the verb’s first letter u and the letter",
-        "before its final one i in the past, as in wusila."
+        "Give the first letter of the verb a u. Give the letter",
+        "just before the last an i in the past, as in wusila, “was joined”."
       ],
       "sharh": "The consonants stay the same. Internal vowels distinguish “was joined” from an active past form."
     },
@@ -1716,24 +1716,24 @@
     },
     "245": {
       "translation": [
-        "Give the letter immediately after the ta of response",
-        "the same vowel as the first, by common agreement."
+        "When the verb begins with the t that marks the resulting action,",
+        "give the next consonant the same u as the first. On this there is agreement."
       ],
       "sharh": "When a past verb begins with this added t, its passive has u both on the t and on the next consonant, as in tu'ullima."
     },
     "246": {
       "translation": [
-        "Give the third letter in a form with initial wasl",
-        "the first letter’s vowel, as in ustuhliya."
+        "If the verb starts with a connecting hamza, give its third letter",
+        "the same u as its first, as in ustuhliya, “was found sweet”."
       ],
-      "sharh": "The pattern also applies in longer derived verbs. The example means “was found sweet”."
+      "sharh": "Take “the drink was found sweet”. At the start of ustuhliya you hear u twice, first before the s, then after the t."
     },
     "247": {
       "translation": [
         "For a weak-middle triliteral use i or a rounded hint",
         "on the first radical. Pure u, as in bu'a, is attested."
       ],
-      "sharh": "The hollow verb loses a straightforward middle consonant. Dialects differ in how the remaining vowel marks its passive."
+      "sharh": "People say bi'a (بِيعَ), with a long i, for “was sold”. Ibn Malik also records a partly rounded first vowel and a fully rounded long u in bu'a (بُوعَ). All three are passive forms of “he sold”."
     },
     "248": {
       "translation": [
@@ -1751,8 +1751,8 @@
     },
     "250": {
       "translation": [
-        "A suitable adverbial, verbal noun",
-        "or prepositional phrase may deputise."
+        "A suitable time or place expression, a verbal noun",
+        "or a prepositional phrase can stand in for the missing subject."
       ],
       "sharh": "A sufficiently specific time, action or prepositional complement can support an impersonal passive."
     },
@@ -1765,8 +1765,8 @@
     },
     "252": {
       "translation": [
-        "In constructions like kasa the second object",
-        "may indisputably deputise when ambiguity is excluded."
+        "With verbs like kasa, “to clothe”, all agree that the second object",
+        "can become the passive subject when the meaning is clear."
       ],
       "sharh": "The garment can be made the passive subject because no one would understand it to be the wearer."
     },
@@ -1786,17 +1786,17 @@
     },
     "255": {
       "translation": [
-        "If a pronoun of an earlier noun occupies a verb",
-        "by taking accusative in form or position,"
+        "If an earlier noun has a pronoun that already occupies the verb,",
+        "taking the object’s case either directly or through its position,"
       ],
       "sharh": "In “Zayd, I honoured him”, the object slot of the spoken verb is already taken by “him”."
     },
     "256": {
       "translation": [
-        "give the earlier noun accusative through an obligatorily",
-        "unspoken verb corresponding to the one expressed."
+        "put the earlier noun in the accusative through an unspoken verb",
+        "that matches the one you actually hear."
       ],
-      "sharh": "An implicit verb accounts for the earlier accusative. The audible verb tells the hearer what action to supply."
+      "sharh": "In Zaydan akramtuhu, “Zayd, I honoured him”, the final -hu is already the object of “honoured”. An understood “I honoured” before Zayd explains the -an on his name."
     },
     "257": {
       "translation": [
@@ -1817,7 +1817,7 @@
         "Likewise when the verb comes after an expression",
         "across which government cannot reach backwards."
       ],
-      "sharh": "An intervening question boundary prevents the later verb from explaining an earlier accusative."
+      "sharh": "“Zayd, did you see him?” puts Zayd before the question. The verb “see” belongs inside that question, so it cannot give Zayd an accusative ending. Zayd stays nominative."
     },
     "260": {
       "translation": [
@@ -1852,7 +1852,7 @@
         "A preposition separating the verb from the pronoun,",
         "or an intervening possessive link, counts like direct attachment."
       ],
-      "sharh": "The link back to Zayd need not be a direct object suffix on the verb itself."
+      "sharh": "In “Zayd, I passed by him”, “him” comes after a preposition. In “Zayd, I honoured his brother”, it is the “his” on “brother” that points back to Zayd."
     },
     "265": {
       "translation": [
@@ -1866,14 +1866,14 @@
         "A link supplied by a dependent counts",
         "like a link within the governed noun itself."
       ],
-      "sharh": "Even a modifier of the governed noun may contain the backward-pointing pronoun."
+      "sharh": "Take “Zayd, did you meet a man who loves him?” The object of “meet” is “a man”. The pronoun pointing back to Zayd is inside the description “who loves him”, which is enough for this construction."
     },
     "267": {
       "translation": [
         "A transitive verb admits the ha of something",
         "other than its own action, as does amila."
       ],
-      "sharh": "Try a suffix meaning an actual object, such as the article made. A pronoun merely repeating the action proves nothing about transitivity."
+      "sharh": "Try adding -hu, “it”, in “the garment, I made it”. The suffix stands for the garment itself, so “made” has a direct object."
     },
     "268": {
       "translation": [
@@ -1919,8 +1919,8 @@
     },
     "274": {
       "translation": [
-        "First normally comes the object that is an agent in meaning,",
-        "as man in “Clothe your visitor in Yemeni cloth.”"
+        "Normally put first the object that does the action in meaning, like “whoever”",
+        "in “Clothe whoever visits you in cloth woven in Yemen”."
       ],
       "sharh": "The recipient of the clothing will wear it. That semantic role gives the recipient priority over the garment."
     },
@@ -1936,7 +1936,7 @@
         "Allow an optional dependent to be omitted unless meaning suffers,",
         "as when it supplies an answer or is the focus of restriction."
       ],
-      "sharh": "A term can be syntactically optional yet supply exactly what a question asked for."
+      "sharh": "If someone asks “Whom did you meet?”, answering merely “I met” leaves out the very thing they asked. The object is essential to this particular reply."
     },
     "277": {
       "translation": [
@@ -1950,7 +1950,7 @@
         "If two preceding governors seek one following noun,",
         "one of them governs that noun."
       ],
-      "sharh": "Both actions belong to Zayd. Competition concerns which verb formally governs his overt name."
+      "sharh": "Take “Zayd stood and sat”, in Arabic order “stood and sat Zayd”. Zayd did both things. The grammarians ask which verb gives his name its nominative ending."
     },
     "279": {
       "translation": [
@@ -1968,10 +1968,10 @@
     },
     "281": {
       "translation": [
-        "Thus “They two do well and your sons do badly”,",
-        "and “Your two servants wronged and overstepped.”"
+        "As in “Your two sons do well and do badly”,",
+        "and “Your two servants did wrong and overstepped”."
       ],
-      "sharh": "The dual ending identifies the verb carrying the pronoun. It occurs first in one example and second in the other."
+      "sharh": "The same pair performs both actions in each example. The first has the dual ending on “do well”, the second on “overstepped”. The other verb in each pair takes the named subject."
     },
     "282": {
       "translation": [
@@ -1997,21 +1997,21 @@
     "285": {
       "translation": [
         "as in “I think, and they think me a brother,",
-        "Zayd and Amr brothers in prosperity.”"
+        "that Zayd and Amr are brothers in good times”."
       ],
-      "sharh": "I am one brother in their opinion. Zayd and Amr are two brothers in mine."
+      "sharh": "The two men count me as one brother. I count them as two brothers in good times. Arabic spells out akhan, “a brother”, and akhawayni, “two brothers”, so both numbers are heard."
     },
     "286": {
       "translation": [
-        "The verbal noun names the non-temporal one",
-        "of a verb’s two meanings, like amn from amina."
+        "A verbal noun names the part of a verb’s meaning that remains",
+        "when time is left out, like amn, “safety”, from amina, “he was safe”."
       ],
       "sharh": "The past form means “was safe”. The verbal noun “safety” names what took place without dating it."
     },
     "287": {
       "translation": [
-        "A cognate verbal noun, verb or derivative makes it accusative.",
-        "I favour its being the source of the latter two."
+        "A related verbal noun, verb or description can put it in the accusative.",
+        "The preferred view takes the verbal noun as the source of the other two."
       ],
       "sharh": "The cognate object can depend on several kinds of governor. The final clause takes a position on which form underlies derivation."
     },
@@ -2020,7 +2020,7 @@
         "It reinforces, or indicates kind or number,",
         "as in “I walked twice, with a prudent person’s gait.”"
       ],
-      "sharh": "Repeating an action noun can confirm the action. A dual counts occurrences, and a qualifier identifies a manner."
+      "sharh": "Say “I walked a walk” to affirm the action. “I walked twice” counts walks. “I walked the walk of a sensible person” tells you how I walked."
     },
     "289": {
       "translation": [
@@ -2073,8 +2073,8 @@
     },
     "296": {
       "translation": [
-        "is “He is owed a thousand by me, I acknowledge it”.",
-        "The second is “You are my son in the strictest truth.”"
+        "is “I owe him a thousand, I acknowledge it”.",
+        "The second is “You are my son, in very truth”."
       ],
       "sharh": "The first expression already constitutes an acknowledgement of debt. The second could be affectionate until “in truth” makes literal sonship explicit."
     },
@@ -2097,19 +2097,19 @@
         "It shares with the act governing it",
         "a time and an agent. If a condition is absent,"
       ],
-      "sharh": "The person acting is the one who feels gratitude, and that feeling accompanies the action."
+      "sharh": "The giver is also the person who feels grateful, and the gratitude accompanies the gift. If someone prepared yesterday for a journey today, the two actions would have different times."
     },
     "300": {
       "translation": [
-        "introduce it with a preposition. That is also possible",
-        "when the conditions hold, as in “Through abstinence this man was content.”"
+        "use a preposition. You may also use one",
+        "when the conditions hold, as in “This man was content because he wanted little”."
       ],
       "sharh": "A preposition such as li can express the reason more broadly. It remains available even when the bare accusative is possible."
     },
     "301": {
       "translation": [
-        "The bare indefinite seldom takes the preposition.",
-        "With al the reverse holds. They cite the verse,"
+        "A bare action noun seldom takes the preposition.",
+        "With the article al- the reverse is usual. The grammarians quote this verse,"
       ],
       "sharh": "The choice is a matter of frequency. The following quotation illustrates the rarer accusative with the article."
     },
@@ -2129,10 +2129,10 @@
     },
     "304": {
       "translation": [
-        "Give it accusative by the event occurring there",
-        "when expressed. Otherwise supply the event mentally."
+        "Put it in the accusative through the expression for what happens there or then.",
+        "Use that expression if stated, and supply it mentally if omitted."
       ],
-      "sharh": "The event assigns the accusative even when a question lets the speaker leave its verb out."
+      "sharh": "“When did you arrive?” can be answered simply with “On Friday”. In Arabic, “Friday” takes the case it would have in the full reply “I arrived on Friday”."
     },
     "305": {
       "translation": [
@@ -2143,8 +2143,8 @@
     },
     "306": {
       "translation": [
-        "such as directions, measures and a place name",
-        "formed from the verb, like marma from rama."
+        "such as directions, measures of distance and a word for a place",
+        "formed from a verb, like marma, “a place to throw from”, from rama, “he threw”."
       ],
       "sharh": "Above, a mile and a shooting place qualify in different ways. The last is formed from an action."
     },
@@ -2160,12 +2160,12 @@
         "A word used both adverbially and otherwise",
         "is called variable in its use."
       ],
-      "sharh": "A day can say when something happened or itself be the subject of a statement."
+      "sharh": "“I travelled one day” uses “day” to say when. In “The day is beautiful”, the same word is the subject. Arabic grammarians call that freedom of use tasarruf."
     },
     "309": {
       "translation": [
-        "An invariable word is one confined",
-        "to adverbial use or something close to it."
+        "A word without this freedom keeps",
+        "its adverbial use or a closely related one."
       ],
       "sharh": "Some location words can take min, “from”, yet still lack the wider uses of an ordinary noun."
     },
@@ -2178,8 +2178,8 @@
     },
     "311": {
       "translation": [
-        "Give what follows waw the accusative of accompaniment",
-        "in “Go along the road, hurrying.”"
+        "A noun after waw can take the accusative to mark accompaniment,",
+        "as in “Walk briskly along the road”."
       ],
       "sharh": "The road does not walk. Waw links it with the walker as a companion or parallel course."
     },
@@ -2192,8 +2192,8 @@
     },
     "313": {
       "translation": [
-        "After interrogative ma or kayfa some Arabs use accusative",
-        "through an unspoken verb of being."
+        "After ma, “what?”, or kayfa, “how?”, some speakers use the accusative,",
+        "supplying an unspoken verb meaning “to be”."
       ],
       "sharh": "“What have you to do with Zayd?” can use an accusative after waw. An understood “be” accounts for it."
     },
@@ -2202,7 +2202,7 @@
         "Coordination is preferable when available without difficulty.",
         "Choose accusative where coordination would be weak."
       ],
-      "sharh": "Ordinary “and” is preferred for genuine joint participants. A weak agreement link can tip the choice towards “with”."
+      "sharh": "In “Zayd and I were like two brothers”, both share the description, so “and” is the better reading. In «ذهبتُ وزيداً», the “I” is only a verb ending. Joining Zayd to that ending is awkward, so the accusative meaning “with Zayd” is preferred."
     },
     "315": {
       "translation": [
@@ -2213,15 +2213,15 @@
     },
     "316": {
       "translation": [
-        "In a complete statement put the illa-exception in the accusative.",
-        "After negation or its equivalent prefer"
+        "In a complete affirmative statement, the exception after illa, “except”, takes the accusative.",
+        "After a negative or something like it, prefer"
       ],
       "sharh": "A complete affirmative names the group from which someone is excluded. Negation opens a second case option."
     },
     "317": {
       "translation": [
-        "agreement for a member of the same class. Use accusative for a discontinuous exception.",
-        "Tamim also permits substitution in the latter."
+        "matching the group’s case if the exception belongs to it. Otherwise use the accusative.",
+        "Tamim also use case agreement for this last kind."
       ],
       "sharh": "Zayd can replace “the people” in the syntax if he belongs to them. An exception of a different kind is treated differently."
     },
@@ -2237,7 +2237,7 @@
         "If what precedes illa is left free to govern",
         "what follows, treat illa as absent for case."
       ],
-      "sharh": "Only Zayd rose. The restrictive particle affects meaning while the verb assigns Zayd nominative."
+      "sharh": "In ma qama illa Zaydun, “only Zayd stood”, the word for the group has dropped out. Ask “Who stood?” and the answer, Zayd, takes the nominative as the subject of the verb."
     },
     "320": {
       "translation": [
@@ -2279,14 +2279,14 @@
         "as in “None kept faith except one man, except Ali.”",
         "The others share the first exception’s intended relation."
       ],
-      "sharh": "Both people are exempt from the denial of fidelity. One exception does not reverse the other."
+      "sharh": "The unnamed man and Ali both kept faith. The other people did not. Repeating “except” removes both men from the same group."
     },
     "326": {
       "translation": [
         "With ghayr except a noun in the genitive, making ghayr",
         "itself take the case of the corresponding illa-exception."
       ],
-      "sharh": "Case is distributed over two words. Ghayr carries the external role and its complement remains genitive."
+      "sharh": "“The people came, except Zayd” can use illa Zaydan or ghayra Zaydin. With ghayr, the accusative shifts to the word meaning “except” and Zayd goes into the genitive."
     },
     "327": {
       "translation": [
@@ -2304,8 +2304,8 @@
     },
     "329": {
       "translation": [
-        "With the two preceding yakunu use genitive if you wish.",
-        "After ma use accusative, though genitive is reported."
+        "With khala and ada you may instead use the genitive.",
+        "After ma use the accusative, though the genitive too is recorded."
       ],
       "sharh": "Without ma the two words can be prepositions. The normal analysis after ma calls for a verb."
     },
@@ -2318,15 +2318,15 @@
     },
     "331": {
       "translation": [
-        "Hasha behaves like khala but does not ordinarily take ma.",
-        "The shorter hash and hasha are also recorded."
+        "Hasha works like khala and does not take ma.",
+        "The forms with a short final a (حاشَ) or a short first a (حَشا) are also recorded. Remember them both."
       ],
-      "sharh": "Removing a long vowel produces the shorter transmitted forms of the same exception word."
+      "sharh": "In «حاشا» both a vowels are long. One shorter form keeps only the first long a, the other only the last."
     },
     "332": {
       "translation": [
-        "A circumstance is a descriptive, nonessential accusative",
-        "expressing a state, as in “Alone I go.”"
+        "A circumstantial expression is an added description in the accusative.",
+        "It says how someone or something is at the time, as in “I go alone”."
       ],
       "sharh": "The state belongs to the person going. The basic statement “I go” already has its subject."
     },
@@ -2356,7 +2356,7 @@
         "If a circumstance looks definite, take it",
         "as indefinite in sense, as in “Work by yourself.”"
       ],
-      "sharh": "“Yourself alone” contains possessive morphology, but its descriptive force is that of “alone”."
+      "sharh": "Wahdaka, “by yourself”, ends in -ka, “your”, so its form looks definite. In “work by yourself” it describes how the person works, just as the indefinite word for “alone” would."
     },
     "337": {
       "translation": [
@@ -2398,7 +2398,7 @@
         "or is a part of the possessor,",
         "or is like a part of it. Keep to these limits."
       ],
-      "sharh": "A part and its whole can be close enough for a description of the owner to accompany mention of the part."
+      "sharh": "“I saw Hind’s face while she was smiling” mentions just her face. In Arabic the feminine description “smiling” can still refer to Hind herself, since the face is part of her."
     },
     "343": {
       "translation": [
@@ -2430,17 +2430,17 @@
     },
     "347": {
       "translation": [
-        "“Zayd alone is more useful than",
-        "Amr assisted” is accepted usage."
+        "A comparison such as “Zayd on his own is more useful than",
+        "Amr with help” is accepted and stands on firm grammatical ground."
       ],
       "sharh": "The comparison concerns Zayd unaided against Amr with help. Removing either circumstance changes the comparison."
     },
     "348": {
       "translation": [
-        "More than one circumstance may come",
-        "for one bearer or for more than one."
+        "Bear in mind that several circumstantial descriptions can apply",
+        "to one person or to more than one."
       ],
-      "sharh": "Several simultaneous descriptions may belong to one person or be distributed between participants."
+      "sharh": "In “Zayd came riding and laughing”, both descriptions tell us about Zayd. They can also belong to different people if the wording makes that clear."
     },
     "349": {
       "translation": [
@@ -2461,7 +2461,7 @@
         "A clause may occupy the circumstance position,",
         "as in “Zayd came intending a journey.”"
       ],
-      "sharh": "The literal “and he intended a journey” describes the state in which Zayd came."
+      "sharh": "Arabic gives a second clause, “and he was planning a journey”. Both the opening “and” and the pronoun “he” connect Zayd’s plans with his state when he came."
     },
     "352": {
       "translation": [
@@ -2493,10 +2493,10 @@
     },
     "356": {
       "translation": [
-        "An indefinite noun explaining “of what”",
-        "takes specifying accusative from what it clarifies,"
+        "An indefinite noun that explains “of what”",
+        "takes the accusative from the word whose meaning it makes clear,"
       ],
-      "sharh": "The measure alone leaves the substance unknown. The specification supplies it."
+      "sharh": "A litre is a measure that leaves its contents unsaid. In “a litre of milk”, the word “milk” supplies that information. Arabic can put it in the accusative after the measure."
     },
     "357": {
       "translation": [
@@ -2507,8 +2507,8 @@
     },
     "358": {
       "translation": [
-        "After these measures, use genitive instead",
-        "when you form a possessive phrase, as in “a mudd of wheat nourished”."
+        "After a measure like these, use the genitive instead",
+        "when the words form a possessive pair, as in “A mudd of wheat is food”."
       ],
       "sharh": "A construct phrase turns the substance into the genitive complement of the measure."
     },
@@ -2535,8 +2535,8 @@
     },
     "362": {
       "translation": [
-        "Use min optionally except with number or a semantic agent,",
-        "as in “Be of good cheer and you will benefit.”"
+        "You may use min, “of”, except after a number or where the noun is the underlying subject,",
+        "as in “Be of good cheer”. Follow this and you will benefit."
       ],
       "sharh": "In “be cheerful in spirit”, the underlying subject is the spirit. That relationship blocks the proposed min."
     },
@@ -2573,7 +2573,7 @@
         "With mudh and mundhu use time, with rubba",
         "an indefinite, and with oath ta use Allah or Rabb."
       ],
-      "sharh": "Since, many-a and the oath marker select different kinds of complement."
+      "sharh": "Mudh yawmayn measures time, “for two days”. Rubba rajulin means “many a man”. In the oath tallahi, “by God”, the t attaches directly to the divine name."
     },
     "368": {
       "translation": [
@@ -2608,7 +2608,7 @@
         "Lam expresses ownership and relations resembling it.",
         "It also marks a complement and a reason."
       ],
-      "sharh": "A saddle belongs with a mount without being owned by it. Both relations admit lam."
+      "sharh": "“The money is Zayd’s” expresses ownership. “The saddle is for the mount” describes what the saddle is meant for. Arabic uses li- in both."
     },
     "373": {
       "translation": [
@@ -2626,10 +2626,10 @@
     },
     "375": {
       "translation": [
-        "Ala marks superiority and can mean “in” or “away from”.",
-        "For an, the discerning recognise passage beyond."
+        "Ala means “on” or “above” and can also mean “in” or “away from”.",
+        "Whoever looks closely will see that an expresses passing beyond."
       ],
-      "sharh": "The governing image in an is moving past or away from something."
+      "sharh": "The word for “on” is literal when you ride on a horse. An has the sense of moving away, as in “he turned away from him”."
     },
     "376": {
       "translation": [
@@ -2654,17 +2654,17 @@
     },
     "379": {
       "translation": [
-        "Mudh and mundhu are nouns if followed by a nominative",
-        "or directly by a verb, as in “I came when he called.”"
+        "Mudh and mundhu are nouns before a nominative",
+        "or when a verb follows them, as in “I came when he called”."
       ],
       "sharh": "Case and the kind of following expression distinguish nominal uses from prepositional ones."
     },
     "380": {
       "translation": [
-        "If they govern a past time, they mean min.",
-        "With present time understand fi."
+        "If they give a past time the genitive, they mean “from” or “since”.",
+        "With a present time, understand “during”."
       ],
-      "sharh": "A past date supplies a starting point. A current interval can specify the period within which something holds."
+      "sharh": "“I haven’t seen him since Friday” starts with a past date. “I haven’t seen him today” covers the current day."
     },
     "381": {
       "translation": [
@@ -2682,8 +2682,8 @@
     },
     "383": {
       "translation": [
-        "Rubba can be omitted yet govern after bal",
-        "or fa. This is frequent after waw."
+        "An omitted rubba can still give a noun the genitive after bal",
+        "or fa. It commonly does so after waw."
       ],
       "sharh": "The familiar poetic opening “and many a night” can leave “many a” unspoken while preserving its genitive."
     },
@@ -2696,17 +2696,17 @@
     },
     "385": {
       "translation": [
-        "Remove a nun following a case marker, or nunation,",
-        "from a noun you put in possession, as in Mount Sinai."
+        "Drop the n that comes after a case marker, or the final n of nunation,",
+        "from the first noun in a phrase like Tur Sina, “Mount Sinai”."
       ],
-      "sharh": "The construct form gives up final -n. The noun following it supplies the possessive complement."
+      "sharh": "“Two teachers” ends in -ani in the nominative. In “the school’s two teachers” the first word loses its n. The school takes the genitive as the second noun."
     },
     "386": {
       "translation": [
-        "Make the second genitive. Understand min or fi when",
-        "that alone fits. Use lam"
+        "Give the second noun the genitive. Understand “of” or “in” when",
+        "only that meaning fits. Use the sense of li-, “belonging to”,"
       ],
-      "sharh": "The opening noun may name something made of the second or occurring within it. These relations differ from straightforward ownership."
+      "sharh": "A ring of silver tells you what the ring is made of. Plotting at night tells you when the plotting took place."
     },
     "387": {
       "translation": [
@@ -2762,7 +2762,7 @@
         "The second term sometimes lends the first",
         "its feminine gender if the first can be omitted."
       ],
-      "sharh": "The possessor’s gender can affect agreement if the whole expression could have been represented by that possessor alone."
+      "sharh": "In a poet’s description, the passing winds shake the spearheads. The expression begins with the masculine noun for “passing”, but the winds themselves do the shaking. The verb can agree with “winds” as feminine."
     },
     "395": {
       "translation": [
@@ -2776,7 +2776,7 @@
         "Some nouns demand possession at all times.",
         "Some can still appear standing alone in wording."
       ],
-      "sharh": "A missing possessive complement can still be understood. Surface independence need not imply independence of meaning."
+      "sharh": "Kull means “all” or “each”. It can stand alone when the listener knows whom or what “all” refers to."
     },
     "397": {
       "translation": [
@@ -2836,8 +2836,8 @@
     },
     "405": {
       "translation": [
-        "Do not normally add ayy to a single definite noun.",
-        "If you repeat ayy, the addition is permitted,"
+        "Do not attach ayy, “which?”, to a single definite noun.",
+        "If you repeat ayy, you may do so,"
       ],
       "sharh": "A single named individual offers no choice by itself. Repeating “which” supplies a contrast between two sides."
     },
@@ -2878,8 +2878,8 @@
     },
     "411": {
       "translation": [
-        "Qabl behaves like ghayr, also ba'd, hasb, awwal,",
-        "dun, the directions, and alu."
+        "Qabl, “before”, behaves like ghayr. So do “after”, “enough”, “first”,",
+        "“below”, the words for the directions, and alu, “above”."
       ],
       "sharh": "Before and after can retain an implicit reference point. The fixed u signals that use even after min."
     },
@@ -2888,7 +2888,7 @@
         "They give an inflected accusative when indefinite to",
         "qabl and the other words just mentioned."
       ],
-      "sharh": "An indefinite “at an earlier time” can take nunation. It leaves no particular complement understood."
+      "sharh": "Qablan, with its audible final n, can mean “at some earlier time”. Qablu, with a fixed u, means “before that”, with a particular reference point understood."
     },
     "413": {
       "translation": [
@@ -2909,7 +2909,7 @@
         "provided what was omitted is parallel",
         "to the head in the expression coordinated with it."
       ],
-      "sharh": "The hearer recovers the head from its counterpart in the other arm of the coordination."
+      "sharh": "The speaker has just used the same noun in a parallel phrase. That is what lets the listener put it back into the shortened phrase."
     },
     "416": {
       "translation": [
@@ -2934,15 +2934,15 @@
     },
     "419": {
       "translation": [
-        "to insert an oath. Under metrical pressure they insert",
-        "an unrelated word, an adjective or a vocative."
+        "to insert an oath. Poetic necessity can also allow",
+        "an unrelated word, a description or a call to someone by name."
       ],
       "sharh": "An oath is a parenthetic exception. Verse supplies additional attested interruptions of the construct phrase."
     },
     "420": {
       "translation": [
-        "Use i at the end of a noun possessed by my ya",
-        "unless it is weak-ended, like ramin or qadhan,"
+        "Give the end of a noun an i before the suffix for “my”,",
+        "unless the noun is weak-ended, like ramin, “an archer”, or qadhan, “a speck”,"
       ],
       "sharh": "The i before “my” suits the following y. A noun already ending in a weak letter needs separate treatment."
     },
@@ -2958,19 +2958,19 @@
         "Merge the preceding ya or waw with it.",
         "If waw follows u, change that u to i for ease."
       ],
-      "sharh": "A final plural waw becomes y before “my”. The resulting pair of y sounds merges."
+      "sharh": "When a masculine plural ends in waw, that w changes to y before the suffix for “my”. The two y sounds come together as a doubled y."
     },
     "423": {
       "translation": [
-        "Leave alif intact. In a maqsur noun",
-        "Hudhayl also turns it into ya."
+        "Keep an alif intact. For nouns with an alif in the stem,",
+        "Hudhayl also have a recognised form that turns it into y."
       ],
-      "sharh": "A dialect of Hudhayl treats the long a of “my staff” differently and yields a doubled y."
+      "sharh": "In the usual form for “my staff”, عصايَ, you hear a long a. Hudhayl also say عصيَّ, with a doubled y. The alif that marks a dual stays intact in both usages."
     },
     "424": {
       "translation": [
-        "Give a verbal noun its verb’s government,",
-        "in construct, bare, or with the article,"
+        "Let the verbal noun take the same dependents as its verb,",
+        "whether it has a possessive complement, stands bare, or takes the article,"
       ],
       "sharh": "The act of “giving” can have a giver and something given just as the verb does."
     },
@@ -2986,26 +2986,26 @@
         "After assigning genitive to its possessive complement,",
         "complete its government with an accusative or nominative."
       ],
-      "sharh": "The genitive may identify either actor or object. The remaining participant receives the case appropriate to its role."
+      "sharh": "In “Zayd’s feeding the orphan”, the name “Zayd” takes the genitive because it follows “feeding”. He is still the one who feeds. “The orphan” takes the accusative as the person fed."
     },
     "427": {
       "translation": [
-        "Give the dependent of that genitive a genitive ending.",
-        "Following its underlying case position is also good."
+        "Give a word describing that genitive noun the genitive as well.",
+        "You may also make its case reflect the noun’s role in the action."
       ],
       "sharh": "A modifier may follow the visible construct ending or the grammatical role behind it."
     },
     "428": {
       "translation": [
-        "An active participle governs like its verb",
-        "when removed from past-time reference,"
+        "An active participle can take the same dependents as its verb",
+        "when the action is present or still to come,"
       ],
-      "sharh": "An indefinite participle referring to present or future action can take an object like its verb."
+      "sharh": "In “Zayd is honouring his guest tomorrow”, Arabic can use a participle for “honouring”. It puts “his guest” in the accusative, just as the verb would."
     },
     "429": {
       "translation": [
-        "and follows a question, direct address",
-        "or negation, or serves as a modifier or predicate."
+        "and a question, a call or a negative introduces it,",
+        "or it describes a noun or says something about a subject."
       ],
       "sharh": "A question can introduce the participle, or a subject can support it as a predicate. Both environments give it verbal force."
     },
@@ -3032,8 +3032,8 @@
     },
     "433": {
       "translation": [
-        "and so acquire its government.",
-        "With fa'il and fa'il with short i this occurs less often."
+        "so they can govern the same words as the active participle.",
+        "This is rarer with fa'il with a long i (فَعِيل) and fa'il with a short i (فَعِل)."
       ],
       "sharh": "The last two patterns differ in vowel length. Their ability to take an object is less often attested."
     },
@@ -3049,12 +3049,12 @@
         "Give the following noun accusative with a governing participle, or genitive.",
         "It requires accusative for any further object."
       ],
-      "sharh": "Only the adjacent object can become the possessive complement. The second gift-object keeps its accusative."
+      "sharh": "In “someone giving Zayd a dirham”, the name of the recipient can follow the participle in the accusative or genitive. The dirham, the thing given, is still accusative."
     },
     "436": {
       "translation": [
-        "Give a dependent of that genitive genitive or accusative,",
-        "as in “one seeking rank and wealth is he who rises”."
+        "Give a word joined to that genitive either the genitive or accusative,",
+        "as in “Whoever rises seeks rank and wealth”."
       ],
       "sharh": "“Rank” is the object sought although its form is genitive. “Wealth” can agree with either its form or its function."
     },
@@ -3081,8 +3081,8 @@
     },
     "440": {
       "translation": [
-        "Fa'l is the regular action-noun pattern of transitive",
-        "three-radical verbs, as in radda raddan."
+        "For a transitive verb with three root letters, the regular verbal noun",
+        "has the form fa'l, as in radda raddan, “he gave back, a giving back”."
       ],
       "sharh": "The short pattern names the action. Doubling in radd reflects two identical root consonants."
     },
@@ -3095,8 +3095,8 @@
     },
     "442": {
       "translation": [
-        "Intransitive fa'ala, like qa'ada,",
-        "regularly has fu'ul, as with ghada,"
+        "An intransitive verb like qa'ada, “he sat”,",
+        "regularly forms its verbal noun on fu'ul, as ghada, “he set out”, does,"
       ],
       "sharh": "Sitting and setting out give examples of the basic pattern. Certain kinds of event have more specific forms."
     },
@@ -3126,7 +3126,7 @@
         "Fu'ula and fa'ala correspond to fa'ula,",
         "as in “the matter was easy” and “Zayd was dignified”."
       ],
-      "sharh": "Ease and dignity are qualities of their bearers. Their nouns exhibit the two different patterns listed."
+      "sharh": "Sahula, “was easy”, gives suhula, “ease”. Jazula, “was dignified”, gives jazala, “dignity”. In the middle of the two nouns you can hear a long u and a long a."
     },
     "447": {
       "translation": [
@@ -3137,8 +3137,8 @@
     },
     "448": {
       "translation": [
-        "Verbs of more than three letters have regular verbal nouns,",
-        "as in qaddasa, “sanctify”, and taqdis."
+        "For verbs with more than three letters, the verbal noun follows a regular pattern,",
+        "as in quddisa, “was sanctified”, and al-taqdis, “sanctification”."
       ],
       "sharh": "The doubled middle radical gives the stem an extra letter. Taqdis names the corresponding act of sanctification."
     },
@@ -3151,8 +3151,8 @@
     },
     "450": {
       "translation": [
-        "Seek refuge with isti'adha, then establish with iqama.",
-        "That final ta is generally required."
+        "“Seek refuge” gives isti'adha. Then “stay” gives",
+        "iqama, “a stay”. This final ta is usually required."
       ],
       "sharh": "A weak middle radical changes the expected action-noun form. The final feminine-looking ending normally compensates for the loss."
     },
@@ -3168,7 +3168,7 @@
         "with joining hamza, like istafa. Give u",
         "to the fourth letter in forms like talamlama."
       ],
-      "sharh": "Initial wasl and initial added t produce different instructions. Talam­lum means a gathering together."
+      "sharh": "Istafa, “he chose”, gives istifa', “choosing”. With an added t at the beginning the rule differs. Talamlama gives talamlum, “gathering together”."
     },
     "453": {
       "translation": [
@@ -3186,8 +3186,8 @@
     },
     "455": {
       "translation": [
-        "Fa'la denotes one occurrence, as in jalsa.",
-        "Fi'la denotes a manner, as in jilsa."
+        "Fa'la, as in jalsa, means doing something once.",
+        "Fi'la, as in jilsa, tells how it is done."
       ],
       "sharh": "Changing the first vowel distinguishes “one sitting” from “a way of sitting”."
     },
@@ -3200,8 +3200,8 @@
     },
     "457": {
       "translation": [
-        "Form the active participle on fa'il when",
-        "it comes from a three-letter verb such as ghadha."
+        "Use the active-participle pattern fa'il, with a long first a,",
+        "for a three-letter verb like ghadha, “he fed”."
       ],
       "sharh": "The ordinary agent pattern has long a after the first radical. Weak endings may obscure the final letter."
     },
@@ -3217,12 +3217,12 @@
         "also af'al and fa'lan, as in ashir,",
         "sadyan and ajhar."
       ],
-      "sharh": "The examples illustrate exuberance, thirst and a condition of sight. Their order differs from that of the patterns in the rule."
+      "sharh": "Ashir describes someone carried away by pride, sadyan someone thirsty and ajhar someone unable to see in sunlight. The last two examples illustrate the patterns in reverse order."
     },
     "460": {
       "translation": [
-        "Fa'l and fa'il are more fitting with fa'ula,",
-        "as in “massive” and “beautiful”, from jamula, “be beautiful”."
+        "Fa'l and fa'il with a long i are preferred for the verb type fa'ula,",
+        "as in “massive” and “beautiful”. The verb for the second is jamula."
       ],
       "sharh": "These adjectives describe build or beauty. Their stems differ from a participle describing someone performing an action."
     },
@@ -3252,7 +3252,7 @@
         "If you give a to the letter which had i,",
         "it becomes passive, as in “the one awaited”."
       ],
-      "sharh": "One internal vowel decides whether someone waits or is awaited."
+      "sharh": "Muntazir (مُنتظِر) is someone who is waiting. Muntazar (مُنتظَر) is the one being waited for. The short vowel just before r changes from i to a."
     },
     "465": {
       "translation": [
@@ -3270,8 +3270,8 @@
     },
     "467": {
       "translation": [
-        "An adjective to which its semantic subject is readily annexed",
-        "is the adjective resembling the active participle."
+        "When a quality word can take its own subject in the genitive,",
+        "grammarians call it an adjective resembling the active participle."
       ],
       "sharh": "A “beautiful-faced” person has a face that is beautiful. Construct form puts that semantic subject in the genitive."
     },
@@ -3287,7 +3287,7 @@
         "It has the government of a transitive active participle,",
         "within the boundaries already set,"
       ],
-      "sharh": "The accusative resembles that of an object. This use does not make the underlying quality verb transitive."
+      "sharh": "In “handsome of face”, “face” can also appear with an accusative ending in Arabic. It is Zayd’s face that is handsome. There is no separate person or thing he is acting on."
     },
     "470": {
       "translation": [
@@ -3301,7 +3301,7 @@
         "Use nominative, accusative or genitive with it, with al",
         "or without, when its dependent has al or is linked"
       ],
-      "sharh": "The three endings correspond to three different constructions of the dependent. Its own definiteness matters as well."
+      "sharh": "In hasan al-wajh, “handsome of face”, the same word for “face” can be heard with final u, a or i. Its ending tells you how it is joined to the adjective."
     },
     "472": {
       "translation": [
@@ -3312,8 +3312,8 @@
     },
     "473": {
       "translation": [
-        "and lacking possession to a noun which bears it.",
-        "Where that lack is absent the construction is licensed."
+        "and is not joined to a noun bearing al-.",
+        "Where the required link to al- exists, the genitive is allowed."
       ],
       "sharh": "The article on the adjective needs a corresponding article, directly or through possession, on the dependent side."
     },
@@ -3322,7 +3322,7 @@
         "For admiration say af'ala after ma,",
         "or use af'il before a noun governed by ba."
       ],
-      "sharh": "Both formulas express wonder. The apparently imperative opening of the second has a special grammatical use."
+      "sharh": "Ma ahsana Zaydan and ahsin bi-Zaydin both mean “How fine Zayd is”. The first sounds like a past verb, the second like a command. Both express the speaker’s wonder."
     },
     "475": {
       "translation": [
@@ -3340,8 +3340,8 @@
     },
     "477": {
       "translation": [
-        "Both verbs have long been bound",
-        "by an obligatory ban on variation."
+        "Both verbs have long been used in these fixed forms.",
+        "That is why their tense and person do not change here."
       ],
       "sharh": "Changing tense would destroy the fixed exclamative construction."
     },
@@ -3368,8 +3368,8 @@
     },
     "481": {
       "translation": [
-        "Put the deficient verb’s action noun after it in accusative.",
-        "After af'il it must follow ba in genitive form."
+        "Then put the verbal noun of the original verb in the accusative.",
+        "After the af'il formula it must follow ba in the genitive."
       ],
       "sharh": "The same departure can be admired in either construction. Its action noun takes the case required by the chosen formula."
     },
@@ -3396,15 +3396,15 @@
     },
     "485": {
       "translation": [
-        "Two fixed verbs,",
-        "ni'ma and bi'sa, raise two kinds of noun,"
+        "Two verbs keep a fixed form,",
+        "ni'ma for praise and bi'sa for blame. Each takes a nominative subject,"
       ],
       "sharh": "These fixed praise and blame verbs have grammatical subjects. The individual being praised or blamed may be named separately."
     },
     "486": {
       "translation": [
-        "either ones bearing al or ones possessed by such a noun,",
-        "as in “How good is the outcome of the generous.”"
+        "one with al-, or one joined to a noun that has al-,",
+        "as in “How good is the outcome of the generous!”"
       ],
       "sharh": "“Outcome” has no article of its own. Its construct relation to “the generous” makes it suitable."
     },
@@ -3434,7 +3434,7 @@
         "The person singled out comes afterwards as a subject",
         "or as predicate of an invariably unspoken subject."
       ],
-      "sharh": "Zayd identifies who deserves the praise. The two syntactic accounts agree on that reference."
+      "sharh": "Ni'ma al-rajulu Zaydun means “What a fine man Zayd is”. Here “the man” gives the class and Zayd names the man praised. Grammarians can take his name either as the topic or as the predicate of an unspoken “he”."
     },
     "491": {
       "translation": [
@@ -3452,8 +3452,8 @@
     },
     "493": {
       "translation": [
-        "Habbadha resembles ni'ma, with dha its subject.",
-        "For blame say la habbadha."
+        "Habbadha gives praise like ni'ma. Dha, “this”, is its subject.",
+        "For blame, say la habbadha."
       ],
       "sharh": "The literally demonstrative dha has a fixed role inside the formula."
     },
@@ -3480,15 +3480,15 @@
     },
     "497": {
       "translation": [
-        "The means of reaching exclamation when something prevents it",
-        "also serves to reach comparison."
+        "Where a verb could not itself form an exclamation,",
+        "use the same workaround to make a comparison."
       ],
       "sharh": "“More intensely red” puts the comparison on intensity and leaves redness as a separate expression."
     },
     "498": {
       "translation": [
-        "Always join a bare comparative to min,",
-        "understood or overt,"
+        "Always give the comparative a min, “than”,",
+        "spoken or understood, when it stands without an article or a following possessor,"
       ],
       "sharh": "Min introduces the standard of comparison, the equivalent of English “than”."
     },
@@ -3497,7 +3497,7 @@
         "and if it is bare or added to an indefinite,",
         "keep it masculine and singular."
       ],
-      "sharh": "A feminine or plural subject need not change the bare comparative’s own form."
+      "sharh": "Hind afdal min ghayriha means “Hind is better than someone else”. Afdal stays masculine singular even though Hind is a woman. In “the best woman”, afdal with a following indefinite noun keeps that same form."
     },
     "500": {
       "translation": [
@@ -3522,10 +3522,10 @@
     },
     "503": {
       "translation": [
-        "as in “Than whom are you better?” In an assertion,",
-        "fronting is rarely attested."
+        "as in “Who are you better than?” In a statement,",
+        "bringing the phrase to the front is rare."
       ],
-      "sharh": "Question order is obligatory here. A declarative ordinarily puts the comparison phrase after the comparative."
+      "sharh": "Arabic puts both min and the question word first, literally “than whom are you better?” In a statement the “than” phrase usually follows the comparative."
     },
     "504": {
       "translation": [
@@ -3553,7 +3553,7 @@
         "A description completes what precedes it",
         "by marking that thing or something linked to it."
       ],
-      "sharh": "The adjective may characterise the man himself or introduce a quality of his father."
+      "sharh": "Compare “a generous man” with “a man whose father is generous”. The first directly describes the man. The second identifies him by something true of his father."
     },
     "508": {
       "translation": [
@@ -3571,8 +3571,8 @@
     },
     "510": {
       "translation": [
-        "Describe with derivatives like “difficult” or “sharp”,",
-        "or their equivalents, such as dha, dhi and a relational adjective."
+        "Describe a noun with a derivative like “difficult” or “sharp”,",
+        "or with the equivalent, such as “this”, “possessing” or a word for where someone comes from."
       ],
       "sharh": "A description need not have the familiar adjective shape. “Possessing” and “from Mecca” can both narrow a noun."
     },
@@ -3595,7 +3595,7 @@
         "They often use an action noun as a description,",
         "keeping it masculine and singular."
       ],
-      "sharh": "Calling people “justice” presents the quality itself as their description. The action noun retains one shape."
+      "sharh": "Adl, “justice”, can mean “just” when it describes someone. Arabic uses the same adl for a just man, a just woman or several just people."
     },
     "514": {
       "translation": [
@@ -3606,8 +3606,8 @@
     },
     "515": {
       "translation": [
-        "Make one description agree with both dependents, without exception,",
-        "when their governors agree in meaning and government."
+        "When two governing words have the same meaning and give their nouns the same case,",
+        "make a description shared by the two nouns agree with them."
       ],
       "sharh": "Two nouns under separate governors take one agreeing description when the governors share both sense and grammatical effect. A difference in either calls for detaching the description."
     },
@@ -3648,8 +3648,8 @@
     },
     "521": {
       "translation": [
-        "Put both on the af'ul plural pattern when they follow",
-        "anything other than a singular."
+        "Put both words on the plural pattern af'ul when they follow",
+        "anything other than a singular. This follows established usage."
       ],
       "sharh": "Even a dual antecedent can take the plural anfus with its own dual possessive suffix."
     },
@@ -3665,7 +3665,7 @@
         "They also used, like kull, the fa'ila form",
         "from amma, as an additional reinforcing word."
       ],
-      "sharh": "Ammatahum here means the whole company. It is another member of the grammatical list of reinforcers."
+      "sharh": "In ja'a al-qawmu ammatuhum, “the people came, all of them”, ammatuhum means the whole company. It does the same work as kulluhum, “all of them”."
     },
     "524": {
       "translation": [
@@ -3700,7 +3700,7 @@
         "To emphasise an attached pronoun with nafs or ayn,",
         "first supply a detached one,"
       ],
-      "sharh": "“I myself” after a subject suffix uses the fuller pronoun ana as a bridge."
+      "sharh": "In qumtu ana nafsi, “I stood up myself”, the first-person t is attached to the verb. Arabic inserts the separate word ana, “I”, before nafsi, “myself”."
     },
     "529": {
       "translation": [
@@ -3711,8 +3711,8 @@
     },
     "530": {
       "translation": [
-        "Verbal reinforcement comes",
-        "by repetition, as in “Proceed, proceed.”"
+        "Emphasis through wording comes from",
+        "repeating the very word, as when you tell a woman “Go on, go on”."
       ],
       "sharh": "This kind of emphasis repeats a form instead of adding a word meaning “self” or “all”."
     },
@@ -3725,8 +3725,8 @@
     },
     "532": {
       "translation": [
-        "Likewise repeat the host of particles, except",
-        "reply words like na'am and bala."
+        "The same applies to particles, except those that themselves",
+        "give an answer, like na'am and bala."
       ],
       "sharh": "Bala answers a negative question affirmatively. Like na'am, it can constitute an entire response."
     },
@@ -3739,8 +3739,8 @@
     },
     "534": {
       "translation": [
-        "Apposition is explanatory or coordinated.",
-        "The present purpose is to explain the first kind."
+        "Atf is of two kinds, explanation and coordination.",
+        "The concern here is to explain the first."
       ],
       "sharh": "The common Arabic label atf covers two constructions. Only one requires a conjunction."
     },
@@ -3749,7 +3749,7 @@
         "The explanatory kind resembles an adjective.",
         "Its purpose is to uncover the intended identity."
       ],
-      "sharh": "A name can identify the bearer of a preceding kunya more clearly than the kunya alone."
+      "sharh": "In “Abu Hafs, Umar”, the personal name makes clear whom the speaker means by Abu Hafs. The two expressions identify the same man."
     },
     "536": {
       "translation": [
@@ -3767,10 +3767,10 @@
     },
     "538": {
       "translation": [
-        "It usually also qualifies as substitution,",
-        "apart from examples like “Lad, Ya'mar”,"
+        "Usually the second noun could also replace the first,",
+        "except in examples like “Lad, Ya'mar”,"
       ],
-      "sharh": "An independently called Ya'mar would acquire a different ending. The actual accusative points to explanatory apposition."
+      "sharh": "In this call the word Ya'mar has an accusative ending. If you called out “Ya'mar” by itself, the name would have a different ending. That is why it cannot simply replace “lad” here."
     },
     "539": {
       "translation": [
@@ -3798,7 +3798,7 @@
         "Bal, la and lakin match case only,",
         "as in “No grown man appeared, but a fawn did.”"
       ],
-      "sharh": "Lakin marks a change from denial to affirmation. Agreement in case therefore does not mean identical truth conditions."
+      "sharh": "The man did not appear. The fawn did. Lakin, “but”, joins the two nouns so that their endings match, while the denial applies to just the first."
     },
     "543": {
       "translation": [
@@ -3826,7 +3826,7 @@
         "Fa alone joins something unsuited as a relative clause",
         "to what is already a valid relative clause."
       ],
-      "sharh": "The consequence can lack its own pronoun referring to the antecedent. Fa ties it to the preceding relative clause."
+      "sharh": "In the grammarian’s example the fly is the thing “that flies and so makes Zayd angry”. The words after fa say that Zayd gets angry. They need no pronoun referring back to the fly because fa marks the consequence."
     },
     "547": {
       "translation": [
@@ -3840,7 +3840,7 @@
         "Coordinate with am after a hamza of equal alternatives",
         "or a hamza doing the work of “which?”,"
       ],
-      "sharh": "The first use treats alternatives as equivalent. The second asks the hearer to choose between them."
+      "sharh": "“It makes no difference whether you stand or sit” presents the alternatives as equal. “Are you standing or sitting?” asks the listener to choose which is true. Am can join the alternatives in either sentence."
     },
     "549": {
       "translation": [
@@ -3861,7 +3861,7 @@
         "Use aw for choice, permission, division, deliberate vagueness",
         "or doubt. A shift of thought is also reported."
       ],
-      "sharh": "“Take either” can require one choice or allow both. The intention and context decide."
+      "sharh": "“Take this or that” can require one choice or allow either or both. A speaker who says “I’m going out, or rather I’ll stay” uses aw to change course."
     },
     "552": {
       "translation": [
@@ -3886,8 +3886,8 @@
     },
     "555": {
       "translation": [
-        "Bal behaves like lakin after its two environments,",
-        "as in “I was not in spring quarters, but in a wilderness.”"
+        "After a negative or a prohibition, bal works like lakin, “but”,",
+        "as in “I was not in spring quarters, but in a trackless wilderness”."
       ],
       "sharh": "The speaker keeps the first location denied and supplies the actual location."
     },
@@ -3938,7 +3938,7 @@
         "can coordinate a suppressed governor whose dependent remains,",
         "to prevent a mistaken interpretation."
       ],
-      "sharh": "Water cannot be fodder. An understood “gave her to drink” provides its appropriate governor."
+      "sharh": "“I fed her straw and water” leaves a second action unspoken. The Arabic supplies “gave her water to drink”, because the action of feeding applies to the straw."
     },
     "563": {
       "translation": [
@@ -3959,7 +3959,7 @@
         "The dependent itself intended by the judgement,",
         "without an intermediary, is called the substitute."
       ],
-      "sharh": "The second expression is itself a target of the predication. No conjunction introduces it."
+      "sharh": "“Your brother, Zayd, visited me” can simply become “Zayd visited me”. The speaker says of Zayd himself that he visited. No linking word like “and” is needed."
     },
     "566": {
       "translation": [
@@ -3970,8 +3970,8 @@
     },
     "567": {
       "translation": [
-        "Call the last a shift if the first was intended.",
-        "Without that intention it corrects a slip."
+        "Call the last a change of mind if the speaker meant the first word.",
+        "If the first word slipped out unintentionally, the second sets it right."
       ],
       "sharh": "The distinction depends on what the speaker meant at the moment the first word was uttered."
     },
@@ -3991,8 +3991,8 @@
     },
     "570": {
       "translation": [
-        "or denotes a part or an included attribute,",
-        "as in “You, your gladness won people over.”"
+        "or names a part or something belonging to the person,",
+        "as in “You, or more exactly your gladness, won people over”."
       ],
       "sharh": "The joy is yours. That relation lets it replace “you” as the quality that attracts."
     },
@@ -4005,22 +4005,22 @@
     },
     "572": {
       "translation": [
-        "A verb can substitute for a verb, as in",
-        "“Whoever comes to us, seeks our help, will be helped.”"
+        "One verb may replace another, as in “Whoever",
+        "comes to us seeking our help will be helped”."
       ],
       "sharh": "The second verb refines the first and shares its jussive mood. The last verb gives the result."
     },
     "573": {
       "translation": [
-        "For a distant addressee, or one treated as distant, use ya,",
-        "ay, a, aya or haya."
+        "To call someone far away, or treated as far away, use ya,",
+        "ay, a long a (آ), aya or haya."
       ],
-      "sharh": "Distance can be literal or a matter of attention. The particles call the addressee towards the speaker."
+      "sharh": "Someone asleep or lost in thought may be right beside you. The long-distance calls also suit someone whose attention you need to catch."
     },
     "574": {
       "translation": [
-        "Hamza is for someone near, wa for lament,",
-        "or ya. Avoid other than wa if confusion threatens."
+        "A short opening a calls someone near. Use wa for a lament,",
+        "or ya. If it could be mistaken for an ordinary call, use wa alone."
       ],
       "sharh": "A lament can begin like a call. Wa identifies it unambiguously."
     },
@@ -4043,7 +4043,7 @@
         "Fix a simple definite vocative",
         "on the ending familiar from its nominative."
       ],
-      "sharh": "A dual keeps its nominative alif. “Simple” here concerns absence of a dependent, not singular number."
+      "sharh": "The call ya Zaydu, “Zayd”, has the u of the nominative. In ya Zaydani, “you two Zayds”, the name keeps the dual alif. Here “simple” means that the name has no complement attached to it."
     },
     "578": {
       "translation": [
@@ -4078,7 +4078,7 @@
         "If necessity gives nunation to a vocative otherwise due u,",
         "use either nominative or accusative."
       ],
-      "sharh": "Poetic nunation can accompany either the usual vocative vowel or the vowel of its underlying case position."
+      "sharh": "To fit the metre a poet may add a final n to the name he calls. The two possible endings then sound like -un and -an."
     },
     "583": {
       "translation": [
@@ -4096,8 +4096,8 @@
     },
     "585": {
       "translation": [
-        "Make the dependent of a u-vocative accusative if it is",
-        "in construct without al, as in “Zayd, man of resource”."
+        "When a name called with u has a following description in construct without al-,",
+        "put the description in the accusative, as in “Zayd, man of many resources!”"
       ],
       "sharh": "The epithet contains dhu, “possessor”. Its accusative dha makes the vocative’s underlying position audible."
     },
@@ -4113,12 +4113,12 @@
         "If a coordinated noun bears al,",
         "both cases occur, with nominative preferred."
       ],
-      "sharh": "The article-bearing second name complicates the fresh-call analysis. The two endings reflect two available comparisons."
+      "sharh": "In the call “Zayd and al-Harith”, the second name keeps its article. Its last sound may be u or a. Ibn Malik prefers the u."
     },
     "588": {
       "translation": [
-        "After ayyuha a word with al serves as its description",
-        "and must follow in the nominative."
+        "After ayyuha, the noun with al- describes whom you mean.",
+        "Those versed in grammar require it to be nominative."
       ],
       "sharh": "The noun after ayyuha supplies the identification left open by the bare “you”."
     },
@@ -4134,7 +4134,7 @@
         "A demonstrative resembles ayy in its description",
         "when omitting the description would lose the identification."
       ],
-      "sharh": "If pointing alone cannot identify the addressee, the accompanying noun becomes essential."
+      "sharh": "Pointing and calling out “you there” can leave doubt about whom you mean. If you need to add “the man” to identify the listener, that description follows the rule for the word after ayyuha."
     },
     "591": {
       "translation": [
@@ -4145,15 +4145,15 @@
     },
     "592": {
       "translation": [
-        "For a sound vocative possessed by my ya, use the forms",
-        "abdi, abdi with retained ya, abda, abda with alif, or abdiya."
+        "For a sound-ended noun that means “my” when you call someone, use these forms,",
+        "as in عَبْدِ، عَبْدي، عَبْدَ، عَبْدا، عَبْدِيَ, all meaning “my servant!”"
       ],
-      "sharh": "The five forms of “my servant” differ in whether the possessive y or its replacement a survives and which vowel marks its loss."
+      "sharh": "The first two end in short i and long i. The next two end in short a and long a. In the fifth you can hear the y itself before the final a."
     },
     "593": {
       "translation": [
-        "Use a or i and normally omit my ya",
-        "in “son of my mother” and “son of my uncle”."
+        "A short a or i can remain when the y of “my” drops, as it normally does",
+        "in “son of my mother!” and “son of my uncle!”"
       ],
       "sharh": "The missing “my” belongs to mother or uncle. The preceding “son of” remains a normal construct."
     },
@@ -4162,19 +4162,19 @@
         "In address abati and ummati occur.",
         "Use i or a. The ta replaces my ya."
       ],
-      "sharh": "The final t has a special possessive history in these family calls."
+      "sharh": "The calls ya abati, “my father”, and ya ummati, “my mother”, use t where other nouns have the y of “my”. The t itself can take short i or short a."
     },
     "595": {
       "translation": [
-        "Ful is among forms reserved for direct address,",
-        "as are lu'man and nawman. Productive too is"
+        "Ful, “you there”, belongs to the words used only in a call,",
+        "as do “you mean fellow” and “sleepyhead”. Speakers can also form"
       ],
-      "sharh": "The special words address “so-and-so”, a mean fellow and a sleepyhead. They are not ordinary descriptive plurals."
+      "sharh": "These are words you call somebody to their face. The poem next turns from the individual words to a pattern speakers can use for other words."
     },
     "596": {
       "translation": [
-        "the feminine insult pattern ya khabathi.",
-        "Commands from triliteral verbs likewise follow it."
+        "a word of reproach to a woman on the pattern of ya khabathi, “you wretch”.",
+        "A three-letter verb can also give a command on this pattern."
       ],
       "sharh": "The same fixed vowel pattern can form a feminine term of abuse or a command such as “Come down”."
     },
@@ -4187,15 +4187,15 @@
     },
     "598": {
       "translation": [
-        "When calling for help, give the person appealed to genitive",
-        "after open la, as in “O help, chosen one!”"
+        "When calling on someone for help, put their name in the genitive",
+        "after la- with short a, as in “Chosen one, help!”"
       ],
-      "sharh": "The person called on to help and the person needing help take different vowels on their lams."
+      "sharh": "Ya la-Zaydin li-Amrin calls on Zayd to help Amr. The la- with a marks the person asked for help. The li- with i marks the person who needs it."
     },
     "599": {
       "translation": [
-        "Repeat the open vowel on a coordinate if you repeat ya.",
-        "In other cases use i."
+        "Keep the a for a second helper if you repeat ya.",
+        "Otherwise use i."
       ],
       "sharh": "Repeating the call restarts its special open lam. Without that restart the second lam has i."
     },
@@ -4208,8 +4208,8 @@
     },
     "601": {
       "translation": [
-        "Give a lamented person the treatment of a vocative.",
-        "Do not lament an indefinite or a vague expression."
+        "Give a person or thing you lament the treatment of a vocative.",
+        "An indefinite or unidentified person cannot be the object of this cry."
       ],
       "sharh": "The cry needs a recognisable object of grief. An unidentified “someone” fails that purpose."
     },
@@ -4225,7 +4225,7 @@
         "Join the end of a lamented name to alif.",
         "Remove a preceding alif identical to it."
       ],
-      "sharh": "The long vowel carries the cry. Two long a vowels do not stand back to back."
+      "sharh": "In wa Zaydah the long a carries the cry. When the name itself already ends in a long a, only one such vowel is heard."
     },
     "604": {
       "translation": [
@@ -4243,8 +4243,8 @@
     },
     "606": {
       "translation": [
-        "In pause add a ha of silence if you wish.",
-        "You may also dispense with both length and ha."
+        "When you pause you may add a final h.",
+        "You may also leave out both the long vowel and the h."
       ],
       "sharh": "The h heard at the end of the cry is a pause marker. Its presence does not change who is lamented."
     },
@@ -4257,8 +4257,8 @@
     },
     "608": {
       "translation": [
-        "For affectionate shortening remove the vocative’s last letter,",
-        "as when one calls Su'ad “Su'a”."
+        "To shorten a name in a call, remove its last letter,",
+        "as when Su'ad is called “Su'a!”"
       ],
       "sharh": "The shortened call still identifies Su'ad. Arabic grammar treats this familiar form of address by explicit rules."
     },
@@ -4285,15 +4285,15 @@
     },
     "612": {
       "translation": [
-        "Along with the last letter remove its predecessor",
-        "if it is an added, vowelless weak letter completing"
+        "Along with the last letter, remove the one just before it",
+        "if that letter is an added, vowelless weak letter in position"
       ],
       "sharh": "A long added vowel immediately before the final consonant can be shortened away with it."
     },
     "613": {
       "translation": [
-        "four letters or more. There is dispute over",
-        "waw and ya preceded by a."
+        "four or later. Grammarians disagree",
+        "about a w or y that follows a short a."
       ],
       "sharh": "The disputed sequences are aw and ay. They are diphthongs rather than the long vowels u and i."
     },
@@ -4309,14 +4309,14 @@
         "If you still intend what you dropped,",
         "keep the surviving letters as they originally sounded."
       ],
-      "sharh": "The speaker treats the lost ending as still mentally present. The preceding vowel survives."
+      "sharh": "In Harith, the r already has a short i. If you still have the missing th in mind when you call him, the r keeps that vowel, «يا حارِ». The next verse gives the alternative."
     },
     "616": {
       "translation": [
         "If no missing element is understood, treat what remains",
         "as though the name had originally ended there."
       ],
-      "sharh": "When Harith is shortened on this analysis, r becomes the end of the name. In ya Haru, “O Harith”, it takes the u of an ordinary personal name in direct address."
+      "sharh": "If the shortened name is complete in its own right, the r is its last letter. In «يا حارُ», a call to Harith, it takes the short u usual for a personal name in direct address."
     },
     "617": {
       "translation": [
@@ -4341,8 +4341,8 @@
     },
     "620": {
       "translation": [
-        "Specification resembles a call without ya,",
-        "as in “Hope in me, me the young man.”"
+        "This way of saying exactly whom you mean resembles a call without ya,",
+        "as in “Look to me”, followed by “me, the young man”."
       ],
       "sharh": "The speaker identifies himself more closely. He is not turning to a second person to summon him."
     },
@@ -4351,12 +4351,12 @@
         "The article-bearing noun can follow without ayy,",
         "as in “We Arabs are the most generous givers.”"
       ],
-      "sharh": "“Arabs” specifies the scope of “we”. The superlative that follows is the predicate."
+      "sharh": "The speaker first says “we”, then names his own group, “the Arabs”, before making the claim about generosity. The word for “Arabs” takes the accusative."
     },
     "622": {
       "translation": [
-        "“Beware evil” and similar warnings take accusative",
-        "through a warning verb which must remain hidden."
+        "In iyyaka wa-l-sharra, “beware of evil”, and similar warnings,",
+        "the speaker puts the words in the accusative through a verb that must stay unspoken."
       ],
       "sharh": "The accusative pronoun identifies the person warned. The danger follows it."
     },
@@ -4376,8 +4376,8 @@
     },
     "625": {
       "translation": [
-        "Iyyaya is exceptional and iyyahu more so.",
-        "Whoever treats them as regular has left the proper course."
+        "A warning with “me” is exceptional, and one with “him” rarer still.",
+        "Someone who makes these a general rule strays from the mark."
       ],
       "sharh": "A warning normally addresses “you”. The recorded first- and third-person counterparts do not form a productive series."
     },
@@ -4386,12 +4386,12 @@
         "Treat the thing urged upon someone like a danger",
         "expressed without iyya, in all the details given."
       ],
-      "sharh": "The missing command changes from “avoid” to “keep to”. The syntax of repetition and coordination carries over."
+      "sharh": "“The truth, the truth” urges someone to keep to it. “The lion, the lion” warns someone away. In both, the repeated noun is enough to convey the unspoken command."
     },
     "627": {
       "translation": [
-        "What stands in for a verb, such as shattana and sah,",
-        "is a verb-noun. So are awwah and mah."
+        "A word that stands in for a verb, like shattana, “how far apart”, or sah, “hush”,",
+        "is called a verb-noun. So are awwah, “ow”, and mah, “stop”."
       ],
       "sharh": "The class spans “how far apart”, “hush”, an expression of pain and “stop”. These are fixed words with verbal force."
     },
@@ -4407,7 +4407,7 @@
         "Among the names of verbs is alayka,",
         "and similarly dunaka and ilayka."
       ],
-      "sharh": "Expressions originally involving “on”, “before” or “to” have conventional directive uses."
+      "sharh": "Alayka can tell someone to keep to something, dunaka to take it, and ilayka to move away. Each whole expression can do the work of a command."
     },
     "630": {
       "translation": [
@@ -4428,12 +4428,12 @@
         "Treat a nunated verb-noun as indefinite.",
         "One without nunation is plainly definite."
       ],
-      "sharh": "The final n can broaden the scope of “hush” from the present talk to speech in general."
+      "sharh": "Sah (صَهْ) tells someone to stop the talk already under way. Sahin (صَهٍ), with a final n, calls for silence about anything at all."
     },
     "633": {
       "translation": [
-        "A verb-noun-like expression addressed to something non-rational",
-        "is classed as a sound word,"
+        "A call addressed to a creature without speech",
+        "and resembling a command word is classed as a sound word,"
       ],
       "sharh": "A call used to urge an animal can function much like an imperative while belonging to the sound-word class."
     },
@@ -4449,7 +4449,7 @@
         "A verb takes emphasis through two nuns, illustrated",
         "by those in “Do go!” and “Do aim at those two!”"
       ],
-      "sharh": "The poem demonstrates both endings as it names them. The object “those two” refers to the two kinds of n."
+      "sharh": "Idhhabanna, “do go”, has the heavy, doubled n. In iqsidanhuma, “do keep those two in mind”, a single n comes before “those two”. The two things meant are the endings themselves."
     },
     "636": {
       "translation": [
@@ -4463,7 +4463,7 @@
         "or an affirmative future verb answering an oath.",
         "Its use is rarer after ma, lam and la,"
       ],
-      "sharh": "A sworn promise about future action strongly invites emphasis. Some particles provide only occasional examples."
+      "sharh": "Wallahi la-af'alanna means “By God, I will do it”. It is a statement about the future made under oath. The doubled n gives the promise emphasis."
     },
     "638": {
       "translation": [
@@ -4477,7 +4477,7 @@
         "Before a weak-letter subject pronoun give the ending",
         "the corresponding short vowel already known."
       ],
-      "sharh": "Number or gender already represented by a suffix affects the sound immediately preceding emphatic n."
+      "sharh": "The dual alif goes with a short a before it, the plural waw with u, and the feminine addressee’s ya with i. Those sounds matter when the emphatic n is added."
     },
     "640": {
       "translation": [
@@ -4516,8 +4516,8 @@
     },
     "645": {
       "translation": [
-        "Insert an alif before it when emphasising",
-        "a verb assigned to the women’s nun."
+        "Insert an alif before the emphatic n when the verb",
+        "already has the n meaning “they”, a group of women."
       ],
       "sharh": "The two nuns have different jobs, subject and emphasis. The separating alif keeps them apart."
     },
@@ -4537,17 +4537,17 @@
     },
     "648": {
       "translation": [
-        "After a replace it with alif",
-        "in pause, as qifan becomes qifa."
+        "After short a, change the light n to alif",
+        "when you pause, as in qifan becoming qifa."
       ],
-      "sharh": "The final long a represents a light emphatic n in pause. The command can still address one person."
+      "sharh": "In «قِفَنْ», “do stop”, the last sound before a pause can become a long a, «قِفا». The person being told to stop can still be a single listener."
     },
     "649": {
       "translation": [
         "Full declension is a nunation showing",
         "a noun’s more firmly established nominal status."
       ],
-      "sharh": "The final n distinguishes fully declinable nouns from diptotes. Other types of final n have different functions."
+      "sharh": "Compare «بِرَجُلٍ», “by a man”, with «بِأَحْمَدَ», “by Ahmad”. The first noun ends in -in. The name ends in a short a with no final n."
     },
     "650": {
       "translation": [
@@ -4561,7 +4561,7 @@
         "as do the extra alif and nun of fa'lan in an adjective",
         "whose feminine does not end in ta."
       ],
-      "sharh": "The contrast with feminine atsha identifies the relevant adjective class."
+      "sharh": "Atshan (عطشان), “thirsty”, has the feminine form عطشى. Its feminine ends in a long a, so the masculine adjective meets the condition in this verse."
     },
     "652": {
       "translation": [
@@ -4607,17 +4607,17 @@
     },
     "658": {
       "translation": [
-        "For a plural resembling mafa'il",
-        "or mafa'il with long i, ensure it lacks full declension."
+        "Withhold full declension from a plural shaped like مَفاعِل",
+        "or مَفاعيل."
       ],
-      "sharh": "The position and number of consonants after the plural alif identify these two classes."
+      "sharh": "Compare مساجد, “mosques”, with مصابيح, “lamps”. In the first plural the vowel after j is short. In the second a written ya marks the long i before the final consonant."
     },
     "659": {
       "translation": [
         "Treat a weak-final plural of that kind, like jawari,",
         "in nominative and genitive like sari,"
       ],
-      "sharh": "A final n can therefore be heard on a diptote. It compensates for the missing y."
+      "sharh": "In «هذه جوارٍ», “these are maidens”, the final ya of «الجواري» drops out. The n in jawarin stands in for that missing letter. It can be heard in both the nominative and genitive."
     },
     "660": {
       "translation": [
@@ -4666,7 +4666,7 @@
         "Where neither earlier masculine use nor foreign origin applies,",
         "as with Hind, both are possible. Diptote is preferable."
       ],
-      "sharh": "The short shape and quiet middle consonant give Hind a second possible treatment."
+      "sharh": "The name Hind (هِنْد) has three letters, with no vowel on its middle consonant. Both «بهندَ» and «بهندٍ» are possible. Ibn Malik prefers the first."
     },
     "667": {
       "translation": [
@@ -4764,7 +4764,7 @@
         "Idhan makes a future verb subjunctive",
         "when it opens the response and the verb follows directly,"
       ],
-      "sharh": "The reply promises a consequence. Initial position and future reference give idhan its subjunctive force."
+      "sharh": "One person says «سأزورك», “I will visit you”. The other answers «إذن أكرمَك», “Then I will honour you”. The short a before the suffix marks the subjunctive in the reply."
     },
     "681": {
       "translation": [
@@ -4778,7 +4778,7 @@
         "Between a prepositional lam and negative la",
         "show subjunctive an. In the absence"
       ],
-      "sharh": "The fused spelling li'alla still reflects three components, including an."
+      "sharh": "In «لِئَلّا يذهبَ», “so that he does not go”, three words run together: li-, an and la. The n blends into the following l. The written doubled l lets you see where it happened."
     },
     "683": {
       "translation": [
@@ -4813,7 +4813,7 @@
         "After fa answering pure negation or a genuine request,",
         "an obligatorily unspoken an assigns subjunctive."
       ],
-      "sharh": "The second action is a consequence. This reading distinguishes the subjunctive from straightforward coordination."
+      "sharh": "In «لا تهملْ فتندمَ», “Do not neglect it and live to regret it”, regret would follow from the neglect. The second verb ends in a because it gives that consequence."
     },
     "688": {
       "translation": [
@@ -4834,7 +4834,7 @@
         "For jussive after a prohibition you must be able",
         "to insert “if” before “not” without changing the sense."
       ],
-      "sharh": "Safety follows staying away from the lion. The paraphrase tests whether prohibition and result really fit."
+      "sharh": "«لا تَدْنُ من الأسد تسلَمْ» means “Stay away from the lion and you will be safe”. It passes the test because “if you stay away, you will be safe” preserves the sense."
     },
     "691": {
       "translation": [
@@ -4869,7 +4869,7 @@
         "Use prohibitive la and directive lam for jussive",
         "on the verb, likewise lam and lamma."
       ],
-      "sharh": "A command and a prohibition look forward. Lam and lamma instead negate an imperfect with past reference."
+      "sharh": "Prohibitive «لا تكتبْ» means “do not write”, and «لِيكتبْ» means “let him write”. «لم يكتبْ» says he did not write. «لمّا يكتبْ» says he has not written yet. All four leave the last consonant without a vowel."
     },
     "696": {
       "translation": [
@@ -4880,10 +4880,10 @@
     },
     "697": {
       "translation": [
-        "also haythuma and anna. Idhma is a particle",
-        "like in. The remaining tools are nouns."
+        "and haythuma and anna. Idhma and in are particles.",
+        "The other conditional words are nouns."
       ],
-      "sharh": "In merely introduces the condition. Where and whoever also contribute content within the conditional clause."
+      "sharh": "«إنْ» simply opens a condition. «أينَ» also supplies a place, and «مَن» can name the person whose action the result depends on."
     },
     "698": {
       "translation": [
@@ -4911,7 +4911,7 @@
         "Require fa on a result which, if used",
         "as a condition after in or its like, would not work,"
       ],
-      "sharh": "An imperative can be the consequence of a condition but cannot itself be the conditional verb. Fa marks the link."
+      "sharh": "In «إنْ حضر فأكرِمْه», “If he comes, honour him”, the result is an order. Arabic puts fa before that order to link it to the condition."
     },
     "702": {
       "translation": [
@@ -4974,21 +4974,21 @@
         "Like in it is confined to a verbal construction,",
         "yet law may be followed by anna."
       ],
-      "sharh": "Law anna introduces an entire proposition after “if”. Its attestation qualifies the ordinary verb-first rule."
+      "sharh": "«لو» usually introduces a verb. In «لو أنّ», the speaker instead gives a whole proposition after anna, with a subject and something said about it."
     },
     "711": {
       "translation": [
         "An imperfect following it is shifted",
         "to past reference, as in “Had he kept faith, it would have sufficed.”"
       ],
-      "sharh": "The verb form remains imperfect on the page. Its temporal reading comes from the counterfactual construction."
+      "sharh": "In «لو يفي كفى», yafi is the form normally used for “he keeps his word”. Here law places the keeping of the promise in the past: “Had he kept his word, it would have sufficed.”"
     },
     "712": {
       "translation": [
         "Amma stands for “whatever the case may be”. Fa",
         "normally must precede what follows the intervening term."
       ],
-      "sharh": "“As for Zayd, he is present” singles out a topic. Fa resumes the sentence after that topic."
+      "sharh": "In «أمّا زيدٌ فقائمٌ», “As for Zayd, he is standing”, Zayd comes between amma and fa. The part after fa says what is true of him."
     },
     "713": {
       "translation": [
@@ -5002,14 +5002,14 @@
         "Lawla and lawma require a nominal opening",
         "when existence prevents the result,"
       ],
-      "sharh": "“But for Zayd” makes his presence the obstacle to the threatened event."
+      "sharh": "«لولا زيدٌ لهلكنا» means “But for Zayd, we would have perished”. His presence is understood after his name. It is what prevents the outcome."
     },
     "715": {
       "translation": [
         "and both can urge action, as can halla,",
         "alla and ala. Follow these particles with a verb."
       ],
-      "sharh": "“Why not visit?” urges an action. The clause type and context distinguish it from “but for”."
+      "sharh": "«لولا تزورنا» means “Why don’t you visit us?” Lawla followed by a verb urges a visit. In the preceding verse, lawla followed by a noun introduced the reason something did not happen."
     },
     "716": {
       "translation": [
@@ -5020,10 +5020,10 @@
     },
     "717": {
       "translation": [
-        "What you are asked to predicate of alladhi becomes a predicate",
-        "of alladhi placed first as subject."
+        "The term you are asked to single out with «الذي» becomes its predicate.",
+        "Put «الذي» first as the subject."
       ],
-      "sharh": "The traditional exercise resembles an English cleft, “The one whom … is Zayd”. The chosen term moves to the end."
+      "sharh": "Start with “I struck Zayd”. To single out Zayd, say “The one I struck is Zayd”. The Arabic name changes from the object of “struck” to the predicate at the end."
     },
     "718": {
       "translation": [
@@ -5037,7 +5037,7 @@
         "as in “The one I struck is Zayd”.",
         "The starting point was “I struck Zayd”. Observe the derivation."
       ],
-      "sharh": "The new nominative belongs to the outer sentence. The suffix inside “I struck him” preserves the object relation."
+      "sharh": "In «ضربتُ زيداً», Zayd is the object. In «الذي ضربتُه زيدٌ», the small هُ now means “him” inside the relative clause, and the nominative ending on Zayd marks his new place in the outer sentence."
     },
     "720": {
       "translation": [
@@ -5072,7 +5072,7 @@
         "if a suitable relative complement can be formed from it,",
         "as waq is formed from “God protected the hero”."
       ],
-      "sharh": "The participle “protector” makes the conversion possible in this example."
+      "sharh": "«وقى اللهُ البطلَ» means “God protected the hero”. From «وقى», “protected”, Arabic forms «واقٍ», “one who protects”. It is this participle that can take the relative article al-."
     },
     "725": {
       "translation": [
@@ -5093,7 +5093,7 @@
         "and remove it for the opposite gender. Put the counted term",
         "in the genitive plural, usually a plural of small number."
       ],
-      "sharh": "The noun after three to ten is a genitive plural. The numeral shows the familiar reversal of gender marking."
+      "sharh": "Compare «ثلاثة أقلام», “three pens”, with «ثلاث نساء», “three women”. In both, the noun counted is plural. The ending of the numeral changes with the gender of its singular."
     },
     "728": {
       "translation": [
@@ -5128,14 +5128,14 @@
         "and for three through nine and what lies between retain",
         "when compounded the gender rule already given."
       ],
-      "sharh": "Within thirteen the two components make opposite gender choices."
+      "sharh": "Listen to the two parts of “thirteen”: «ثلاثة عشر رجلاً» counts men, and «ثلاث عشرة امرأةً» counts women. The ending with t moves from the first part to the second."
     },
     "733": {
       "translation": [
-        "Put ithnatay before ash­rata and",
-        "ithnay before ashara for feminine and masculine respectively."
+        "Put «اثنتَي» before «عشرةَ» and «اثنَي» before «عشرَ»",
+        "when counting females and males respectively."
       ],
-      "sharh": "Both parts of twelve agree with the counted noun. The form of “two” also reflects case."
+      "sharh": "These are the accusative and genitive forms of twelve. The initial part changes to «اثنتا» or «اثنا» in the nominative."
     },
     "734": {
       "translation": [
@@ -5191,7 +5191,7 @@
         "If you mean making the smaller number equal",
         "to the higher, give it the syntax of “one who makes”."
       ],
-      "sharh": "Here the newcomer increases the count. That active sense supports participial government."
+      "sharh": "In «ثالثُ ثلاثةٍ», a person is already one of three. In «ثالثُ اثنينِ», the person joins two others and brings their number to three."
     },
     "742": {
       "translation": [
@@ -5233,14 +5233,14 @@
         "Allow genitive through an implicit min",
         "if an overt preposition precedes kam."
       ],
-      "sharh": "The overt preposition governs “how many”. An implicit min accounts for the separate genitive on “dirham”."
+      "sharh": "After bi-, both «بكم درهماً» and «بكم درهمٍ» can mean “for how many dirhams”. In the second version the word for dirham has a genitive ending. Ibn Malik accounts for it by an understood min."
     },
     "748": {
       "translation": [
-        "Use kam declaratively like ten",
-        "or a hundred, as in “how many men” or “how many a time”."
+        "Use kam in a statement as you would ten",
+        "or a hundred, as in “many men” or “many a woman”."
       ],
-      "sharh": "Declarative kam marvels at abundance. Its complement can resemble the plural after ten or the singular after a hundred."
+      "sharh": "«كم رجالٍ» uses a plural, like “ten men”. «كم مَرَةٍ» uses a singular, like “a hundred women”. Both expressions say there are many."
     },
     "749": {
       "translation": [
@@ -5261,7 +5261,7 @@
         "At a pause man too echoes an indefinite noun.",
         "Give its n the corresponding vowel and lengthen it."
       ],
-      "sharh": "At the end of an echo question, “who?” can preserve the case just heard. Its long u, a or i points back to a nominative, accusative or genitive noun."
+      "sharh": "At the end of the question, the long vowel in «مَنو» echoes «رجلٌ», the one in «مَنا» echoes «رجلاً», and the one in «مَني» echoes «رجلٍ». Each can be translated as “Who?”"
     },
     "752": {
       "translation": [
@@ -5282,7 +5282,7 @@
         "Giving it a is rare. Attach the feminine plural ending",
         "to man after “This man is fond of women.”"
       ],
-      "sharh": "A short a before the dual t is a rarer pronunciation. When the noun being echoed denotes several women, the question takes the ending -at."
+      "sharh": "«مَنْتان» is the ordinary dual when the question refers to two women. A short a on the n is rare. When the speaker instead hears «نسوة», “women”, the plural echo is «مَناتْ»."
     },
     "755": {
       "translation": [
@@ -5303,7 +5303,7 @@
         "After man, repeat a proper name with its case",
         "if no conjunction introduces man."
       ],
-      "sharh": "A Hijazi speaker can echo “Zayd” with the very ending it had in the sentence just heard. Beginning the new question with “and” restores ordinary nominative case."
+      "sharh": "After «رأيت زيداً», “I saw Zayd”, a Hijazi speaker can ask «مَن زيداً؟», echoing the object ending. With an initial “and”, the new question is «ومَن زيدٌ؟»."
     },
     "758": {
       "translation": [
@@ -5317,7 +5317,7 @@
         "A pronoun reveals that hidden marker,",
         "as does its return in a diminutive."
       ],
-      "sharh": "The suffix meaning “her” or “it” reveals the gender of “shoulder”. In the diminutive of “hand” the feminine ending itself appears."
+      "sharh": "The suffix in «الكتف نهشتُها», “the shoulder, I bit it”, is the feminine «ها». A second test is the diminutive: «يد», “hand”, becomes «يُدَيّة», where the feminine ending is visible."
     },
     "760": {
       "translation": [
@@ -5342,10 +5342,10 @@
     },
     "763": {
       "translation": [
-        "The feminine alif comes short",
-        "or extended, as in the feminine of agharr."
+        "The feminine alif can stand alone or be followed by hamza,",
+        "as in the feminine of the word for bright-blazed."
       ],
-      "sharh": "Untha, “female”, ends in long a alone. Gharra', the feminine adjective for one with a bright blaze, ends in long a followed by a glottal stop."
+      "sharh": "«أُنثى», “female”, ends in a long a. «غَرّاء», describing a female with a bright blaze, ends in long a followed by a glottal stop."
     },
     "764": {
       "translation": [
@@ -5359,7 +5359,7 @@
         "and marata, and fa'la as a plural,",
         "an action noun or an adjective like shab'a."
       ],
-      "sharh": "The examples range from a manner of running to “those struck down”, a claim, and a woman who has eaten her fill. The same final letters can belong to different kinds of word."
+      "sharh": "«صرعى» is a plural, “those struck down”. «دعوى» names a claim, and «شبعى» describes a woman who has eaten her fill. Each ends in the same written ى."
     },
     "766": {
       "translation": [
@@ -5422,7 +5422,7 @@
         "If the sound form requires alif before its last letter,",
         "its weak counterpart regularly has the extended ending."
       ],
-      "sharh": "Ikram, “honouring”, ends in -am. The corresponding action noun for giving ends in -a', since its last root letter is weak."
+      "sharh": "Compare «إكرام», “honouring”, with «إعطاء», “giving”. Both have a long a before the last consonant. In the second noun that consonant is a glottal stop, written ء."
     },
     "775": {
       "translation": [
@@ -5436,14 +5436,14 @@
         "Where no model exists, learn the two endings from usage,",
         "as in hija and hidha'."
       ],
-      "sharh": "The words for intelligence and for a shoe illustrate two endings a learner must hear or look up. No regular sound-root counterpart settles them."
+      "sharh": "«الحِجا», “intelligence”, ends in long a. «الحِذاء», “the shoe”, ends with a glottal stop after that a. Each ending has to be learned with the word."
     },
     "777": {
       "translation": [
         "Poetic necessity allows shortening an extended noun by common consent.",
         "Extending a short one is disputed."
       ],
-      "sharh": "The poet has just shortened hidha', “shoe”, to fit his verse. Kufan and Basran grammarians disagree about the opposite licence of adding a final glottal stop."
+      "sharh": "The preceding verse itself shortens «الحذاء», “the shoe”, to «الحذا» to fit the metre. Grammarians agree that a poet can do this. They disagree about lengthening a word that normally ends at the alif."
     },
     "778": {
       "translation": [
@@ -5464,7 +5464,7 @@
         "Elsewhere turn the alif into w",
         "and follow it with the familiar dual ending."
       ],
-      "sharh": "The dual of “staff” restores w. An unknown third-letter origin with no evidence of a tilted vowel also takes w before the usual dual suffix."
+      "sharh": "Compare «فتى، فتيان», “youth, two youths”, with «عصا، عصوان», “staff, two staffs”. The same singular ending gives y in the first dual and w in the second."
     },
     "781": {
       "translation": [
@@ -5478,7 +5478,7 @@
         "use w or keep the hamza. Elsewhere preserve it.",
         "Confine exceptional forms to those attested."
       ],
-      "sharh": "A replacement or pattern-extending hamza admits either treatment. A root hamza in its own right survives. Isolated contrary forms supply no general rule."
+      "sharh": "For two cloaks, both «كساءان» and «كساوان» are recorded. The glottal stop in the singular replaces an older root letter, so it can be kept or turned into w in the dual."
     },
     "783": {
       "translation": [
@@ -5520,7 +5520,7 @@
         "After a first vowel other than a, leave the next letter still",
         "or lighten it with a. All three forms are reported."
       ],
-      "sharh": "The plural of “room” illustrates the three choices. The middle r can repeat u, carry no vowel or take the lighter a."
+      "sharh": "For “rooms”, the r can have each of three sounds: u in «غُرُفات», no vowel in «غُرْفات», or a in «غُرَفات». The singular is «غُرْفة»."
     },
     "789": {
       "translation": [
@@ -5541,7 +5541,7 @@
         "Af'ila, af'ul, then fi'la",
         "and af'al are plurals of small number."
       ],
-      "sharh": "These four broken plurals traditionally count three through ten. The examples mean weapons, small coins, youths and horses."
+      "sharh": "Pair each pattern with an example: «أسلحة» for arms, «أفلُس» for small coins, «فِتية» for youths, and «أفراس» for horses. These four patterns traditionally serve for counts from three to ten."
     },
     "792": {
       "translation": [
@@ -5583,7 +5583,7 @@
         "A masculine four-letter noun whose third letter marks length",
         "regularly has the plural af'ila."
       ],
-      "sharh": "The plurals of “loaf” and “pillar” both take af'ila. Their singulars have different long vowels in the same position."
+      "sharh": "A loaf, «رغيف», becomes «أرغفة», and a pillar, «عمود», becomes «أعمدة». The long vowels in the two singulars differ, but each occupies the third position and gives way to the same plural pattern."
     },
     "798": {
       "translation": [
@@ -5646,7 +5646,7 @@
         "Fu''al serves for adjectives of the fa'il and fa'ila types,",
         "as in a male or female reprover."
       ],
-      "sharh": "A man who reproves and a woman who reproves can both be included in udhdhal. The doubled middle consonant is part of the plural pattern."
+      "sharh": "Both «عاذل», a man who reproaches someone, and «عاذلة», a woman who does so, have the plural «عُذَّل». The double dh represents the doubled middle consonant."
     },
     "807": {
       "translation": [
@@ -5765,7 +5765,7 @@
         "The two plurals fa'ali and fa'ala serve",
         "“desert” and “maiden”. Follow the analogy."
       ],
-      "sharh": "Both “deserts” and “maidens” admit a plural ending in a weak y and another ending in long a. The two are alternatives for the same singular."
+      "sharh": "«صحارٍ» and «صحارى» both mean “deserts”. In the first form the final y is treated like the ending of «جوارٍ». The second ends in long a."
     },
     "824": {
       "translation": [
@@ -5786,7 +5786,7 @@
         "outside the classes already given. In a bare five-root noun",
         "regularly remove the last radical."
       ],
-      "sharh": "“Quince” has five root consonants. Its plural safarij makes room by dropping the last one."
+      "sharh": "«سَفَرْجَل», “quince”, has five root consonants. Its plural «سَفَارِج» keeps the first four. The final l of the singular disappears."
     },
     "827": {
       "translation": [
@@ -5821,7 +5821,7 @@
         "Drop y and preserve w when making plurals",
         "of forms like hayzabun. This choice is required."
       ],
-      "sharh": "The y near the start of hayzabun disappears. The w farther along survives in the form of a long i, allowing the plural to fit after just one deletion."
+      "sharh": "Compare singular «حيزبون» with plural «حزابين». The y near the beginning disappears. The w towards the end changes to the long i heard in the plural."
     },
     "832": {
       "translation": [
@@ -5839,17 +5839,17 @@
     },
     "834": {
       "translation": [
-        "Fu'ay'il and fu'ay'il with long final i serve longer words,",
-        "as when dirham becomes durayhim."
+        "For longer words use فُعَيْعِل or فُعَيْعِيل,",
+        "as when a dirham becomes a little dirham."
       ],
-      "sharh": "A little dirham is a durayhim. A word with space for a long vowel before the last consonant takes the longer pattern, as in the diminutive of “sparrow”."
+      "sharh": "«دِرهم» becomes «دُرَيْهِم». A sparrow, «عصفور», becomes «عُصَيْفِير», with a written ya for the longer i before the last consonant."
     },
     "835": {
       "translation": [
         "Use the means that yield the longest plural patterns",
         "to reach the diminutive patterns too."
       ],
-      "sharh": "The little quince loses the same final consonant as the plural “quinces”. The two formations impose related limits on length."
+      "sharh": "The word «سفرجل», “quince”, loses its final l twice: in «سفارج», “quinces”, and in «سُفَيْرِج», “a small quince”. The plural and the diminutive need the same space."
     },
     "836": {
       "translation": [
@@ -5926,7 +5926,7 @@
         "Restore a changed weak second letter to its origin.",
         "For qima say quwayma and you will be right."
       ],
-      "sharh": "A little value is quwayma. The w that has become long i in qima reappears in the diminutive."
+      "sharh": "The long i in «قِيمة», “value”, goes back to w. That w can be heard again in «قُوَيْمة», the diminutive."
     },
     "847": {
       "translation": [
@@ -5961,7 +5961,7 @@
         "Add feminine t in diminutives",
         "of unmarked three-letter feminines, such as sinn,"
       ],
-      "sharh": "Sinn, “tooth”, is grammatically feminine. A little tooth and a little house both display a feminine ending missing in their ordinary forms."
+      "sharh": "«سِنّ», “tooth”, becomes «سُنَيْنة», “a little tooth”. «دار», “house”, becomes «دُوَيْرة». Each diminutive shows the feminine ending that the everyday word lacks."
     },
     "852": {
       "translation": [
@@ -5989,14 +5989,14 @@
         "For affiliation add a doubled y as in kursiyy.",
         "Give the preceding letter i in every case."
       ],
-      "sharh": "The ending -iyy makes an adjective of origin or affiliation. Its sound is the doubled y already familiar from the word for a chair."
+      "sharh": "«مِصْر» gives «مِصْرِيّ», “Egyptian”. The r now has a short i and the adjective ends in doubled y. Ibn Malik compares the sound of that ending with the one in «كرسيّ», “chair”."
     },
     "856": {
       "translation": [
         "Remove an existing like ending and feminine t.",
         "Do not retain the feminine alif under the general rule."
       ],
-      "sharh": "A fresh affiliation suffix can replace an earlier matching ending. “Meccan” drops the t of Mecca. The feminine alif has further conditions in the next verse."
+      "sharh": "«مكّة», Mecca, gives «مَكِّيّ», “Meccan”. The final ة goes before the suffix -iyy is added. An existing doubled y of the same shape can likewise give way to the new suffix."
     },
     "857": {
       "translation": [
@@ -6087,7 +6087,7 @@
         "The hamza of an extended ending receives in affiliation",
         "the treatment it had in the dual."
       ],
-      "sharh": "The adjective “desert” has w where sahra' ends in a glottal stop. The same distinction between feminine, replacement and original hamza that governed the dual applies here."
+      "sharh": "«صحراء», “desert”, produces «صحراوان», “two deserts”, and «صحراويّ», “of the desert”. Both the dual and the adjective show a w where the singular had a glottal stop."
     },
     "870": {
       "translation": [
@@ -6154,10 +6154,10 @@
     },
     "879": {
       "translation": [
-        "Fa'il, fa''al and fa'il with short first a",
-        "can express affiliation without the added y."
+        "The patterns فاعِل, فَعّال and فَعِل",
+        "can take the place of the affiliation suffix."
       ],
-      "sharh": "An owner of dates, a worker in iron and a person with food illustrate three ways of expressing association through the stem itself."
+      "sharh": "«تامر» can mean a person with dates, «حدّاد» a worker in iron, and «طَعِم» a person with food. All three express a connection without adding -iyy."
     },
     "880": {
       "translation": [
@@ -6206,14 +6206,14 @@
         "For a vowelled ending other than feminine h,",
         "stop without the vowel or give a trace of it."
       ],
-      "sharh": "Rawm leaves a faint audible trace of the final vowel. A complete pause removes the vowel. The feminine h has only the latter treatment here."
+      "sharh": "Rawm leaves just enough of the last vowel for someone listening closely to hear it. The other option here is to stop on the bare consonant. A feminine h takes that silent ending."
     },
     "887": {
       "translation": [
         "Or indicate u with the lips. Or double the final consonant,",
         "if sound, other than hamza, and preceded"
       ],
-      "sharh": "A listener may see the lips round for a lost u while hearing no vowel. Another kind of pause strengthens the final consonant under the conditions continued below."
+      "sharh": "For ishmam, the speaker rounds the lips after stopping on the consonant. Someone watching can see that the missing vowel was u. The lip movement makes no sound. The verse then takes up doubling the last consonant."
     },
     "888": {
       "translation": [
@@ -6259,10 +6259,10 @@
     },
     "894": {
       "translation": [
-        "It is obligatory only for forms like i",
-        "or jussive ya'i. Observe their usage."
+        "The h is required only in a form like «عِ»",
+        "or the jussive «يَعِ». Follow the usage in both."
       ],
-      "sharh": "The imperative “take heed” has been reduced to a single root consonant. Its jussive has only a prefix in addition. Both need the h at a pause."
+      "sharh": "«عِ» means “take heed”. Only one root consonant survives. At a pause it becomes «عِهْ». In «لم يَعِهْ» the y is the verb prefix, and the same final h lets the short i be heard."
     },
     "895": {
       "translation": [
@@ -6318,7 +6318,7 @@
         "Likewise for the middle alif of a verb",
         "if its “I” form has i, as with khaf and din."
       ],
-      "sharh": "Attach the first-person ending to the past and listen to the vowel left at the front. “I feared” and “I submitted” both have i where the longer stem had a."
+      "sharh": "«خاف», “he feared”, gives «خِفتُ», “I feared”. «دان», “he submitted”, gives «دِنتُ», “I submitted”. The short i in each first-person form explains why the long a of the past may be inclined towards i."
     },
     "903": {
       "translation": [
@@ -6339,7 +6339,7 @@
         "an i. Count intervening h as no barrier.",
         "Someone tilting dirhamaka may do so."
       ],
-      "sharh": "In “your two dirhams”, the initial i can colour the dual alif farther along the word. The intervening h counts for little in the pronunciation."
+      "sharh": "In «دِرْهَماك», “your two dirhams”, the i is at the beginning and the long a belongs to the dual ending. The intervening h is light enough for the earlier vowel still to influence the later one."
     },
     "906": {
       "translation": [
@@ -6367,7 +6367,7 @@
         "A following r with i overcomes those blockers,",
         "as in “I do not shun a debtor.”"
       ],
-      "sharh": "The back consonant gh in “debtor” might otherwise block the change. The following ri has the stronger effect on the alif."
+      "sharh": "In «غارِماً», “a debtor”, the gh might ordinarily keep the long a open. Here the r immediately after that a carries i. This allows the vowel to incline towards i."
     },
     "910": {
       "translation": [
@@ -6381,7 +6381,7 @@
         "They sometimes tilt simply for harmony,",
         "as in imada and tala, “it followed”."
       ],
-      "sharh": "In paused imada, the second long a echoes the first. In “the moon when it follows her” the verb tala, from a w-root, can echo the neighbouring verse endings in Qur’an 91:2."
+      "sharh": "In paused imada, the second long a echoes the first. In “the moon when it follows her” the verb tala, from a w-root, can echo the neighbouring verse endings in Qur'an 91:2."
     },
     "912": {
       "translation": [
@@ -6430,7 +6430,7 @@
         "For the first two letters of a three-letter noun use a, u",
         "or i. Add a vowelless middle to exhaust the possibilities."
       ],
-      "sharh": "Three choices for the first consonant and four for the second yield twelve theoretical patterns. The final case vowel belongs to another calculation."
+      "sharh": "The first consonant can have a, i or u. The second can have any of those three or no vowel. That gives twelve possible combinations before the verse goes on to say which ones Arabic uses."
     },
     "919": {
       "translation": [
@@ -6486,7 +6486,7 @@
         "When weighing, match the radicals with f, ayn and l.",
         "Give an addition in its own sound."
       ],
-      "sharh": "Arabic represents the positions in a root with three conventional consonants. The long a added in darib occupies the same place in the template fa'il."
+      "sharh": "In «ضارب», “one who strikes”, the root letters ض ر ب occupy the three positions conventionally written ف ع ل. The added alif keeps its own place in the pattern «فاعل»."
     },
     "927": {
       "translation": [
@@ -6500,7 +6500,7 @@
         "If the addition doubles a radical,",
         "give it that radical’s symbol in the pattern."
       ],
-      "sharh": "In allama, “taught”, the doubled l is the middle root consonant. The pattern therefore doubles its middle symbol, ayn."
+      "sharh": "Compare «علِمَ», “he knew”, with «علَّمَ», “he taught”. The repeated letter is the middle one, so the pattern symbol in the middle is doubled as well: «فعَّل»."
     },
     "929": {
       "translation": [
@@ -6556,7 +6556,7 @@
         "H is added at a pause, as in limah and lam tarah,",
         "and l in familiar demonstratives."
       ],
-      "sharh": "The h in the two paused expressions helps the preceding short vowel remain audible. The l in “that” forms part of the sign of distance."
+      "sharh": "The h in «لِمَهْ», “why?”, lets a listener hear the short a before a pause. A different addition is the l in «ذلك» and «تلك», the masculine and feminine words for “that”."
     },
     "937": {
       "translation": [
@@ -6570,7 +6570,7 @@
         "The joining hamza comes first and sounds only",
         "when speech starts there, as in “make sure”."
       ],
-      "sharh": "The command istathbitu starts from a stem beginning with a consonant cluster. The joining vowel makes it pronounceable from silence and drops when another word leads into it."
+      "sharh": "From a standing start, «استثبِتوا», “make sure”, needs an initial i before st. When the same command follows wa-, the words run together as «واستثبِتوا» without a fresh glottal stop."
     },
     "939": {
       "translation": [
@@ -6591,7 +6591,7 @@
         "It is heard in ism, ist, ibn, ibnum,",
         "“two” and “a man”, with their feminine forms where applicable."
       ],
-      "sharh": "A small group of nouns has this initial vowel by tradition. Alongside “son”, “two” and “man” stand feminine forms such as “daughter”, “two women” and “woman”."
+      "sharh": "«ابن», “son”, is one of the few nouns with this opening sound. The list also includes «ابنة», “daughter”, and «امرؤ» and «امرأة», “a man” and “a woman”."
     },
     "942": {
       "translation": [
@@ -6612,14 +6612,14 @@
         "at the end after an added alif. In the active participle",
         "of a middle-weak verb follow the same practice."
       ],
-      "sharh": "The ends of “prayer” and “building” show the first environment. The middle glottal stop in “speaker” and “seller” corresponds to a weak consonant in the verb."
+      "sharh": "«دعاء», “prayer”, and «بناء», “building”, end in a glottal stop. It comes from w in the first family (يدعو) and y in the second (يبني). The same verse then moves to the middle of the participles «قائل» and «بائع»."
     },
     "945": {
       "translation": [
         "An added long vowel third in the singular",
         "appears as hamza in plurals like qala'id."
       ],
-      "sharh": "The singular “necklace” has a long vowel in its third position. In “necklaces” that position is represented by a glottal stop after the new plural alif."
+      "sharh": "Compare «قلادة», “a necklace”, with «قلائد», “necklaces”. The added long a of the singular gives a glottal stop, visible in ئ, immediately after the long a of the plural."
     },
     "946": {
       "translation": [
@@ -6675,7 +6675,7 @@
         "Turn alif into y after i",
         "or the diminutive y. Do likewise to w"
       ],
-      "sharh": "The long vowel in “lamp” becomes long i in “lamps”. In “little gazelle” it meets the diminutive y and the two merge."
+      "sharh": "The long a in «مِصباح», “lamp”, gives the long i in «مصابيح», “lamps”. In «غُزَيِّل», “little gazelle”, the changed letter meets the y of the diminutive and the two merge."
     },
     "954": {
       "translation": [
@@ -6745,21 +6745,21 @@
         "If y is the middle of an adjective in fu'la,",
         "two treatments are heard."
       ],
-      "sharh": "The feminine of “narrower” can preserve either its root y or the u of the pattern. The other sound changes to suit the one retained."
+      "sharh": "Both «الضِّيقَى» and «الضُّوقَى» are recorded for the feminine of “narrower”. The first keeps y and uses i before it. The second keeps u and changes the y to w."
     },
     "964": {
       "translation": [
         "In a fa'la noun a final-root y often gives w,",
         "as in taqwa. This replacement is usual."
       ],
-      "sharh": "The word for God-consciousness has w before its final a where related verbal forms show y. Ibn Malik qualifies the rule because some nouns retain y."
+      "sharh": "The w in «تقوى», “piety”, stands where «تقيتُ», “I guarded myself”, shows a y. Ibn Malik says this is usual for a noun of this shape, allowing for words that keep their y."
     },
     "965": {
       "translation": [
         "The opposite occurs in the feminine adjective fu'la.",
         "Quswa is a clear exception."
       ],
-      "sharh": "The feminine adjectives for nearer and higher show y in this position. The Hijazi form quswa, “farthest”, preserves w."
+      "sharh": "In «الدنيا» and «العليا», the feminine adjectives meaning nearer and higher, a y appears before the final alif. The Hijazi «القصوى», “the farthest”, keeps the w."
     },
     "966": {
       "translation": [
@@ -6773,14 +6773,14 @@
         "turn w into y and assimilate the two.",
         "Departures from this rule are exceptional."
       ],
-      "sharh": "Sayyid, “master”, and marmiyy, “thrown”, both have a doubled y. The old word daywan, “tomcat”, is one of the exceptions that keeps w."
+      "sharh": "In «سيّد», “master”, the original w belongs to the same family as «يسود». It has merged with y, giving the doubled y heard in the noun. «ضَيْوَن», an old word for a tomcat, keeps both sounds."
     },
     "968": {
       "translation": [
         "Replace an originally vowelled y or w with alif",
         "after an immediately preceding a,"
       ],
-      "sharh": "“He said” and “he sold” have long a where related nouns still show w and y. An originally present vowel on the weak consonant is part of the condition."
+      "sharh": "The w of «قَوْل», “speech”, is heard as long a in «قال», “he said”. The y of «بَيْع», “sale”, likewise gives the long a in «باع», “he sold”."
     },
     "969": {
       "translation": [
@@ -6829,7 +6829,7 @@
         "Before b turn a vowelless n into m,",
         "as in “dismiss whoever breaks with you”."
       ],
-      "sharh": "The n meets a b across the first word boundary and within the following command. In both places the lips prepare for b by producing an m-like nasal."
+      "sharh": "In «مَن بَتّ», n meets b where two words join. In «انبِذ», they meet inside one word. In both, the n is heard as a nasal made with the lips closed in readiness for b."
     },
     "976": {
       "translation": [
@@ -6854,17 +6854,17 @@
     },
     "979": {
       "translation": [
-        "Keep mif'al sound like mif'al with long a.",
-        "As for the alif of if'al and istif'al,"
+        "Keep مِفْعَل sound like مِفْعال.",
+        "As for the alif of إفعال and استفعال,"
       ],
-      "sharh": "The two patterns for a sewing implement retain the internal y. The second half turns from instrument nouns to the action nouns of two derived verbs."
+      "sharh": "«مِخْيَط» and «مِخْياط» both name a sewing implement. The internal y survives in each. Their difference is the long a in the second form."
     },
     "980": {
       "translation": [
         "remove it in this change and supply t in compensation.",
         "Transmission sometimes gives a form without t."
       ],
-      "sharh": "Iqama and istiqama end in a compensating feminine marker. The expression iqam al-salat, “the establishing of prayer”, illustrates an attested omission."
+      "sharh": "«أقام» gives «إقامة» and «استقام» gives «استقامة». The final ة in each noun compensates for the lost alif. «إقام الصلاة», “the establishing of prayer”, is a recorded form without that ending."
     },
     "981": {
       "translation": [
@@ -6896,45 +6896,45 @@
     },
     "985": {
       "translation": [
-        "Forms like nuyyam are common beside nuwwam.",
-        "Forms like nuyyam with long a are reported as exceptional."
+        "Beside نُوَّم one often hears نُيَّم.",
+        "The corresponding نُيّام with a long a is reported as rare."
       ],
-      "sharh": "Two plurals for sleepers differ just in the doubled consonant. With a long a after it the w normally remains, so the corresponding y form has a different status."
+      "sharh": "All these words mean “sleepers”. Short a after the doubled consonant allows a familiar y form. With a written alif, as in «نُوّام», the switch to y is rare."
     },
     "986": {
       "translation": [
         "Replace an initial weak radical in ifti'al with t.",
         "In hamza-root words of the i'takala class, substitution is rare."
       ],
-      "sharh": "The t in “be connected” replaces the w of its root and merges with the next t. The verb for eating exemplifies a hamza-root that keeps this distinction. An actual exceptional t occurs in ittazara, “put on a waist-wrapper”."
+      "sharh": "«اتّصل», “was connected”, belongs to the family of «وَصَلَ», “he joined”. The initial w of the root changes to t and merges with the t of the pattern. With an initial root hamza, this substitution is rare."
     },
     "987": {
       "translation": [
         "Turn the t of ifti'al into emphatic t after an emphatic.",
         "In iddana, izdad and iddakir it becomes d."
       ],
-      "sharh": "The t changes towards the consonant before it. After s in the emphatic series it gives the t heard in istabara, “was steadfast”. A preceding d, z or dh gives d, as in the command “increase”."
+      "sharh": "In «اصطبر», “he showed patience”, the emphatic ص draws the added t towards ط. In «ازدد», “increase”, the z is followed by d. The two examples show different outcomes for the same added letter."
     },
     "988": {
       "translation": [
         "In the imperative and imperfect of verbs like wa'ada",
         "drop the first radical. The same holds for forms like ida."
       ],
-      "sharh": "The w heard in the past “he promised” disappears in the imperfect and the command “promise”. The action noun ida has the same loss and adds a compensating t."
+      "sharh": "Listen for w in «وَعَدَ», “he promised”. It disappears in «يَعِدُ», “he promises”, and «عِدْ», “promise”. The related noun «عِدة» also loses w and has a compensating feminine ending."
     },
     "989": {
       "translation": [
         "The hamza of af'ala regularly disappears",
         "from the imperfect and both participles."
       ],
-      "sharh": "The initial glottal stop of “he honoured” is absent from “he honours”, “one who honours” and “one honoured”. The two participles still distinguish active and passive by their vowels."
+      "sharh": "«أكرم», “he honoured”, begins with a glottal stop. Its imperfect «يُكرِم» and its two participles «مُكرِم» and «مُكرَم» all lose that beginning. The participles distinguish “one who honours” from “one honoured” by i or a after r."
     },
     "990": {
       "translation": [
         "Zaltu and ziltu occur in place of zaliltu.",
         "Qirna for iqrirna, and qarna, are reported."
       ],
-      "sharh": "The doubled root of “I remained” permits two shorter pronunciations. The command to the Prophet’s wives to remain in their homes in Qur’an 33:33 illustrates the two readings with i or a."
+      "sharh": "The doubled root of “I remained” permits two shorter pronunciations. The command to the Prophet’s wives to remain in their homes in Qur'an 33:33 illustrates the two readings with i or a."
     },
     "991": {
       "translation": [
@@ -6969,7 +6969,7 @@
         "When a word begins with two t sounds, one may suffice,",
         "as in tabayyanu al-ibar, “the lessons become clear”."
       ],
-      "sharh": "The shorter verb has a single initial t where the uncontracted imperfect has two. The plural “lessons” supplies its subject."
+      "sharh": "«تَتَبَيَّنُ العِبَر» means “the lessons become clear”. In the shorter «تَبَيَّنُ العِبَر», one of the two initial t sounds is left out. The lessons are still the subject."
     },
     "996": {
       "translation": [
@@ -6983,7 +6983,7 @@
         "as in “I untied what you untied”. In the jussive",
         "and what resembles it, usage permits either choice."
       ],
-      "sharh": "The two personal endings in “I untied what you untied” require separation. A jussive or command ending permits either the expanded or the merged form."
+      "sharh": "The two l sounds remain separate in «حَلَلْتُ», “I untied”. With a command, both «اُحْلُلْ» and «حُلَّ» are possible. The same choice occurs with the jussive."
     },
     "998": {
       "translation": [
@@ -6997,14 +6997,14 @@
         "What I undertook to gather is now complete,",
         "verse embracing the greater part of the essentials."
       ],
-      "sharh": "Ibn Malik steps out of the succession of rules to speak of his own work. His claim concerns the greater part of what matters in the discipline."
+      "sharh": "After the last rule about doubled consonants, Ibn Malik speaks again in the first person. He says he has brought together most of the essential matters of the subject."
     },
     "1000": {
       "translation": [
         "It gathered the essence of the Kafiya,",
         "giving ample provision without want."
       ],
-      "sharh": "The Kafiya is Ibn Malik’s longer grammar in verse. Khulasa means “essence” as well as naming this epitome. Plenty and want give a second way of describing its economy."
+      "sharh": "Ibn Malik drew this shorter poem from his longer Kafiya. «الخلاصة» means its essence and is also the title of the shorter work. The words «غِنى» and «خصاصة» picture the reader amply provided for."
     },
     "1001": {
       "translation": [
@@ -7025,13 +7025,13 @@
     "1.1.4-5": {
       "word": "اِبنُ مالِكِ",
       "head": "اِبن مالِك",
-      "meaning": "Ibn Malik is the name by which the grammarian Muhammad ibn Abd Allah was known. He introduces himself in the third person."
+      "meaning": "Ibn Malik was the name by which the Andalusian grammarian Muhammad ibn Abd Allah was known."
     },
     "1.2.5": {
       "word": "مالِكِ",
       "head": "مالِك",
       "root": "م ل ك",
-      "meaning": "Owner or sovereign. The same sounds have just served as a personal name in the first half."
+      "meaning": "Master or owner, one with authority over something."
     },
     "5.2.3-4": {
       "word": "اِبنِ مُعطي",
@@ -7042,7 +7042,7 @@
       "word": "كَلامُنا",
       "head": "كَلام",
       "root": "ك ل م",
-      "meaning": "Kalam is a self-contained utterance. A command can qualify because its listener supplies the understood subject."
+      "meaning": "Kalam is a self-contained utterance, even when only one word is spoken. “Our” refers to the grammarians who use the term in this sense."
     },
     "8.1.3": {
       "word": "مُفيدٌ",
@@ -7066,7 +7066,7 @@
       "word": "كَلامٌ",
       "head": "كَلام",
       "root": "ك ل م",
-      "meaning": "Kalam is a self-contained utterance. A command can qualify because its listener supplies the understood subject."
+      "meaning": "Kalam is a complete utterance. The Arabic expression “word of sincerity” names the whole declaration “There is no god but God”."
     },
     "10.1.1": {
       "word": "بِالجَرِّ",
@@ -7084,13 +7084,13 @@
       "word": "وَمُسنَدٍ",
       "head": "مُسنَد",
       "root": "س ن د",
-      "meaning": "Here the sign of a noun is that something can be said about it. In qumtu, “I stood”, the action is ascribed to the suffix meaning “I”."
+      "meaning": "Musnad is what is said about a subject. In “Zayd is standing”, the word “standing” says something about Zayd. This identifies “Zayd” as a noun."
     },
     "12.2.2": {
       "word": "مُضارِعٌ",
       "head": "مُضارِع",
       "root": "ض ر ع",
-      "meaning": "Mudari' is the prefixed or imperfect verb form. Its time and mood depend on its surroundings."
+      "meaning": "Mudari' is the prefixed or imperfect verb form. It usually refers to the present or future. With lam it expresses a past negative."
     },
     "15.1.3": {
       "word": "مُعرَبٌ",
@@ -7390,7 +7390,7 @@
     "79.1.4": {
       "word": "عَلَم",
       "root": "ع ل م",
-      "meaning": "Alam means a proper name. The name itself identifies its bearer without an article or a pointing gesture."
+      "meaning": "Alam here means a name for a whole kind."
     },
     "80.1.3-4": {
       "word": "أُمُّ عِريَطٍ",
@@ -7410,12 +7410,6 @@
     "81.2.2": {
       "word": "فَجارِ",
       "meaning": "Fajari is a name for wickedness, paired with Barra for goodness. Its last consonant keeps its i."
-    },
-    "81.2.3": {
-      "word": "عَلَمٌ",
-      "head": "عَلَم",
-      "root": "ع ل م",
-      "meaning": "Alam means a proper name. The name itself identifies its bearer without an article or a pointing gesture."
     },
     "83.1.3": {
       "word": "لِلمُثَنّى",
@@ -7480,7 +7474,7 @@
     "104.2.1-2": {
       "word": "كَأَنتَ قاضٍ",
       "head": "أَنتَ قاضٍ",
-      "meaning": "“You are to decree.” The believers answer Pharaoh, “Decree what you will decree” in Qur’an 20:72. The object suffix on the participle is understood."
+      "meaning": "“You are to decree.” The believers answer Pharaoh, “Decree what you will decree” in Qur'an 20:72. The object suffix on the participle is understood."
     },
     "105.1.3": {
       "word": "جُرَّ",
@@ -8166,6 +8160,12 @@
       "root": "ن ص ب",
       "meaning": "Nasb is accusative case in a noun or subjunctive mood in an imperfect verb. Short final a is its basic sign."
     },
+    "273.2.6": {
+      "word": "يَدوا",
+      "head": "وَدَى",
+      "root": "و د ي",
+      "meaning": "To pay the compensation owed for a death. The long final u marks the people who pay."
+    },
     "278.1.2": {
       "word": "عامِلانِ",
       "head": "عامِل",
@@ -8227,7 +8227,7 @@
     "293.1.3-4": {
       "word": "كَإِمّا مَنّا",
       "head": "إِمّا مَنّاً",
-      "meaning": "“Either release as a favour.” Qur’an 47:4 gives two alternatives. The action noun here means releasing a captive without ransom."
+      "meaning": "“Either release as a favour.” Qur'an 47:4 gives two alternatives. The action noun here means releasing a captive without ransom."
     },
     "293.2.1": {
       "word": "عامِلُهُ",
@@ -8460,7 +8460,7 @@
     },
     "349.2.3-7": {
       "word": "لا تَعثَ في الَارضِ مُفسِدا",
-      "meaning": "“Do not work ruin in the land.” Ibn Malik turns Shu'ayb’s plural prohibition in Qur’an 11:85 into a command addressed to one person."
+      "meaning": "“Do not work ruin in the land.” Ibn Malik turns Shu'ayb’s plural prohibition in Qur'an 11:85 into a command addressed to one person."
     },
     "350.1.4": {
       "word": "فَمُضمَرُ",
@@ -8542,7 +8542,7 @@
     },
     "359.2.4-6": {
       "word": "مِلءُ الَارضِ ذَهَبا",
-      "meaning": "“An earthful of gold.” In Qur’an 3:91 the accusative “gold” states the substance that would fill the earth."
+      "meaning": "“An earthful of gold.” In Qur'an 3:91 the accusative “gold” states the substance that would fill the earth."
     },
     "360.1.1-2": {
       "word": "وَالفاعِلَ المَعنى",
@@ -9185,7 +9185,7 @@
     },
     "593.2.2-4": {
       "word": "يا اِبنَ أُمَّ",
-      "meaning": "“Son of my mother.” Aaron addresses Moses in Qur’an 20:94. The following “son of my uncle” is Ibn Malik’s parallel example."
+      "meaning": "“Son of my mother.” Aaron addresses Moses in Qur'an 20:94. The following “son of my uncle” is Ibn Malik’s parallel example."
     },
     "594.1.2": {
       "word": "النِّدا",
@@ -9478,7 +9478,7 @@
     },
     "665.1.6": {
       "word": "سَقَر",
-      "meaning": "Saqar is a name for Hell in Qur’an 74:26–27. Its middle consonant q carries a short a, a reason for this three-letter feminine name to have restricted endings."
+      "meaning": "Saqar is a name for Hell in Qur'an 74:26–27. Its middle consonant q carries a short a, a reason for this three-letter feminine name to have restricted endings."
     },
     "667.1.3": {
       "word": "وَالتَّعريفِ",
@@ -9815,6 +9815,11 @@
       "word": "حَرفَ جَرٍّ",
       "head": "حَرف جَرّ",
       "meaning": "The overt preposition before “how many”, such as b in bikam. An understood min after kam accounts for the genitive of the noun being counted."
+    },
+    "748.2.6": {
+      "word": "مَرَه",
+      "head": "مَرَة",
+      "meaning": "A form of the word for a woman. The glottal stop in mar'a drops out and its vowel moves to r. The final h is heard at a pause."
     },
     "749.2.1": {
       "word": "تَمييزُ",
@@ -10256,7 +10261,7 @@
       "word": "أَمالوا",
       "head": "أَمالَ",
       "root": "م ي ل",
-      "meaning": "They tilted the long a towards i. The verb tala in “the moon when it follows her” can match the endings of neighbouring verses in Qur’an 91:2."
+      "meaning": "They tilted the long a towards i. The verb tala in “the moon when it follows her” can match the endings of neighbouring verses in Qur'an 91:2."
     },
     "912.1.2": {
       "word": "تُمِل",
@@ -10579,7 +10584,7 @@
     "990.2.1-4": {
       "word": "وَقِرنَ في اِقرِرنَ وَقَرنَ",
       "head": "قِرنَ",
-      "meaning": "“Remain.” The command addresses the Prophet’s wives in Qur’an 33:33. The word is read with either i or a after q."
+      "meaning": "“Remain.” The command addresses the Prophet’s wives in Qur'an 33:33. The word is read with either i or a after q."
     },
     "991.2.2": {
       "word": "اِدغِم",

@@ -33,3 +33,11 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 8.2 · 66.74 s | «ايم يسيب» → «نايم يثيب», «اهيلا» → «اهيله» | Wider Cohere, Cohere recover the edited words. See the scored readings above. |
 | 9.2 · 75.78 s | «غراء» → «الضراء» | Cohere, Audar recover the edited words. |
 | 11.2 · 93.88 s | missing «يرقي به ما اسطاع الا ينزل» | Cohere gives «يرقي به ما استطاع الا ينزلا». Retained «يُرقى بِهِ ما اِسطاعَ أَلّا يَنزِلَ». |
+
+### Bilingual review, verses 1–12
+
+At 3 the companion answers «قال ائتمر» in the singular and speaks for his party. The Basran Hamasa II, p. 113 quotes 6–8 with the snake «أيم يسيب على كثيب», where Dar al-Qalam p. 163 gives the wind. At 11 «لو عاقل يرقى به» imagines the animal secure on a height. Lisan al-Arab XI, p. 465 explains «وبه سمي الوعل عاقلاً». At 12 the woman’s will, «نفس أبت», governs the outcome.
+
+[Scan n162](https://archive.org/details/3550pdf_202001/page/n162/mode/1up) · [Scan n163](https://archive.org/details/3550pdf_202001/page/n163/mode/1up) · [Basran Hamasa II, p. 113](https://shamela.ws/book/6901/396) · [Lisan al-Arab XI, p. 465](https://shamela.ws/book/1687/5643)
+
+At 8 the Basran Hamasa II, p. 113 has «أيم يسيب على كثيب». Dar al-Qalam p. 163 has «ريح تسفّ عن كثيب». The tap now gives both images and the translation follows the animal over the dune.

@@ -4,14 +4,14 @@
     "name": "Shawared commentary"
   },
   "title": "Leave off recalling the camps",
-  "intro": "In al-Hariri’s fiftieth maqama, al-Harith ibn Hammam finds his old companion Abu Zayd of Saruj living as a penitent. After a night of prayer, he hears Abu Zayd chanting these lines at dawn. The speaker abandons the familiar poetic opening at the beloved’s deserted camp, counts up his faults and finally asks forgiveness for himself. In Mishary Alafasy’s performance the short rajaz lines carry an inner rhyme back to the recurring rhyme consonant ع (ayn).",
+  "intro": "In al-Hariri’s fiftieth and final maqama, al-Harith ibn Hammam visits his old friend Abu Zayd of Saruj after his repentance. Abu Zayd shares his bread and oil with him, then spends the night in prayer. At dawn al-Harith hears him chant these lines. Abu Zayd turns from mourning the beloved’s deserted camp to mourning his own misspent years, and asks God to forgive him.",
   "abyat": {
     "1": {
       "translation": [
         "Leave off recalling the camps",
         "and the familiar spring encampment,"
       ],
-      "sharh": "The abandoned campsite is where an Arabic ode often begins its work of remembering. This speaker invokes the scene expressly to turn away from it."
+      "sharh": "Arabic odes often begin with a lover remembering an abandoned camp. Abu Zayd calls up that familiar scene only to turn away from it."
     },
     "2": {
       "translation": [
@@ -46,14 +46,14 @@
         "obeying some desire",
         "where you lay down to sleep?"
       ],
-      "sharh": "Desire gives the orders even in bed. Two near-synonyms linger over the place where private indulgence took hold."
+      "sharh": "Alone in bed, he let his desire tell him what to do."
     },
     "7": {
       "translation": [
         "How many steps did you hasten",
         "towards some disgrace of your own making,"
       ],
-      "sharh": "His feet supplied the urgency. What he hurried to do was also the source of his own disgrace."
+      "sharh": "He hurried of his own accord towards the very thing that would disgrace him."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "How often have you dared defy",
         "the Lord of the highest heavens,"
       ],
-      "sharh": "The brief suspension after “defy” delays the name of the one defied. The height of the heavens puts the offender’s presumption in perspective."
+      "sharh": "Having recalled the deeds, Abu Zayd names the one he dared to defy. The name comes only after the pause between the halves."
     },
     "10": {
       "translation": [
@@ -95,7 +95,7 @@
         "How often you raced to play",
         "and knowingly spoke a lie,"
       ],
-      "sharh": "His feet hurried him towards diversion. When it came to speaking, he knowingly chose words that were false."
+      "sharh": "His feet hurried him towards diversion. When he spoke, he knowingly chose words that were false."
     },
     "14": {
       "translation": [
@@ -109,14 +109,14 @@
         "Put on remorse next to your skin",
         "and pour out showers of blood"
       ],
-      "sharh": "The garment against bare skin makes repentance intimate. The image of rain falling in bursts turns tears into a downpour of blood."
+      "sharh": "Remorse is to stay as close as his undergarment. His tears are to fall like rain, in great showers of blood."
     },
     "16": {
       "translation": [
         "before your footing gives way,",
         "before the fall ends badly."
       ],
-      "sharh": "Repentance still has a time in which it can work. A slipping foot and a place of falling make the end of that time bodily and immediate."
+      "sharh": "He still has time to repent, before his footing gives way and his fall ends in death."
     },
     "17": {
       "translation": [
@@ -172,7 +172,7 @@
         "Obey, and be sincere.",
         "Listen to counsel and take it in."
       ],
-      "sharh": "Hearing is only the first step. The last command asks the soul to keep what it has heard available for use."
+      "sharh": "He asks his soul to obey sincerely and to remember the advice once the voice falls silent."
     },
     "25": {
       "translation": [
@@ -214,21 +214,21 @@
         "the watering place of earlier travellers",
         "and of the one who follows on their trail."
       ],
-      "sharh": "The grave is now a desert watering place approached by successive companies. The travellers change, but the stop on their route stays the same."
+      "sharh": "The grave is a watering place on a travellers’ route. Earlier generations have reached it, and those still travelling are making for the same water."
     },
     "31": {
       "translation": [
         "A house where one laid inside",
         "is folded in and given into its keeping,"
       ],
-      "sharh": "One form of the verb for entrusting follows another. The person laid in the grave passes wholly into its keeping."
+      "sharh": "The family has left the body in the grave’s keeping. The grave closes round it."
     },
     "32": {
       "translation": [
         "after all that open space and room,",
         "within the length of three cubits."
       ],
-      "sharh": "A measure taken from the human forearm fixes a limit to the burial space. It makes the contrast with a lifetime of free movement palpable."
+      "sharh": "A man who once had open country to move through now takes up just three cubits."
     },
     "33": {
       "translation": [
@@ -240,9 +240,9 @@
     "34": {
       "translation": [
         "a man in need or one who holds",
-        "a kingdom like a Tubba’s."
+        "a kingdom like Tubba’s."
       ],
-      "sharh": "At one end stands someone unable to pay his way, at the other a sovereign of ancient Yemen. Both occupy the space just measured."
+      "sharh": "The pauper and the ruler of a great kingdom get the same three cubits of earth."
     },
     "35": {
       "translation": [
@@ -256,7 +256,7 @@
         "the originator and the imitator,",
         "the one who governed and the one governed."
       ],
-      "sharh": "Models and their followers stand together. The last pair brings shepherd and tended flock into the vocabulary of human authority."
+      "sharh": "Whoever set the example and whoever followed it must both appear, as must rulers and their subjects."
     },
     "37": {
       "translation": [
@@ -270,7 +270,7 @@
         "a ruinous reckoning",
         "and the terror of the day of dread."
       ],
-      "sharh": "These are the dangers from which the preceding verse holds out deliverance. The passage moves from the account each person faces to the fear of the whole assembly."
+      "sharh": "The servant has been spared both the reckoning that could ruin him and the terror of that day."
     },
     "39": {
       "translation": [
@@ -368,19 +368,7 @@
       "word": "الشَّنِعِ",
       "head": "شَنِع",
       "root": "ش ن ع",
-      "meaning": "Disgraceful or offensive. The singer draws the word out. Both editions give the short adjective."
-    },
-    "5.2.1": {
-      "word": "مَآثِماً",
-      "head": "مَآثِم",
-      "root": "أ ث م",
-      "meaning": "Sins for which someone may be called to account."
-    },
-    "6.2.2": {
-      "word": "مَرقَدٍ",
-      "head": "مَرقَد",
-      "root": "ر ق د",
-      "meaning": "A sleeping place or bed."
+      "meaning": "Disgraceful or offensive."
     },
     "7.1.3": {
       "word": "حَثَثتَها",
@@ -430,23 +418,11 @@
       "root": "م ك ر",
       "meaning": "An unseen design, here the possibility of being taken unawares after a reprieve."
     },
-    "12.2.2": {
-      "word": "الحِذا",
-      "head": "حِذاء",
-      "root": "ح ذ و",
-      "meaning": "A shoe or sandal. The usual final glottal stop is shortened here."
-    },
     "13.2.1": {
       "word": "وَفُهتَ",
       "head": "فاهَ",
       "root": "ف و ه",
       "meaning": "Spoke or gave utterance to words."
-    },
-    "13.2.2": {
-      "word": "عَمداً",
-      "head": "عَمد",
-      "root": "ع م د",
-      "meaning": "Deliberately, with the intention of saying something false."
     },
     "14.1.2": {
       "word": "تُراعِ",
@@ -464,7 +440,7 @@
       "word": "شَآبيبَ",
       "head": "شُؤبوب",
       "root": "ش أ ب",
-      "meaning": "Bursts of falling rain, here showers of tears imagined as blood."
+      "meaning": "Bursts of falling rain."
     },
     "16.2.3": {
       "word": "المَصرَعِ",
@@ -581,7 +557,7 @@
     "30.1.2-3": {
       "word": "السَّفرِ الأُلى",
       "head": "السَّفر الأُلى",
-      "meaning": "“The earlier travellers” are those who have already died."
+      "meaning": "Safr means a company of travellers. Ula here means the earlier ones."
     },
     "31.1.4": {
       "word": "أودِعَه",
@@ -610,7 +586,7 @@
     "34.2.3": {
       "word": "تُبَّعِ",
       "head": "تُبَّع",
-      "meaning": "Tubba', a title borne by kings of Himyar in ancient Yemen."
+      "meaning": "Tubba', a title borne by kings of Himyar in Yemen. Al-Sharishi takes this one to be Tubba' the Great."
     },
     "35.1.2": {
       "word": "العَرضُ",
@@ -663,7 +639,7 @@
       "word": "المُتَّكَل",
       "head": "مُتَّكَل",
       "root": "و ك ل",
-      "meaning": "Reliance. The speaker addresses God as the one in whom he puts his trust."
+      "meaning": "Reliance or trust."
     },
     "41.2.6": {
       "word": "وَجَل",
@@ -681,12 +657,6 @@
       "head": "مُنسَجِم",
       "root": "س ج م",
       "meaning": "Streaming steadily, like tears or rain."
-    },
-    "44.2.2": {
-      "word": "مَدعُوٍّ",
-      "head": "مَدعُوّ",
-      "root": "د ع و",
-      "meaning": "One to whom someone turns with a petition."
     }
   }
 }

@@ -49,3 +49,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 22.1 · 191.78 s | «بتجاره» → «بتجارته» | Wider clip recovers the edited half. |
 | 23.1 · 201.00 s | «بذي» → «بن» | See the scored readings above. |
 | 24.2 · 214.48 s | «بمديه» → «بمضيه» | Full take recovers the edited half. |
+
+### The near graves and the giver
+
+The Beirut diwan, pp. 175–176, puts «ولم أر كالأجداث» straight after the near and distant dwellings of the dead. At 11 it prints «لموليكها شكراً». Al-Salman’s *Majmu‘at al-qasa’id al-zuhdiyyat*, II, p. 245, prints «خُصّصت بها شكراً». The former expressly names the giver as the person thanked, while the latter qualifies the gift. [Diwan](https://archive.org/details/3192pdf_202001/page/n174/mode/1up) · [Al-Salman, II, p. 245](https://shamela.ws/book/38155/830)

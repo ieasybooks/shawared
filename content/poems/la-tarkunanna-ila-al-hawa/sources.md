@@ -123,3 +123,13 @@ The earlier cut of the verification clips had eleven more flags. After the lead 
 | 29.2, 30.2 | Early جدائل and بدائل displaced two unfamiliar rhyme words. The later pass agrees with جداء, independence, and بداء, a change of mind. |
 | 31.2, 32.2 | Early الصباح and كرايح miss the rhymes for youthful diversion and the place Kara. Both final clips match the text. |
 | 45.2, 51.2 | Earlier السوايل and غرايب extend the endings after hamza. The later checks recover السواء and غراء, respectively. |
+
+### Ibn Durayd’s paired nouns, 1–58
+
+The opening contrasts desire with air and grave earth with the wealth another inherits. [Al-Dujayli and al-Bakri, Sharh al-maqsur wal-mamdud, pp. 21–22](https://archive.org/download/ArPoetry00001/ArPoetry-00001.pdf#page=23)
+
+The lexical example identifies the rope used to secure a pair of waterskins at 41. The other interpretation in the commentary is retained. [Al-Azhari, Tahdhib al-lugha, vol. 15, p. 226](https://shamela.ws/book/7031/4422)
+
+Both names at 56 can refer to the bat, with different initial vowels and endings. [Ibn Sida, al-Muhkam, vol. 3, p. 480](https://shamela.ws/book/9757/1590)
+
+The final pair turns on a dream and the person’s outward beauty. [Al-Khalil, Kitab al-ayn, vol. 8, p. 311](https://shamela.ws/book/1682/3082)

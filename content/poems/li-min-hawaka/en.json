@@ -18,7 +18,7 @@
         "I invoke your majesty to protect your beauty,",
         "for fear the eyes may strike it."
       ],
-      "sharh": "A protective invocation borrows its power from the beloved’s own grandeur."
+      "sharh": "He fears the evil eye. To protect the beloved’s beauty he invokes something that belongs to the beloved himself, his majesty."
     },
     "3": {
       "translation": [
@@ -36,24 +36,24 @@
     },
     "5": {
       "translation": [
-        "He has composed poem upon poem in love of you",
-        "until a love prelude about you seems his kinsman."
+        "He has grown used to love poems about you,",
+        "until the love prelude itself seems to be his kin."
       ],
-      "sharh": "Nasib can name an amatory prelude or a relative. Poetry has become his family."
+      "sharh": "Love poetry has become so familiar to him that he can claim it as family. Nasib (نسيب) is both the amatory prelude of a poem and a kinsman."
     },
     "6": {
       "translation": [
         "Spare me a heart you set aflame with love.",
         "Preserve a temple your coldness turns grey."
       ],
-      "sharh": "Passion and rejection leave different marks on the same body."
+      "sharh": "With a small shift of sound the heart becomes the hair at his temple. One catches fire from love, the other goes grey from rejection. He begs the beloved to spare them both."
     },
     "7": {
       "translation": [
         "I have no secret left for you to divulge,",
         "no heart left for you to melt."
       ],
-      "sharh": "The perfect parallelism describes utter depletion."
+      "sharh": "There is nothing left to betray. His secret is already known, and the heart that could have melted is spent."
     },
     "8": {
       "translation": [
@@ -88,7 +88,7 @@
         "And an inward fire whose embers blaze. Without the bounty",
         "of the chief judge, its flame would finish me."
       ],
-      "sharh": "Nada means both moisture and generosity. The final turn to the judge depends on both senses."
+      "sharh": "At the words “chief judge”, the lover’s complaint turns to praise. The dew that could quench his fire is this man’s generosity."
     }
   },
   "words": {
@@ -96,7 +96,7 @@
       "word": "أُعيذُ",
       "head": "أَعاذَ",
       "root": "ع و ذ",
-      "meaning": "I seek protection for his beauty from the evil eye. A competing transcription gives “I return”."
+      "meaning": "I seek protection. He appeals to the beloved’s majesty to shield his beauty from the evil eye."
     },
     "4.1.5": {
       "word": "لِمُتيَّمٍ",
@@ -154,12 +154,24 @@
     "12.1.5": {
       "word": "نَدى",
       "root": "ن د ي",
-      "meaning": "Bounty or generosity."
+      "meaning": "Generosity, also dew or moisture. The chief judge’s bounty can put out the fire of longing."
     },
     "12.2.1-2": {
       "word": "قاضي القُضاةِ",
       "head": "قاضي القُضاة",
       "meaning": "Qadi al-qudat, the chief judge. The title marks the turn from love poetry to praise."
+    },
+    "2.2.4": {
+      "word": "العُيونِ",
+      "head": "عَين",
+      "root": "ع ي ن",
+      "meaning": "Eyes, especially the envious gaze he fears. Ibn Hijja quotes “blemishes”, things that might mar the beloved’s beauty."
+    },
+    "5.1.1": {
+      "word": "أَلِفَ",
+      "head": "أَلِفَ",
+      "root": "أ ل ف",
+      "meaning": "Grew accustomed to. Speaking of his beloved in verse has become as familiar as the company of a relative."
     }
   }
 }

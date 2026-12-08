@@ -208,3 +208,7 @@ Actual unprompted output is retained, including errors.
 | 43 | وأكرم ذخري حسن رأيك إنه طريفي الذي آوي إليه وتالدي | وأكرم ذخري حسن رأيك إنه طريف الذي آوي إليه وتعالي |
 
 The edition has 43 individual explanations in each language, 86 separate English half-translations and 119 paired cards with exact text spans. Scoped content and release checks pass; the only house-style prompt concerns conventional بن at 16.1. Upload remains a batch publication step.
+
+## Listening edition review
+
+Al-Sayrafi prints «لما يبتغي» at 7 (p. 622), records «رمل الحمى» and «الأرجوان» at 8 and 12 (p. 623), and prints «تشوف بسّام إلى الوفد قاعد» at 19 (p. 624). On p. 625 «فيها» points to the traits, the rhyme hobbles are the ropes that bind the camel’s foreleg, and the active verbs at 30 make the verses weave and string. P. 626 identifies Muhammad ibn al-Fath at 34 and gives both «جلية» and «جليلة» at 41. [p. 622](https://archive.org/details/20230507_20230507_1209/page/n686/mode/1up) · [p. 623](https://archive.org/details/20230507_20230507_1209/page/n687/mode/1up) · [p. 624](https://archive.org/details/20230507_20230507_1209/page/n688/mode/1up) · [p. 625](https://archive.org/details/20230507_20230507_1209/page/n689/mode/1up) · [p. 626](https://archive.org/details/20230507_20230507_1209/page/n690/mode/1up)

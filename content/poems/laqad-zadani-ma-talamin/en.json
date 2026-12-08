@@ -30,9 +30,9 @@
     "4": {
       "translation": [
         "When the people sitting with me speak,",
-        "I hang my head, a stranger because of my love for you."
+        "I hang my head as if my love for you had made me a stranger."
       ],
-      "sharh": "He is physically part of the gathering. His bent head shows how little he shares in the conversation around him."
+      "sharh": "When the others speak he lowers his head. Loving her makes him feel like a stranger even among his companions."
     },
     "5": {
       "translation": [
@@ -43,17 +43,17 @@
     },
     "6": {
       "translation": [
-        "Whenever I wish, longing stirs and passion leads it",
-        "to you at a breath of the south wind."
+        "Whenever I wish, what stirs the longing that desire leads",
+        "to you is a breath of the south wind."
       ],
-      "sharh": "A breeze is all it takes to bring longing back. Though the wind comes towards him, the feelings it moves travel the other way, towards her."
+      "sharh": "One breath of the south wind rouses his longing. Desire draws that longing back towards her."
     },
     "7": {
       "translation": [
         "My companion loves the north wind when it blows.",
         "My heart would rather have a south wind rise."
       ],
-      "sharh": "The same weather can please one companion and disappoint the other. The next line will locate the cause of this preference on a map of desire."
+      "sharh": "His friend likes a north wind. He waits for a south wind from Ubayda’s direction."
     },
     "8": {
       "translation": [
@@ -127,8 +127,8 @@
     },
     "18": {
       "translation": [
-        "Seek repentance before you die. I",
-        "fear what awaits you when you return to God.”"
+        "Seek repentance before you die, for I",
+        "fear God on your behalf when you return to him.”"
       ],
       "sharh": "The woman continues speaking. The fear is hers, the return to God his, and the time to act in her view is now."
     },
@@ -137,14 +137,14 @@
         "She undertakes to guide me, my parting already grey.",
         "My kin entrust their burdens to me. I give no cause for doubt."
       ],
-      "sharh": "The poet answers in his own voice. He points to his grey hair and to the responsibilities his family entrusts to him as evidence of his standing."
+      "sharh": "Bashshar comments on her advice. His hair is already grey and, on one reading, his family trusts him to manage its affairs."
     },
     "20": {
       "translation": [
         "I said to her, “In the love between us I have done",
         "no soul a wrong. What have I to repent of?”"
       ],
-      "sharh": "He answers the woman who advised him. In his own account there is an attachment, but no injured person who could name the offence."
+      "sharh": "Now he speaks to the woman who advised him. He says his love has wronged no one, so he sees no sin to repent of."
     },
     "21": {
       "translation": [
@@ -155,8 +155,8 @@
     },
     "22": {
       "translation": [
-        "If only I knew whether I might visit you once",
-        "with no watcher over us, Ubayda."
+        "If only I knew whether I might visit you just once",
+        "with no watcher over us, Ubayd."
       ],
       "sharh": "He asks for a single visit of the kind their many meetings have denied him. He shortens her name as he speaks directly to her."
     },
@@ -225,7 +225,7 @@
       "word": "أُكِبُّ",
       "head": "أَكَبَّ",
       "root": "ك ب ب",
-      "meaning": "To bow one’s head. Both diwans give this first-person verb. A separately headed song in the Book of Songs and al-Alawi’s fifth bayt have “head bowed, as though a stranger in the gathering”."
+      "meaning": "I bow my head. One version in the Book of Songs has “head bowed, as though a stranger in the gathering”."
     },
     "5.1.4": {
       "word": "جِنٌّ",
@@ -242,7 +242,7 @@
     "6.1.5": {
       "head": "اِقتادَ",
       "root": "ق و د",
-      "meaning": "To lead. Desire leads his longing. The final h refers back to “longing”. It appears in both diwans and can be heard before the next word.",
+      "meaning": "Led it. Desire leads his longing towards her.",
       "word": "وَاقتادَهُ"
     },
     "6.2.4": {
@@ -319,7 +319,7 @@
       "word": "مِنتَ",
       "head": "مانَ",
       "root": "م ي ن",
-      "meaning": "“You lied”, from mana, to tell a lie. Nasir al-Din prints this reading. Ibn Ashur records it from his manuscript and prints “you die” in his main text. The singer sounds an n before the t."
+      "meaning": "You lied. Ibn Ashur records this reading from his manuscript and prints “you die” in his text."
     },
     "18.1.1": {
       "word": "فَرُم",
@@ -343,13 +343,13 @@
       "word": "وَحَمَّلَني",
       "head": "حَمَّلَ",
       "root": "ح م ل",
-      "meaning": "His family puts its affairs in his hands. The singer and both diwan editions give this verb. The bracketed note in Ibn Ashur describes him managing his clan’s affairs, and Nasir al-Din says his family relies on him."
+      "meaning": "His kin seem to have entrusted their affairs to him. Ibn Ashur found the wording obscure. A note in his edition suggests this meaning."
     },
     "19.2.3-4": {
       "word": "فَلَيسَ أَريبُ",
       "head": "رابَ",
       "root": "ر ي ب",
-      "meaning": "“I give no cause for suspicion.” Both editions and the singer give fa-laysa. The singer appears to open the next verb with a (from raba). Ibn Ashur prints u (from araba). Nasir al-Din explains that the poet’s conduct gives no cause for doubt."
+      "meaning": "I give no cause for suspicion. The verb can also be read uribu (أُريبُ), as Ibn Ashur prints it, with much the same meaning."
     },
     "20.2.1": {
       "word": "أَثاماً",
@@ -369,7 +369,7 @@
     },
     "24.2.2": {
       "word": "اللّاتي",
-      "meaning": "A feminine plural relative pronoun referring to his days. Both editions give the plural. The lengthened a after the doubled l supports it in the singing."
+      "meaning": "A feminine plural relative pronoun referring back to his days."
     },
     "24.2.4": {
       "word": "تَنوبُ",

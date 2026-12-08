@@ -117,3 +117,7 @@ Checked by the drafter, then read again independently on 2026-11-18: every half 
 - **Audio:** 4.2 starts at 36.66 s, not 36.82: the clip from 36.82 s loses the و of «وَرقاءُ». The cut, the other boundaries, the repeat of bayt 10 and the last half's end at 118.96 s were checked and stand. The encoded file still peaks at −0.3 dBTP, above `audio.ts`'s −1 dBTP aim (shared code, not changed here).
 
 Depth after: Arabic sharh median 136 letters (103–151), English sharh median 37 words, 3.3 Arabic notes a bayt (33), 16 English notes.
+
+### The speaker and the two attributions
+
+Abd al-Azim, pp. 162–163, explicitly takes the poem from al-Mu'jib («وقد أثبتناها عن المعجب»). The other attribution is a report of personal recitation, «أنشده لنفسه بقرطبة», in the Kharida, p. 251. It also gives «والدمع يفضحها» where the ten-line text has «والشوق يفضحه». The dove and poet share the verb in «شفّها إذ شفّني حزن», and the next page identifies the final line as a quotation from «مطلع قصيدة للمتنبي». [Diwan, p. 162](https://archive.org/details/3263pdf_202001/page/n163/mode/1up) · [p. 163](https://archive.org/details/3263pdf_202001/page/n164/mode/1up) · [Kharida, p. 251](https://shamela.ws/book/12856/225) · [Al-Mu'jib, p. 84](https://shamela.ws/book/8559/91)

@@ -60,3 +60,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 52.2 · 529.64 s | «اذاه به» → «اذا تنبه» | Cohere recovers the edited words. |
 
 The 0.05 s clip margins produced the following edge words. 8.2 · 75.98 s begins with «ان» in the isolated transcript. The timeline follows the aligned words of the verse.
+
+## The horse judged and the hunters in camp
+
+The headnote on p. 40 attributes the decision to Umm Jundub and quotes «سمعتك زجرت وضربت وحركت». On p. 45 the ass drops grass from its mouth while drinking. On p. 53 the hunters tie their cloth to their coats of mail, «فأقاموها مقام أوتاد الخباء». The primary explanation of the Hiran objects is saddles, with sword straps an alternative. P. 54 glosses «المضهب» as «الذي لم يدرك نضجه» and «الصائك» as strong-smelling sweat. [Diwan, p. 40](https://archive.org/details/20200722_20200722_1101/page/n39/mode/1up) · [p. 53](https://archive.org/details/20200722_20200722_1101/page/n52/mode/1up) · [p. 54](https://archive.org/details/20200722_20200722_1101/page/n53/mode/1up)
+
+At 8 the diwan explains «لا تقطع وصاله كل القطع … ولا تصله كل الوصل». Printed p. 42 n. 1 reports «نسبه الأصمعي أيضاً إلى علقمة». At 10 p. 43 glosses «جرمة نخل» as «ما يُصرم من البسر», with red and yellow fruit among green palms. At 11 the pilgrims «يتفرقون بعد انقضاء الحج». P. 44 makes their departure the cause of his tears and reads the woman as the victor at 14. [Diwan, p. 42](https://archive.org/details/20200722_20200722_1101/page/n41/mode/1up) · [p. 43](https://archive.org/details/20200722_20200722_1101/page/n42/mode/1up) · [p. 44](https://archive.org/details/20200722_20200722_1101/page/n43/mode/1up)

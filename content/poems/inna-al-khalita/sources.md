@@ -121,3 +121,7 @@ The following table quotes the actual final decoder outputs, without correcting 
 | 32.2 | Final flag | وفق السماء لنا لتكفه الأفقا | أفق السما إلى نالت كفه الأفوقا | Keep أفق السماء لنالت كفه الأفقا. Wider Audar restores the initial noun; the narrow misdivides لنالت كفه. The final voiced tail remains within its cue. |
 
 The release audit compares every narrow and widened WAV’s PCM with the final master, checks all 64 addresses against the plan, verifies the release snapshots and audio hash, and matches all aligned words and bilingual note spans to the current Arabic. The remaining upload warning is expected until the approved recording is published.
+
+### Reading the poem
+
+At 5 al-A’lam p. 65 admits «أن يكون الفعل للريقة، فكأن الريقة شربت من الراح», besides the speaker drinking. Tha’lab p. 40 distinguishes mature wine from wine that has spoiled, and p. 42 explains the pulley «فالثقب يدور كلما مطّ الرشاء»; the doubled part can belong to the rope or its turn with the she-camel. At 23 p. 48 identifies the race «سبق أبواه بشيء فهو يطلبه». [Tha’lab, pp. 40–42](https://archive.org/details/3918pdf/page/n39/mode/1up) · [Al-A’lam, p. 65](https://archive.org/details/3917pdf/page/n65/mode/1up) · [Tha’lab, p. 48](https://archive.org/details/3918pdf/page/n47/mode/1up)

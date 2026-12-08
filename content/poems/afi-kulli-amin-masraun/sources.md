@@ -63,3 +63,11 @@ Additional widened checks covered 1.1, 20.2.
 The gap audit found no interval meeting its review threshold.
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/WuM2zatdPJQ/releases/b08d594203630533/`.
+
+## Bilingual editorial review
+
+Al-Fath names «الوزير أبو عبدة حسان بن مالك» and introduces the elegy as Ibn Shuhayd's. Zaki dates Hassan's death «في شوال عام ٤١٦ هـ». In the poet’s *al-Tawabiʿ wal-zawabiʿ* the invitation «زدني من رثائك وتحريضك» leads straight into this opening. [Al-Fath, p. 211](https://shamela.ws/book/95581/63) · [Zaki, p. 44](https://archive.org/details/ar107diwan10/page/n43/mode/1up) · [Al-Tawabiʿ, p. 96](https://shamela.ws/book/12858/14)
+
+At 5 the point of comparison is «بقية … كغرة مسود القميص بهيم». In 7 the speaker offers his hidden motives «من بواطني» in answer to «ظواهر لوم». The first person in the printed and sung spellings is discussed separately in the original dossier. [Zaki, p. 147](https://archive.org/details/ar107diwan10/page/n146/mode/1up) · [Al-Tawabiʿ, p. 97](https://shamela.ws/book/12858/15)
+
+At 16 Zaki prints «إنا عذرناك» and at 19 «عقائم أوكار». Al-Fath has «إنا غدرناك» and «عقائم أفكار». The former changes who is blamed at the grave, and the latter names the thoughts that the nest image evokes. Zaki closes «ولم نزل نؤم لفصل الحكم دار حكيم». [Zaki, p. 148](https://archive.org/details/ar107diwan10/page/n147/mode/1up) · [Al-Fath, p. 215](https://shamela.ws/book/95581/67)

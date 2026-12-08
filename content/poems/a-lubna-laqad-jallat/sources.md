@@ -8,6 +8,10 @@ Dawud al-Antaki, *Tazyin al-aswaq*, p. 40, gives the illness after the pilgrimag
 
 تقابل الترجمة بين **قلبها** في 3.1 و**كبده** في 3.2 كما يقابلهما النص، فتردّ الأولى إلى قسوتها والثانية إلى ما يجده من الوجع. وفي الثامن تنقل الزائرتان خبرين مختلفين، إحداهما تظنه مات والأخرى تركته في النزع. عنوان الديوان مأخوذ من التاسع، وعنوان التسجيل من المطلع. وفي العاشر يفسر المصطاوي «الجنازة» بالميت، ويذكر هامش «الأغاني» أن المراد هنا المريض المشرف على الموت.
 
+Al-Aghani's narrative explains the failed visit and distinguishes Qays's reproach from Lubna's response. On IX, p. 149, «فلم يأته رسولها عائداً لأن قومها رأوه» precedes the poem. Only after «فبلغتها الأبيات» does the narrator say «وبكت بكاء كثيراً». Verses 5 and 9 voice Qays's complaint about what he has seen of her, while 6 answers it with his own past act, «قد بكيتك». The second transmission is introduced with «وروى القحذمي هاهنا» before 9. [Al-Aghani, IX, p. 149](https://archive.org/details/ala3any_201702/page/n2321/mode/1up)
+
+At 10 al-Mastawi glosses «الجنازة» as «الميت». The footnote to al-Aghani starts from the same literal meaning and adds «والمراد هنا المريض المشرف على الموت». The contextual gloss carries the contrast between the visit he can still receive and the moment his bier is lifted. [Al-Mastawi, p. 92, n. 10](https://archive.org/details/3566pdf/page/n91/mode/1up) · [Al-Aghani, IX, p. 149, n. 2](https://archive.org/details/ala3any_201702/page/n2321/mode/1up)
+
 ## Recording and clock
 
 Inshad al-Shi'r al-Arabi sings display 1–10 once, with both halves of each. The upload title accidentally repeats عليك. The printed incipit, the first full Cohere segment and the aligned entrance all have it once. The upload description credits Hasan ibn Abd al-Rahman for an explanation. No named soloist is given. The original-clock trim removes 3.90 s before the opening and 0.179 s at the end. [Recording](https://www.youtube.com/watch?v=RBoe7Btty0U)
@@ -20,7 +24,7 @@ Tawil, with ayn as the rhyme consonant. The first sadr «ألبنى لقد جل�
 
 ## Readings and word evidence
 
-At 5.1 the two full witnesses preserve «أخبرت أني فيك ميت حسرتي». The singer’s interrogative «أخُبِّرتِ» asks what Lubna was told. Half and word-span comparisons favour مَيِّتُ حَسرتي over the shorter anthology’s مُتُّ بِحَسرةٍ. At 8, قضى and ينزع distinguish the two reports. At 10.1 the diwan spells جنازةً. A wider transcription recovers it and the phone sequence runs from z–vowel through t-like release to n near 102.35 s, consistent with the indefinite ending and the absence of a possessive. The English keeps the body present before tomorrow’s lifting.
+At 5.1 the two full witnesses preserve «أخبرت أني فيك ميت حسرتي». The singer’s interrogative «أخُبِّرتِ» asks what Lubna was told. Half and word-span comparisons favour مَيِّتُ حَسرتي over the shorter anthology’s مُتُّ بِحَسرةٍ. At 8, قضى and ينزع distinguish the two reports. At 10.1 the diwan spells جنازةً. A wider transcription recovers it and the phone sequence runs from z–vowel through t-like release to n near 102.35 s, consistent with the indefinite ending and the absence of a possessive. The English follows the contextual gloss in the Sadir edition of al-Aghani and retains the literal dead body on the word card.
 
 The first set of CTC comparisons uses the entire aligned half with 0.30 s of context on either side. Only the words that differ are shown. Each score belongs to the whole candidate in that window. A higher score favours that candidate. [Full candidates and scores](../../../media/research/a-lubna-laqad-jallat/variant-scores.json)
 

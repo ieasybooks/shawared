@@ -50,3 +50,7 @@ Release `2e34065c5aa0ca44` compares a fresh narrow Cohere cut at every occurrenc
 Earlier verification snapshots are preserved locally. Release `f7ce01e92c69c21a` flagged or marked the boundary of 2.2, 3.2, 4.2, 5.1, 5.2, 6.2, 7.1, 8.1, 8.2.
 
 The independent, unprompted phone trace places [b] at original 226.892 s, followed by [i] at 226.932 and [s] at 227.152. These consonants, together with the narrow and wide whole phrase, substantiate the sung بِسِوى against the copies’ لي سوى.
+
+### Images in the two lyric transcriptions
+
+The published texts distinguish the stages of the light, «في سمائك», «نوراً على فمي» and «تشبّثت بالضوء الرحيم». At 4 both have «زاد عطر», at 5 both place «محوّمِ» after «فضاءٍ», and at 7 both give the uncertain epithet «الظمي». The 2017 text gives «خادعاً» at 8, the 2025 transcription «خاضعاً». Neither identifies the writer of the prayer. [Lyric text, 2017](https://ayman1970.wordpress.com/2017/01/26/ابتهال-قصدتك-سيد-النقشبندي/) · [Ibn Abi Sadiq, 2025](https://www.ibnabisadek.com/2025/10/needing-you.html)

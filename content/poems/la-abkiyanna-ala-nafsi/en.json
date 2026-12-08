@@ -4,7 +4,7 @@
     "name": "Abu al-Atahiya, Faisal and Al-Anwar al-zahiya, with Ibn Rajab's excerpt"
   },
   "title": "I will weep for myself, and rightly so",
-  "intro": "Abu al-Atahiya mourns himself in advance, beginning with lost youth and imagining the solitude of the grave and the struggle of dying. He then examines his wasted time and closes by seeking God's help and redefining wealth as what is sent ahead for the afterlife. Ibn Rajab quotes four bayts as a lament for oneself; that report does not establish a deathbed occasion. Abd al-Rahman al-Humayn performs all twenty-six bayts in Faisal's order, retaining the old pausal h after the first-person suffix in the rhyme.",
+  "intro": "Abu al-Atahiya mourns himself while still alive. He asks his own eye for tears, imagines his family and friends joining him and pictures the grave where they can no longer keep him company. Then he looks at the time and money still in his hands and asks what he has sent ahead for the life to come.",
   "abyat": {
     "1": {
       "translation": [
@@ -43,8 +43,8 @@
     },
     "6": {
       "translation": [
-        "I will weep: the journey has become urgent towards",
-        "the home of my separation from this world and solitude."
+        "I will weep. The time has come to set out",
+        "for the house where I leave this world and live alone."
       ],
       "sharh": "The grave is a home defined by separation rather than company. Calling the journey urgent undermines the familiar postponement of preparation."
     },
@@ -74,7 +74,7 @@
         "Eye, how many clear lessons are before me,",
         "if ever I am to profit from my lesson."
       ],
-      "sharh": "The evidence is abundant and unambiguous. The unresolved question is whether seeing it will become a lesson personally applied."
+      "sharh": "One short vowel changes the tear he asked his eye for at the opening, abra, into the lesson before him now, ibra. Seeing it is one thing. He still has to act on it."
     },
     "11": {
       "translation": [
@@ -109,7 +109,7 @@
         "When a rising clot hastens my end and rattles",
         "in my chest, my eyes turn with death's distress."
       ],
-      "sharh": "The poem imagines thickened blood, a chest rattle and turning eyes. These are elements of an anticipated death scene, not evidence for diagnosing an actual illness of the poet."
+      "sharh": "He imagines blood rising in his chest. It rattles as he breathes and his eyes roll in the distress of dying."
     },
     "16": {
       "translation": [
@@ -545,11 +545,11 @@
       "word": "فَدَعي",
       "head": "دَع",
       "root": "و د ع",
-      "meaning": "Then leave it, if you wish: the printed imperative. Its ayn is weak in the recording, and the short transcripts sometimes give fadi; its articulation remains uncertain."
+      "meaning": "Leave off weeping. He gives his eye permission to stop."
     },
     "15.1.1": {
       "word": "إِذ",
-      "meaning": "When; Faisal and the studio card have idh, whereas Beirut prints in, “if”. The continuous transcript supports idh, but the final consonant remains uncertain in the acoustic comparison."
+      "meaning": "When, picturing the moment of death. The Beirut edition has “if”, leaving the scene conditional."
     }
   }
 }

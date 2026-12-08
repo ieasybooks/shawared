@@ -18,3 +18,7 @@ At 2.2 both full-file transcripts support the consonant ض in «بمضيع». Ib
 ## Clip verification
 
 The first pass flagged **7.1**, joining a final m to «دونه» and producing «دونهم». The lead’s re-cut Cohere clip gives «والموت دونه», as do both complete transcriptions and the published witnesses. The archive retains that re-cut and the final zero-flag marker. The two candidates scored −15.28 and −19.16 respectively. After the lead adjusted the boundary, the final log reports **20 clips, zero differences out of 107 words**. Editorial review complete.
+
+### The crowd, the tears and the two transmissions
+
+Ibn Ishaq in Ibn Hisham, II, pp. 176–177, supplies the setting, the reservation «وبعض أهل العلم بالشعر ينكرها له», and the sequence of active «وقد جمّعوا» followed by passive «وقرّبت». On p. 176 n. 2 the editor reports the majority reading «بمصيع» and witness أ «مضيع». Al-Khushani, pp. 278–279, glosses the tears with «سال دمعهما» and the final posture with «التخشّع التذلّل». Al-Bukhari IV, p. 67 gives «على أي شق» followed by «يبارك على أوصال شلو ممزّع». [Ibn Hisham, II, p. 176](https://shamela.ws/book/23833/913) · [Al-Khushani, p. 279](https://shamela.ws/book/9222/279) · [Al-Bukhari, IV, p. 67](https://shamela.ws/book/1681/4825)

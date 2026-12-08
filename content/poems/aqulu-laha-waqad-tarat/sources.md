@@ -22,3 +22,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 5.1 · 31.40 s | «سبيل» → «سميل» | The words are present in full Cohere. |
 | 6.1 · 38.88 s | «يعتبط» → «يوتبط» | The words are present in full Cohere. |
 | 7.1 · 46.10 s | «حياه» → «حياته» | The words are present in full Cohere, full Audar. |
+
+## Editorial readings
+
+The abridged commentary explains «أقول لنفسي» and «الشعاع المتفرّق». At 2 it prints «لن تطاعي», as does Ibn al-Qayyim. The performance’s «لم تُطاعي» belongs to the same imagined request for an extra day. At 3 the plea «صبراً … صبراً» is repeated within the first half. [Khafaji I, p. 45](https://mc.dlib.nyu.edu/files/books/auc_aco001104/auc_aco001104_lo.pdf#page=49) · [Ibn al-Qayyim](https://shamela.ws/book/18169/514)
+
+At 5 «فداعيه لأهل الأرض داعي» makes the herald Death’s. The last verse is a judgement, «وما للمرء خير في حياة». The gloss defines its rejected goods as «الشيء الذي لا فرق بين وجوده وعدمه». [Khafaji I, p. 46](https://mc.dlib.nyu.edu/files/books/auc_aco001104/auc_aco001104_lo.pdf#page=50) · [Nashwan V, p. 3118](https://shamela.ws/book/23358/2982)

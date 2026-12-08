@@ -66,3 +66,7 @@ Every timed half was separately transcribed. The two columns quote the isolated 
 | --- | --- | --- |
 | 1.1 | بذ الجلاد البذ فهو دفين | The spoken opening preserves the play between «بذَّ», surpassed, and «البذَّ», Babak’s fortress. The separate Persian place-name surfaces clearly between two occurrences of dhāl. |
 | 36.2 | والله عنه بالوفاء ضمين | The final half is complete, ending in «ضمينُ», guarantor. God will repay the service just attributed to the commander. |
+
+## Bilingual reading
+
+At 3 «عُذرة مغرب» makes a pair with «فحل المشرق». Al-Suli III p. 31 instead prints «عُذرة سؤدد», and on the same page has «الجماجم» in 7 where al-Tabrizi III p. 317 has «الجناجن», defined as «عظام الصدر». At 18 al-Tabrizi p. 318 identifies «بيضة الدرع وعلامة الإمارة» without specifying a flag. At 20 and 21 al-Suli III p. 35 prints «سن الدهر» and «الطلى» against al-Tabrizi’s «سن الدين» and «الكلى». Al-Tabrizi’s note on the latter verse explicitly makes the steadfast man’s heart race: «ويجب وجيباً بعد صرامته». The simile at 22 couples a gaping wound with the swiftness of a plague. At 26 al-Suli III p. 36 has «مداوم» and records «مداور» in the apparatus. [Al-Tabrizi III, pp. 316-320](https://archive.org/details/3901pdf/page/n1272/mode/1up) · [Al-Suli III, p. 31](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%203/page/n31.jpg) · [Al-Suli III, pp. 33-36](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%203/page/n33.jpg)

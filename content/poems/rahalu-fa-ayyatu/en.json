@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "They left—what tear was not shed",
-  "intro": "Hasan Kamil al-Sayrafi dates this praise of Malik ibn Tawq, lord of al-Rahba, to 224 AH (838–839 CE). Al-Buhturi opens with departing beloveds and a remembered private meeting, then turns to youth, wandering and a night journey. Arrival brings thanks for the patron’s hospitality and praise of his people’s courage and generosity. Images of light connect the departing lovers, the emerging dawn and the warrior’s shining weapon.",
+  "intro": "Al-Buhturi says he is twenty, a clue al-Sayrafi uses to date this praise of Malik ibn Tawq to 224 AH. The departing lovers set like suns. On the road, the poet watches dawn gleam like water through a mat of green growth. At al-Rahba, Malik gives him so much that he takes it for a fortune entrusted to his keeping.",
   "abyat": {
     "1": {
       "sharh": "Their departure leaves no tears unshed and no resolve intact. Grief defeats both the body’s restraint and the will to endure.",
@@ -14,10 +14,10 @@
       ]
     },
     "2": {
-      "sharh": "Separation seems to covet the beloved and take her away. The young creature among a herd is his beloved among her companions; distance becomes a rival lover.",
+      "sharh": "Distance itself seems to have fallen in love with the young one of the oryx herd. By carrying off his beloved, it has become the poet’s rival.",
       "translation": [
-        "Our sundering separation has made plain",
-        "distance’s love for that herd’s tender young one."
+        "Their leaving made one thing plain. Distance, too,",
+        "is in love with that young one of the herd."
       ]
     },
     "3": {
@@ -37,8 +37,8 @@
     "5": {
       "sharh": "The watcher’s distraction allows the lovers a private meeting. They “abandon abandonment” and “avoid avoidance”: the repeated words reverse estrangement into reunion.",
       "translation": [
-        "The watcher was distracted; solitude favoured us,",
-        "forsaking estrangement, avoiding avoidance."
+        "Our watcher was distracted and we had a moment alone",
+        "to break with estrangement and put distance itself at a distance."
       ]
     },
     "6": {
@@ -65,15 +65,15 @@
     "9": {
       "sharh": "His years seem to leave only the short trail of a weak, balking camel’s rope. The next verse explains how pleasure makes time brief while distress stretches it.",
       "translation": [
-        "When I look back upon my years, I see them",
-        "like a rope’s drag behind a weak, balking camel."
+        "Looking back over my years, I see the short trail",
+        "of a rope dragged by a weary, balking camel."
       ]
     },
     "10": {
       "sharh": "His twenty years feel short in youthful pleasure and long under persistent reproach. The same life has two lengths, depending on whether delight or unsatisfied longing measures it.",
       "translation": [
-        "Twenty: youthful pleasure shortened them; they were lengthened",
-        "by relentless reproach of a lover never appeased."
+        "Twenty years. The pleasures of youth cut them short.",
+        "They dragged on under constant reproach, with love unappeased."
       ]
     },
     "11": {
@@ -84,7 +84,7 @@
       ]
     },
     "12": {
-      "sharh": "He travels without rest, sharing a mount with darkness and then riding behind pale morning. Night and dawn become successive travelling companions.",
+      "sharh": "Darkness keeps him company in the saddle at dusk. At dawn he takes the seat behind, riding on the pale haunches of morning itself.",
       "translation": [
         "At dusk I ride beside darkness; at dawn,",
         "behind the rider on pale morning’s rump."
@@ -135,7 +135,7 @@
     "19": {
       "sharh": "The camels seek the man who embodies his lineage’s virtues. Their destination turns the journey into praise of the patron they are carrying the poet towards.",
       "translation": [
-        "They seek the gathering-place of Wa’il’s noble qualities,",
+        "They seek the gathering-place of Wa'il’s noble qualities,",
         "in that pure and excellent stock."
       ]
     },
@@ -143,7 +143,7 @@
       "sharh": "He is presented as the surviving embodiment of Arab excellence, recognised by the great ancestral lines. Praise widens from his own lineage to the testimony of the wider Arab world.",
       "translation": [
         "And the surviving glory of the Arabs, whose renown",
-        "the sons of Udd and Ya’rub attest."
+        "the sons of Udd and Ya'rub attest."
       ]
     },
     "21": {
@@ -196,10 +196,10 @@
       ]
     },
     "28": {
-      "sharh": "Gifts satisfy his hunger, while welcome quenches his thirst. Material generosity and the greeting “welcome” become equally nourishing forms of hospitality.",
+      "sharh": "Malik’s gifts feed him, and the greeting ahlan wa-marhaban gives him drink. Al-Ma'arri hears more than a welcome in it. The words alone could satisfy him, or he could have found a family to take the place of his own and room to live at ease.",
       "translation": [
-        "I fed on your kindness and your gifts,",
-        "and drank my fill of your welcome."
+        "I ate my fill of your kindness and gifts",
+        "and drank my fill of the welcome you gave me."
       ]
     },
     "29": {
@@ -470,7 +470,7 @@
       "word": "بِعَزيمَةٍ",
       "head": "عَزيمَة",
       "root": "ع ز م",
-      "meaning": "With firm resolve. The performance and Cairo edition have bi-azima; al-Sayrafi prints bi-azma and records the longer form in his apparatus. The meaning is the same."
+      "meaning": "With firm resolve. Al-Sayrafi also records bi-sarima (بصريمة), a determination to see something through."
     },
     "16.2.3": {
       "word": "حُلوكَتِهِ",
@@ -533,7 +533,7 @@
     "19.1.5": {
       "word": "وائِلٍ",
       "head": "وائِل",
-      "meaning": "Wa’il ibn Qasit: the common ancestor of Taghlib and Bakr in Arab genealogies, and thus of the patron’s tribe."
+      "meaning": "Wa'il ibn Qasit: the common ancestor of Taghlib and Bakr in Arab genealogies, and thus of the patron’s tribe."
     },
     "19.2.4": {
       "word": "الزَّكِيِّ",
@@ -554,7 +554,7 @@
     "20.2.4": {
       "word": "وَيَعرُبِ",
       "head": "يَعرُب",
-      "meaning": "Ya’rub: an ancestral name in southern Arab genealogy. With Udd it extends the praise across the major genealogical groupings."
+      "meaning": "Ya'rub: an ancestral name in southern Arab genealogy. With Udd it extends the praise across the major genealogical groupings."
     },
     "21.1.1": {
       "word": "بِالرَّحبَةِ",
@@ -657,7 +657,7 @@
     "26.1.2": {
       "word": "مالِكَ",
       "head": "مالِك",
-      "meaning": "Malik ibn Tawq: an Abbasid governor of Taghlib, lord of al-Rahba and a noted patron. He died in 260 AH (873–874 CE)."
+      "meaning": "Malik ibn Tawq of the tribe of Taghlib. He founded al-Rahba on the Euphrates, governed Damascus for al-Mutawakkil and was known for his generosity."
     },
     "26.1.4": {
       "word": "المالِكينَ",
@@ -683,7 +683,7 @@
     },
     "28.2.2-5": {
       "word": "مِن أَهلٍ لَدَيكَ وَمَرحَبِ",
-      "meaning": "From the greeting “welcome”, literally words offering family and spaciousness. The kind reception becomes a drink that satisfies him."
+      "meaning": "From the host’s greeting ahlan wa-marhaban (أهلاً ومرحباً), “welcome.” Al-Ma'arri also hears the promise of family and ample room in the two words."
     },
     "29.1.3": {
       "word": "حِياطَةٍ",

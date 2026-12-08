@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "Suppose the House Sent Back Your Words",
-  "intro": "Al-Buhturi praises al-Fath ibn Khaqan, a close companion of the caliph al-Mutawakkil. The deserted house of the opening is asked to answer, while at court it is the poet himself who finds it hard to speak. A welcoming expression on the patron's face finally makes speech possible.",
+  "intro": "Al-Buhturi imagines Layla’s empty house answering him. Later, when he comes before his patron al-Fath ibn Khaqan, it is the poet who can hardly speak. A smile gives him the courage to go closer.",
   "abyat": {
     "1": {
       "translation": [
         "Suppose the house sent back the words you spoke,",
         "the campsite answered what you asked."
       ],
-      "sharh": "The traditional address to a deserted camp becomes an experiment. Suppose it really could answer."
+      "sharh": "Imagine calling into an empty house and hearing it speak back. The poet still has to reckon with what its answer could do for him."
     },
     "2": {
       "translation": [
@@ -81,7 +81,7 @@
         "I told the man who raised his eyes to glory,",
         "“Leave glory alone. Al-Fath ibn Khaqan occupies it.”"
       ],
-      "sharh": "The upward glance marks the customary turn from love to the patron."
+      "sharh": "A rival looks up towards glory as though he could climb there. Al-Fath already takes up all the room."
     },
     "12": {
       "translation": [
@@ -92,10 +92,10 @@
     },
     "13": {
       "translation": [
-        "Through him the caliph's wars flare against oath-breakers.",
-        "Through him his extra gifts reach those seeking a way."
+        "Through him the caliph makes war on oath-breakers.",
+        "Through him the gifts come close to those who ask."
       ],
-      "sharh": "The same intermediary carries the caliph's power outward and brings his help near."
+      "sharh": "Oath-breakers face the caliph’s might through al-Fath. People seeking help receive the caliph’s gifts from the same hand."
     },
     "14": {
       "translation": [
@@ -193,7 +193,7 @@
         "I greeted him, but awe hampered my heart,",
         "wrestling from me the words I meant to say."
       ],
-      "sharh": "The struggle is over the words of the very poet who has come to deliver them."
+      "sharh": "He manages a greeting. Then awe wrests from him the very words he had come to say."
     },
     "28": {
       "translation": [
@@ -207,7 +207,7 @@
         "I drew near and kissed generosity in the hand",
         "of a handsome man with long, free-giving fingers."
       ],
-      "sharh": "Kissing a hand becomes the literal point of contact with a quality."
+      "sharh": "He kisses al-Fath’s hand as if he could kiss generosity itself. The open fingers make that generosity visible."
     },
     "30": {
       "translation": [
@@ -240,7 +240,7 @@
       "word": "وَاستَغزَرَ",
       "head": "اِستَغزَرَ",
       "root": "غ ز ر",
-      "meaning": "Drew forth a copious flow of tears. The verb shares a root with abundance."
+      "meaning": "Drew tears in a flood."
     },
     "3.2.4": {
       "word": "خَليطٍ",
@@ -275,7 +275,7 @@
       "word": "لِلخابِطينَ",
       "head": "خابِط",
       "root": "خ ب ط",
-      "meaning": "Petitioners for a gift. The image comes from striking trees to bring down fodder."
+      "meaning": "People seeking help. A khabit can be a traveller feeling his way at night or someone beating leaves from a tree for fodder."
     },
     "13.2.4": {
       "word": "نَوافِلُه",
@@ -350,7 +350,7 @@
       "word": "سِباطٍ",
       "head": "سِبط",
       "root": "س ب ط",
-      "meaning": "Smooth, straight and extended; applied to fingers, noses and figures."
+      "meaning": "Long and outstretched. Open fingers are a sign of an open hand."
     },
     "30.1.4": {
       "word": "المُدامُ",

@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Ma'n Has Gone His Way and Left Behind",
-  "intro": "Marwan ibn Abi Hafsa mourns Ma'n ibn Za'ida, a commander celebrated for his generosity who was killed while governing Sistan. The loss first darkens the sun and shakes whole provinces. Then a woman notices the colour and thinness of Marwan’s own body, and a repeated cry opens out to captives, orphans and poets. The final act belongs to a man who once travelled to Ma'n every year and now puts down his saddle.",
+  "intro": "Marwan ibn Abi Hafsa mourns Ma'n ibn Za'ida, who was killed at Bust while governing Sistan. He pictures the sun draped in mourning. Closer to home, a woman sees grief in his thin face and altered colour. Every year he used to saddle up to visit Ma'n. The elegy ends with him putting his saddle down.",
   "abyat": {
     "1": {
       "translation": [
@@ -67,7 +67,7 @@
         "On the day death struck Ma'n, it struck",
         "the noblest in deed among the living."
       ],
-      "sharh": "The verb for striking falls twice, once on an individual and once on a whole order of human worth. The following sequence of gifts supplies the evidence for that claim."
+      "sharh": "When death struck Ma'n, it took the most generous man alive. The next verses show the people who depended on his gifts."
     },
     "10": {
       "translation": [
@@ -81,7 +81,7 @@
         "No one setting out in search of kindness intended",
         "to travel to anyone but Ibn Za'ida."
       ],
-      "sharh": "The seeker’s choice of destination has become automatic. Naming the patron by his father makes the family name itself sound like an address."
+      "sharh": "A traveller could count on Ibn Za'ida’s generosity so completely that he would set out with just one destination in mind."
     },
     "12": {
       "translation": [
@@ -99,17 +99,17 @@
     },
     "14": {
       "translation": [
-        "No palms, even of those renowned for gifts, reached",
-        "either the right hand of his pair or the left."
+        "No hands, even among those famed for giving,",
+        "could match his right hand or his left."
       ],
-      "sharh": "The comparison is made hand to hand with men who are already givers. Even his less celebrated hand would be beyond their reach."
+      "sharh": "He compares generous hands. The other patrons, for all they give, cannot match even one of Ma'n’s."
     },
     "15": {
       "translation": [
         "His pools of generosity never ran dry,",
         "brimming with bucketful after bucketful,"
       ],
-      "sharh": "Grooves worn by repeated visitors would normally lead to a dwindling pool. Here fresh bucketfuls keep the water available to everyone who comes."
+      "sharh": "He invites us to picture people drawing great buckets from a pool. They keep coming for Ma'n’s gifts, yet the water never runs out."
     },
     "16": {
       "translation": [
@@ -179,14 +179,14 @@
         "You cannot govern the tears of an eye",
         "whose drops insist on falling in streams."
       ],
-      "sharh": "The mourner addresses himself as “you”. His eye acquires an independent will, turning the vast public loss into a failure of command over his own body."
+      "sharh": "Marwan turns to himself. He wants to master his tears, but his own eye seems determined to go on weeping."
     },
     "26": {
       "translation": [
-        "In your innards is a burning thirst of grief,",
-        "like the heat of a fire flaring up."
+        "Deep inside you grief burns",
+        "with the heat of a blazing fire."
       ],
-      "sharh": "Water pours from his eye, but nothing quenches the heat within. The verb for flaring is followed by its own verbal noun, prolonging the fire in the sound."
+      "sharh": "The tears pour from his eyes. Inside him grief still burns like fire."
     },
     "27": {
       "translation": [
@@ -242,7 +242,7 @@
         "After you, people see us as the remnants of an age",
         "that grants our fortunes nothing but destruction."
       ],
-      "sharh": "The word for remnants can be used of a routed force. Losing one man has made a whole family look to the world like the survivors of defeat."
+      "sharh": "The loss of Ma'n leaves the people who relied on him looking like so many scattered remnants. Their good fortune has gone with him."
     },
     "35": {
       "translation": [
@@ -254,9 +254,9 @@
     "36": {
       "translation": [
         "We used to drink our fill at that pool of yours",
-        "and never visit the scant bowls of muddy water."
+        "and had no need to visit the scant watering holes."
       ],
-      "sharh": "The full pool of giving has a poor counterpart in water that barely covers the mud. His dependants once had no need to try such supplies."
+      "sharh": "Ma'n gave them their fill. Atwan suggests that the other pools have so little water that the wind has covered them with dust. They stand for the misers to whom his people never had to go."
     },
     "37": {
       "translation": [
@@ -277,7 +277,7 @@
         "How my father would grieve for you when orphans",
         "go out dishevelled as though they had consumption."
       ],
-      "sharh": "The orphans’ unkempt appearance makes them look ill with a wasting disease. A simile gives neglect a bodily symptom."
+      "sharh": "The orphans go about unkempt and look as if they have a wasting illness. This is when people miss the man who once cared for them."
     },
     "40": {
       "translation": [
@@ -312,7 +312,7 @@
         "We stayed in al-Yamama when hope ran out,",
         "to stay without a wish to leave."
       ],
-      "sharh": "A place name puts a stop to the journeys of petitioners. The verb for staying is followed by its own noun, settling the household ever more firmly in place."
+      "sharh": "Marwan and his household stay in al-Yamama. The next verse gives their reason in a question. Where else is there to go now that Ma'n is dead?"
     },
     "45": {
       "translation": [
@@ -382,7 +382,7 @@
         "Grieving, he put down his saddle and swore",
         "an oath never to fasten travelling straps again."
       ],
-      "sharh": "Earlier the delegations unloaded at Ma’n’s courtyard. The poet lays his saddle down at home. The feminine pronoun in the recitation may point back to his oath. In Atwan’s text the masculine pronoun points to the saddle."
+      "sharh": "Earlier the delegations unloaded at Ma'n’s courtyard. The poet lays his saddle down at home. The feminine pronoun in the recitation may point back to his oath. In Atwan’s text the masculine pronoun points to the saddle."
     }
   },
   "words": {
@@ -663,7 +663,7 @@
       "word": "السِّحالا",
       "head": "السِّحال",
       "root": "س ح ل",
-      "meaning": "Watering places or their muddy remnants in the edition’s explanation."
+      "meaning": "Atwan suggests watering places so depleted that the wind has covered them with dust."
     },
     "37.1.1-2": {
       "word": "فَلَهفُ أَبي",

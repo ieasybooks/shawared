@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Everything Is Bound to Pass Away",
-  "intro": "In accounts of the Basus War, Bujayr’s death brings al-Harith ibn Ubbad into a feud between Bakr and Taghlib that he had refused to join. Al-Asma'i transmits only a short set of verses, while later literary tradition gives the poem a much longer life. Al-Nahari recites thirty-seven verses from that long recension, beginning with the passing of earthly things and the worth of good deeds. Each call to bring up the mare al-Na'ama returns the listener to a different aspect of Bujayr’s loss.",
+  "intro": "Al-Harith ibn Ubbad had stood apart from the war between Bakr and Taghlib. Al-Nuwayri relates that when his son Bujayr was killed, he thought the death would buy peace. Then he heard the killer had valued Bujayr at a strap from Kulayb’s sandal, and called for his mare, al-Na'ama. The Asma'iyyat preserves three verses under al-Harith’s name. The thirty-seven heard here belong to a longer version in which his call for the mare keeps breaking into his lament.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "Tell Umm al-Agharr to weep for Bujayr.",
         "Men have been parted from their wealth."
       ],
-      "sharh": "The speaker asks another person to carry the grief into the household. A dead man’s possessions survive him and are precisely what he can no longer reach."
+      "sharh": "He asks someone to tell Umm al-Agharr to mourn Bujayr. What a man possessed stays behind when he dies."
     },
     "4": {
       "translation": [
@@ -88,19 +88,19 @@
         "I kept out of Wa'il’s way so they might come to their senses.",
         "Taghlib would not let me stand apart."
       ],
-      "sharh": "His absence had once expressed a hope for his kinsmen’s recovery of judgement. He now lays the loss of that freedom at Taghlib’s door."
+      "sharh": "He had stayed out of the feud in the hope that his kinsmen would come to their senses. As he sees it, Taghlib took that choice away when they killed Bujayr."
     },
     "13": {
       "translation": [
         "They turned my forelock grey over Bujayr.",
         "They killed him unjustly, without a fight."
       ],
-      "sharh": "Grief becomes visible in a lock of grey hair. Bujayr died without the give and take of combat that might have made such a death intelligible to his father."
+      "sharh": "Grief has turned his hair grey. What hurts beyond the loss itself is that Bujayr was killed without a fight."
     },
     "14": {
       "translation": [
         "They killed him for the strap of Kulayb’s sandal.",
-        "A noble life is dear at the price of a strap."
+        "A noble life is too high a price for a strap."
       ],
       "sharh": "In the traditional account al-Muhalhil priced Bujayr’s life at a single thong from the dead Kulayb’s sandal. It is the deliberate smallness of the price that wounds."
     },
@@ -128,9 +128,9 @@
     "18": {
       "translation": [
         "Bring al-Na'ama’s tether close to me.",
-        "What is wanted is my deed, beyond my words."
+        "It is my deeds they want, not my words."
       ],
-      "sharh": "His own recurrent command is speech. Its purpose is to set something moving, to have the horse brought within reach."
+      "sharh": "He has made his vow. Calling for the mare is how he means to put it into action."
     },
     "19": {
       "translation": [
@@ -263,7 +263,7 @@
         "When that army sought our hospitality, we served it",
         "every keen-pointed, burnished blade."
       ],
-      "sharh": "Host and guest ordinarily meet over food. The two closely related words for hospitality set up that expectation before the last half delivers the bitter figure of the swords."
+      "sharh": "The same Arabic root runs through “we entertained him” and “our hospitality”. Only in the last half does he name what the army received in place of a meal."
     }
   },
   "words": {
@@ -460,7 +460,7 @@
     "20.2.4": {
       "word": "القَوالي",
       "root": "ق ل ي",
-      "meaning": "Women who spurn him, the reading Cheikho prints. Abu Hilal reads “the perfumes no longer knew it”, explaining that he gave up perfume after his son’s death."
+      "meaning": "Women who spurn him. Abu Hilal’s text makes the perfumes strangers to his hair because he gave them up in mourning. Al-Nuwayri quotes “my own men no longer know me”."
     },
     "21.2.1": {
       "word": "لِلسُّرى",

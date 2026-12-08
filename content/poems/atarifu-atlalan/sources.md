@@ -45,3 +45,9 @@ The final Cohere check has 82 clips, eighteen marked halves and 23 differing wor
 | 40.1 | ناجديها | أبدتنا جديها | Audar draws the first syllable of the tooth noun into the previous word. Both decoders use د for the interdental in ناجذيها. Ibn al-Shajari and the caption give the dual for war’s bared back teeth. The clip spellings do not establish a new lexical reading. |
 
 Editorial review complete.
+
+## Bilingual editorial review
+
+- At 5–10 the remembered privacy, smile and ringing ornaments precede the complaint about money. The two women themselves wake («هبتا»). At 8 the gloss expressly gives «لا خصاص فيه، أي لا فرج», one reading distinct from seeing light through the weave. [Ibn al-Shajari, Mukhtarat, I, p. 11](https://shamela.ws/book/740/12) · [p. 12](https://shamela.ws/book/740/13)
+- At 12 «أوعدتاني أن تبينا» reports what the two women threatened. The direct address follows at 13. At 15 the printed «تحلّم عن الأدنين» supports passing over offences. At 19 «الخط: الشقّ» and the heir disposing of the possessions put the owner’s bones in a narrow grave. The card retains both lexical senses of «يشري». [P. 12](https://shamela.ws/book/740/13)
+- At 28 «حمداً ولا غنى» supplies the two objects of ambition. At 36 the anthology joins the t to «ثمت». At 37–38 the list runs over the verse break, including the horse and «سرج قاتر», one that fits its back neither too loosely nor too tightly. [P. 13](https://shamela.ws/book/740/14) · [p. 14](https://shamela.ws/book/740/15)

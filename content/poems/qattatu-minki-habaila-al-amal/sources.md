@@ -44,3 +44,7 @@ The per-half check flagged 16. The decisions below use the narrow Cohere cut, th
 | 46.2 | Both isolated clips and continuous Audar write «بعادل». It leads by 4.05. Continuous Cohere, both prints and the studio text give «بعاجل الترحال», leaving without delay. The root of justice supplies no intelligible qualifier for this journey. The lexical card records the uncertain consonant. |
 
 The publisher al-Shankabutiyya credits Abd al-Rahman al-Humayn on nos. 10, 26 and 61 of its Abu al-Atahiya readings and on its recording of Malik ibn al-Rayb’s elegy for himself. The reciter profile links to the channel that supplied these credits. [No. 10](https://www.youtube.com/watch?v=deSfGFsrnFE) · [No. 26](https://www.youtube.com/watch?v=kIcZ34GYFBU) · [No. 61](https://www.youtube.com/watch?v=ZGeC00tudl4) · [Malik ibn al-Rayb](https://www.youtube.com/watch?v=7DIk9EyyajA)
+
+### Two ropes and the price of asking
+
+Faisal, no. 295, pp. 280–281, records the report about Utba and prints «يا دنيا» at 2. P. 284 puts «قست السؤال فكان أعظم قيمة» before its comparison «من كل عارفة أتت بسؤال». The closing image is «مثل حلّ عقال». Faisal says that the last three verses are in *al-Aghani* although absent from two of his witnesses. Al-Sharishi III, p. 233 also quotes the opening and explicitly names the world. [Faisal, opening](https://archive.org/details/0017pdf_202002/page/n320/mode/1up) · [Closing page](https://archive.org/details/0017pdf_202002/page/n324/mode/1up) · [Al-Sharishi](https://shamela.ws/book/760/1184)

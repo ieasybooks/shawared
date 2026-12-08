@@ -83,3 +83,7 @@ Release **`2eaa342381c8e88e`** binds the current text, manifest, word alignment 
 | 22.2 | — | وأعينها وأكف عما ساها | The whole closing half is recovered. ساها is the metrical shortening of ساءها; the ending is retained through its sustained vowel before the exported tail. |
 
 The final structural audit checks every narrow and widened WAV against the exact PCM samples in the app master, verifies snapshot hashes and the text of every aligned word, and checks all **75 paired lexical addresses**, **44 translated halves** and **22 Arabic/English explanations**. House-style and scoped content checks pass; audio publication remains pending for the batch. The alignment’s success is not evidence that every consonant is acoustically certain: the qualifications above remain part of the edition.
+
+## Who speaks and who falls
+
+Mawlawi, pp. 303 and 306, presents the poem under Antara’s name. Al-A'lam explains «تجدّل القرنان بتجدّل صاحبهما» and also allows the single combatant to fall. Al-Shimshati p. 117 heads a related passage «وقال السفاح بن خالد لما رجع إلى قومه» and ends with Banu Numayr, rather than the address to Abla. The domestic verses in Mawlawi pp. 308–309 return the speaker from battle to his neighbour’s door. [Mawlawi, p. 306](https://archive.org/details/3562pdf/page/n311/mode/1up) · [p. 308](https://archive.org/details/3562pdf/page/n313/mode/1up) · [Al-Shimshati, p. 117](https://archive.org/download/lis_gr32/lis_gr3218.pdf#page=112)

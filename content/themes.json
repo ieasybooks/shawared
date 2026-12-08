@@ -23,7 +23,7 @@
       "en": "Praise"
     },
     "definition": {
-      "ar": "يمدح شخصًا أو جماعة أو صاحب مهنة بما صنعوا أو بما عرف لهم من الخصال.",
+      "ar": "يمدح الشاعر فردًا أو جماعة، كأهل مهنة، بذكر ما يستحقّ الثناء من أعمال أو خصال.",
       "en": "The poet praises a person, a community or the members of a profession for their deeds or character."
     },
     "example": {
@@ -41,8 +41,8 @@
       "en": "Love poetry"
     },
     "definition": {
-      "ar": "يتخذ من المحبوب أو اللقاء أو أحوال العشاق مدارًا للقول.",
-      "en": "The beloved, a meeting or the experiences of lovers give the poem its subject."
+      "ar": "يصف الشاعر محبوبه أو يتحدّث عمّا يشعر به العشّاق حين يلتقون وحين يفترقون.",
+      "en": "The poet describes the beloved or speaks of what lovers feel when they meet or are parted."
     },
     "example": {
       "poem": "al-muinisa",
@@ -59,8 +59,8 @@
       "en": "Boasting"
     },
     "definition": {
-      "ar": "يحتجّ الشاعر لفضله أو لفضل قومه بمآثر يُسمّيها أو يرويها.",
-      "en": "The poet recounts deeds that attest to personal merit or bring honour to a people."
+      "ar": "يفخر الشاعر بنفسه أو بقومه، فيذكر نسبًا يعتزّ به أو خصالًا ومآثر.",
+      "en": "Poets speak with pride of their own qualities and deeds, their ancestry or the achievements of their people."
     },
     "example": {
       "poem": "ana-ibnu-jala",
@@ -77,8 +77,8 @@
       "en": "Longing and homesickness"
     },
     "definition": {
-      "ar": "يستعيد غائبًا أو مكانًا أو زمنًا ويتمنّى الرجوع إليه.",
-      "en": "The poet remembers someone absent, a place left behind or a time gone by, and longs for a return."
+      "ar": "يحنّ الشاعر إلى من غاب عنه، أو إلى مكان فارقه أو زمن مضى.",
+      "en": "The poet longs to see someone again, to return to a place or to relive a time gone by."
     },
     "example": {
       "poem": "nuniyyat-ibn-zaydun",
@@ -112,8 +112,8 @@
       "en": "Verse fables"
     },
     "definition": {
-      "ar": "تجري الحكاية على ألسنة شخصيات تتكشّف العبرة في أقوالها أو في عاقبة فعلها.",
-      "en": "Characters tell a story through their words and actions. Its lesson emerges from what they say or how they fare."
+      "ar": "يروي الشاعر حكاية قصيرة، كثيرًا ما تتكلّم فيها الحيوانات. وتظهر العبرة في أقوال الشخصيات أو فيما يحدث لها.",
+      "en": "The poet tells a short story, often about animals that speak. Its lesson emerges from what the characters say or how they fare."
     },
     "example": {
       "poem": "al-thalab-wal-dik",
@@ -130,7 +130,7 @@
     },
     "definition": {
       "ar": "يُنظَم فيه علم أو متن أو جملة من المعارف للتفهيم أو تيسير الحفظ.",
-      "en": "A poet sets a field of knowledge, a teaching text or a set of rules to verse to help readers understand and remember it."
+      "en": "The poet puts a lesson, a set of rules or a teaching text into verse to make it easier to understand and remember."
     },
     "example": {
       "poem": "muthallath-qutrub",
@@ -181,8 +181,8 @@
       "en": "Descriptive verse"
     },
     "definition": {
-      "ar": "يفصّل هيئة مرئيّ أو مشهد وحركته حتى يصير التصوير غرضًا قائمًا بذاته.",
-      "en": "The appearance and movement of a creature, an object or a scene become the subject of the poem."
+      "ar": "يتتبّع الشاعر تفاصيل ما يصفه حتى يتخيّله السامع، كفرس يعدو أو ليل يطول على المهموم.",
+      "en": "The poet dwells on how something looks, moves or feels, from a horse at full gallop to a night that seems endless."
     },
     "example": {
       "poem": "muallaqat-imri-al-qays",
@@ -268,8 +268,8 @@
       "en": "Reproach"
     },
     "definition": {
-      "ar": "يواجه المخاطَب بما أخلف من عهد أو قصّر فيه من حق الصحبة.",
-      "en": "The poet confronts someone who has broken a promise or fallen short of the obligations of friendship."
+      "ar": "يلوم الشاعر من جفاه أو خذله حين كان يرجو مودّته أو عونه.",
+      "en": "The poet reproaches someone for growing distant or for failing to help in a time of need."
     },
     "example": {
       "poem": "law-kuntu-min-mazin",
@@ -303,7 +303,7 @@
     },
     "definition": {
       "ar": "يتناول البذل للضيف أو السائل، أو كلفة السخاء على صاحبه.",
-      "en": "The poet describes giving to a guest or a petitioner, or considers what generosity costs the giver."
+      "en": "The poet writes about welcoming guests and giving to those who ask for help. Some poems also ask what generosity costs the giver."
     },
     "example": {
       "poem": "yuatibuni-fi-al-dayn",
@@ -372,8 +372,8 @@
       "en": "Political verse"
     },
     "definition": {
-      "ar": "يناقش السلطان أو أحوال الحكم أو يتخذ موقفًا من صراع سياسي.",
-      "en": "The poet weighs the use of power, questions how a ruler governs or takes sides in a political dispute."
+      "ar": "يتناول الشاعر شؤون الحكم، أو ينحاز إلى طرف في نزاع سياسي، أو يصوّر أثر النزاع في حياة الناس.",
+      "en": "The poet considers how power is used, takes sides in a political struggle or shows how it affects people’s lives."
     },
     "example": {
       "poem": "ala-qul-li-sinhaja",
@@ -389,7 +389,7 @@
       "en": "Patience"
     },
     "definition": {
-      "ar": "يتأمّل احتمال الشدائد أو يوصي بالثبات عند وقوعها.",
+      "ar": "يصف الشاعر صبر المرء على الشدائد أو يحثّه على الثبات عند وقوعها.",
       "en": "The poet reflects on endurance or urges steadfastness in the face of hardship."
     },
     "example": {

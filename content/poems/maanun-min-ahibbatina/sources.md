@@ -45,3 +45,13 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 54.1 | «حصاه» → «حصاهم» | Both whole-track transcripts match. |
 
 At the clip edges the isolated recogniser also reported 12.1 ends with «يك», 44.2 starts with «ما». Cohere gives «معين ماء فما صدقت» across 12.1–12.2. Both full-track transcripts join «ممّا فعلت» across 44.1–44.2.
+
+## Notes on the explanations
+
+Opening. Al-Tabrizi distinguishes «معان في أول البيت: موضع بعينه» and «المعان: المنزل». He hears the horses and enslaved singers in the answering sounds, «فخيلهم تصهل وقيانهم تغني». [Cairo, *Shuruh Saqt al-zand*, I, pp. 172–173](https://archive.org/details/4034pdf/page/n188/mode/1up)
+
+At 37 the two things that meet are celestial bodies. Al-Batalyawsi specifies «قران الكواكب» and the astrologers’ reading of «انتقال الدول». The allusion is to their supposed power. At 39 al-Tabrizi says «والدماء تجري على لبّاتها» and «عنى بالجون الدم». The dark colour is the blood on the horses’ chests. [Cairo, pp. 199–200](https://archive.org/details/4034pdf/page/n215/mode/1up)
+
+At 46 the bright and dim stars form different reflections. Al-Khwarazmi says «كثير الضوء يُرى فيه كالطافي، وما كان قليله يُرى كالراسب». At 47–48 the women flee the dawn and leave their ornament. Al-Tabrizi reports «القلادة، وقيل السوار» and prefers the bracelet. The two pieces are «الهلال في السماء ... ونصفه الآخر في الماء». The explanations distinguish the pool from the story imagined over it. [Cairo, pp. 209–211](https://archive.org/details/4034pdf/page/n225/mode/1up)
+
+At 50 al-Tabrizi gives «أم النجوم: المجرة». Al-Khwarazmi says «ولأن المجرة نجوم مشتبكة فالدرع تشبه بها». The tangled stars make the rings of night’s armour. [Cairo, pp. 212–213](https://archive.org/details/4034pdf/page/n228/mode/1up)

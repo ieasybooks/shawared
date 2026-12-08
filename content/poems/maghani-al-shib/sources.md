@@ -56,3 +56,9 @@ Wafir, with nun as rawiy. At bayt 1 the sadr scans مفاعيلن / مفاعيل
 ## Final timing check
 
 The final highlight for 48.2 ends at 339.57 s on the app master. That half-line was transcribed again. The final per-half check flags 22 halves.
+
+## Notes on the explanations
+
+The first half compares the valley’s dwellings with other dwellings, and the second half supplies spring as its counterpart. When light makes apparent coins on the poet’s clothes, the failure of his hand to catch them completes the image. The horse is the speaker at 17–18 and the rider’s reply brings in his host. [Al-Wahidi, pp. 381–382](https://shamela.ws/book/754/381) · [The horse and its rider](https://shamela.ws/book/754/382).
+
+The goods at 29–30 can safely be left in a bend of a valley without human watchers. At 45 al-Wahidi explains «فزاد عدد حروفه وصغر معناه», the two extra letters of the diminutive and the corresponding wish about an enemy’s sons. [Al-Wahidi, p. 383](https://shamela.ws/book/754/383) · [Al-Wahidi, p. 384](https://shamela.ws/book/754/384).

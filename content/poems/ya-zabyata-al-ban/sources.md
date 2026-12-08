@@ -32,3 +32,7 @@ The paired English translation and the Arabic and English explanations were writ
 ## Final timing check
 
 The final highlight for 18.2 ends at 177.07 s on the app master. The 4 half-lines whose end times changed were transcribed again. The final per-half check flags 5 halves.
+
+## Reading notes
+
+The heading dates the Hijazi poem to Muharram 395. On p. 107 «رائحة … عرفناها برياك» identifies the scent recognised on the wind. On p. 108 «كل ذي دين وماطله» puts creditor and delaying debtor on distinct words, and «نطفة … ثناياك» gives the drop of water and the beloved’s front teeth. The dark hair as hunting equipment in 18 answers the opening gazelle. [Diwan II, p. 107](https://archive.org/details/20191017_20191017_2122/page/n793/mode/1up) · [P. 108](https://archive.org/details/20191017_20191017_2122/page/n794/mode/1up)

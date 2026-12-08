@@ -63,3 +63,7 @@ A second reader checked the text against Faisal's scan and the notes, sharh and 
 - **Bayt 6 (en):** the translation now keeps the repeated verb.
 - **Bayt 12 (en):** «يُرى» translated, not the rejected «بدا».
 - **Intro and bio:** claims not in *al-A'lam* replaced with what it says; the caliph named.
+
+### Mourners, memory and hope
+
+Faisal, poem 449, pp. 432–433, reads «لم يلبثا ... أن بُكيا» at 3, the same two mourners becoming the objects of weeping. At 7 «ذكر الذاكرين له» is the memory living people keep of the dead man. At 8 «مات رجاء الناس منه» explains what the living cease to expect. His apparatus gives the two vowels of يأمل at 2. [Faisal, p. 432](https://archive.org/details/0017pdf_202002/page/n472/mode/1up)

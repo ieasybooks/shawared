@@ -4,35 +4,35 @@
     "name": "Shawared"
   },
   "title": "Tears Ran and Paid the Dwelling Its Due",
-  "intro": "Al-Mutanabbi’s tears pay a debt to an abandoned dwelling before a dream visitor leads him into a dialogue. A young woman’s reply introduces al-Mughith ibn Ali al-Ijli, whose reputation drew the poet from Aleppo to Antioch. The final verses turn back to the speaker’s own choice of how to live.",
+  "intro": "Al-Mutanabbi weeps at an abandoned home and dreams of a woman who draws away whenever he reaches for her. Later he asks a girl how a gazelle like her can be an Arab. She answers with a comparison of her own. Al-Mughith ibn Ali looks like a lion, yet belongs to the tribe of Ijl. He is the man the poet travelled from Aleppo to Antioch to praise.",
   "abyat": {
     "1": {
       "translation": [
         "Tears ran and paid the ruined dwelling its due",
-        "for its people. They healed no grief, nor came close."
+        "for its people. Did they heal me? They never even came close."
       ],
-      "sharh": "Tears meet an obligation to the place. Their effect on the mourner is a different matter."
+      "sharh": "His tears have done what he owes the people who lived here. He is still grieving just as deeply."
     },
     "2": {
       "translation": [
         "We turned aside. It took what reason parting had spared",
         "and gave back none of what was gone."
       ],
-      "sharh": "The visit adds a second loss to the first."
+      "sharh": "Parting had cost them much of their reason. Visiting the empty dwelling takes what little sense they had left."
     },
     "3": {
       "translation": [
         "I watered it with tears it took for rain,",
         "streaming from eyelids it took for clouds."
       ],
-      "sharh": "The abandoned ground mistakes human grief for a whole system of weather."
+      "sharh": "He weeps so much that the ground might mistake his tears for rain and his eyes for the clouds that sent it."
     },
     "4": {
       "translation": [
         "She whose phantom threatened me by night lived there.",
         "My eyes spoke no truth, yet it told no lie."
       ],
-      "sharh": "The dream is real as an experience, although its visitor has no body."
+      "sharh": "In the dream she threatened to leave him. His eyes deceived him into thinking she was there, but her phantom kept its word. Whenever he drew close, it pulled away."
     },
     "5": {
       "translation": [
@@ -60,7 +60,7 @@
         "Fair, she makes you hope for what her dress conceals,",
         "yet how far beyond the seeker’s reach it lies."
       ],
-      "sharh": "The next image will give this difference between sight and touch a physical form."
+      "sharh": "The sight of her makes him hope for intimacy. As soon as he reaches for it, he discovers how far out of reach she is."
     },
     "9": {
       "translation": [
@@ -81,7 +81,7 @@
         "She laughed and said, “Like Mughith, a lion of al-Shara",
         "to the eye, and a man of Ijl by descent.”"
       ],
-      "sharh": "Her reply provides the pivot into praise of Mughith ibn Ali al-Ijli."
+      "sharh": "She laughs at the question. If al-Mughith can look like a lion and still belong to Ijl, she can look like a gazelle and still be an Arab. Her answer gives the poet his way into praising him."
     },
     "12": {
       "translation": [
@@ -92,8 +92,8 @@
     },
     "13": {
       "translation": [
-        "If his mind entered a cripple, he would walk,",
-        "a fool would wake to sense, a mute man speak in public."
+        "If his mind entered someone unable to walk, he would walk,",
+        "a fool would come to his senses, a man unable to speak would give a speech."
       ],
       "sharh": "Intellect is imagined as a transferable power affecting body, judgement and speech."
     },
@@ -177,7 +177,7 @@
     "25": {
       "translation": [
         "Ibn Ali is unsatisfied to gain a rank",
-        "whose seeker already complains of exhaustion and failure."
+        "that wears out those who seek it and leaves them short."
       ],
       "sharh": "His starting point is already beyond an ordinary rival’s reach."
     },
@@ -211,10 +211,10 @@
     },
     "30": {
       "translation": [
-        "You climbed ranks so high that thought, following,",
-        "passed the shooting stars in your tracks."
+        "Ranks so high that thought itself followed them",
+        "and passed the shooting stars while still in their tracks."
       ],
-      "sharh": "Imagining the rise alone takes the pursuer beyond the sky."
+      "sharh": "In trying merely to imagine the heights they have reached, the poet’s thought goes beyond the stars and still trails behind them."
     },
     "31": {
       "translation": [
@@ -246,7 +246,7 @@
     },
     "35": {
       "translation": [
-        "My age made me taste a trial on which I choked.",
+        "My times made me taste a trial that choked me.",
         "Had it tasted it, it would weep and sob all its life."
       ],
       "sharh": "The giver of the bitter dose is imagined as unable to bear it."
@@ -277,7 +277,7 @@
         "Death gives me a better excuse, endurance suits me best.",
         "The land is wide, and the world goes to the victor."
       ],
-      "sharh": "The poem has travelled from a lover’s inability to hold light to the speaker’s own uncompromising claim on life."
+      "sharh": "He could better answer for dying in pursuit of honour than for living in humiliation. He can endure hardship or travel on. As he sees it, the world belongs to whoever prevails."
     }
   },
   "words": {
@@ -303,7 +303,7 @@
       "word": "طَيفٌ",
       "head": "طَيف",
       "root": "ط ي ف",
-      "meaning": "Phantom."
+      "meaning": "The figure of someone who visits in a dream."
     },
     "5.2.1": {
       "word": "جَمَّشتُهُ",
@@ -377,7 +377,7 @@
       "word": "يَصطَحِبا",
       "head": "اِصطَحَبَ",
       "root": "ص ح ب",
-      "meaning": "Kept company. The coin leaves its owner’s hand before either can grow familiar with the other."
+      "meaning": "Keep each other company. He gives the coins away before one dinar can get to know another."
     },
     "23.1.3-4": {
       "word": "غُرابَ البَينِ",

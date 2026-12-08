@@ -29,17 +29,17 @@
     },
     "4": {
       "translation": [
-        "Do you see the best of men, his bier",
-        "borne by young men beyond the camp?"
+        "Have you seen the finest of men borne on a litter",
+        "by young men carrying him beyond the camp?"
       ],
-      "sharh": "The imagined passage of a bier gives his worst fear the clarity of a witnessed scene. The prayer that follows explains the urgency of this vision."
+      "sharh": "The king is so ill that young men carry him through the camp and beyond it on a litter. People can see his condition and pray for his recovery."
     },
     "5": {
       "translation": [
-        "We stand beside him asking God to spare him,",
-        "to restore a king to us and one who makes the land thrive."
+        "We stand beside him asking God to let him live,",
+        "to give us back our kingdom and the man who makes the land thrive."
       ],
-      "sharh": "His wish has two beneficiaries. The people would regain their ruler, and the land the person upon whose prosperity its own depends."
+      "sharh": "They stand beside the sick king and pray for his life. His recovery would restore their kingdom and the man who keeps their land flourishing."
     },
     "6": {
       "translation": [
@@ -53,7 +53,7 @@
         "May good be yours. If earth should cover you, one man,",
         "the fortune of all would stumble and limp."
       ],
-      "sharh": "The dead would amount to one man by number. In their common fortune, however, everyone would go lame."
+      "sharh": "Only one man would be buried, yet everyone’s good fortune would limp at his loss."
     },
     "8": {
       "translation": [
@@ -134,10 +134,10 @@
     },
     "19": {
       "translation": [
-        "May a downpour visit him at dawn, and may he always",
-        "stand high above everyone who opposes him."
+        "May victory greet him at dawn, and may he ever",
+        "prevail over all who oppose him."
       ],
-      "sharh": "Morning rain belongs to the land. The “high heel” of the Arabic idiom belongs to a man prevailing over his opponents."
+      "sharh": "After the prayer for rain comes a wish for victory. May al-Nu'man wake triumphant and keep the upper hand over every enemy."
     },
     "20": {
       "translation": [
@@ -148,10 +148,10 @@
     },
     "21": {
       "translation": [
-        "I found him a day of destruction to his enemy,",
-        "a sea of giving that makes the ferryboats seem light."
+        "I found him a day of ruin for his enemies,",
+        "a sea of giving that tosses ferries like weightless things."
       ],
-      "sharh": "A disastrous day measures him from an enemy’s side. A sea buoyant enough to lift ferries measures him from a petitioner’s."
+      "sharh": "To an enemy he brings ruin. To those who ask his help his giving is a sea so powerful it tosses ferries about."
     }
   },
   "words": {
@@ -164,7 +164,7 @@
       "word": "نَعشُهُ",
       "head": "نَعش",
       "root": "ن ع ش",
-      "meaning": "A bier carrying the dead person to burial."
+      "meaning": "His litter. The young men carried the very sick king on it."
     },
     "4.2.5": {
       "word": "الحَيَّ",
@@ -235,7 +235,7 @@
       "word": "يُبيرُ",
       "head": "أَبارَ",
       "root": "ب و ر",
-      "meaning": "Brings to ruin. The same king becomes a sea of gifts in the next half."
+      "meaning": "Brings to ruin."
     }
   }
 }

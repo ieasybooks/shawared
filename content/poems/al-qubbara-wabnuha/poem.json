@@ -6,6 +6,26 @@
   "themes": ["fables", "advice"],
   "abyat_in_full": 10,
   "added": "2026-11-24",
+  "references": [
+    {
+      "citation": {
+        "ar": "أحمد شوقي، الشوقيات، الطبعة الأولى، القاهرة، ١٨٩٨م، ج ١، ص ١٨١–١٨٢.",
+        "en": "Ahmad Shawqi, al-Shawqiyyat, first edition, Cairo, 1898, part I, pp. 181–182."
+      },
+      "url": "https://books.google.com/books?id=QIyl-Nj9R6UC&pg=RA1-PA181"
+    },
+    {
+      "citation": {
+        "ar": "أحمد شوقي، الشوقيات، دار العودة، بيروت، ١٩٨٨م، ج ٤، ص ١٥٧.",
+        "en": "Ahmad Shawqi, al-Shawqiyyat, Dar al-Awda, Beirut, 1988, part IV, p. 157."
+      },
+      "url": "https://archive.org/details/BBib-Alex-02915/page/n352/mode/1up",
+      "note": {
+        "ar": "في البيت الثالث «بجنب عود» في هذه الطبعة، وفي الطبعة الأولى «بجنب عودى» التي تحتمل أن الأمّ تعني عودها.",
+        "en": "In verse 3 this edition has “beside a twig”. The first edition’s spelling also allows the mother to say “beside my twig”."
+      }
+    }
+  ],
   "abyat": [
     {"n": 1, "sadr": "رَأَيتُ في بَعضِ الرِّياضِ قُبَّرَةً", "ajuz": "تُطَيِّرُ اِبنَها بِأَعلى الشَّجَرَةِ"},
     {"n": 2, "sadr": "وَهيَ تَقولُ يا جَمالَ العُشِّ", "ajuz": "لا تَعتَمِد عَلى الجَناحِ الهَشِّ"},

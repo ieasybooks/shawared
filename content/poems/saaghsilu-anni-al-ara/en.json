@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "I Shall Wash the Shame from Me with the Sword",
-  "intro": "The Hamasa commentators connect Sa'd ibn Nashib’s poem with the destruction of his house in Basra. A building and a reputation can both be damaged, and the speaker makes a difficult choice between them. Umar sings the verse about the house even though the video’s written lyrics omit it.",
+  "intro": "Sa'd ibn Nashib had a house in Basra. Al-Zirikli names Bilal ibn Abi Burda as the man who pulled it down, and records another account naming al-Hajjaj. Sa'd addresses the men who would demolish his house. He can bear losing it more easily than he can bear lasting disgrace.",
   "abyat": {
     "1": {
       "translation": [
         "I shall wash the shame from me with the sword,",
-        "bringing upon myself whatever God decrees."
+        "whatever may bring my appointed death upon me."
       ],
-      "sharh": "The washing image gives disgrace a physical presence. The speaker accepts that the outcome lies beyond his control."
+      "sharh": "He vows to wash the shame away, even if that brings him his appointed death. Another reading has him accept whatever God’s decree may bring."
     },
     "2": {
       "translation": [
@@ -30,37 +30,37 @@
     "4": {
       "translation": [
         "If you treacherously pull down my house, it is",
-        "the legacy of a generous man who took no account of consequences."
+        "the legacy of an honourable man who cares nothing for the consequences."
       ],
-      "sharh": "The inheritance contains a disposition as well as a building. Losing one can prove the survival of the other."
+      "sharh": "Sa'd calls himself the honourable man. The house is his to leave to those who come after him. The men who pull it down cannot make him accept disgrace by taking away his property."
     },
     "5": {
       "translation": [
         "A man at home in dire straits, he seeks no companion",
         "in the terrible affair he means to undertake."
       ],
-      "sharh": "Calling him a brother to dangers makes familiarity with them sound like kinship. He is ready to face a grave undertaking alone."
+      "sharh": "He describes himself as at home in danger, ready to undertake a frightening affair alone. Another version describes a man of firm resolve who settles a matter alone."
     },
     "6": {
       "translation": [
-        "when he resolved, his determination was never turned back,",
-        "and fear never accompanied what he did."
+        "When he resolves, nothing turns him from his purpose,",
+        "and he does what he does without fear."
       ],
-      "sharh": "The repeated words for intention sound like a decision being made firm before it is carried out."
+      "sharh": "Once he has made up his mind, he goes ahead. Fear cannot turn him from it."
     },
     "7": {
       "translation": [
         "People of Rizam, put me forward as the man",
-        "who will lead your companies into the thick of death."
+        "who plunges into the ranks on his way to death."
       ],
-      "sharh": "The ancestral portrait gives way to a public request to be measured against it."
+      "sharh": "He calls on Banu Rizam to put him forward as the man who will plunge into the enemy ranks, facing death. Another version has him plunge into hardships."
     },
     "8": {
       "translation": [
         "When he resolves, he sets his purpose before his eyes",
         "and turns aside from thoughts of the consequences."
       ],
-      "sharh": "A decision becomes something he can literally keep in view. The repetition of resolve recalls the earlier portrait."
+      "sharh": "He keeps what he means to do before his eyes until he has done it. He looks away from whatever might follow."
     },
     "9": {
       "translation": [
@@ -87,13 +87,13 @@
       "word": "غَمَراتٍ",
       "head": "غَمرَة",
       "root": "غ م ر",
-      "meaning": "Overwhelming difficulties imaged as deep waters."
+      "meaning": "Perils that engulf a man. Another reading gives “resolutions”, decisions he sticks to."
     },
     "5.2.4": {
       "word": "مُفظِعِ",
       "head": "مُفظِع",
       "root": "ف ظ ع",
-      "meaning": "Appalling or formidable. Al-Jirawi’s Moroccan Hamasa also transmits this reading."
+      "meaning": "Formidable or overwhelming. Another reading means bringing a matter to a decision."
     },
     "7.1.2": {
       "word": "لَرِزامٍ",

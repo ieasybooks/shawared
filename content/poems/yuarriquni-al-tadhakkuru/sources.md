@@ -19,3 +19,7 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | Half and start | Isolated transcription difference (edition → clip) | Basis for the reading |
 | --- | --- | --- |
 | 11.2 · 84.58 s | «رزيه» → «رزقه» | The consonantal sequence is recovered in full Cohere after normalising vowel length and endings. |
+
+### Reading the poem
+
+The note to 8 on p. 84 places him at «ذهابه إلى الغزوات صباحاً» and at his evening return with «قراه الضيوف». On p. 85 «العجول: الثكلى» describes the bereaved mother (10), and «التأسي: التصبر» the speaker’s endurance among other mourners (12). The gloss on p. 84 for «بقنس» is «الأصل وأعلى الرأس». It does not itself explain the idiom as force. [Dar Sadir, p. 84](https://archive.org/details/diwan-al-khansa/page/n83/mode/1up) · [p. 85](https://archive.org/details/diwan-al-khansa/page/n84/mode/1up)

@@ -36,3 +36,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 4.2 · 54.48 s | «انفرجي» → «فرجي» | Wider clip gives «ولم أقل جزعا يا أزمة فردي». The edition retains «وَلَم أَقُل جَزَعاً يا أَزمَةُ اِنفَرِجي». |
 | 5.1 · 61.38 s | «اهفو» → «اهثو» | Wider clip recovers the edited half. |
 | 9.2 · 134.32 s | «المهج» → «المهجر» | Full take recovers the edited half. |
+
+## Bilingual editorial review
+
+Ibn Fadl Allah al-Umari transmits the poem in Masalik al-absar, VIII, pp. 377–380. The 44-verse text confirms the joins between the three excerpts. At p. 378 «عذب بما شئت غير البعد عنك … وخذ بقية ما أبقيت من رمق / لا خير في الحب إن أبقى على المهج» moves from the one exception he asks for to the life he offers up. The Sharh, p. 49, comments on «لم أقل جزعاً يا أزمة انفرجي» and the lover’s refusal to ask for release. At p. 380 the notes on «فالدار داري وحبي حاضر» identify «الحب: المحبوب», then explain the address to the travellers by citing the pardon for the people of Badr, «اعملوا ما شئتم». [Al-Umari, VIII, p. 377](https://shamela.ws/book/11790/3416) · [p. 378](https://shamela.ws/book/11790/3417) · [p. 380, notes 3–4](https://shamela.ws/book/11790/3419) · [Sharh, p. 49](https://archive.org/details/AAlexandrina-209437/page/n240/mode/1up)

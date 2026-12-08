@@ -5,7 +5,7 @@ import { meterName, METER_FEET } from "./i18n";
 describe("meter compatibility", () => {
   it("keeps the known meter's names and feet while leaving unknown published names readable", () => {
     expect(meterName("mutaqarib", "ar")).toBe("المتقارب");
-    expect(meterName("mutaqarib", "en")).toBe("al-Mutaqārib");
+    expect(meterName("mutaqarib", "en")).toBe("al-Mutaqarib");
     expect(METER_FEET.mutaqarib).toBe("فَعولُنْ فَعولُنْ فَعولُنْ فَعولُنْ");
     expect(meterName("future-meter", "en")).toBe("future-meter");
   });

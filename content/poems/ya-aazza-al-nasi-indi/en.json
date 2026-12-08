@@ -4,77 +4,77 @@
     "name": "Shawared"
   },
   "title": "Dearest of All People to Me",
-  "intro": "Baha al-Din Zuhayr reserves his most affectionate form of address for someone who has just broken a promise. His immediate wish is simply for one of them to be where the other is. The ending turns loss into life and being lost into a form of guidance.",
+  "intro": "Baha al-Din Zuhayr opens his reproach by calling the one who broke faith the dearest person he knows. He longs for company through a night he spends alone, then boasts that no lover who comes after him will ever measure up.",
   "abyat": {
     "1": {
       "translation": [
         "Dearest of all people to me,",
         "how could you break your pledge to me today?"
       ],
-      "sharh": "The beloved retains first place even in the very act of breaking faith."
+      "sharh": "His first words tell the beloved how dear he still is. Then comes the accusation that he has broken faith."
     },
     "2": {
       "translation": [
         "I shall complain to you of being far away.",
         "Perhaps my complaint will do some good."
       ],
-      "sharh": "The person responsible for separation is also the only one able to relieve it."
+      "sharh": "He takes his complaint to the very person he misses, in the hope it might do some good."
     },
     "3": {
       "translation": [
         "Where is my master to see me",
         "with tears upon my cheek?"
       ],
-      "sharh": "His tears are ready evidence, if only the person they are meant for would come and see."
+      "sharh": "He wants the beloved there to see the tears for himself."
     },
     "4": {
       "translation": [
-        "I pass the night enduring",
-        "what I endure there alone."
+        "I spend the night suffering",
+        "what I suffer in it alone."
       ],
-      "sharh": "Repeating the verb instead of listing sorrows gives the solitary night its duration."
+      "sharh": "He spends the night alone. Repeating “I suffer” makes the night seem to go on with no relief."
     },
     "5": {
       "translation": [
         "If only I were with you, my master,",
         "or you were here with me."
       ],
-      "sharh": "Two imagined journeys have exactly the same destination, being together."
+      "sharh": "He will go to the beloved or have the beloved come to him. All he wants is to be together."
     },
     "6": {
       "translation": [
-        "Be content with me. This alone",
-        "is what I seek and intend."
+        "Be pleased with me. That alone",
+        "is what I want, what I seek."
       ],
-      "sharh": "The repeated alternatives of the last verse give way to a single wish."
+      "sharh": "All the lover asks is to be in favour again."
     },
     "7": {
       "translation": [
         "Where is anyone to be found",
         "whose love among people equals mine?"
       ],
-      "sharh": "His claim to consideration rests on the exceptional measure of what he gives."
+      "sharh": "He challenges the beloved to name one person who could love as he does."
     },
     "8": {
       "translation": [
         "I have spoiled you for every",
         "lover who comes after me."
       ],
-      "sharh": "“Spoiled” is a compliment to his own devotion. Future lovers will be judged by an impossible standard."
+      "sharh": "He takes credit for spoiling the beloved. Anyone who loves him in the future will be measured against what he had here."
     },
     "9": {
       "translation": [
-        "I have become your servant,",
-        "but what a servant I am."
+        "I have become a slave",
+        "to you, and what a slave."
       ],
-      "sharh": "He can boast even about how completely he belongs to another."
+      "sharh": "Even as he calls himself a slave, he takes pride in how well he serves."
     },
     "10": {
       "translation": [
-        "In being lost in you is my life.",
-        "In going astray in you is my guidance."
+        "My undoing in you is my life.",
+        "Going astray in you is my guidance."
       ],
-      "sharh": "Loss and direction exchange their familiar meanings once love determines the destination."
+      "sharh": "He closes by saying what loving this person has done to him. His own undoing keeps him alive, and going astray has shown him his way."
     }
   },
   "words": {
@@ -82,7 +82,7 @@
       "word": "تُجدي",
       "head": "أَجدى",
       "root": "ج د ي",
-      "meaning": "Do some good or bear fruit, as he hopes his complaint will."
+      "meaning": "Do some good, prove of use."
     },
     "7.1.3": {
       "word": "يُلفى",
@@ -99,7 +99,11 @@
       "word": "تَلَفي",
       "head": "تَلَف",
       "root": "ت ل ف",
-      "meaning": "My undoing or destruction, called his life in the paradox that closes the poem."
+      "meaning": "My undoing or destruction."
+    },
+    "4.2.1-2": {
+      "word": "ما أُقاسي",
+      "meaning": "What I suffer. Palmer’s printed text has “my sighs”."
     }
   }
 }

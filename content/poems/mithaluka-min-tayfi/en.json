@@ -4,12 +4,12 @@
     "name": "Al-Buhturi's Diwan, Hasan Kamil al-Sayrafi and Abd al-Rahman al-Barquqi editions"
   },
   "title": "Your likeness, a returning phantom of imagination",
-  "intro": "Al-Buhturi praises al-Fath ibn Khaqan and then his son Muhammad, Abu al-Fath, after an opening on the beloved's dream image and spring flowers. The phantom overcomes distance, dew on anemones becomes playful tears, and rain clouds turn into the patron's hand. Al-Amidi discusses the precision of the floral comparisons, especially the choice of tears of flirtation; the later verses balance gifts against the lasting fame poetry provides. Osama al-Nahari performs all forty-three bayts, with the notes identifying recorded readings that differ from the two printed editions.",
+  "intro": "The beloved's likeness visits people too sleepy to return its greeting. Then the garden brings back the scent of those they love, and dew glistens like tears on the red cheeks of the anemones. In the rain clouds al-Buhturi sees the hand of al-Fath ibn Khaqan, whom he praises along with his son Muhammad.",
   "abyat": {
     "1": {
       "translation": [
-        "Your likeness, a returning phantom of imagination,",
-        "visits us from its distant horizon."
+        "Your likeness came to us again in a dream",
+        "from your far horizon."
       ],
       "sharh": "The beloved's likeness crosses a distance that waking life cannot overcome. The opening addresses that visiting image before turning to the woman it represents and the lover's response."
     },
@@ -53,7 +53,7 @@
         "People are only lovers who do not possess",
         "what they should have, or possessors who do not love."
       ],
-      "sharh": "He turns his private frustration into a general paradox: desire and possession rarely meet. The repeated Arabic word means one who feels longing, not simply one who has found something. The recorded “ought to have” replaces printed “seeks”."
+      "sharh": "He wants her love and cannot have it. Another man has it and feels no longing. The lover in the diwan lacks what he seeks. Here he lacks what ought to be his."
     },
     "8": {
       "translation": [
@@ -134,8 +134,8 @@
     },
     "19": {
       "translation": [
-        "He turns above the standing men; the gaze",
-        "of a seated, smiling host towards the delegation overtops them."
+        "Seated, he turns with a smile towards his guests,",
+        "and seems taller than the men who stand."
       ],
       "sharh": "Though seated, his attentive gaze seems to rise above the men standing around him. His smile tempers rank with welcome."
     },
@@ -165,7 +165,7 @@
         "His character has no fault, except that",
         "among them, few can match its example or assist it."
       ],
-      "sharh": "An apparent qualification turns into further praise: his only “fault” is the lack of equals. The deficiency belongs to those around him, not to his character."
+      "sharh": "Al-Fath has just one fault, if it can be called a fault. Hardly anyone around him can live up to his example or help him bear its demands."
     },
     "24": {
       "translation": [
@@ -200,7 +200,7 @@
         "How many a favour of his has reached my courtyard,",
         "with which I cut loose the hobbles of wandering rhymes."
       ],
-      "sharh": "The patron's favours release verses imagined as wandering camels held by hobbles. Gratitude sets poetic invention in motion."
+      "sharh": "Each gift gives the poet a reason to speak. He cuts the hobbles on his rhymes as if they were camels and lets them travel in al-Fath’s praise."
     },
     "29": {
       "translation": [
@@ -214,7 +214,7 @@
         "They are woven for him like patterned cloaks, as adornment,",
         "and strung about his gifts like necklaces."
       ],
-      "sharh": "Poems are woven and strung for the patron as ornaments celebrating his gifts. The recorded passive differs from the active verbs in print, while retaining the exchange of material generosity for crafted praise."
+      "sharh": "Here the poems are woven like cloaks and strung like necklaces. The verbs in the diwan can instead make the poems the artisans who weave and string that finery."
     },
     "31": {
       "translation": [
@@ -291,7 +291,7 @@
         "Would I deny your kindness when it is so great,",
         "when I do not deny even hidden goodness?"
       ],
-      "sharh": "If he acknowledges even quiet kindness, great generosity has a still stronger claim on his gratitude. The performed “great” agrees with al-Barquqi, while al-Sayrafi prints “plainly visible”."
+      "sharh": "He remembers even the kindness no one sees, so he could never forget so great a favour. Another reading, “plain to see”, sets visible and hidden kindness side by side."
     },
     "42": {
       "translation": [
@@ -403,7 +403,7 @@
       "word": "وَمُلِّكَ وَصلَها",
       "head": "مَلَّكَ",
       "root": "م ل ك",
-      "meaning": "Her affection was granted to someone else. The passive mullika takes the carefree man in the next half as its recipient, as the critical edition, card and phone trace support."
+      "meaning": "Her love was granted to another man, one who feels no longing for her."
     },
     "6.2.1-2": {
       "word": "خَلِيُّ الحَشا",
@@ -427,7 +427,7 @@
       "word": "يَنبَغي",
       "head": "اِنبَغى",
       "root": "ب غ ي",
-      "meaning": "Ought to have or is fitting for him. The recording's yanbaghi differs from printed/card yabtaghi, “seeks”; both are meaningful in the contrast between desire and possession."
+      "meaning": "Ought to be his. The diwan has “seeks”."
     },
     "8.1.3": {
       "word": "أَكنافَ",
@@ -451,7 +451,7 @@
       "word": "اللِّوى",
       "head": "لِوى",
       "root": "ل و ي",
-      "meaning": "A bend or end of a sand ridge. The card and contextual Cohere support al-Sayrafi's reading; al-Barquqi has al-Hima, and the short acoustic comparison is inconclusive."
+      "meaning": "A bend or the end of a sand ridge. Another reading gives al-Hima, the protected ground."
     },
     "8.2.6": {
       "word": "المُتَقاوِدِ",
@@ -511,7 +511,7 @@
       "word": "الأُقحُوانِ",
       "head": "أُقحُوان",
       "root": "ق ح و",
-      "meaning": "Chamomile or a daisy-like flower, with white petals and a yellow centre. Al-Barquqi prints arjuwan, a different colour-word; the performance follows the critical text."
+      "meaning": "A daisy-like flower with white petals round a yellow centre. Another reading has arjuwan, a red dye."
     },
     "12.2.2": {
       "word": "نُكَتٍ",
@@ -600,7 +600,7 @@
     "16.1.3-5": {
       "word": "الفَتحِ بنِ خاقانَ",
       "head": "الفَتح بن خاقان",
-      "meaning": "Al-Fath ibn Khaqan: al-Mutawakkil's secretary, companion and prominent court figure, killed with him in 247 AH (861 CE). The ode later praises his son Muhammad, Abu al-Fath. Several transcripts give Khatan, but the independent consonant trace supports q in Khaqan."
+      "meaning": "Al-Fath ibn Khaqan, companion of the caliph al-Mutawakkil and al-Buhturi’s patron. The poet later praises his son Muhammad, Abu al-Fath."
     },
     "16.2.1": {
       "word": "تَليها",
@@ -636,7 +636,7 @@
       "word": "شَقيقاً مُناسِباً",
       "head": "شَقيق",
       "root": "ش ق ق",
-      "meaning": "A brother by blood: generosity is native to his character. The recording agrees with al-Sayrafi; al-Barquqi has “an intimate kinsman”."
+      "meaning": "A brother by blood. Another reading makes generosity an intimate kinsman."
     },
     "18.2.3-4": {
       "word": "الحَليفِ المُعاقِدِ",
@@ -672,7 +672,7 @@
       "word": "الرَّواكِدِ",
       "head": "راكِد",
       "root": "ر ك د",
-      "meaning": "Still or motionless. Both editions, the card, contextual transcriptions and the independent k support this; one full transcript gives rawa'id instead."
+      "meaning": "Still, with scarcely a breath of wind."
     },
     "21.1.2": {
       "word": "بِالتَّبجيلِ",
@@ -688,7 +688,7 @@
       "word": "أُكرومَةً",
       "head": "أُكرومَة",
       "root": "ك ر م",
-      "meaning": "A noble quality or generous deed; the recorded and critical form differs from al-Barquqi's karuma."
+      "meaning": "A noble quality or a generous deed."
     },
     "23.2.2": {
       "word": "الأُسى",
@@ -698,7 +698,7 @@
     },
     "23.2.3": {
       "word": "فيهِم",
-      "meaning": "Among those men, referring back to the company. The recording gives the plural pronoun; both editions and the card have “in them” referring to his qualities, with feminine singular agreement."
+      "meaning": "Among these men. The diwan has “in these qualities”."
     },
     "24.1.5": {
       "word": "غَليلُهُ",
@@ -710,7 +710,7 @@
       "word": "يُضَرَّمُ",
       "head": "ضَرَّمَ",
       "root": "ض ر م",
-      "meaning": "Is kindled or fanned into flame. Print and card give the passive; the short recorded vowel does not by itself settle the voice."
+      "meaning": "Is fanned into flame, as anger burns in the envier’s breast."
     },
     "24.2.5": {
       "word": "المُكايِدِ",
@@ -770,7 +770,7 @@
       "word": "الأَجاوِدِ",
       "head": "جَواد",
       "root": "ج و د",
-      "meaning": "Generous men; the performance agrees with al-Sayrafi, while al-Barquqi prints “men of glory”."
+      "meaning": "Generous men. Another reading has “men of distinction”."
     },
     "28.1.1": {
       "word": "وَكَأَيِّن",
@@ -817,7 +817,7 @@
       "word": "يُحَكنَ",
       "head": "حاكَ",
       "root": "ح و ك",
-      "meaning": "Are woven for him; the independent vowels and vocalised transcript support the passive, while print and card give the active “they weave”."
+      "meaning": "Are woven like cloth. In the other reading the poems do the weaving."
     },
     "30.1.4": {
       "word": "البُرودِ",
@@ -904,7 +904,7 @@
       "word": "تَقَيَّلَ",
       "head": "تَقَيَّلَ",
       "root": "ق ي ل",
-      "meaning": "Followed or imitated a model. Narrow transcription gives “imagined”, but the wider controls and independent q support print and card taqayyala."
+      "meaning": "Followed an example, here that of his forebears."
     },
     "36.1.3": {
       "word": "مَسعاةَ",
@@ -958,13 +958,13 @@
       "word": "مَواعِدُ",
       "head": "مَوعِد",
       "root": "و ع د",
-      "meaning": "Promises or signs of future achievement; print and card have the shorter plural, while some transcriptions insert an extra long vowel during the chant."
+      "meaning": "Promises of what he may yet achieve."
     },
     "41.1.4": {
       "word": "جَليلَةٌ",
       "head": "جَليل",
       "root": "ج ل ل",
-      "meaning": "Great or weighty. The recorded form agrees with al-Barquqi; al-Sayrafi and the card have jaliyya, “plainly visible”."
+      "meaning": "Great. Al-Sayrafi also gives “plainly visible”."
     },
     "41.2.3": {
       "word": "لِلبِرِّ",
@@ -1012,7 +1012,7 @@
       "word": "وَيُنظَمنَ",
       "head": "نَظَمَ",
       "root": "ن ظ م",
-      "meaning": "Are composed about his gifts like beads strung in a necklace; the performed passive differs from the printed and displayed active form."
+      "meaning": "Are strung like beads on a thread. In the active reading the poems themselves string the beads."
     }
   }
 }

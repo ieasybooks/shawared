@@ -49,3 +49,7 @@ Release `34566fa001d9bf13bf79b7e22d6a968c7998014f45b2562b66cbacd16cbadb80`. **20
 | 10.1 | وَلَكِنْ أَذَلُّوهُ فَهَانَ وَدَنَّسُوا | ولكن أذلوه فهان ودنسوا | Extra witness comparison. Wider and both full transcripts give أذلوه فهان; retain this against al-Almawi’s أهانوه. |
 
 The ten Arabic and English explanations, twenty separate translated halves and 23 paired word notes were reviewed. Both mobile and desktop proofs were inspected without overflow or collisions. Content and house-style checks pass; audio publication is deferred to the complete batch. Research and acoustic evidence are in `media/research/yaquluna-li-fika/` and `media/work/E5cWzzGcNuI/`.
+
+## Reading notes
+
+The ten lines in Ibn al-Imad IV p. 354 move from «موقف الذل» to «دنّسوا محياه بالأطماع». At 4 the text has «أقلب كفي». At 5 «صيرته لي سلما» takes learning as the ladder to advantage. At 7 «لأخدم من لاقيت لكن لأخدما» turns the same verb round. Al-Almawi p. 111 agrees at 9 with «لعظما», while Ibn al-Imad has «تعظما». Ibn Asakir places the watering place before the opening complaint. [Ibn al-Imad IV, p. 354](https://shamela.ws/book/12398/1640) · [Al-Almawi, p. 111](https://shamela.ws/book/10016/93) · [Ibn Asakir LXXIII, p. 258](https://shamela.ws/book/71/32789)

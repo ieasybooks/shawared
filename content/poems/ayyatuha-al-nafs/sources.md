@@ -33,3 +33,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 12.1 · 117.24 s | «نواشرها» → «اواشرها» | Cohere recovers the edited words. |
 
 The 0.05 s clip margins produced the following edge words. 7.2 · 68.20 s begins with «اذا» in the isolated transcript. 10.1 · 94.74 s begins with «او» in the isolated transcript. The timeline follows the aligned words of the verse.
+
+## Bilingual editorial review
+
+At 1 al-Mubarrad explains what happens to fear once the dreaded thing has happened and the need to check grief when the loss cannot be recalled. He glosses the «ألمعي» at 3 by «الحديد القلب الذي يوقع الشيء موقعه». The poem has «لك», with Ibn Durayd and one other recension giving «بك». The published half keeps the former. [Al-Mubarrad, Jamal edition, p. 64](https://archive.org/details/1143pdf_201912/page/n63/mode/1up) · [Other print, p. 21](https://archive.org/details/1142pdf_201912/page/n20/mode/1up) · [Ibn Durayd, p. 34](https://shamela.ws/book/26986/31)
+
+At 5 al-Mubarrad calls تحوط a famine year and explains the concrete practice «فتنحر أولادها في السنة المجدبة إبقاء على ألبانها وشحومها». The calf is kept from suckling, rather than spared for its mother. At 12 the woman and child belong with those called to mourn. [Al-Kamil, III, p. 50](https://shamela.ws/book/8505/844) · [p. 51](https://shamela.ws/book/8505/845) · [Jamal edition, p. 64](https://archive.org/details/1143pdf_201912/page/n63/mode/1up)

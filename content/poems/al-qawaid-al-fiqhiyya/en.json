@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "Al-Sa'di’s Legal Maxims",
-  "intro": "Abd al-Rahman al-Sa'di gathered legal maxims from earlier jurists and finished his own commentary on them in Dhu al-Qa'da 1331 AH. He moves from intention and competing claims of benefit and harm to the language of legal texts and the terms people put into contracts. His examples show how a single incident can raise two questions, such as whether someone who broke another person’s property sinned and whether they owe its owner compensation.",
+  "intro": "Abd al-Rahman al-Sa'di gathered principles from earlier jurists and put them into verse so a student could remember them. His own commentary, finished in Dhu al-Qa'da 1331 AH, gives examples from worship and everyday dealings. Someone who breaks another person’s property by accident, for instance, can be free of blame and still owe the owner compensation.",
   "abyat": {
     "1": {
       "translation": [
         "Praise belongs to God, the Most High, the most gentle,",
         "who brings things together and distinguishes them."
       ],
-      "sharh": "Gathering things and telling them apart anticipates the jurist’s work. Cases belong together when they share the feature on which a ruling depends."
+      "sharh": "Al-Sa'di praises God’s gentleness. In his commentary, all people have this in common, that God creates and provides for them. Their appearance and other qualities distinguish them."
     },
     "2": {
       "translation": [
         "whose gifts are ample and abundant,",
         "whose purposes are many and wondrous."
       ],
-      "sharh": "The description still belongs to God. A gift is something the recipient enjoys. The wisdom behind giving it may reach further than the recipient sees."
+      "sharh": "He praises the gifts God extends to all creatures and the wisdom he sees in what God creates and commands."
     },
     "3": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "Work to understand the maxims",
-        "that gather scattered questions together."
+        "Take care to understand the maxims",
+        "that bring scattered cases together."
       ],
-      "sharh": "A single maxim can explain cases a student first meets in separate chapters. “Scattered” suggests animals that have strayed apart and must be gathered."
+      "sharh": "Students may meet similar cases in different chapters of a law book. Knowing the principle that connects them makes the cases easier to understand and remember."
     },
     "8": {
       "translation": [
@@ -151,7 +151,7 @@
         "the presumption is prohibition until permission is established.",
         "Understand, may God guide you, what is being dictated."
       ],
-      "sharh": "This supplies the missing predicate for the preceding list. Uncertainty about who owns something, for example, gives a person no entitlement to take it."
+      "sharh": "For the matters just listed, permission needs a definite ground. Someone unsure whether meat was lawfully slaughtered cannot treat that uncertainty as permission to eat it."
     },
     "22": {
       "translation": [
@@ -267,10 +267,10 @@
     },
     "38": {
       "translation": [
-        "Do what you can of the things required",
-        "if the rest of the command proves too difficult."
+        "Do the part of the task within your power",
+        "if the rest of what is required proves too difficult."
       ],
-      "sharh": "Someone able to stand for only part of a prayer can stand for that part. The attainable portion still has a place in the obligation."
+      "sharh": "Someone able to stand for only part of a prayer stands for that part. Al-Sa'di limits the rule to acts that can be divided. Fasting half a day on its own does not count as a day’s fast."
     },
     "39": {
       "translation": [
@@ -298,7 +298,7 @@
         "except terms that make the forbidden lawful",
         "or do the reverse. Know that those terms are void."
       ],
-      "sharh": "The parties’ agreement has no power to reverse a divine ruling. The verse identifies the offending stipulation as void."
+      "sharh": "In al-Sa'di’s account, even the agreement of both parties cannot make a term valid if it permits what the law forbids or forbids what it permits."
     },
     "43": {
       "translation": [
@@ -312,7 +312,7 @@
         "When two acts are equivalent, they combine.",
         "One is performed for both. Listen."
       ],
-      "sharh": "Two prayers can coincide in purpose. Al-Sa’di gives the example of someone who enters a mosque and offers two units intending both the regular voluntary prayer and the prayer of greeting."
+      "sharh": "Two observances of the same kind may require the same actions. A worshipper entering a mosque can pray two units intending both the regular voluntary prayer and the greeting of the mosque."
     },
     "45": {
       "translation": [
@@ -326,7 +326,7 @@
         "Whoever discharges an obligation for another",
         "may recover the outlay if they meant to claim it."
       ],
-      "sharh": "Someone who pays another person’s purchase-price debt intending reimbursement can reclaim it. Zakat or an expiation requires the person’s own religious intention, so a payment made on their behalf discharges it only with their authorisation."
+      "sharh": "Someone who pays a buyer’s debt intending to recover the money may ask the buyer to repay it. Zakat and expiation depend on the intention of the person who owes them. Paying on that person’s behalf requires their authorisation to discharge the obligation."
     },
     "47": {
       "translation": [

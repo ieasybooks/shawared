@@ -49,3 +49,7 @@ At 16.2 والهةٍ and والهةً tie at −18.75. حنين والهةٍ is 
 | 17.2 | اذا وناي ليل النوايح | إنا إذا وناها ليل النوائح | نَ finishes ينين. Both continuous transcripts give ونى ليل النوائح, and Sadir’s labouring mourners sustain the contrast with the night that flags. |
 | 19.1 | والجود والايدي الطوال | والجهد والأيد الطوار | الجود resumes the catalogue of his qualities. The isolated Cohere supplies the whole adjective الطوال, whose لِ begins the next half. |
 | 19.2 | وللمستفيضات السوامح | قال المستفيضة السوامح | The stray ل belongs to الطوال. Read plural المستفيضات with the overflowing hands and the full transcripts. Plural −43.28 versus singular −41.53 is below the two-point threshold. |
+
+### Reading the poem
+
+The Arabian horse comparison is no. 11 on p. 333, «كان لنا على الناس فضل بحياته، فلما مات استوينا نحن وهم». Its footnote specifies that the mature horse’s teeth are even. It closes this version. At 8 p. 342 distinguishes horses won or given along with camels («مع الخناذيذ») from Abu Yusuf’s «من الخناذيذ», understood as «أغار عليه ... من الخيل فغنمه». At 9 the same page gives «إما رحم وإما معرفة» and a shared nursing tie alongside the table-companion of Dar Sadir. [Tha’lab, pp. 332–333](https://archive.org/details/KnSSa_TH/page/n331/mode/1up) · [p. 342](https://archive.org/details/KnSSa_TH/page/n341/mode/1up)

@@ -29,3 +29,11 @@
 - At 21.2 the software fused the call يا ضابط into a single word. The two words have separate alignment at 129.38 and 129.60 seconds. The student has been directly addressed as يا نحرير in 19 as well. At 22.1 the consecutive phrases الأَسامي اِنفردا became several different word divisions in the short and wide clips. The printed words align individually at 131.84 and 132.68. The division into singly listed names is also the rubric on the page.
 - At 23.2 and 24.1 the short recogniser supplied initial articles absent from the booklet. The two-couplet Audar clip and the continuous intake both have جميل and حسيب without the article. For the first word, جميل and الجميل scored −32.7 and −44.2. For the second, حسيب and الحسيب scored −28.9 and −41.4.
 - At the end of 23.2 the intake and short recogniser give the printed تحساب, while the two-couplet Audar clip gives تحسب. The printed تَحسابُ and تَحسَبُ scored exactly alike at −32.7; حِسابُ and تَحسُبُ scored −37.9 and −39.6. Confidence for the written word was 0.73 at 141.92–142.72. The difference concerns the long vowel, which the forced aligner's romanisation cannot distinguish in these two candidates. The text follows the signed edition, and the note keeps the interpretation open.
+
+### Counting the names and using them in prayer, 1–30
+
+The booklet defines counting as counting, understanding and prayer. At 7 the red names end before the speaker calls himself a believer. [Author-approved booklet, p. 1, verses 4–7](https://drive.google.com/file/d/1SqJNpPeAPJC3WTgI3IhK5MCCxi_l9gnW/view#page=2)
+
+The three names from the root of possession are followed by the speaker’s declaration of need. [Author-approved booklet, p. 2, verse 9](https://drive.google.com/file/d/1SqJNpPeAPJC3WTgI3IhK5MCCxi_l9gnW/view#page=3)
+
+The closing division between praise and petition recalls the prayer for forgiveness at 5. [Author-approved booklet, p. 3, verses 29–30](https://drive.google.com/file/d/1SqJNpPeAPJC3WTgI3IhK5MCCxi_l9gnW/view#page=4)

@@ -212,3 +212,7 @@ Higher scores fit better. Each candidate set uses an identical interval with 0.3
 | 7.1 | 53.02–54.20 | ثُغورٍ | -32.68 |
 
 The unprompted phonetic review is retained in `phones.json`, including timestamps and posterior values. It is supporting evidence, not a human listening verdict. Scoped content and house-style checks pass; the notices concern conventional بن between names and the pending audio upload.
+
+## Bilingual reading
+
+At 3 «أظلّ» (al-Tabrizi) and «أجدّ» (al-Suli, with «أظلّ» in the apparatus) bring separation near or make it earnest. At 7 «ولعله عنى قوله في صفة حمار وأتان» introduces a possible reference to Adi’s pair of wild asses raising dust; the name also fits the rhyme. At 9 the commentary reports al-Marzuqi’s encouragement and the competing counsel of restraint. At 24 al-Tabrizi paraphrases generosity as what most resists «امتناعاً يسوق إلى الذم». [Al-Tabrizi II, p. 336](https://archive.org/details/3901pdf/page/n824/mode/1up) · [Al-Suli II, p. 21](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%202/page/n22.jpg) · [Al-Tabrizi II, p. 337](https://archive.org/details/3901pdf/page/n825/mode/1up) · [Al-Tabrizi II, p. 338](https://archive.org/details/3901pdf/page/n826/mode/1up) · [Al-Tabrizi II, p. 339](https://archive.org/details/3901pdf/page/n827/mode/1up) · [Al-Tabrizi II, p. 340](https://archive.org/details/3901pdf/page/n828/mode/1up)

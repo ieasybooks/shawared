@@ -4,803 +4,933 @@
     "name": "Shawared"
   },
   "title": "Abu Talib’s Lamiyya",
-  "intro": "Ibn Hisham places this ode in Abu Talib’s defence of his nephew against the Qurashi alliance opposing him and Hashim. It moves from rejecting reproach and invoking Mecca’s sacred places to threats, appeals to relatives, and praise of Muhammad and loyal allies. Osama al-Nahari performs 110 verses in the order printed by Muhammad al-Tunji, a longer recension than the Sira’s text. Ibn Hisham records that some authorities on poetry rejected much of the ode, and the diwan editions differ in their additions; this edition presents the recorded recension without asserting that every verse is authentic.",
+  "intro": "In Ibn Ishaq’s account, Abu Talib feared that the Arabs at large would join his own people against him because of his nephew Muhammad, and he composed this ode appealing to the sanctity of Mecca. In it he gathers his family at the Kaaba, reproaches the relatives who deserted him and praises those who stood by him. Osama al-Nahari sings 110 verses in the order printed by al-Tunji. Ibn Hisham gives a shorter version of the ode and says that some authorities on poetry reject most of it.",
   "abyat": {
     "1": {
       "translation": [
-        "My two friends, my ear will not incline to the first reprover,",
-        "whether he reproves me rightly or wrongly."
+        "My two friends, I will not listen to the first man who blames me,",
+        "whether he speaks justly or unjustly."
       ],
-      "sharh": "Addressing two companions, he declares that the first voice of reproach will not change his resolve. The unbending ear anticipates his refusal to surrender his nephew."
+      "sharh": "The first man to reproach him will not turn him from protecting his nephew, whether the reproach is fair or unfair."
     },
     "2": {
       "translation": [
         "My friends, judgement is no shared possession,",
         "nor is it transparent amid affairs full of turmoil."
       ],
-      "sharh": "The wording denies that judgement is common property or readily transparent in a crisis. Al-Baghdadi explains nahnah through thin, transparent cloth, and reads the verse as an argument for deliberation among wise men; that interpretation goes beyond the literal negative construction."
+      "sharh": "In a crisis the right course is hard to see. The words say that judgement cannot be shared. Al-Baghdadi takes the point to be that even wise men cannot reach a sound decision together if they are at odds."
     },
     "3": {
       "translation": [
         "When I saw that the people held no affection for us,",
         "and had severed every bond and means of approach,"
       ],
-      "sharh": "This begins the long sentence answered in verse 6: seeing every tie broken, he resolved to stand firm. The severed bonds evoke both kinship and alliance."
+      "sharh": "He saw that his own people had lost all affection for him. They had severed every tie of kinship and alliance."
     },
     "4": {
       "translation": [
         "when they openly declared hostility and harm against us,",
         "and obeyed an enemy who had broken with us,"
       ],
-      "sharh": "Their hostility has become public, and they follow an enemy who has severed relations. Muzayil means one who parts company, not one who practises or manages something."
+      "sharh": "They came out openly against his family and took orders from a man who had broken with them."
     },
     "5": {
       "translation": [
         "when they allied against us with men we had cause to suspect,",
         "who bit their fingers in rage behind our backs,"
       ],
-      "sharh": "The allies are described from the speaker’s hostile perspective as men of suspect intentions. Biting their fingers gives bodily form to the resentment they conceal."
+      "sharh": "His opponents found allies in men he had reason to distrust. Behind his family’s backs they bit their fingertips in anger."
     },
     "6": {
       "translation": [
         "I steeled myself to face them with a supple brown spear,",
         "and a keen white blade inherited from chieftains."
       ],
-      "sharh": "Here the opening conditions reach their answer: he commits himself to resistance. The brown weapon is a spear, the white one a sword; calling its former owners kings or chieftains magnifies ancestral prestige rather than establishing a royal genealogy."
+      "sharh": "Seeing all this, he stood his ground with a supple spear and the gleaming sword handed down by his forebears."
     },
     "7": {
       "translation": [
         "I brought my kinsmen and brothers to the Sacred House,",
         "and took hold of its striped coverings,"
       ],
-      "sharh": "He gathers his family at the Kaaba and grasps its covering as an appeal to sanctuary. The cloth and the assembled kin make that appeal visible."
+      "sharh": "He gathered his brothers and kinsmen at the Kaaba and took hold of its covering to claim the sanctuary’s protection."
     },
     "8": {
       "translation": [
-        "standing together, facing its great door,",
-        "where every returning pilgrim completes his rites;"
+        "standing together facing its great door,",
+        "where every returning pilgrim completes his rites,"
       ],
-      "sharh": "They stand together before the Kaaba’s door, where pilgrims fulfil their rites. The recorded qafil means a returning traveller; al-Tunji instead prints nafil, a voluntary worshipper."
+      "sharh": "The family stood together facing the great door of the Kaaba, where a pilgrim returning from the rites completes his worship."
     },
     "9": {
       "translation": [
         "where the Ash'arun make their camels kneel,",
         "at the meeting of the floodwaters by Isaf and Na'ila,"
       ],
-      "sharh": "The scene moves to camels kneeling near the former idols Isaf and Na'ila. Al-Tunji understands al-Ash'arun as pilgrims whose hair is still unshorn; the other diwan commentary identifies a Yemeni tribe. The identification is not secure."
+      "sharh": "Nearby, the people he calls the Ash'arun make their camels kneel where the floodwaters run out beside the two idols."
     },
     "10": {
       "translation": [
         "camels branded on their forelegs or the bases of their necks,",
         "restrained there, from the six-toothed to the fully mature."
       ],
-      "sharh": "These are the camels of the preceding verse, marked on their limbs or necks and kept under control. Sadis and bazil name stages of a camel’s dentition, not numbers of animals."
+      "sharh": "The camels are held there, marked by brands on their upper legs or at the base of the neck. Some are old enough for their canine teeth to have come through."
     },
     "11": {
       "translation": [
         "You see cowries, marble and ornaments upon them,",
         "tied around their necks like clusters of dates."
       ],
-      "sharh": "The camels’ neck ornaments hang in clusters resembling date bunches. The recorded rukham means marble ornaments; another transmitted reading names a plant instead."
+      "sharh": "Cowrie shells and pieces of marble hang from the camels’ necks like clusters of dates."
     },
     "12": {
       "translation": [
         "I seek refuge in the Lord of mankind from every slanderer,",
         "who assails us with evil or persists in falsehood,"
       ],
-      "sharh": "The appeal for protection now becomes explicit. The attack here is slander rather than a spear-thrust, and persistence gives false accusation its force."
+      "sharh": "He asks God to protect his family from people who slander them and persist in repeating lies."
     },
     "13": {
       "translation": [
         "from an enemy who seeks to fasten disgrace upon us,",
         "and from one who charges our faith with what we never sought;"
       ],
-      "sharh": "He asks protection from concealed enmity and religious accusations concerning things they never intended. The verse does not identify the particular charge."
+      "sharh": "He asks for protection from a secret enemy bent on disgracing them, and from anyone who imputes religious intentions they never had."
     },
     "14": {
       "translation": [
         "by Thawr, and Him who fixed Thabir in its place,",
         "by Ayr, and whoever climbs Hira or descends,"
       ],
-      "sharh": "Mountains and those who ascend them extend the appeal to sacred place. This version names Thawr, Thabir, Ayr and Hira; other witnesses replace Ayr with a different phrase about ascending."
+      "sharh": "He invokes the mountains of Mecca and God who set Thabir in place. He calls to mind people climbing Hira and coming down again."
     },
     "15": {
       "translation": [
         "by the House, the House’s corner in the heart of Mecca,",
         "and by God, for God is never heedless,"
       ],
-      "sharh": "The invocation concentrates on the Kaaba and its corner, then names God as witness. The Sira’s alternative, “the sanctity of the House”, expresses the same reverence through different wording."
+      "sharh": "He invokes the Kaaba and its corner in the heart of Mecca. God sees what his people are doing to him."
     },
     "16": {
       "translation": [
         "by the blackened Stone when they touch it,",
         "surrounding it in the morning and late afternoon,"
       ],
-      "sharh": "Pilgrims touching and surrounding the Black Stone supply another image of shared sanctuary. The two times of day suggest the continuing flow of worshippers."
+      "sharh": "He pictures pilgrims crowding round the Black Stone to touch it, in the morning and again towards sunset."
     },
     "17": {
       "translation": [
-        "by Abraham’s footprint in the rock, as though still moist,",
-        "left by his bare feet, without sandals,"
+        "by Abraham’s footprints in the yielding rock,",
+        "where he stood barefoot, without sandals,"
       ],
-      "sharh": "This invokes the traditional footprint of Abraham at the Station of Abraham. The commentaries connect it with an account of his standing on the rock; the verse’s image is presented as that tradition, not independent proof of its details."
+      "sharh": "At the Station of Abraham the stone bears the marks of his bare feet. The poet pictures the rock as soft enough to take their imprint."
     },
     "18": {
       "translation": [
-        "by the circuits between the two hills, towards Safa,",
-        "and the images and statues that stood upon them,"
+        "by the runs between the two hills, towards Safa,",
+        "and the images and statues upon them,"
       ],
-      "sharh": "“The two Marwas” means Safa and Marwa by a conventional doubling of one name. The statues belong to the poem’s picture of the older sanctuary, not to the rites of Islamic pilgrimage."
+      "sharh": "He invokes the pilgrims’ repeated journeys between Marwa and Safa, and the images and statues that stood on the two hills."
     },
     "19": {
       "translation": [
         "by everyone who makes pilgrimage to God’s House on a mount,",
         "by everyone under a vow, and everyone on foot,"
       ],
-      "sharh": "The appeal embraces all pilgrims: mounted, walking, or fulfilling a vow. Their common destination matters more than their different circumstances."
+      "sharh": "He calls on everyone who has come to the House, on foot or riding, including those fulfilling a vow."
     },
     "20": {
       "translation": [
         "by the farthest sacred station when they make for it,",
         "Ilal, down to the outlet of the facing watercourses,"
       ],
-      "sharh": "The commentaries identify the farthest station as Arafat and Ilal as a height there. The facing channels carry water; they mark the extent of the place invoked."
+      "sharh": "Now he invokes Arafat as the pilgrims approach, from the height called Ilal to the outlets of the facing watercourses."
     },
     "21": {
       "translation": [
         "by their evening halt upon the hills,",
         "steadying their mounts’ chests with their hands,"
       ],
-      "sharh": "Pilgrims halt towards evening and hold their mounts steady before moving on. The hands restraining their chests make the crowded, restless gathering concrete."
+      "sharh": "On the heights of Arafat the pilgrims hold their mounts steady. Evening has come and they are about to move on."
     },
     "22": {
       "translation": [
         "by the night at Jam' and the encampments of Mina,",
         "and all the sanctity and resting places above them,"
       ],
-      "sharh": "Jam' is Muzdalifa, and Mina supplies the pilgrims’ encampments. Night, place and sanctity are added to the appeal; the Sira turns the second half into a rhetorical question about surpassing their holiness."
+      "sharh": "He invokes the night the pilgrims spend at Muzdalifa and the sanctity of the places where they camp in and above Mina."
     },
     "23": {
       "translation": [
         "by Jam', when the prized horses have crossed it,",
         "racing as though startled by a pelting downpour,"
       ],
-      "sharh": "The prized horses are those kept close to their owners’ dwellings. Their swift crossing is compared to animals bolting before heavy rain."
+      "sharh": "The prized horses race through Muzdalifa as though a sudden downpour had set them bolting."
     },
     "24": {
       "translation": [
         "by the great Jamra when they head towards it,",
         "aiming their stones at its summit,"
       ],
-      "sharh": "The great Jamra is Jamrat al-Aqaba. The description invokes a familiar act of pilgrimage: approaching the place and casting stones towards it."
+      "sharh": "At Mina the pilgrims make straight for the great Jamra and aim their stones at its top."
     },
     "25": {
       "translation": [
-        "by Kinda, when they are at the stoning ground at evening,",
-        "giving the pilgrims of Bakr ibn Wa'il safe passage there,"
+        "by Kinda on the stoning ground at dusk,",
+        "giving shelter there to the pilgrims of Bakr ibn Wa'il,"
       ],
-      "sharh": "The performed wording makes Kinda grant protection to the pilgrims of Bakr ibn Wa'il. Al-Tunji’s wording instead speaks of passing them through the place; the distinction affects both verb and grammar."
+      "sharh": "He invokes the alliance between Kinda and Bakr. At evening Kinda gives Bakr’s pilgrims protection on the stoning ground."
     },
     "26": {
       "translation": [
         "two allies who tightened the covenant they had joined,",
         "and renewed the bonds that drew them together,"
       ],
-      "sharh": "The two allies are Kinda and Bakr. Tightening and renewing the covenant make loyalty a counterexample to the broken ties lamented at the start."
+      "sharh": "The two tribes bound themselves to support each other and renewed the ties that held them together."
     },
     "27": {
       "translation": [
         "by their breaking brown spears against the blades,",
         "and their driving home what every archer guards against,"
       ],
-      "sharh": "This longer version describes fighting with spears and blades. The shorter Sira combines parts of this verse and the next into a passage about trees; that explanation cannot simply be transferred to the recorded “spears”."
+      "sharh": "He recalls how the allies fought. Brown spear-shafts broke against blades, and the blows went home despite the archers’ care."
     },
     "28": {
       "translation": [
         "by their movement round the sacred precinct and its sarh trees,",
         "and its thorny shibriq, at the swift stride of fleeing ostriches,"
       ],
-      "sharh": "Basal is explained as the sacred precinct; sarh and shibriq are plants. The ostrich comparison gives the movement speed, though the joining of this passage to the preceding verse varies substantially among witnesses."
+      "sharh": "They move among the trees and thornbushes of the sanctuary with the long, quick strides of startled ostriches."
     },
     "29": {
       "translation": [
         "Beyond all this, what refuge can a seeker find?",
         "Is there a just protector who fears God?"
       ],
-      "sharh": "The long invocation ends in an appeal for help, stressing the danger if those sanctities fail to protect them. The recorded reading asks for a just protector; another reading asks for one who reproves wrongdoing."
+      "sharh": "He has invoked everything his people hold sacred. Now he looks to them for a just man who fears God enough to offer him protection."
     },
     "30": {
       "translation": [
         "Our enemies are obeyed against us; they wish that we",
         "could be sent to block the gateways of the Turks and Kabul."
       ],
-      "sharh": "He accuses the others of wishing to send his people to distant, dangerous frontiers as a human barrier. The distant names express threatened exile, not a journey he made."
+      "sharh": "His enemies want the family sent far from Mecca to stand guard at dangerous frontiers, as distant as the lands of the Turks and Kabul."
     },
     "31": {
       "translation": [
-        "You are mistaken; by God’s House, we shall not abandon Mecca",
-        "and depart: your design is tangled in confusion."
+        "You are wrong. By God’s House, we shall never leave Mecca",
+        "and go away. Your plans are all confusion."
       ],
-      "sharh": "The oath rejects the idea that they will leave Mecca. Arabic omits the negative particle after the oath, but the refusal is clear from the context; the opponents’ project is dismissed as confused."
+      "sharh": "He swears by the Kaaba that his family will stay in Mecca. The men who counted on driving them out have misjudged them."
     },
     "32": {
       "translation": [
         "You are mistaken; by God’s House, Muhammad shall not be wrested from us",
         "before we fight with spears and arrows in his defence."
       ],
-      "sharh": "Nubza means to be deprived of someone by force. Spears and archery express the full armed defence they promise before anyone could seize Muhammad."
+      "sharh": "He swears again. Nobody will take Muhammad from his family without first facing their spears and arrows."
     },
     "33": {
       "translation": [
         "We shall not hand him over until we lie slain around him,",
         "forgetting our own sons and wives,"
       ],
-      "sharh": "The negative force of the oath continues. Their promised protection outweighs even concern for their own households, a deliberate statement of extreme commitment."
+      "sharh": "They will go on defending him until they fall around him, their own wives and children driven from their thoughts."
     },
     "34": {
       "translation": [
         "until men in armour rise against you,",
         "rising like water-camels under their rattling skins,"
       ],
-      "sharh": "Armoured men rise under their load like camels bearing waterskins. The comparison combines weight and movement with the clatter of metal and the sound of water in its containers."
+      "sharh": "Armour weighs the men down as waterskins weigh down a camel struggling to its feet. The clank of the armour answers the slosh of water in the skins."
     },
     "35": {
       "translation": [
         "until the spiteful man is seen pitching into his blood,",
         "from a thrust, leaning like one who bears down crookedly."
       ],
-      "sharh": "To “ride his own stain” is to fall into his blood or on his face. The attacker’s aggressive leaning becomes the motion of his collapse."
+      "sharh": "The wounded enemy pitches to one side under the blow, then falls face first in his own blood."
     },
     "36": {
       "translation": [
         "By God’s life, if what I see becomes earnest,",
         "our swords will indeed entangle themselves with their foremost men,"
       ],
-      "sharh": "If the threat becomes real, the opponents’ leading men will face their swords. Naming those men places the responsibility on the people directing the hostility."
+      "sharh": "If the hostility he sees turns to open fighting, he swears that his people’s swords will reach the enemy leaders."
     },
     "37": {
       "translation": [
         "in the hand of a lordly man, bright as a shooting star,",
         "a trusted guardian of what must be defended, brave in battle,"
       ],
-      "sharh": "The sword-bearer is noble, trusted and forceful like a meteor. Haqiqa here means the people and obligations he is bound to defend, rather than truth in the abstract."
+      "sharh": "The man who bears the sword flashes like a shooting star and can be trusted to defend his people. Al-Baghdadi takes him to be Muhammad."
     },
     "38": {
       "translation": [
         "for months and days, for a full year spent upon us,",
         "and another year coming after the next."
       ],
-      "sharh": "He promises endurance rather than a single encounter. The accumulation of days, months and completed years stretches the threat into sustained resistance."
+      "sharh": "They will stand by him for months, for a full year and for the years to come."
     },
     "39": {
       "translation": [
-        "What people would abandon a chief, disregarding all ties,",
-        "who guards their honour, neither foul-tongued nor dependent on others?"
+        "How could a people desert a chief",
+        "who guards their honour, speaks no abuse and shirks no duty?"
       ],
-      "sharh": "The rhetorical question condemns deserting a protector who neither abuses others nor leaves his duties to them. It states the standard of loyalty the speaker thinks has been violated."
+      "sharh": "He asks how a people can desert the chief who protects what they hold dear, speaks no abuse and shoulders his own duties."
     },
     "40": {
       "translation": [
         "A man of shining honour, through whose face rain is sought,",
         "the refuge of orphans, the safeguard of widows."
       ],
-      "sharh": "Muhammad is praised for protecting vulnerable people and, in the transmitted image, for the blessing associated with seeking rain through him. “White” conveys shining honour, not merely complexion."
+      "sharh": "People appeal to God for rain through Muhammad. An orphan can look to him for support and a widow for protection."
     },
     "41": {
       "translation": [
         "The destitute of Hashim seek shelter with him,",
         "and find themselves amid kindness and abundant gifts."
       ],
-      "sharh": "The hullak are people ruined by want, not people already dead. His protection changes their condition from destitution to security and provision."
+      "sharh": "When poverty threatens to ruin members of Hashim’s clan, they take shelter with him and receive more than they need."
     },
     "42": {
       "translation": [
-        "By my life, Usayd and his people have hurried on",
-        "towards hatred of us, swiftly delivering us to a devourer."
+        "By my life, Usayd and his kinsmen rushed",
+        "to hate us and cut us up for a devourer."
       ],
-      "sharh": "Usayd and his group are accused of rushing into enmity and exposing the speaker’s people to a devouring enemy. Wajzan conveys haste; the devouring is figurative."
+      "sharh": "Usayd and his clan turned on Hashim so eagerly that Abu Talib pictures them cutting his family up for an enemy to devour."
     },
     "43": {
       "translation": [
         "May kinship repay Usayd and Khalid on our behalf,",
         "with the punishment of a wrongdoer, swift and undelayed."
       ],
-      "sharh": "Kinship is personified as an avenger of its own violation. The prayer for swift punishment measures the gravity of abandoning relatives."
+      "sharh": "He asks the very kinship Usayd and Khalid have betrayed to bring them swiftly to account."
     },
     "44": {
       "translation": [
         "Uthman did not spare us, nor did Qunfudh;",
         "they obeyed the command of those tribes instead."
       ],
-      "sharh": "The two men are reproached for following hostile tribes rather than showing restraint. The commentaries disagree on their identities: Ibn Ishaq names Uthman ibn Ubayd Allah al-Taymi and Qunfudh ibn Umayr, while the diwan gives other genealogies."
+      "sharh": "Uthman and Qunfudh showed his family no mercy. They obeyed the tribes that had joined forces against it."
     },
     "45": {
       "translation": [
         "They obeyed Ubayy and their Ibn Abd Yaghuth,",
         "and paid no heed to anyone who spoke for us."
       ],
-      "sharh": "The subject remains the two men just named. Ibn Ishaq identifies Ubayy as al-Akhnas ibn Shariq and the other man as al-Aswad ibn Abd Yaghuth; their influence has displaced appeals on behalf of Hashim."
+      "sharh": "Uthman and Qunfudh listened to Ubayy and Ibn Abd Yaghuth. They paid no heed to anyone who spoke up for Hashim."
     },
     "46": {
       "translation": [
         "So too we have suffered at the hands of Subay' and Nawfal:",
         "each turned away, offering no fair treatment."
       ],
-      "sharh": "Two more men join the catalogue of failed relationships. The fair dealing withheld is practical consideration, not simply polite speech."
+      "sharh": "Subay' and Nawfal treated his family much the same way. Each turned his back without so much as a kindness."
     },
     "47": {
       "translation": [
         "If they are encountered, or God gives us power over them,",
         "we shall measure them a sa' by the same measure they have used."
       ],
-      "sharh": "Measuring grain becomes an image of repayment in kind. A sa' is a measure of capacity; the verb means “we shall measure out”, not “entrust”."
+      "sharh": "If God puts those two within reach, his people will pay them back by the very measure they used."
     },
     "48": {
       "translation": [
         "And there is Abu Amr, resolved on nothing but hatred of us,",
         "to drive us away among herdsmen of sheep and camels."
       ],
-      "sharh": "Abu Amr is accused of wanting to expel them from Mecca into a pastoral life. The Sira calls him Qaraza ibn Abd Amr; the other commentary differs. He is distinct from the Abu Sufyan named later."
+      "sharh": "Abu Amr, he says, wants to drive them from their homes in Mecca to live among the sheep and camel herders."
     },
     "49": {
       "translation": [
         "He whispers against us every evening and morning:",
         "go on, Abu Amr, whisper against us, then scheme."
       ],
-      "sharh": "The report of secret plotting becomes a sarcastic direct challenge. Morning and evening suggest a habitual campaign, while the speaker makes clear that its secrecy has failed."
+      "sharh": "Morning and evening Abu Amr whispers against the family. Abu Talib turns on him and tells him mockingly to go on whispering and plotting."
     },
     "50": {
       "translation": [
         "He swears to us by God that he means no deceit,",
         "yet we see him openly, with nothing screening him."
       ],
-      "sharh": "His oath of good faith conflicts with conduct visible to everyone. The unusual construction means “he swears to us”; no screen remains between the speaker and the truth of his behaviour."
+      "sharh": "Abu Amr swears he means them no deceit. They can see what he is doing in plain sight."
     },
     "51": {
       "translation": [
         "Hatred of us has made every height too narrow for him,",
         "all the land between the rugged mountain and its strongholds."
       ],
-      "sharh": "His enmity is so consuming that even the surrounding landscape seems too cramped for it. The rugged heights and strongholds evoke Mecca’s terrain without supplying a precise map."
+      "sharh": "Hatred of Hashim has so consumed Abu Amr that even the stretch of country between the mountains and the strongholds seems too narrow for him."
     },
     "52": {
       "translation": [
-        "Ask Abu al-Walid: what favour have you done us,",
-        "by your dealings against us, turning aside like a schemer?"
+        "Ask Abu al-Walid what gift he has given us,",
+        "working against us and turning aside like a schemer."
       ],
-      "sharh": "“What have you bestowed?” is bitterly ironic: the supposed gift is harmful action. Ibn Ishaq identifies Abu al-Walid as Utba ibn Rabi'a, addressed by name two verses later."
+      "sharh": "He asks Utba ibn Rabi'a what sort of gift this was, to work against his family and then slip away like a man with something to hide."
     },
     "53": {
       "translation": [
         "You were a man whose judgement sustained people,",
         "and whose mercy reached us; you are no ignorant man."
       ],
-      "sharh": "Past wisdom and compassion are recalled to bind the addressee to a better standard. Praise becomes a means of reproach and persuasion."
+      "sharh": "People once depended on Utba’s judgement, and Hashim had known his kindness. He understands very well what he is doing now."
     },
     "54": {
       "translation": [
         "Utba, do not listen to a secret enemy’s words against us,",
         "an envious liar, full of hatred and hidden malice."
       ],
-      "sharh": "Utba is asked to reject hostile informants. The accumulating accusations undermine their credibility and appeal to his own judgement."
+      "sharh": "He urges Utba to turn a deaf ear to the envious liar who bears his family a grudge."
     },
     "55": {
       "translation": [
         "I fear that, unless you restrain them and desist,",
         "you and we shall meet one of the troubles you bring upon us."
       ],
-      "sharh": "The warning concerns both sides: failure to restrain the agitators will bring a disaster shared by the speaker and the addressee."
+      "sharh": "Unless Utba holds the agitators back and his party desists, Abu Talib fears a calamity that will engulf them both."
     },
     "56": {
       "translation": [
         "Abu Sufyan passed me by, turning away,",
         "like a king among the mighty rulers of Yemen."
       ],
-      "sharh": "Abu Sufyan’s aloof passage is likened to the bearing of a powerful Yemeni ruler. The comparison describes arrogance, not an actual claim to kingship."
+      "sharh": "Abu Sufyan swept past Abu Talib with his face turned away, as proud as a king of Yemen."
     },
     "57": {
       "translation": [
         "He escapes to Najd and the coolness of its waters,",
         "while claiming, “I am not unmindful of you.”"
       ],
-      "sharh": "His retreat to cool waters contrasts with the hardship of those left behind. The first person in the second half reports Abu Sufyan’s own claim of concern."
+      "sharh": "Abu Sufyan retreats to the cool waters of Najd while assuring the family he still has them in mind."
     },
     "58": {
       "translation": [
         "I know that no man heedless of an injury",
         "will shield you from an enemy, whether you are right or wrong."
       ],
-      "sharh": "The claimed concern is tested against action: someone inattentive to the harm done to you will not protect you. The clause is a general judgement on unreliable allies."
+      "sharh": "A man who overlooks the harm being done to you will hardly shield you from an enemy, whether you are in the right or in the wrong."
     },
     "59": {
       "translation": [
         "Turn against us, all of you: your assault",
         "is no more to us than wind bearing rain."
       ],
-      "sharh": "He challenges the whole alliance and belittles its effect. Their concerted hostility is treated as no more formidable than weather he can endure."
+      "sharh": "Let them all come against his family. The whole alliance troubles him no more than a wind bringing rain."
     },
     "60": {
       "translation": [
         "He tells us, with the air of a sincere adviser,",
         "that he cares, while hiding fierce schemes within."
       ],
-      "sharh": "The apparent adviser conceals harmful intentions beneath concern. The verse depends on the contrast between reassuring conduct and an unrevealed purpose."
+      "sharh": "He talks like a friend anxious for their welfare while, Abu Talib says, he hides hostile plans. The context points to Abu Sufyan. Al Yasin takes him to be Mut'im ibn Adi, whom the next verses address."
     },
     "61": {
       "translation": [
         "Mut'im, I did not desert you on a day that called for courage,",
         "nor when those grave calamities came."
       ],
-      "sharh": "An earlier act of support is recalled as a claim on Mut'im ibn Adi’s present loyalty. Courage here includes coming to another person’s aid in danger."
+      "sharh": "He reminds Mut'im ibn Adi that when danger came or a grave difficulty arose, he stood by him."
     },
     "62": {
       "translation": [
         "Nor on the day of dispute, when stubborn men came against you,",
         "argumentative rivals, contesting every claim."
       ],
-      "sharh": "The remembered help was verbal and political as well as martial. The opponents are relentless disputants who answer claim with claim."
+      "sharh": "He stood by Mut'im in argument too, when his opponents were men ready with an answer to every claim."
     },
     "63": {
       "translation": [
         "Mut'im, the people have imposed a course upon you;",
         "if I am left to others, I shall find no escape."
       ],
-      "sharh": "He warns that the others are pressing Mut'im into abandoning him. Being handed over or left unsupported would remove his means of escape."
+      "sharh": "The others are pressing Mut'im to go along with their plan. Abu Talib warns him that if he is left to his fate, he will have nowhere to turn."
     },
     "64": {
       "translation": [
         "May God repay Abd Shams and Nawfal on our behalf",
         "with an evil punishment, swiftly, not deferred,"
       ],
-      "sharh": "Al-Tunji takes these as two Qurashi clans; al-Baghdadi identifies Nawfal as a particular man. The hostile prayer seeks immediate retribution within the poem’s conflict, rather than passing judgement on later descendants."
+      "sharh": "He asks God to punish Abd Shams and Nawfal at once for the harm his people have suffered."
     },
     "65": {
       "translation": [
         "with a just balance that falls short by not one grain,",
         "with its own true and upright witness."
       ],
-      "sharh": "The requested punishment must be exact, down to a grain’s weight. Al-Tunji and al-Baghdadi identify the “witness” as the balance’s own pointer, which shows whether it stands level."
+      "sharh": "He wants their deserts weighed exactly, down to the last grain of barley. The scales have their own witness, the pointer that shows whether the pans balance."
     },
     "66": {
       "translation": [
         "How foolish were the minds of men who exchanged us",
         "for the sons of Khalaf and the Ghayatil."
       ],
-      "sharh": "The accusation is one of choosing inferior allies. Ibn Ishaq and al-Suhayli identify the Ghayatil with Banu Sahm, though other explanations vary."
+      "sharh": "He calls the others fools for exchanging the support of Hashim for that of Banu Khalaf and the Ghayatil."
     },
     "67": {
       "translation": [
         "We are the pure stock at the crown of Hashim,",
         "and of Qusay’s house in the trials of old."
       ],
-      "sharh": "Genealogical pride is expressed through both pure substance and height. Hashim and Qusay provide the ancestry against which the new alliances are measured."
+      "sharh": "His family, he says, are Hashim’s own stock and have stood high among the descendants of Qusay since the troubles of old."
     },
     "68": {
       "translation": [
         "Ours was the pilgrims’ watering basin among them;",
         "we are their summits, above their very shoulders."
       ],
-      "sharh": "Responsibility for supplying pilgrims with water gives practical substance to the boast of rank. The image of summit above shoulder makes that hierarchy visible."
+      "sharh": "His family had charge of the basin where the pilgrims drank. In his boast, the rest of Quraysh come no higher than their shoulders."
     },
     "69": {
       "translation": [
         "They have avenged no blood-feud, nor shed any blood,",
         "and have allied themselves only with the worst of tribes:"
       ],
-      "sharh": "The speaker denies his enemies martial achievement and attacks their alliances. This is the polemical exaggeration of satire, not a neutral record of tribal history."
+      "sharh": "He taunts his enemies with having avenged no death and shed no blood. The only allies they have found, he says, are the worst of tribes."
     },
     "70": {
       "translation": [
         "the sons of a mad Indian slave-woman,",
         "the sons of Jumah, slaves of Qays ibn Aqil."
       ],
-      "sharh": "The attack uses servile status and an alleged foreign mother to humiliate Banu Jumah. The translation preserves the speaker’s abusive claim without presenting it as established genealogy."
+      "sharh": "He insults Banu Jumah by calling their mother an enslaved Indian woman who had lost her mind, and calling the men themselves slaves of Qays ibn Aqil."
     },
     "71": {
       "translation": [
         "Sahm and Makhzum have joined forces and rallied",
         "every vile and obscure enemy against us,"
       ],
-      "sharh": "The catalogue returns to the coalition assembled against them. The contemptuous descriptions belong to the speaker’s view of those recruited."
+      "sharh": "He accuses Sahm and Makhzum of stirring up every low or obscure man they could enlist against his family."
     },
     "72": {
       "translation": [
         "and hangers-on once attached to Lu'ayy ibn Ghalib,",
         "whom every brave and commanding chief cast out towards us."
       ],
-      "sharh": "Washa'iz evokes people attached to a group like a splint to bone. The speaker depicts them as rejected dependants gathered against him, continuing the satire rather than establishing their ancestry."
+      "sharh": "He scorns other opponents as outsiders who once attached themselves to Lu'ayy’s people. He claims the chiefs cast them off and sent them his way."
     },
     "73": {
       "translation": [
         "And Nufayl’s people—the worst to tread the stones,",
         "the meanest of Ma'add, barefoot or shod."
       ],
-      "sharh": "The paired “barefoot or shod” makes the insult comprehensive. Walking on stones stands for ordinary human movement across the earth."
+      "sharh": "He calls Nufayl’s kinsmen the worst men to walk the earth, the meanest of all Ma'add, whether barefoot or shod."
     },
     "74": {
       "translation": [
         "Sons of Abd Manaf, you are the best of your people:",
         "do not admit every intruder into your councils."
       ],
-      "sharh": "Praise of Abd Manaf’s descendants prepares an appeal to keep outsiders from directing them. Waghil originally names an uninvited guest at a drinking gathering."
+      "sharh": "He turns to the sons of Abd Manaf as the best of Quraysh and urges them to keep interlopers out of their counsels."
     },
     "75": {
       "translation": [
         "I fear that, unless God sets your affairs right,",
         "you will become a tale like the tales of Wa'il."
       ],
-      "sharh": "The reference evokes the destructive wars between Bakr and Taghlib, descendants of Wa'il. Close kinship did not prevent that prolonged division, and may not prevent another."
+      "sharh": "He fears they will become another tale like that of Bakr and Taghlib. Those two branches of Wa'il’s family fought each other in the long Basus war."
     },
     "76": {
       "translation": [
         "By my life, you have weakened and failed,",
         "and struck at the wrong joints in what you have done."
       ],
-      "sharh": "Their policy is likened to a butcher’s blow that misses the joint. Technical failure becomes an image of political misjudgement."
+      "sharh": "He accuses them of losing their nerve and bungling the decision, like a butcher whose knife misses the joint."
     },
     "77": {
       "translation": [
-        "Once you gathered fuel for a single pot; now you are",
-        "wood-gatherers for many pots and cauldrons."
+        "Once you were fuel for one pot. Now you gather",
+        "firewood for many pots and cauldrons."
       ],
-      "sharh": "One cooking pot represents a common purpose; many pots represent competing interests. The contrast turns tribal division into a familiar household image."
+      "sharh": "Once, like the fuel beneath a single pot, they served one common purpose. Now each party gathers wood for a separate fire."
     },
     "78": {
       "translation": [
         "Let Abd Manaf’s sons rejoice in their broken kinship,",
         "their desertion, and their leaving us penned within the strongholds."
       ],
-      "sharh": "The congratulation is bitter irony. Abandonment and confinement are presented as the shameful achievements of relatives who should have offered protection."
+      "sharh": "He bitterly congratulates the sons of Abd Manaf on abandoning their own kin and leaving Hashim shut up in the strongholds, which al-Tunji takes to be the ravine where they were besieged."
     },
     "79": {
       "translation": [
-        "If some people rejoice at what you have done,",
-        "you will milk its consequences from a pregnant camel not left free."
+        "If some rejoice at what you have done,",
+        "you will yet milk a pregnant camel with its udder tied."
       ],
-      "sharh": "The deed is imagined as a pregnant camel whose eventual yield is trouble. It is not a freely available milch-camel: the present satisfaction will carry a painful price."
+      "sharh": "Some may rejoice now. The consequences are still to come, like the milk of a pregnant camel whose udder has been tied and will yield them nothing easily."
     },
     "80": {
       "translation": [
         "Tell Qusay that our story will be spread abroad,",
         "and announce to Qusay the mutual desertion after us."
       ],
-      "sharh": "Qusay stands for his descendants. The promised “good news” is ironic: the public story will be one of fractured solidarity and disgrace."
+      "sharh": "Word of this will reach everyone. He sends the descendants of Qusay the bitter “good news” that their own people will one day desert each other."
     },
     "81": {
       "translation": [
         "Had a grave calamity come by night upon Qusay,",
         "we would never have hidden away instead of shielding them."
       ],
-      "sharh": "He contrasts their abandonment with the protection his own people would have given. They would not have sheltered themselves while leaving Qusay’s descendants exposed."
+      "sharh": "Had disaster come upon Qusay’s people in the night, Hashim would have come to their aid. They would never have taken cover and left their kin outside."
     },
     "82": {
       "translation": [
         "Had they been struck in earnest within their homes,",
         "we would have offered solace to the mothers there."
       ],
-      "sharh": "The women are mothers with children, and usa means a source of consolation. The speaker imagines his people supporting the households under attack; another recension names women without ornaments instead."
+      "sharh": "Had the fighting reached Qusay’s own homes, the mothers there would have found comfort and help in the men of Hashim."
     },
     "83": {
       "translation": [
         "If Ka'b of Lu'ayy has gathered into one body,",
         "one day, at least, that body must divide."
       ],
-      "sharh": "The current unity of Ka'b’s descendants cannot last for ever. Their coalition is threatened with the separation that will undo its power."
+      "sharh": "The clans descended from Ka'b ibn Lu'ayy have united against Hashim. He warns them that one day their alliance will break up."
     },
     "84": {
       "translation": [
         "If Ka'b is only one among many proud houses,",
         "one day it must find itself in trackless uncertainty."
       ],
-      "sharh": "Ka'b is set among competing houses and claims to honour. The trackless terrain is an image of the danger and uncertainty into which pride may lead them."
+      "sharh": "Ka'b may be one distinguished house among many. Rank will do them little good when the way ahead is as uncertain as a road through unknown country."
     },
     "85": {
       "translation": [
         "Every friend and sister’s son we counted upon—",
         "by my life, we found little worth in what followed from them,"
       ],
-      "sharh": "Friendship and maternal kinship are judged by what they produced in crisis. Their outcome has offered little real benefit."
+      "sharh": "He had counted on friends and on his clan’s sisters’ sons. When the moment came, most proved of little help."
     },
     "86": {
       "translation": [
         "except for a band descended from Kilab ibn Murra,",
         "innocent towards us of a deserter’s breach of kinship."
       ],
-      "sharh": "An exception preserves the distinction between loyal and disloyal relatives. It prepares the praise of Zuhayr and prevents the preceding reproach from condemning every Qurashi alike."
+      "sharh": "He makes an exception for a group descended from Kilab ibn Murra. They kept faith with his family."
     },
     "87": {
       "translation": [
         "Sons of Asad, do not close your eyes upon the grit,",
         "when no speaker’s tongue will utter what is right."
       ],
-      "sharh": "Closing an eyelid over grit represents accepting a painful wrong. Banu Asad are urged to speak rather than endure it in silence."
+      "sharh": "He urges Banu Asad to speak up even if nobody else will. Keeping silent about an injustice would be like closing an eye over a speck of grit."
     },
     "88": {
       "translation": [
         "How fine a sister’s son, whose worth is unquestioned—",
         "Zuhayr, a keen sword freed from its straps."
       ],
-      "sharh": "Zuhayr ibn Abi Umayya was the son of Atika bint Abd al-Muttalib, Abu Talib’s sister. The unslung sword makes his value active and ready for use, not merely inherited."
+      "sharh": "Zuhayr stood by his mother’s people. His uncle praises him as a sword already freed from its straps and ready in their defence."
     },
     "89": {
       "translation": [
         "Proud among generous, noble lords, he traces his lineage",
         "to a house distinguished at the heart of honour."
       ],
-      "sharh": "The high bearing and generous ancestry deepen the preceding praise. Zuhayr belongs at the centre of honour rather than among its dependants."
+      "sharh": "Zuhayr carries himself proudly among other generous chiefs. He belongs to a family at the very heart of what his people honour."
     },
     "90": {
       "translation": [
         "By my life, I have been possessed by love for Ahmad,",
         "and his brothers, as a loving companion ever is."
       ],
-      "sharh": "Ahmad is Muhammad. Al-Baghdadi explains “his brothers” as Abu Talib’s sons, Muhammad’s cousins, while another commentary extends the phrase to Hashim’s people. The relationship is affectionate rather than literal siblinghood."
+      "sharh": "Love for Ahmad, another name for Muhammad, has taken hold of him. He extends the same lasting affection to Muhammad’s “brothers”, understood by al-Baghdadi as his cousins."
     },
     "91": {
       "translation": [
         "I stand firm in support of the Prophet Muhammad,",
         "fighting for him with spears and companies of men."
       ],
-      "sharh": "The pledge is sustained by both weapons and assembled fighters. This verse belongs to al-Tunji’s sequence and the recording, but not to the main text of Al Yasin’s 111-verse edition."
+      "sharh": "Abu Talib pledges to remain at his nephew’s side and to fight for him with spears and companies of men."
     },
     "92": {
       "translation": [
         "May he remain a beauty for the people of this world,",
         "an honour to those who befriend him, a master of hard affairs."
       ],
-      "sharh": "This is a wish for his continuing honour. The recorded phrase “master of difficulties” is difficult: a variant has “one who wards difficulties off”, and the Sira’s editors question whether the verse is an interpolation. The rendering is provisional at that phrase, not a claim that the wording is secure."
+      "sharh": "May Muhammad always bring beauty to the world and honour to his friends. The last words may praise his ability to take on great difficulties."
     },
     "93": {
       "translation": [
         "Who among men is his equal, what hope could match him,",
         "when judges weigh men’s claims to excellence?"
       ],
-      "sharh": "The question denies that any rival can equal him. Judges comparing claims to excellence provide an imagined public test of the praise."
+      "sharh": "He imagines judges weighing one man’s merits against another’s. Who else, he asks, could inspire the hopes people place in Muhammad?"
     },
     "94": {
       "translation": [
         "Forbearing, wise and just, never rash,",
         "he serves a God of whom he is never heedless."
       ],
-      "sharh": "Moral steadiness culminates in constant devotion. The recorded “unmindful” and al-Tunji’s alternative “heedless” convey closely related meanings here."
+      "sharh": "Muhammad keeps his temper and judges wisely and fairly. He never forgets the God he serves."
     },
     "95": {
       "translation": [
         "May the Lord of His servants strengthen him with victory,",
         "and make manifest a faith whose truth will never fade."
       ],
-      "sharh": "The past-tense forms function as a prayer. They do not by themselves date a completed victory; “unfading” affirms the lasting truth of the faith."
+      "sharh": "He asks God to grant Muhammad victory and make known a faith whose truth will endure."
     },
     "96": {
       "translation": [
         "By God, were it not that I would bring a reproach,",
         "to be dragged over our elders in public gatherings,"
       ],
-      "sharh": "A condition introduces the fear of public reproach. The threatened shame would be attached to the family’s elders and repeated in assemblies."
+      "sharh": "Abu Talib fears that if he followed Muhammad, people would hold it against his family’s elders whenever they met in public."
     },
     "97": {
       "translation": [
         "we would follow him in every circumstance of life,",
         "in earnest, with no idle jest in what we said."
       ],
-      "sharh": "This completes the condition: fear of reproach is said to prevent following him openly. Accounts and traditions differ over Abu Talib’s faith, and a poem whose transmission is itself contested cannot settle that question alone."
+      "sharh": "Without that fear of reproach, he says, he and his people would follow Muhammad whatever the circumstances. He gives his word in earnest. Accounts differ about Abu Talib’s own faith."
     },
     "98": {
       "translation": [
         "They know that our son has never been proved a liar",
         "in their eyes, nor does he concern himself with falsehood."
       ],
-      "sharh": "“Our son” means a son of the family, not Abu Talib’s own child. The argument appeals to his opponents’ previous knowledge of Muhammad’s truthfulness."
+      "sharh": "He appeals to his opponents’ own knowledge of the man he calls a son of the family. They have never known Muhammad to lie or busy himself with falsehoods."
     },
     "99": {
       "translation": [
-        "Men of honour, no weaklings: they were raised to distinction",
-        "by illustrious fathers, wielders of noble blades."
+        "Men of honour who never flinch, raised to distinction",
+        "by noble fathers who bore keen swords."
       ],
-      "sharh": "The men’s courage is tied to the distinction of their fathers. Al-Tunji explains makhasil as cutting swords; the alternative mahasil belongs to a different wording and should not silently replace that image."
+      "sharh": "These men stand firm in danger. They inherit their honour from distinguished fathers who carried keen swords."
     },
     "100": {
       "translation": [
         "We drove them back until their gathering scattered,",
         "and every aggressor and fool withdrew from us:"
       ],
-      "sharh": "The attackers are pictured as dispersed and driven off. The completed action may express confidence in the pledge; the verse alone does not identify a separately datable battle."
+      "sharh": "His people drove the attackers back and broke up their ranks. Every man who had sought them harm withdrew."
     },
     "101": {
       "translation": [
         "young men of al-Muttalib and Hashim,",
         "like bright swords in the hands of polishers,"
       ],
-      "sharh": "This recension names the descendants of al-Muttalib alongside Hashim. The Sira’s alternative names the alliance of al-Mutayyibun. The polished swords embody the young men’s strength and readiness."
+      "sharh": "The young men who drove them back came from the houses of al-Muttalib and Hashim. They shone like blades in a sword-polisher’s hands."
     },
     "102": {
       "translation": [
         "striking so that the young men seem",
         "like fierce lions over a carcass torn to pieces."
       ],
-      "sharh": "The violence of battle is compared to predators tearing meat. The fighters remain men; the torn carcass belongs to the simile."
+      "sharh": "As the young men strike, he sees a pride of hunting lions over a carcass already torn to pieces."
     },
     "103": {
       "translation": [
         "But we are the noble descendants of lords,",
         "through whom we rise above other peoples when honours are compared."
       ],
-      "sharh": "The battle image gives way again to ancestry. The contest is one of standing and honour rather than physical height."
+      "sharh": "They descend from men who were lords in their time. When families lay claim to honour, his people can point to those forebears."
     },
     "104": {
       "translation": [
         "The men of hatred will soon know which of us",
         "will prevail and rise above the rest in a few nights,"
       ],
-      "sharh": "The outcome will decide the rival claims soon. “A few nights” gives urgency to the challenge and confidence to the prediction."
+      "sharh": "Those who nurse a grudge against him will know in a few nights which side has won."
     },
     "105": {
       "translation": [
-        "and which man, from me or from them, will meet his foe",
-        "with his sword when the hour of combat comes,"
+        "and which of us will meet his opponent sword in hand",
+        "when the hour of combat comes,"
       ],
-      "sharh": "Reputation must be proved when opponents meet in combat. The swords test boasts made before the encounter."
+      "sharh": "When the time comes to face an opponent, they will see which man steps forward with his sword."
     },
     "106": {
       "translation": [
         "who among us will grow weary of war,",
         "and who will win praise from voices across the lands."
       ],
-      "sharh": "Endurance and public praise are set against exhaustion. The battle and the reports that follow it will judge both sides."
+      "sharh": "They will see who tires of the fighting and whose conduct earns praise that travels from land to land."
     },
     "107": {
       "translation": [
         "Ahmad has grown among us in a lineage",
         "beyond the reach of any rival’s overbearing power."
       ],
-      "sharh": "Aruma means ancestral stock. With the recorded reading sawra, the rival’s power cannot reach it; a variant vowel would instead make the word mean rank or standing."
+      "sharh": "Ahmad has grown up within a family so strong that the might of anyone seeking to overawe it falls short."
     },
     "108": {
       "translation": [
         "I seem to see him above the horses, leading them",
         "against a people who have strayed into every falsehood."
       ],
-      "sharh": "The speaker imagines a future scene of leadership and victory. “I seem to see him” is a poetic projection, not a precise identification of a later campaign."
+      "sharh": "He can already picture Muhammad at the head of the horses, riding against people who have turned towards falsehood."
     },
     "109": {
       "translation": [
-        "I offered myself before him and protected him,",
-        "shielding him with necks and breasts."
+        "I offered my life to shield him,",
+        "defending him with necks and chests."
       ],
-      "sharh": "The pledge culminates in bodily protection. Necks and breasts form a living barrier; another recension names shoulders or upper backs instead of necks."
+      "sharh": "Abu Talib put his own life between his nephew and danger. He pictures the defenders shielding Muhammad with their necks and chests."
     },
     "110": {
       "translation": [
         "There is no doubt that God will raise his cause,",
         "and exalt him in this world and on the Day of Disputation."
       ],
-      "sharh": "The conclusion joins worldly success to vindication on the Last Day. It is the closing verse of the 110-verse version performed here."
+      "sharh": "Abu Talib ends certain that God will raise Muhammad’s standing, both in this life and on the day when everyone must plead their case."
     }
   },
   "words": {
+    "42.1.4": {
+      "word": "أُسَيدٌ",
+      "head": "أُسَيد",
+      "meaning": "Usayd: identified by Ibn Ishaq as the father of Attab, ibn Abi al-Is. The recording favours the diminutive Usayd; the name is commonly vocalised Asid in biographical works."
+    },
+    "42.2.3": {
+      "word": "وَجَزَّآنا",
+      "head": "جَزَّأَ",
+      "root": "ج ز أ",
+      "meaning": "They cut us into pieces. Al Yasin’s text has wajzan bi-aklati akil, with wajzan glossed as “swiftly”."
+    },
+    "43.1.5": {
+      "word": "وَخالِداً",
+      "head": "خالِد",
+      "meaning": "Khalid, named alongside Usayd. Al-Tunji identifies him as one of Usayd’s sons."
+    },
+    "44.1.1": {
+      "word": "وَعُثمانُ",
+      "head": "عُثمان",
+      "meaning": "Uthman. Ibn Ishaq identifies him as Talha’s brother, Uthman ibn Ubayd Allah al-Taymi. The commentary printed by Al Yasin names Uthman ibn Shayba ibn Abd al-Dar."
+    },
+    "44.1.3": {
+      "word": "يَربَع",
+      "head": "رَبَعَ",
+      "root": "ر ب ع",
+      "meaning": "Show restraint or spare someone harm."
+    },
+    "44.1.5": {
+      "word": "وَقُنفُذٌ",
+      "head": "قُنفُذ",
+      "meaning": "Qunfudh, identified as Ibn Umayr ibn Jud'an by Ibn Ishaq and as Ibn Amr ibn Asad in the commentary printed by Al Yasin."
+    },
+    "45.1.2": {
+      "word": "أُبَيّاً",
+      "head": "أُبَيّ",
+      "meaning": "Ubayy: identified by Ibn Ishaq as al-Akhnas ibn Shariq al-Thaqafi, an ally of Banu Zuhra."
+    },
+    "45.1.3-5": {
+      "word": "وَابنَ عَبدِ يَغوثِهِم",
+      "head": "اِبن عَبد يَغوث",
+      "meaning": "Ibn Abd Yaghuth: al-Aswad ibn Abd Yaghuth al-Zuhri in Ibn Ishaq’s identification of the poem’s names."
+    },
+    "46.1.5": {
+      "word": "سُبَيعٍ",
+      "head": "سُبَيع",
+      "meaning": "Subay': Ibn Ishaq identifies him as Subay' ibn Khalid of Banu al-Harith ibn Fihr."
+    },
+    "46.1.6": {
+      "word": "وَنَوفَلٍ",
+      "head": "نَوفَل",
+      "meaning": "Nawfal: Nawfal ibn Khuwaylid ibn Asad, identified by Ibn Ishaq as an opponent of the early Muslim community at Mecca."
+    },
+    "47.2.3": {
+      "word": "صاعاً",
+      "head": "صاع",
+      "root": "ص و ع",
+      "meaning": "Sa': a measure of capacity for grain, used here as an image of repayment."
+    },
+    "48.1.2-3": {
+      "word": "أَبو عَمرٍو",
+      "meaning": "Abu Amr. Ibn Ishaq identifies him as Qaraza ibn Abd Amr ibn Nawfal. The commentary printed by Al Yasin names Abu Amr ibn Umayya."
+    },
+    "48.2.1": {
+      "word": "لِيُظعِنَنا",
+      "head": "أَظعَنَ",
+      "root": "ظ ع ن",
+      "meaning": "To force them to leave their homes."
+    },
+    "48.2.4-5": {
+      "word": "شاءٍ وَجامِلِ",
+      "head": "شاء وَجامِل",
+      "meaning": "Sheep and a herd of camels; the phrase evokes a pastoral life outside Mecca."
+    },
+    "49.2.6": {
+      "word": "خاتِلِ",
+      "head": "خاتَلَ",
+      "root": "خ ت ل",
+      "meaning": "Scheme or deceive; the imperative is a sarcastic challenge."
+    },
+    "50.1.1": {
+      "word": "وَيُقسِمُنا",
+      "head": "أَقسَمَ",
+      "root": "ق س م",
+      "meaning": "He swears to us; the usual preposition is omitted in this construction."
+    },
+    "51.1.1": {
+      "word": "أَضاقَ",
+      "root": "ض ي ق",
+      "meaning": "Made the place seem cramped."
+    },
+    "51.1.5": {
+      "word": "تَلعَةٍ",
+      "head": "تَلعَة",
+      "root": "ت ل ع",
+      "meaning": "A rise or a channel descending towards a valley; part of the landscape made cramped by hatred."
+    },
+    "51.2.4": {
+      "word": "أَخشَبٍ",
+      "head": "أَخشَب",
+      "root": "خ ش ب",
+      "meaning": "A rugged, rocky mountain, evoking the terrain around Mecca."
+    },
+    "51.2.5": {
+      "word": "فَمَجادِلِ",
+      "head": "مِجدَل",
+      "root": "ج د ل",
+      "meaning": "Strongholds or fortified heights. Al Yasin’s text reads bi-l-ajadil."
+    },
+    "52.1.2-3": {
+      "word": "أَبا الوَليدِ",
+      "head": "أَبو الوَليد",
+      "meaning": "Abu al-Walid. Ibn Ishaq and al-Tunji identify him as Utba ibn Rabi'a, addressed by name two verses later. The commentary in Al Yasin gives a different identification in al-Mughira’s family."
+    },
+    "52.1.5": {
+      "word": "حَبَوتَنا",
+      "head": "حَبا",
+      "root": "ح ب و",
+      "meaning": "Bestowed a gift upon us; an ironic description of the harm he has done."
+    },
+    "54.1.1": {
+      "word": "أَعُتبَةَ",
+      "head": "عُتبَة",
+      "meaning": "Utba ibn Rabi'a, directly addressed with the vocative prefix a-."
+    },
+    "54.2.5": {
+      "word": "دَغاوِلِ",
+      "head": "دَغول",
+      "root": "د غ ل",
+      "meaning": "Hidden malice or plots that corrupt apparent friendship."
+    },
+    "55.1.6": {
+      "word": "وَتَرعَووا",
+      "head": "اِرعَوى",
+      "root": "ر ع و",
+      "meaning": "Desist or turn back from wrongdoing."
+    },
     "1.1.5": {
       "word": "عاذِلِ",
       "head": "عاذِل",
       "root": "ع ذ ل",
-      "meaning": "A reprover: someone who blames another and urges him to change course."
+      "meaning": "Someone who reproaches another."
     },
     "1.2.1": {
       "word": "بِصَغواءَ",
       "head": "صَغواء",
       "root": "ص غ و",
-      "meaning": "Inclined to listen and accept; the description of his ear denies submission to reproach."
-    },
-    "2.1.5": {
-      "word": "بِشِركَةٍ",
-      "head": "شِركَة",
-      "root": "ش ر ك",
-      "meaning": "Shared possession or participation. The wording denies common ownership of judgement; al-Baghdadi interprets the verse through the value of shared deliberation."
+      "meaning": "Inclined to listen."
     },
     "2.2.2": {
       "word": "نَهنَهٍ",
       "head": "نَهنَه",
       "root": "ن ه ن ه",
-      "meaning": "A thin, loosely woven cloth, hence something transparent in al-Baghdadi’s explanation. Al Yasin prints the variant nahnaha."
+      "meaning": "Something transparent, originally cloth fine enough to see through."
     },
     "2.2.5": {
       "word": "البَلابِلِ",
@@ -818,31 +948,19 @@
       "word": "وَالوَسائِلِ",
       "head": "وَسيلَة",
       "root": "و س ل",
-      "meaning": "Means of approach; here the relationships through which closeness is maintained."
-    },
-    "4.1.2": {
-      "word": "صارَحونا",
-      "head": "صارَحَ",
-      "root": "ص ر ح",
-      "meaning": "They openly declared what they had previously concealed."
+      "meaning": "The ties that bring people close."
     },
     "4.2.5": {
       "word": "المُزايِلِ",
       "head": "مُزايِل",
       "root": "ز ي ل",
-      "meaning": "One who parts company or breaks relations; from separation, not the similar verb meaning to practise an activity."
+      "meaning": "One who has broken off relations."
     },
     "5.1.5": {
       "word": "أَظِنَّةً",
       "head": "ظَنين",
       "root": "ظ ن ن",
-      "meaning": "Men under suspicion. Both transcribers spell the word with dad; the editions and gloss derive it from zanna, suspicion. The acoustic comparison of the consonants is inconclusive."
-    },
-    "5.2.4": {
-      "word": "بِالأَنامِلِ",
-      "head": "أَنمُلَة",
-      "root": "ن م ل",
-      "meaning": "Fingertips; biting them is an image of intense resentment."
+      "meaning": "Men under suspicion, the sense the commentaries give. The consonant is indistinct in the singing."
     },
     "6.1.1": {
       "word": "صَبَرتُ",
@@ -865,7 +983,7 @@
       "word": "المَقاوِلِ",
       "head": "مِقوَل",
       "root": "ق و ل",
-      "meaning": "Miqwal: a Yemeni ruler or chief. The praise of his ancestors in these terms does not establish that they actually ruled kingdoms."
+      "meaning": "Plural of miqwal, a king or chief. Al-Suhayli takes the word to mean Abu Talib’s forefathers, likened to kings though none of them ruled. The sword may also have been a gift from the kings of Yemen to his father, Abd al-Muttalib."
     },
     "7.1.4": {
       "word": "رَهطي",
@@ -895,18 +1013,12 @@
       "word": "قافِلِ",
       "head": "قافِل",
       "root": "ق ف ل",
-      "meaning": "A traveller returning from a journey, here a pilgrim. Al-Tunji prints nafil, a voluntary worshipper; both continuous transcripts recover qafil."
+      "meaning": "A returning pilgrim. So the reciter says it, as does Al Yasin’s text. Ibn Hisham, al-Baghdadi and al-Tunji have nafil, one who undertakes worship voluntarily."
     },
     "9.1.3": {
       "word": "الأَشعَرونَ",
       "head": "الأَشعَرون",
-      "meaning": "Al-Ash'arun: identified as a Yemeni tribe in one commentary and as unshorn pilgrims in another. The identification remains disputed."
-    },
-    "9.1.4": {
-      "word": "رِكابَهُم",
-      "head": "رِكاب",
-      "root": "ر ك ب",
-      "meaning": "Their riding and baggage camels."
+      "meaning": "Al-Ash'arun, a Yemeni tribe in Al Yasin’s note. Al-Tunji understands the word as pilgrims who have yet to shave their heads."
     },
     "9.2.1": {
       "word": "بِمُفضى",
@@ -935,13 +1047,13 @@
       "word": "مُخَيَّسَةً",
       "head": "مُخَيَّس",
       "root": "خ ي س",
-      "meaning": "Restrained and subdued. Al Yasin’s main text has a different consonant, which his note treats as potentially corrupt; both transcribers recover kha."
+      "meaning": "Held in place, under restraint."
     },
     "10.2.3": {
       "word": "السَّديسِ",
       "head": "سَديس",
       "root": "س د س",
-      "meaning": "Sadis: a camel at the stage of developing its sixth incisors, an age class based on dentition."
+      "meaning": "Sadis, an age class known by which teeth the camel has shed and replaced."
     },
     "10.2.4": {
       "word": "وَبازِلِ",
@@ -959,7 +1071,7 @@
       "word": "وَالرُّخامَ",
       "head": "رُخام",
       "root": "ر خ م",
-      "meaning": "Marble pieces used as ornaments. Another reading names the plant rukhama instead."
+      "meaning": "Pieces of white stone used as ornaments. Al Yasin also records rukhama, a plant."
     },
     "11.2.3": {
       "word": "كَالعَثاكِلِ",
@@ -1012,12 +1124,6 @@
       "head": "عَير",
       "meaning": "Ayr: identified as a mountain in this recension’s commentary. The Sira replaces the name with a different phrase about climbing."
     },
-    "14.2.2": {
-      "word": "وَراقٍ",
-      "head": "راقٍ",
-      "root": "ر ق ي",
-      "meaning": "A person ascending or climbing."
-    },
     "14.2.4": {
       "word": "حِراءٍ",
       "head": "حِراء",
@@ -1034,12 +1140,6 @@
       "root": "س و د",
       "meaning": "Blackened; the transmitted description of the Black Stone."
     },
-    "16.2.2": {
-      "word": "اِكتَنَفوهُ",
-      "head": "اِكتَنَفَ",
-      "root": "ك ن ف",
-      "meaning": "They surrounded it on its sides."
-    },
     "16.2.4": {
       "word": "وَالأَصائِلِ",
       "head": "أَصيل",
@@ -1049,19 +1149,13 @@
     "17.1.1-2": {
       "word": "وَمَوطِئِ إِبراهيمَ",
       "head": "مَوطِئ إِبراهيم",
-      "meaning": "“The place of Abraham’s step”: the traditional footprint at the Station of Abraham. Its story belongs to the commentarial tradition."
+      "meaning": "The Station of Abraham, the stone by the Kaaba traditionally held to bear his footprints."
     },
     "17.1.5": {
       "word": "رَطبَةً",
       "head": "رَطبَة",
       "root": "ر ط ب",
       "meaning": "Moist or soft, describing the imagined impression on rock. Al Yasin’s main reading instead says “a footprint”."
-    },
-    "17.2.5": {
-      "word": "ناعِلِ",
-      "head": "ناعِل",
-      "root": "ن ع ل",
-      "meaning": "Wearing sandals; the negation describes bare feet."
     },
     "18.1.1": {
       "word": "وَأَشواطِ",
@@ -1086,12 +1180,6 @@
       "root": "ن ذ ر",
       "meaning": "A person bound by a vow to perform worship or offer a sacrifice."
     },
-    "19.2.7": {
-      "word": "راجِلِ",
-      "head": "راجِل",
-      "root": "ر ج ل",
-      "meaning": "A traveller on foot, contrasted with the mounted pilgrim."
-    },
     "20.1.1-2": {
       "word": "وَبِالمَشعَرِ الأَقصى",
       "head": "المَشعَر الأَقصى",
@@ -1114,16 +1202,10 @@
       "root": "و ق ف",
       "meaning": "Their sustained or repeated halting at the station."
     },
-    "21.2.4": {
-      "word": "الرَّواحِلِ",
-      "head": "راحِلَة",
-      "root": "ر ح ل",
-      "meaning": "Camels prepared for riding and travel."
-    },
     "22.1.2": {
       "word": "جَمعٍ",
       "head": "جَمع",
-      "meaning": "Jam': a name for Muzdalifa, not merely the ordinary word for a gathering."
+      "meaning": "Jam', another name for Muzdalifa."
     },
     "22.1.5": {
       "word": "مِنىً",
@@ -1136,12 +1218,6 @@
       "root": "ق ر ب",
       "meaning": "Prized horses whose tethers are kept close to the houses because of their value."
     },
-    "23.1.5": {
-      "word": "أَجَزنَهُ",
-      "head": "أَجازَ",
-      "root": "ج و ز",
-      "meaning": "They crossed it or passed through it; the place is Jam'."
-    },
     "23.2.6": {
       "word": "وابِلِ",
       "head": "وابِل",
@@ -1152,12 +1228,6 @@
       "word": "وَبِالجَمرَةِ الكُبرى",
       "head": "الجَمرَة الكُبرى",
       "meaning": "The great Jamra: Jamrat al-Aqaba, one of the stoning sites at Mina."
-    },
-    "24.1.4": {
-      "word": "صَمَدوا",
-      "head": "صَمَدَ",
-      "root": "ص م د",
-      "meaning": "They made directly for it."
     },
     "24.2.4": {
       "word": "بِالجَنادِلِ",
@@ -1180,7 +1250,7 @@
       "word": "تُجيرُ بِها حُجّاجَ",
       "head": "أَجارَ",
       "root": "ج و ر",
-      "meaning": "She grants the pilgrims protection there, with Kinda as subject. Al-Tunji prints a different verb and construction; the recording supports ra and biha."
+      "meaning": "Kinda grants the pilgrims safe conduct there. So the reciter says it, as does Al Yasin’s text. Ibn Hisham and al-Tunji have tujizu bihim, “takes them through”."
     },
     "26.1.3": {
       "word": "عَقدَ",
@@ -1212,12 +1282,6 @@
       "root": "ن ف ذ",
       "meaning": "Driving a blow or weapon home against an opponent."
     },
-    "27.2.5": {
-      "word": "نابِلِ",
-      "head": "نابِل",
-      "root": "ن ب ل",
-      "meaning": "An archer, one who shoots arrows."
-    },
     "28.1.3": {
       "word": "البَسالِ",
       "head": "بَسال",
@@ -1242,12 +1306,6 @@
       "root": "و خ د",
       "meaning": "A swift, long-striding gait associated with ostriches and camels."
     },
-    "28.2.4": {
-      "word": "الجَوافِلِ",
-      "head": "جافِلَة",
-      "root": "ج ف ل",
-      "meaning": "Fleeing or moving swiftly in alarm."
-    },
     "29.1.5": {
       "word": "مَعاذٍ",
       "head": "مَعاذ",
@@ -1258,13 +1316,13 @@
       "word": "مُعيذٍ",
       "head": "مُعيذ",
       "root": "ع و ذ",
-      "meaning": "A protector who grants refuge. The transcribers often write dal here, while the attested word derives from a'adha, to protect."
+      "meaning": "Someone who gives a person refuge."
     },
     "29.2.6": {
       "word": "عادِلِ",
       "head": "عادِل",
       "root": "ع د ل",
-      "meaning": "Just, not oppressive. Al Yasin prints adhil, a reprover; the acoustic comparison favours dal here."
+      "meaning": "One who deals justly with a person seeking refuge. Ibn Hisham and Al Yasin have “a reprover”, someone who rebukes the wrongdoer."
     },
     "30.2.3-5": {
       "word": "أَبوابُ تُركٍ وَكابُلِ",
@@ -1277,29 +1335,17 @@
       "root": "ك ذ ب",
       "meaning": "You have spoken falsely or presumed wrongly; the response rejects the idea of abandoning Mecca."
     },
-    "31.2.1": {
-      "word": "وَنَظعَنُ",
-      "head": "ظَعَنَ",
-      "root": "ظ ع ن",
-      "meaning": "And depart from the place of residence."
-    },
     "32.1.4": {
       "word": "نُبزى",
       "head": "بَزا",
       "root": "ب ز ي",
-      "meaning": "To be deprived of him by force. The Sira attests the z reading; other printed recensions have different consonants."
+      "meaning": "Have him wrested from us. Al Yasin’s text has nabra, which he explains, if the reading is sound, as disowning him."
     },
     "32.2.4": {
       "word": "وَنُناضِلِ",
       "head": "ناضَلَ",
       "root": "ن ض ل",
-      "meaning": "And fight with arrows, paired with fighting by spear. Al Yasin has nunasil; the acoustic comparison between dad and sad is weak, so the Sira/al-Tunji reading is retained."
-    },
-    "33.1.3": {
-      "word": "نُصَرَّعَ",
-      "head": "صَرَعَ",
-      "root": "ص ر ع",
-      "meaning": "Be struck down upon the ground."
+      "meaning": "Fight with arrows. Al Yasin prints nunasil, “fight with swords”."
     },
     "33.2.4": {
       "word": "وَالحَلائِلِ",
@@ -1328,7 +1374,7 @@
     "35.1.2-4": {
       "word": "يُرى ذو الضِّغنِ",
       "head": "يُرى ذو الضِّغن",
-      "meaning": "“The spiteful man is seen”: a passive supported by independent phone decoding and al-Tunji’s consonantal text. The Sira has “you see the spiteful man”; the studio card mixes the two constructions."
+      "meaning": "The spiteful man is seen. Ibn Hisham has “you see the spiteful man”."
     },
     "35.1.5-6": {
       "word": "يَركَبُ رَدعَهُ",
@@ -1364,13 +1410,7 @@
       "word": "حامي الحَقيقَةِ",
       "head": "حَقيقَة",
       "root": "ح ق ق",
-      "meaning": "“Guardian of what is owed protection”: one who defends family and honour. The transcripts sometimes misdivide the phrase into hamil haqiqa."
-    },
-    "37.2.5": {
-      "word": "باسِلِ",
-      "head": "باسِل",
-      "root": "ب س ل",
-      "meaning": "Brave and formidable in war."
+      "meaning": "Someone who protects his family and whatever has been entrusted to his care."
     },
     "38.1.4": {
       "word": "مُجَرَّماً",
@@ -1383,12 +1423,6 @@
       "head": "حِجَّة",
       "root": "ح ج ج",
       "meaning": "A year, not an argument or proof in this context."
-    },
-    "38.2.5": {
-      "word": "قابِلِ",
-      "head": "قابِل",
-      "root": "ق ب ل",
-      "meaning": "The coming year."
     },
     "39.2.2": {
       "word": "الذِّمارَ",
@@ -1430,7 +1464,7 @@
       "word": "الهُلّاكُ",
       "head": "هالِك",
       "root": "ه ل ك",
-      "meaning": "People ruined by poverty, not the dead; al-Baghdadi explains the word in this sense."
+      "meaning": "People whom poverty has brought to ruin."
     },
     "41.1.5-6": {
       "word": "آلِ هاشِمٍ",
@@ -1443,177 +1477,107 @@
       "root": "ف ض ل",
       "meaning": "Generous gifts and benefits beyond bare sufficiency."
     },
-    "42.1.4": {
-      "word": "أُسَيدٌ",
-      "head": "أُسَيد",
-      "meaning": "Usayd: identified by Ibn Ishaq as the father of Attab, ibn Abi al-Is. The recording favours the diminutive Usayd; the name is commonly vocalised Asid in biographical works."
+    "80.2.4": {
+      "word": "بِالتَّخاذُلِ",
+      "head": "تَخاذُل",
+      "root": "خ ذ ل",
+      "meaning": "Mutual abandonment or failure to support one another."
     },
-    "42.2.3": {
-      "word": "وَجزاً",
-      "head": "وَجز",
-      "root": "و ج ز",
-      "meaning": "Haste or swiftness, describing their rush into hostility. Both clips merge wajzan bina into wajzana; the b is acoustically weak, so al-Tunji’s wording is retained with that limitation."
+    "81.1.2": {
+      "word": "طَرَقَت",
+      "head": "طَرَقَ",
+      "root": "ط ر ق",
+      "meaning": "Came upon them in the night. The calamity is what comes upon Qusay’s people."
     },
-    "42.2.5": {
-      "word": "لِآكِلِ",
-      "head": "آكِل",
-      "root": "أ ك ل",
-      "meaning": "“To a devourer”: an enemy who would destroy them, imagined as consuming prey."
+    "82.2.2": {
+      "word": "أُسىً",
+      "head": "أُسوَة",
+      "root": "أ س و",
+      "meaning": "Sources of consolation or comfort, describing supportive allies."
     },
-    "43.1.2": {
-      "word": "رَحِمٌ",
-      "head": "رَحِم",
-      "root": "ر ح م",
-      "meaning": "Kinship, personified as an agent who repays those who violate it."
+    "82.2.5": {
+      "word": "المَطافِلِ",
+      "head": "مُطفِل",
+      "root": "ط ف ل",
+      "meaning": "Mothers with children. Al Yasin instead prints “women without ornaments”."
     },
-    "43.1.5": {
-      "word": "وَخالِداً",
-      "head": "خالِد",
-      "meaning": "Khalid: a man named beside Usayd in this recension. The cited Sira text lacks this verse, so the name is not assigned here to a better-known Khalid without evidence."
+    "83.1.3-5": {
+      "word": "كَعبٌ مِن لُؤَيٍّ",
+      "head": "كَعب بن لُؤَيّ",
+      "meaning": "Ka'b ibn Lu'ayy: a Qurashi ancestor whose name denotes the allied branches descended from him."
     },
-    "44.1.1": {
-      "word": "وَعُثمانُ",
-      "head": "عُثمان",
-      "meaning": "Uthman: Ibn Ishaq identifies him as Talha’s brother, Uthman ibn Ubayd Allah al-Taymi; Al Yasin’s commentary gives another genealogy. These witnesses do not establish that he is Uthman ibn Affan."
+    "84.1.5": {
+      "word": "كُعوبٍ",
+      "head": "كَعب",
+      "root": "ك ع ب",
+      "meaning": "Ranks of honour or eminent houses in al-Tunji’s gloss, playing on the personal name Ka'b and the ordinary word for prominence."
     },
-    "44.1.3": {
-      "word": "يَربَع",
-      "head": "رَبَعَ",
-      "root": "ر ب ع",
-      "meaning": "Show restraint or spare someone harm."
+    "84.2.6": {
+      "word": "مَجاهِلِ",
+      "head": "مَجهَل",
+      "root": "ج ه ل",
+      "meaning": "Trackless or unknown places, an image of danger and disorientation."
     },
-    "44.1.5": {
-      "word": "وَقُنفُذٌ",
-      "head": "قُنفُذ",
-      "meaning": "Qunfudh: Ibn Ishaq gives his lineage as ibn Umayr ibn Jud'an; Al Yasin’s commentary identifies him differently."
+    "85.2.3": {
+      "word": "غِبَّهُ",
+      "head": "غِبّ",
+      "root": "غ ب ب",
+      "meaning": "Its outcome or eventual consequence."
     },
-    "45.1.2": {
-      "word": "أُبَيّاً",
-      "head": "أُبَيّ",
-      "meaning": "Ubayy: identified by Ibn Ishaq as al-Akhnas ibn Shariq al-Thaqafi, an ally of Banu Zuhra."
+    "86.1.5-7": {
+      "word": "كِلابِ بنِ مُرَّةٍ",
+      "head": "كِلاب بن مُرَّة",
+      "meaning": "Kilab ibn Murra: a Qurashi ancestor; a group among his descendants is exempted from the general reproach."
     },
-    "45.1.3-5": {
-      "word": "وَابنَ عَبدِ يَغوثِهِم",
-      "head": "اِبن عَبد يَغوث",
-      "meaning": "Ibn Abd Yaghuth: al-Aswad ibn Abd Yaghuth al-Zuhri in Ibn Ishaq’s identification of the poem’s names."
+    "86.2.4": {
+      "word": "مَعَقَّةِ",
+      "head": "مَعَقَّة",
+      "root": "ع ق ق",
+      "meaning": "A breach of kinship obligations or disloyalty to relatives."
     },
-    "45.2.2": {
-      "word": "يَرقُبا",
-      "head": "رَقَبَ",
-      "root": "ر ق ب",
-      "meaning": "Take heed of or respect, rather than simply look at."
+    "87.1.1-2": {
+      "word": "بَني أَسَدٍ",
+      "head": "بَنو أَسَد",
+      "meaning": "Banu Asad: the Qurashi branch descended from Asad ibn Abd al-Uzza in this genealogical context."
     },
-    "46.1.5": {
-      "word": "سُبَيعٍ",
-      "head": "سُبَيع",
-      "meaning": "Subay': Ibn Ishaq identifies him as Subay' ibn Khalid of Banu al-Harith ibn Fihr."
+    "87.1.4-6": {
+      "word": "تُطرِفُنَّ عَلى القَذى",
+      "head": "أَطرَفَ عَلى القَذى",
+      "meaning": "“Close your eyes over grit”: endure a present wrong without protest."
     },
-    "46.1.6": {
-      "word": "وَنَوفَلٍ",
-      "head": "نَوفَل",
-      "meaning": "Nawfal: Nawfal ibn Khuwaylid ibn Asad, identified by Ibn Ishaq as an opponent of the early Muslim community at Mecca."
+    "87.2.5": {
+      "word": "مِقوَلُ",
+      "head": "مِقوَل",
+      "root": "ق و ل",
+      "meaning": "An eloquent tongue or speaker, not the Yemeni ruler denoted by the word earlier."
     },
-    "46.2.5": {
-      "word": "يُجامِلِ",
-      "head": "جامَلَ",
-      "root": "ج م ل",
-      "meaning": "Treat another considerately and respect the relationship."
+    "88.2.1": {
+      "word": "زُهَيرٌ",
+      "head": "زُهَير",
+      "meaning": "Zuhayr ibn Abi Umayya ibn al-Mughira; his mother was Atika bint Abd al-Muttalib, Abu Talib’s sister, according to the Sira."
     },
-    "47.2.1": {
-      "word": "نَكِل",
-      "head": "كالَ",
-      "root": "ك ي ل",
-      "meaning": "“We shall measure out”: repay their treatment in kind, using the image of measuring grain."
+    "88.2.2-3": {
+      "word": "حُسامٌ مُفرَدٌ",
+      "head": "حُسام مُفرَد",
+      "meaning": "A keen sword freed from its straps, an image of Zuhayr ready to act."
     },
-    "47.2.3": {
-      "word": "صاعاً",
-      "head": "صاع",
-      "root": "ص و ع",
-      "meaning": "Sa': a measure of capacity for grain, used here as an image of repayment."
+    "89.1.1": {
+      "word": "أَشَمُّ",
+      "head": "أَشَمّ",
+      "root": "ش م م",
+      "meaning": "High-nosed, a conventional image of dignity and proud bearing."
     },
-    "48.1.2-3": {
-      "word": "أَبو عَمرٍو",
-      "meaning": "Abu Amr: Qaraza ibn Abd Amr ibn Nawfal in the Sira, distinct from the later Abu Sufyan. Al Yasin’s identification differs."
+    "89.1.4": {
+      "word": "البَهاليلِ",
+      "head": "بُهلول",
+      "root": "ب ه ل ل",
+      "meaning": "Generous and eminent lords."
     },
-    "48.2.1": {
-      "word": "لِيُظعِنَنا",
-      "head": "أَظعَنَ",
-      "root": "ظ ع ن",
-      "meaning": "To force them to leave their homes."
-    },
-    "48.2.4-5": {
-      "word": "شاءٍ وَجامِلِ",
-      "head": "شاء وَجامِل",
-      "meaning": "Sheep and a herd of camels; the phrase evokes a pastoral life outside Mecca."
-    },
-    "49.2.6": {
-      "word": "خاتِلِ",
-      "head": "خاتَلَ",
-      "root": "خ ت ل",
-      "meaning": "Scheme or deceive; the imperative is a sarcastic challenge."
-    },
-    "50.1.1": {
-      "word": "وَيُقسِمُنا",
-      "head": "أَقسَمَ",
-      "root": "ق س م",
-      "meaning": "He swears to us; the usual preposition is omitted in this construction."
-    },
-    "50.2.6": {
-      "word": "حائِلِ",
-      "head": "حائِل",
-      "root": "ح و ل",
-      "meaning": "An intervening screen or barrier, rather than something changing its state."
-    },
-    "51.1.1": {
-      "word": "أَضاقَ",
-      "root": "ض ي ق",
-      "meaning": "Made something narrow; a causative verb, not an interrogative particle followed by daqa."
-    },
-    "51.1.5": {
-      "word": "تَلعَةٍ",
-      "head": "تَلعَة",
-      "root": "ت ل ع",
-      "meaning": "A rise or a channel descending towards a valley; part of the landscape made cramped by hatred."
-    },
-    "51.2.4": {
-      "word": "أَخشَبٍ",
-      "head": "أَخشَب",
-      "root": "خ ش ب",
-      "meaning": "A rugged, rocky mountain, evoking the terrain around Mecca."
-    },
-    "51.2.5": {
-      "word": "فَمَجادِلِ",
-      "head": "مِجدَل",
-      "root": "ج د ل",
-      "meaning": "Strongholds or fortified heights. The other printed recension has a different form derived from ajadil."
-    },
-    "52.1.2-3": {
-      "word": "أَبا الوَليدِ",
-      "head": "أَبو الوَليد",
-      "meaning": "Abu al-Walid: Utba ibn Rabi'a in the Sira and al-Tunji, explicitly addressed by name in verse 54."
-    },
-    "52.1.5": {
-      "word": "حَبَوتَنا",
-      "head": "حَبا",
-      "root": "ح ب و",
-      "meaning": "Bestowed a gift upon us; an ironic description of the harm he has done."
-    },
-    "54.1.1": {
-      "word": "أَعُتبَةَ",
-      "head": "عُتبَة",
-      "meaning": "Utba ibn Rabi'a, directly addressed with the vocative prefix a-."
-    },
-    "54.2.5": {
-      "word": "دَغاوِلِ",
-      "head": "دَغول",
-      "root": "د غ ل",
-      "meaning": "Hidden malice or plots that corrupt apparent friendship."
-    },
-    "55.1.6": {
-      "word": "وَتَرعَووا",
-      "head": "اِرعَوى",
-      "root": "ر ع و",
-      "meaning": "Desist or turn back from wrongdoing."
+    "89.2.4": {
+      "word": "حَومَةِ",
+      "head": "حَومَة",
+      "root": "ح و م",
+      "meaning": "The centre or main body of something."
     },
     "56.1.2-3": {
       "word": "أَبو سُفيانَ",
@@ -1659,12 +1623,6 @@
       "root": "ن ج د",
       "meaning": "Courage and assistance in danger."
     },
-    "61.2.4-5": {
-      "word": "المُعظَماتِ الجَلائِلِ",
-      "head": "مُعظَمَة",
-      "root": "ع ظ م",
-      "meaning": "Grave calamities or momentous difficulties."
-    },
     "62.1.6": {
       "word": "أَلِدَّةً",
       "head": "أَلَدّ",
@@ -1674,18 +1632,13 @@
     "62.2.1-2": {
       "word": "أُولي جَدَلٍ",
       "head": "أُولو جَدَل",
-      "meaning": "Men of argument. Al Yasin prints ila jadal; both full transcripts and independent phone decoding support uli, despite the candidate scorer’s contrary ranking."
+      "meaning": "Men given to argument. Al Yasin prints “to a dispute”, the purpose for which they came."
     },
     "62.2.5": {
       "word": "المُساجِلِ",
       "head": "مُساجِل",
       "root": "س ج ل",
       "meaning": "One who contests another claim for claim; a singular description applied to the group."
-    },
-    "63.1.4-5": {
-      "word": "ساموكَ خُطَّةً",
-      "head": "سامَ خُطَّةً",
-      "meaning": "“They imposed a course upon you”: pressed him to adopt a particular position."
     },
     "63.2.3": {
       "word": "أوكَل",
@@ -1697,7 +1650,7 @@
       "word": "بِوائِلِ",
       "head": "وائِل",
       "root": "و أ ل",
-      "meaning": "Escaping to safety. Al Yasin prints ba'il; the recorded consonant sequence and transcripts support bi-wa'il, while the numerical comparison alone is inconclusive."
+      "meaning": "One who escapes to safety. Al Yasin prints ba'il, “one who returns”."
     },
     "64.1.4-6": {
       "word": "عَبدَ شَمسٍ وَنَوفَلاً",
@@ -1707,13 +1660,7 @@
     "64.2.3-5": {
       "word": "عاجِلاً غَيرَ آجِلِ",
       "head": "عاجِل غَير آجِل",
-      "meaning": "“Swiftly, not deferred.” The transcripts and phone decoder lean towards dal in both words, but ghayra adil does not sustain this contrast. Jim follows both editions and the studio card; the recorded consonants remain qualified."
-    },
-    "65.1.2": {
-      "word": "قِسطٍ",
-      "head": "قِسط",
-      "root": "ق س ط",
-      "meaning": "Justice and fairness in measurement or repayment."
+      "meaning": "Immediately, without delay. The consonant is indistinct in the singing. Both printed diwans give this sense."
     },
     "65.1.4": {
       "word": "يَغيضُ",
@@ -1749,12 +1696,6 @@
       "head": "الغَياطِل",
       "meaning": "Al-Ghayatil: identified as Banu Sahm by Ibn Ishaq and al-Suhayli; al-Tunji connects their name to a woman called Ghaytala."
     },
-    "67.1.2": {
-      "word": "الصَّميمُ",
-      "head": "صَميم",
-      "root": "ص م م",
-      "meaning": "The pure or innermost substance of something."
-    },
     "67.1.4": {
       "word": "ذُؤابَةِ",
       "head": "ذُؤابَة",
@@ -1772,12 +1713,6 @@
       "root": "س ق ي",
       "meaning": "Siqaya: responsibility for supplying pilgrims with water, an honoured office among Qurashi leaders."
     },
-    "68.2.2": {
-      "word": "الذُّرى",
-      "head": "ذُروَة",
-      "root": "ذ ر و",
-      "meaning": "Summits or the uppermost parts of things."
-    },
     "68.2.5": {
       "word": "الكَواهِلِ",
       "head": "كاهِل",
@@ -1793,7 +1728,7 @@
     "70.1.4": {
       "word": "هِندِكِيَّةٍ",
       "head": "هِندِكِيّ",
-      "meaning": "Hindiki: Indian, used here within a genealogical insult. The abuse is not evidence that the alleged ancestry is true."
+      "meaning": "Indian, in the speaker’s insult to Banu Jumah."
     },
     "70.2.1-2": {
       "word": "بَني جُمَحٍ",
@@ -1803,7 +1738,7 @@
     "70.2.4-6": {
       "word": "قَيسِ بنِ عاقِلِ",
       "head": "قَيس بن عاقِل",
-      "meaning": "Qays ibn Aqil: the man to whom the speaker assigns his opponents as slaves. The satirical claim does not itself establish their enslavement."
+      "meaning": "Qays ibn Aqil, named as the master of Banu Jumah in the speaker’s taunt."
     },
     "71.1.1-2": {
       "word": "وَسَهمٌ وَمَخزومٌ",
@@ -1828,17 +1763,11 @@
       "root": "ط م ل",
       "meaning": "A base or shameless person, a term of contempt."
     },
-    "71.2.6": {
-      "word": "وَخامِلِ",
-      "head": "خامِل",
-      "root": "خ م ل",
-      "meaning": "Obscure or undistinguished, in the speaker’s disparaging description."
-    },
     "72.1.1": {
       "word": "وَشائِظُ",
       "head": "وَشيظَة",
       "root": "و ش ظ",
-      "meaning": "Attached dependants or outsiders, likened to a splint fixed to bone. A recension has wasa'it. The final consonant remains unstable in transcription, so the two editions’ and studio card’s reading is retained with that limitation."
+      "meaning": "Outsiders who attach themselves to a clan. The Sira has wasa'it, and the end of the word is indistinct in the singing."
     },
     "72.1.4-6": {
       "word": "لُؤَيِّ بنِ غالِبٍ",
@@ -1869,7 +1798,7 @@
       "word": "واغِلِ",
       "head": "واغِل",
       "root": "و غ ل",
-      "meaning": "An uninvited guest at a drinking party, here an outsider intruding into their councils."
+      "meaning": "An uninvited guest at a drinking gathering, here someone intruding into the family’s affairs."
     },
     "75.2.4-5": {
       "word": "أَحاديثُ وائِلِ",
@@ -1884,19 +1813,7 @@
     "77.2.1": {
       "word": "أَلانَ",
       "head": "أَلان",
-      "meaning": "Now: a metrical reduction of al-an, explicitly explained by al-Tunji. It is not the verb meaning “made soft”."
-    },
-    "77.2.2": {
-      "word": "حِطابُ",
-      "head": "حاطِب",
-      "root": "ح ط ب",
-      "meaning": "Gatherers of firewood, contrasting their former common purpose with divided interests."
-    },
-    "77.2.4": {
-      "word": "وَمَراجِلِ",
-      "head": "مِرجَل",
-      "root": "ر ج ل",
-      "meaning": "Large cooking pots or cauldrons."
+      "meaning": "Now. The hamza of al-an drops out to fit the metre."
     },
     "78.2.4": {
       "word": "المَعاقِلِ",
@@ -1916,152 +1833,22 @@
       "root": "ب ه ل",
       "meaning": "A she-camel whose udder is left untied for milking or suckling; its negation makes the future yield costly rather than freely available."
     },
-    "80.2.4": {
-      "word": "بِالتَّخاذُلِ",
-      "head": "تَخاذُل",
-      "root": "خ ذ ل",
-      "meaning": "Mutual abandonment or failure to support one another."
-    },
-    "81.1.2": {
-      "word": "طَرَقَت",
-      "head": "طَرَقَ",
-      "root": "ط ر ق",
-      "meaning": "Came by night; the calamity is the subject and Qusay the object. Al-Tunji’s photographed active vowel is supported by a 6.16 acoustic comparison lead; “at night” reinforces the verb’s meaning."
-    },
-    "82.1.2-3": {
-      "word": "صُدِقوا ضَرباً",
-      "head": "صَدَقَ الضَّربَ",
-      "meaning": "Were struck in earnest, with effective and forceful blows."
-    },
-    "82.2.2": {
-      "word": "أُسىً",
-      "head": "أُسوَة",
-      "root": "أ س و",
-      "meaning": "Sources of consolation or comfort, describing supportive allies."
-    },
-    "82.2.5": {
-      "word": "المَطافِلِ",
-      "head": "مُطفِل",
-      "root": "ط ف ل",
-      "meaning": "Mothers with children. Al Yasin instead prints “women without ornaments”."
-    },
-    "83.1.3-5": {
-      "word": "كَعبٌ مِن لُؤَيٍّ",
-      "head": "كَعب بن لُؤَيّ",
-      "meaning": "Ka'b ibn Lu'ayy: a Qurashi ancestor whose name denotes the allied branches descended from him."
-    },
-    "83.2.6": {
-      "word": "تَزايُلِ",
-      "head": "تَزايُل",
-      "root": "ز ي ل",
-      "meaning": "Separation after a period of union."
-    },
-    "84.1.5": {
-      "word": "كُعوبٍ",
-      "head": "كَعب",
-      "root": "ك ع ب",
-      "meaning": "Ranks of honour or eminent houses in al-Tunji’s gloss, playing on the personal name Ka'b and the ordinary word for prominence."
-    },
-    "84.2.6": {
-      "word": "مَجاهِلِ",
-      "head": "مَجهَل",
-      "root": "ج ه ل",
-      "meaning": "Trackless or unknown places, an image of danger and disorientation."
-    },
-    "85.2.3": {
-      "word": "غِبَّهُ",
-      "head": "غِبّ",
-      "root": "غ ب ب",
-      "meaning": "Its outcome or eventual consequence."
-    },
-    "85.2.4-5": {
-      "word": "غَيرَ طائِلِ",
-      "head": "غَير طائِل",
-      "meaning": "“Of no worthwhile yield”: offering little real benefit."
-    },
-    "86.1.5-7": {
-      "word": "كِلابِ بنِ مُرَّةٍ",
-      "head": "كِلاب بن مُرَّة",
-      "meaning": "Kilab ibn Murra: a Qurashi ancestor; a group among his descendants is exempted from the general reproach."
-    },
-    "86.2.4": {
-      "word": "مَعَقَّةِ",
-      "head": "مَعَقَّة",
-      "root": "ع ق ق",
-      "meaning": "A breach of kinship obligations or disloyalty to relatives."
-    },
-    "87.1.1-2": {
-      "word": "بَني أَسَدٍ",
-      "head": "بَنو أَسَد",
-      "meaning": "Banu Asad: the Qurashi branch descended from Asad ibn Abd al-Uzza in this genealogical context."
-    },
-    "87.1.4-6": {
-      "word": "تُطرِفُنَّ عَلى القَذى",
-      "head": "أَطرَفَ عَلى القَذى",
-      "meaning": "“Close your eyes over grit”: endure a present wrong without protest."
-    },
-    "87.2.5": {
-      "word": "مِقوَلُ",
-      "head": "مِقوَل",
-      "root": "ق و ل",
-      "meaning": "An eloquent tongue or speaker, not the Yemeni ruler denoted by the word earlier."
-    },
-    "88.2.1": {
-      "word": "زُهَيرٌ",
-      "head": "زُهَير",
-      "meaning": "Zuhayr ibn Abi Umayya ibn al-Mughira; his mother was Atika bint Abd al-Muttalib, Abu Talib’s sister, according to the Sira."
-    },
-    "88.2.2-3": {
-      "word": "حُسامٌ مُفرَدٌ",
-      "head": "حُسام مُفرَد",
-      "meaning": "“A keen sword unslung”: ready to act. Independent phone decoding and Al Yasin support the recorded nominatives; al-Tunji makes both words accusative."
-    },
-    "88.2.5": {
-      "word": "حَمائِلِ",
-      "head": "حَمائِل",
-      "root": "ح م ل",
-      "meaning": "The straps from which a sword is suspended; al-Baghdadi notes that its singular is not formed directly from this plural."
-    },
-    "89.1.1": {
-      "word": "أَشَمُّ",
-      "head": "أَشَمّ",
-      "root": "ش م م",
-      "meaning": "High-nosed, a conventional image of dignity and proud bearing."
-    },
-    "89.1.4": {
-      "word": "البَهاليلِ",
-      "head": "بُهلول",
-      "root": "ب ه ل ل",
-      "meaning": "Generous and eminent lords."
-    },
-    "89.2.4": {
-      "word": "حَومَةِ",
-      "head": "حَومَة",
-      "root": "ح و م",
-      "meaning": "The centre or main body of something."
-    },
     "90.1.3": {
       "word": "كُلِّفتُ",
       "head": "كُلِّفَ",
       "root": "ك ل ف",
-      "meaning": "Was possessed by love. Al-Baghdadi explicitly explains the passive, doubled form; independent phone decoding supports it."
+      "meaning": "Was seized with love, became deeply attached."
     },
     "90.1.5": {
       "word": "بِأَحمَدٍ",
       "head": "أَحمَد",
-      "meaning": "Ahmad: Muhammad. The verse gives the normally diptote name a nunated ending, a poetic licence acknowledged by the commentators."
+      "meaning": "Ahmad, another name for Muhammad."
     },
     "90.2.1": {
       "word": "وَإِخوَتِهِ",
       "head": "إِخوَة",
       "root": "أ خ و",
       "meaning": "His “brothers”: Abu Talib’s sons, Muhammad’s cousins, in al-Baghdadi’s explanation; another account extends it to Hashim’s clan."
-    },
-    "90.2.2": {
-      "word": "دَأبَ",
-      "head": "دَأب",
-      "root": "د أ ب",
-      "meaning": "A continuing practice or devoted persistence."
     },
     "91.2.3": {
       "word": "بِالقَنا",
@@ -2073,12 +1860,12 @@
       "word": "وَالقَنابِلِ",
       "head": "قَنبَلَة",
       "root": "ق ن ب ل",
-      "meaning": "Companies of men or horses, not the explosives denoted by the modern word."
+      "meaning": "Companies of men or horses."
     },
     "92.2.4-5": {
       "word": "رَبُّ المَشاكِلِ",
       "head": "رَبّ المَشاكِل",
-      "meaning": "“Master of difficulties”: provisionally understood as one who masters great affairs. The wording is insecure; al-Baghdadi has “warder-off of difficulties”, and the Sira’s editors question interpolation. The uncertainty is retained explicitly."
+      "meaning": "Perhaps “master of great difficulties”. The editors of the Sira doubt the phrase is Abu Talib’s. Al-Baghdadi’s version calls him one who wards troubles off."
     },
     "93.1.6": {
       "word": "مُؤَمَّلٍ",
@@ -2086,23 +1873,11 @@
       "root": "أ م ل",
       "meaning": "A man in whom others place their hopes."
     },
-    "93.2.5": {
-      "word": "التَّفاضُلِ",
-      "head": "تَفاضُل",
-      "root": "ف ض ل",
-      "meaning": "Comparison of claims to excellence or honour."
-    },
-    "94.1.5": {
-      "word": "طائِشٍ",
-      "head": "طائِش",
-      "root": "ط ي ش",
-      "meaning": "Rash or unsteady in judgement and action."
-    },
     "94.2.5": {
       "word": "بِذاهِلِ",
       "head": "ذاهِل",
       "root": "ذ ه ل",
-      "meaning": "Heedless or distracted. The recording has dhal; al-Tunji prints the related word ghafil."
+      "meaning": "Heedless. So the reciter says it, as does Al Yasin’s text. Ibn Hisham, al-Baghdadi and al-Tunji have bi-ghafil, with the same sense."
     },
     "95.2.5": {
       "word": "ناصِلِ",
@@ -2115,12 +1890,6 @@
       "head": "سُبَّة",
       "root": "س ب ب",
       "meaning": "A cause of reproach or shame for which someone is reviled."
-    },
-    "96.2.5": {
-      "word": "المَحافِلِ",
-      "head": "مَحفِل",
-      "root": "ح ف ل",
-      "meaning": "Public assemblies or gatherings."
     },
     "97.2.6": {
       "word": "التَّهازُلِ",
@@ -2144,42 +1913,30 @@
       "word": "نَماهُمُ",
       "head": "نَما",
       "root": "ن م ي",
-      "meaning": "Raised them or traced them to an honoured lineage; the fathers in the second half are the subject. Some transcripts misdivide the word."
-    },
-    "99.2.2": {
-      "word": "الغُرِّ",
-      "head": "أَغَرّ",
-      "root": "غ ر ر",
-      "meaning": "Illustrious men, distinguished by honour."
+      "meaning": "Their fathers raised them to honour by their descent."
     },
     "99.2.5": {
       "word": "المَخاصِلِ",
       "head": "مِخصَل",
       "root": "خ ص ل",
-      "meaning": "Cutting swords in al-Tunji’s explanation. Ha occurs in another reading; independent phones support kha, while the numerical comparison alone is not decisive."
+      "meaning": "Keen swords in al-Tunji’s gloss. The Sira and Al Yasin print a different word, mahasil."
     },
     "100.2.1": {
       "word": "وَحَسَرَ",
       "head": "حَسَرَ",
       "root": "ح س ر",
-      "meaning": "Withdrew or fell back. The recording supports the ungeminated active form, against a doubled passive reading."
+      "meaning": "Withdrew or fell back."
     },
     "101.1.3": {
       "word": "المُطَّلِبينَ",
       "head": "المُطَّلِبون",
-      "meaning": "The descendants of al-Muttalib ibn Abd Manaf. Another recension names the al-Mutayyibun alliance; the recorded consonants support al-Muttalib here."
+      "meaning": "The descendants of al-Muttalib ibn Abd Manaf. So the reciter says it, as does Al Yasin’s text. The Sira and al-Tunji name al-Mutayyibun, an alliance of Qurashi clans."
     },
     "101.2.5": {
       "word": "الصَّياقِلِ",
       "head": "صَيقَل",
       "root": "ص ق ل",
       "meaning": "Sword-makers or polishers who bring the blades to a shine."
-    },
-    "102.2.1-2": {
-      "word": "ضَواري أُسودٍ",
-      "head": "ضارٍ",
-      "root": "ض ر ي",
-      "meaning": "Predatory lions, practised and fierce in attacking prey."
     },
     "102.2.5": {
       "word": "خَرادِلِ",
@@ -2209,19 +1966,13 @@
       "word": "تُقَصِّرُ",
       "head": "قَصَّرَ",
       "root": "ق ص ر",
-      "meaning": "Falls short of reaching. Independent phone decoding favours tuqassiru over the printed taqassaru; their meanings are close."
+      "meaning": "Falls short of reaching it."
     },
     "107.2.3": {
       "word": "سَورَةُ",
       "head": "سَورَة",
       "root": "س و ر",
-      "meaning": "Force or overbearing power with a; with u, rank or standing. The recorded vowel favours a, though some comparisons are close."
-    },
-    "108.1.4": {
-      "word": "الجِيادِ",
-      "head": "جَواد",
-      "root": "ج و د",
-      "meaning": "Fine, swift horses."
+      "meaning": "The aggressor’s might. Al-Baghdadi also records sura, “rank”."
     },
     "108.2.3": {
       "word": "زاغوا",
@@ -2233,7 +1984,7 @@
       "word": "بِالطُّلى",
       "head": "طُليَة",
       "root": "ط ل ي",
-      "meaning": "With necks. Another recension has “upper backs”; the numerical comparison is weak, and the text retains the word recovered by the transcription."
+      "meaning": "With necks. The Sira has “upper backs”. The two readings are hard to distinguish in the singing."
     },
     "109.2.4": {
       "word": "وَالكَلاكِلِ",
@@ -2245,6 +1996,12 @@
       "word": "وَيَومِ التَّجادُلِ",
       "head": "يَوم التَّجادُل",
       "meaning": "“The Day of Disputation”: the Last Day, when people plead their own cases."
+    },
+    "42.2.4": {
+      "word": "لِآكِلِ",
+      "head": "آكِل",
+      "root": "أ ك ل",
+      "meaning": "“To a devourer”: an enemy who would destroy them, imagined as consuming prey."
     }
   }
 }

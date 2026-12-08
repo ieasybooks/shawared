@@ -78,3 +78,9 @@ The narrow column preserves the comparison-normalised transcription; the widened
 | 37.2 | وانت لواء الدين والله عاقده | وأنت لواء الدين والله عاقده | Both excerpts append a written ه to the sustained final vowel of عاقد. Both full transcripts and all three sources preserve عاقد; the poet names God as the one binding the standard, without a possessive suffix. |
 
 Arabic and English each have forty-three individual explanations; the English has eighty-six half-translations. The house-style and scoped content checks pass with only the deferred batch-upload warning. Mobile and desktop proofs of all thirty-five wide-spaced halves were inspected and show no wraps. The typesetting report, proofs, full transcripts, phone traces, candidate scores and release snapshots remain in the research and work directories.
+
+## Notes on the explanations
+
+Al-Wahidi introduces the snowbound expedition («أراد سيف الدولة قصد خرشنة فعاقه الثلج»). On the envious reproachers, sickness, and the black mare, Mu'jiz Ahmad explains «بحبي إياها», «ملني الطبيب والعوائد» and «كانت الولائد تسقيها اللبن». The mare's own experience answers the poet's question. [Al-Wahidi, p. 231](https://shamela.ws/book/754/231) · [Mu'jiz Ahmad, pp. 260–261](https://shamela.ws/book/753/260) · [The milk and the mare](https://shamela.ws/book/753/261).
+
+At 11 the horse's joints turn like the pin in a bridle ring, «مسمار يدور». At 28 the wish extends to space and the man's own lifespan, «يتمنى طول وقته أي طول عمره». The maxim at 32 follows the captives, «هذه السبايا لنا فوائد، وعلى أهلها مصائب». At 33 «على قتلك إياهم محبوب» means despite the killing. [Mu'jiz Ahmad, p. 262](https://shamela.ws/book/753/262) · [Mu'jiz Ahmad, p. 264](https://shamela.ws/book/753/264) · [Al-Wahidi, p. 233](https://shamela.ws/book/754/233).

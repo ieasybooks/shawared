@@ -18,7 +18,7 @@ test("the theme index searches both languages, sorts, and opens the quoted verse
     await expect(page.getByRole("tab").nth(3)).toHaveAttribute("aria-selected", "true");
   } else {
     await expect(page.getByRole("navigation").getByRole("link", { name: "Themes", exact: true })).toHaveAttribute("aria-current", "page");
-    await expect(page.getByRole("navigation").getByRole("link", { name: "Meters", exact: true })).toHaveAttribute("href", "/en/meters");
+    await expect(page.getByRole("navigation").getByRole("link", { name: "Metres", exact: true })).toHaveAttribute("href", "/en/meters");
   }
   const cards = page.locator('a[href^="/en/themes/"]');
   await expect(cards).toHaveCount(entries.length);
@@ -56,7 +56,7 @@ test("the theme index searches both languages, sorts, and opens the quoted verse
   if (info.project.name === "desktop") {
     const nav = page.getByRole("navigation");
     await expect(nav.getByRole("link")).toHaveCount(5);
-    await expect(nav.getByRole("link", { name: /^(Meters|Rhymes)$/ })).toHaveCount(0);
+    await expect(nav.getByRole("link", { name: /^(Metres|Rhymes)$/ })).toHaveCount(0);
   }
   await page.getByRole("link", { name: "Theme: Elegy", exact: true }).click();
   await expect(page).toHaveURL(/\/en\/themes\/ritha$/);
@@ -73,12 +73,12 @@ test("only the primary theme gets a badge, and the meter badge opens the origina
   await expect(page.getByText("Reproach", { exact: true })).toHaveCount(0);
   const collapse = page.getByRole("button", { name: "Close the explanation" });
   if (await collapse.isVisible()) await collapse.click();
-  await page.getByRole("link", { name: "Meter: al-Mutaqārib", exact: true }).click();
+  await page.getByRole("link", { name: "Metre: al-Mutaqarib", exact: true }).click();
   await expect(page).toHaveURL(/\/en\/meters\/mutaqarib$/);
-  if (info.project.name === "phone") await page.getByRole("link", { name: "All meters" }).click();
-  else await page.getByRole("navigation").getByRole("link", { name: "Meters", exact: true }).click();
+  if (info.project.name === "phone") await page.getByRole("link", { name: "All metres" }).click();
+  else await page.getByRole("navigation").getByRole("link", { name: "Metres", exact: true }).click();
   await expect(page).toHaveURL(/\/en\/meters$/);
-  await expect(page.getByRole("link", { name: /al-Ṭawīl/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /al-Tawil/ })).toBeVisible();
 });
 
 test("older v1 content still opens its poems and meters", async ({ page }, info) => {
@@ -104,6 +104,6 @@ test("older v1 content still opens its poems and meters", async ({ page }, info)
   await page.locator(`a[href="${poemPath}"]`).first().click();
   await expect(page).toHaveURL(new RegExp(poemPath + "$"));
   await expect(page.locator('a[href="/en/themes/ghazal"]')).toHaveCount(0);
-  await page.getByRole("link", { name: "Meter: al-Mutaqārib", exact: true }).click();
-  await expect(page.getByRole("link", { name: info.project.name === "phone" ? "All meters" : "Meters", exact: true })).toBeVisible();
+  await page.getByRole("link", { name: "Metre: al-Mutaqarib", exact: true }).click();
+  await expect(page.getByRole("link", { name: info.project.name === "phone" ? "All metres" : "Metres", exact: true })).toBeVisible();
 });

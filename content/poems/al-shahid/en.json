@@ -2,7 +2,7 @@
   "lang": "en",
   "source": { "name": "Shawared" },
   "title": "The Martyr",
-  "intro": "Abd al-Rahim Mahmud wrote this poem during the great Palestinian revolt of 1936–1939, in which he fought, as Kamil al-Sawafiri records, and it appeared in the Beirut magazine al-Amali in its first year, in issue 21, which Izz al-Din al-Manasra dates to 1938. It opens with the poet's vow to carry his soul on his palm and fling it into danger, for either a life that gladdens a friend or a death that galls the enemy; he sees where he will fall in defence of his right and his land and hurries towards it, then pictures the martyr lying in the open, his blood dyeing the ground and scenting the wind, a smile of scorn for the world on his lips, and ends by refusing fear and humiliation and vowing to defend his land with the sword. Al-Sawafiri writes that the schoolboys and schoolgirls of Palestine who studied after the revolt of 1936 learned his rousing poems by heart, this one and “The Valiant People” foremost among them. In al-Risala in 1949, Muhammad Salim al-Rashdan told how, in the poet's last battle, as he ordered his men to fall back, one of them shouted, “Are you running away, you who said, ‘I will carry my soul on my palm’?”, and he leapt out into the gunfire repeating lines of this poem until he fell.",
+  "intro": "Abd al-Rahim Mahmud wrote “The Martyr” during the Palestinian revolt of 1936–1939, in which he took part. It appeared in the Beirut magazine al-Amali in 1938. He begins in his own voice, his life in the palm of his hand, then pictures a fallen man on an open plain with a smile on his lips. Kamil al-Sawafiri recalls that Palestinian schoolchildren learned the poem by heart after the revolt.",
   "words": {
     "1.1.4":    { "word": "راحَتي", "head": "راحَة", "root": "ر و ح", "meaning": "Raha: the palm of the hand." },
     "1.2.4":    { "word": "مَهاوي", "root": "ه و ي", "meaning": "Mahawi: chasms, sheer drops." },
@@ -19,7 +19,7 @@
     "12.2.2":   { "word": "عُفاراً", "head": "عُفار", "root": "ع ف ر", "meaning": "Ufar: dust; the dictionaries give the word for dust as afar." },
     "17.2.3-4": { "word": "لَرَبُّ الإِبا", "meaning": "“Lord of refusal”: a man of the proudest spirit, who will not submit." },
     "18.2.4":   { "word": "لَظى", "root": "ل ظ ي", "meaning": "Laza: blazing fire; in the Quran, a name of Hell." },
-    "19.1.2":   { "word": "حِياضي", "head": "حِياض", "root": "ح و ض", "meaning": "Hiyad: watering troughs; here his land and all he protects." },
+    "19.1.2":   { "word": "حِياضي", "head": "حِياض", "root": "ح و ض", "meaning": "Watering places. Al-Manasra glosses them here as “my land”." },
     "19.2.4":   { "word": "الفَتى", "root": "ف ت ي", "meaning": "Fata: a young man; also a man of courage and generosity." }
   },
   "abyat": {
@@ -28,7 +28,7 @@
     "2":  { "translation": ["Then either a life that gladdens a friend", "or a death that galls the enemy."],
             "sharh": "Either outcome is a victory for him: a life of honour that makes his friends glad, or a death that infuriates his enemies, because they could not humble him." },
     "3":  { "translation": ["A noble soul has two ends in view:", "to come down to the waters of death, or to win what it hopes for."],
-            "sharh": "A noble spirit wants one of two things, death or the fulfilment of its hopes, and will settle for nothing in between. Going to meet death is pictured as coming down to water, and manaya, deaths, echoes muna, hopes." },
+            "sharh": "The two ends sound close in Arabic, manaya for deaths and muna for hopes. He pictures the noble soul approaching death as a thirsty traveller approaches water." },
     "4":  { "translation": ["What is life? May I not live if I am not", "a man whose side is feared, whose ground is forbidden."],
             "sharh": "Life is worth nothing to him without honour. He asks what life is, then lays a curse on himself, that he may not live, if others do not fear him or if anything he protects can be violated." },
     "5":  { "translation": ["When I speak, all the world listens to me,", "and my words resound among mankind."],
@@ -40,13 +40,13 @@
     "8":  { "translation": ["The ring of swords is sweet to my ear,", "and the flow of blood gladdens my soul,"],
             "sharh": "What others dread in war, the clash of blades and the sight of blood, is a joy to him, because it means that the fight he longs for has come." },
     "9":  { "translation": ["and a body felled on the open plain,", "with the hunting creatures of the wild snatching at it."],
-            "sharh": "A body lies felled on the open ground while birds and beasts of prey tear at it. Most likely it is one more sight that gladdens him, after the flow of blood in line 8, though it can also start a new sentence; from here the poem describes the martyr after his death." },
+            "sharh": "He pictures the martyr’s body exposed on open ground, where birds and beasts of prey can reach it. It can be the last of the sights he welcomes, or the start of a new picture of the dead man." },
     "10": { "translation": ["A share of him goes to the lions of the sky,", "a share to the lions of al-Shara."],
-            "sharh": "His body is shared between the eagles and vultures overhead, which the poet makes the lions of the air, and the lions of the earth. Only the strongest creatures feed on him, as if he keeps his dignity even in death." },
-    "11": { "translation": ["His blood clothed the earth in purple", "and weighed the east wind down with scent."],
-            "sharh": "His blood dyes the ground crimson, as if dressing it in a robe, and its fragrance loads the breeze. The image probably recalls the Prophet's saying that a wound received in God's cause will come on the Day of Resurrection with the colour of blood and the scent of musk." },
-    "12": { "translation": ["It dusted his radiant brow,", "but with a dust that adds to his beauty."],
-            "sharh": "Dust settles on his shining forehead, yet it does not disfigure him; it only makes him more beautiful. To rub a man's face in the dust was to humiliate him, and the poet turns it into an ornament of the martyr." },
+            "sharh": "Birds of prey overhead share the body with the lions of al-Shara on the ground. Calling the birds “lions of the sky” brings the two together." },
+    "11": { "translation": ["His blood clothed the earth in crimson", "and weighed the east wind down with scent."],
+            "sharh": "The blood spreads like a crimson robe over the ground, and its fragrance fills the east wind. It may recall a saying of the Prophet in which a wound has the colour of blood and the scent of musk." },
+    "12": { "translation": ["His bright brow was dusted with earth,", "a dust that adds to his beauty."],
+            "sharh": "Dust on the fallen man’s forehead makes it look still more radiant to the speaker." },
     "13": { "translation": ["A smile showed on his lips,", "and its meaning was scorn for this world."],
             "sharh": "Even in death he smiles, and the smile says that he despises the world he has left behind and leaves it without regret, as if he had seen something better." },
     "14": { "translation": ["He fell asleep to dream the dream of eternity", "and to delight in it in the sweetest visions."],
@@ -57,9 +57,9 @@
             "sharh": "If such is the death of men, he cannot sit still under an enemy's malice or accept the humiliation forced on him. The questions are a refusal: he will bear neither." },
     "17": { "translation": ["Fear, when life is cheap to me?", "Humiliation, when I am the lord of pride?"],
             "sharh": "Fear makes no sense in a man who cares nothing for his life, nor humiliation in one whose nature is to refuse it. Both questions throw the very idea back." },
-    "18": { "translation": ["With my heart I will strike at the faces of the enemy,", "for my heart is iron and my fire a blaze."],
-            "sharh": "His first weapon is his courage: he will hurl his own heart in the enemy's face, a heart as hard as iron and burning with a fierce fire." },
+    "18": { "translation": ["I will hurl my heart in my enemies’ faces,", "for my heart is iron and my fire a blaze."],
+            "sharh": "The heart he imagines hurling has the hardness of iron. The fire gives his courage heat as well." },
     "19": { "translation": ["I will guard my watering places with the edge of the sword,", "and my people will know that I am the man."],
-            "sharh": "He will defend his land with the sword, and then his people will see that he is the one they can rely on. Guarding one's watering trough is an old Arabic image for protecting what a man holds sacred, as in Zuhayr's line that whoever does not defend his trough with his weapons will see it wrecked." }
+            "sharh": "The watering places stand for his land. In defending what his people depend on, he wants to show them what kind of man he is." }
   }
 }

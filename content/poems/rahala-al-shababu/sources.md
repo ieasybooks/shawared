@@ -55,3 +55,7 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 15.2 | missing «ه» | The half meets a short syllable or a divided word at its boundary. The edition supplies the division. |
 
 At the clip edges the isolated recogniser also reported 4.2 starts with «ما», 6.2 starts with «يا», 14.2 starts with «هو». At 4 and 6 the preceding halves end with «ما» and «يا». Neither whole-track transcript supplies an extra «هو» before «والله علّام الغيوب» at 14.2.
+
+## Two printed settings of the poem
+
+The older diwan, p. 14, is available at another public facsimile. It has «فيها», «فبعد فيّ», «الرقيق … والرقيق», the dune in both halves of 10, «فكيف» and «بالدرّ». The edition of Muhammad Abu al-Fadl Ibrahim and Muhammad Tahir al-Jabalawi, Dar al-Ma'arif, pp. 31–32, instead sets «فيه», «فإن فيّ», «الدقيق … والرقيق», «زمن الحبيب … زمن الكثيب», and «بالبدر» in its main text. Its apparatus records «فيها», «الرقيق من المحاسن», «ويشوقني زمن الكثيب» and «بالدر» under the other source, and says that 12 is absent from one witness. The newer edition thus independently puts the competing images in print. Both print the repeated supple branch at 11. [Earlier diwan, p. 14](https://archive.org/details/3418pdf/page/n44/mode/1up) · [Dar al-Ma'arif, pp. 31–32](https://archive.org/details/3303pdf_202001/page/n30/mode/1up)

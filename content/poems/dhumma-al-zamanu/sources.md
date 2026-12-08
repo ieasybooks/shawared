@@ -9,7 +9,9 @@ The sequence in the recording, in app numbers, is 1–53, 52–53. A decimal spe
 
 ## Text and commentary
 
-The Dar Sadir diwan heads this sequence «أخلاق الدهر», pp. 323–326. The older Beirut Iqbal printing of 1332 AH also preserves it. On the Sadir pages the metrical break can split a single word. The closing return to time taking back its gifts is a reprise by the singer. [Dar Sadir, p. 323](https://archive.org/details/3250pdf_202001/page/n322/mode/1up) · [Dar Sadir, close, p. 326](https://archive.org/details/3250pdf_202001/page/n325/mode/1up) · [Iqbal printing](https://archive.org/details/06841332pdf1330/page/n275/mode/1up)
+The display title is the incipit. Dar Sadir prints the descriptive heading «أخلاق الدهر» on p. 323. The earlier Beirut Iqbal diwan of 1332 AH opens the poem under «قافية الفاء» on p. 275. Both print the closing pair once. Anas sings it twice, first 52 on past pleasure, then 53 on time reclaiming its loan. [Dar Sadir p. 323](https://archive.org/details/3250pdf_202001/page/n322/mode/1up) · [Iqbal p. 275](https://archive.org/details/06841332pdf1330/page/n274/mode/1up) · [Dar Sadir p. 326](https://archive.org/details/3250pdf_202001/page/n325/mode/1up) · [Iqbal p. 278](https://archive.org/details/06841332pdf1330/page/n277/mode/1up)
+
+The uploader heads the recording «يا سَلمَ عَرّفني المَشيب», quoting verse 45. The last syllable of المشيب falls at the start of the second half. [Uploader’s title](https://www.youtube.com/watch?v=azTbmpTfDwM) · [Verse 45 in the upload](https://www.youtube.com/watch?v=azTbmpTfDwM&t=188s)
 
 In this shortened kamil, a word such as المشيب spans the break. A clipped decoder may attach the final syllable to the first half or omit it from the second. At 42.2 the apparent extra bā comes from the preceding half across that metrical division.
 
@@ -60,7 +62,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 26.1 · 109.30 s | «رسا» → «الرسح» | Full take recovers the edited half. |
 | 26.2 · 111.40 s | «طفا» → «طفه» | Full take recovers the edited half. |
 | 29.1 · 121.52 s | «مزنه» → «مزنته» | Full take recovers the edited half. |
-| 29.2 · 123.52 s | «صدع النجاد» → «صد عن نجاد» | Full take recovers the edited half. |
+| 29.2 · 123.52–125.28 s | Earlier short clip «صد عن نجاد» | Both new full-verse transcripts recover unvowelled «صدع النجاد». Sadir marks the cognate noun صَدْعَ after يَصدَعُ. The 124.40 s upload frame instead marks the verb صَدَعَ and keeps genitive النِّجادِ. Both editions and the frame write the rhyme alif in المُدلِفا. |
 | 31.1 · 129.82 s | «ظعنه» → «طعنه» | Full take recovers the edited half. |
 | 31.2 · 131.82 s | «عنفا» → «عن نفخ» | Full take recovers the edited half. |
 | 32.1 · 133.88 s | «كالعاذلات» → «كالعادلات» | Full take recovers the edited half. |
@@ -79,7 +81,8 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 46.2 · 194.58 s | missing «وي» «والطفا» → «والطفهم» | The metrical break divides the word. The written halves preserve the verse division. |
 | 48.1 · 200.78 s | «خلوا» → «تخلوا» «الاسي» → «الاسر» | Full take recovers the edited half. |
 | 49.2 · 207.04 s | «مكلفا» → «مكلفات» | Wider clip recovers the edited half. |
-| 50.2 · 211.42 s | «ن سلاف كرم قرقفا» → «ال سلافه كر من قرقفه» | The metrical break divides the word. The written halves preserve the verse division. |
+| 50.1 · 209.28–211.12 s | Initial vowel in «أسقى» | The man remembering his youth at 49 receives the wine. The isolated onset and four word cuts support أُسقى. The 210.30 s upload frame marks أَسقى. The full padded comparison is inconclusive. |
+| 50.2 · 211.42 s | «ن سلاف كرم قرقفا» → «ال سلافه كر من قرقفه» | The opening نِ completes الدنان from 50.1, the jars in which the wine was secluded. The rest of 50.2 identifies the wine of the vine. Both editions print the division here. |
 | 52.1 · 217.98 s | «مضي» → «مضار» | Full take recovers the edited half. |
 | 52.2 · 219.98 s | «شفا» → «شفاق» | Wider clip recovers the edited half. |
 | 53.1 · 222.02 s | «اس» → «السامي» | Full take gives «والدهر من اخلاقه». The edition retains «وَالدَّهرُ مِن أَخلاقِهِ اِس». |
@@ -90,3 +93,11 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 53.2 · 232.58 s | «ترجاع» → «استرجاع» | Wider clip gives «استرجع ما قد سلف». The edition retains «تِرجاعُ ما قَد سَلَّفا». |
 
 Single-word edge detections in the isolated clips were 28.2 starts with «ان», 35.2 starts with «الي». The timeline uses the continuous recording for these boundaries.
+
+At 2 the nights’ hands and the open book come together in the second half. At 10 «بل هل ترى ذا الظعن لو / قامت رفاقي لاشتفى» asks about a departing company, then imagines relief if the companions stop. The subject of لاشتفى is implicit. At 20–21 the trials are familiar and the speaker emerges «مثقّفاً». Iqbal p. 276 n. 6 glosses this as «حاذقاً فطناً», skilful and quick-witted. The straightened spear shaft gives the word its physical image. Both editions gloss the plural at 24 by «الغلاف». The precise use of the covering is elusive. The contrast with «جاهلة» at 25 allows الأعرف to mean the one with greater knowledge. [Dar Sadir pp. 323–324](https://archive.org/details/3250pdf_202001/page/n322/mode/1up) · [Iqbal p. 276](https://archive.org/details/06841332pdf1330/page/n275/mode/1up)
+
+At 29.2 Iqbal p. 277 n. 2 identifies «النجاد حمائل السيف» and «المدلف الماشي مشي المقيد». The stroke of lightning can be pictured as the belt crossing its slow-moving wearer. The app reads «صَدعَ النِّجادِ المُدلِفا», repeating يَصدَعُ with a cognate noun. Sadir p. 325 marks the still dāl. Both prints and the original 124.40 s caption write the final alif, while the caption alone gives the finite verb. At 123.52–125.28 s the matched whole-half fit favours the noun by 5.88 in the standard setup and 4.93 in the shorter one. Both unprompted whole-verse transcripts give unvowelled صدع النجاد. The sung final ā cannot distinguish a written alif from a prolonged final fatḥa. [Dar Sadir p. 325](https://archive.org/details/3250pdf_202001/page/n324/mode/1up) · [Iqbal p. 277](https://archive.org/details/06841332pdf1330/page/n276/mode/1up) · [Uploader’s frame at 124 s](https://www.youtube.com/watch?v=azTbmpTfDwM&t=124s) · [App release](https://audio.shawared.com/dhumma-al-zamanu/anas-bouziga.8bec309615a3.m4a)
+
+At 32 both printings give «بالسيف شمعاً مترفاً». Sadir p. 325 n. 2 describes the passage as «المعنى غامض وقد يكون فيه تحريف». Iqbal p. 277 n. 5 glosses مترفاً as «منعّماً». The sword remains in the verse and its role remains uncertain. On the same pages the printed sequence moves from «نِماط النّور» to «ملك عليه جوهر / في سندس», making the flowers jewels on a king in silk. At 47 Sadir p. 326 n. 1 glosses الردي as «الهالك». [Dar Sadir p. 325](https://archive.org/details/3250pdf_202001/page/n324/mode/1up) · [Dar Sadir p. 326](https://archive.org/details/3250pdf_202001/page/n325/mode/1up) · [Iqbal p. 277](https://archive.org/details/06841332pdf1330/page/n276/mode/1up)
+
+At 50.1 أُسقى carries the first-person recollection at 49 into the wine scene. The first half gives the veiled wine and starts الدنان, whose last syllable opens the second half. Iqbal p. 278 n. 3 calls the jars «وعاء الخمر» and lists سلاف and قرقف among the wine names. The small upper mark in Sadir is consistent with ḍamma, while Iqbal does not settle the vowel. The uploader’s frame at 210.30 s gives أَسقى. On the app cue of 209.28–211.12 s the brief initial vowel at 209.292–209.333 s resembles the singer’s u in أُثبت. Four word-only cuts favour u over a by 2.78–3.55. In the standard padded half the explicit-phone comparison favours asqā by 1.34, and the project transliteration favours usqā by 0.30. The unprompted transcriptions do not reliably mark the first vowel. The adopted passive and the caption therefore remain distinct on the tap. [Dar Sadir p. 326](https://archive.org/details/3250pdf_202001/page/n325/mode/1up) · [Iqbal p. 278](https://archive.org/details/06841332pdf1330/page/n277/mode/1up) · [Upload at 210 s](https://www.youtube.com/watch?v=azTbmpTfDwM&t=210s) · [App release](https://audio.shawared.com/dhumma-al-zamanu/anas-bouziga.8bec309615a3.m4a)

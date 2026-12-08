@@ -80,3 +80,7 @@ The gap audit examined these intervals for further words or repeated halves. The
 | 14.1 | 14.2 | 185.52–186.98 |
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/qFGoPyJ46dw/releases/20ad07c2d03b2753/`.
+
+### The garden and the returning memory
+
+On p. 139 the dew moves before the stalks bend («جال الندى فيه حتى مال أعناقا»). On p. 140 the lily is «وسنان» until dawn opens its eyes. Abd al-Azim's note 2 describes the return of memories, «فتتوافد وتحتشد حتى يضيق الصدر عن استيعابها». The text moves into a plural voice at «لنا ذكرى تشوقنا» and makes the two sides explicit in «سلوتم وبقينا نحن عشاقا». [Diwan, p. 139](https://archive.org/details/3263pdf_202001/page/n140/mode/1up) · [p. 140](https://archive.org/details/3263pdf_202001/page/n141/mode/1up)

@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "If You Had Seen My Youth",
-  "intro": "Yazid ibn al-Tathriyya asks Ibn Bawzal to imagine a remembered day among the ghada trees. The cool touch of fingertips and a gaze lowered as if before the sun give it its intimacy. Al-Bakri cites the latter image. By evening the lover feels like a prisoner facing sentence.",
+  "title": "If You Had Seen My Youth, Ibn Bawzal",
+  "intro": "Yazid ibn al-Tathriyya asks Ibn Bawzal to picture a day he spent with his beloved after a long separation. The morning seemed as short as a sandgrouse’s toe. By evening, when Umm Shanbal bade him farewell, he felt like a prisoner whose irons come off just as the sword is drawn.",
   "abyat": {
     "1": {
       "translation": [
         "Had you seen my youth, Ibn Bawzal,",
-        "where the ghada trees branch and their thickets welcomed me back,"
+        "in the ghada valley when its deep shade returned to me,"
       ],
-      "sharh": "The challenge to a witness opens a long conditional sentence. The dense growth belongs as much to his lost youth as to the landscape."
+      "sharh": "He asks Ibn Bawzal to picture him young again in the shade of the ghada valley. The opening “if” waits two more verses for what his listener would have seen."
     },
     "2": {
       "translation": [
@@ -53,7 +53,7 @@
         "When he saw me approaching, he lowered his eyes",
         "as though the sun's rays had met them before I did."
       ],
-      "sharh": "The imagined glare explains the quick downward glance without requiring the beloved to say anything."
+      "sharh": "The beloved looks down as soon as the lover approaches. The sunlight is imagined, a way to show how hard it is to meet his gaze."
     },
     "8": {
       "translation": [
@@ -71,10 +71,10 @@
     },
     "10": {
       "translation": [
-        "We rejoiced there when Umm Shanbal met us",
-        "in the morning light. By evening its closing hours made us weep."
+        "We went on. Umm Shanbal met us there at midmorning,",
+        "and by evening the last hours of that day made us weep."
       ],
-      "sharh": "One day holds both the delight and the tears promised by the tiny sandgrouse image."
+      "sharh": "Umm Shanbal met them in the forenoon. The same day that brought the meeting brought them to tears by evening."
     },
     "11": {
       "translation": [
@@ -95,7 +95,7 @@
         "He said, “Allow me two prostrations.” His insides",
         "and all his joints shook for fear of death."
       ],
-      "sharh": "The condemned man's last request is for time to pray. That small delay gives a measure of how fiercely the lover wanted the meeting to last."
+      "sharh": "The prisoner asks only for time to prostrate himself twice. His whole body shakes, and the remembered farewell ends at the instant of his fear."
     }
   },
   "words": {
@@ -113,7 +113,7 @@
       "word": "غَياطِلُه",
       "head": "غَياطِل",
       "root": "غ ط ل",
-      "meaning": "Dense, entangled growth that gives shade."
+      "meaning": "Deep, gathering darkness in Hatim al-Damin’s gloss. The word can also mean dense, tangled growth."
     },
     "3.1.4": {
       "word": "شُحطٍ",
@@ -136,7 +136,7 @@
       "word": "بِنَفسِيَ",
       "head": "بِنَفسي",
       "root": "ن ف س",
-      "meaning": "“I would give my life for them”: a formula of self-sacrificing devotion."
+      "meaning": "“My life for him”, a way of saying how dear the beloved is."
     },
     "5.1.6": {
       "word": "بَنانِهِ",
@@ -156,8 +156,8 @@
     },
     "8.1.5-6": {
       "word": "أُمَّ شَنبَلٍ",
-      "head": "أُمّ شُنبُل",
-      "meaning": "Umm Shunbul, the woman remembered at the meeting and the farewell."
+      "head": "أُمّ شَنبَل",
+      "meaning": "Umm Shanbal, the woman he addresses by her kunya and remembers at their meeting and farewell."
     },
     "9.1.3": {
       "word": "الخِلّانِ",

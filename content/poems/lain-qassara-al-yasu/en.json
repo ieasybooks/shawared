@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "Though Despair of You Cut My Hopes Short",
-  "intro": "Ibn Zaydun addresses a beloved who gave a hearing to his detractors. He answers with a record of his own forbearance, then imagines her excuses as arguments from a theological debate. Farewell replaces welcome at the close. A supplement printed in the Dhakhira gives a different opening.",
+  "intro": "The woman Ibn Zaydun loves has listened to people who speak against him. He reminds her that he kept faith with her even when she turned away. She has so many answers to his reproaches that he imagines himself debating a theologian. When he finally greets her, he is saying goodbye.",
   "abyat": {
     "1": {
       "translation": [
         "Though despair of you cut my hopes short",
         "and your invented grievances barred every remedy,"
       ],
-      "sharh": "The opening condition stretches across several lines before his own conduct is disclosed."
+      "sharh": "He has nearly given up hope of winning her back. She charges him with things he has never done and leaves him no way to make amends."
     },
     "2": {
       "translation": [
         "though the envious man whispered lies about me to you",
         "and you openly granted what he asked,"
       ],
-      "sharh": "A private insinuation wins a public concession."
+      "sharh": "The envious man only whispered the accusation. She let everyone see that he had got what he wanted."
     },
     "3": {
       "translation": [
@@ -43,17 +43,17 @@
     },
     "6": {
       "translation": [
-        "My life for you, if you hasten to treat me coldly,",
-        "a little delay can sometimes grant what haste seeks."
+        "My life for you. If you hurry to turn away,",
+        "haste can sometimes bring delay."
       ],
-      "sharh": "Even his request to slow down begins with an offering of himself."
+      "sharh": "Even now he offers her his life. A familiar saying warns her that haste can bring about the very delay she meant to avoid."
     },
     "7": {
       "translation": [
-        "What calls of hatred drew you away?",
-        "What rebukes of the faultfinders turned you back?"
+        "Why did the calls to hatred win you over?",
+        "Why did the faultfinders’ warnings turn you away?"
       ],
-      "sharh": "Calls and prohibitions make the beloved seem surrounded by competing voices."
+      "sharh": "He wants to know why a call to turn against him won her over, and why other people’s reproaches put her off loving him."
     },
     "8": {
       "translation": [
@@ -81,7 +81,7 @@
         "I never suspected that beauty like yours",
         "could treat me ill, until it did."
       ],
-      "sharh": "The two senses of goodness cease to coincide."
+      "sharh": "Her beauty made it hard for him to imagine anything ugly coming from her. Then she hurt him."
     },
     "12": {
       "translation": [
@@ -92,10 +92,10 @@
     },
     "13": {
       "translation": [
-        "A loyal, proud man kept you safe from himself,",
-        "lest the jewel of attachment be cheapened."
+        "In me you had a loyal, proud protector",
+        "who would not see the treasure of our love debased."
       ],
-      "sharh": "He presents discretion as a gift once given to the beloved."
+      "sharh": "He speaks of himself as the loyal man who guarded her. Their attachment was something precious he could never bear to cheapen."
     },
     "14": {
       "translation": [
@@ -109,7 +109,7 @@
         "My affection was never spared injury,",
         "nor my trust spared the shame of being misplaced."
       ],
-      "sharh": "Confidence itself becomes something he can feel embarrassed about."
+      "sharh": "Loving her has brought him pain, and trusting her has left him ashamed. The two things he was never spared are bound by the near echo of the Arabic verbs."
     },
     "16": {
       "translation": [
@@ -137,7 +137,7 @@
         "Then my portion with you would not be the meanest,",
         "nor would my allotted share rank lowest."
       ],
-      "sharh": "The archer’s share or lot gives love a language of distribution."
+      "sharh": "If she went back to treating him as she once did, he would no longer draw the poorest share of her affection."
     },
     "20": {
       "translation": [
@@ -158,7 +158,7 @@
         "My heart never knew how to pull away",
         "until it saw an example and followed it."
       ],
-      "sharh": "Imitation completes the argument that he was driven to withdraw."
+      "sharh": "His heart learned how to leave from watching her. Even in withdrawing, he is following her example."
     },
     "23": {
       "translation": [
@@ -172,7 +172,7 @@
         "would change the sweetness of those dark lips",
         "and cure those languid eyes of their sickness."
       ],
-      "sharh": "A lover’s conventional compliment turns into a rueful wish for a cure."
+      "sharh": "What he wants cured is the languor of her eyes, the very look he once loved. If eyes and lips lost their charm, perhaps they would release him too."
     }
   },
   "words": {
@@ -198,7 +198,7 @@
       "word": "الرّيثَ",
       "head": "الرَّيث",
       "root": "ر ي ث",
-      "meaning": "Rayth: delay, slowness."
+      "meaning": "Delay. The point of the saying is that rushing can cause it."
     },
     "7.1.2": {
       "word": "اِطَّبَتكِ",

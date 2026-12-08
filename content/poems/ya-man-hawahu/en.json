@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "You whom my love exalts while it humbles me",
-  "intro": "In his history of Oman, Nur al-Din al-Salimi records ten verses attributed to the imam Sa'id ibn Ahmad al-Busa'idi. A lover addresses the beloved as a branch that once promised never to bend. The breeze puts that promise to the test. Ziad Ashraf sings seven verses and repeats the closing wish.",
+  "intro": "Nur al-Din al-Salimi records ten love verses attributed to the Omani imam Sa'id ibn Ahmad al-Busa'idi. The lover calls the beloved a branch that once swore never to bend. The first breeze tests that promise. Ziad Ashraf sings seven of the verses.",
   "abyat": {
     "1": {
       "translation": [
@@ -29,15 +29,15 @@
     },
     "4": {
       "translation": [
-        "Time was generous, and you gave me no meeting.",
-        "You miser with your company, you have killed me."
+        "Time was generous, yet you never came to me.",
+        "You begrudge me your company. You have killed me."
       ],
       "sharh": "Time itself could give, yet the one person whose presence matters withheld it. The lover values that gift as highly as life."
     },
     "5": {
       "translation": [
-        "You kept me company until you held my last breath.",
-        "Then you turned back and left me after our union."
+        "You stayed close until you held my very life.",
+        "Then you turned away and left me."
       ],
       "sharh": "The beloved was close long enough to gain possession of the speaker’s very life. The withdrawal wounds because it follows just such intimacy."
     },
@@ -53,7 +53,7 @@
         "I shall pray against you in the dark of night.",
         "May you suffer the trial you put me through."
       ],
-      "sharh": "After appealing to those passing on the road, the lover speaks where nobody else can see. The desired punishment is exact reciprocity."
+      "sharh": "At night the public complaint becomes a prayer against the beloved. He wants the one who hurt him to suffer the same hurt."
     }
   },
   "words": {
@@ -85,7 +85,7 @@
       "word": "غُصنُكَ",
       "head": "غُصن",
       "root": "غ ص ن",
-      "meaning": "The beloved’s branch-like figure. Al-Salimi prints “a branch like it” without the possessive heard in the singing."
+      "meaning": "The beloved’s figure, likened to a branch. A written version has “a branch like it”, without “your”."
     },
     "4.2.2-3": {
       "word": "باخِلاً بِالوَصلِ",
@@ -102,7 +102,7 @@
       "word": "وَأَقولُ مَظلومٌ",
       "head": "مَظلوم",
       "root": "ظ ل م",
-      "meaning": "The singer voices his grievance. Al-Salimi's text has him appear “in the guise of a wronged man”."
+      "meaning": "He says aloud that he has been wronged. A written version has him sit there “in the guise of a wronged man”."
     },
     "7.2.2": {
       "word": "تُبلى",
@@ -119,7 +119,7 @@
       "word": "فَعَساكَ",
       "head": "عَسى",
       "root": "ع س ي",
-      "meaning": "Introduces the lover’s wish that the beloved suffer the same trial. Ashraf opens with «فعساك» (“so may you”) and repeats «عساك» (“may you”), dropping “so”."
+      "meaning": "“So may you”, introducing his wish for the beloved to suffer in turn."
     }
   }
 }

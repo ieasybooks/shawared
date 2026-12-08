@@ -81,3 +81,8 @@ A second reader checked the text against Mardam's three recensions and the sharh
 - **English:** sharh 1, 3, 12, 25, 28, 29 and 48 (Hashim's clan watered and fed the pilgrims; they did not keep the Kaaba), and five translations.
 - **Bio:** Ibn Sharaf's words as he wrote them.
 
+### Bilingual editorial review, verses 1–52
+
+The coordinator approved «الرُّصافِيَّة» / Al-Rusafiyya. Mardam p. 141 n. 4 quotes Ibn Sharaf, «وله في الغزل الرصافية». P. 251 heads the 62-verse recension «القصيدة الرصافية». The recorded 52 verses open in Baghdad and then turn to Ja’far. At 1 and 10 the oryx return with a different role. At 20 «لمنهتك الستر» describes a person whose private life is exposed. At 21 «وما ندري» is the women’s lack of awareness. At 23 the longer text at pp. 252–253 also uses ظلوم where a woman’s name is possible. At 25 «يردن … ويصدرن» gives the rhymes a journey. At 42–43 Mardam pp. 254–255 supply an intervening answer to the conditional and the three heirs. Al-Tabari IX, p. 176 records their designation in 235 AH. At 45–46 the poet applies Quran 4:59 and 42:23 to the caliph’s family. At 48 the line describes defence of the sanctuary.
+
+[Mardam p. 141](https://archive.org/details/20201105_20201105_2037/page/n140/mode/1up) · [Mardam p. 251](https://archive.org/details/20201105_20201105_2037/page/n250/mode/1up) · [Mardam p. 253](https://archive.org/details/20201105_20201105_2037/page/n252/mode/1up) · [Mardam p. 254](https://archive.org/details/20201105_20201105_2037/page/n253/mode/1up) · [Mardam p. 255](https://archive.org/details/20201105_20201105_2037/page/n254/mode/1up) · [al-Tabari IX, p. 176](https://shamela.ws/book/9783/5184) · [Quran 4:59](https://quran.com/4/59) · [Quran 42:23](https://quran.com/42/23)

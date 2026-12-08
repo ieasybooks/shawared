@@ -20,3 +20,11 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | --- | --- | --- |
 | 11.1 · 93.14 s | missing «ال» | The continuous transcript recovers the words across the word or half-line boundary. |
 | 11.2 · 97.76 s | «ابرام» → «الابرام» | The continuous transcript recovers the words across the word or half-line boundary. |
+
+## Editorial readings
+
+The frozen electronic diwan points the opening differently, «وإنّ بني قومهم». Al-Akhfash transmits the construction displayed here, «وإن بنى قومهم ما أفسدوا عادوا», and explains «عادوا على الشرف الذي بناه آباؤهم، فهدموه». This is the clan repairing the harm before the men return. [Diwan, p. 64](https://shamela.ws/book/14278/12) · [Al-Akhfash, p. 74](https://shamela.ws/book/136/67)
+
+At 5–6 «له عَمَدٌ» is followed by «أوتاد وأعمدة وساكن». The shadda-free, two-fatḥa plural means tent poles. The head and both glosses now agree with that physical image. Al-Akhfash quotes Ibn al-Aʿrabi on «كادوا» here, «طلبوا وأرادوا». [Diwan, pp. 65–66](https://shamela.ws/book/14278/13) · [Al-Akhfash, pp. 76–77](https://shamela.ws/book/136/70)
+
+At 11 al-Akhfash gives «إبرام الأمر: إحكامه وإتقانه» and «الكتد: ما بين الكتفين». The misplaced tail pictures the people making decisions. At 13–15 the poet says «أعطوا غواتهم … مقادتهم» and chooses distance despite «رحم منكم وميلاد». [Al-Akhfash, p. 78](https://shamela.ws/book/136/71) · [Diwan, pp. 67–68](https://shamela.ws/book/14278/15)

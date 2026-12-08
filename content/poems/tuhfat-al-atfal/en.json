@@ -57,10 +57,10 @@
     },
     "8": {
       "translation": [
-        "Hamza and ha (ه), then ayn and ha (ح),",
-        "the last pair undotted, then ghayn and kha."
+        "Hamza (ء) and ha (ه), then ayn (ع) and ha (ح),",
+        "those last two undotted, then ghayn (غ) and kha (خ)."
       ],
-      "sharh": "The sequence is ء ه, then ع ح, then غ خ. Calling the middle pair undotted helps the learner distinguish their written shapes from the final pair."
+      "sharh": "The list moves in pairs from deep in the throat toward the mouth. Before any one of the six, a preceding n sound remains distinct."
     },
     "9": {
       "translation": [
@@ -81,7 +81,7 @@
         "Unless the two are in one word. Then",
         "keep them distinct, as in dunya and sinwan."
       ],
-      "sharh": "The n remains audible before y in dunya, “this world”, and before w in sinwan, “palms sharing one root”. Each pair occurs inside a word."
+      "sharh": "In dunya the n comes before y, in sinwan before w. In both examples they belong to the same word, and you can still hear the n."
     },
     "12": {
       "translation": [
@@ -165,7 +165,7 @@
         "Take care it stays audible before waw and fa,",
         "because of proximity and a shared place of articulation."
       ],
-      "sharh": "F is made close to m, and consonantal w also uses the lips. That resemblance can tempt the reader to lose the m in either sound."
+      "sharh": "The lips form both m and w. For f, the lower lip reaches the upper teeth. The warning is to let the listener hear the m before the lips move on."
     },
     "24": {
       "translation": [
@@ -417,7 +417,7 @@
         "Its verses are “perfume made manifest” to those of sense.",
         "Its date is “good news for whoever masters them”."
       ],
-      "sharh": "The two phrases are letter-number puzzles. ند بدا adds up to 61, the verse count. بشرى لمن يتقنها adds up to 1198, the Hijri year of composition."
+      "sharh": "The poet hides the verse count in ند بدا. Nun gives 50, dal 4, ba 2, the next dal 4 and alif 1. Their sum is 61. The second phrase works the same way and gives the year 1198 AH."
     },
     "60": {
       "translation": [
@@ -628,6 +628,12 @@
       "head": "لام فِعل",
       "meaning": "“A verb’s lam.” The l belongs to the verb itself in the examples that follow."
     },
+    "29.2.6": {
+      "word": "وَالتَقى",
+      "head": "اِلتَقى",
+      "root": "ل ق ي",
+      "meaning": "To meet. The l belongs to the verb and remains audible before t. The word is the poem’s example of that pronunciation."
+    },
     "30.1.4": {
       "word": "وَالمَخارِجِ",
       "head": "مَخرَج",
@@ -772,7 +778,7 @@
     "59.1.2-3": {
       "word": "نَدٌّ بَدا",
       "head": "نَدّ بَدا",
-      "meaning": "“Perfume made manifest.” Read numerically, the five written letters add up to 61."
+      "meaning": "Nadd is a perfume. Bada means it has appeared or made its fragrance known."
     },
     "59.1.5": {
       "word": "النُّهى",
@@ -780,27 +786,21 @@
       "root": "ن ه ي",
       "meaning": "Minds or powers of discernment."
     },
+    "59.2.1": {
+      "word": "تاريخُهُ",
+      "head": "تاريخ",
+      "root": "أ ر خ",
+      "meaning": "The date the poem was completed. Another version says تاريخها, using a pronoun that refers to the verses."
+    },
     "59.2.2-4": {
       "word": "بُشرى لِمَن يُتقِنُها",
-      "meaning": "“Good news for whoever masters them.” The numerical values of the Arabic letters give 1198 AH."
+      "meaning": "Good news for the learner who masters the poem’s lessons."
     },
     "60.2.2": {
       "word": "خِتامِ",
       "head": "خِتام",
       "root": "خ ت م",
       "meaning": "The seal or last of the prophets, a title applied here to Muhammad."
-    },
-    "29.2.6": {
-      "word": "وَالتَقى",
-      "head": "اِلتَقى",
-      "root": "ل ق ي",
-      "meaning": "To meet. The l belongs to the verb and remains audible before t. The word is the poem’s example of that pronunciation."
-    },
-    "59.2.1": {
-      "word": "تاريخُهُ",
-      "head": "تاريخ",
-      "root": "أ ر خ",
-      "meaning": "Its date, referring back to the poem. Al-Zubi’s text and the Sabih printing of the poet’s commentary give the masculine pronoun. Other texts refer back to the verses with a feminine pronoun."
     }
   }
 }

@@ -34,3 +34,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 1.2 · 8.10 s | «فقدما طال» → «فاقد», extra «طالما» | Audar gives «ان استرد فقد من طول ما وهب». Retained «إِنِ اِستَرَدَّ فَقِدماً طالَ ما وَهَبا». |
 | 2.1 · 14.88 s | «تصرفه» → «تصرفي» | Cohere, Audar recover the edited words. |
 | 6.1 · 67.16 s | «ورب مال نما من بعد مرزاه» → «وربما» | Cohere gives «وربما لانما من بعد مرزيه». Retained «وَرُبَّ مالٍ نَما مِن بَعدِ مَرزِأَةٍ». |
+
+## Editorial readings
+
+Ibn Khallikan says «وأنشدني كثيراً من شعره، فمن ذلك ما كتبه إلى بعض أصحابه» and describes a passenger who «سلم بنفسه وذهب ما كان معه». Both diwan rubrics say that his ship sank. This makes «رأس مالك … الروح» a particular consolation offered to a survivor. [Wafayat al-aʿyan, II, p. 333](https://shamela.ws/book/1000/805) · [Dar al-Maʿarif, p. 20](https://archive.org/details/3303pdf_202001/page/n19/mode/1up)
+
+The two halves of 5 both vary. The singing and al-Maʿarif have «ممدوح» and «ولا كذباً». Dar Sadir has «ممنوّ» with the gloss «مصاب» and «ولا عجباً». Ibn Khallikan has «مفدوح» and «ولا عجباً». At 6 Sadir explains the literal reduction, «أراد قطع الفتيلة». [Dar Sadir, p. 17 and nn. 2–3](https://archive.org/details/3439pdf_202001/page/n16/mode/1up) · [Ibn Khallikan](https://shamela.ws/book/1000/805)

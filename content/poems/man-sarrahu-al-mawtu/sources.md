@@ -42,3 +42,9 @@ The comparisons use the initial alignment windows in app time. The 2.1 scores be
 The final highlight for 10.2 ends at 106.49 s on the app master. The 7 half-lines whose end times changed were transcribed again. The final per-half check flags 2 halves.
 
 At 4.1 the context transcriptions join the end of «أشمطَ» to the beginning of «عنوانُ» and split the latter into short words. The pictured mark of prostration gives «عنوان السجود» its meaning. The two textual witnesses and the variant attribution of this bayt are discussed above.
+
+## Editorial readings
+
+Arafat II, p. 92 explains 2 «قرنت الدروع بالبيض … والأبدان الدروع». On the other reading, «أثرت البيض في أنوفهم» makes the helmets the things that mark the men. On the disputed verses he reproduces Ibn al-Athir’s report about 3 and Ibn Abd al-Barr’s «وقال بعضهم هو لعمران بن حطان» about 4. The latter qualification remains available on the card. [Arafat, II, p. 92](https://archive.org/download/HSAND/HSAND02.pdf#page=96) · [Poem 20 and apparatus, I, pp. 96–97](https://archive.org/download/HSAND/HSAND01.pdf#page=144)
+
+Arafat II, p. 93 glosses 6 «الزافرة الأعوان» and records a reading of the occasion of 9: «يقوله قبل الحصار، يقول انصروه». This is a commentator’s interpretation of when the speaker asks for help. Al-Tabari IV, p. 425 introduces seven lines with «وقال حسان» and closes with «يا ليت شعري وليت الطير تخبرني». His sequence has no verse 9. [Arafat, II, p. 93](https://archive.org/download/HSAND/HSAND02.pdf#page=97) · [Al-Tabari, IV, p. 425](https://shamela.ws/book/9783/2314)

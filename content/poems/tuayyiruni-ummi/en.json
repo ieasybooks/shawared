@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Men taunt me with my mother, yet you will never see",
-  "intro": "The diwan’s transmitted account says that al-Mutalammis grew up among his mother’s people, Banu Yashkur, and answered a remark about his lineage made by Harith ibn al-Taw’am before Amr ibn Hind. He affirms both his mother and his paternal kin, arguing that nobility must be earned through conduct. Satirising his relatives would wound him too, a dilemma pictured through a hand cutting its fellow and a snake unable to strike. The recording follows the Egyptian Asma’iyyat sequence of eighteen verses; the diwan and al-Turayfi’s edition include an additional verse, and the diwan arranges the poem differently.",
+  "title": "Men Taunt Me over My Mother",
+  "intro": "Ibn al-Sid relates that al-Mutalammis grew up among his mother’s kin, Banu Yashkur. When Amr ibn Hind asked about the poet’s descent, Harith of Yashkur claimed him for his own people. Al-Mutalammis was angry. He stands by his mother and by his father’s people, yet to satirise his mother’s kin would be like cutting off one of his own hands with the other.",
   "abyat": {
     "1": {
       "translation": [
         "Men taunt me with my mother, yet you will never see",
         "a noble man who does not act nobly."
       ],
-      "sharh": "The taunt concerns his mother’s ancestry. His reply makes nobility depend on conduct: inherited standing alone cannot make an honourable person, as Ibn al-Sid explains."
+      "sharh": "Harith has made the quarrel about descent. The poet opens his reply by asking how a man lives up to his name."
     },
     "2": {
       "translation": [
@@ -32,7 +32,7 @@
         "Harith, if our blood were stirred together,",
         "it would separate, no drop touching another."
       ],
-      "sharh": "Blood becomes a visible sign of lineage. The impossible separation is a polemical boast directed at Harith, not a claim about the physical properties of blood."
+      "sharh": "Even stirred together, he imagines, their blood would separate again. Growing up among Harith’s people has made him no less his father’s son."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "For the discerning, a staff was tapped long before today;",
         "a person is taught only so that he may learn."
       ],
-      "sharh": "The proverb recalls a judge alerted by a tap of a staff, though accounts disagree on his identity. It tells Harith that a hint should suffice for someone capable of understanding."
+      "sharh": "An old story tells of a judge who understood the tap of a staff. Harith, too, should be able to take a hint."
     },
     "8": {
       "translation": [
@@ -81,7 +81,7 @@
         "I would be like a man cutting off his hand",
         "with his other hand, and ending maimed."
       ],
-      "sharh": "The injury makes the cost of attacking relatives concrete. The next verse extends the image into attempted retaliation, rather than describing an actual mutilation."
+      "sharh": "A slur on his mother’s kin would mark him too. Both the hand that strikes and the hand it cuts are his."
     },
     "12": {
       "translation": [
@@ -113,17 +113,17 @@
     },
     "16": {
       "translation": [
-        "I had hoped to be, for your descendants,",
-        "a leader; nothing has kept me from speaking."
+        "I once hoped to become a leader",
+        "to your descendants. No one has kept me from speaking."
       ],
-      "sharh": "The recorded version speaks of hoped-for leadership among their descendants. The diwan’s main text instead calls him an attached outsider and uses an image of binding the tongue; its apparatus preserves the performed wording."
+      "sharh": "He once hoped to lead their children, and he is free to say so. Another reading calls him a zanim, an outsider attached to the clan."
     },
     "17": {
       "translation": [
-        "To leave a practice others may follow after me,",
-        "and clear the doubtful man’s confusion so he can understand."
+        "so I may leave an example for those who follow me",
+        "and clear things up for anyone in doubt."
       ],
-      "sharh": "The purpose reaches beyond the immediate quarrel. He wants his conduct to establish a precedent and his explanation to remove uncertainty about his position."
+      "sharh": "He speaks for two audiences, those who may follow his example after him and anyone still puzzled by what he means."
     },
     "18": {
       "translation": [
@@ -170,7 +170,7 @@
     },
     "4.1.1": {
       "word": "أَحارِثُ",
-      "meaning": "Harith ibn al-Taw’am of Yashkur, whom the transmitted occasion identifies as the speaker who questioned the poet’s lineage before Amr ibn Hind.",
+      "meaning": "Harith ibn al-Taw'am of Yashkur, whom the transmitted occasion identifies as the speaker who questioned the poet’s lineage before Amr ibn Hind.",
       "head": "الحارِث بن التَّوأَم"
     },
     "4.1.4": {
@@ -181,7 +181,7 @@
     },
     "4.2.1": {
       "word": "تَزايَلنَ",
-      "meaning": "Separated or drew apart. The feminine plural refers to the blood; it is not a first-person plural “we.”",
+      "meaning": "Drew apart. The subject is the blood that has just been mixed.",
       "head": "تَزايَلَ",
       "root": "ز ي ل"
     },
@@ -193,12 +193,12 @@
     },
     "5.1.4": {
       "word": "بُهثَةَ",
-      "meaning": "Buhtha ibn Harb, an ancestor giving his name to a branch of Dubay’a; the name stands for his descendants.",
+      "meaning": "Buhtha ibn Harb, an ancestor giving his name to a branch of Dubay'a; the name stands for his descendants.",
       "head": "بُهثَة"
     },
     "5.2.6": {
       "word": "أَينَما",
-      "meaning": "Wherever he may be. Some automatic transcripts split the spelling into two words without changing the utterance."
+      "meaning": "Wherever I may be."
     },
     "6.1.4-5": {
       "word": "وَعِرضِيَ عِرضُهُم",
@@ -341,7 +341,7 @@
     },
     "14.1.6": {
       "word": "البِلى",
-      "meaning": "Decay or wear, not “the lands,” an automatic transcription error.",
+      "meaning": "Wear and decay, here of an old hide.",
       "root": "ب ل ي"
     },
     "14.2.1": {
@@ -351,7 +351,7 @@
     },
     "14.2.3": {
       "word": "كَتَّبتَهُ",
-      "meaning": "Stitched leather and joined its pieces, not wrote letters. The studio card and phone trace support a doubled t; both printed editions vocalise the simpler form, with the same basic meaning.",
+      "meaning": "You stitched the leather together. The printed form with a single t also means “you stitched it”.",
       "head": "كَتَّبَ",
       "root": "ك ت ب"
     },
@@ -369,7 +369,7 @@
     },
     "15.2.4": {
       "word": "لِلقُوى",
-      "meaning": "A strand of a twisted rope, rather than abstract strength.",
+      "meaning": "The twisted strands that make up a rope.",
       "head": "قُوَّة",
       "root": "ق و ي"
     },
@@ -381,7 +381,7 @@
     },
     "16.1.1": {
       "word": "وَقَد",
-      "meaning": "The diwan and studio card have wa-, supported by one transcription and a modest acoustic lead. The other transcription gives fa-. The brief connective remains less certain than the rest of the half."
+      "meaning": "“And I once …” The short opening could also be fa-, “so”."
     },
     "16.1.6": {
       "word": "لِخَلفِكُم",
@@ -414,12 +414,12 @@
     },
     "18.1.2": {
       "word": "عُصَماً",
-      "meaning": "Usam, a man of Dubay’a. The commentary reports that he told al-Mutalammis he belonged to Yashkur and not to their own group.",
+      "meaning": "Usam, a man of Dubay'a. The commentary reports that he told al-Mutalammis he belonged to Yashkur and not to their own group.",
       "head": "عُصَم"
     },
     "18.1.6": {
       "word": "دائِباً",
-      "meaning": "Persevered or worked continually. The performance follows the Asma’iyyat; the diwan’s main text has “near.”",
+      "meaning": "Persevered or worked continually. The performance follows the Asma'iyyat; the diwan’s main text has “near.”",
       "head": "دَأَبَ",
       "root": "د أ ب"
     },
@@ -431,7 +431,7 @@
     },
     "18.2.4": {
       "word": "زَيدٍ",
-      "meaning": "Zayd, an ancestor of a branch of Dubay’a; his name stands for the poet’s kinsmen.",
+      "meaning": "Zayd, an ancestor of a branch of Dubay'a; his name stands for the poet’s kinsmen.",
       "head": "زَيد"
     }
   }

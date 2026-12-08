@@ -38,3 +38,9 @@ The first pass flagged nine of 48 halves. A second transcription with Audar, the
 The preceding 106 bayts supply the referent for «سواهم» in 9 and 12. Shams’s notes on p. 419 identify the closing scriptural passages as Qur’an 48:29, 5:54, 9:71, 59:8–10, 76:7–10 and 8:74–75. In *Madarij al-Salikin*, vol. 3, pp. 64–65, Ibn al-Qayyim discusses Qur’an 25:63 and 5:54 together. He explains the gentleness of the walk, quotes al-Hasan’s pairing of learning and forbearance, and understands lowliness towards believers as compassion. This informs 15, 16 and 23. [Shams’s notes](https://shamela.ws/book/18612/461) · [*Madarij al-Salikin*](https://ibnalqayim.net/read/madarij-al-salikin/1452)
 
 For the poet’s full name, dates, association with Ibn Taymiyya, imprisonment in Damascus and books, see Khayr al-Din al-Zirikli, *al-A'lam*, vol. 6, p. 56. His father’s post at the Jawziyya school accounts for the name by which he is known. [Al-Zirikli](https://shamela.ws/book/12286/5123) · [The Jawziyya school](https://www.islam.museum/en/event/birth-ibn-qayyim-691/)
+
+### The closing address in the longer poem
+
+Shams’s note to «وقال آخر» identifies the style and subject as the basis of attribution, «كما يظهر من أسلوبها وموضوعاتها». At p. 418, «عملوا بما علموا» exchanges the consonants, and the marker of a race «عَلَم الرهان» leads directly into «يتسابقون بصالح الأعمال». His notes on p. 419 identify 48:29, 5:54, 9:71, 59:8–10, 76:7–10 and 8:74–75, distinguishing the traits recalled by the named chapters. [Shams, I, p. 412](https://shamela.ws/book/18612/454) · [P. 418](https://shamela.ws/book/18612/460) · [P. 419](https://shamela.ws/book/18612/461)
+
+For the companion image at 15–16 the relevant passage in *Madarij al-salikin* quotes al-Hasan’s «علماء حلماء». Al-Fiqi I, pp. 236–237 provides a second textual comparison. [Madarij, III, p. 64](https://ibnalqayim.net/read/madarij-al-salikin/1452) · [Al-Fiqi, I, p. 237](https://shamela.ws/book/11688/241)

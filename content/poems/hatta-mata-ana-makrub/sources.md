@@ -38,3 +38,7 @@ The table includes every flagged address, each widened repeat and the opening or
 | 17 · 8.2 | 149.34–156.12 | لَكِنَّ قَلبي لَهُم وَاللَّهِ قَد أَلِفا | لكن قلبي لهم والله قد ألف | لكن قلبي لهم والله قد ألفا | Second complete take. Both recognisers now give لهم. The six words have a new attack and their own aligned interval. |
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+## Remembering Fawz
+
+Al-Khazraji no. 354 p. 182 prints رصفا and gives «قد وصفا» under line 7 of the full poem (app 5). The first gives the firmness of masonry and the second a memory portrayed in the heart. The two scored comparisons slightly favour رصفا (by 1.05 and 1.60 points). Both transcribers supply وصفا, the reading adopted here; both meanings remain on the tap. The printed «يا عباس» identifies the addressee of the advice in app 7, and the next line gives his answer. [Al-Khazraji pp. 181–182](https://archive.org/details/3368pdf_202001/page/n197/mode/1up)

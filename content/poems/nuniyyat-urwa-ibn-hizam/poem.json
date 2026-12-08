@@ -7,6 +7,30 @@
   "rawiy": "ن",
   "abyat_in_full": 82,
   "added": "2026-11-24",
+  "references": [
+    {
+      "citation": {
+        "ar": "ديوان عروة بن حزام، تحقيق أنطوان محسن القوّال، ص ٣٥، الحاشية الأولى.",
+        "en": "Diwan Urwa ibn Hizam, edited by Antwan Muhsin al-Qawwal, p. 35, note 1."
+      },
+      "url": "https://archive.org/details/3536pdf/page/n36/mode/1up",
+      "note": {
+        "ar": "يضع القوّال الروحاء المذكورة في البيت الخامس على مسيرة ليلتين من المدينة.",
+        "en": "Al-Qawwal places al-Rawha, named in verse 5, two nights’ journey from Medina."
+      }
+    },
+    {
+      "citation": {
+        "ar": "داود الأنطاكي، تزيين الأسواق في أخبار العشاق، ص ٦٢.",
+        "en": "Dawud al-Antaki, Tazyin al-aswaq fi akhbar al-ushshaq, p. 62."
+      },
+      "url": "https://shamela.ws/book/630/62",
+      "note": {
+        "ar": "يقرأ الأنطاكي «إلى حاضر البلقاء»، ويذكر رواية «الروحاء» ويضعها على طرف حوران.",
+        "en": "Al-Antaki reads “the camp in al-Balqa'” and records the reading al-Rawha, which he places on the edge of Hawran."
+      }
+    }
+  ],
   "abyat": [
     {
       "n": 1,

@@ -11,7 +11,7 @@
         "I remembered you at al-Zahra, full of longing.",
         "The sky was clear, and the earth lovely to look on."
       ],
-      "sharh": "He supplies the place before he says what he saw there. Its beauty revives the memory of someone whose presence once made the view a shared pleasure."
+      "sharh": "The sky is clear and the country around al-Zahra beautiful. In the midst of it he is keenly aware of the one person missing."
     },
     "2": {
       "translation": [
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "We linger over flowers that draw the eye.",
-        "Dew moves through them till their necks bend."
+        "We delight in the flowers that catch the eye.",
+        "Dew moves among them until their necks bend."
       ],
       "sharh": "First the drops travel over the flowers, then the flower heads bow under their weight. Calling the stems necks lets the two lovers see a human gesture in the garden."
     },
@@ -60,14 +60,14 @@
         "A fragrant water lily breathes its scent against the rose,",
         "drowsy still, its eyes stirred open by morning."
       ],
-      "sharh": "The flowers meet through their scents. The water lily opens at daybreak like someone waking slowly and blinking in the light."
+      "sharh": "The lily sends its scent out to meet the rose’s. It is still half asleep until the morning opens its petals like so many eyes."
     },
     "9": {
       "translation": [
-        "Each sight stirs up memories of my longing",
-        "for you, until my breast can hold no more."
+        "Each sight stirs in us the memory of our longing",
+        "for you, until the memories crowd our breast."
       ],
-      "sharh": "One memory calls up another. Abd al-Azim reads the tightening of the chest as the effect of so many memories crowding into it."
+      "sharh": "Each flower brings back his longing for her. One memory calls up another until he feels there is no room for them all in his chest."
     },
     "10": {
       "translation": [
@@ -88,7 +88,7 @@
         "Had this day fulfilled our wish and brought us together,",
         "it would have been among the most generous of days."
       ],
-      "sharh": "The day's good character would consist in a single act of generosity. All its beauty so far has fallen short of granting that one request."
+      "sharh": "He would call this day one of the kindest he had known if only it had brought the two of them together."
     },
     "13": {
       "translation": [
@@ -109,7 +109,7 @@
         "And now, when we are truest to our old pledge,",
         "you have moved on. We are still in love."
       ],
-      "sharh": "The two sides once ran together. Now the closing verbs give them separate futures, and he is careful to say who still keeps the pledge."
+      "sharh": "They once ran side by side. Now she has ceased to love, while he is as faithful to their pledge as he has ever been. The plural “you” and “we” mark the distance between them."
     }
   },
   "words": {
@@ -193,7 +193,7 @@
       "word": "يَعدُ",
       "head": "عَدا",
       "root": "ع د و",
-      "meaning": "To go beyond. Here the memories have filled his breast to the point where it can hold no more."
+      "meaning": "To go beyond or pass a limit."
     },
     "10.1.5": {
       "word": "عَقَّ",

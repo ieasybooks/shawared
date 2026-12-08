@@ -88,7 +88,7 @@
         "Our nouns are definite or indefinite.",
         "The latter accepts an article that changes its meaning."
       ],
-      "sharh": "Adding al- turns “a man” into “the man”. The change in reference matters to this test."
+      "sharh": "Rajul means “a man”. With al-, al-rajul points the listener to “the man”. It is this change in what the noun refers to that makes the article a test here."
     },
     "13": {
       "translation": [
@@ -130,7 +130,7 @@
         "Some words inflect and vary.",
         "Others have fixed endings that do not change."
       ],
-      "sharh": "The same word may occupy different positions. The question is whether its form changes with them."
+      "sharh": "When Zayd goes from doing the action to receiving it, his name changes ending, as in جاء زيدٌ and رأيت زيداً. The word هذا, “this”, keeps its form in the same two positions."
     },
     "19": {
       "translation": [
@@ -263,14 +263,14 @@
         "“The engineers built two houses”, for example,",
         "and “the two Hinds honour the better of the two girls”."
       ],
-      "sharh": "The engineers are plural and the houses dual. The second sentence supplies a dual subject and a dual after “better of”."
+      "sharh": "The two houses (بيتين) receive the action, and the two girls (البنتين) follow “the better of”. Both forms use ya. The two women named Hind do the honouring, so their name الهندان has alif."
     },
     "38": {
       "translation": [
         "The sound feminine plural takes kasra in the accusative,",
         "as in “the women named Hind ate a date”."
       ],
-      "sharh": "Several women sharing the name Hind provide an accusative plural marked by i."
+      "sharh": "In “the Hinds ate a date”, inna puts Hindat in the accusative. Listen to the ending هنداتٍ. This type of feminine plural marks the accusative with an i vowel."
     },
     "39": {
       "translation": [
@@ -340,7 +340,7 @@
         "A passive subject is an object put in the nominative",
         "when the agent is omitted, as in “the devout man is envied”."
       ],
-      "sharh": "The person envied becomes the grammatical subject when the speaker leaves the envier unnamed."
+      "sharh": "In “people envy the devout man”, he receives their envy. Say “the devout man is envied” and the people drop out of the sentence. الورعُ now stands in the subject’s place."
     },
     "49": {
       "translation": [
@@ -375,7 +375,7 @@
         "The two cases are reversed after inna,",
         "as in “Zayd is a man beset by trouble”."
       ],
-      "sharh": "The emphatic particle makes the topic accusative and leaves the predicate nominative."
+      "sharh": "In the preceding example with laysa, Zayd has the nominative ending and the description has the accusative. In إنَّ زيداً رجلٌ the endings switch. Zayd takes the accusative, and rajul, “a man”, takes the nominative."
     },
     "54": {
       "translation": [
@@ -480,7 +480,7 @@
         "“Amir came walking” has a circumstantial clause.",
         "“A horseman came strutting” has a qualifying clause."
       ],
-      "sharh": "“Walking” describes Amir’s state. “Strutting” helps pick out what sort of horseman appeared."
+      "sharh": "“Amir came walking” tells us how someone already named arrived. In “a horseman came strutting”, the following clause describes the unnamed horseman. The first clause gives a circumstance, the second a description."
     },
     "69": {
       "translation": [
@@ -522,7 +522,7 @@
         "An incomplete exception gives restriction, as though illa",
         "were removed, as in “I travel only by night”."
       ],
-      "sharh": "To find the case of “night”, parse it as the time of travelling. “Only” adds restriction."
+      "sharh": "“I travel only at night” names no wider set of times. Night still answers when he travels, just as it does in “I travel at night”. The negative and illa together restrict his travelling to that time."
     },
     "75": {
       "translation": [
@@ -578,7 +578,7 @@
         "in a house of clay in the winter of Tishrin”.",
         "In this construction remove nun and nunation."
       ],
-      "sharh": "Clay supplies the material and Tishrin a time. A noun heading the construction loses certain endings."
+      "sharh": "Clay tells us what the house is made of. Tishrin tells us when the winter falls. Both nouns take the genitive. The first member of such a pair drops its nunation, or its final n if it is a dual or a regular masculine plural."
     },
     "83": {
       "translation": [
@@ -620,7 +620,7 @@
         "and correction, as in “Listen to my brother, Usama,",
         "Muhammad, his speech, his greeting”."
       ],
-      "sharh": "Usama renames “my brother”, Muhammad corrects Usama, his speech belongs to him, and his greeting is part of his speech. Each substitution still depends on “listen to”."
+      "sharh": "“Listen to my brother Usama”, he begins, then corrects himself to Muhammad. What he wants heard is Muhammad’s speech, and more precisely his greeting. The same command governs the name, its correction, the speech and that part of it."
     },
     "89": {
       "translation": [
@@ -669,7 +669,7 @@
         "Conditional particles have greater reach,",
         "governing two verbs, as in “whoever grows old grows weak”."
       ],
-      "sharh": "The two verbs express the condition and its consequence. Both can show the jussive."
+      "sharh": "“Whoever grows old grows weak” has a condition and a consequence. The particle man (مَن) puts both verbs in the jussive. The r of يكبَرْ has no vowel, and the answer يَهِ has lost its final weak letter."
     },
     "96": {
       "translation": [
@@ -690,7 +690,7 @@
         "It is finished, with praise to our Lord, the Giver of Peace.",
         "Part of it came in a dream."
       ],
-      "sharh": "The qualification “part” is the poet’s own account of the dream behind the title."
+      "sharh": "Al-Uyuni thanks God for finishing his poem and gives the title its meaning. He says that some of its verses came to him in a dream."
     },
     "99": {
       "translation": [
@@ -708,57 +708,6 @@
     }
   },
   "words": {
-    "3.1.2": {
-      "word": "أُرجوزَةٌ",
-      "head": "أُرجوزَة",
-      "root": "ر ج ز",
-      "meaning": "Urjuza, a poem in rajaz metre, often used for teaching."
-    },
-    "8.2.4-5": {
-      "word": "حَرفُ مَعنى",
-      "head": "حَرف مَعنًى",
-      "meaning": "Harf ma'na, a grammatical particle such as a preposition."
-    },
-    "9.2.4": {
-      "word": "وَالتَّنوينِ",
-      "head": "التَّنوين",
-      "root": "ن و ن",
-      "meaning": "Tanwin, an n-ending indicated in writing by doubled vowel marks."
-    },
-    "13.2.3": {
-      "word": "وَالقَهقَرى",
-      "head": "القَهقَرى",
-      "root": "ق ه ق ر",
-      "meaning": "Qahqara, walking backwards. Here its article makes the noun definite."
-    },
-    "16.1.1": {
-      "word": "وَالعَلَمُ",
-      "head": "العَلَم",
-      "root": "ع ل م",
-      "meaning": "Alam, a proper name identifying an individual bearer."
-    },
-    "18.1.3": {
-      "word": "مُعرَبٌ",
-      "head": "مُعرَب",
-      "root": "ع ر ب",
-      "meaning": "Mu'rab, inflecting in response to its grammatical position."
-    },
-    "18.2.2": {
-      "word": "المَبنِيُّ",
-      "head": "المَبنِيّ",
-      "root": "ب ن ي",
-      "meaning": "Mabni, keeping a fixed form in different grammatical positions."
-    },
-    "19.1.4-5": {
-      "word": "رَأسُ المالِ",
-      "head": "رَأس المال",
-      "meaning": "“Capital”, the initial resources of a business. Here it means a foundation for later study."
-    },
-    "23.1.2-3": {
-      "word": "نونِ تَوكيدٍ",
-      "head": "نون التَّوكيد",
-      "meaning": "Nun al-tawkid, an n-ending that gives a verb emphatic force."
-    },
     "26.2.4": {
       "word": "نِحريرُ",
       "head": "نِحرير",
@@ -854,6 +803,57 @@
       "head": "حَصر",
       "root": "ح ص ر",
       "meaning": "Hasr, restricting a statement, as English “only” does."
+    },
+    "3.1.2": {
+      "word": "أُرجوزَةٌ",
+      "head": "أُرجوزَة",
+      "root": "ر ج ز",
+      "meaning": "Urjuza, a poem in rajaz metre, often used for teaching."
+    },
+    "8.2.4-5": {
+      "word": "حَرفُ مَعنى",
+      "head": "حَرف مَعنًى",
+      "meaning": "Harf ma'na, a grammatical particle such as a preposition."
+    },
+    "9.2.4": {
+      "word": "وَالتَّنوينِ",
+      "head": "التَّنوين",
+      "root": "ن و ن",
+      "meaning": "Tanwin, an n-ending indicated in writing by doubled vowel marks."
+    },
+    "13.2.3": {
+      "word": "وَالقَهقَرى",
+      "head": "القَهقَرى",
+      "root": "ق ه ق ر",
+      "meaning": "Qahqara, walking backwards. Here its article makes the noun definite."
+    },
+    "16.1.1": {
+      "word": "وَالعَلَمُ",
+      "head": "العَلَم",
+      "root": "ع ل م",
+      "meaning": "Alam, a proper name identifying an individual bearer."
+    },
+    "18.1.3": {
+      "word": "مُعرَبٌ",
+      "head": "مُعرَب",
+      "root": "ع ر ب",
+      "meaning": "Mu'rab, inflecting in response to its grammatical position."
+    },
+    "18.2.2": {
+      "word": "المَبنِيُّ",
+      "head": "المَبنِيّ",
+      "root": "ب ن ي",
+      "meaning": "Mabni, keeping a fixed form in different grammatical positions."
+    },
+    "19.1.4-5": {
+      "word": "رَأسُ المالِ",
+      "head": "رَأس المال",
+      "meaning": "“Capital”, the initial resources of a business. Here it means a foundation for later study."
+    },
+    "23.1.2-3": {
+      "word": "نونِ تَوكيدٍ",
+      "head": "نون التَّوكيد",
+      "meaning": "Nun al-tawkid, an n-ending that gives a verb emphatic force."
     },
     "82.1.5": {
       "word": "تِشرينِ",

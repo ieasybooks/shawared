@@ -88,3 +88,9 @@ The table includes every flagged address, each widened repeat and the opening or
 An earlier cut of 21.1 in `4010c463641e3a2f` gave «أرانا قريبا في الجواء ونلتقي» (Cohere) and «أرانا قريبا في الجواء ونلتقي» (Audar). The earlier comparison flagged الجواء. Both transcripts of the line support it. Both prints have الجوار. The acoustic and printed evidence is recorded above.
 
 The local research folder contains the transcribed witnesses, the per-bayt collation, the catalogue matches and the selected printed pages. The full transcriptions, scored windows and occurrence-level cuts are preserved with the recording.
+
+### Bilingual review, verses 1–27
+
+At 4 the bowed head is followed by «كأنّي», a comparison. At 6 Ibn Ashur I, p. 179 n. 2 prefers «الشوق» as object and gives «والفاعل هبوب». At 17–20 the woman finishes her warning at 18, the poet comments at 19 and answers her at «فقلت لها». At 22 «يا عبيد» brings her shortened name into the English line. Cards at 4, 6, 17, 19 and 24 now lead with the word and keep the relevant alternatives.
+
+[Leaf 188](https://sites.dlib.nyu.edu/viewer/books/aub_aco000073/188) · [Leaf 189](https://sites.dlib.nyu.edu/viewer/books/aub_aco000073/189) · [Leaf 190](https://sites.dlib.nyu.edu/viewer/books/aub_aco000073/190)

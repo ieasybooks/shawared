@@ -55,3 +55,9 @@ The lead compared every app half with isolated Cohere recognition, then widened 
 Full Audar telescopes the last part of 10.2 into the start of 11.1, missegments 16.2–17.1 and distorts the fixed expression at 19.2. Full Cohere, the close and widened cuts, and the two printings retain the material in sequence.
 
 Working evidence is in `media/research/qad-qultu-lil-nafsi/` (reader drafts, images and collation) and `media/work/eOn1sGRd3-o/` (cut, phones or word alignment, whole transcripts, final `verify.log` and `audited-flags/asr`). The timings and ASR strings document this performance. Where clipped or stretched sounds admit more than one reading, the discussion above gives the grounds for the editorial choice.
+
+## Bilingual reading
+
+The diwan heading reads «عند خروجه إلى واسط لتلقي والده وقد عاد من فارس سنة ٣٩٥». At 1 it glosses «تفرّقت هممها وآراؤها», at 7 «الذكر والصيت» and at 10 «المهموم». The shield at 6 is expressly a supposition, «فكأنّما نظر العدوّ مقاتلي من جُنّتي». At 21 «بل يا ضيعتي» turns the lament back onto the speaker. Both prints give «وسرى السفائن» at 22 and Beirut glosses «الجِلّة» as «المسنّة». [Beirut, I, p. 220 nn. 1–4](https://archive.org/details/20191017_20191017_2122/page/n219/mode/1up) · [p. 221 nn. 1–2](https://archive.org/details/20191017_20191017_2122/page/n220/mode/1up) · [Bombay, pp. 100–101](https://archive.org/details/3349pdf1306/page/n102/mode/2up)
+
+At 20 Ibn Aydamir gives «إذا انقبض واستحيى». Beirut p. 221 n. 1 explains «ينكسر من حزن أو مرض فيتخشع», giving a different reason rebuke may be useless. Both printings give the mature horse at 12. The existing performance audit describes «يطرح» as probable. [Ibn Aydamir, II, p. 65](https://shamela.ws/book/20762/558) · [Beirut, I, p. 221](https://archive.org/details/20191017_20191017_2122/page/n220/mode/1up)

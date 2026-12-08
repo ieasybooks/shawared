@@ -71,3 +71,11 @@ The edge report adds «من» at the start of 28.2. A continuous clip spanning 2
 ## Final timing check
 
 The final highlight for 35.2 ends at 246.23 s on the app master. That half-line was transcribed again. The final per-half check flags 12 halves.
+
+## Editorial readings
+
+Al-Akhfash p. 560 supplies the woman’s reassurance («إنك تبقى وتعيش وفيك بقية») and identifies «الأعواد» as «سرير الميت». Al-Qaysi p. 26 also records a chief carried on a litter. In the application’s 14 the adverb «يوماً» marks an eventual end: «يوماً يصير إلى بلى ونفاد». Abu Ubayda quotes the app’s 35 and glosses «لا مهاه» as «لا طعم ولا فضل». The final line makes a statement about remembering. [Al-Akhfash, p. 560](https://shamela.ws/book/136/540) · [Al-Qaysi, pp. 26, 28](https://archive.org/details/diwan-aswad/page/n26/mode/1up) · [Majaz al-Qurʾan, I, p. 37](https://shamela.ws/book/23630/85)
+
+At 22 the coin gloss distinguishes «الأسجاد: النصارى. عن غير الأصمعي» from Ibn al-Aʿrabi’s «دراهم الأكاسرة، عليهم صورهم». At 23 the same page describes the ear-drop as «مثل الدرة، تعمل من فضة» and the boy’s hands «كأنه بمعالجته الخمر يعالج التوت». At 27 the statement about the women and men is al-Asmaʿi’s («يبلغن من الرجال ما أردن بأيسر سعيهن»). [Al-Akhfash, pp. 565–566](https://shamela.ws/book/136/545)
+
+At 28 al-Qaysi prints «متناذر» beside the distant pasture, while al-Akhfash’s «متحفّر» is glossed «حفرته الغيوث والسيول». At 29 the latter gives «آزر أي ساوى ولحق به». At 33 «لم تضع فترضعها السقاب فتضعف» means she has not calved, alongside «جماد: قليلة الدر واللبن». Kept the actual sung plants, the camel’s sex and the animal contrast between the last two excursions. [Al-Qaysi, pp. 30–31](https://archive.org/details/diwan-aswad/page/n30/mode/1up) · [Al-Akhfash, p. 567](https://shamela.ws/book/136/547) · [P. 569](https://shamela.ws/book/136/549)

@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "She Turned Her Hennaed Fingers in Greeting",
-  "intro": "Al-Sayrafi places this address to Fath ibn Khaqan around 244 AH (858–859 CE), drawing on the poet’s mention of turning forty. It begins with a woman’s fingertips waving a greeting and the sound of jewellery giving away a visit. When al-Buhturi turns to his patron, a frown undoes what a welcoming face once promised. To fall out of favour feels like parting from someone he loves.",
+  "intro": "A flash of hennaed fingertips, a trace of perfume and the jingle of jewellery give away a hurried visit. When al-Buhturi turns to his patron al-Fath ibn Khaqan, he knows another kind of parting. The man who used to smile at him now meets him with a frown. Al-Sayrafi tentatively dates the poem to around 244 AH (858–859 CE).",
   "abyat": {
     "1": {
       "translation": [
         "She turned her hennaed fingers in greeting,",
         "and turned a glance that sets the eager heart longing."
       ],
-      "sharh": "The greeting is all gesture. Her fingertips and her glance both turn toward him, and the second movement outlasts the first in his mind."
+      "sharh": "She greets him with a turn of her hennaed fingers and a glance that leaves him longing. Al-Amidi understood the gesture as an answer to a greeting the poet had made first."
     },
     "2": {
       "translation": [
@@ -50,8 +50,8 @@
     },
     "7": {
       "translation": [
-        "Your hardness has tormented my heart",
-        "and keeps opening fresh scars in it."
+        "Your hardness has tormented me",
+        "and keeps opening the scars within."
       ],
       "sharh": "He speaks of the liver as the seat of suffering. The marks of hurt seem both old enough to scar and new enough to keep hurting."
     },
@@ -134,10 +134,10 @@
     },
     "19": {
       "translation": [
-        "What you do gives me grounds for doubt.",
-        "Yet I hold you in too much esteem to suspect you."
+        "What you do troubles me,",
+        "yet I think too highly of you to suspect you."
       ],
-      "sharh": "The patron’s action arouses the very suspicion the poet’s respect for him forbids. That tension gives the remonstrance its delicacy."
+      "sharh": "What al-Fath has done makes him suspicious. His esteem for al-Fath makes him mistrust that very suspicion."
     },
     "20": {
       "translation": [
@@ -179,7 +179,7 @@
         "I put my loved ones up for sale, as in a bargain,",
         "and mourn them one by one."
       ],
-      "sharh": "The language of bargaining makes his readiness to part sound heartless. Then the repeated “one by one” lets each loss have its own grief."
+      "sharh": "He speaks like a seller naming a price. Then “one by one” undoes the coldness of the bargain. He grieves for each person separately."
     },
     "26": {
       "translation": [
@@ -222,7 +222,7 @@
       "word": "لَوَت",
       "head": "لَوى",
       "root": "ل و ي",
-      "meaning": "To bend or turn the fingers in greeting."
+      "meaning": "She bent her fingers in a sign of greeting."
     },
     "1.1.3-4": {
       "word": "بَناناً خَضيبا",

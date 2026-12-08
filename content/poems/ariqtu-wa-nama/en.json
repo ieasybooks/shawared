@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "I Lay Awake While the Carefree Slept",
-  "intro": "Mutammim ibn Nuwayra mourns his brother Malik. A well bucket running over gives his tears a shape, and doves start them afresh whenever his eyes dry. Al-Anbari records both a thirteen-verse ending and a transmission with three further verses. Al-Majarish sings the shorter recension, repeating its opening.",
+  "intro": "Mutammim ibn Nuwayra mourns his brother Malik. Every tear he holds back gives way to another, and when his eyes dry he hears doves calling for their lost one. Others had cause to miss Malik too. Those who came to his tent found gifts and a host who would protect them. Al-Majarish repeats the opening and stops at the guest, where Abu Ikrima’s version ends.",
   "abyat": {
     "1": {
       "translation": [
-        "I lay awake while the carefree slept.",
-        "Night stirred a painful trouble in my heart."
+        "I lay awake while the carefree slept. At night",
+        "an aching grief stirred in my heart."
       ],
-      "sharh": "The whole camp has the same night. Grief gives the mourner a different one to live through."
+      "sharh": "Others can sleep with an easy mind. Nightfall only stirs up the grief in his heart."
     },
     "2": {
       "translation": [
         "Remembering Malik roused my sorrow.",
         "Even when I slept my heart was afraid."
       ],
-      "sharh": "Even sleep fails to give him a place beyond the reach of his brother’s death."
+      "sharh": "Even when he does fall asleep, his heart is still afraid."
     },
     "3": {
       "translation": [
@@ -36,24 +36,24 @@
     },
     "5": {
       "translation": [
-        "Its leather loops newly patched, its hide worn thin,",
-        "drawn clear of the well's side at the slanting stand."
+        "New patches on its loops, its hide worn thin,",
+        "held clear of the wall by a bend in the shallow well."
       ],
-      "sharh": "Fresh fittings on an old leather bucket cannot make its hide hold water. The image gives a physical reason for the tears escaping."
+      "sharh": "The loops have fresh leather patches, but the bucket’s hide still leaks. A bend in the shallow well holds it clear of the wall, leaving the water to drip freely like his tears."
     },
     "6": {
       "translation": [
         "All for a dear one I recall long after the camp grows still,",
         "as the late stars are about to rise."
       ],
-      "sharh": "The imagined well gives way to the silent camp again. The late stars show how much of the night has passed."
+      "sharh": "He is still remembering Malik as the late stars are about to rise. Al-Akhfash takes the follower of the stars to be the sun itself."
     },
     "7": {
       "translation": [
         "When my eyes dry, I am reminded of him",
         "by doves calling and settling in the branches."
       ],
-      "sharh": "The moment that looks like relief is exactly when another sound reaches him."
+      "sharh": "Just as his tears stop, the doves call to one another from the branches and bring Malik back to mind."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "A man who lived no day in disgrace. Round him",
         "stood the camps of those who sought his bounty."
       ],
-      "sharh": "The private companion comes into view as a public figure through the dwellings clustered around his tent."
+      "sharh": "People from different camps gathered around Malik to ask for his help. His brother remembers him in their company too."
     },
     "11": {
       "translation": [
@@ -88,7 +88,7 @@
         "when the tribe's milk camels came home lean",
         "before a northern blast that pinched and scorched men's faces."
       ],
-      "sharh": "The image of abundant rain is set against an actual day of deprivation in the camp."
+      "sharh": "The milk camels come home gaunt for want of pasture. The north wind makes faces pucker and darkens the skin. This was when Malik’s neighbours needed him most."
     },
     "13": {
       "translation": [
@@ -173,7 +173,7 @@
       "word": "رُبوعُ",
       "head": "رَبع",
       "root": "ر ب ع",
-      "meaning": "The dwellings or camping grounds of a people."
+      "meaning": "The camping grounds of a people. Al-Akhfash understands the people of several camps gathered around Malik."
     },
     "11.2.4": {
       "word": "صَيِّفٌ",
@@ -191,7 +191,7 @@
       "word": "سَفوعُ",
       "head": "سَفوع",
       "root": "س ف ع",
-      "meaning": "A wind that scorches or darkens the face. The apparent final h sound in the recording departs from the poem’s regular ‘ayn rhyme."
+      "meaning": "A wind that darkens the skin. The ending sounds close to the h (ح) in safuh (سفوح). The anthology has safu' (سفوع), ending in the ayn (ع) heard in all the other rhymes."
     },
     "13.2.3": {
       "word": "أَشَمُّ",

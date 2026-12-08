@@ -78,3 +78,11 @@ Additional widened checks covered 7.2, 24.2.
 The gap audit found no interval meeting its review threshold.
 
 The local research folder contains the page images or paginated extracts, word-level witness transcriptions and the output of `scripts/collate.py`. The signed clip and phone files are under `media/work/df6zy7M9tlk/releases/9f6de0d5c7f2d0b5/`.
+
+### Bilingual review, verses 1–28
+
+At 3 keep both readings of «بالمعجم». Abd al-Hamid p. 228 n. 6 says «ما لا يقرأ من الحروف» while Fayiz Muhammad p. 330 n. 3 has the tears surrounding the writing and conveying feeling. At 8 «قتلنا» briefly makes the plea plural. At 12 the oath includes both «أهلّ» and «كبّروا» and at 13 the truthfulness includes «لم يأثم». At 15 the captive is the writer. At 27 his bones give a limit to the promise, «حتى تغادر في المقابر أعظمي».
+
+[Scan n141](https://archive.org/details/ibnabirbea3h/page/n141/mode/1up) · [Scan n143](https://archive.org/details/ibnabirbea3h/page/n143/mode/1up) · [Scan n145](https://archive.org/details/ibnabirbea3h/page/n145/mode/1up) · [Scan n329](https://archive.org/details/3551pdf_202001/page/n329/mode/1up) · [Scan n330](https://archive.org/details/3551pdf_202001/page/n330/mode/1up)
+
+At 27 the bones are laid «في المقابر». Abd al-Hamid p. 231 n. 7 says «ما دمت حياً». [p. 231](https://archive.org/details/ibnabirbea3h/page/n144/mode/1up)

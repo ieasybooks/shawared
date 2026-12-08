@@ -11,14 +11,14 @@
         "Youth has departed before I took",
         "my share of the pleasure in it."
       ],
-      "sharh": "Youth is already on the road. The speaker feels cheated of a share he never collected."
+      "sharh": "Youth is already on the road. The speaker feels he has been left behind with pleasures still to enjoy."
     },
     "2": {
       "translation": [
         "How sweet it was, had it not",
         "filled the pages with transgressions."
       ],
-      "sharh": "The pages are those in which human deeds are entered. Pleasure has left a written record."
+      "sharh": "He would remember those years as sweet, if only he could forget the record of his sins."
     },
     "3": {
       "translation": [
@@ -32,7 +32,7 @@
         "Far from it. By God, youth",
         "can neither hear nor answer."
       ],
-      "sharh": "He withdraws the premise of his own little errand. The addressee cannot be called back."
+      "sharh": "He has barely sent his tears to fetch his youth before he admits what the errand asks. Youth cannot hear him call."
     },
     "5": {
       "translation": [
@@ -60,7 +60,7 @@
         "Even with white hair, I still have",
         "the ways of a cheerful man easily moved to song."
       ],
-      "sharh": "Old age has changed his appearance. His pleasure in wit, love poetry and beauty survives it."
+      "sharh": "The colour of his hair has changed. The lightness of heart that made him love beauty and song is still his."
     },
     "9": {
       "translation": [
@@ -74,28 +74,28 @@
         "The days of my beloved stir my longing,",
         "though the days by the dune are gone."
       ],
-      "sharh": "The recording first names the beloved, then the dune where a past encounter can be imagined. The printed diwan repeats the dune in both halves."
+      "sharh": "His beloved stirs his longing, then a sand dune recalls the time they can never have again. In another version the dune appears in both halves and the longing centres on the place."
     },
     "11": {
       "translation": [
-        "The supple green bough delights me.",
-        "How then can I reach that supple bough?"
+        "The supple bough delights me.",
+        "What, then, of that supple bough?"
       ],
-      "sharh": "The bough stands for a graceful figure. His delight leads directly to a question about reaching it."
+      "sharh": "He repeats the supple bough. The second can suggest the lithe figure of a beloved, whose sway would move him more deeply still."
     },
     "12": {
       "translation": [
         "The wine cup still moves me",
         "in the hand of a gazelle raised in shelter."
       ],
-      "sharh": "The gazelle is a graceful attendant in a remembered scene of drinking."
+      "sharh": "He still feels a thrill at the sight of the wine cup. The one holding it has the grace of a young gazelle reared by hand."
     },
     "13": {
       "translation": [
         "I lose myself over the full moon",
         "between buttons and openings of robes."
       ],
-      "sharh": "The singer’s full moon and the printed diwan’s pearls offer two images for a radiant glimpse framed by a garment."
+      "sharh": "Something catches the light at an opening in a robe. He leaves the glimpse unnamed and gives it the radiance of the full moon. Another version sees pearls there."
     },
     "14": {
       "translation": [
@@ -116,13 +116,13 @@
     "1.2.3": {
       "word": "فيهِ",
       "head": "في",
-      "meaning": "“In it” refers to youth. The printed diwan gives fīhā, with a feminine pronoun."
+      "meaning": "In the days of youth. Another reading points back to pleasure itself."
     },
     "2.2.2": {
       "word": "الصَّحائِفَ",
       "head": "الصَّحائِف",
       "root": "ص ح ف",
-      "meaning": "Saha'if: written pages."
+      "meaning": "The pages on which a person’s deeds are recorded."
     },
     "4.1.1": {
       "word": "هَيهاتَ",
@@ -135,11 +135,6 @@
       "root": "ش ي ب",
       "meaning": "Grey hair, announcing the passing of youth."
     },
-    "8.1.3": {
-      "word": "فَإِنَّ",
-      "head": "إِنَّ",
-      "meaning": "The singer stresses that these habits still live in him. The printed text has fa-baʿdu fiyya, “there are still in me”."
-    },
     "8.2.1": {
       "word": "شَمائِلَ",
       "head": "شَمائِل",
@@ -150,7 +145,7 @@
       "word": "الدَّقيقَ",
       "head": "دَقيق",
       "root": "د ق ق",
-      "meaning": "The fine, subtle details of beauty. The printed diwan uses al-raqīq, “delicate”, in both halves."
+      "meaning": "Fine, subtle beauties. Another reading repeats “delicate” in both halves."
     },
     "9.2.4": {
       "word": "النَّسيبِ",
@@ -158,34 +153,17 @@
       "root": "ن س ب",
       "meaning": "Love poetry, especially the opening love passage of an ode."
     },
-    "10.1.3": {
-      "word": "الحَبي",
-      "head": "الحَبيب",
-      "root": "ح ب ب",
-      "meaning": "The word for “beloved” continues into the second half. The singer names the beloved first and the dune second. The printed text names the dune twice."
-    },
-    "11.2.2": {
-      "word": "فَكَيفَ",
-      "head": "كَيفَ",
-      "meaning": "“How then?” The printed diwan has the same connective. A digital text uses wa-, “and”."
-    },
     "12.2.5": {
       "word": "الرَّبيبِ",
       "head": "الرَّبيب",
       "root": "ر ب ب",
       "meaning": "Reared under someone’s care, of a tame gazelle."
     },
-    "13.1.2": {
-      "word": "بِالبَدرِ",
-      "head": "البَدر",
-      "root": "ب د ر",
-      "meaning": "The full moon. The printed diwan gives al-durr, “pearls”."
-    },
     "13.2.2": {
       "word": "الأَزِرَّةِ",
       "head": "الأَزِرَّة",
       "root": "ز ر ر",
-      "meaning": "Buttons or fastenings of a garment."
+      "meaning": "Buttons. Beside them are the openings at the neck of a garment."
     },
     "14.1.3": {
       "word": "صَبابَتي",

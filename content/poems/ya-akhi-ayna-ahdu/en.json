@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Brother, where is the pledge of that old friendship?",
-  "intro": "Ibn al-Rumi addresses the chess player Abu al-Qasim al-Tawwazi. Husayn Nassar’s edition has 149 bayts, including a long description of his friend’s play. Muadh al-Shallal selects nine in which a request for help tests a friendship. By the end, pointing out a fault is as intimate an act as taking a speck out of one’s own eye.",
+  "intro": "Ibn al-Rumi reproaches his friend Abu al-Qasim al-Tawwazi in this poem, which also describes him playing chess. Muadh al-Shallal recites nine of its 149 verses. In them the poet recalls a time when he needed his friend and even a kind reply would have been welcome.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,72 +15,72 @@
     },
     "2": {
       "translation": [
-        "Where is the proof of a sign that used to tell me",
-        "you were a sincere man, true in friendship?"
+        "What bears out the sign that once told me",
+        "you were sincere, a true friend?"
       ],
-      "sharh": "Friendly behaviour had once seemed evidence enough. Now he wants something that will bear out what that evidence appeared to say."
+      "sharh": "His friend’s warm welcome once seemed a sign of affection. Now he wants to see that affection borne out in what his friend does."
     },
     "3": {
       "translation": [
-        "My need uncovered lapses in you",
-        "long hidden behind the warmth of our meetings."
+        "My need exposed your lapses,",
+        "hidden for a time by the warmth of our meetings."
       ],
-      "sharh": "The failure appeared when he needed something. Pleasant meetings had kept it out of sight for long enough to be mistaken for proof of friendship."
+      "sharh": "The warmth of their meetings had hidden his friend’s lapses. They came to light when he needed his help."
     },
     "4": {
       "translation": [
-        "They left me, though I was never suspicious,",
-        "thinking ill even of my friends."
+        "Your lapses left me, though I had never been suspicious,",
+        "thinking ill of my friends."
       ],
-      "sharh": "“They” refers to the lapses just uncovered. One person’s conduct has changed how he reads the intentions of a whole circle of friends."
+      "sharh": "His friend’s failings have shaken his trust even in his other friends."
     },
     "5": {
       "translation": [
-        "Brother, grant you gave me no share of your effort,",
-        "like all the other misers."
+        "Brother, grant that you gave me",
+        "no share of your efforts, like any other miser."
       ],
       "sharh": "“Grant” first introduces a supposition, then gives way to a verb meaning to give. Even granted that the friend would give no help, a smaller courtesy remained possible."
     },
     "6": {
       "translation": [
         "Could you not at least have given me a kind reply,",
-        "one that might let my mind rest from its distress?"
+        "one that would have set my mind at rest?"
       ],
-      "sharh": "He distinguishes the effort required to solve the problem from the much smaller effort of answering. A considerate reply alone could have put an end to the strain of waiting."
+      "sharh": "Even if his friend would give no help, a kind reply would have eased the strain of waiting."
     },
     "7": {
       "translation": [
         "I will not repay you for misleading me",
         "by misleading you. May you be spared a bad return."
       ],
-      "sharh": "The natural expectation is retaliation, since the same word for deception appears twice. The wish for his friend’s safety breaks that expectation."
+      "sharh": "His friend deceived him. He refuses to answer with deceit and wishes his friend well."
     },
     "8": {
       "translation": [
-        "I choose instead to tell you the truth. This is",
-        "no stinginess in overlooking a fault of yours."
+        "I mean to tell you the truth, and it isn’t",
+        "because I’m unwilling to overlook your faults."
       ],
-      "sharh": "He would rather give a truthful account of the hurt. Silence might look generous, but plain dealing can coexist with the willingness to forgive."
+      "sharh": "He can forgive a friend and still tell him plainly what hurt him. The word for overlooking a fault also means lowering the eyelids."
     },
     "9": {
       "translation": [
-        "You are my eye, and my eye has no claim on me",
-        "to close its lids over specks of grit."
+        "You are my eye, and I owe my eye better",
+        "than to close its lids on grit."
       ],
-      "sharh": "His friend is as dear as his own eye. Closing the eyelids would conceal the grit and keep it there, so speaking up becomes an act of care."
+      "sharh": "His friend is as dear as his own eye. Closing the lids would trap the grit where it hurts. He points out his friend’s fault with the same care he would take to remove the grit."
     }
   },
   "words": {
     "1.1.4-6": {
       "word": "عَهدُ ذاكَ الإِخاءِ",
       "head": "عَهد ذاكَ الإِخاء",
-      "meaning": "“The pledge of that friendship” is the anthology and performance wording. The diwan editions ask for “the yield of that meeting”."
+      "meaning": "The pledge of their friendship. The diwan reads “the yield of that meeting”, asking what came of their meeting."
     },
     "2.1.2": {
       "word": "مِصداقُ",
       "head": "مِصداق",
       "root": "ص د ق",
-      "meaning": "The verification that bears out an indication or statement."
+      "meaning": "Proof that a sign or a report is true."
     },
     "2.1.3": {
       "word": "شاهِدٍ",
@@ -92,7 +92,7 @@
       "word": "هَفَواتٍ",
       "head": "هَفوَة",
       "root": "ه ف و",
-      "meaning": "A lapse or slip. The performance transcripts support هفوات. Both diwan editions and the anthology have هنوات, faults or blemishes."
+      "meaning": "Slips or lapses. The diwan and the anthology Fuhul al-balagha read hanawat, faults or blemishes."
     },
     "3.2.2": {
       "word": "بُرهَةً",
@@ -104,13 +104,13 @@
       "word": "الظَّن",
       "head": "الظَّنّ",
       "root": "ظ ن ن",
-      "meaning": "In the unsplit word for suspicion, a shadda stands for two n sounds. The first n ends this half. The second, نِ, opens the next half and is written without a shadda of its own."
+      "meaning": "The word for suspicion has a doubled n. One n ends this half and the other begins the next."
     },
     "4.2.1": {
       "word": "نِ",
       "head": "الظَّنّ",
       "root": "ظ ن ن",
-      "meaning": "This is the second n in the word for suspicion. The first closes the preceding half, so this n carries only the vowel i."
+      "meaning": "This n completes the word for suspicion in “I had never been suspicious”."
     },
     "5.1.3": {
       "word": "هَبكَ",
@@ -122,13 +122,13 @@
       "word": "سَع",
       "head": "سَعي",
       "root": "س ع ي",
-      "meaning": "The first part of “your effort”, divided between the two halves."
+      "meaning": "The beginning of “your effort”, the help the poet had hoped for."
     },
     "5.2.1": {
       "word": "يِكَ",
       "head": "سَعي",
       "root": "س ع ي",
-      "meaning": "The closing part of the preceding expression “your effort”."
+      "meaning": "The end of “your effort”, the help he wanted from his friend."
     },
     "6.2.5": {
       "word": "عَناءِ",
@@ -145,22 +145,22 @@
     "7.1.5": {
       "word": "إِيّا",
       "head": "إِيّايَ",
-      "meaning": "“Me”, the object of the friend’s deception, divided by the metrical break."
+      "meaning": "The beginning of iyyaya, “me”. The speaker is the one his friend deceived."
     },
     "7.2.1": {
       "word": "يَ",
       "head": "إِيّايَ",
-      "meaning": "The ending of the emphatic object pronoun “me”."
+      "meaning": "This completes iyyaya, “me”, the person his friend deceived."
     },
     "8.1.6": {
       "word": "ذا",
       "head": "ذاكَ",
-      "meaning": "“That” refers to telling the truth. Its final consonant begins the next half."
+      "meaning": "The beginning of “that”, his choice to speak frankly."
     },
     "8.2.1": {
       "word": "كَ",
       "head": "ذاكَ",
-      "meaning": "The last consonant of the demonstrative begun in the first half."
+      "meaning": "This k completes “that”, his choice to tell his friend the truth."
     },
     "8.2.4": {
       "word": "بِالإِغضاءِ",

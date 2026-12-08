@@ -4,26 +4,26 @@
     "name": "Shawared commentary"
   },
   "title": "Who will help a heart long troubled and grieving?",
-  "intro": "Dhu al-Isba' al-Adwani begins with memories of Rayya, then turns to a quarrel with his cousin Amr, answering hostility with claims to independence, generosity and sound judgement. The Mufaddaliyat preserves an eighteen-bayt version and an expanded thirty-six-bayt version, while al-Qali’s Amali transmits the longer poem with differences in wording and order. Osama al-Nahari also performs thirty-six bayts, but not the identical set: he omits the verse beginning “Azra bina”, moves the verse about his hand, and adds an appeal-for-help verse that Lyall’s apparatus associates with al-Fadl ibn al-Abbas. This edition follows the performance and explains those textual and attribution differences.",
+  "intro": "Dhu al-Isba' al-Adwani remembers the affection he shared with Rayya before turning to the hatred he and his cousin Amr bear each other. The shorter version in the Mufaddaliyat opens with the quarrel, the longer one with Rayya. Osama al-Nahari includes an appeal for help also attributed to al-Fadl ibn al-Abbas.",
   "abyat": {
     "1": {
       "translation": [
         "Who will help a heart long troubled and grieving?",
         "It spends the evening remembering Rayya, Umm Harun."
       ],
-      "sharh": "The opening seeks relief for a heart absorbed in remembering an absent woman. Naming her twice makes the recollection intimate; the poem will turn from lost affection to hostility within the family."
+      "sharh": "He calls for someone to comfort him as evening brings back the woman he misses. Rayya and Umm Harun are two names for her."
     },
     "2": {
       "translation": [
-        "It remembers her now that she has gone far away;",
-        "time can be harsh, and time can be kind."
+        "It remembers her now that she has gone far away.",
+        "Time can be harsh, and time can be kind."
       ],
       "sharh": "Distance has replaced intimacy. The contrast between harsh and gentle time prepares the contrast between affection remembered and enmity experienced."
     },
     "3": {
       "translation": [
         "Though loving her has now become a sorrow,",
-        "and her promise no longer comes to meet me,"
+        "and her promise fails me,"
       ],
       "sharh": "The conditional sentence continues into the next bayt. Present sorrow and an unfulfilled promise cannot erase the earlier happiness he is about to recall."
     },
@@ -32,7 +32,7 @@
         "we once lived together, held within one home;",
         "I obeyed Rayya, and Rayya never crossed me."
       ],
-      "sharh": "The memory is of shared life and mutual accommodation. The balanced halves make affection reciprocal, unlike the family relationship developed later."
+      "sharh": "He had once shared a home with Rayya. Each was willing to give way to the other."
     },
     "5": {
       "translation": [
@@ -50,8 +50,8 @@
     },
     "7": {
       "translation": [
-        "Such a cousin—you surpass me in no honour;",
-        "you are no master of mine, to rule over me."
+        "Some cousin you are. You surpass me in no honour,",
+        "and you are no master of mine to order me about."
       ],
       "sharh": "He rejects both inherited superiority and any right to command him. The opening is an old expression of astonishment, here sharpened into disapproval, before the direct rebuke."
     },
@@ -67,7 +67,7 @@
         "If you seek worldly gain by belittling me,",
         "that is not something that will engulf me."
       ],
-      "sharh": "He refuses to be overwhelmed by an attempt to profit at his expense. The performed verb can mean “cover or envelop”; the written editions instead have “grieve me”. The translation follows the probable recorded consonant."
+      "sharh": "His cousin may hope to gain by running him down. The speaker says the harm will never engulf him. The written version says it will never grieve him."
     },
     "10": {
       "translation": [
@@ -92,8 +92,8 @@
     },
     "13": {
       "translation": [
-        "He who withholds the world and opens it wide,",
-        "if He made you need me less, will enrich me too."
+        "He who can narrow or widen our means,",
+        "if He freed you from needing me, will give me enough too."
       ],
       "sharh": "The cousin’s independence is no permanent proof of superiority. The same divine power that gave him means can give the speaker means as well."
     },
@@ -130,7 +130,7 @@
         "Amr, unless you stop insulting and belittling me,",
         "I will strike you till the death-owl cries, “Give me drink.”"
       ],
-      "sharh": "The threat invokes an old belief that an unavenged victim’s owl calls for drink until blood is shed in vengeance. The poem uses that belief to intensify the threat; it is not a factual account of death."
+      "sharh": "He threatens Amr with death if the insults continue. In an old Arab belief, the unavenged dead had an owl that cried for a drink."
     },
     "19": {
       "translation": [
@@ -183,8 +183,8 @@
     },
     "26": {
       "translation": [
-        "My tongue does not run loose against my kin",
-        "with vile words, nor is my sudden blow harmless."
+        "I do not let my tongue loose against my kin",
+        "with foul words. No one is safe from my sudden blow."
       ],
       "sharh": "He claims restraint in speech without surrendering the threat of force. His opponent is warned against confusing courtesy with helplessness."
     },
@@ -221,14 +221,14 @@
         "I once bound over a gaping, streaming wound",
         "that would, from time to time, resist me."
       ],
-      "sharh": "The commentary identifies a wide stab wound pouring blood, bound with the cloth to stop it. Its renewed resistance personifies the wound as an adversary he struggles to control."
+      "sharh": "He bound the fine cloth over a gaping wound to stop the bleeding. Each time the blood breaks through, the wound seems to fight him afresh."
     },
     "32": {
       "translation": [
         "What blame is mine when you call me in alarm,",
         "if I do not answer, since you never answered me?"
       ],
-      "sharh": "He answers a call for help by recalling earlier neglect. Lyall’s apparatus identifies this added verse with al-Fadl ibn al-Abbas in the Hamasa tradition; its inclusion follows the recording, without resolving the attribution."
+      "sharh": "They cry to him for help though they once ignored his call. This verse also circulates under the name of al-Fadl ibn al-Abbas."
     },
     "33": {
       "translation": [
@@ -269,12 +269,12 @@
     "1.2.3": {
       "word": "رَيّا",
       "head": "رَيّا",
-      "meaning": "Rayya: the beloved in the opening, also called Umm Harun. The verses do not establish a fuller biography."
+      "meaning": "Rayya, the beloved, also called Umm Harun."
     },
     "1.2.4-5": {
       "word": "أُمَّ هارونِ",
       "head": "أُمّ هارون",
-      "meaning": "Umm Harun: Rayya’s kunya, a name formed as “mother of Harun”; not a second woman."
+      "meaning": "Umm Harun, “mother of Harun”, the name by which Rayya is also known."
     },
     "2.1.6": {
       "word": "شَحَطَت",
@@ -416,7 +416,7 @@
       "word": "يُسجيني",
       "head": "أَسجى",
       "root": "س ج و",
-      "meaning": "Covers or envelops me; Taj al-Arus attests asja, yusji in this sense. This follows the probable performed s, while the Mufaddaliyat and al-Qali read yushjini, “grieves me”."
+      "meaning": "Covers or engulfs me. The written reading means “grieves me”."
     },
     "10.1.4-5": {
       "word": "غَيرَ الصَّبرِ",
@@ -497,13 +497,13 @@
       "word": "كَبَدٍ",
       "head": "كَبَد",
       "root": "ك ب د",
-      "meaning": "Toil or distress, with a in the second syllable. The continuous transcripts give kabidi and the phone trace suggests i; the vowel remains uncertain. The edition retains the sources’ reading, appropriate to the sense."
+      "meaning": "Hardship or distress. The written vowel gives this meaning. The vowel heard in performance is uncertain."
     },
     "17.2.2": {
       "word": "مُحتَجِراً",
       "head": "اِحتَجَرَ",
       "root": "ح ج ر",
-      "meaning": "Girded or equipped with arrows. Al-Qali has r in muhtajir; the Mufaddaliyat has z, muhtajiz."
+      "meaning": "Girded with arrows. A variant describes them fastened at his waist."
     },
     "17.2.3": {
       "word": "بِالنَّبلِ",
@@ -650,7 +650,7 @@
       "word": "أَقوامٍ",
       "head": "قَوم",
       "root": "ق و م",
-      "meaning": "Groups of people, qualified by “of honour”. The phrase is aqwamin dhawī, not aqwa min, “stronger than”, despite the similar sound in connected speech."
+      "meaning": "People or groups of people, here families known for their standing."
     },
     "28.1.2": {
       "word": "مَعشَرٌ",
@@ -691,7 +691,7 @@
       "word": "فَرغاءَ",
       "head": "فَرغاء",
       "root": "ف ر غ",
-      "meaning": "Wide or gaping; the Mufaddaliyat commentary identifies the noun understood as a stab wound."
+      "meaning": "Gaping wide, of a wound."
     },
     "31.1.5": {
       "word": "فاهِقَةٍ",
@@ -721,7 +721,7 @@
       "word": "فَزَعاً",
       "head": "فَزَع",
       "root": "ف ز ع",
-      "meaning": "In alarm, seeking help. Lyall’s apparatus also associates this verse with al-Fadl ibn al-Abbas."
+      "meaning": "In alarm, calling for help."
     },
     "33.2.3": {
       "word": "مُثبَتٍ",
@@ -798,7 +798,7 @@
     "18.2.2": {
       "word": "حَتّى",
       "head": "حَتّى",
-      "meaning": "Until: the performed reading, where the Mufaddaliyat and al-Qali print haythu, “where”."
+      "meaning": "Until. A written variant says “where”, the place where the owl calls."
     }
   }
 }

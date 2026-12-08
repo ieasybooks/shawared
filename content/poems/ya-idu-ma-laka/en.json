@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Returning Memory, What Longing and Sleeplessness You Bring",
-  "intro": "Abu Amr al-Shaybani connects the poem with an ambush laid by Bajila at a watering place. Asma’s barefoot apparition gives way to the poet running for his life, then climbing a bare peak in a patched sandal. When a critic challenges what he does with his money, he imagines going so far away that even those who know him cannot say where he is. Al-Mufaddal opened his anthology with this poem. Al-Nahari gives the love prelude three more verses than the anthology’s numbered text.",
+  "intro": "Abu Amr al-Shaybani connects the poem with an ambush that Bajila laid for Ta'abbata Sharran and his companions at a watering place. Asma’s barefoot apparition gives way to the poet running for his life. He describes the companion he would trust and threatens to leave those who scold him for spending his wealth.",
   "abyat": {
     "1": {
       "translation": [
@@ -39,7 +39,7 @@
         "She promises you everything you wish for and beguiles you,",
         "like a flashing raincloud that passes over Dajnan."
       ],
-      "sharh": "The flash is real enough to raise hopes. The cloud moves on, leaving the watcher with the brightness of a promise and none of its water."
+      "sharh": "Her promises stir the same hope as lightning over Dajnan. The flash passes without giving the watcher the rain he hoped for."
     },
     "6": {
       "translation": [
@@ -67,35 +67,35 @@
         "They might have been driving an ostrich with scant wing-feathers",
         "or a fawn’s mother through shathth and tubbaq scrub."
       ],
-      "sharh": "From the pursuers’ side he might be an ostrich running on almost bare wings, or a doe in the scrub. Both animals make speed look like their native element."
+      "sharh": "He imagines what the chase looked like from behind. The men might have been driving a fleet ostrich or a mother gazelle through the scrub."
     },
     "10": {
       "translation": [
         "Nothing is faster than I, save the long-maned horse",
         "and the wing beating beside the mountain ledge."
       ],
-      "sharh": "He measures himself against a horse by its mane and a bird by its wing. The usual reading makes them exceptions to his boast. Other commentators hear him claiming to beat even these."
+      "sharh": "He measures himself against a horse by its mane and a bird by its wing. Usually they are taken as exceptions to his boast. Al-Marzuqi suggests he may even have outrun the horse and the bird."
     },
     "11": {
       "translation": [
-        "I got away before they could strip my gear,",
-        "running headlong, my strides short, my strength unspent."
+        "I escaped before they could strip my gear,",
+        "half out of my mind, running hard and free."
       ],
-      "sharh": "Keeping his kit is proof of how completely he escaped. The words crowd together like his short, fast steps, with a suggestion of energy that still has plenty to spare."
+      "sharh": "He ran almost out of his mind with fear and escaped with his gear still on him."
     },
     "12": {
       "translation": [
         "When a loved one breaks with me, I do not cry,",
         "“Poor soul of mine, worn out with longing and fear.”"
       ],
-      "sharh": "Coming back to the love story, he gives self-pity a perfectly recognisable voice. The next lines name the person for whom he would actually feel such grief."
+      "sharh": "He can part with a lover without lamenting his own fate. He has a different companion in mind now."
     },
     "13": {
       "translation": [
-        "If ever I have cause to lament, my lament",
-        "is for a man quick to see how honour is earned,"
+        "If I am to rely on anyone, I rely",
+        "on one who knows how praise is earned and leads the way,"
       ],
-      "sharh": "He transfers the language of loss from the lover to a man fit to travel beside. Speed begins to mean seeing an honourable course of action before anyone else does."
+      "sharh": "He would depend on a companion who knows how to earn praise and is first to act. With a different vowel, the word for reliance means lamentation. Such a friend would be worth mourning."
     },
     "14": {
       "translation": [
@@ -130,7 +130,7 @@
         "His hair like a sand ridge worn crooked underfoot, I call him",
         "master of two flocks, of lambs and halter loops."
       ],
-      "sharh": "The ridge is the shape of the man’s hair. Lyall hears a nickname for the comrade who looks after his fellows as a shepherd minds even the smallest lamb. Other readers hear a gibe at a herdsman."
+      "sharh": "Lyall takes the trodden ridge as a likeness of the man’s rough hair and “master of two flocks” as his nickname. Al-Marzuqi sees a different likeness in the packed sand, a body hardened by work."
     },
     "19": {
       "translation": [
@@ -151,7 +151,7 @@
         "Nothing on its crag but the little wooden lookout,",
         "part of it broken, part of it still standing."
       ],
-      "sharh": "He finds the remains of a lookout where a watcher once stood. A few broken sticks and a few upright ones are all the human company the summit affords."
+      "sharh": "The only shelter on the bare crag is a lookout made of sticks. Some have broken and others still stand."
     },
     "22": {
       "translation": [
@@ -172,7 +172,7 @@
         "He says, “You have squandered wealth that should have sufficed you,",
         "good clothes, fine gear and things of price.”"
       ],
-      "sharh": "We hear the critic directly. Clothes, equipment and valued possessions make an inventory, as if a lost life could be measured by counting up what is missing from the tent."
+      "sharh": "The reprover can name each kind of wealth he thinks the poet should have kept."
     },
     "25": {
       "translation": [
@@ -279,7 +279,7 @@
       "word": "تَغُرُّ",
       "head": "غَرَّ",
       "root": "غ ر ر",
-      "meaning": "She holds out a false hope, like lightning that promises rain. The diwan and the studio text give taghurru, “deceives”. The consonant is hard to distinguish here from the one in tadurru, “does harm”."
+      "meaning": "She deceives with her promise. Another possible hearing is “does harm”."
     },
     "5.2.4": {
       "word": "ضَجنانَ",
@@ -372,7 +372,7 @@
     "11.2.3-4": {
       "word": "قَبيضِ الشَّدِّ",
       "head": "قَبيض الشَّدّ",
-      "meaning": "“Short-drawn running”, rapid strides taken close together."
+      "meaning": "Running hard and fast."
     },
     "11.2.5": {
       "word": "غَيداقِ",
@@ -390,7 +390,7 @@
       "word": "عِوَلي",
       "head": "عِوَل",
       "root": "ع و ل",
-      "meaning": "Lamentation or crying out over a loss."
+      "meaning": "My reliance on a friend. A reading with a different vowel means “my lament”."
     },
     "14.2.3": {
       "word": "هَدّاً",
@@ -509,7 +509,7 @@
       "word": "نَعامَتُها",
       "head": "نَعامَة",
       "root": "ن ع م",
-      "meaning": "A lookout erected on high ground."
+      "meaning": "A shelter of sticks tied together to shade a lookout on the height."
     },
     "21.2.2": {
       "word": "هَزيمٌ",

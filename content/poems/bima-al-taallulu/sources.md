@@ -109,3 +109,11 @@ A second reader checked the text against the page images of al-Tibyan, al-Barquq
 - **sources.md:** 18.2 al-Tibyan prints «جَبَنُ», not «جُبُنُ»; 4.1 «لعل الأظهر» is the verdict of «بعضهم» whom al-Barquqi quotes, not his own; al-Fasr's publisher and date from its imprint page; 19.1, 21.1, 21.2 and 23.2 scores added; the meter notes put right.
 
 After the review, the drafter dropped from the sharh of 21, in both languages, a clause reading Sayf al-Dawla's «سارَ وحقِّ أبي» as his understanding that the poet would leave Kafur too: Ibn Jinni reports the words without a gloss. The al-Barquqi note on 24 («يشير إلى ما وعده به من خطة الولاية») and its «يروى: بعض نائله» were checked on the page image (p. 1561).
+
+## Notes on the explanations
+
+Al-Wahidi heads the poem «نعوه في مجلس سيف الدولة بحلب … سنة ٣٤٨». His reading of 2 is the desire for constancy from time itself, and he explains the false witnesses at 11 as men who died before the poet. The framing now lets his answer emerge from his loneliness. [Al-Wahidi, pp. 331–332](https://shamela.ws/book/754/331) · [False burial and witnesses](https://shamela.ws/book/754/332).
+
+At 14 the commentators describe the court’s boredom with people who draw close and its ill will towards those who love it. At 17 the kneeling pads take the place of the exhausted feet, «حتى انتقل السير إلى الحبو عليها». At 23 Mudar and Yemen represent the breadth of Kafur’s generosity. At 25 the explanation of the delay belongs to the poet professing his affection. [Al-Tibyan, IV, poem 273](https://shamela.ws/book/6908/1364) · [Al-Wahidi on the camels](https://shamela.ws/book/754/332) · [Al-Wahidi on Kafur](https://shamela.ws/book/754/333).
+
+At 23 the colour epithet follows al-Wahidi’s account of Nizar’s inheritance, «وأعطى مضر الذهب فسمي مضر الحمراء». [Al-Wahidi, p. 333](https://shamela.ws/book/754/333).

@@ -50,14 +50,14 @@
     },
     "7": {
       "translation": [
-        "Sore-footed in the tangled darkness of night complain",
-        "camels of Ghurayr stock, their open range a waste."
+        "Through the thick of night they complain of aching feet,",
+        "camels of Ghurayr stock crossing barren ground."
       ],
       "sharh": "The identity of the sufferers comes late in the sentence. Their breeding is distinguished, but pedigree offers their feet little protection on bare ground."
     },
     "8": {
       "translation": [
-        "I am a poor visitor of kings on sore-footed camels",
+        "I am no visitor to kings on sore-footed camels",
         "unless their girths and straps hang loose."
       ],
       "sharh": "The equipment was strapped tight when they set out. If it has begun to slip, the journey has worn enough flesh off the animals to prove the visitor’s determination."
@@ -204,10 +204,10 @@
     },
     "29": {
       "translation": [
-        "Without the Commander of the Faithful and his bounty,",
-        "shirt fronts would once more wear blood for perfume."
+        "Were it not for the Commander of the Faithful and his bounty,",
+        "blood would once more stain shirt fronts like saffron."
       ],
-      "sharh": "The marks a perfume leaves at the opening of a garment give the bloodstains their name. What looks from a distance like adornment would be the trace of another killing."
+      "sharh": "Without the caliph’s intervention, men would have come home with blood around the necks of their shirts, where saffron perfume usually left its mark."
     },
     "30": {
       "translation": [
@@ -281,10 +281,10 @@
     },
     "40": {
       "translation": [
-        "They return again and again to praise like",
-        "strips of upland meadow lavishly watered in spring."
+        "Again and again they offer praise like branches",
+        "in an upland meadow drenched by spring rain."
       ],
-      "sharh": "Their praise does not go stale in repetition. He sees its successive passages as long bright strips of an upland meadow after good rain."
+      "sharh": "Taghlib keeps finding fresh words of praise. He sees them as branches hanging like locks of hair in an upland meadow after spring rain."
     },
     "41": {
       "translation": [
@@ -544,7 +544,7 @@
       "word": "رُدوعُها",
       "head": "رُدوع",
       "root": "ر د ع",
-      "meaning": "Stains left by a coloured perfume, here bloodstains."
+      "meaning": "The stains saffron leaves on cloth. Here blood would stain the necks of the men’s shirts."
     },
     "30.1.1": {
       "word": "وَلَاِصطُلِمَت",
@@ -625,7 +625,7 @@
       "word": "سَبائِبُ",
       "head": "سَبائِب",
       "root": "س ب ب",
-      "meaning": "Long strips, like lengths cut from a cloth."
+      "meaning": "Locks of hair, an image for the branches. The word can also mean a thick stand of ghada trees."
     },
     "40.2.2-3": {
       "word": "رَوضِ الحَزنِ",

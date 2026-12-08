@@ -4,28 +4,28 @@
     "name": "Shawared"
   },
   "title": "The talebearers told you I would never love you",
-  "intro": "Al-Husri quotes these lines by Abu Hayya al-Numayri in the order heard here. The lover has been keeping his distance and learns that people have given his beloved a damaging account of why. He answers with an oath, then imagines the wounds that a smile or a word can inflict without drawing blood.",
+  "intro": "Talebearers have told Abu Hayya al-Numayri’s beloved that he will never love her. He swears that he does. What looks like indifference to her tastes bitter to him. A few words from a woman can pierce a man’s heart and leave no blood to show for it.",
   "abyat": {
     "1": {
       "translation": [
         "The talebearers told you I would never love you.",
         "I do, by God’s veils that guard what is sacred."
       ],
-      "sharh": "His answer reverses the informers’ negative claim. The veils he swears by also suggest the privacy that has made him hide his feelings."
+      "sharh": "The informers said he would never love her. One word, bala, gives her his answer: he does."
     },
     "2": {
       "translation": [
         "I turn away. The coldness you know in me",
-        "doesn’t mean I’ve got over you. I swallow bitter gourds."
+        "is no cure for loving you. It is like swallowing bitter gourds."
       ],
-      "sharh": "She sees a man turning away and might take that for recovery. He gives the same act an inward taste, that of something almost unbearably bitter."
+      "sharh": "Turning away is what she can see. The bitter taste it leaves is his alone."
     },
     "3": {
       "translation": [
         "It is shame and fear that gossip might spread",
-        "about us and you. Fie on the talebearers."
+        "about us and you. How I loathe such talebearers."
       ],
-      "sharh": "He is trying to keep two households out of other people’s talk. The abrupt sound of disgust interrupts his careful explanation."
+      "sharh": "He keeps away to spare them both the gossip. His disgust at those who carry it breaks into the explanation."
     },
     "4": {
       "translation": [
@@ -53,7 +53,7 @@
         "When they let words fall in turn for a young man,",
         "like small pearls falling from a stringer’s hand,"
       ],
-      "sharh": "Words come individually from the women yet make a sequence in the young man’s ear. The pearls fall one by one from the hand that would bring them together on a string."
+      "sharh": "He hears each word as a separate pearl slipping from the hand of the person threading the necklace."
     },
     "8": {
       "translation": [
@@ -66,7 +66,7 @@
   "words": {
     "1.1.3-4": {
       "word": "أَن لَن",
-      "meaning": "The talebearers predict that he will never love her. The collected text also has the negative “that I do not love you”."
+      "meaning": "“Would never”. The informers deny his future love. His next word, bala, contradicts them."
     },
     "1.1.2": {
       "word": "الواشونَ",
@@ -152,7 +152,7 @@
     },
     "7.2.2-3": {
       "word": "حَصى المَرجانِ",
-      "meaning": "Small pearls. Al-Sharif al-Murtada expressly gives this meaning when he quotes the verse."
+      "meaning": "Little pearls for threading on a necklace."
     },
     "7.2.6": {
       "word": "ناظِمِ",

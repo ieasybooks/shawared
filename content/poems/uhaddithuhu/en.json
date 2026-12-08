@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "I Speak to Him When the Watcher Looks Away",
-  "intro": "Baha al-Din Zuhayr arranges a small scene for a lover, a beloved and a watchful third person. The lover finds his moment to speak and receives no answer. His last resource is an ingenious piece of reasoning. Surely so beautiful a face must promise him something good.",
+  "intro": "Baha al-Din Zuhayr waits for the watcher to look away so he can speak to his beloved. Even then he gets no reply. All he has to go on is the face before him, and he finds reason there to keep hoping.",
   "abyat": {
     "1": {
       "translation": [
         "I speak to him when the watcher looks away.",
         "I ask him for an answer, but he gives none."
       ],
-      "sharh": "He has solved the problem of the watcher only to meet the silence of the person he wants to speak to. The first bayt supplies the entire predicament."
+      "sharh": "Once the watcher looks away he can at last speak. What holds him up now is his beloved’s silence."
     },
     "2": {
       "translation": [
@@ -23,23 +23,23 @@
     "3": {
       "translation": [
         "I melt when I hear him speak.",
-        "Such sweetness almost melts in his mouth."
+        "Sweetness itself almost melts in his words."
       ],
-      "sharh": "The first melting happens to the listener. The second happens to sweetness itself in the beloved’s mouth. Repeating the verb lets sensation pass between them."
+      "sharh": "First the listener melts. Then the sweetness he hears in his beloved’s speech almost seems to melt as well."
     },
     "4": {
       "translation": [
         "My heart beats fast when it sees him.",
-        "No wonder the enraptured one should dance."
+        "No wonder a heart so delighted should dance."
       ],
-      "sharh": "His heart is given eyes of its own. Its sudden beating then looks perfectly reasonable to him, since someone carried away by delight would naturally dance."
+      "sharh": "His heart catches sight of the beloved and its quick beats turn into a dance."
     },
     "5": {
       "translation": [
         "He has become my portion of the world,",
         "yet in this world I have no portion of him."
       ],
-      "sharh": "The same word for an allotted share occurs in each half. The entire world has shrunk to one person of whom he has received no share at all."
+      "sharh": "The same word for a share comes back twice. One man is all he has of the world, and he has nothing of him."
     },
     "6": {
       "translation": [
@@ -60,28 +60,28 @@
         "Tell me, are you a beloved or an enemy?",
         "No one who loves would do what you do."
       ],
-      "sharh": "He tries the title “beloved” against the evidence of the beloved’s conduct. The apparent question is an accusation in the form of a definition."
+      "sharh": "He calls this man his beloved. Judging by how he treats him, the lover might as well call him his enemy."
     },
     "9": {
       "translation": [
-        "Beloved, my enemies over you are of many kinds:",
-        "an envier, a blamer, an informer, a watcher."
+        "Beloved, I have enemies of every sort on your account,",
+        "one jealous, one scolding, one telling tales, one keeping watch."
       ],
       "sharh": "The four enemies each exercise a different kind of social pressure. The watcher listed last is the very person whose inattention made this conversation possible."
     },
     "10": {
       "translation": [
         "Here I am, I swear by you, still struggling,",
-        "hoping soon to win a meeting with you."
+        "hoping that meeting you will be my victory soon."
       ],
       "sharh": "The list of adversaries prompts military language. Victory would amount simply to being received by the person who refuses him an answer."
     },
     "11": {
       "translation": [
         "I shall reveal to you the secret of my love.",
-        "I cannot tell whether I shall err or be right."
+        "I do not know if telling you is wrong or right."
       ],
-      "sharh": "He can decide to reveal his secret. What he cannot decide in advance is whether speaking will help or ruin his chances."
+      "sharh": "The uncertainty is his own. He has decided to speak, yet he still wonders whether it is wise to tell the beloved what he feels."
     },
     "12": {
       "translation": [
@@ -108,7 +108,7 @@
       "word": "ضُروبٌ",
       "head": "ضَرب",
       "root": "ض ر ب",
-      "meaning": "Several kinds, introducing his list of people who come between the lovers."
+      "meaning": "Kinds or sorts."
     },
     "9.2.2": {
       "word": "عاذِلٌ",

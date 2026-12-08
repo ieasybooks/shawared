@@ -46,3 +46,11 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 33.1 · 318.12 s | «بانطاكيه اختلفت» → «بانطاكيا تختلفت» | The words are present in full Cohere. |
 | 34.2 · 332.04 s | «احث» → «احس» | The consonantal sequence is recovered in full Audar after normalising vowel length and endings. |
 | 36.2 · 352.56 s | «والسمهري» → «والسمهريه», «والمشرفي» → «والمشرفيه» | السمهري and المشرفي designate a lance and a sword. The accusatives أخاً and أباً make them brother and father. The recognisers hear a feminine ending before the following vowel. |
+
+## Notes on the explanations
+
+At 1 the tears pay what is owed to the former occupants without curing the mourner. At 4 the dream visitor threatens to abandon him, then keeps its word, «وفى بما أوعد به من القطيعة» in al-Wahidi’s explanation. The four movements of 5 enact that promise. [Al-Wahidi, p. 79](https://shamela.ws/book/754/79).
+
+Al-Wahidi explains the girl’s answer at 11 as «كذلك أنا أرى كالظبي وأنا عربية». At 22 the two dinars meet in passing, «مجتازين لا مصطحبين». At 25 the sung plural describes the aspirants in the second half. [The girl and the lion, p. 80](https://shamela.ws/book/754/80) · [The coins and the aspirants, p. 81](https://shamela.ws/book/754/81).
+
+At 30 the grammatical subject of the climb is the ranks, «لهم مراتب عالية علت في السماء»; thought follows. At 39 the commentator supplies the comparison implicit in the first half, «الموت أعذر لي من أن أعيش ذليلا». The closing explanation now conveys the alternatives the speaker is weighing. [Al-Wahidi, p. 82](https://shamela.ws/book/754/82).

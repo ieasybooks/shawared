@@ -79,3 +79,7 @@ All candidates in a group use the same word window, padded 0.30 s. These are mod
 | 21.2 | 146.16–147.46 | خاتِلُهُ | -32.26 |
 
 The edition has 22 Arabic and English explanations, 44 individually translated halves and 41 paired word cards with exact spans. Audio publication is handled with the batch.
+
+### The palace and the broken bond
+
+Faisal, no. 344, p. 336, reads «زلّت به عن حومة العزّ نعله» at 2 and «بان وصله» at 5. His apparatus records «مات أصله», printed in the Beirut text. At 21 p. 337 has the passive «يؤمن ختله»: the heedless person feels safe from unexpected reversals. The closing English now preserves that direction. [Faisal](https://archive.org/details/0017pdf_202002/page/n376/mode/1up) · [Beirut](https://archive.org/details/in.ernet.dli.2015.361423/page/n248/mode/1up)

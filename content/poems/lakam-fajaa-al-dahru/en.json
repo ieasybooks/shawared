@@ -9,9 +9,9 @@
     "1": {
       "translation": [
         "How many fathers time has bereaved,",
-        "how many mothers time has left childless."
+        "how many mothers time has robbed of a child."
       ],
-      "sharh": "Time's toll is counted here in the parents left behind."
+      "sharh": "Time’s toll is counted in the fathers and mothers who outlive a child."
     },
     "2": {
       "translation": [
@@ -29,10 +29,10 @@
     },
     "4": {
       "translation": [
-        "rousing the armoured men in war,",
+        "driving armoured men hard in battle,",
         "feeding others on a cold night."
       ],
-      "sharh": "The public courage of battle has a domestic counterpart in feeding cold and hungry guests."
+      "sharh": "The armoured men feel the young man’s force in battle. Those who come to him on a cold night know him by the food he gives them."
     },
     "5": {
       "translation": [
@@ -46,7 +46,7 @@
         "Why then do I see people heedless,",
         "as if their hearts were idling away?"
       ],
-      "sharh": "The catalogue of deaths becomes evidence against the living who have witnessed them."
+      "sharh": "The living have witnessed these losses and still pay no heed. The Beirut diwan also hears pride in their bearing, like someone holding his head high in disdain."
     },
     "7": {
       "translation": [
@@ -82,7 +82,7 @@
       "word": "يُشَمِّصُ",
       "head": "شَمَّصَ",
       "root": "ش م ص",
-      "meaning": "Urges on or rouses, here among the armoured riders."
+      "meaning": "Drives hard. The verb can describe urging a mount sharply into motion."
     },
     "4.1.4": {
       "word": "بِالدّارِعينَ",
@@ -99,13 +99,13 @@
       "word": "سامِدَة",
       "head": "سامِد",
       "root": "س م د",
-      "meaning": "Heedless, taking no notice of a warning."
+      "meaning": "Heedless. The word can also mean holding one’s head high in pride."
     },
     "8.2.4": {
       "word": "حارِدَة",
       "head": "حارِد",
       "root": "ح ر د",
-      "meaning": "Enraged, said of the hungry lions."
+      "meaning": "Enraged. The Beirut text has “in pursuit”, picturing hungry lions chasing prey."
     },
     "9.1.3": {
       "word": "الغَيِّ",

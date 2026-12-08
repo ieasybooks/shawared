@@ -3,8 +3,8 @@
 // Usage: bun scripts/sitemap.ts   (after the web export; `bun run web:build` runs both)
 import { readdirSync, writeFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
-import { SITE, UI_LANGS } from "@shawared/contracts";
-import { langOfPath, pathInLang } from "../apps/app/src/lib/routes.ts";
+import { POET_ALIASES, SITE, UI_LANGS } from "@shawared/contracts";
+import { langOfPath, pathInLang, paths } from "../apps/app/src/lib/routes.ts";
 import { root } from "./repository.ts";
 
 const DIST = join(root(), "apps", "app", "dist");
@@ -29,11 +29,13 @@ function pathOf(file: string): string | null {
 }
 
 const pages = new Map<string, { ar?: string; en?: string }>();
+const oldPoetPages = new Set([...POET_ALIASES.keys()].map(paths.poet));
 for (const file of htmlFiles(DIST)) {
   const path = pathOf(file);
   if (path === null) continue;
   const lang = langOfPath(path);
   const key = pathInLang(path, "ar");
+  if (oldPoetPages.has(key)) continue;
   pages.set(key, { ...pages.get(key), [lang]: path });
 }
 

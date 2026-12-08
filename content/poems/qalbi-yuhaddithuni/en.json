@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "My Heart Tells Me You Will Be My Undoing",
-  "intro": "Ibn al-Farid begins with an offer of his life. Across fifty-one verses he tests what sight, scent, hearing and a messenger can tell him about the beloved. His request to see with the eye of hearing prepares Nawaf’s final line, in which physical absence leaves inward presence intact.",
+  "intro": "Ibn al-Farid’s heart tells him that loving will cost him his life, and he offers it freely. He calls on the stars to bear witness to his sleepless nights and asks a friend to sing of the beloved so that he can see him “with the eye of hearing”. By the end he knows where to find him even when he is out of sight.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,10 +15,10 @@
     },
     "2": {
       "translation": [
-        "I have not fulfilled the claims of loving you if I",
-        "have not died of sorrow in it, and mine is a nature that keeps faith."
+        "I have not paid love its due if I",
+        "have not died of grief for you, and I am one who keeps faith."
       ],
-      "sharh": "The repeated Arabic verb can mean fulfilling an obligation or dying. The second meaning measures the first."
+      "sharh": "For him, the test of keeping faith is whether he can die of grief for the beloved. The same Arabic verb can mean paying what one owes and coming to the end of one’s life."
     },
     "3": {
       "translation": [
@@ -67,14 +67,14 @@
         "Ask the night stars if sleep ever visited my eyelid.",
         "How could it visit someone it has never known?"
       ],
-      "sharh": "The stars can testify because they kept the same hours. Sleep is a stranger to the witness stand."
+      "sharh": "The stars have seen him through every sleepless night. Then he catches himself asking the question. How could sleep visit eyes it has never known?"
     },
     "10": {
       "translation": [
         "No wonder my eye is miserly about closing its lids",
         "and lavish in shedding tears."
       ],
-      "sharh": "Two nearly identical Arabic verbs express opposite kinds of spending by the same eye."
+      "sharh": "His eye hoards its sleep and pours out its tears. The Arabic verbs for holding back and pouring out differ by a single consonant."
     },
     "11": {
       "translation": [
@@ -186,7 +186,7 @@
         "Leave off your harshness. Taste love yourself.",
         "Once you have loved, then you may rebuke me.”"
       ],
-      "sharh": "Ibn Hijja cites this verse on the distance between the critic’s knowledge and the lover’s own experience."
+      "sharh": "He gives the man who scolds him one condition. Let him fall in love first, then see if he still has it in him to scold."
     },
     "27": {
       "translation": [
@@ -319,7 +319,7 @@
         "The eye loves beauty’s visible form, through which",
         "my spirit yearns for a hidden dwelling."
       ],
-      "sharh": "The sung and digital reading makes beauty a way towards a hidden abode. The variant ma'na, “meaning”, makes explicit the inward understanding sought through the senses."
+      "sharh": "The eye takes delight in visible beauty. Through it the soul longs for a hidden dwelling. Another text reads “a hidden meaning”, something a lover can find in beauty that the eye alone cannot see."
     },
     "46": {
       "translation": [
@@ -340,7 +340,7 @@
         "Sister of Sa'd, you came to me from my beloved",
         "with a message you delivered gently."
       ],
-      "sharh": "A woman bearing a message enters the poem. Its significance for its recipient will exceed what its bearer perceived."
+      "sharh": "He thanks the woman who brought the beloved’s message so gently. “Sister of Sa'd” can mean a woman of Sa'd’s tribe. The commentary also reads the messenger as the soul."
     },
     "49": {
       "translation": [
@@ -359,9 +359,9 @@
     "51": {
       "translation": [
         "Distance bears no blame. The one I love is with me.",
-        "If absent from my pupil’s sight, he is within me."
+        "Though my eyes lose sight of him, he is within me."
       ],
-      "sharh": "The final turn withdraws the accusation against distance. An absence from sight can coexist with inward presence."
+      "sharh": "The beloved can disappear from sight and still be there in his heart. The poem ends where it began, with the heart that first spoke to him."
     }
   },
   "words": {
@@ -375,7 +375,7 @@
       "word": "أَقضِ",
       "head": "قَضى",
       "root": "ق ض ي",
-      "meaning": "Fulfil in the first half, with a second sense of dying of sorrow in the next."
+      "meaning": "Fulfil an obligation. When the word returns in the next half it means “die”."
     },
     "6.1.3": {
       "word": "رَمَقي",
@@ -573,7 +573,7 @@
       "word": "مَغنىً",
       "head": "مَغنًى",
       "root": "غ ن ي",
-      "meaning": "A dwelling or hidden abode. Another reading, ma'na, gives an inward meaning."
+      "meaning": "A dwelling. Another text has ma‘na, the meaning the soul finds beneath the visible form."
     },
     "46.2.5": {
       "word": "وَشَنِّفِ",

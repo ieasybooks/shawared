@@ -30,3 +30,9 @@ Each of the 32 half-lines was cut from the app audio and independently transcrib
 | 11.2 | For Cohere’s «صيامه», compare Audar’s widened clip «وإن صاب صياما». The scores are −19.48 for «صابَ صِياما» and −30.50 for «صابَ صِيامَهُ». The recording and both texts support the first. |
 | 12.2 | The short clips write «ندامة». The longer source window at 117–130 seconds has «نداما». «هداياك ندامى» scores −16.10 against −21.47 for «هداياك ندامة». Both witnesses print the plural for drinking companions, the figure that joins the tears and gifts. |
 | 15.1 | Cohere separates «لهم» into «لا هم». Audar’s widened clip recovers «لم تكوني لهم أما ولو» in full. The ending of «لَهُمُ» sounds as a vowel before the next word. |
+
+### Reading the poem
+
+The studio’s scrolling text at 12 seconds joins «سُلامى» with «سلاماً» and the mother’s breath with lavender. The same written witness at 114 seconds and the author’s al-Diwan posting give «فِطرُها ليلي وإن صاب صياما». The fire feeds on his night. The unexpressed subject of صاب could also be the physician from 10. At the bottom of the same card appears the name «اعتدال», with the opening of 13. The grave in the last two cards is the son’s.
+
+[Poet’s publication](https://www.aldiwan.net/poem118514.html) · [Opening](https://www.youtube.com/watch?v=xjoLXbKTwr4&t=12s) · [Fasting and the mother’s name](https://www.youtube.com/watch?v=xjoLXbKTwr4&t=114s) · [Final prayer](https://www.youtube.com/watch?v=xjoLXbKTwr4&t=153s)

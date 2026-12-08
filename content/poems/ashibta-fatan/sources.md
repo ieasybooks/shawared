@@ -34,3 +34,9 @@ The 283.50 s track measures −20.0 LUFS after a −7.5 dB gain. The first word 
 | 24.1, 24.2 | The isolated 24.1 produces an unrelated string about the earth. Audar and both complete-bayt passes recover the question about uncovering a veil. Cohere splits the noun «كُنهاً» into two short words at 24.2. Audar restores the single word, explicitly glossed by the author as essence. |
 
 The four weak alignments were «هلِ» in 24.1 (0.335), «فكم» and «من» in 26.1 (0.347 and 0.209), and «وكم» in 26.2 (0.319). All are audible to the independent complete-bayt models. The 26.1 and 26.2 half-clips also reproduce the repeated construction exactly.
+
+### Reading the poem
+
+The signed 2014 posting gives «الجنوب: النواحي (جمع جنب)» at 20, and «الضريب: الشبيه والنظير» at 25. At 14 his note quotes the tailbone tradition and describes the phoenix as a bird rising from ash. His note on 15 adds «في إشارة للأطفال». The reading of the yellow at 16–17 draws on his own citation of Quran 2:69. The early verse has a different vowel on the bone, but the author’s own prose identifies it in both versions.
+
+[Signed poem and notes](https://www.mnaabr.com/vb/showthread.php?t=15169) · [Author’s text](https://www.aldiwan.net/poem118594.html) · [The bone in the author’s note](https://sunnah.com/bukhari:4935)

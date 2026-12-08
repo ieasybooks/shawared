@@ -168,3 +168,11 @@ Actual unprompted outputs, including their mistakes, are preserved here.
 | 29 | ما أغفل الناس عن يوم ابتعاثهم ويوم يلجمهم في الموقف العرق | ما أغفل الناس عن يوم ابتعثهم ويوم يلجمهم في الموقف العرق |
 
 The edition has 29 individual Arabic and English explanations, 58 English half-translations and 49 paired lexical notes with exact spans. No single uncertain sound is described as settled by direct listening. Audio upload is the remaining batch publication step.
+
+## Editorial readings
+
+- At 1 the opening sets «الرفق» against «الخرق». Lisan al-Arab glosses rough handling as «الخُرق بالأمر وقلّة الرفق به». At 5 «في أعناقهم رِبَق» makes gifts feel like tethers. Al-Suyuti glosses the noun elsewhere as «عروة في حبل تجعل في عنق البهيمة أو يدها». At 7 the foundations stand «حيث السيل والغرق». [Faisal, p. 248](https://archive.org/details/0017pdf_202002/page/n288/mode/1up) · [Lisan IX, p. 257](https://shamela.ws/book/1687/4564) · [Al-Suyuti VIII, p. 65](https://shamela.ws/book/360/1021)
+- At 14 «فلَو عقلتُ لأعددتُ الجهاز» turns the advice back on the speaker. At 17–18 «ثمّت افترقوا» and «كأنهم بهم من بعدهم لحقوا» move from the riders leaving their shade to the living following the dead. The joined sounds at 17 carry one clear meaning in both prints. At 21 Faisal and al-Salman have «نبل الحوادث». Beirut reads «قتلى الحوادث». [Faisal, p. 249](https://archive.org/details/0017pdf_202002/page/n289/mode/1up) · [Beirut, p. 173](https://archive.org/details/in.ernet.dli.2015.361423/page/n189/mode/1up) · [Al-Salman II, p. 253](https://shamela.ws/book/38155/838)
+- At 22 both prints have «الرايات تختفق». The sound remains qualified on the card. At 25 «أُخَيَّ» gives the translation its affectionate address and «إن سلّم الله» keeps the promise conditional. At 26 «مَن له وَرِق» receives the honour of men. At 29 «يلجمهم في الموقف العرق» brings the sweat up to their mouths at the assembly. [Faisal, p. 250](https://archive.org/details/0017pdf_202002/page/n290/mode/1up) · [Beirut, p. 173](https://archive.org/details/in.ernet.dli.2015.361423/page/n189/mode/1up)
+
+Verses 27–29 give the introduction its ending. The speaker identifies the winners in «فاز الذين إلى ما عنده سبقوا» and then marvels at «ما أغفل الناس عن يوم ابتعاثهم». [Al-Salman II, p. 254](https://shamela.ws/book/38155/839)

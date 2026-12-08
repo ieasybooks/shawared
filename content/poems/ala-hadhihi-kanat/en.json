@@ -5,10 +5,10 @@
   },
   "abyat": {
     "1": {
-      "sharh": "Misfortunes seemed to be circling towards this death. Every gathering contains paths to separation; foreseeing the loss does not make it easier to bear.",
+      "sharh": "He looks back as though every calamity had been circling towards Ja'far’s death. Even while people are together there are ways they can be parted.",
       "translation": [
-        "Toward this, misfortunes had been circling;",
-        "in every gathering lie paths to parting."
+        "Misfortunes had been circling towards this.",
+        "In every gathering lie paths to parting."
       ]
     },
     "2": {
@@ -26,10 +26,10 @@
       ]
     },
     "4": {
-      "sharh": "He stops travellers to ask whose death the mourners lament. The delayed identification makes the reader wait with him for the news.",
+      "sharh": "He stops the riders and asks them to repeat the mourning women’s words. They owe him an answer.",
       "translation": [
-        "Riders, you owe us an answer:",
-        "stop and tell us what the mourning women say."
+        "Riders, you owe us an answer.",
+        "Stop and tell us what the mourners say."
       ]
     },
     "5": {
@@ -40,21 +40,21 @@
       ]
     },
     "6": {
-      "sharh": "His death sends petitioners away distressed and unsupported. The severed shoulders turn the loss of a benefactor into bodily injury among those who depended on him.",
+      "sharh": "Petitioners go away in distress now that Ja'far is dead. Losing the man they leaned on feels like having their own backs broken.",
       "translation": [
         "Alas for Abu al-Abbas: how many petitioners were turned away",
         "anguished by your loss, how many shoulders severed."
       ]
     },
     "7": {
-      "sharh": "Those left behind struggle under the grief he has placed upon them. The echo between “shoulders” and “stricken” joins the bodily burden to their bereavement.",
+      "sharh": "Grief weighs on the mourners’ shoulders until they buckle. Manakib, “shoulders”, gives way to nawakib, “stricken”, as if the burden had changed the word itself.",
       "translation": [
         "Alas for Abu al-Abbas: shoulders",
         "struggling beneath your burden are stricken indeed."
       ]
     },
     "8": {
-      "sharh": "He asks the grave to water other graves with its occupant’s generosity. The buried man becomes a rain-laden sky whose gift should still spread beyond himself.",
+      "sharh": "He asks Ja'far’s grave to send rain to all the graves around it. The man buried there was generous enough to be their sky.",
       "translation": [
         "His grave, shower every grave with his generosity;",
         "within you lie a rain-filled sky and clouds."
@@ -89,7 +89,7 @@
       ]
     },
     "13": {
-      "sharh": "He reverses the language of consolation, treating resignation as disloyalty. The consequences of grief that others condemn become, in his argument, worthy of praise.",
+      "sharh": "He would count it a sin to resign himself to Ja'far’s death. However badly others judge the consequences of his grief, he takes them as proof of his loyalty.",
       "translation": [
         "The only sin is bearing your loss patiently;",
         "the outcome others condemn is worthy of praise."
@@ -103,7 +103,7 @@
       ]
     },
     "15": {
-      "sharh": "The friend is so close that the heart calls him its brother. His death leaves no part of it intact: one side gives way and the other sickens. The poem later makes clear that this is chosen kinship.",
+      "sharh": "His heart has lost someone as close as a brother. One side of it gives way and sickness takes the other.",
       "translation": [
         "When the heart’s own brother met his appointed day,",
         "one side collapsed, the other fell sick."
@@ -124,10 +124,10 @@
       ]
     },
     "18": {
-      "sharh": "He offers himself and more of his companions if time will spare the generous man. The imagined bargain values one benefactor above a whole band of mourners.",
+      "sharh": "He asks time to spare Ja'far and take him in his place. If one life is too small a ransom, there are whole bands to draw on.",
       "translation": [
-        "I said, “Leave the generous man to his people;",
-        "here I am: take more, for we are bands.”"
+        "I said, “Leave this generous man to his people.",
+        "Here I am. Take more if you wish. There are whole bands of us.”"
       ]
     },
     "19": {
@@ -145,14 +145,14 @@
       ]
     },
     "21": {
-      "sharh": "He would accept the exchange gladly and remain indebted to death for it. The enemy of the preceding verses would become a benefactor if it spared his friend at that price.",
+      "sharh": "He offers death his hand in the previous verse. If death would take it and spare his friend, that exchange would itself be a “hand”, the Arabic word for a favour he would remember all his life.",
       "translation": [
         "I would surrender gladly and count it",
         "a favour from death while pilgrims still ride to God."
       ]
     },
     "22": {
-      "sharh": "Wherever need approaches him, he presents a cutting edge against it. The sword praises his readiness to act for others, not violence without purpose.",
+      "sharh": "Anyone who came to Ja'far in trouble could count on his help. From whichever side you approached him, the whole sword was a cutting edge.",
       "translation": [
         "A youth like a sword, however you approached him",
         "in trouble: he was all cutting edges."
@@ -173,10 +173,10 @@
       ]
     },
     "25": {
-      "sharh": "He calls himself a brother though they share no blood relationship. Then he corrects the distinction: loyal friendship is itself a form of kinship.",
+      "sharh": "He calls himself a brother and admits that they share no blood tie. Then he takes that qualification back. Their friendship makes them kin.",
       "translation": [
-        "A brother mourns you, though no blood ties bound you;",
-        "indeed, true friends are kin."
+        "A brother weeps for you, though no blood tie bound him to you.",
+        "Yes, friends true to each other are kin."
       ]
     },
     "26": {
@@ -187,7 +187,7 @@
       ]
     },
     "27": {
-      "sharh": "His sole consolation is that no future blow can deserve the name of calamity after this one. He does not expect a harmless world; this death has exhausted his scale of loss.",
+      "sharh": "One thought gives him some relief. After Ja'far’s death, he can imagine no further loss great enough to call a calamity.",
       "translation": [
         "What cools the fires of grief is that I see",
         "a time with no calamities left in it."
@@ -199,7 +199,7 @@
       "word": "النَّوائِبُ",
       "head": "نائِبَة",
       "root": "ن و ب",
-      "meaning": "Calamities that befall someone; here they seem to have been circling towards this death."
+      "meaning": "Calamities that befall a person."
     },
     "1.2.5": {
       "word": "مَذاهِبُ",
@@ -275,7 +275,7 @@
     "6.1.1-3": {
       "word": "فَيا لِأَبي العَبّاسِ",
       "head": "أَبو العَبّاس",
-      "meaning": "Abu al-Abbas: Ja'far ibn Ali al-Hashimi, the man mourned. The phrase is an exclamation of grief, not a reference to his family."
+      "meaning": "Abu al-Abbas, the name by which the poet calls his friend Ja'far. The cry expresses grief at his death."
     },
     "6.1.6": {
       "word": "راغِبٌ",
@@ -298,7 +298,7 @@
       "word": "مَناكِباً",
       "head": "مَنكِب",
       "root": "ن ك ب",
-      "meaning": "Shoulders. The plural takes a poetic nunation here, unlike its usual grammatical treatment."
+      "meaning": "Shoulders."
     },
     "7.2.1": {
       "word": "تَنوءُ",
@@ -321,7 +321,7 @@
     "8.2.2-3": {
       "word": "سَماءٌ ثَرَّةٌ",
       "head": "سَماء ثَرَّة",
-      "meaning": "“An abundant sky”: plentiful rain or a rain-laden cloud. Both editions have th; several machine transcriptions render it as t."
+      "meaning": "Abundant rain. Ja'far’s generosity is imagined as rainfall."
     },
     "9.1.7": {
       "word": "عُلاً",
@@ -338,7 +338,7 @@
     "10.1.1": {
       "word": "أَخاً",
       "head": "أَخ",
-      "meaning": "A brother by affection, not blood. Al-Hajji prints the accusative; al-Malluhi and al-Darwish print the nominative. The isolated transcript and phone trace favour the accusative, while candidate scores alone are inconclusive."
+      "meaning": "A brother by affection. The two editions give the word different case endings, with the same sense."
     },
     "10.2.1": {
       "word": "حِذاراً",
@@ -408,7 +408,7 @@
       "word": "وَأُسقِمَ",
       "head": "أُسقِمَ",
       "root": "س ق م",
-      "meaning": "Was made sick, stricken with illness. The passive is supported by al-Hajji’s vocalisation and the phone trace; “one side” is its subject."
+      "meaning": "Was stricken with illness. It is part of the poet’s heart that sickens."
     },
     "16.1.1": {
       "word": "تَرَشَّفتُ",
@@ -461,7 +461,7 @@
       "word": "يَقضِبَ",
       "head": "قَضَبَ",
       "root": "ق ض ب",
-      "meaning": "Cuts or severs. Both printed texts and the first transcriber support this verb; the other transcriber gives “becomes angry,” while the phone trace supports q."
+      "meaning": "Cuts or severs."
     },
     "21.1.4": {
       "word": "وَتَخِذتُها",
@@ -520,12 +520,12 @@
       "word": "لَم تَحوِهِ",
       "head": "حَوى",
       "root": "ح و ي",
-      "meaning": "No blood relationship joined him to you. The jussive drops the long vowel, although the stretched performance leads the transcribers to write it."
+      "meaning": "No blood tie bound him to you."
     },
     "25.2.3-4": {
       "word": "إِخوانَ الصَّفاءِ",
       "head": "إِخوان الصَّفاء",
-      "meaning": "Friends of sincere affection; not the philosophical group later known by the same name."
+      "meaning": "Friends bound by sincere affection."
     },
     "26.2.4": {
       "word": "وَمُناسِبُ",
@@ -535,5 +535,5 @@
     }
   },
   "title": "Toward this, misfortunes had been circling",
-  "intro": "Dik al-Jinn mourns Ja'far ibn Ali al-Hashimi, Abu al-Abbas, in this complete twenty-seven-bayt elegy. Mazhar al-Hajji, citing al-Aghani, says the poet used to visit Ja'far and his brother Ahmad in Salamiyya. Reflections on time lead to a refusal of consolation and an imagined exchange of the poet’s own hand and heart’s blood for his friend’s life. The close makes friendship a form of kinship and measures all future losses against this one."
+  "intro": "Dik al-Jinn mourns his friend Ja'far ibn Ali al-Hashimi, known as Abu al-Abbas. Mazhar al-Hajji says the poet used to visit Ja'far and his brother Ahmad in Salamiyya. When people remind him that death must come, he answers that he too must weep for the man he calls his brother."
 }

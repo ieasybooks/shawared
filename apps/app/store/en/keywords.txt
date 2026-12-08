@@ -1,1 +1,1 @@
-arabic,poetry,poems,recitation,qasida,diwan,mutanabbi,literature,meter,verse,classical,shawqi
+arabic,poetry,poems,recitation,qasida,diwan,mutanabbi,literature,metre,verse,classical,shawqi

@@ -3,15 +3,15 @@
   "source": {
     "name": "Al-Tabrizi and al-Suli"
   },
-  "title": "She sought refuge in tears, fearing tomorrow’s separation",
-  "intro": "Abu Tammam praises Abu Sa'id Muhammad ibn Yusuf al-Thaghri for his battles against Babak al-Khurrami and his followers in Azerbaijan. A note in al-Tabrizi’s commentary distinguishes the patron from Muhammad ibn Humayd, whose death is avenged in verse ten, while the commentary also records another explanation of the repeated name. The poem moves from parting and the costs of travel through a succession of battlefields, then returns to the poet’s journey and appeal for generosity. Osama al-Nahari recites all fifty-five bayts; the notes distinguish the recording’s readings from the printed variants and identify sounds and place-name vowels that remain uncertain.",
+  "title": "She went out by night seeking refuge in tears, afraid of tomorrow’s parting",
+  "intro": "On the night before the lovers part, her bed feels like thorns. For him there is no way to earn his living without leaving home. The journey takes him to Abu Sa'id Muhammad ibn Yusuf al-Thaghri. Abu Tammam recalls the commander’s encounters with Babak al-Khurrami in the mountains of Azerbaijan before turning to what he hopes to receive from him.",
   "abyat": {
     "1": {
       "translation": [
-        "She sought refuge in tears, fearing tomorrow’s separation;",
-        "Every bed became a thorn bush to her."
+        "She went out by night seeking refuge in tears, afraid of tomorrow’s parting,",
+        "and every bed felt like thorns to her."
       ],
-      "sharh": "She anticipates tomorrow’s parting and seeks relief in tears. The bed becomes a thorn bush because anxiety makes rest painful even before the lovers separate."
+      "sharh": "Tomorrow the lovers must part. Tonight tears give her the only relief she can find, and she can no more rest in bed than on a bed of thorns."
     },
     "2": {
       "translation": [
@@ -36,8 +36,8 @@
     },
     "5": {
       "translation": [
-        "Yet I have never gathered wealth and gained it",
-        "Except by scattering those I love."
+        "Yet never have I gathered a fortune",
+        "without breaking up the company of those I love."
       ],
       "sharh": "Gathering wealth requires leaving his family and beloved behind. The opposition between gathered money and scattered loved ones makes travel’s reward inseparable from its cost."
     },
@@ -74,14 +74,14 @@
         "Muhammad al-Samiti’s sword has stilled",
         "The torment of avenging Muhammad al-Samiti."
       ],
-      "sharh": "The commentary identifies the first Muhammad as ibn Yusuf and the second as ibn Humayd, killed by Babak. It also records a same-person interpretation; the two-commanders reading makes the act of vengeance intelligible."
+      "sharh": "Al-Kharzanji hears two kinsmen in the repeated name. Muhammad ibn Yusuf’s sword relieves the pain of avenging Muhammad ibn Humayd, whom Babak killed. Another explanation takes both names as the patron’s."
     },
     "11": {
       "translation": [
         "Through him God struck Babak and his governors",
         "With a back-breaking blow on every battlefield:"
       ],
-      "sharh": "The commander is presented as the instrument of a divinely favoured victory over Babak’s forces. The sentence carries forward into the next verse’s description of his generosity and courage."
+      "sharh": "In Abu Tammam’s telling, God sends Abu Sa'id against Babak and his governors. The man himself is the blow that breaks an enemy’s back wherever they meet."
     },
     "12": {
       "translation": [
@@ -102,7 +102,7 @@
         "At the Khurramiyya’s Badh, this man",
         "Was no timid weakling, no fleeing coward."
       ],
-      "sharh": "At the stronghold of Badh he remains resolute. Badh is a place name in the Arabic phrase, not a verb meaning that he surpassed or defeated the Khurramiyya."
+      "sharh": "At the Khurramiyya’s stronghold of Badh the commander held his ground. No one saw him lose heart or flee."
     },
     "15": {
       "translation": [
@@ -127,10 +127,10 @@
     },
     "18": {
       "translation": [
-        "If fate is blamed for sparing him,",
-        "It cannot be blamed over his followers."
+        "If fate deserves blame for sparing him,",
+        "no one can blame it where his followers are concerned."
       ],
-      "sharh": "One opponent escapes, but his followers do not. The mock criticism of fate acknowledges the escape while placing it beside the larger defeat."
+      "sharh": "Fate may take the blame for letting Mu'awiya escape. It made no such concession to his followers, who died."
     },
     "19": {
       "translation": [
@@ -176,8 +176,8 @@
     },
     "25": {
       "translation": [
-        "He saw your judgement and your spear strike true,",
-        "With courage wrapped about you, waist and shoulders."
+        "He saw your judgement and your spear strike true in battle.",
+        "You wore courage round your waist and over your shoulders."
       ],
       "sharh": "Courage clothes him completely, while judgement and spear are equally well directed. The paired qualities lead to the next verse’s argument that sound planning needs force behind it."
     },
@@ -207,7 +207,7 @@
         "By my life, you left his heart’s well",
         "A short rope’s reach, an easy watering place for spears."
       ],
-      "sharh": "His once-protected heart becomes water within easy reach of the spears. The image is deliberately figurative: the commentary itself discusses the unusual application of a well-rope to a shallow water hole."
+      "sharh": "Babak’s heart is water near the surface now. The spears can drink there without letting down a long rope. The pool can also suggest the dark centre of his heart, where the blood collects."
     },
     "30": {
       "translation": [
@@ -270,7 +270,7 @@
         "O night, had I been in your place after that,",
         "Never would I have slept an anxious sleep."
       ],
-      "sharh": "The personified night should be reassured by the victory it has witnessed. The commentary also allows the wording to refer to a night whose people lose sleep; either way the achievement removes the cause of anxious wakefulness."
+      "sharh": "Had he been that night, the victory would have put his mind at rest. The sleep he imagines for the night can also belong to the people who once lay awake through it."
     },
     "39": {
       "translation": [
@@ -288,10 +288,10 @@
     },
     "41": {
       "translation": [
-        "The different singers have abundant beauties;",
-        "Yet the winner’s reeds belong to Ma'bad alone."
+        "Singers of every kind have excellences to spare,",
+        "but only Ma'bad takes the prize."
       ],
-      "sharh": "Many singers may excel, but one receives the prize for precedence. Ma'bad supplies an analogy for recognised mastery, rather than an unrelated digression about music."
+      "sharh": "Other singers have gifts of their own. Asked which one takes the prize, he names Ma'bad. That is where he places Abu Sa'id among commanders."
     },
     "42": {
       "translation": [
@@ -389,7 +389,7 @@
         "Let others hope for kindness from a distant stranger;",
         "In hardship my hand has relied upon my own hand."
       ],
-      "sharh": "The patron’s hand is as dependable as the poet’s own. The commentary allows both confidence and their shared Tai ancestry to explain the closing rejection of dependence on a stranger."
+      "sharh": "In trouble he can rely on Abu Sa'id’s hand as surely as on his own. Both men also belong to Tayyi', so a kinsman’s helping hand can count as his own."
     }
   },
   "words": {
@@ -397,7 +397,7 @@
       "word": "سَرَت",
       "head": "سَرى",
       "root": "س ر ي",
-      "meaning": "Travelled by night. Al-Tabrizi prints this reading; al-Suli’s main text has ghadat, “went out in the morning”. The recording supports sarat."
+      "meaning": "Went by night. Al-Suli’s reading has her go out in the morning."
     },
     "1.1.2": {
       "word": "تَستَجيرُ",
@@ -408,7 +408,7 @@
     "1.1.5": {
       "word": "نَوى",
       "root": "ن و ي",
-      "meaning": "Separation, distance from a loved one. Automatic transcripts merge this word with its neighbours; the phonetic trace preserves its n and w, and both editions and the studio card print it."
+      "meaning": "Separation or distance from someone dear."
     },
     "1.2.2": {
       "word": "قَتاداً",
@@ -526,7 +526,7 @@
     "10.1.4-5": {
       "word": "الصّامِتِيِّ مُحَمَّدٍ",
       "head": "مُحَمَّد الصّامِتِيّ",
-      "meaning": "Muhammad ibn Yusuf, Abu Sa'id al-Thaghri, the patron, in al-Khwarazmi’s identification quoted by al-Tabrizi’s editor. Al-Samiti refers to an ancestor named al-Samit."
+      "meaning": "Muhammad ibn Yusuf al-Thaghri, the patron. Al-Samiti is a family name from his ancestor al-Samit."
     },
     "10.2.1": {
       "word": "تَباريحَ",
@@ -611,7 +611,7 @@
     },
     "15.1.1-2": {
       "word": "قَفا سَندَبايا",
-      "meaning": "“Behind Sandabaya”: behind a place near Badh in Azerbaijan. Yaqut gives Sindabaya with initial i; the card and performance favour a. It is not the name of a pursued commander."
+      "meaning": "Behind Sandabaya, a place near Badh. Yaqut gives the name as Sindabaya, with an initial i."
     },
     "15.1.4": {
       "word": "مُشيحَةٌ",
@@ -623,13 +623,13 @@
       "word": "تُهَدّى",
       "head": "هَدّى",
       "root": "ه د ي",
-      "meaning": "Guided or directed: the spears are guided to their target, then find it. Initial u follows the studio card and phonetic evidence; both editions give active tahadda, “seeks its way”."
+      "meaning": "Are guided towards their mark. In the other reading the spears seek their own way. The first vowel is indistinct."
     },
     "15.2.4-5": {
       "word": "الخَفِيِّ فَتَهتَدي",
       "head": "الخَفِيّ",
       "root": "خ ف ي",
-      "meaning": "Hidden. The following f begins “and finds its way”; it is not a final f making the adjective “light”, as the automatic transcripts suggest."
+      "meaning": "The soul is hidden inside the body. It is the spears that then find their way to it."
     },
     "16.1.1": {
       "word": "عَدا",
@@ -661,7 +661,7 @@
       "word": "حَرَّرتَ",
       "head": "حَرَّر",
       "root": "ح ر ر",
-      "meaning": "Brought the heat of battle, almost killing the opponent. The studio card doubles the r, which the performance plausibly supports; the commentaries print the ungeminated verb of becoming hot, opposed to cooling."
+      "meaning": "You brought the heat of battle. The commentaries give a form meaning “you grew hot”. The doubling of the r is uncertain here."
     },
     "18.1.3": {
       "word": "المِقدارُ",
@@ -708,7 +708,7 @@
       "word": "بِصَبرِكَ",
       "head": "صَبر",
       "root": "ص ب ر",
-      "meaning": "Steadfastness in battle. Some transcripts give “with your chest”, but the second complete-bayt decode recovers “with your endurance”, as in both editions. The isolated consonant remains unclear in the phonetic trace."
+      "meaning": "Through your steadfastness. “With your breast” is also possible to hear. Both editions give endurance."
     },
     "20.2.3-4": {
       "word": "الأَتحَمِيِّ المُعَضَّدِ",
@@ -775,7 +775,7 @@
       "word": "تَأَزَّرُ بِالإِقدامِ",
       "head": "تَأَزَّر بِالإِقدام",
       "root": "أ ز ر",
-      "meaning": "“Wrapped himself in courage”: boldness becomes a garment around the waist. A printed variant has “feet”, but both complete-bayt decoders support “courage”."
+      "meaning": "You wear courage like a waist-wrap. In another reading you are clothed in the decrees of fate."
     },
     "26.1.2": {
       "word": "يُجَلّي",
@@ -829,7 +829,7 @@
       "word": "حِسيَ",
       "head": "حِسي",
       "root": "ح س ي",
-      "meaning": "A shallow water hole. Its accessible water figures the enemy’s exposed heart; al-Tabrizi discusses the unusual application of a well-rope to this shallow source."
+      "meaning": "Water held in sand by a firm layer underneath, close enough to reach easily."
     },
     "29.2.2": {
       "word": "رِشاءٍ",
@@ -846,7 +846,7 @@
     "31.1.1-2": {
       "word": "وَلِلكَذَجِ العُليا",
       "head": "الكَذَج العُليا",
-      "meaning": "Upper Kadhaj: a place name, connected by the commentary with a Persian word for an inhabited house. Decoders give varying consonants and syllables; the edition retains the dh of both books and the card, though the precise performed consonant remains uncertain."
+      "meaning": "Upper Kadhaj, a place whose name al-Tabrizi connects with a Persian word for an inhabited house. The dh and d sounds are hard to distinguish here."
     },
     "31.1.3": {
       "word": "سَمَت",
@@ -903,12 +903,12 @@
     "34.1.3": {
       "word": "أَبرِشتويمَ",
       "head": "أَبرِشتويم",
-      "meaning": "Abrishtawim: a mountain near Badh and Muqan in Azerbaijan, used as a refuge by Babak. The card and probable performance favour i after r; Yaqut explicitly gives Abrashtawim. The middle syllable’s length remains uncertain."
+      "meaning": "A mountain where Babak took refuge. Yaqut gives Abrashtawim, with a after the r. The name here has i. The vowel length in the middle is uncertain."
     },
     "34.1.4": {
       "word": "وَدَروذٍ",
       "head": "دَروذ",
-      "meaning": "Darudh: a place in the Azerbaijan theatre of war in Yaqut’s interpretation of this verse; he also records a location among Sulaym. The recording supports initial a and a genitive ending; Yaqut gives a different internal vocalisation, Darwadh."
+      "meaning": "Darudh. Yaqut uses this verse to place it in Azerbaijan and spells it Darwadh. He also records a valley of the same name among the Sulaym."
     },
     "35.1.3": {
       "word": "المُرهَفاتُ",
@@ -938,13 +938,13 @@
       "word": "مُجحِدِ",
       "head": "مُجحِد",
       "root": "ج ح د",
-      "meaning": "Ungiving or poor in resources; a time when endurance is scarce. Decoders give “exhausting”, and the h-like consonant remains unclear; both editions and the card support this rarer word."
+      "meaning": "Stinting, here of a time that offers little endurance. The consonant is hard to distinguish from that in mujhid, “exhausting”."
     },
     "37.1.2": {
       "word": "جَولَةً",
       "head": "جَولَة",
       "root": "ج و ل",
-      "meaning": "A turn or clash of battle, addressed with an accusative indefinite ending. Al-Suli’s main text has dawla, “turn of fortune”; the recording supports jawla."
+      "meaning": "A clash, the rush and recoil of fighting. Al-Suli reads “a turn of fortune”."
     },
     "37.1.5": {
       "word": "وَقارَهُ",
@@ -1005,7 +1005,7 @@
       "word": "هَزَزتَ",
       "head": "هَزّ",
       "root": "ه ز ز",
-      "meaning": "Brandished or shook a sword ready to strike. The initial h is weak enough for the decoders to give “azazta”; the comparison is inconclusive. The edition retains the reading of both books and the card."
+      "meaning": "You brandished the sword. The opening h is faint."
     },
     "45.2.1": {
       "word": "تُجَذُّ",
@@ -1098,7 +1098,7 @@
       "word": "وَشومُها",
       "head": "شوم",
       "root": "ش و م",
-      "meaning": "Dark camels. A variant has shim, “spotted camels”; the scores are close, but both complete-bayt transcripts and the card support shum."
+      "meaning": "Dark camels. Another reading gives camels with spots on their coats."
     },
     "50.2.3": {
       "word": "نَشزٍ",

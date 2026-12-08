@@ -56,3 +56,11 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 52.1 · 290.88 s | «جفوه» → «جفوتكم» | Cohere, Audar recover the edited words. |
 | 52.2 · 293.30 s | «السلامي» → «السلامه» | Cohere gives «اكلت منا السلامه والقصر». Retained «أَكَلَت مِنّا السُّلامى وَالقُصَر». |
 | 53.1 · 296.38 s | «كارض» → «كارط» | Audar recovers the edited words. |
+
+### Bilingual review, verses 1–54
+
+Ibn Ashur III, p. 292 sets the delayed subject «عقبة» after the promise of plenty and explains «الجار هنا بمعنى المجير». On p. 293, «صدّني» similarly leads to «عقبة» after the break. «فتأبّيتُ» reports his resistance in the first person. At 48–49 «مَن يعطيك ... شكر / ما يرى» moves from “I am one who” into the description of that loyal man. At 53 restore the scout’s hope of finding pasture.
+
+[Scan n297](https://archive.org/details/diwan-ibn-bord_3/page/n297/mode/1up) · [Scan n298](https://archive.org/details/diwan-ibn-bord_3/page/n298/mode/1up) · [Scan n299](https://archive.org/details/diwan-ibn-bord_3/page/n299/mode/1up) · [Scan n300](https://archive.org/details/diwan-ibn-bord_3/page/n300/mode/1up) · [Scan n301](https://archive.org/details/diwan-ibn-bord_3/page/n301/mode/1up) · [Scan n302](https://archive.org/details/diwan-ibn-bord_3/page/n302/mode/1up) · [Al-Tha’alibi, pp. 88–89](https://shamela.ws/book/25011/83)
+
+At 20 Ibn Ashur III, p. 292 n. 3 calls Uqba «فاعل رقع». The parenthesis keeps the encouragement addressed to the listener while Uqba remains the man who mends. [p. 292](https://archive.org/details/diwan-ibn-bord_3/page/n299/mode/1up)

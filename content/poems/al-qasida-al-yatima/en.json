@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "The Orphan Ode",
-  "intro": "Known as the Orphan Ode, this poem has been attributed to Duqala al-Manbiji, Dhu al-Rumma, Abu al-Shis and others; al-Maymani quotes Ibn Khayr’s catalogue on its competing transmissions. Its catalogue credit here follows Osama al-Nahari’s recording and Abd Allah al-Juburi’s inclusion of it in Abu al-Shis’s diwan, without treating that authorship as settled. Deserted dwellings and the description of Da'd lead into rejected love, then a defence of chastity, generosity and independence, before the closing acknowledgement of death. The recording contains 55 of al-Juburi’s 66 verses, omitting one continuous descriptive passage; al-Munajjid’s 60-verse recension differs in both wording and order.",
+  "intro": "The speaker stops at Da'd’s deserted camp to ask after its people. After describing her he asks for a meeting, or at least a promise. Then he tells her who he is, recalling a stranger he once took in for a whole winter. Early accounts name Duqala al-Manbiji and Dhu al-Rumma among the possible poets. Abu al-Shis is another attribution. Osama al-Nahari recites it under his name, in fifty-five of the sixty-six verses collected by al-Juburi.",
   "abyat": {
     "1": {
       "sharh": "He addresses the deserted campsite as though it could answer for the people who have left. The two questions expose the silence that separates him from them.",
@@ -49,7 +49,7 @@
       ]
     },
     "7": {
-      "sharh": "Rain weaves the new vegetation into cloth. The recorded “its slow movement” gives a less familiar weaving image than the loom-thread reading in another edition; the word note preserves that distinction.",
+      "sharh": "Rain weaves the earth a garment of flowers. Some threads hang loose, and its slower movement seems to tie knots. In another version, a band of decoration runs across the cloth.",
       "translation": [
         "At dawn flowing rain lays out its weave,",
         "loose in its loops, its slow fall tying knots."
@@ -63,21 +63,21 @@
       ]
     },
     "9": {
-      "sharh": "The recording turns the tears into pearls before comparing them to a scattering necklace. The editions give a different vowel, describing the flow of tears rather than naming them pearls.",
+      "sharh": "He sees pearls rolling down his cheek, as though a necklace had broken. In another reading the first half gives the rush of tears, and the beads only appear in the second.",
       "translation": [
         "Pearls of tears hurry from their channels down",
         "my cheek, like a necklace scattering its beads."
       ]
     },
     "10": {
-      "sharh": "The tears also resemble water splashing from a waterskin as its carrier runs. The edited term restores the vessel required by the image; the note records the different word in the performance and al-Juburi’s text.",
+      "sharh": "The tears that fell like beads now splash like water spilling from a waterskin as the hired man carrying it runs.",
       "translation": [
         "Or water splashing from a waterskin’s mouth,",
         "as a hired man runs with its load."
       ]
     },
     "11": {
-      "sharh": "A bite-scarred wild ass stands among its herd until the need for water sets them moving. The recorded verb may describe their protection of it, but its sense is less certain than the other recension’s explicit reference to living on moist herbage without drinking.",
+      "sharh": "A bite-scarred wild ass stands among a herd that may be sheltering him. When it is time to drink they race for water. In another version the herd has been getting by on moist plants until then.",
       "translation": [
         "And a bite-scarred wild ass among its sheltering herd,",
         "until the water-call rouses their race."
@@ -249,7 +249,7 @@
         "See my two worn garments: between them",
         "a man whose levity is overcome by earnestness."
       ],
-      "sharh": "His shabby clothes conceal an earnest man, whose appearance does not reveal his worth. The recorded vowel permits the contrast between levity and seriousness; Ibn Musafir’s commentary instead understands bodily wasting, under a different vowel."
+      "sharh": "He asks her to look at the man inside the two shabby garments. Earnestness has driven out his taste for play. Ibn Musafir reads the word for play differently and sees a man grown thin."
     },
     "36": {
       "sharh": "A rusty sword may still cut, and its blade, not its scabbard, strikes. His shabby exterior should be judged by the same distinction between function and display.",
@@ -280,10 +280,10 @@
       ]
     },
     "40": {
-      "sharh": "He remains chaste when supervision disappears and desire could be satisfied. Restraint has value because opportunity exists.",
+      "sharh": "The watcher’s attention has wandered and he can reach his beloved as easily as a traveller can reach an open watering place. He cites it as a time when he chose restraint.",
       "translation": [
         "I wear chastity as a cloak, though",
-        "the watcher sleeps and the watering-place lies open."
+        "the watcher looks away and the watering place lies open."
       ]
     },
     "41": {
@@ -294,7 +294,7 @@
       ]
     },
     "42": {
-      "sharh": "He refuses to let greed hand him over to humiliation and likens himself to unyielding stone. The editions read “chip me,” making the pickaxe metaphor more direct; the recording’s verb is retained.",
+      "sharh": "Greed takes a pickaxe to him and finds solid rock. It cannot deliver him into disgrace. In another reading it cannot even chip the rock.",
       "translation": [
         "What keeps desires from betraying me is this:",
         "I am hard rock beneath their pickaxe."
@@ -340,7 +340,7 @@
         "Be measured when you seek your livelihood:",
         "effort will sustain you, not good fortune."
       ],
-      "sharh": "The reciter’s vowels put effort before fortune, as does his displayed card. Both printed editions reverse the two vowels and therefore the claim, making fortune prevail over effort; the translation follows the performed version, whose advice is to work without losing dignity."
+      "sharh": "He urges the listener to seek what he needs with dignity and count on his own effort. One vowel separates jidd, effort, from jadd, luck. Ibn Musafir’s version reads jadd and kadd. He explains them as seeking what one needs and toiling to earn it."
     },
     "49": {
       "sharh": "Relief is the first duty to someone who asks. If material help is impossible, a gracious response still preserves that person’s dignity.",
@@ -448,7 +448,7 @@
     },
     "4.1.1": {
       "word": "وَتُلِثُّ",
-      "meaning": "Persisted or stayed: the rain repeatedly visits the site. Both editions have this verb; the clip transcribers confuse its consonants.",
+      "meaning": "Linger or persist. The rain clouds stay over the abandoned camp.",
       "head": "أَلَثَّ",
       "root": "ل ث ث"
     },
@@ -528,7 +528,7 @@
     },
     "7.2.3": {
       "word": "وَوَئيدُهُ",
-      "meaning": "Slow or heavy-moving. The recording and al-Juburi have this word; al-Munajjid has the loom-thread term nir. The exact force of the recorded weaving image remains uncertain.",
+      "meaning": "Its slower movement, apparently the rain’s, though its part in making the knots is uncertain. Another reading gives the patterned band woven across a cloth.",
       "head": "وَئيد",
       "root": "و أ د"
     },
@@ -552,7 +552,7 @@
     },
     "9.1.2": {
       "word": "دُرَرُ",
-      "meaning": "A pearl. The performed vowel makes the tears pearls; both editions instead vowel the word as the flow of tears.",
+      "meaning": "Pearls, here the drops of his tears. Al-Munajjid reads dirar, tears pouring out.",
       "head": "دُرَّة",
       "root": "د ر ر"
     },
@@ -576,7 +576,7 @@
     },
     "10.1.4": {
       "word": "الشَّعيبِ",
-      "meaning": "A large waterskin made from two hides. The reciter says al-asib, also printed by al-Juburi. Al-Munajjid and Ibn Musafir’s commentary supply the vessel required by its mouth and water in the image.",
+      "meaning": "A large waterskin. Its spout is where the water splashes out. The recitation and al-Juburi’s main text give al-asib.",
       "head": "شَعيب",
       "root": "ش ع ب"
     },
@@ -600,7 +600,7 @@
     },
     "11.1.4": {
       "word": "خَفَرَت",
-      "meaning": "Guarded or protected, perhaps describing the herd’s shelter. The recording agrees with al-Juburi. Al-Munajjid reads “subsisted on moist herbage without water”; the performed verb’s precise sense is less secure.",
+      "meaning": "May mean that the herd guarded the wild ass. Al-Munajjid’s reading means they had found enough moisture in the grass to go without drinking.",
       "head": "خَفَرَ",
       "root": "خ ف ر"
     },
@@ -956,7 +956,7 @@
     },
     "35.2.3": {
       "word": "بِهَزلِهِ",
-      "meaning": "Wasting or thinness in Ibn Musafir’s explanation, where the noun has u. The recording favours a; that vowel also allows the familiar contrast between jest and seriousness. The sound alone does not settle the interpretation.",
+      "meaning": "Hazl is play or levity, set against earnestness. Ibn Musafir explains huzl as physical weakness and thinness.",
       "head": "هَزل",
       "root": "ه ز ل"
     },
@@ -1021,7 +1021,7 @@
     },
     "42.1.4": {
       "word": "تُسلِمَني",
-      "meaning": "Handed over or abandoned to harm, following the recording. Both editions have “chip or diminish me,” which more directly continues the rock-and-pickaxe image.",
+      "meaning": "Hand me over to disgrace. Both editions read “chip me”, as a pickaxe might chip a stone.",
       "head": "أَسلَمَ",
       "root": "س ل م"
     },
@@ -1082,13 +1082,13 @@
     },
     "48.2.1": {
       "word": "فَالجِدُّ",
-      "meaning": "Earnest effort, with i, as shown on the reciter’s card and supported by the sound. Al-Juburi and al-Munajjid have a here, meaning fortune, and reverse the recording’s two meanings.",
+      "meaning": "Jidd, earnest effort in pursuit of what one needs.",
       "head": "الجِدّ",
       "root": "ج د د"
     },
     "48.2.5": {
       "word": "الجَدُّ",
-      "meaning": "Fortune or good luck, with a, following the reciter. Both editions have i, meaning effort. The note distinguishes the performed claim from the printed one.",
+      "meaning": "Jadd, good fortune. Ibn Musafir reads kadd, toil.",
       "head": "الجَدّ",
       "root": "ج د د"
     },
@@ -1180,7 +1180,7 @@
     },
     "55.2.1": {
       "word": "أودي",
-      "meaning": "Perished; the form here is first-person present, “I perish,” completing the preceding question about wounds or illness.",
+      "meaning": "I perish. It completes his question about dying of wounds or wasting illness.",
       "head": "أَودى",
       "root": "و د ي"
     },

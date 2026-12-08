@@ -1,4 +1,4 @@
-import { ERAS, type Catalog, type Era, type PersonBundle, type PersonKind } from "@shawared/contracts";
+import { canonicalPoetId, ERAS, type Catalog, type Era, type PersonBundle, type PersonKind } from "@shawared/contracts";
 import { space } from "@shawared/design";
 import { useMemo, useState } from "react";
 import { Linking, StyleSheet, Text, View } from "react-native";
@@ -110,7 +110,8 @@ export function PersonScreen({
 }) {
   const catalog = useCatalog(initial?.catalog);
   const { palette, lang, start } = useSettings();
-  const person = usePerson(kind, id, lang, initial?.person);
+  const profileId = kind === "poets" ? canonicalPoetId(id) : id;
+  const person = usePerson(kind, profileId, lang, initial?.person);
   const type = useType();
   const poems = useMemo(() => {
     if (!catalog.data || !person.data) return [];
@@ -141,7 +142,7 @@ export function PersonScreen({
             )}
           </DetailFacts>
           <View style={styles.links}>
-            <FavouriteChip kind={kind} id={id} />
+            <FavouriteChip kind={kind} id={profileId} />
             {youtube && (
               <Chip icon="link" onPress={() => Linking.openURL(youtube)}>
                 {t(lang, "youtube")}

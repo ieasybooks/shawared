@@ -74,3 +74,9 @@ The narrow verifier flags nineteen halves with the original cue endings and twen
 | 35.2 | الماذه | The widened clip substitutes «الماضي» and distorts «سربال». «الماذيّ» is the mailed armour from which a shirt might be made. |
 | 43.1 | كل هموم | Widened Audar restores «ساد الناس كلهم». The pronoun gathers all people into the counterfactual. |
 | 46.2 | أشغاله | Widened Audar restores «أشغال». Al-Wahidi and al-Barquqi end on the unpossessed plural after «فضول العيش». |
+
+## Notes on the explanations
+
+Al-Wahidi glosses the young woman at 3 as «القليلة التصرف» and identifies speech as the return she can make for a kindness. At 13 the comparison introduced by “like” threatens to give Fatik an equal. [Al-Wahidi, p. 349](https://shamela.ws/book/754/349) · [Al-Wahidi, p. 350](https://shamela.ws/book/754/350).
+
+At 34 the three consonants of «حمد» are followed by the claim «ليس لغيره منه جزء». Giving the word as well as the letters lets an English reader hear the boast. [Al-Wahidi, p. 352](https://shamela.ws/book/754/352).

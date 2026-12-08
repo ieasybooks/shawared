@@ -4,7 +4,7 @@
     "name": "Shawared commentary"
   },
   "title": "Dhat al-Asabi' has vanished, and al-Jiwa",
-  "intro": "Ibn Hisham places the poem among the accounts of the conquest of Mecca, while the commentaries also report that Hassan joined an earlier love-and-wine prelude to his later defence of Muhammad. Deserted homes and Sha'tha’s dream-image give way to horses, a threat of combat, and an answer to Abu Sufyan ibn al-Harith. Al-Suhayli rejects the apple-comparison bayt as an addition, though al-Barquqi prints it and this recording includes it. Osama al-Nahari performs thirty-one of al-Barquqi’s thirty-two bayts, omitting one and changing the position and wording of several others.",
+  "intro": "Ibn Hisham includes this poem in his account of the conquest of Mecca. Al-Barquqi reports Mus'ab al-Zubayri’s account that Hassan began it before Islam and finished it later. The empty camps and Sha'tha’s dream visit give way to horses on the road to Mecca. Then Hassan turns to Abu Sufyan ibn al-Harith, who has attacked Muhammad in verse, and answers him in kind.",
   "abyat": {
     "1": {
       "translation": [
@@ -25,7 +25,7 @@
         "They once were never without company,",
         "with herds and sheep among their meadows."
       ],
-      "sharh": "The remembered life counters the preceding emptiness. Animals spread through open pasture give the lost settlement both movement and prosperity."
+      "sharh": "The meadows he now finds empty once held people and grazing animals. In those days there was always company."
     },
     "4": {
       "translation": [
@@ -53,21 +53,21 @@
         "lay upon her teeth—or the fresh taste",
         "of apples bent down for the gathering."
       ],
-      "sharh": "This completes the previous comparison with the taste of her mouth. Al-Barquqi prints the bayt, but al-Suhayli rejects its attribution to Hassan on stylistic grounds; the recorded verse is retained with that dispute explicit."
+      "sharh": "On Sha'tha's teeth he imagines the taste of the sweet wine, or of fresh apples on a branch bent down for picking. Al-Barquqi includes this verse. Al-Suhayli thought it sounded so unlike Hassan that someone else must have written it."
     },
     "8": {
       "translation": [
         "If ever other drinks are named,",
         "let them be ransom for this fine wine."
       ],
-      "sharh": "The ransom formula puts every other drink below the wine being praised. The poem’s traditional account distinguishes this opening from the later Islamic polemic."
+      "sharh": "He values the wine so highly that he would give up every other drink for its sake."
     },
     "9": {
       "translation": [
         "We lay the blame on it when we incur blame,",
         "whenever blows or insults break out."
       ],
-      "sharh": "The drinkers make wine their excuse for behaviour that deserves reproach. The line describes that evasion of responsibility, rather than making their conduct blameless."
+      "sharh": "When the drinkers come to blows or trade insults, they blame the wine."
     },
     "10": {
       "translation": [
@@ -88,14 +88,14 @@
         "They keep pace with the spearheads, inclining towards them,",
         "while thirsty lances ride above their shoulders."
       ],
-      "sharh": "The horses move with the riders’ weapons. “Thirsty” gives the lances an appetite for blood, a conventional martial personification."
+      "sharh": "The horses tip their heads and run as though racing the spearpoints above their shoulders. Hassan imagines the lances themselves thirsting for blood."
     },
     "13": {
       "translation": [
         "Our steeds keep streaming swiftly forward;",
         "women strike them back with their head-coverings."
       ],
-      "sharh": "The commentators take the women’s gesture as an attempt to turn back the horses. Al-Khalil’s reported alternative changes the verb to shaking dust off them; that is a different transmitted image."
+      "sharh": "The horses surge forward. The women strike their faces with their headscarves to turn them back."
     },
     "14": {
       "translation": [
@@ -186,7 +186,7 @@
         "Those among you who satirise God’s Messenger,",
         "or praise and support him, are alike."
       ],
-      "sharh": "On the recorded opening fa-man, al-Barquqi reads this as dismissing what the opponents offer, whether insult or praise. Ibn Hisham’s a-man makes it a rhetorical question asserting the opposite distinction; the translation follows the performed wording."
+      "sharh": "Hassan tells his opponents that the Messenger has no need of their praise or help, and their insults cannot hurt him. In Ibn Hisham’s version he asks how anyone who insults the Messenger can be the equal of someone who defends him."
     },
     "27": {
       "translation": [
@@ -200,7 +200,7 @@
         "If Banu Lu'ayy should catch Judhayma,",
         "their killing would bring relief."
       ],
-      "sharh": "The commentary makes Banu Lu'ayy the pursuers and Judhayma their object. “Healing” expresses the speaker’s revenge rhetoric within this tribal conflict."
+      "sharh": "Hassan threatens Judhayma and pictures revenge as a cure for the bitterness felt by Banu Lu'ayy."
     },
     "29": {
       "translation": [
@@ -214,7 +214,7 @@
         "Al-Harith ibn Abi Dirar’s alliance,",
         "and Qurayza’s alliance, stand apart from us."
       ],
-      "sharh": "The repeated hilf means an alliance or covenant, not an oath uttered here. The line names historical groupings within the speaker’s conflict, rather than making a general claim about later communities."
+      "sharh": "Hassan declares that his people have no bond with either al-Harith ibn Abi Dirar’s allies or those of Qurayza."
     },
     "31": {
       "translation": [
@@ -360,7 +360,7 @@
     "7.2.3-4": {
       "word": "هَصَرَهُ اِجتِناءُ",
       "head": "هَصَرَهُ اِجتِناء",
-      "meaning": "“Picking bent it down”: from bending a branch to gather fruit. Al-Suhayli rejects this bayt’s attribution to Hassan, though al-Barquqi and the recording include it."
+      "meaning": "“Picking bent it down.” The picker bends the branch to reach the apples."
     },
     "8.1.3": {
       "word": "الأَشرِباتُ",
@@ -435,7 +435,7 @@
       "word": "مُصغِياتٍ",
       "head": "مُصغِيَة",
       "root": "ص غ و",
-      "meaning": "Inclining towards the lances with their riders’ movement."
+      "meaning": "Tilting their heads as if listening."
     },
     "12.2.3": {
       "word": "الأَسَلُ",
@@ -459,7 +459,7 @@
       "word": "تُلَطِّمُهُنَّ",
       "head": "لَطَّمَ",
       "root": "ل ط م",
-      "meaning": "Strike them back. A transmitted alternative, yatlimuhunna, is explained as shaking dust off them, giving a different image."
+      "meaning": "Strike the horses in the face. Al-Khalil gives a different verb for a motion like patting the ash off a loaf baked in embers."
     },
     "13.2.2": {
       "word": "بِالخُمُرِ",
@@ -613,7 +613,7 @@
     "26.1.1": {
       "word": "فَمَن",
       "head": "فَمَن",
-      "meaning": "The full transcriptions, widened clip and al-Barquqi support fa-man, though the initial consonant remains acoustically uncertain. It makes a dismissive statement about opponents’ praise and abuse. Ibn Hisham’s a-man instead asks a rhetorical question denying their equality."
+      "meaning": "Al-Barquqi’s fa-man introduces a statement. Ibn Hisham’s a-man turns it into a question. The opening sound is hard to distinguish in the recitation."
     },
     "27.1.4": {
       "word": "وَعِرضي",
@@ -636,7 +636,7 @@
     "28.1.3-4": {
       "word": "بَنو لُؤَيٍّ",
       "head": "بَنو لُؤَيّ",
-      "meaning": "Banu Lu'ayy: a Qurayshi lineage. Al-Barquqi identifies them as the subject catching Judhayma, the object."
+      "meaning": "Banu Lu'ayy, a lineage of Quraysh. They are the ones Hassan expects to catch Judhayma."
     },
     "28.2.1": {
       "word": "جَذيمَةَ",

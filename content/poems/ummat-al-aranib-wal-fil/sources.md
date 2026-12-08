@@ -43,3 +43,9 @@ The verifier transcribed 48 performed halves separately with Cohere. Its final r
 | 20.1 | 454.65–457.63 | «فاستصوبوا ما قاله واستحسنوا» / «فاستصوبوا ما قاله واستحسنوا» | The short recognisers divide «مقاله» into «ما قاله». The full chapter, the card at 456 seconds and both editions have the noun. The syllables of مَقالَهُ fit the foot. A separate long mā before qāla would give a different quantity in the same position. The two tokenisations have different word counts, so no candidate-length score is informative. |
 
 The separate edge report records 16.1 starts with «و». The line begins «وانتدب». The clip transcriber also writes the initial conjunction as a separate particle. The third speaker’s entrance on the 432-second card has one conjunction.
+
+### Reading the poem
+
+Dar al-Awda IV, p. 142 distinguishes the first convener, «نادى بهم يا معشر الأرانب», from the three chosen speakers. The first would leave the land and the second would pay the fox «اثنين جزاء خدمته». On p. 143 the third asks for second place, «إن محلي للمحل الثاني», then quotes the convener’s words. The exchanges are told one turn at a time so the last speaker can deliver his own ending.
+
+[Beirut IV, p. 142](https://archive.org/details/BBib-Alex-02915/page/n337/mode/1up) · [P. 143](https://archive.org/details/BBib-Alex-02915/page/n338/mode/1up)

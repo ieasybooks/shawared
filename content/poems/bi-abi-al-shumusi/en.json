@@ -3,13 +3,13 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "My Father for Those Suns Inclining towards Their Setting",
-  "intro": "Al-Wahidi presents this ode as praise of Ali ibn Mansur al-Hajib, and Mu'jiz Ahmad also identifies its description of his army. Departing women appear as setting suns before the poem turns from loneliness and poverty to hopes of the patron's generosity. The army fills the landscape, while moonlight, the sea and sunlight become successive images for gifts reaching near and far. Osama al-Nahari performs all forty verses, with several differences of wording explained in the notes.",
+  "title": "I Would Give My Father for Those Setting Suns",
+  "intro": "At parting, the women recede from al-Mutanabbi’s sight like setting suns. Later he finds himself travelling on foot with nothing to “ride” but the black leather under his feet. He brings his plight to Ali ibn Mansur al-Hajib. When the sun reappears in the praise of Ali, it shines on people in the east and the west, as his gifts do.",
   "abyat": {
     "1": {
       "sharh": "He would ransom the departing women with his father. They are suns setting out of his sight, their silk clothing adding splendour to the farewell.",
       "translation": [
-        "My father for those suns inclining towards their setting,",
+        "I would give my father for those suns about to set,",
         "clothed in robes of silk."
       ]
     },
@@ -77,10 +77,10 @@
       ]
     },
     "11": {
-      "sharh": "Instead of riding camels, he receives black leather footwear. Calling himself a rider while he walks turns his poverty into a deliberately absurd travel scene.",
+      "sharh": "The leather under his foot is the only mount he can get. He can call himself a rider and still have to walk every step.",
       "translation": [
-        "Instead of fine camels, I was given something black",
-        "of leather: I went on foot, yet mounted."
+        "Instead of fine riding camels, I was given a black boot",
+        "of leather. Off I went, riding on foot."
       ]
     },
     "12": {
@@ -449,7 +449,7 @@
       "word": "أَظمَتني",
       "head": "أَظمَأَ",
       "root": "ظ م أ",
-      "meaning": "Made me thirsty; a shortened form of azma'atni. The thirst is deprivation of relief and fulfilment. Transcriptions confuse the consonant with d; the sound remains inconclusive, so the explained reading of both commentaries is retained."
+      "meaning": "Made me thirsty. The poet asks the world for something to drink and gets a downpour of misfortune."
     },
     "10.2.1": {
       "word": "مُستَسقِياً",
@@ -461,7 +461,7 @@
       "word": "وَحُبيتُ",
       "head": "حَبا",
       "root": "ح ب و",
-      "meaning": "Was given. The recording and scanned page have b; the digital al-Wahidi's “was greeted” is a transcription error."
+      "meaning": "I was given something as a gift."
     },
     "11.1.3-4": {
       "word": "خوصِ الرِّكابِ",

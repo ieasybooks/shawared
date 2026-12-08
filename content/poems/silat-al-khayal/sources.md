@@ -34,3 +34,11 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 19.1 · 245.14 s | «كيف الوثوق بذمه من صاحب» → «لفضيله الدكتور محمد راتب النابلسي» | Wider clip recovers the edited half. |
 
 Single-word edge detections in the isolated clips were 1.1 starts with «والقومه». The timeline uses the continuous recording for these boundaries.
+
+### Reading the poem
+
+Diwan p. 35 heads the text «قال في النسيب». Its opening «صلة الخيال على البعاد لقاء» comes before the performed «يا هاجري من غير ذنب». The second glance is a sister to the first, «فامنن عليّ بأختها». At the foot of p. 36 the speaker’s tests of friendship end «فالسعي في طلب الصديق هباء». This is the conclusion of a disappointed speaker.
+
+[Diwan, p. 35](https://archive.org/details/DewanAlbarody/page/n35/mode/1up) · [P. 36](https://archive.org/details/DewanAlbarody/page/n36/mode/1up)
+
+The omitted opening on p. 35 offers the dream only on a condition, «لو كان يملك عيني الإغفاء». The poet is awake, wishing he could fall asleep. Performed 1 starts «يا هاجري».

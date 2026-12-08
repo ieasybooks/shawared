@@ -4,21 +4,21 @@
     "name": "Shawared"
   },
   "title": "I Once Longed to Wear Glory’s Embroidered Robe",
-  "intro": "Mahmud Sami al-Barudi delays naming his mother while he tests the worth of the glory he once pursued. A bird’s song can be heard as pleasure or bereavement. His own grief offers no such ambiguity. The recording opens with the sung elegy and reaches the farewell at the end of the diwan text.",
+  "intro": "The diwan says that news of his mother’s death reached al-Barudi while he was on campaign. He begins the elegy with the robe of glory he once longed to wear. A dove’s voice makes him wonder whether it sings for pleasure or for grief. When he names his mother, we know what moves him to weep.",
   "abyat": {
     "1": {
       "translation": [
         "Once I longed to wear glory's embroidered robe.",
         "When I held the lead I lost my taste for going first."
       ],
-      "sharh": "Achievement changes the value of the prize he once wanted displayed on his person."
+      "sharh": "He once wanted glory embroidered on his clothes for all to see. As soon as he came first, the prize lost its appeal."
     },
     "2": {
       "translation": [
         "Whoever knows the world sees even its pleasures",
         "as grief that turns honey into bitter colocynth."
       ],
-      "sharh": "The turn from honey to a bitter fruit takes place in the mouth."
+      "sharh": "Once he has seen enough of the world, even honey tastes bitter to him. He knows how quickly pleasure can turn to grief."
     },
     "3": {
       "translation": [
@@ -46,7 +46,7 @@
         "Each day a man desires something he needs.",
         "If he gets it he sets his face on another."
       ],
-      "sharh": "Possession barely interrupts the movement from one desire to the next."
+      "sharh": "No sooner has he got what he wanted than he sets his heart on something else."
     },
     "7": {
       "translation": [
@@ -81,7 +81,7 @@
         "Ask the grey songbird on the tips of its branches",
         "whether it mourned its griefs or merely sang."
       ],
-      "sharh": "The ear cannot decide whether one sound expresses pain or pleasure."
+      "sharh": "A grey dove is singing at the ends of the branches. He cannot tell by listening whether the bird rejoices or mourns."
     },
     "12": {
       "translation": [
@@ -95,7 +95,7 @@
         "It laments the lost Hudayl though it never saw him.",
         "By God, how can it mimic grief so well?"
       ],
-      "sharh": "An old story gave the cooing dove a lost companion. The poet asks what sort of loss can precede acquaintance."
+      "sharh": "An old tale said that doves lamented a lost bird called Hudayl. This dove sounds like a mourner, yet it never knew the bird it is supposed to mourn."
     },
     "14": {
       "translation": [
@@ -106,17 +106,17 @@
     },
     "15": {
       "translation": [
-        "By my life, death has snatched someone I love.",
-        "I wished to die myself and leave her safe."
+        "By my life, death has taken someone I love.",
+        "I wish I could have died and spared the one I lost."
       ],
-      "sharh": "The wish to exchange places breaks through the earlier, more detached reflection."
+      "sharh": "Death has taken someone he loves. He wishes he could have died in their place. Only in the next line does he name the person he lost."
     },
     "16": {
       "translation": [
         "What life is left after the mother I have lost,",
         "as a thirsty man loses clear, cool water?"
       ],
-      "sharh": "The relationship is finally named. Thirst conveys a need that argument cannot relieve."
+      "sharh": "At last he says whom he has lost. He still needs his mother as urgently as a thirsty man needs water."
     },
     "17": {
       "translation": [
@@ -144,7 +144,7 @@
         "Were it not for my faith in fate and its decree,",
         "I would tear myself apart with yearning and regret."
       ],
-      "sharh": "Belief sets a limit to the bodily violence of his image for grief."
+      "sharh": "He believes his mother’s death was God’s decree. It is this belief that keeps grief from tearing him apart."
     },
     "21": {
       "translation": [
@@ -158,7 +158,7 @@
         "Away with you. You have breached a guarded throne,",
         "nicked a keen blade and humbled a lion."
       ],
-      "sharh": "Throne, sword and lion form successive versions of the defences the news broke."
+      "sharh": "He tells the news itself to be gone. He feels like a throne breached, a blade chipped and a lion brought low, all at a word."
     },
     "23": {
       "translation": [
@@ -179,7 +179,7 @@
         "I once feared seeing you ill.",
         "How can I bear it now you are bones in the earth?"
       ],
-      "sharh": "Direct address brings his former nursing anxiety up against the burial."
+      "sharh": "Even the thought of seeing his mother ill once frightened him. Now he has to picture her bones in the ground."
     },
     "26": {
       "translation": [
@@ -200,7 +200,7 @@
         "Lady of a grave made noble by its occupant,",
         "may my life ransom you from death, if only it could."
       ],
-      "sharh": "The broken-off wish sounds like someone realising, in the act of speaking, that the offer comes too late."
+      "sharh": "He almost offers his life in exchange for hers before the wish breaks off. She is already in the grave."
     },
     "29": {
       "translation": [
@@ -239,10 +239,10 @@
     },
     "34": {
       "translation": [
-        "Peace upon you until our next meeting,",
-        "at the Gathering, where the last arrives to meet the first."
+        "Peace be upon you. We shall not meet again",
+        "until the Gathering, when the last will meet the first."
       ],
-      "sharh": "The farewell lasts across the whole interval between burial and resurrection."
+      "sharh": "He sends her a farewell to last until the resurrection, when those who died last will meet those who went before them."
     }
   },
   "words": {

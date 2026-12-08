@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "My Two Friends, Turn Aside Today, or Let Me Be",
-  "intro": "Al-Simma al-Qushayri asks two travelling companions to turn aside at an abandoned camp. The country he is leaving holds both a woman he loves and the evenings they once had in Najd. Al-Qali transmits a shorter set of the Rayya and Najd verses through al-Asma'i, including the reproach that it was the speaker himself who went away. In the longer ode a few words through a litter curtain, a tether biting into forelegs and a mother camel calling for her calf give separation a succession of different voices.",
+  "intro": "Al-Simma al-Qushayri asks two companions to turn aside at an abandoned camp. He remembers words exchanged at a litter curtain and evenings in Najd that he knows will never return. Al-Qali transmits some of the verses on Rayya and the pasture through al-Asma'i, including the reproach that it was the speaker himself who went away. In the longer ode two cries speak to his longing, that of a tethered animal looking towards Najd and that of a mother camel who has lost her calf.",
   "abyat": {
     "1": {
       "translation": [
@@ -92,10 +92,10 @@
     },
     "13": {
       "translation": [
-        "as a thirsty man sips the drops left by a cloud,",
-        "a scattering of rain whose downpour has withdrawn."
+        "as a thirsty man sips the drops of a cloud,",
+        "a shower whose rain starts up again just as it lets up."
       ],
-      "sharh": "A thirsty man has arrived in time for the last scattered drops. There was much more in the cloud, just as there was more the lovers might have said."
+      "sharh": "Her few words reach him as raindrops reach a thirsty man. Al-Jabr understands the cloud to start raining again just as it seemed to have stopped. Even one more drop matters to the man waiting beneath it."
     },
     "14": {
       "translation": [
@@ -256,7 +256,7 @@
         "When one walks out wearing his two wraps,",
         "all watching eyes hurry to follow him."
       ],
-      "sharh": "There is no elaborate description of the youth's looks. The watchers' inability to look slowly tells us what his appearance does."
+      "sharh": "One of the young men steps outside in his two wraps and all eyes follow him. We see the impression he makes on the people watching him."
     },
     "37": {
       "translation": [
@@ -275,7 +275,7 @@
     "39": {
       "translation": [
         "I said, “May God water the Hima with lasting rain.”",
-        "They said, “May God give you steeped poison to drink.”"
+        "They said, “May God give you deadly poison to drink.”"
       ],
       "sharh": "The women keep both his blessing's verb and its invocation of God. By changing what is poured, they turn a wish for life into a curse."
     },
@@ -305,7 +305,7 @@
         "I looked back toward the camp until I felt",
         "the front and side of my neck aching from the tilt."
       ],
-      "sharh": "The body measures how long he has kept looking back. He can locate the ache at the front of his neck and along the side."
+      "sharh": "He keeps turning his head to see the camp until the front of his neck and a vein along its side ache. His body tells him how long he has spent looking back."
     },
     "44": {
       "translation": [
@@ -435,10 +435,10 @@
     },
     "62": {
       "translation": [
-        "As though we were created for distance, as though",
-        "the days themselves were forbidden to bring us together."
+        "As though we were created to live apart, as though",
+        "the days could never permit us to come together."
       ],
-      "sharh": "He makes separation sound almost like a law imposed on time. The twice-repeated “as though” lets us hear the human weariness behind so vast a claim."
+      "sharh": "He has lived apart from them so long that it seems they were born for separation. In the sung verb he can still say “we”, even as he imagines the days forbidding them ever to meet."
     }
   },
   "words": {
@@ -494,7 +494,7 @@
     "5.1.2-3": {
       "word": "عَينُكَ اليُسرى",
       "head": "العَين اليُسرى",
-      "meaning": "He addresses his left eye in the second person here. Al-Qali gives “my left eye.” Other tellings name the right."
+      "meaning": "“Your left eye.” He addresses himself. Al-Qali has “my left eye”, and other tellings name the right."
     },
     "5.2.5": {
       "word": "أَسبَلَتا",
@@ -801,7 +801,7 @@
       "word": "مُنقَعا",
       "head": "مُنقَع",
       "root": "ن ق ع",
-      "meaning": "Potent, steeped poison."
+      "meaning": "Deadly, said of a potent poison."
     },
     "40.2.6": {
       "word": "مَقنَعا",
@@ -973,7 +973,7 @@
       "word": "نَتَجَمَّعا",
       "head": "تَجَمَّعَ",
       "root": "ج م ع",
-      "meaning": "Come together again. The reciter speaks in the first person plural. Al-Jabr prints the verb without its initial n."
+      "meaning": "“We come together.” He speaks for himself and those he loves. In al-Jabr’s text the days do the gathering."
     }
   }
 }

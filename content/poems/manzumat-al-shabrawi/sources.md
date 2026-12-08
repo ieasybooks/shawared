@@ -32,3 +32,39 @@ Each comparison uses equal word counts on the same PCM excerpt. [Candidate input
 | 60.2.1 | 591.092–592.392 | كَكانَ −10.18 · كَكادَ −13.46 | كَكادَ |
 | 64.2.6 | 634.492–635.672 | يُقَلِ −13.90 · يَقِلِ −19.13 | يُقَلِ |
 | 110.1.7 | 1086.374–1087.574 | وَبِيا −10.80 · وَبِبا −15.49 | وَبِبا |
+
+### Signs of case and mood, 19–46
+
+At 39 the order of the three examples is waw, alif, then ya. At 42 a final alif admits no audible case vowel. [Combined text, p. 2](https://www.saaid.org/wahat/abdullah/41.pdf#page=2)
+
+The attached pronoun and the following name in 46 both identify the preceding noun. [Combined text, p. 3](https://www.saaid.org/wahat/abdullah/41.pdf#page=3)
+
+### Nominative constructions and verbs that change them, 47–71
+
+In 50 the commentator parses a hidden subject referring to Zayd. The informers belong to the prepositional phrase. [Al-Furayh, printed p. 55](https://eqtidaa.com/ar/download-pdf/3#page=58)
+
+At 62 and 66 a pair of noun endings lets the reader follow what each governor changes. [Combined text, p. 3](https://www.saaid.org/wahat/abdullah/41.pdf#page=3)
+
+### Accusative roles, 72–85
+
+At 75 the river supplies accompaniment and fear supplies the motive. [Combined text, p. 4](https://www.saaid.org/wahat/abdullah/41.pdf#page=4)
+
+The complete affirmative statement in 82 admits the accusative exception illustrated by the rider. [Combined text, p. 4](https://www.saaid.org/wahat/abdullah/41.pdf#page=4)
+
+### Subjunctive and jussive verbs, 86–103
+
+Verse 90 supplies a legal-sale example of a verb after the lam of emphatic denial. [Combined text, p. 5](https://www.saaid.org/wahat/abdullah/41.pdf#page=5)
+
+The second verb in 102 is jussive because it states the consequence of obeying the command. [Combined text, p. 5](https://www.saaid.org/wahat/abdullah/41.pdf#page=5)
+
+### Genitive constructions and the closing prayer, 104–115
+
+The change of speaker from the reference to books to «وجدتها» in 109–110 illustrates how the supplement works. [Combined text, p. 5](https://www.saaid.org/wahat/abdullah/41.pdf#page=5)
+
+The final examples distinguish belonging from a garment’s material. [Combined text, p. 6](https://www.saaid.org/wahat/abdullah/41.pdf#page=6)
+
+### Speech and the parts of a word, 1–18
+
+Al-Hakami describes supplementing al-Shabrawi’s grammar. The opening now distinguishes the two authors without making listeners count lines. [Al-Hakami’s account, pp. 37–38](https://saaid.org/book/22/18692.pdf#page=37)
+
+Verses 5 and 11 use a complete statement and two single-letter pronouns as grammatical tests. [Combined text, p. 1](https://www.saaid.org/wahat/abdullah/41.pdf#page=1)

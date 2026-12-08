@@ -9,7 +9,7 @@ The sequence in the recording, in app numbers, is 1–25, 25–34. A decimal spe
 
 ## Text and commentary
 
-Al-Barudi’s diwan introduces the elegy with his prose letter and identifies Sarandib as the place of composition. The poem begins at the foot of printed p. 245 and ends on p. 247. The mother addressed towards its close and the speaker in exile account for the movement from reflection on ambition to a personal farewell. [Diwan, pp. 245–247](https://archive.org/details/DewanAlbarody/page/n245/mode/1up) · [Abu Dhabi poetry encyclopedia, text 42770](https://poetry.dct.gov.ae/poems/42770)
+The preceding item ends with a prose letter. The heading of this elegy says the news of his mother’s death reached him while he was on campaign. The poem begins at the foot of printed p. 245 and ends on p. 247. The bereaved speaker moves from disillusion with ambition to a personal farewell addressed to his mother. [Diwan, pp. 245–247](https://archive.org/details/DewanAlbarody/page/n245/mode/1up) · [Abu Dhabi poetry encyclopedia, text 42770](https://poetry.dct.gov.ae/poems/42770)
 
 The first 98 seconds of the YouTube upload are an introduction. The app opens at the sung elegy. At app 2.1 عرف takes الدنيا as its object and is the past-tense verb «عَرَفَ». At 22.1 the bereavement makes a breach in a throne. The initial ث in ثلّمت is difficult to distinguish in the performance.
 
@@ -75,3 +75,9 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 33.1 · 307.50 s | «ما ذر شارق» → «ماذا الرشاد» | Full take gives «فوالله لا انساك ما دار شارق». The edition retains «فَوَاللَّهِ لا أَنساكِ ما ذَرَّ شارِقٌ». |
 | 33.2 · 312.02 s | «بالاراك مهينما» → «بالاراكيم هينما» | Wider clip recovers the edited half. |
 | 34.1 · 316.84 s | «لقاءه» → «لقاءات» | Wider clip gives «عليك سلام لطائف بعده». The edition retains «عَلَيكِ سَلامٌ لا لِقاءَةَ بَعدَهُ». |
+
+### Reading the poem
+
+Diwan, p. 245. The prose letter ends the preceding entry. The heading of this elegy is «وقال يرثي والدته وقد ورد نعيها وهو في الحرب». It places the news on campaign. After the mourning dove, «من أحبّه … ويسلما» still withholds the bereaved son’s relation to the deceased. The next verse identifies her as «أمّ فقدتها». P. 246 gives the old fear of seeing her ill and «بلغت مدى تسعين». P. 247 ends «إلى الحشر إذ يلقى الأخير المقدَّما».
+
+[Diwan, p. 245](https://archive.org/details/DewanAlbarody/page/n245/mode/1up) · [Diwan, p. 246](https://archive.org/details/DewanAlbarody/page/n246/mode/1up) · [Diwan, p. 247](https://archive.org/details/DewanAlbarody/page/n247/mode/1up)

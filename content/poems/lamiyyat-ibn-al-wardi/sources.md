@@ -132,3 +132,19 @@ A second reader checked the text against the editions, al-Shirwani and Nafh, sca
 - **Notes:** 9.1, 1.2.2, 14.2, 40.2.6 and 63.1.3 corrected; 9.2.3 and 73.2.4 added; al-Shirwani's and Nafh's agreement given where the notes left it out; heads for the rhyme verbs.
 - **English:** 5.1.1, 13.1.2, 14.1.2 and 26.1.2 romanized to the guide; 20, 26, 47, 49, 64 and 75 reworded; the exclamation marks dropped; the intro cut to five sentences.
 - **Poet:** the full name as al-A'lam gives it.
+
+### Opening and the passing of kingdoms, 1–17
+
+Al-Hayb, p. 435 n. 7, marks the text as an addition in two witnesses and quotes one heading «ومما ينسب إليه وقد اشتهر عند الخاصة والعامة ولكن لم يوجد في ديوانه». His pp. 435–436 and al-Shirwani pp. 154–155 preserve the rebuke of the highwayman and the questions about the dead. Al-Hayb p. 436, nn. 2–3, describes Nimrod as «نمرود بن كنعان» and separately identifies «كنعان بن حام بن نوح». The word card acknowledges both names. Al-Shirwani gives its own ordering of the dead before «سيعيد الله كلاً منهم». [Al-Hayb, pp. 435–436](https://archive.org/details/hm4154/page/n436/mode/1up) · [Al-Shirwani, p. 154](https://shamela.ws/book/35888/152)
+
+### Counsel to the son, 18–44
+
+Al-Hayb, pp. 436–437, gives the direct address «أي بنيّ», the refusal to trade on praise, the gift that binds the poet («صرت في رقها»), the homage to Abu Bakr and the measure of a person's worth. At 32 his apparatus names Quran 43:32 and 17:105. Al-Shirwani p. 156 has the two uses of «تُفِد» in 39 where al-Hayb cites that form from a variant witness. Ibn Hamdun I, pp. 246–247 collects sayings attributed to Ali including «قيمة كل امرئ ما يحسنه». [Al-Hayb, p. 436](https://archive.org/details/hm4154/page/n437/mode/1up) · [Al-Shirwani, p. 156](https://shamela.ws/book/35888/154) · [Ibn Hamdun, I, p. 247](https://shamela.ws/book/10646/237)
+
+### Public life, the critic and the blessing, 45–78
+
+Al-Hayb pp. 437–439 gives «لفظة القاضي», the figure of chained hands and the pain of office. At 58, p. 438, the text uses «انعزل» with the comparison to al-Ma'arri in the apparatus. An active withdrawal and the more general loss of office both make sense of the given word and the contrast of tastes. P. 439 moves from the rose and the beetle to «وأنا منهم», where the diwan text ends. Al-Shirwani pp. 157–158 gives the blessing, ending «ليس فيهم عاجز إلا بطل». Qabash records varying ascriptions for the related lines on travel, without settling an attribution for any additional poem here. [Al-Hayb, pp. 438–439](https://archive.org/details/hm4154/page/n439/mode/1up) · [Al-Shirwani, p. 157](https://shamela.ws/book/35888/155) · [P. 158](https://shamela.ws/book/35888/156)
+
+### The sound of the two words in verse 31
+
+Al-Shirwani places «مُلك كسرى» and «كسرة» in the same half-line. The title ends in a long vowel. In the word for a piece of bread the final vowel is short and the feminine ending is normally pronounced h at a pause. Ibn Aqil sets out the rule and gives «فاطمة وحمزة» as examples. This describes the two words in isolation. [Al-Shirwani, p. 156](https://shamela.ws/book/35888/154) · [Ibn Aqil, IV, pp. 176](https://shamela.ws/book/9904/1183) and [177](https://shamela.ws/book/9904/1184)

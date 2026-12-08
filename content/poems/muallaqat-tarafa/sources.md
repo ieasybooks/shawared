@@ -175,3 +175,43 @@ Higher scores fit the selected word window better. These are candidate compariso
 - The scoped content and house-style checks pass. The remaining notices are the three conventional **بن** spellings and pending batch audio publication.
 - The kashida proof was examined at 390 px and 760 px with the app font. No flagged half wrapped or showed colliding or clipped marks. This is a static typesetting proof, **not a native-device playback test**.
 - The complete original Cohere transcription is retained as `media/work/eXURoe_0RIc/transcript.txt`; the independent full Audar output remains under `audar/`. Frozen releases contain poem, plan, recitation, alignment, verifier report, widened outputs and audio hashes.
+
+### Khawla and the caravan, 1–10
+
+Al-Tabrizi explicitly restores the ordinary order «حدوج المالكية غدوة بالنواصف من دد خلايا سفين». P. 60 glosses the work of sunlight «حسّنته وبيّضته» and the biting as «لم تعضض عظماً». The howdahs are in the broad valley of Dad. Sunlight whitens the teeth while the gums remain dark. [Edition, p. 57](https://shamela.ws/book/37488/56) · [Edition, p. 59](https://shamela.ws/book/37488/58) · [Edition, p. 60](https://shamela.ws/book/37488/59)
+
+The opening now gives the argument of 64–68 and 102. Al-Tabrizi p. 87, «ما تنقصه الأيام ينفد».
+
+### The travelling camel, 11–38
+
+Al-Tabrizi p. 65 says «المسرد: المخصف، وهي الإشفى» and «لا زميل هناك، وإنما أراد موضع الزميل». P. 75 has «إذا أومأت برأسها إلى الأرض ازدادت سيراً». Distinguish the imagined passenger’s place from an actual passenger. The awl fixes the two fans of hair in place in the poet’s comparison. [Edition, p. 62](https://shamela.ws/book/37488/61) · [Edition, p. 65](https://shamela.ws/book/37488/64) · [Edition, p. 68](https://shamela.ws/book/37488/67) · [Edition, p. 75](https://shamela.ws/book/37488/74)
+
+At 21 and 33 the cards identify the words printed in both commentaries alongside the words sung here.
+
+### The rider and his companions, 39–55
+
+At 40 al-Tabrizi p. 75 glosses «وخاله» as «وخال نفسه». For 47 he says «إنما يريد بالبيت هنا الأشراف». At 49 he records touch and requests to sing. Distinguish the fearful companion from Tarafa and the house of standing from a building. [Edition, p. 75](https://shamela.ws/book/37488/74) · [Edition, p. 76](https://shamela.ws/book/37488/75) · [Edition, p. 79](https://shamela.ws/book/37488/78) · [Edition, p. 80](https://shamela.ws/book/37488/79)
+
+Al-Tabrizi p. 79, «وذروة كل شيء: أعلاه», places Tarafa at the summit.
+
+### The three pleasures and the tether, 56–68
+
+Al-Tabrizi p. 83 and al-Zawzani p. 62 both print «كميت متى ما تعل بالماء تزبد». The former glosses «متى تمزج به». The existing recording dossier documents the apparent omission of ما and the assigned 480.50–480.54 second slot with confidence 0.000. A short card preserves the reason for the supplied conditional particle. The slot is not evidence that it was pronounced. [Edition, p. 83](https://shamela.ws/book/37488/82) · [Edition, p. 87](https://shamela.ws/book/37488/86) · [Edition, p. Zawzani, p. 62](https://sites.dlib.nyu.edu/viewer/books/columbia_aco001333/66)
+
+Al-Tabrizi p. 87 «ما تنقصه الأيام ينفد» describes the exhaustion of a finite lifetime.
+
+### The quarrel with Malik, 69–82
+
+Al-Tabrizi p. 89 contrasts camels taken by men of Mudar with «إبل ضلت لمعبد، فسأل طرفة ابن عمه مالكاً أن يعينه في طلبها». P. 93 records «قيل إن هذا البيت لعدي بن زيد» at 79. Both accounts of the loss lead to the same reproach. The separate attribution stays briefly attached to the proverb. [Edition, p. 88](https://shamela.ws/book/37488/87) · [Edition, p. 89](https://shamela.ws/book/37488/88) · [Edition, p. 93](https://shamela.ws/book/37488/92)
+
+The word for a pledge is the one sung at 73. Both commentaries have «أمر».
+
+### The sword and the camel-owner, 83–93
+
+At 92 al-Tabrizi p. 97 gives the pronoun to Tarafa and quotes Abu al-Hasan giving it to «الشيخ». He also prefers plural «فقالوا» to singular «فقال». The owner’s protest is audible as a distinct voice. The answer leaves both possible beneficiaries open. [Edition, p. 94](https://shamela.ws/book/37488/93) · [Edition, p. 96](https://shamela.ws/book/37488/95) · [Edition, p. 97](https://shamela.ws/book/37488/96)
+
+The addressee at 91 differs from the inclusive «علينا» printed in both commentaries.
+
+### His own lament and the unlooked-for news, 94–104
+
+Al-Tabrizi p. 101 glosses «تبع له بتاتاً» as «تشتر له زاداً». Al-Zawzani p. 72 explains «أعداد» as unfailing sources of water to which the souls must come. Keep the water in the image of death and give the last two verses the plain sense of a traveller arriving without arrangements. [Edition, p. 98](https://shamela.ws/book/37488/97) · [Edition, p. 101](https://shamela.ws/book/37488/100) · [Edition, p. Zawzani, p. 72](https://sites.dlib.nyu.edu/viewer/books/columbia_aco001333/76)

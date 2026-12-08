@@ -43,3 +43,11 @@ Cohere transcribed all 94 cues. Eleven of the 94 triggered a wider Audar check. 
 | 38.2 | Keep «يَطِب لك مكسب». The sung first syllable of the jussive acquired a separate vocative «يا» in both short recognitions. Continuous Audar recovers the verb in context. |
 | 41.2 | The text compares nearness with that of the jugular vein, «وأقربُ». The full readings recover the comparative. A sustained final vowel in the local trace accounts for the differing endings in the clips. |
 | 42.1 | Keep the imperative «كُن ما استطعت». The acoustic trace gives [k o n] followed by m at the beginning of «ما». The clips rendered the joined consonants as «كم» or «كل». |
+
+## Bilingual reading
+
+Al-Khatib’s opening has «صرمت حبالك بعد وصلك زينب» and then «فدع الصبا» at no. 5. At nos. 8–9 «ما جنيت» is what the angels wrote down. His note on the other attribution says «وقد نسبها إلى الإمام علي بن أبي طالب». At nos. 15–16 «برّ نصوح للأنام مجرب» introduces the experienced adviser. [Al-Khatib, p. 123](https://archive.org/details/saleh-bin-abdolghoddus/page/n122/mode/1up) · [P. 124](https://archive.org/details/saleh-bin-abdolghoddus/page/n123/mode/1up)
+
+At performed 17, 19 and 22 al-Khatib has «ولتكن منه زمانك خائفاً»، «فالحقد باق» and «وإذا توارى عنك فهو العقرب». Khafaji, p. 50, gives «واجه عدوك بالتحية لا تكن منه زمانك خائفاً», reversing the instruction about fear. At 25 the existing card distinguishes the established «واصطنعه» from the printed readings. The two printings give «واصطحبه» and «واصطفيه». [Al-Khatib, p. 125](https://archive.org/details/saleh-bin-abdolghoddus/page/n124/mode/1up) · [Khafaji, p. 50](https://lib.rafed.net/view.php?b_id=294&page=50&type=c_fbook) · [P. 51](https://lib.rafed.net/view.php?b_id=294&page=51&type=c_fbook)
+
+For the secret, livelihood and travel the images turn on «إنّ الزجاجة كسرها لا يشعب»، «والرزق ليس بحيلة يستجلب» and «فارحل فأرض الله واسعة الفضا». [Al-Khatib, p. 126](https://archive.org/details/saleh-bin-abdolghoddus/page/n125/mode/1up) · [P. 127](https://archive.org/details/saleh-bin-abdolghoddus/page/n126/mode/1up)

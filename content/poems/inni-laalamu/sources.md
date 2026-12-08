@@ -46,3 +46,9 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 13.1.1 · 129.62–130.94 | وكأنما -16.25 · فكأنما -21.58 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Notes on the explanations
+
+The opening rubric names «محمد بن إسحاق التنوخي». At 2 people put off thoughts of death with a hope, and at 5 the men appear to carry Mount Radwa. The town actually named at 8 is Latakia. Al-Wahidi explains «صور» as eyes inclined towards the bier, and hears angels’ wings around it. [Muʿjiz Ahmad, p. 60](https://shamela.ws/book/753/60) · [Al-Wahidi, p. 60](https://shamela.ws/book/754/60).
+
+At 10 the shroud is all the dead man carries from his possessions and the camphor recalls the kohl worn by the living. The closing lines identify praise as his means of returning to life, «ذكره الجميل باق بعده», with the poet’s remembrance and the buried man corresponding to Jesus and Lazarus. [Muʿjiz, p. 61](https://shamela.ws/book/753/61).

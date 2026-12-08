@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Pass the Wine to Me, You Two, and Do Not Drink Before Me",
-  "intro": "Muslim ibn al-Walid asks two companions for wine and asks them to spare the woman who may be the death of him. Soon the wine is itself a bride, courted and brought home, then an adversary, stealing the drinkers’ wits. The diwan commentary links his nickname, Sari' al-Ghawani, to the closing image of a man laid low by wine and beautiful eyes. Anas Bouziga sings that final bayt twice.",
+  "intro": "Muslim ibn al-Walid asks two companions for wine and asks them to spare the woman who may be the death of him. They court the wine like a bride, only to have her steal their wits. According to Ibn Qutayba, quoted in the diwan commentary, the closing image of a man laid low by wine and beautiful eyes earned Muslim the name Sari' al-Ghawani, “the man laid low by beauties”.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,10 +15,10 @@
     },
     "2": {
       "translation": [
-        "My grief is scarcely that I die of longing.",
-        "It is for one who has no right to kill me."
+        "I do not grieve that I die of longing.",
+        "I grieve for the woman who has no right to kill me."
       ],
-      "sharh": "What troubles him most about dying is what the death might mean for her. The lover has already begun to argue the case for his killer."
+      "sharh": "His death will part him from the woman he loves. In the diwan commentary, that parting is what he grieves over, even as he calls her his killer."
     },
     "3": {
       "translation": [
@@ -39,14 +39,14 @@
         "I have gained no favour from her, except that I",
         "share the grief of lovers who went before me."
       ],
-      "sharh": "His sole gain is admission to the company of earlier lovers. What qualifies him to join them is the grief that he now knows for himself."
+      "sharh": "All she has given him is the same heartache as the lovers who came before him."
     },
     "6": {
       "translation": [
         "Yes, sometimes I entrusted my eye with a glance",
         "at her. It adds sickness to a heart already sick."
       ],
-      "sharh": "He revises his claim to have received nothing. He has had a glimpse, but even that small possession makes the illness in his heart worse."
+      "sharh": "He remembers one thing he has had from her, an occasional glimpse. Each one leaves his heart in worse disorder."
     },
     "7": {
       "translation": [
@@ -67,7 +67,7 @@
         "A fosterling of the sun, her stock untainted",
         "by fire. No palm fronds were cut for her."
       ],
-      "sharh": "The sun is her foster parent because the grapes ripened on the vine. Fire and palm fronds evoke two other ways a drink might have been made."
+      "sharh": "The grapes ripened on the vine in the sun. He rules out a drink cooked over a fire and one made from dates."
     },
     "10": {
       "translation": [
@@ -130,14 +130,14 @@
         "We opened an eye for her in the jar, and it flowed",
         "like the unpainted eye of a shy young woman shedding tears."
       ],
-      "sharh": "An opening in a vessel can be called an eye. The running wine turns that ordinary term into a girl’s clear tear, with no trail of kohl in it."
+      "sharh": "The wine runs from the opening like a clear tear from a shy girl’s eye. Another reading gives her eye kohl. The commentary compares its dark outline to pitch around the hole in the jar."
     },
     "19": {
       "translation": [
         "The water’s bubbles, when it wounds her, look",
         "like pearls from a necklace in armlets or an anklet."
       ],
-      "sharh": "Mixing water into the cup gives the wine a wound on the head. The white bubbles glitter as if pearls from a necklace had found their way into other pieces of jewellery."
+      "sharh": "As the water strikes the top of the wine, the bubbles shine like pearls. The word for the blow is one for a wound to the head."
     },
     "20": {
       "translation": [
@@ -151,21 +151,21 @@
         "Like gazelles standing still in their meadows",
         "are her ewers, hearing the arrows rattle."
       ],
-      "sharh": "The long necks of the motionless ewers become the necks of gazelles. A rattle of arrows seems to have frozen the animals just before they can flee."
+      "sharh": "The tall ewers look like gazelles lifting their heads in alarm. The arrows have rattled in the hunter’s quiver."
     },
     "22": {
       "translation": [
         "All day at youth’s watering place we rivalled the people of Paradise.",
         "The sky of life rained steadily on us."
       ],
-      "sharh": "The commentary supplies the people of everlasting life as their rivals in enjoyment. Youth is a watering place where the drinkers draw their own delight. The rain that falls on the company is the continuing bounty of life."
+      "sharh": "The drinkers gather at a watering place for the pleasures of youth. Joy rains down on them until they think their lot rivals that of the people in Paradise."
     },
     "23": {
       "translation": [
-        "The cup went round among us from a young woman’s hand,",
-        "perfectly formed, dark-eyed, like a young gazelle."
+        "The cup went round among us from a soft-skinned woman’s hand,",
+        "perfectly formed, dark-eyed, like a tender young gazelle."
       ],
-      "sharh": "The cup is passed by a young woman. The dark of her eyes is sharpened by their surrounding white, and the young gazelle gives the portrait its alert turn of the head."
+      "sharh": "The cupbearer’s eyes are strikingly dark against their whites. The commentary sees the likeness to a fawn in the way she turns and stretches her neck."
     },
     "24": {
       "translation": [
@@ -176,10 +176,10 @@
     },
     "25": {
       "translation": [
-        "Now she makes it laugh with her, now she makes it weep,",
-        "a full-limbed woman, slender-waisted, with sturdy extremities."
+        "Now she laughs with it, now she makes it weep,",
+        "slim at the waist, her arms and legs full and strong."
       ],
-      "sharh": "The woman playing the oud coaxes contrasting voices out of its strings. The description of her build comes after the music her hands have made."
+      "sharh": "As the woman plays the higher strings, the oud seems to laugh with her. The deeper strings give it a weeping voice."
     },
     "26": {
       "translation": [
@@ -200,7 +200,7 @@
         "We went out in the morning to pluck the fruits of pleasure",
         "and returned at evening, well content, alike in our ways."
       ],
-      "sharh": "Morning and evening bracket the gathering. Its pleasures can be picked like fruit, and shared tastes allow the friends to enjoy them together."
+      "sharh": "Going out at dawn, the friends pick whatever fruits of pleasure they wish. By evening they are content in one another’s company."
     },
     "29": {
       "translation": [
@@ -221,35 +221,35 @@
         "We did not die the final death all at once,",
         "nor did she go back from a second drink to a first."
       ],
-      "sharh": "The men’s apparent death can be reversed by sobering up. Wine once absorbed cannot return to its first state, any more than a second draught can precede the first."
+      "sharh": "The drinkers come back to life when they sober up. The wine they have drunk is gone. Getting it back would be like going back from the second draught to the first."
     },
     "32": {
       "translation": [
-        "And many a cupbearer, slender as a white gazelle, young,",
-        "her earring hanging far down, her anklet filled out."
+        "And many a cupbearer, slender as a white gazelle, soft-skinned,",
+        "with a long drop below her earring, her anklet filled out."
       ],
       "sharh": "The distance below her earring implies a long neck. An anklet closely fitted to her leg picks out a contrasting fullness."
     },
     "33": {
       "translation": [
-        "Letting my eyes wander over her lovely face,",
-        "when the bowls are urged round, suffices me for relish."
+        "My eyes wander over her lovely face.",
+        "When the bowls pass briskly, that is all the relish I need."
       ],
-      "sharh": "The drinking bowls are pressed from hand to hand. Her face supplies the enjoyment that the little dishes served with wine would ordinarily provide."
+      "sharh": "While the bowls go round, he can feast his eyes on the cupbearer’s face and leave the food that comes with the wine."
     },
     "34": {
       "translation": [
-        "I shall yield to pleasures, following youthful desire,",
-        "to pursue my desire until I find a young man like me."
+        "I shall yield to pleasure and follow the ways of youth,",
+        "pursuing my desire until I find a young man like me."
       ],
-      "sharh": "He intends to follow the pleasures that attract him until he meets someone who shares his disposition. The commentary reads the little word usually translated “or” as marking how long he will persist."
+      "sharh": "He gives himself over to the pleasures of youth until he finds a companion who wants the same things."
     },
     "35": {
       "translation": [
         "What is life but to go home at evening with youthful desire",
         "and go out at dawn laid low by wine and wide eyes?"
       ],
-      "sharh": "His two undoings return together at the end. An evening with desire leaves him the fallen victim of drink and of wide eyes when morning comes, and the singer takes up the whole bayt again."
+      "sharh": "He wants to spend the evening in pursuit of pleasure and wake up drunk on both wine and wide eyes."
     }
   },
   "words": {
@@ -515,7 +515,7 @@
       "word": "نُناغي الخُلدَ",
       "head": "ناغى أَهلَ الخُلد",
       "root": "ن غ و",
-      "meaning": "“Vie with those of everlasting life”, rival the people of Paradise in enjoyment. The commentary supplies the omitted “people”."
+      "meaning": "“Vie with eternity”, compete with the people of Paradise in the pleasures they enjoy."
     },
     "22.1.5-6": {
       "word": "مَشرَعِ الصِّبا",
@@ -641,7 +641,7 @@
       "word": "اُحتُثَّتِ",
       "head": "اِحتَثَّ",
       "root": "ح ث ث",
-      "meaning": "To urge on, in the passive here as the drinking bowls are passed round briskly."
+      "meaning": "Urged round briskly, of the drinking bowls."
     },
     "33.2.6": {
       "word": "النُّقلِ",

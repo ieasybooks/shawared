@@ -4,7 +4,7 @@
     "name": "Al-Tabrizi and al-Suli"
   },
   "title": "Truth shines clear, and the swords are bare",
-  "intro": "Abu Tammam praises al-Mu'tasim after the fall of al-Afshin, whose death in prison and the subsequent burning of his body al-Tabari records under 226 AH (841 CE). The poem explains the general’s fall through accusations of treachery and unbelief, although al-Tabrizi’s own commentary preserves an account disputing those accusations and blaming rivalry at court. Its threats and images of displayed bodies lead to an appeal to appoint the caliph’s son Harun, later al-Wathiq, as heir. Osama al-Nahari recites all sixty-one bayts in al-Tabrizi’s order; the explanations distinguish the poem’s historical claims from the competing reports and document the recorded textual variants.",
+  "intro": "Abu Tammam praises the caliph al-Mu'tasim after the fall of his commander al-Afshin. Al-Tabari records that the general died in captivity in 226 AH (841 CE) and that his body was put on display and burned. Abu Tammam accuses him of treachery and unbelief. Al-Tabrizi preserves another account, which blames the general’s rivals at court. The poem ends by urging the caliph to name his son Harun, later known as al-Wathiq, as heir.",
   "abyat": {
     "1": {
       "translation": [
@@ -29,10 +29,10 @@
     },
     "4": {
       "translation": [
-        "Destiny’s turn swept Khaydhar away;",
-        "rebellion lodged him in a house of ruin."
+        "Destiny took Khaydhar in its turn,",
+        "and his tyranny lodged him in a house of ruin."
       ],
-      "sharh": "Fortune overturns al-Afshin’s position, and the poem presents his destruction as the consequence of rebellion. The “house” gives ruin the permanence of a final dwelling."
+      "sharh": "Fortune turns on al-Afshin. The tyranny he stands accused of finds him a final dwelling in ruin."
     },
     "5": {
       "translation": [
@@ -60,21 +60,21 @@
         "He courted the Commander of the Faithful with coloured cloud,",
         "concealing a ravening serpent’s venom in its folds."
       ],
-      "sharh": "His attractive display is a cloud that promises benefit but carries poison instead of rain. The startling combination of cloud and serpent expresses the poem’s charge that apparent loyalty concealed harm."
+      "sharh": "Al-Afshin’s show of loyalty is a brightly coloured cloud. What it holds out to the caliph looks like rain until the folds open on a serpent’s venom."
     },
     "9": {
       "translation": [
         "He built up both pillars of his plot,",
         "yet set its foundations on a crumbling brink."
       ],
-      "sharh": "The plot looks solid above ground but rests on an unstable edge. The crumbling brink recalls the Qur’anic image in 9:109, exposing the contradiction between elaborate planning and a ruinous foundation."
+      "sharh": "The pillars of the plot look solid. Underneath them the ground is giving way, as at the crumbling edge in Qur'an 9:109."
     },
     "10": {
       "translation": [
         "Until God laid his inward heart open,",
         "exposing hidden unbelief and stubborn persistence,"
       ],
-      "sharh": "The speaker claims that al-Afshin’s fall exposed concealed unbelief. Al-Tabrizi’s commentary also preserves an account denying that charge and blaming court rivalry; the accusation belongs to the poem’s partisan argument."
+      "sharh": "Abu Tammam accuses al-Afshin of persisting in a secret unbelief that God laid bare. Al-Tabrizi quotes Abu Abd Allah, who denies that al-Afshin was an unbeliever or a hypocrite and says jealous rivals set the caliph against him."
     },
     "11": {
       "translation": [
@@ -102,7 +102,7 @@
         "From Sa'd, the accursed of Banu Abi",
         "Sarh, he chose an unworthy scribe of God’s revelation,"
       ],
-      "sharh": "The name and lineage run across the halves. Al-Tabrizi identifies the intended figure as Abd Allah ibn Sa'd ibn Abi Sarh, despite the poem’s compressed “Sa'd”; the commentary also records his later return to Islam and service."
+      "sharh": "The Prophet chose a man to write down revelation who later proved unworthy of that trust. The verse calls him Sa'd. Al-Tabrizi identifies the scribe as Abd Allah ibn Sa'd ibn Abi Sarh and records his later return to Islam."
     },
     "15": {
       "translation": [
@@ -116,7 +116,7 @@
         "The Hashemites’ caravan departed",
         "from Karbala bearing the heaviest claims for vengeance."
       ],
-      "sharh": "The caravan carries the burden left by Husayn’s death at Karbala. The recorded “claims for vengeance” turns grief into a weight; another reading uses the ordinary word for loads."
+      "sharh": "Husayn’s surviving family leave Karbala. The heaviest thing their caravan carries is the claim for his blood, still unavenged."
     },
     "17": {
       "translation": [
@@ -141,10 +141,10 @@
     },
     "20": {
       "translation": [
-        "Unbelief’s hidden core stayed between his ribs",
-        "until he met the blazing fire’s innermost heat."
+        "Unbelief lay hidden between his ribs",
+        "until he felt the hidden heat of the kindled fire-stick."
       ],
-      "sharh": "The concealed fire of unbelief is answered by the hottest part of a physical fire. Al-Tabari reports death in confinement followed by the burning of the body; the poem compresses those events into a punitive image."
+      "sharh": "The secret the poet says al-Afshin carried behind his ribs meets the fire hidden inside a fire-stick. Al-Tabari records that he died in confinement, after which his body was put on display and burned."
     },
     "21": {
       "translation": [
@@ -165,7 +165,7 @@
         "Kindled high for a polytheist’s bones,",
         "it was no fire he raised to light a traveller’s way."
       ],
-      "sharh": "The blaze is raised over his bones, unlike a hospitable fire lit to guide a traveller. The description of him as a polytheist remains part of the speaker’s hostile case."
+      "sharh": "The fire is raised over al-Afshin’s bones. A generous host would light a fire to guide a night traveller home. Abu Tammam says al-Afshin never did."
     },
     "24": {
       "translation": [
@@ -270,7 +270,7 @@
         "His false adornments taught the caliph",
         "that not every flourishing branch is precious wood."
       ],
-      "sharh": "A fresh-looking branch need not be valuable wood. Closely related sounds for flourishing and precious wood make outward beauty a deceptive guide to worth."
+      "sharh": "Al-Afshin’s show of devotion taught the caliph something about wood. A branch may catch the eye with fresh growth and still be worth little."
     },
     "39": {
       "translation": [
@@ -305,7 +305,7 @@
         "Had Thamud not compromised their duty to their Lord,",
         "His she-camel would not have bled beneath Qudar’s sword."
       ],
-      "sharh": "Thamud supplies a second example of collective complicity in one person’s act. The Qur’anic story of the she-camel is used to reinforce the poet’s demand against the ruler’s associates."
+      "sharh": "Thamud supplies a second example of collective complicity in one person’s act. The Qur'anic story of the she-camel is used to reinforce the poet’s demand against the ruler’s associates."
     },
     "44": {
       "translation": [
@@ -319,14 +319,14 @@
         "He joins him in the sky’s heart; yet he was never",
         "the second of the two who were in the cave."
       ],
-      "sharh": "The two elevated bodies are contrasted with Muhammad and Abu Bakr in the cave, recalled through Qur’an 9:40. Sharing the number two offers none of the honoured pair’s distinction."
+      "sharh": "The two elevated bodies are contrasted with Muhammad and Abu Bakr in the cave, recalled through Qur'an 9:40. Sharing the number two offers none of the honoured pair’s distinction."
     },
     "46": {
       "translation": [
-        "As though the two had drawn aside to hide",
-        "from Natis some piece of news."
+        "As though the two had drawn aside to keep",
+        "some piece of news from Natis."
       ],
-      "sharh": "The arrangement of the bodies looks like two people withdrawing to exchange a secret away from a third. Imagined conversation gives the lifeless display a cruel social comedy."
+      "sharh": "Babak and Mazyar hang close together, apart from Natis. It looks as if the two had drawn aside to tell each other something they wanted to keep from the third."
     },
     "47": {
       "translation": [
@@ -337,10 +337,10 @@
     },
     "48": {
       "translation": [
-        "They set out at dawn and travelled by night on lean backs,",
-        "led for them from the carpenter’s stable."
+        "They ride out at dawn and travel by night on lean horses",
+        "led out for them from the carpenter’s stable."
       ],
-      "sharh": "The stakes become lean mounts supplied by a carpenter. Calling his workshop a stable exposes the conceit: the riders’ apparent journey is made from stationary wood."
+      "sharh": "The bodies seem to ride lean horses by daybreak and by night. The horses’ stable gives them away. These are the stakes that came from the carpenter’s workshop."
     },
     "49": {
       "translation": [
@@ -389,21 +389,21 @@
         "They are a rain of blessing and good fortune among them,",
         "a lamp among them by night and day."
       ],
-      "sharh": "The recorded plural broadens the praise, most naturally to the Abbasids already named: rain brings prosperity, and a lamp supplies guidance. Both printed editions instead use “he”, keeping Harun as the single subject."
+      "sharh": "The praise seems to widen here to the Abbasids. Their presence is rain that brings good fortune and a lamp that gives light day and night."
     },
     "56": {
       "translation": [
         "Crush the devils of hypocrisy through a guided man,",
         "whose guidance pleases creation and its Maker,"
       ],
-      "sharh": "The proposed heir is the guided man through whom opposition is to be subdued. The recorded reading makes good leadership the instrument; a printed variant substitutes an Indian sword."
+      "sharh": "Abu Tammam wants al-Mu'tasim to check the hypocrites by appointing Harun, a man whose own conduct, he says, pleases both God and the people."
     },
     "57": {
       "translation": [
         "so he may traverse the horizons in mercy,",
         "and govern them with tranquillity and dignity."
       ],
-      "sharh": "The heir’s rule is imagined spreading through the lands with mercy and composure. This calm prospect contrasts with the punishment scenes and completes the portrait of force coupled with benevolent government."
+      "sharh": "Harun is to bring mercy with him wherever he goes and govern the lands with calm and dignity."
     },
     "58": {
       "translation": [
@@ -417,7 +417,7 @@
         "You know that this is a wrist",
         "you would never leave without a bracelet."
       ],
-      "sharh": "The commentary identifies Harun as the wrist and the caliphate as its bracelet. The flattering image gently renews the demand that the father appoint his son to succeed him."
+      "sharh": "Harun is the wrist and the caliphate its bracelet. The caliph, Abu Tammam says, knows he would never leave that wrist bare."
     },
     "60": {
       "translation": [
@@ -428,7 +428,7 @@
     },
     "61": {
       "translation": [
-        "The radiant surahs of the Qur’an were sent down among you,",
+        "The radiant surahs of the Qur'an were sent down among you,",
         "and for you the finest poems are fashioned."
       ],
       "sharh": "The close joins the lineage’s association with revelation to its claim on poetry. The ode includes itself among the fine works made for its patrons, bringing the poet’s own service into the final compliment."
@@ -477,7 +477,7 @@
     "4.1.2": {
       "word": "بِخَيذَرَ",
       "head": "خَيذَر",
-      "meaning": "Khaydhar ibn Kawus, known as al-Afshin. Al-Suli’s main text has Khaydar; an independent phonetic trace supports the recorded dh despite its poor alignment score."
+      "meaning": "Khaydhar ibn Kawus, the commander known as al-Afshin. His name is also written Khaydar."
     },
     "4.1.4": {
       "word": "المِقدارِ",
@@ -558,12 +558,12 @@
       "word": "الضّاري",
       "head": "ضارٍ",
       "root": "ض ر ي",
-      "meaning": "Ravening, accustomed to attack. Al-Tabrizi has this reading; the studio card and al-Suli have al-sari, associated with collected venom. Transcriptions give “astray” or “oppressive”, and the initial consonant remains uncertain."
+      "meaning": "Fierce, accustomed to attack. Another reading, al-sari, suggests venom gathered up. Either word may be heard here."
     },
     "9.2.1": {
       "word": "وَطَّدَ",
       "root": "و ط د",
-      "meaning": "Made firm. Both editions and the card support this word; the decoders lose the emphatic doubled consonant, and the near-tied scores do not establish a clear alternative."
+      "meaning": "Set firmly in place."
     },
     "9.2.4": {
       "word": "شَفيرٍ",
@@ -587,7 +587,7 @@
       "word": "مُستَكِنِّ",
       "head": "مُستَكِنّ",
       "root": "ك ن ن",
-      "meaning": "Hidden or concealed. Al-Tabrizi also transmits an account rejecting the accusation of unbelief made here."
+      "meaning": "What lies hidden in the heart."
     },
     "11.1.1": {
       "word": "وَنَحا",
@@ -638,13 +638,13 @@
     "14.1.3": {
       "word": "سَعدٍ",
       "head": "سَعد",
-      "meaning": "Sa'd: the poem’s compressed naming of Abd Allah ibn Sa'd ibn Abi Sarh. Al-Tabrizi notes the historical name and his later return to Islam; the verse’s genealogy cannot simply be read literally."
+      "meaning": "Sa'd, the name used in the verse. It was his son Abd Allah who served as scribe."
     },
     "14.1.4": {
       "word": "لَعينِ",
       "head": "لَعين",
       "root": "ل ع ن",
-      "meaning": "Accursed, in the poem’s hostile description. The recorded genitive qualifies Sa'd; al-Tabrizi also discusses an accusative construction. The card, phonetic trace and connected-word comparison support the genitive vowel."
+      "meaning": "Accursed. It is Abu Tammam who calls him the accursed man of Banu Abi Sarh."
     },
     "14.2.4-5": {
       "word": "غَيرَ خِيارِ",
@@ -672,7 +672,7 @@
       "word": "عيرُهُم",
       "head": "عير",
       "root": "ع ي ر",
-      "meaning": "A caravan with its loads. Al-Suli’s main reading has their pale camels; the recording supports the caravan reading."
+      "meaning": "Their caravan. Another reading names their pale camels."
     },
     "16.2.2": {
       "word": "كَربَلاءَ",
@@ -683,7 +683,7 @@
       "word": "الأَوتارِ",
       "head": "أَوتار",
       "root": "و ت ر",
-      "meaning": "Claims for vengeance, singular witr. Al-Tabrizi prints “loads”; al-Suli and the recording support the figurative burden of vengeance."
+      "meaning": "Claims for vengeance. The family carry their claim for Husayn’s blood with them."
     },
     "17.1.2": {
       "word": "المُختارُ",
@@ -715,7 +715,7 @@
     "20.2.2": {
       "word": "اِصطَلى",
       "root": "ص ل ي",
-      "meaning": "Encountered the heat of fire. Al-Tabari reports that al-Afshin died in prison before his body was burned."
+      "meaning": "Felt the heat of the fire."
     },
     "20.2.3": {
       "word": "سِرَّ",
@@ -774,7 +774,7 @@
       "word": "لِأَعظُمِ",
       "head": "أَعظُم",
       "root": "ع ظ م",
-      "meaning": "Bones, plural of azm. Another transmitted vowel gives “the greatest polytheist”; the editions, card and an independent rounded-vowel trace support “bones” here."
+      "meaning": "Bones. Another vowel changes the phrase to “for the greatest polytheist”, Abu Tammam’s accusation."
     },
     "23.2.5": {
       "word": "لِلسّاري",
@@ -867,7 +867,7 @@
       "word": "وَاِستَنشَؤوا",
       "head": "اِستَنشَأَ",
       "root": "ن ش و",
-      "meaning": "Smelled or sought a scent. Al-Tabrizi discusses this unusual hamzated form; another reading lacks the hamza. The card’s hamza has been given its modern seat in the plural spelling."
+      "meaning": "They sniffed out the scent."
     },
     "29.1.3": {
       "word": "قُتاراً",
@@ -1000,13 +1000,13 @@
       "word": "زَخارِفُهُ",
       "head": "زَخارِف",
       "root": "ز خ ر ف",
-      "meaning": "False adornments or attractive appearances that misrepresent their substance."
+      "meaning": "The devotion and loyal counsel he made a show of offering the caliph."
     },
     "38.2.4": {
       "word": "ناضِرٍ",
       "head": "ناضِر",
       "root": "ن ض ر",
-      "meaning": "Fresh and flourishing. Both editions and the card have d, while the transcripts give nazir, “looking”, and the phone trace yields a fricative. The text retains the sense of freshness required by the comparison with precious wood and records the pronunciation difference."
+      "meaning": "Fresh and flourishing. Its sound echoes nudar, the precious wood at the end of the line."
     },
     "38.2.5": {
       "word": "بِنُضارِ",
@@ -1040,7 +1040,7 @@
     "42.1.4": {
       "word": "لِلسّامِرِيِّ",
       "head": "السّامِرِيّ",
-      "meaning": "The Samaritan of Qur’an 20:85–97, associated with the calf; invoked as someone whose people enable his scheme."
+      "meaning": "The Samaritan of Qur'an 20:85–97, associated with the calf; invoked as someone whose people enable his scheme."
     },
     "42.1.5": {
       "word": "قَبيلُهُ",
@@ -1051,12 +1051,12 @@
     "42.2.2": {
       "word": "خارَ",
       "root": "خ و ر",
-      "meaning": "Lowed like cattle, recalling the calf that produced a lowing sound in the Qur’anic account."
+      "meaning": "Lowed like cattle, recalling the calf that produced a lowing sound in the Qur'anic account."
     },
     "43.1.1": {
       "word": "وَثَمودُ",
       "head": "ثَمود",
-      "meaning": "Thamud: Salih’s people in the Qur’an, associated with the killing of the she-camel and the punishment that followed."
+      "meaning": "Thamud: Salih’s people in the Qur'an, associated with the killing of the she-camel and the punishment that followed."
     },
     "43.1.4": {
       "word": "يُدهِنوا",
@@ -1067,7 +1067,7 @@
     "43.2.5": {
       "word": "قُدارِ",
       "head": "قُدار",
-      "meaning": "Qudar ibn Salif: the name given in traditional accounts to the man who killed the she-camel; the Qur’an itself does not name him."
+      "meaning": "Qudar ibn Salif: the name given in traditional accounts to the man who killed the she-camel; the Qur'an itself does not name him."
     },
     "44.1.5": {
       "word": "بُرَحائِها",
@@ -1099,12 +1099,12 @@
     "45.2.2": {
       "word": "ثانٍ",
       "root": "ث ن ي",
-      "meaning": "The second of two. Al-Tabrizi discusses the curtailed ending in this accusative position and alternative readings; the recitation preserves the n of nunation."
+      "meaning": "The other of a pair. The words allude to the Prophet and Abu Bakr in the cave."
     },
     "45.2.3-6": {
       "word": "إِذ هُما في الغارِ",
       "head": "إِذ هُما في الغار",
-      "meaning": "“When the two were in the cave”: Muhammad and Abu Bakr, recalling Qur’an 9:40 and contrasting the honoured pair with the displayed bodies."
+      "meaning": "“When the two were in the cave”: Muhammad and Abu Bakr, recalling Qur'an 9:40 and contrasting the honoured pair with the displayed bodies."
     },
     "46.1.2": {
       "word": "اِنتَبَذا",
@@ -1113,8 +1113,8 @@
       "meaning": "Withdrew or moved apart into a separate place."
     },
     "46.1.3": {
-      "word": "لِكَما",
-      "meaning": "“So that”, a shortened poetic form of likayma. Both editions print it and the phone trace favours the short form; the card and automatic transcripts use the fuller spelling, so vowel length is not conclusively settled."
+      "word": "لِكَيما",
+      "meaning": "So that. It introduces the reason the two drew aside."
     },
     "46.1.4": {
       "word": "يَطوِيا",
@@ -1173,7 +1173,7 @@
       "word": "ضَوامِرٍ",
       "head": "ضَوامِر",
       "root": "ض م ر",
-      "meaning": "Lean mounts, figuratively the wooden stakes supporting the bodies."
+      "meaning": "Lean horses, the poet’s image for the wooden stakes."
     },
     "48.2.4-5": {
       "word": "مَربِطِ النَّجّارِ",
@@ -1272,7 +1272,7 @@
     },
     "55.1.1": {
       "word": "هُم",
-      "meaning": "The recorded plural is supported by both full transcripts, independent clips and an m in the phone trace. Both editions and the card print “he”, referring to Harun; the plural can return to the Abbasids named earlier."
+      "meaning": "They, probably the Abbasids named two verses earlier. Both editions have “he”, which singles out Harun."
     },
     "55.1.2": {
       "word": "نَوءُ",
@@ -1296,7 +1296,7 @@
       "word": "بِمُهتَدٍ",
       "head": "مُهتَدٍ",
       "root": "ه د ي",
-      "meaning": "A guided man, here Harun. Al-Suli’s main text has “an Indian sword”; the audio comparisons support al-Tabrizi’s guided-man reading."
+      "meaning": "A man who follows right guidance, here Harun."
     },
     "56.2.2": {
       "word": "البَرِيَّةُ",
@@ -1392,7 +1392,13 @@
     "19.1.6": {
       "word": "خَيذَرٍ",
       "head": "خَيذَر",
-      "meaning": "Khaydhar, al-Afshin. The card and the recorded ending support genitive nunation; giving a normally restricted foreign name a fully declined ending is permitted in verse."
+      "meaning": "Khaydhar ibn Kawus, known as al-Afshin."
+    },
+    "10.2.4": {
+      "word": "وَالإِصرارِ",
+      "head": "إِصرار",
+      "root": "ص ر ر",
+      "meaning": "Persistence. Another reading means doing harm."
     }
   }
 }

@@ -4,77 +4,77 @@
     "name": "Shawared"
   },
   "title": "You recognise Zaynab’s dwellings by the dune",
-  "intro": "Ibn Ishaq transmits this poem by Hassan ibn Thabit in his account of the dead cast into the well after the Muslim victory at Badr in 2 AH (624 CE). It opens with Zaynab’s deserted dwelling, then turns from longing to the victory, describing the army and naming fallen leaders of Quraysh. It ends with Muhammad addressing the dead and an answer the poet imagines they would give. The recording contains all sixteen verses in the order of Walid Arafat’s edition, with performed variants explained in the notes.",
+  "intro": "By a sand dune Hassan ibn Thabit can still read the traces of Zaynab’s dwelling like lines on parchment. He turns from them to the morning the Muslims met Quraysh at Badr in 624. Ibn Ishaq preserves the poem in his account of the dead cast into the well at Badr. Hassan ends at the well, with the Prophet’s question and the answer he imagines the dead would give.",
   "abyat": {
     "1": {
       "translation": [
         "You recognise Zaynab’s dwellings by the dune,",
         "like written lines on fresh parchment."
       ],
-      "sharh": "The recognisable traces of a deserted dwelling resemble writing. This conventional opening of remembered love leads towards a deliberate change of subject: victory at Badr. Al-Suhayli instead understands the parchment’s adjective as worn or soiled."
+      "sharh": "He can still trace the outlines of Zaynab’s dwelling in the sand as a reader follows lines of writing on parchment."
     },
     "2": {
       "translation": [
         "Winds take turns upon them, and every dark cloud",
         "of the seasonal rain, pouring in torrents."
       ],
-      "sharh": "Wind and rain repeatedly pass over the abandoned site. The dark clouds bring the seasonal rain that marks the ground with growth, but here their repeated passage also wears away the dwelling’s traces."
+      "sharh": "Wind and downpours take turns over the empty camp, wearing away the lines he has just recognised."
     },
     "3": {
       "translation": [
-        "Their traces have grown worn; the place lies",
+        "Their traces have worn away. The place lies",
         "desolate, its beloved dweller gone."
       ],
-      "sharh": "The dwelling survives only as worn traces. Its desolation matters because the person who made it dear is no longer there; the verse need not mean that this person has died."
+      "sharh": "He still knows the place, worn as its traces are. What makes it desolate for him is Zaynab’s absence."
     },
     "4": {
       "translation": [
         "Leave off remembering day after day,",
         "and cool the heat of your grieving heart."
       ],
-      "sharh": "The speaker checks his own recurring grief. This command marks the turn from the deserted dwelling to a communal subject that can displace private sorrow."
+      "sharh": "He tells himself to stop going back to the dwellings in his mind each day and give his grief time to cool."
     },
     "5": {
       "translation": [
         "Tell instead of what bears no blemish,",
-        "truthfully, unlike the report of a liar:"
+        "and tell it truly, as a liar never could."
       ],
-      "sharh": "He asks for an account whose truth can withstand scrutiny. The next verse supplies its subject; the claim to accuracy belongs to the poem’s rhetoric and does not make every poetic detail an independent historical record."
+      "sharh": "He wants a story he can tell truthfully. The one he has in mind happened on the morning of Badr."
     },
     "6": {
       "translation": [
-        "what the Sovereign granted us at dawn at Badr,",
+        "Tell what the Sovereign granted us on the morning of Badr,",
         "our share of victory over the polytheists."
       ],
-      "sharh": "The victory is presented as God’s gift to the Muslim community. The collective “us” identifies Hassan with that community; it does not establish that he personally fought at Badr."
+      "sharh": "He counts himself among the Muslims when he says “us” and gives God the credit for their victory."
     },
     "7": {
       "translation": [
         "That morning their mass seemed Mount Hira,",
         "its flanks showing at the approach of sunset."
       ],
-      "sharh": "The enemy army’s bulk resembles a mountain outlined near sunset. The sunset belongs to the comparison, not a new date for the morning battle, and Hira is the image rather than the battlefield."
+      "sharh": "Seeing the massed ranks of Quraysh that morning, he pictures Mount Hira, its flanks standing out against the evening sky."
     },
     "8": {
       "translation": [
         "We met them with a force of our own,",
         "like lions of the thickets, beardless youths and greybeards."
       ],
-      "sharh": "The army responds to the mountain-like enemy with the courage of lions. Young and old take part together; their ages suggest the breadth of the community’s commitment."
+      "sharh": "Against that mountain of men come fighters he likens to lions, from youths still without beards to grey-haired men."
     },
     "9": {
       "translation": [
         "Before Muhammad, they gave him their support",
         "against his enemies in the dust of war."
       ],
-      "sharh": "They stand before Muhammad and support him against his enemies. The dust makes the battle a physical scene, while the verb stresses mutual aid rather than isolated prowess."
+      "sharh": "In the dust of the fighting these men take their stand in front of Muhammad and come to his aid."
     },
     "10": {
       "translation": [
         "In their hands are keen-edged swords,",
         "and every battle-tested spear with stout joints."
       ],
-      "sharh": "The first half names swords; the second leaves “spear” implicit. Its stout joints are the nodes of the shaft, not the ankles of a warrior."
+      "sharh": "Alongside the sharpened blades he singles out the stout joints in the shaft of each spear. These weapons have seen use."
     },
     "11": {
       "translation": [
@@ -88,21 +88,21 @@
         "We left Abu Jahl fallen,",
         "and Utba lying on the ground."
       ],
-      "sharh": "The boast becomes concrete through two named opponents killed at Badr. Their standing among Quraysh gives their fall significance beyond the defeat of unnamed soldiers."
+      "sharh": "He begins naming the leaders of Quraysh who fell. Abu Jahl lies dead and Utba is left on the hard ground."
     },
     "13": {
       "translation": [
         "And Shayba we left among men",
         "of honoured lineage when they recounted their ancestry."
       ],
-      "sharh": "The opponents’ distinguished ancestry is acknowledged, not denied. Their social standing makes their defeat more telling within the poem’s account of victory."
+      "sharh": "Shayba, Utba’s brother, fell with men whose families had every reason for pride when they named their forebears."
     },
     "14": {
       "translation": [
         "God’s Messenger calls to them, after",
-        "we cast them in groups into the well:"
+        "we cast them in groups into the well."
       ],
-      "sharh": "The verse turns from battle to its aftermath. Ibn Ishaq’s account describes Muhammad addressing the dead in the well; the poem prepares his challenge in the next verse."
+      "sharh": "After the dead have been cast into the well in groups, the Prophet calls to them. In Ibn Ishaq’s account he calls Utba, Shayba and Abu Jahl by name."
     },
     "15": {
       "translation": [
@@ -113,33 +113,33 @@
     },
     "16": {
       "translation": [
-        "They did not speak; had they spoken, they would have said,",
-        "“You spoke the truth; your judgement was sound.”"
+        "They said nothing. Had they spoken, they would have said,",
+        "“You spoke the truth. Your judgement was sound.”"
       ],
-      "sharh": "The final answer is expressly imagined: they do not speak. The conditional lets the defeated opponents acknowledge the truth in the poem without claiming that they audibly replied."
+      "sharh": "The dead give no answer. Hassan imagines the words they would have addressed to the Prophet if they could speak."
     }
   },
   "words": {
     "1.1.1": {
       "word": "عَرَفتَ",
-      "meaning": "Addresses himself or a listener. The performance favours the second-person ending, which Arafat records from the manuscripts; the sira also transmits “I recognised.”",
+      "meaning": "The recitation favours “you recognised”. Ibn Ishaq gives “I recognised”, with Hassan speaking directly for himself.",
       "head": "عَرَفَ",
       "root": "ع ر ف"
     },
     "1.1.3": {
       "word": "زَينَبَ",
-      "meaning": "Zaynab: the beloved named in the opening; the poem alone does not securely identify a historical person.",
+      "meaning": "The beloved whose deserted dwelling he recognises by the dune.",
       "head": "زَينَب"
     },
     "1.1.4": {
       "word": "بِالكَثيبِ",
-      "meaning": "A mound or dune of sand, locating the dwellings without securely identifying a particular site.",
+      "meaning": "A mound of sand.",
       "head": "الكَثيب",
       "root": "ك ث ب"
     },
     "1.2.2": {
       "word": "الوَحيِ",
-      "meaning": "Writing or written marks in an old sense of the word; it does not mean divine revelation here.",
+      "meaning": "Writing, here the lines left on parchment.",
       "head": "الوَحي",
       "root": "و ح ي"
     },
@@ -199,7 +199,7 @@
     },
     "4.2.1": {
       "word": "وَرُدَّ",
-      "meaning": "Turn back or dispel: a command to ease the pain in his breast. The short vowel favours an imperative, though the acoustic comparison is close.",
+      "meaning": "Dispel the pain in your breast. The command continues “leave off” in the first half.",
       "head": "رُدَّ",
       "root": "ر د د"
     },
@@ -234,7 +234,7 @@
     },
     "7.1.2": {
       "word": "كَأَنَّ",
-      "meaning": "“As though”: it compares the army to Mount Hira. Some transcription outputs write “was,” but both isolated readings recover the comparison, which fits the metre."
+      "meaning": "“As though.” The army looks to him as massive as a mountain."
     },
     "7.1.4": {
       "word": "حِراءٌ",
@@ -271,7 +271,7 @@
     },
     "9.2.4-5": {
       "word": "رَهجِ الحُروبِ",
-      "meaning": "The dust of battle. The middle consonant may be unvowelled or take a short a; the performance favours the former. Another version has the “scorching heat of war.”",
+      "meaning": "The dust raised by fighting. Another reading has “the scorching heat of war”.",
       "head": "رَهج الحُروب",
       "root": "ر ه ج"
     },
@@ -288,7 +288,7 @@
     },
     "10.2.3-4": {
       "word": "خاظي الكُعوبِ",
-      "meaning": "A spear with stout, strong shaft-joints. The transcription models write a d-like consonant, while independent phone decoding gives a voiced dental sound. The exact consonant remains qualified; the text retains the attested dictionary word.",
+      "meaning": "Stout at the joints, describing the shaft of a spear. The middle consonant (ظ) in khazi (خاظي) is hard to distinguish in the recitation. Al-Zabidi quotes this very line to illustrate the word.",
       "head": "خاظي الكُعوب",
       "root": "خ ظ و"
     },
@@ -316,7 +316,7 @@
     },
     "11.2.5": {
       "word": "الصَّليبِ",
-      "meaning": "Firm, strong and steadfast, describing the faith; this adjective does not refer to a cross.",
+      "meaning": "Firm and strong, describing the faith that unites the two tribes.",
       "head": "الصَّليب",
       "root": "ص ل ب"
     },
@@ -355,7 +355,7 @@
     },
     "14.2.2": {
       "word": "كَباكِبَ",
-      "meaning": "Groups or clusters, plural of kabkaba; the word itself does not mean “headfirst.”",
+      "meaning": "Groups or clusters of people.",
       "head": "كَباكِب",
       "root": "ك ب ك ب"
     },

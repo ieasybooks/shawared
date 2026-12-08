@@ -74,3 +74,11 @@ The competing forms below were scored on the same word interval. Higher scores s
 | 38.2.1 · 262.54–262.62 | لا -5.72 · ما -6.91 |
 
 The editorial comparisons use continuous Cohere and Audar transcriptions, independent decoding of real audio clips, and same-interval word fits. Direct human listening was unavailable during this edit.
+
+## Notes on the explanations
+
+The framing keeps the people and evening camels in the supposedly empty campsite. At 9 «والنجل بعض من نجله» supplies the second step of the poet’s genealogical riddle, while 19 makes the bread the measure of the unworthy guest. [Al-Wahidi, pp. 183–184](https://shamela.ws/book/754/183) · [The guest and his bread](https://shamela.ws/book/754/184).
+
+At 22 the prince’s clothes fear giving up their place on his shoulders because «يخلع ثيابه على من يجالسه». At 33 al-Wahidi relates the crossed lances to the giving, «لا يمنعه الحرب عن الجود». At 38 the sword itself praises the hand able to draw out its quality, as the poet praises a reader worthy of his verse. [Muʿjiz, p. 207](https://shamela.ws/book/753/207) · [Al-Wahidi, p. 185](https://shamela.ws/book/754/185) · [Muʿjiz, p. 209](https://shamela.ws/book/753/209).
+
+At 33 the spears pierce the prince as he gives. Al-Wahidi glosses «تشجره» with «تنفذ فيه وتخالفه». The English first half and its word card now keep the contact, and the Arabic explanation makes it explicit. [Al-Wahidi, p. 185](https://shamela.ws/book/754/185) · [Muʿjiz, p. 208](https://shamela.ws/book/753/208).

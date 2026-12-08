@@ -4,14 +4,14 @@
     "name": "Al-Buhturi's Diwan, Hasan Kamil al-Sayrafi and Abd al-Rahman al-Barquqi editions"
   },
   "title": "Turn towards Layla's dwelling, and let us greet it",
-  "intro": "Al-Buhturi describes al-Mutawakkil's pool in his pleasure grounds near Samarra, joining the scene to praise of its patron. Layla's deserted dwelling and private pleasures lead into images of water, stars and fish, before the pool's outpouring becomes the caliph's generous hand. Ibn al-Athir cites this transition as an example of a skilful move into praise, while al-Sayrafi explains the architecture and textual variants. Osama al-Nahari recites thirty-nine of the forty printed bayts, omitting one about the caliphate whose absence affects the following pronoun.",
+  "intro": "At Layla’s abandoned home al-Buhturi asks for rain. At al-Mutawakkil’s pool near Samarra, water is so plentiful that the Tigris grows jealous and the stars set another sky beneath its surface. When the pool overflows, the poet sees the caliph’s open hand. Al-Sayrafi tentatively dates the poem to 247 AH.",
   "abyat": {
     "1": {
       "translation": [
         "Turn towards Layla's dwelling, and let us greet it;",
         "yes, and ask it about some of its people."
       ],
-      "sharh": "He asks his companions to turn aside to Layla's former home and question it about its people. This conventional opening at a deserted dwelling will give way to the inhabited splendour of the caliph's pool."
+      "sharh": "He asks his companions to greet Layla’s home and question it about the people who lived there. “Yes” can sound like an answer to another rider. Al-Amidi heard it as a word the opening could have done without."
     },
     "2": {
       "translation": [
@@ -85,8 +85,8 @@
     },
     "12": {
       "translation": [
-        "it is enough, in proof of its high rank,",
-        "that it counts as first, and the sea as second."
+        "Such is its standing that when you rank the waters,",
+        "the pool comes first and the sea second."
       ],
       "sharh": "The pool outranks the sea in an imagined hierarchy. This is praise of its visual effect and craftsmanship, not a geographical measurement."
     },
@@ -109,7 +109,7 @@
         "As though Solomon's jinn had undertaken",
         "its creation, refining every detail of its design."
       ],
-      "sharh": "Its craftsmanship seems worthy of the jinn placed at Solomon's service. The comparison praises extraordinary precision rather than claiming a supernatural construction history."
+      "sharh": "The work is so finely finished that he pictures the jinn who built for Solomon attending to every detail. That thought brings the Queen of Sheba into the next verse."
     },
     "16": {
       "translation": [
@@ -169,17 +169,17 @@
     },
     "24": {
       "translation": [
-        "They have a spacious courtyard in its depths when they descend,",
-        "and a broad hall above."
+        "When they dive, a spacious basin opens below them,",
+        "and above they have a great hall."
       ],
-      "sharh": "Depth and surface become the lower courtyard and upper hall of a residence. The fish inhabit an underwater counterpart to the architecture around the pool."
+      "sharh": "When the fish dive they find a broad basin built into the bottom of the pool. When they rise, the water opens out like the great entrance hall of a house."
     },
     "25": {
       "translation": [
         "They incline towards the dolphin's likeness, reassured",
         "by its narrowed eyes facing them."
       ],
-      "sharh": "The fish seem reassured by a dolphin statue's facing, narrowed eyes. The poet gives an inert image the appearance of communication with living creatures."
+      "sharh": "Opposite the lower basin stood a carved dolphin. The fish lean towards it as though its narrowed eyes had given them a friendly look."
     },
     "26": {
       "translation": [
@@ -200,7 +200,7 @@
         "Its beauty gains another beauty:",
         "his name, when spoken, is among its names."
       ],
-      "sharh": "The pool's association with its patron adds another kind of distinction to its visual beauty. Its shared name makes the connection between monument and ruler explicit."
+      "sharh": "The pool was called al-Ja'fariyya after Ja'far al-Mutawakkil. For the poet, even its name adds to its beauty by recalling the man who had it built."
     },
     "29": {
       "translation": [
@@ -225,10 +225,10 @@
     },
     "32": {
       "translation": [
-        "He showed humility when he attained it, from piety;",
-        "it attained him, and walked proudly in its delight."
+        "He humbled himself in piety when he gained the caliphate.",
+        "When it gained him, it walked tall with pride."
       ],
-      "sharh": "He gains the caliphate humbly, while the personified caliphate takes pride in gaining him. Its antecedent is named in the printed verse omitted immediately before this one in the recording."
+      "sharh": "What Ja'far gains is the caliphate, named in a verse the reciter skips here. He accepts it with humility. In his hands the caliphate itself struts with pride."
     },
     "33": {
       "translation": [
@@ -263,7 +263,7 @@
         "You spread gifts among them, adding to the number of",
         "noble deeds, and proclaiming generosity's name aloud."
       ],
-      "sharh": "The gifts enlarge the record of noble deeds and make generosity publicly known. The Arabic word for those noble qualities is split across the two halves, which therefore remain syntactically linked."
+      "sharh": "His gifts add to the tally of noble deeds and give people another reason to speak of generosity. You can hear the word for high honour carry across the half-line break."
     },
     "38": {
       "translation": [
@@ -274,8 +274,8 @@
     },
     "39": {
       "translation": [
-        "God gave it to you, recognising your rightful claim;",
-        "you are worthy, and give it by God's rightful claim."
+        "God gave you the world, seeing you worthy to receive it.",
+        "You give it away in fulfilment of God’s claim."
       ],
       "sharh": "The poem ends by pairing his right to receive power with the divine claim that he give in turn. Possession and obligation are joined in the final praise."
     }
@@ -320,7 +320,7 @@
       "word": "يُنيرُها",
       "head": "أَنارَ",
       "root": "ن ي ر",
-      "meaning": "Weaves its cross-threads. The card and the independent vowel trace support yuniruha; al-Sayrafi gives both nara and anara for weaving, so this is more specific than “illuminates”."
+      "meaning": "Lays the threads crosswise. The next verb lays them lengthwise, as lightning weaves the camp a garment of rain."
     },
     "3.2.4": {
       "word": "وَيُسديها",
@@ -458,7 +458,7 @@
       "word": "غَضَّةَ الأَطرافِ",
       "head": "غَضّ",
       "root": "غ ض ض",
-      "meaning": "Tender-limbed, with the freshness and softness of new growth."
+      "meaning": "Soft and fresh of limb. Al-Sayrafi also suggests the word could mean her eyes, giving her a languid gaze."
     },
     "10.1.4": {
       "word": "مُرهَفَةً",
@@ -510,7 +510,7 @@
       "word": "كَالغَيرى",
       "head": "غَيرى",
       "root": "غ ي ر",
-      "meaning": "Like a jealous woman, the feminine of ghayran; some transcripts misdivide its ending and the following verb into a plural form."
+      "meaning": "Like a jealous woman. The Tigris envies the pool its beauty."
     },
     "13.2.5": {
       "word": "تُباهيها",
@@ -550,7 +550,7 @@
       "word": "عَن عُرُضٍ",
       "head": "عُرُض",
       "root": "ع ر ض",
-      "meaning": "From the side or in passing; both vowels are u in the printed vocalisation and the card."
+      "meaning": "From the side, in passing."
     },
     "16.2.3": {
       "word": "الصَّرحُ",
@@ -586,7 +586,7 @@
       "word": "مِنَ السَّبائِكِ",
       "head": "سَبيكَة",
       "root": "س ب ك",
-      "meaning": "From cast ingots of silver. The performed “from” agrees with al-Barquqi; al-Sayrafi has a different preposition."
+      "meaning": "From ingots, pieces of silver cast in moulds. The water looks like silver melted and running through the channels."
     },
     "19.1.3": {
       "word": "الصَّبا",
@@ -651,7 +651,7 @@
       "word": "تَنفُضُ",
       "head": "نَفَضَ",
       "root": "ن ف ض",
-      "meaning": "Shakes or flutters its feathers; the retained consonant is f, supported by print, card and the independent phone trace."
+      "meaning": "Shakes its feathers. Muhammad Sabri proposed the variant تنقض with qaf (ق) for the quiver in the feathers, like the trembling of a fish’s fins."
     },
     "23.2.5": {
       "word": "خَوافيها",
@@ -663,7 +663,7 @@
       "word": "صَحنٌ",
       "head": "صَحن",
       "root": "ص ح ن",
-      "meaning": "The open courtyard of a house, here the pool's lower space."
+      "meaning": "A broad basin built into the bottom of the pool for the fish."
     },
     "24.1.3": {
       "word": "رَحيبٌ",
@@ -686,7 +686,7 @@
     "25.1.3-4": {
       "word": "صورَةِ الدُّلفينِ",
       "head": "دُلفين",
-      "meaning": "The dolphin's likeness: a statue in the pool, expressly identified as such by al-Sayrafi, not a live dolphin."
+      "meaning": "The carved dolphin facing the lower basin where the fish swim."
     },
     "25.2.2": {
       "word": "اِنزِواءٌ",
@@ -698,7 +698,7 @@
       "word": "بِعَينَيهِ",
       "head": "عَين",
       "root": "ع ي ن",
-      "meaning": "With its two eyes. Both editions, the card and Cohere support the dual; Audar sometimes gives the singular, and the acoustic comparison does not decisively distinguish them."
+      "meaning": "The two eyes of the dolphin statue facing the fish. The number is hard to hear. Both editions have two eyes."
     },
     "26.1.3": {
       "word": "القُصوى",
@@ -722,7 +722,7 @@
       "word": "لَجَّت",
       "head": "لَجَّ",
       "root": "ل ج ج",
-      "meaning": "Persisted or poured on without restraint. Print, card and full transcripts give j; the phone trace is z-like, so the consonant is not independently settled by sound alone."
+      "meaning": "Kept pouring out, bringing to mind a hand that keeps giving."
     },
     "27.2.4-5": {
       "word": "سالَ واديها",

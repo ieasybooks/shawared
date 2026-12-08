@@ -171,3 +171,35 @@ Cohere transcribed all 458 half-lines with 0.05 seconds of padding on each side.
 | 227.1 | «أَقامَ عَلى أَبوابِها داعِيَ الهُدى» | «موسوعة النابلسي للعلوم الاسلامية» | «أقام على أبوابها داعي الهدى أهل» | The narrow model generated a lecture title. Both whole-file readings preserve the herald at the gates. The case and the original-clock vowel are discussed above. |
 | 227.2 | «هَلُمّوا إِلى دارِ السَّعادَةِ تَغنَموا» | «[21] هلموا إلى دار السعادة تظلمون» | «هداها نمو إلى دار السعادة تغنم» | «تغنموا» promises gain to the people who respond to the summons. Iraqi p. 240 and the Damascus version p. 60 give the verb. |
 | 228.2 | «مِنَ النّاسِ وَالرَّحمَنُ بِالخَلقِ أَعلَمُ» | «موسوعة النابلسي للعلوم الاسلامية» | «من الناس والرحمن بالخلق أعلم» | The narrow model generated a lecture title. Iraqi p. 240 and Al Yusuf p. 60 name the people as God’s planting and describe his knowledge of creation. |
+
+### Greetings and the oath, 1–26
+
+Mustafa Iraqi, *al-Rihla ila bilad al-ashwaq*, p. 147, glosses «الروح: الراحة» and «الريحان: نبت طيب الرائحة» at 2. The recorded «رعوهم» at 3 gives the caregivers a place among the recipients. Iraqi reads the wider company as those who follow the Prophet’s example and pass it on, «وبهم يهدي الله العباد» (p. 152). [P. 147](https://archive.org/details/FP59473/page/n146/mode/1up) · [P. 152](https://archive.org/details/FP59473/page/n151/mode/1up)
+
+At 17 the footnote takes «حُوّم» from a bird circling, «حام الطائر حول الشيء دار», and the commentary describes people to whom death is easier than submission. The oath ends at 18, «ثم يجيء جواب هذا القسم». At 22 the imagined reunion increases his longing, «فتتخيل المنى قريبة فيزيد هذا من لوعتها». [P. 149](https://archive.org/details/FP59473/page/n148/mode/1up) · [Pp. 153–154](https://archive.org/details/FP59473/page/n152/mode/1up)
+
+### Pilgrimage and farewell, 27–86
+
+Iraqi pp. 157–158 defines the raising of the voice in the talbiya and the place of entering ihram. His explanation of 39–45 names the destination at Arafat, «وإن كان موقف يوم العرض أعظم», and distinguishes the gathering from the Day of Judgment. For 46–49, pp. 168–169 quote the reports of the divine address and explain «العتق من أسر الذنوب السالفة» and the pilgrim still working towards freedom. P. 170 takes the building in 53–55 to be Satan’s work. [P. 157](https://archive.org/details/FP59473/page/n156/mode/1up) · [Pp. 167–170](https://archive.org/details/FP59473/page/n166/mode/1up)
+
+At 56 «جمع هي مزدلفة» (p. 170). In 57–58 al-Aqaba and Abraham’s rite follow. Quran 22:29 supplies the order in 62–63, «ثُمَّ لْيَقْضُوا تَفَثَهُمْ وَلْيُوفُوا نُذُورَهُمْ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ». At 66 the place مِنى sounds like مُنى, wishes. The closing phrase at 83, «قضى نحبه», is glossed «مات» on p. 175. [Quran 22:29](https://quran.com/22/29) · [Iraqi, p. 175](https://archive.org/details/FP59473/page/n174/mode/1up)
+
+### A heart called to account, 87–142
+
+Iraqi p. 176 prints «التلوّم», glossed «الانتظار والمكث». The performance’s «التنوّم» leads naturally to «لا تصحو». At 90–109 the scholar who lights the way for others is judged by his own actions. Iraqi pp. 187–189 contrasts «متماوت، متقاعس» when called to obey with «سارعت» in pursuit of desire and asks «فأنّى لغيرك أن يقتدي بك». The Arabic forms behind the hard-to-hear words remain in the tapped notes at 109, 112 and 115. [P. 176](https://archive.org/details/FP59473/page/n175/mode/1up) · [Pp. 187–189](https://archive.org/details/FP59473/page/n186/mode/1up)
+
+At 116 Iraqi p. 190 gives the deliberately unspoken end of a fine meal, «بقايا وفضلات». The shaded tree and brief stay at 118–120 are discussed on p. 192. At 130 Iraqi considers revelation, water of life and the Prophet’s pool, preferring the last («والأقرب من هذا أن يقصد بالحوض الحوض المورود»). He takes the cheek at the threshold in 132 as «كناية عن شدة تذلله إلى الله». His quotation on p. 200 relates acceptance to the divine will. [P. 190](https://archive.org/details/FP59473/page/n189/mode/1up) · [P. 198](https://archive.org/details/FP59473/page/n197/mode/1up) · [P. 200](https://archive.org/details/FP59473/page/n199/mode/1up)
+
+### The warning and the book of deeds, 143–165
+
+Iraqi p. 206 calls the wishes at 143 «الأماني الكاذبة التي لا تسندها الأعمال» and identifies the transmitted image of biting down on the Sunnah at 146. The question in 148–149 recalls Quran 28:65 («ماذا أجبتم المرسلين»). At 150 Iraqi glosses «جُنّة: وقاية», and p. 208 identifies the bridge and the perils of crossing. [Iraqi, pp. 203–206](https://archive.org/details/FP59473/page/n202/mode/1up) · [P. 208](https://archive.org/details/FP59473/page/n207/mode/1up) · [Quran 28:65](https://quran.com/28/65)
+
+The two deliveries in 158–161 recall Quran 84:7–12 and 69:19, 25. On p. 204 Iraqi glosses «العدل: الفدية، ما يفتدى به» and «الصرف: التوبة» at 162. At 164 both Iraqi p. 205 and the Damascus collection, p. 57, print «فالسيل», while the existing recitation note records death as the pursuer. [Quran 84:7–12](https://quran.com/84/7-12) · [Iraqi, p. 204](https://archive.org/details/FP59473/page/n203/mode/1up) · [Damascus, p. 57](https://mc.dlib.nyu.edu/files/books/princeton_aco002889/princeton_aco002889_lo.pdf#page=69)
+
+### Paradise and the garden of learning, 166–229
+
+Ibn al-Qayyim quotes 166 onward in *Hadi al-arwah*, ed. al-Nushayri, pp. 12–15. P. 12 gives «نظرة أهدت إلى الوجه نضرة» and prints «يسلو» in the second half. At 177 p. 13 has «الفجرين», with «البحرين» in three witnesses, and puts the halves of 185–186 in the order of the performance. P. 14 calls Paradise «منازلك الأولى» and gives the market’s advance payment. [Pp. 12–15](https://api.alukah.net/books/files/book_12836/bookfile/hadiarwah.pdf#page=12)
+
+Iraqi, p. 219, explains the poetic bachelorhood at 191 as «الصبر والابتعاد عما يعوق عن الوصول» and expressly qualifies a literal reading. At 201 his note says «أسلف التجار: أي أعجلوا الثمن». His p. 222 telescopes the two verses before 211, while the earlier Damascus collection, p. 59, has two distinct verses of the light and the greeting. Iraqi’s discussion on p. 230 gives «إذ سطع لهم نور فرفعوا رؤوسهم». [Iraqi, p. 219](https://archive.org/details/FP59473/page/n218/mode/1up) · [P. 221](https://archive.org/details/FP59473/page/n220/mode/1up) · [Damascus, p. 59](https://mc.dlib.nyu.edu/files/books/princeton_aco002889/princeton_aco002889_lo.pdf#page=71)
+
+At 212–213 Iraqi p. 237 relates the gift to the account «أحلّ عليكم رضواني». P. 239 prints the betrayal by the talebearer at 222. The glossary on p. 240 identifies «نزلها: ما يقدّم للضيف فيها، نزيلها: ضيفها» and understands the herald as the object of the verb at 227. [P. 237](https://archive.org/details/FP59473/page/n236/mode/1up) · [Pp. 239–240](https://archive.org/details/FP59473/page/n239/mode/1up)

@@ -79,3 +79,33 @@ The rows include earlier flagged cuts as well as the current verification. The l
 | 62.1 | «وقمت الي عنس تخوننيها» | «وقمت إلى عنز تخوننيها» | «تخوّنَ نَيَّها» is a verb and its object, the fat of the camel. Both short transcripts merge their boundary. Widened Audar also gives «عنز» for the mature she-camel «عنس». The diwan gloss on p. 101 and the studio card identify both words. |
 | 64.1 | «وماء بمومات قليل انيسه» | «وماء بمومات قليل أنيسه» | «بموماةٍ» is a desert waste. The construct heard in connected speech includes the t of ta marbuta. Both short transcripts spell that sound with a final t. The printed singular on p. 102 is followed by the adjective «قليل». |
 | 66.2 | «من الليل اما قد مضي منه اكثر» | «من الليل أم ما قد مضى منه أكثر» | The sequence is «أم ما قد مضى», completing «أما بعد موردي» with the alternative part of the night. The two adjacent m sounds coalesce in recitation. Widened Audar separates the two words, as do diwan p. 102 and continuous Cohere. |
+
+### Bilingual review, verses 1–18
+
+Abd al-Hamid pp. 92–95 takes the opening as self-address. At 2 the diwan gives the second-person verb «فتبلغ عذراً» where the dossier records a sound closer to the participle. At 6 the person he meets in «كلما لاقيتها» is Nu'm, while her relative is the one who scowls. At 11 Nu'm speaks to Asma. At 15 «أشعث أغبر» means a man with dishevelled hair covered in dust. The English now keeps both details.
+
+Abd al-Hamid’s scans n5–n8 and the page-matched anthology witnesses are saved in the parent evidence folder. [p. 92](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n5/mode/1up) · [p. 93](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n6/mode/1up) · [p. 94](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n7/mode/1up) · [p. 95](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n8/mode/1up)
+
+At 2 the wish explains the journey. His silence deprived him of a possible excuse. Abd al-Hamid p. 92 n. 3 gives «ولو أنه تحدث لأقام العذر لنفسه». The English question now stands on its own. [p. 92](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n5/mode/1up)
+
+### Bilingual review, verses 19–39
+
+At 20–21 «وأنظر / إليهم» crosses the verse boundary. The translations now let “towards them” arrive with the next half. Abd al-Hamid p. 95 n. 4 records al-Ayni’s end of day interpretation and prefers «إشراف ودنو من الهلاك». Both screens distinguish the alternatives. At 24 scent and longing guide the visitor. At 32 his assurance that no one knows belongs to him. At 39 the subject of «رنا» is the wild calf at the very end. Both screens keep the direction of its gaze.
+
+Abd al-Hamid pp. 95–98, with the calf glossed on p. 98 n. 4. The page images are in the parent evidence folder. [p. 95](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n8/mode/1up) · [p. 96](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n9/mode/1up) · [p. 97](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n10/mode/1up) · [p. 98](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n11/mode/1up)
+
+At 39 the calf and gazelle both enter in the second half. Abd al-Hamid p. 98 n. 4 glosses the gazelle and then the calf, «الجؤذر: ولد البقرة الوحشية».
+
+### Bilingual review, verses 40–61
+
+Verses 43–46 turn on who proposes going out openly and who sees what the neighbours will infer. «لما قال كاشح علينا» is a spiteful report about the two of them. At 50 the sisters rise to Nu'm, one in fine silk, one in green. At 60 «سوى أنني قد قلت» leads from what he saw of her face to a final utterance whose content is given at 61. The call and the farewell are his.
+
+Abd al-Hamid pp. 98–101. Page 100 n. 2 marks the younger sister’s offer of her clothes as lacking in the edition’s base witness. The scans are in the parent evidence folder. [p. 98](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n11/mode/1up) · [p. 99](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n12/mode/1up) · [p. 100](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n13/mode/1up) · [p. 101](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n14/mode/1up)
+
+### Bilingual review, verses 62–74
+
+At 63 «وحبسي على الحاجات» adds the time he kept the camel waiting to the toll of travelling. At 66 «ما بعد موردي … أم ما قد مضى» sets time left against time elapsed. At 69 «كادت مراراً تكسّر» repeats the danger of falling, not the breaking of her bones. At 74 «فسافت وما عافت» distinguishes sniffing the troubled water from rejecting it.
+
+Abd al-Hamid pp. 101–103. At p. 102 the note glosses «خام» as «الجلد الذي لم يدبغ». Page 103 n. 2 defines سافت as شمّت and describes the fouled water. Scans in the parent evidence folder. [p. 101](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n14/mode/1up) · [p. 102](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n15/mode/1up) · [p. 103](https://archive.org/details/ibnabirbea3h/ibnabirbea3h/page/n16/mode/1up)
+
+At 63 the waiting also wore the camel down. Abd al-Hamid p. 101 n. 6 joins «حبسي على الحاجات» to «سرى الليل». At 74 p. 103 n. 2 explains that the camels fouled the water. Both translation and taps give that sense.

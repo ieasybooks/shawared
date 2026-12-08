@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Messenger of Reconciliation, Welcome",
-  "intro": "Baha al-Din Zuhayr welcomes a messenger after a lovers’ quarrel. He wants every detail of the reconciliation and simultaneously insists on discretion about the beloved’s name. A dream visit supplies an unexpected ending. Ammar Muhsin sings the closing verse twice.",
+  "intro": "A messenger brings Baha al-Din Zuhayr the news of a reconciliation and a date for the lovers to meet. He begs for every detail, warns the messenger to keep the beloved’s name secret, and promptly says it himself. Then he remembers another visitor who came to his bedside in the dark.",
   "abyat": {
     "1": {
       "translation": [
@@ -29,10 +29,10 @@
     },
     "4": {
       "translation": [
-        "the news of favour I heard delighted me.",
-        "That account moved me and set me singing."
+        "What I heard of your goodwill delighted me.",
+        "The very telling of it made me tremble with joy."
       ],
-      "sharh": "Delight has become a physical movement."
+      "sharh": "The messenger’s account of the reconciliation moves him so deeply that he feels his whole body stir."
     },
     "5": {
       "translation": [
@@ -50,10 +50,10 @@
     },
     "7": {
       "translation": [
-        "A gesture towards the person will suffice.",
-        "Leave the beauty of that name behind its veil."
+        "A hint is all you need to point to the one I mean.",
+        "Leave the beloved veiled in beauty."
       ],
-      "sharh": "A description can carry recognition without making the beloved public."
+      "sharh": "The messenger needs only a hint to identify the beloved. That lets him leave her name unspoken, just as the lover has asked."
     },
     "8": {
       "translation": [
@@ -72,9 +72,9 @@
     "10": {
       "translation": [
         "From the reproaches that passed between us I shall write",
-        "in my tears a book for lovers to follow."
+        "in my tears a gilded book for lovers."
       ],
-      "sharh": "The private exchange grows into a text in which other lovers might recognise themselves."
+      "sharh": "He will use his own tears for ink. The reproaches that passed in private will become a book decorated in gold for other lovers."
     },
     "11": {
       "translation": [
@@ -95,7 +95,7 @@
         "It did not turn away from anything suspicious.",
         "It saw me slain in the dark and shrank back in awe."
       ],
-      "sharh": "The closing correction turns an apparent rejection into a tribute to how deeply he suffers."
+      "sharh": "He revises his first guess about the dream. Its visitor saw him lying as if love had killed him and was afraid to draw near."
     }
   },
   "words": {
@@ -130,6 +130,12 @@
       "head": "كَنّى",
       "root": "ك ن ي",
       "meaning": "Used a kunya, a name such as “father of so-and-so”."
+    },
+    "10.2.4": {
+      "word": "مُذهَبا",
+      "head": "مُذهَب",
+      "root": "ذ ه ب",
+      "meaning": "Gilded, describing the book he writes in tears."
     },
     "13.2.4": {
       "word": "الدُّجى",

@@ -53,3 +53,9 @@ Scores are sums of frame log probabilities from the repository’s `variants.py`
 | 45.2 | علي تغلب حتي استمر ضليعها | على تغلب حتى استمر ضليعها | Both isolated engines return «ضليعها». Both diwans print «ظليعها» and al-Sayrafi explicitly defines it as a man with a limp. This image completes the bodily recovery begun by raising the fallen tribe in 31. The acoustic test also favours ض by 3.37 points. The consonant is uncertain in the performance. The bilingual card discloses the possible confusion of ض and ظ. |
 
 Checked against alignment signature `6c679291950f2604`. The clip index, word confidences and both continuous original-clock transcripts are in `media/work/ckDvp-GY5x0/`.
+
+## Listening edition review
+
+Al-Sayrafi, p. 1297 nn. 7–8, identifies the camel stock, the sore soles and the saddle straps, and explains the conditional oath. At p. 1300 n. 29 «الردوع: الزعفران» places the blood at the opening of the shirt. At p. 1301 n. 40 «الخصلة من الشعر وكنى بها عن فروع الشجر» is followed by the alternative explanation «شجر الغضى يكثر في المكان». [p. 1297](https://archive.org/details/20230507_20230507_1209/page/n1361/mode/1up) · [p. 1300](https://archive.org/details/20230507_20230507_1209/page/n1364/mode/1up) · [p. 1301](https://archive.org/details/20230507_20230507_1209/page/n1365/mode/1up)
+
+At 8 the translated halves follow «ولست بزوار الملوك على الوجى / لئن لم تجل أغراضها ونسوعها». Al-Sayrafi rearranges the conditional in n. 8 to explain its syntax. The listening screen keeps the order of the verse. [Al-Sayrafi p. 1297](https://archive.org/details/20230507_20230507_1209/page/n1361/mode/1up)

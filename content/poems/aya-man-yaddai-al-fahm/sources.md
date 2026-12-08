@@ -70,3 +70,9 @@ Every final half was transcribed separately and compared with its Arabic text. 9
 | 48.1 | «راح» → «رحبه» | The complete half matches Cohere in the continuous transcription. |
 
 At individual clip boundaries the recogniser additionally reports 6.1 starts with «حتي». The performance order and repeated passages are accounted for in the cue sequence above.
+
+## Sawa and the funeral sermon
+
+In the eleventh maqama, pp. 104–105, the narrator has just witnessed a burial when the old man appears «وقد لفّع وجهه بردائه». Pp. 110–111 disclose «ساعد شديد الأسر» in «جبائر المكر لا الكسر», the gifts that fill his sleeve and the narrator's recognition of Abu Zayd. The gold and feigned grief in 13–14 have an immediate setting among the mourners. [P. 104](https://shamela.ws/book/26585/95) · [P. 110](https://shamela.ws/book/26585/101) · [P. 111](https://shamela.ws/book/26585/102)
+
+At 21–22 the Beirut maqama, p. 107, prints «لا جمع … في عرصة الجمع», followed by both kinds of uncle. Al-Sharishi I, p. 325 explains «لا قبيل ولا عشير يحميك» and the assembly of humankind. His verse quotation on p. 324 reads «ذا جمع», whereas his gloss explicitly says «لا جمع». At 26 he glosses «العود» as «تابوت الميت» and attributes the alternative «الجسم الناعم الذي هو مثل القضيب» to al-Fanjadihi. At 31 he gives repentance and good deeds. At 35–36 he distinguishes «ارتفاعك وتكبرك» from the two bones of the chest. [Maqamat, pp. 107–109](https://shamela.ws/book/26585/98) · [Commentary, I, pp. 324–326](https://shamela.ws/book/760/322) · [P. 325](https://shamela.ws/book/760/323) · [P. 326](https://shamela.ws/book/760/324)

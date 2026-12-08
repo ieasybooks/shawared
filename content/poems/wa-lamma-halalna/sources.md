@@ -38,3 +38,7 @@ Release `5cbad9ff807559d3` compares a fresh narrow Cohere cut at every occurrenc
 | 32 | 16.2 | 103.66–106.48 | لطغت ولو لم اصادف مطارا | إلا لطغت ولو لم أصادف مطرا | لَطِرتُ answers «ولو كنت لا أستطيع السبيل». The imagined flight explains the place to fly in مطارا. Neither the print nor the studio lyric has the verb of overstepping لطغت. |
 | 38 | 19.2 | 124.42–127.24 | وَلَا ذَلَّ مَنْ بِذُرَاكَ اسْتَجَارَ | ولا ذل من بذرك استجارة | The repeated takes give the same last clause, including بذراك and استجارا. The final appeal for refuge echoes 17.2. Written transmission and the two runs resolve the variable dental consonant in the short passes. |
 | 40 | 19.2 | 131.20–134.88 | وَلَا ذَلَّ مَنْ بِدُرَاكَ اسْتَجَارَ | ولا ذلما بذراك استجارا | Another take of the same half; see the occurrence above. |
+
+## Reading notes
+
+Al-Marrakushi introduces the ode with «وقد شارف المدينة» and the preceding riders «حث الخطا». At the greeting they instead «قصرنا الخطى». The printed verse at 4 has «اكتتاماً» and the studio form can suggest restraint. At 7 «لولا مهابته … لثمنا الثرى» leaves the kiss imagined. The note on 8 identifies «العمران: أبو بكر وعمر» and quotes the alternative «وبالعمرتين». The speaker hopes for «في الجنان القرارا» at 18. [Al-Dhayl, p. 602](https://ablibrary.net/book_content/b/18690/168) · [P. 603](https://ablibrary.net/book_content/b/18690/169)

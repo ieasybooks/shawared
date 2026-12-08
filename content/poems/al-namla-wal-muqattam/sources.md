@@ -42,3 +42,8 @@ After the two printed breaks were restored, Cohere reported `24 clips, 5 with di
 At the **2.2** edge, Cohere returns «من هيبة الطود المعظم». The single «من» already ends 2.1 at 840.22 seconds, and «هيبة» begins at 840.28. At the **3.2** edge it inserts «إذا». In both full takes «حتى أوجد الخوف وأعدم» runs straight through. The alignment puts the end of «حتى» at 844.44 and the onset of «أوجد» at 844.46. The printed texts have the same join.
 
 The last highlight follows the sustained rhyme of «أعظم» to 886.55 seconds in the compilation (53.15 on the poem track). A second transcription with this release gives the same five flagged halves and two clip-edge readings documented above.
+
+## Bilingual editorial review
+
+- Framing and 1–7. «فارتخى مفصلها»، «إن هوى هذا»، «وعيناها ترى الطود»، «سقطت في شبر ماء / هو عند النمل كاليمّ». The ant fears the mountain may fall. She herself falls in water a human hand can span. The singular joint and the direction of her gaze carry that turn. [Dar al-Awda IV, p. 148](https://archive.org/details/BBib-Alex-02915/page/n343/mode/1up)
+- Verses 9–12. «وهي أدرى / بالذي قالت وأعلم»، «ليتني لم أتأخّر / ليتني لم أتقدّم»، «ليتني سلّمت». Her two regrets contradict one another. Her last wish returns to the root she first used about surviving. The counsel to a friend follows her speech. [Hindawi, p. 883](https://archive.org/details/alshawkeyat/page/n883/mode/1up)

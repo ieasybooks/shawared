@@ -60,3 +60,7 @@ Release `61f2635d73776f4a360be4a83440789a3988f42fbe03ed48f72a4f152c302196`. **48
 | 24.2 | خزن الحديث وعفت الأسرار | ها خزن الحديث وعفت الأسرار | Extra ending check. Wider prefix ها is the tail of فراشها. Both recover the full last half, with no repetition. |
 
 All 24 bilingual explanations, 48 individually translated English halves and 59 paired word notes have exact spans. Both mobile and desktop typesetting proofs were inspected without wraps or collisions. Local sources and evidence are under `media/research/lawla-al-hayau/` and `media/work/Ahu4NC5cD1U/`. Audio publication is deferred until the full batch is ready.
+
+## Reading the lament
+
+Ibn Habib II p. 862 identifies «زوجه خالدة … وهى أم ابنه حرزة». At 5 his gloss is «الصوار: القطيع من بقر الوحش» and at 6 «وقد واراها أي سترها الأحجار». The two English halves now retain the setting and the separate comparison to wild cattle. In 10 Ibn Habib gives the black and white of piebald horses and identifies foals. The variant reading quoted at 14 in the commentary describes the woman uncovering her face. At 16 Taha also records fatigue alongside travel, and at 17 the note supplies alternative place-names. At 23 the challenge and curse use the plural عبتم، عليكم. At 24 Ibn Habib writes «لا تحدث أحداً بريبة» and «إن هجرها زوجها عفت». [Ibn Habib II pp. 862–865, printed commentary](https://archive.org/details/3448pdf/page/n864/mode/1up) · [App 23–24 and notes](https://archive.org/details/3448pdf/page/n867/mode/1up)

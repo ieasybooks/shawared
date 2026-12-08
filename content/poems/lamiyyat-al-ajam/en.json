@@ -4,27 +4,27 @@
     "name": "Shawared commentary"
   },
   "title": "Lamiyyat al-Ajam",
-  "intro": "The al-Jawaib edition of al-Tughra'i's diwan dates this poem to Baghdad in 505 AH (1111–1112 CE), agreeing with the account of Ibn Khallikan quoted by al-Damiri. It begins with personal worth and the loneliness of exile, then invites a companion on a dangerous night visit before turning to ambition and the injustice of fortune. Its closing counsel of contentment and reserve revises the earlier insistence on daring, making the poem an argument within the self. Osama al-Nahari performs all fifty-nine bayts, with wording variants and two verses in a different order from the scanned diwan.",
+  "intro": "Al-Tughra'i’s diwan places this ode in Baghdad in 505 AH (1111–1112 CE). Far from his family, he longs for a friend to share his sorrows and his joys, then imagines a night visit to a camp guarded by spears. Early on he taunts anyone content with a little spray from the sea of ambition. By the end he is asking himself why he should brave the sea when a sip of water would do.",
   "abyat": {
     "1": {
-      "sharh": "Sound judgement protects him from folly, while learning and character supply the adornment that poverty denies him. This distinction between inner worth and outward success governs the poem.",
+      "sharh": "He credits his judgement with keeping him from speaking foolishly. Learning and character are ornaments he can wear even in poverty.",
       "translation": [
-        "Sound judgement keeps me from foolish speech;",
-        "the ornament of merit adorns me when I have none."
+        "Sound judgement has kept me from foolish speech,",
+        "and merit adorns me when I wear no jewels."
       ]
     },
     "2": {
-      "sharh": "His circumstances have changed, but his essential worth has not. The sun remains itself in morning brightness and evening decline, just as he remains himself in prosperity and adversity.",
+      "sharh": "His standing is the same now as it once was, like the sun whether high in the morning or low at dusk. Al-Damiri also hears him claiming to have lived up to the distinction he inherited from his forebears.",
       "translation": [
         "My honour now and my honour then are equal;",
         "the morning sun is the same sun at dusk."
       ]
     },
     "3": {
-      "sharh": "He asks what binds him to Baghdad when it offers neither a home nor a stake in its affairs. Having neither a she-camel nor a camel is also an idiom for having no involvement in something.",
+      "sharh": "He has no one in Baghdad with whom he feels at home. To say that neither his she-camel nor his camel is there is also to say he has no stake in its affairs.",
       "translation": [
-        "Why stay in Baghdad? I have no home",
-        "there, no she-camel there, no camel."
+        "Why stay in Baghdad? I have no one dear to me",
+        "there, no she-camel there, no camel of my own."
       ]
     },
     "4": {
@@ -35,31 +35,31 @@
       ]
     },
     "5": {
-      "sharh": "He has nobody to receive either sorrow or happiness. The balance of the halves makes loneliness a loss even when something good happens.",
+      "sharh": "He has no one to turn to with his sorrow and no one to seek out when he has good news.",
       "translation": [
         "No friend to whom my grief can turn,",
         "no companion with whom my joy can rest."
       ]
     },
     "6": {
-      "sharh": "Even the saddle and spears seem homesick after so much travelling. Giving these objects feelings makes his own longing more intense.",
+      "sharh": "He has been away so long that even the saddle and the swaying spearheads seem to share his mount’s longing for rest.",
       "translation": [
         "My exile lasts until my mount yearns for home,",
         "and its saddle, and the tips of slender, swaying spears."
       ]
     },
     "7": {
-      "sharh": "Travel exhausts the animals while his companions add reproaches. Even his camels seem to share his distress, while the human company offers blame rather than comfort.",
+      "sharh": "The journey has worn his mount thin and made it cry out. The other camels even seem to feel what he suffers, while the riders blame him for pressing on.",
       "translation": [
         "My worn mount cries from exhaustion; my camels groan",
         "at what I suffer, while the riders persist in blame."
       ]
     },
     "8": {
-      "sharh": "He wants resources to fulfil the obligations that honour places upon him. Greatness becomes a creditor: wealth would let him pay what he believes he owes it.",
+      "sharh": "He wants enough money to give as generously as honour requires. He imagines greatness as someone with a debt to collect from him.",
       "translation": [
-        "I seek an open hand to help me",
-        "discharge the claims that greatness has on me."
+        "I want the means to give freely",
+        "and pay what I owe to greatness."
       ]
     },
     "9": {
@@ -70,45 +70,45 @@
       ]
     },
     "10": {
-      "sharh": "A travelling companion resembles the spear he carries: tall, straight and ready for danger. The description begins a sentence completed when the speaker keeps him awake in bayt twelve.",
+      "sharh": "The companion he wants beside him is as tall and straight as a spear. He has the nerve to face trouble and can act for himself.",
       "translation": [
-        "One tall as a spear's shaft, gripping",
-        "its like, neither timid nor helpless,"
+        "One companion, tall as the spear he carries,",
+        "holding its like, neither timid nor dependent,"
       ]
     },
     "11": {
-      "sharh": "The companion can be pleasant in conversation and formidable in action. Tenderness in love and courage in danger coexist within him.",
+      "sharh": "His friend is good company when he jokes and formidable when he means business. He has a fighter’s courage and a lover’s tenderness.",
       "translation": [
         "sweet in humour, stern in earnest; blended",
         "with his fierce courage is love's tenderness."
       ]
     },
     "12": {
-      "sharh": "He keeps this companion awake while everyone else is being drawn into sleep. Sleep becomes a herd, and the eye its watering place: conversation drives the animals away.",
+      "sharh": "His talk keeps his friend awake while sleep finds the other riders. He imagines sleep as a herd coming to drink, and his friend’s eye as the watering place he drives it away from.",
       "translation": [
         "I drove sleep's herd from his eye's watering place,",
         "while night lured its flocks to other eyes."
       ]
     },
     "13": {
-      "sharh": "Some riders sway because longing keeps them awake; others are overcome by sleep. The same movement makes wakeful agitation resemble drunken drowsiness.",
+      "sharh": "The riders sway in their saddles. One is wide awake and restless with longing, another so deep in sleep that he sways like a drunk.",
       "translation": [
         "The riders lean upon their saddles, one wakeful with longing,",
         "another drunk on the wine of sleep."
       ]
     },
     "14": {
-      "sharh": "He challenges the companion to live up to his courage and friendship. Calling the proposed adventure momentous gives the appeal a deliberately heightened tone.",
+      "sharh": "He reproaches the man he counted on to stand by him. Now that he needs him, his friend is falling asleep.",
       "translation": [
         "I said, “I call you to the great undertaking for help,",
         "yet you desert me in this momentous affair."
       ]
     },
     "15": {
-      "sharh": "The star seems more attentive than his friend, and the night more constant. Its unchanged blackness also conveys how slowly this sleepless night passes.",
+      "sharh": "His companion sleeps while the star seems to stay awake with him. Even the blackness of this long night is more constant than his friend.",
       "translation": [
-        "You sleep, neglecting me, while the star's eye stays awake;",
-        "you change, though night's dye has not changed."
+        "You sleep while the star’s eye keeps watch for me.",
+        "You change towards me, yet night’s dye has not changed."
       ]
     },
     "16": {
@@ -119,17 +119,17 @@
       ]
     },
     "17": {
-      "sharh": "The intended visit involves approaching a closely guarded camp after dark. Naming skilled archers raises the stakes of the invitation.",
+      "sharh": "He wants to go to the camp at Idam after dark. He knows that archers guard it and hopes his companion will go with him all the same.",
       "translation": [
         "I mean to visit the camp at Idam by night,",
         "though archers of Banu Thu'al guard it."
       ]
     },
     "18": {
-      "sharh": "The women's dark braids and rich adornment appear behind a barrier of weapons. Beauty and protection intensify each other in the scene.",
+      "sharh": "Beyond the guards’ white blades and brown spears he sees the women’s black braids, red gold and red clothing.",
       "translation": [
         "With bright swords and supple brown spears they guard",
-        "black-braided women in red gold and robes."
+        "women with black braids, red gold and red robes."
       ]
     },
     "19": {
@@ -154,17 +154,17 @@
       ]
     },
     "22": {
-      "sharh": "The women's reserve and reluctance make talk of them more enticing. “Timidity” and “withholding” belong to the poem's courtship conventions: they describe guarded access to the beloved.",
+      "sharh": "The men enjoy talking about the women of the camp. In the poet’s account, their shyness and reluctance to grant an admirer intimacy make them all the more enticing.",
       "translation": [
-        "The noble men's talk grows sweeter there",
-        "through the noble women's timidity and withholding."
+        "What sweetens noble men’s talk of these women",
+        "is the noble women’s timidity and reluctance to give."
       ]
     },
     "23": {
-      "sharh": "One fire burns privately inside the lover; the other is publicly visible to travellers seeking hospitality. The matching images praise beauty and generosity together.",
+      "sharh": "One fire burns where no one sees it, in the lover’s own body. The men light the other high on the hilltops so that a traveller can see where he will be welcomed.",
       "translation": [
-        "Their women's fire of love spends the night in a burning liver;",
-        "their men's fires of hospitality blaze on hilltops."
+        "From the women a fire of love burns all night in a liver,",
+        "from the men a fire for guests on the hilltops."
       ]
     },
     "24": {
@@ -189,7 +189,7 @@
       ]
     },
     "27": {
-      "sharh": "A wound from a guard's spear is tolerable if it comes with a glance from the beloved. The same Arabic root describes the gaping wound and her wide eyes.",
+      "sharh": "He can bear a guard’s spear wound if a look from his beloved comes with it. In Arabic the same root gives him a wide, gaping wound and the wide eyes that shoot at him.",
       "translation": [
         "I do not mind a gaping spear wound, paired",
         "with a volley from the arrows of wide eyes."
@@ -217,7 +217,7 @@
       ]
     },
     "31": {
-      "sharh": "The impossible retreat exposes the weakness of seeking perfect safety. A tunnel underground or ladder into the sky cannot provide a practical alternative to living and acting among people.",
+      "sharh": "He mocks the man who wants perfect safety by offering him two hiding places, a tunnel into the earth and a ladder into the sky.",
       "translation": [
         "If you incline to it, take a tunnel",
         "into the earth, or a ladder skyward, and withdraw."
@@ -238,17 +238,17 @@
       ]
     },
     "34": {
-      "sharh": "The camels race alongside horses, their leads level with the horses' bridles. The deserts become bodies whose throats the travellers enter, giving the journey force and urgency.",
+      "sharh": "He urges the camels straight into the desert. They race alongside the horses until their plaited leads are level with the horses’ bridles.",
       "translation": [
         "Drive them swiftly into the deserts' throats,",
         "their twisted leads keeping pace with doubled bridles."
       ]
     },
     "35": {
-      "sharh": "Greatness itself becomes the authority recommending travel. His personal conclusion gains force by being presented as testimony from the very thing he seeks.",
+      "sharh": "The very greatness he longs for seems to speak to him. She tells him he may have to leave one country for another to find honour.",
       "translation": [
-        "Greatness tells me, and speaks truly",
-        "in what it tells: honour lies in movement."
+        "Greatness has told me, and she speaks the truth",
+        "when she tells me honour lies in moving on."
       ]
     },
     "36": {
@@ -259,21 +259,21 @@
       ]
     },
     "37": {
-      "sharh": "Fortune is an inattentive person occupied with rewarding fools. His frustration comes from seeing success distributed without regard to merit.",
+      "sharh": "He calls out as though fortune might turn round and answer him. It seems too busy attending to fools to hear.",
       "translation": [
-        "I call out to fortune, if only it would listen;",
-        "fortune is too busy with fools to heed me."
+        "I called to fortune, if only it would listen,",
+        "but fortune is too busy with fools to heed me."
       ]
     },
     "38": {
-      "sharh": "He imagines fortune noticing the contrast and changing its favours. Sleeping toward one person and waking toward another turn neglect and recognition into bodily actions.",
+      "sharh": "He hopes fortune will see his worth and their failings. Then it might nod off where they are concerned or wake up and notice him.",
       "translation": [
         "Perhaps, if my worth and their failings meet",
         "its eye, it will sleep on them or wake to me."
       ]
     },
     "39": {
-      "sharh": "Hope gives him room to live within circumstances that otherwise feel confined. Its value here is the relief it offers, not a guarantee that his ambitions will be fulfilled.",
+      "sharh": "When his life seems to close in on him, he takes comfort in what he still hopes for. Simply looking ahead gives him room to breathe.",
       "translation": [
         "I sustain myself with hopes and watch for them;",
         "how narrow life would be without hope's open space."
@@ -308,7 +308,7 @@
       ]
     },
     "44": {
-      "sharh": "Those now ahead of him could not match even his leisurely pace. The race is a metaphor for rank and opportunity, with the recorded “even if” stressing his sense of superiority.",
+      "sharh": "Men have overtaken him in rank who, in his eyes, could run their entire race and still fall short of him at a walk.",
       "translation": [
         "People have overtaken me whose whole race",
         "would trail my steps even if I walked slowly."
@@ -322,7 +322,7 @@
       ]
     },
     "46": {
-      "sharh": "In the old arrangement of celestial spheres, Saturn stands above the sun. Greater height need not mean greater worth, so his social position does not disprove his merit.",
+      "sharh": "In the old order of the heavens Saturn stood higher than the sun, for all the sun’s brilliance. He takes comfort in that when men he thinks less deserving rise above him.",
       "translation": [
         "If those beneath me rise above me, no wonder;",
         "I have the example of the sun below Saturn."
@@ -336,7 +336,7 @@
       ]
     },
     "48": {
-      "sharh": "He fears betrayal most from those admitted closest to him. The advice is deliberately distrustful, a marked change from his earlier longing for companionship.",
+      "sharh": "He fears betrayal most from someone he has taken into his confidence, and urges caution even with friends. Al-Damiri hears a harsher counsel in the last words, to meet others with guile.",
       "translation": [
         "Your bitterest enemy is the closest one you trust;",
         "beware of people and keep company with reserve."
@@ -357,10 +357,10 @@
       ]
     },
     "51": {
-      "sharh": "The near-matching sounds of the verbs make loyalty's ebb and treachery's flood collide. The gap between promises and deeds becomes the visible measure of that change.",
+      "sharh": "Loyalty drains away like water while treachery floods out. In Arabic the two verbs differ only in their first letter. The gap between what people promise and what they do grows wider.",
       "translation": [
-        "Loyalty ebbs, treachery overflows, and the distance",
-        "between speech and action widens into breach."
+        "Loyalty ebbs, treachery overflows, and the gap widens",
+        "between what people say and what they do."
       ]
     },
     "52": {
@@ -385,7 +385,7 @@
       ]
     },
     "55": {
-      "sharh": "He questions the risks taken for ambitions far beyond basic needs. The sea image reverses its earlier force: a small amount is now enough, rather than shamefully inadequate.",
+      "sharh": "Earlier he mocked anyone content with a splash from the sea of ambition. Now he wonders why he should brave that sea when a sip at the water’s edge would satisfy him.",
       "translation": [
         "Why plunge into the sea's depths and ride them,",
         "when a sip of trickling water would suffice?"
@@ -406,7 +406,7 @@
       ]
     },
     "58": {
-      "sharh": "Knowledge also requires restraint in speaking. Silence is presented as a safeguard against the mistakes and consequences that can follow disclosure.",
+      "sharh": "Someone trusted with secrets can keep himself from a costly slip simply by leaving them unspoken.",
       "translation": [
         "You who know and have looked into secrets,",
         "keep silent: silence offers escape from error."
@@ -492,7 +492,7 @@
       "word": "أَنيسَ",
       "head": "أَنيس",
       "root": "أ ن س",
-      "meaning": "A companion who offers company and shares happiness. Both editions give anis, which fits the metre; its long vowel is unclear in the recording, and the transcriptions vary."
+      "meaning": "A companion to share his joy. The closely related uns would mean the comfort of companionship itself."
     },
     "5.2.5": {
       "word": "جَذَلي",
@@ -551,7 +551,7 @@
       "word": "أَلقى",
       "head": "لَقِيَ",
       "root": "ل ق ي",
-      "meaning": "I encounter or suffer. The recording probably gives this rather than the editions' yalqa; the camels then become the delayed subject of “groan”, sharing their rider's distress. The brief initial sound remains uncertain."
+      "meaning": "What I suffer. The other possible reading, yalqa, is printed in the diwan and the commentary and points to what the camels suffer."
     },
     "7.2.2": {
       "word": "رِكابي",
@@ -640,7 +640,7 @@
     "11.2.1-2": {
       "word": "بِشِدَّةِ البَأسِ",
       "head": "شِدَّة البَأس",
-      "meaning": "With fierce courage. The recording says “severity of courage”; the two witnesses instead use “hardness”, with differing pronouns."
+      "meaning": "With fierce courage. The diwan and commentary describe the same quality as hardness in battle."
     },
     "11.2.4-5": {
       "word": "رِقَّةُ الغَزَلِ",
@@ -651,7 +651,7 @@
       "word": "طَرَدتُ",
       "head": "طَرَدَ",
       "root": "ط ر د",
-      "meaning": "I drove away. Both editions give the simple verb; the chant stretches its opening, producing “pursued” in some transcriptions without securely establishing the longer form."
+      "meaning": "I drove away, as a herdsman drives animals from water."
     },
     "12.1.2-3": {
       "word": "سَرحَ الكَرى",
@@ -695,7 +695,7 @@
     },
     "13.2.4-5": {
       "word": "خَمرِ الكَرى",
-      "meaning": "“The wine of sleep”: drowsiness as intoxication. The recording, al-Jawaib and al-Damiri's explanation support “sleep”, though al-Damiri's quoted verse has “love”."
+      "meaning": "“The wine of sleep” makes a drowsy rider sway. Al-Damiri’s verse has “the wine of love”, though his explanation describes sleep."
     },
     "13.2.6": {
       "word": "ثَمِلِ",
@@ -725,7 +725,7 @@
       "word": "وَصِبغُ",
       "head": "صِبغ",
       "root": "ص ب غ",
-      "meaning": "Night's black dye or colour. The recording weakly favours the vowel i; al-Damiri discusses a for the sense of colour."
+      "meaning": "Night’s black dye. Al-Damiri prefers sabgh, the colour itself. Either sense leaves the night dark."
     },
     "15.2.4-5": {
       "word": "لَم يَحُلِ",
@@ -760,7 +760,7 @@
       "word": "حَماهُ",
       "head": "حَمى",
       "root": "ح م ي",
-      "meaning": "Guarded or protected it. The recording says “archers of Banu Thu'al”; both compared texts have “the camp's archers of Thu'al”."
+      "meaning": "Guarded the camp. The diwan and commentary call them “the camp’s archers of Thu'al”."
     },
     "17.2.5-6": {
       "word": "بَني ثُعَلِ",
@@ -805,13 +805,13 @@
       "word": "مُعتَسِفاً",
       "head": "اِعتَسَفَ",
       "root": "ع س ف",
-      "meaning": "Taking trackless ground without a guide. The recording and al-Damiri agree; al-Jawaib instead has “guided”."
+      "meaning": "Crossing without a path. The diwan reads “guided by a waft of perfume”."
     },
     "19.2.1": {
       "word": "فَنَفحَةُ",
       "head": "نَفحَة",
       "root": "ن ف ح",
-      "meaning": "A waft of perfume that serves as a guide. The recording and commentary begin a new explanatory clause; al-Jawaib instead attaches the phrase to “guided”."
+      "meaning": "A waft carrying the scent of the camp. In the diwan the traveller is “guided by a waft”."
     },
     "19.2.5": {
       "word": "الحِلَلِ",
@@ -859,7 +859,7 @@
       "word": "ناشِئَةً",
       "head": "ناشِئَة",
       "root": "ن ش أ",
-      "meaning": "A young woman, singular; the chant's stretching can make the word appear plural in transcription."
+      "meaning": "A young woman just come of age."
     },
     "21.1.3": {
       "word": "بِالجِزعِ",
@@ -937,13 +937,13 @@
       "word": "العَوالي",
       "head": "عالِيَة",
       "root": "ع ل و",
-      "meaning": "Spears or their upper parts. The recording and al-Damiri's commentary have this; al-Jawaib has ghawani, beautiful women."
+      "meaning": "Spears or their tips. The al-Jawaib diwan has ghawani, beautiful women."
     },
     "25.2.1": {
       "word": "بِنَهلَةٍ",
       "head": "نَهلَة",
       "root": "ن ه ل",
-      "meaning": "With a single draught. Both witnesses have the singular; the chanted vowel can be misheard as a plural ending."
+      "meaning": "With one draught."
     },
     "25.2.3": {
       "word": "غَديرِ",
@@ -972,7 +972,7 @@
     "27.1.3-4": {
       "word": "الطَّعنَةَ النَّجلاءَ",
       "head": "طَعنَة نَجلاء",
-      "meaning": "A wide, gaping spear wound. The sources, metre and short vowel sequence support the singular despite plural-looking transcripts."
+      "meaning": "A spear thrust that leaves a wide, gaping wound."
     },
     "27.1.6": {
       "word": "شُفِعَت",
@@ -984,7 +984,7 @@
       "word": "بِرَشقَةٍ",
       "head": "رَشقَة",
       "root": "ر ش ق",
-      "meaning": "With a volley of arrows, here a glance. The singular is retained despite the transcripts' plural spelling."
+      "meaning": "A volley of arrows, here the women’s glances."
     },
     "27.2.5": {
       "word": "النُّجُلِ",
@@ -1007,7 +1007,7 @@
       "word": "خَلَلِ",
       "head": "خَلَل",
       "root": "خ ل ل",
-      "meaning": "Gaps or openings. The recorded phrase follows the commentary; al-Jawaib instead refers to the faces of fair women behind curtains."
+      "meaning": "Openings through which he sees. The diwan gives “from the faces of fair women behind the curtains”."
     },
     "28.2.5": {
       "word": "وَالكِلَلِ",
@@ -1031,7 +1031,7 @@
       "word": "دَهَتني",
       "head": "دَها",
       "root": "د ه ي",
-      "meaning": "Overwhelmed or assailed me. The editions and phonetic sequence support the shorter form despite lengthened spellings in transcription."
+      "meaning": "Struck me with sudden harm."
     },
     "29.2.4": {
       "word": "الغيلِ",
@@ -1090,7 +1090,7 @@
       "word": "مَسكَنَةٌ",
       "head": "مَسكَنَة",
       "root": "س ك ن",
-      "meaning": "Abasement or lowliness. The recording agrees with al-Damiri; al-Jawaib instead says “lowers him”."
+      "meaning": "Abasement. The al-Jawaib diwan has “lowers him”."
     },
     "33.2.3": {
       "word": "رَسيمِ",
@@ -1145,7 +1145,7 @@
     "36.2.5-6": {
       "word": "دارَةَ الحَمَلِ",
       "head": "دارَة الحَمَل",
-      "meaning": "The region of Aries, regarded in traditional astrology as the sun's exaltation. That historical scheme supplies the poem's image."
+      "meaning": "Aries, the sign of the sun’s exaltation in traditional astrology."
     },
     "37.1.1": {
       "word": "أَهَبتُ",
@@ -1183,7 +1183,7 @@
       "word": "غالى",
       "head": "غالى",
       "root": "غ ل و",
-      "meaning": "Drove the price high, figuratively refusing to value himself cheaply. Both editions have the longer form; the widened transcript supports it, though chanted vowel length remains hard to distinguish."
+      "meaning": "Asked a high price. Knowing his own worth, he refuses to sell himself cheaply."
     },
     "41.2.5": {
       "word": "مُبتَذَلِ",
@@ -1234,7 +1234,7 @@
     },
     "44.2.3-4": {
       "word": "لَو أَمشي",
-      "meaning": "Even if I were walking slowly. The recording has law; both displayed source texts have idh, “when”, while al-Damiri's discussion also records law from al-Safadi."
+      "meaning": "Even supposing I walked slowly. Another reading, “when I walked”, recalls his former lead. Al-Damiri gives both."
     },
     "45.1.5": {
       "word": "دَرَجوا",
@@ -1244,11 +1244,11 @@
     },
     "45.2.4-5": {
       "word": "فُسحَةَ الأَجَلِ",
-      "meaning": "A longer allotted lifetime. Both editions have the singular; the chant alone does not justify changing it to a plural."
+      "meaning": "A longer span of life."
     },
     "46.1.1-2": {
       "word": "فَإِن عَلانِيَ",
-      "meaning": "If someone rises above me in rank. The transcriptions favour the recorded opening fa, while both editions have wa; the acoustic score alone is inconclusive."
+      "meaning": "“So if someone rises above me.” The opening could also be wa-in, “and if”, as in the diwan and al-Damiri. In either case he can console himself."
     },
     "46.2.2": {
       "word": "أُسوَةٌ",
@@ -1282,7 +1282,7 @@
       "word": "وَثِقتَ",
       "head": "وَثِقَ",
       "root": "و ث ق",
-      "meaning": "Trusted. The simple verb fits the editions and metre; the chanted opening vowel sometimes produces the longer spelling wathaqta in transcripts."
+      "meaning": "Trusted or placed your confidence in."
     },
     "48.2.5": {
       "word": "دَخَلِ",
@@ -1364,13 +1364,13 @@
       "word": "صَفوَكَ",
       "head": "صَفو",
       "root": "ص ف و",
-      "meaning": "The clear, pleasant portion of your life. The recording and al-Shirwani have this; al-Jawaib and al-Damiri's quoted verse have “your lifetime”."
+      "meaning": "The clear, pleasant part of your life, also al-Shirwani’s reading. The diwan and al-Damiri have “your lifetime”."
     },
     "55.1.2": {
       "word": "اِقتِحامُكَ",
       "head": "اِقتِحام",
       "root": "ق ح م",
-      "meaning": "Your plunging into danger. The recording and commentary agree; al-Jawaib instead has “crossing”."
+      "meaning": "Your plunging into danger. The al-Jawaib diwan has “your crossing”."
     },
     "55.1.3": {
       "word": "لُجَّ",
@@ -1386,7 +1386,7 @@
     "56.1.1-2": {
       "word": "مُلكُ القَناعَةِ",
       "head": "مُلك القَناعَة",
-      "meaning": "“Contentment's kingdom”: the independence of having enough, without a ruler's need for protection. “Contentment” is singular despite chanted stretching."
+      "meaning": "“Contentment’s kingdom” is the independence of someone who has enough."
     },
     "56.2.5": {
       "word": "وَالخَوَلِ",
@@ -1396,7 +1396,7 @@
     },
     "57.1.4-6": {
       "word": "لا ثَباتَ بِها",
-      "meaning": "There is no permanence within it. The recording consistently gives bi-ha; both editions have la-ha, saying that the dwelling itself lacks permanence."
+      "meaning": "Nothing lasts within it. The diwan and commentary read “it has no permanence”, meaning that the dwelling itself passes away."
     },
     "58.2.4": {
       "word": "مَنجاةٌ",

@@ -87,21 +87,21 @@ Every poem has a `sources.md` beside its `poem.json`. It records:
 - the commentaries the sharh draws on;
 - what `scripts/verify.py` flagged and how each flag was settled.
 
-A later correction starts there.
+A later correction starts there. When a note links to a saved page image, transcript or recording clip, write the path relative to the poem’s `sources.md` and check that it opens from that file after the edit is applied.
 
 ## Introduction
 
-Write one in Arabic and one in English. Each is three to five sentences: the occasion (who, when, why), how the poem moves (an opening of love, then praise, for example), and why it's remembered. Name the source of a story inside the sentence: «ذكر الواحدي أنّ…», "Al-Wahidi says that…". Don't praise it without a reason; a reason makes the praise unnecessary.
+Write one in Arabic and one in English. Give the listener enough context to enter the poem. A simple scene may take a sentence or two. An excerpt may need a few more to explain where the recording begins or ends. Include the occasion, a turn in the poem or a reason it is remembered when that helps the reader. Attribute a reported occasion in the sentence («ذكر الواحدي أنّ…», “Al-Wahidi says that…”).
 
 ## Sharh
 
 Every bayt has one, in Arabic and in English.
 
 - **Arabic.**
-  - Plain modern fusha, one to three sentences (usually 100–250 letters; up to 350 for a dense bayt).
+  - Plain modern fusha, one to three sentences. One sentence can be enough for a clear bayt.
   - First what the bayt says, in plain words. Then the image or the allusion behind it. Then the turn, if it has one.
   - Third person, present tense, no «يقول الشاعر». Start with the meaning.
-  - Draw on the classical commentaries, without quoting them at length. Where they disagree, give the stronger reading and the other in a clause: «وقيل: …».
+  - Draw on the classical commentaries. When two plausible readings change the picture, give the reading you follow and enough of the other for the reader to see the difference. Keep the full discussion in `sources.md`.
   - Don't repeat a word note word for word; the note is one tap away.
 - **English.** Written for a reader without Arabic.
   - What the bayt means, then what the translation can't carry: a double meaning, wordplay, a custom, a place.
@@ -122,9 +122,9 @@ Every bayt has one, in Arabic and in English.
 
 - **What gets a note.**
   - Words a reader of modern Arabic wouldn't know, or would misread: rare words, and old senses of common ones.
-  - Names of people, places, tribes, weapons, horses.
+  - Names of people, places, tribes, weapons and horses when the note helps identify them or explains why the name matters here.
   - Set phrases.
-  - Usually two to four a bayt; none when nothing needs one.
+  - Choose each note for the word or phrase that needs it. A bayt can stand without word notes.
 - **What doesn't.** Common words.
 - **A phrase** gets one note over the phrase (`7.2.3-4`) when its meaning is the phrase's.
 - **`head`.** The word as a dictionary would list it, when that differs from the verse:
@@ -139,6 +139,48 @@ Every bayt has one, in Arabic and in English.
   - Idioms start with a literal rendering in quotes: «“The water of youth”: its freshness and glow.»
   - Common words start with the English: «Has perished, is gone.»
   - Notes that only matter to Arabic grammar (a shortened name in a call, for example) can stay Arabic-only.
+
+## Editing a draft
+
+1. Read the bayt alongside its neighbours. Where a reading changes the meaning, check the passage in the edition or commentary and record the page in `sources.md`. Name a live disagreement in the explanation if it changes how the reader understands the line.
+2. Ask what a reader could miss on first hearing. When shortening an English explanation, keep any wordplay or grammatical detail the translation cannot convey. Give a difficult image room. Keep a clear action brief. A word definition belongs on its word card. A comparison with another poem can stay in `sources.md` when the line makes sense on its own.
+   Keep transcription scores and the spellings a recogniser guessed in `sources.md`. When the recording leaves two meanings open, give the reader those meanings on the word card.
+3. If a note depends on a letter or another poem, quote the few words the reader needs in the introduction and give their meaning in the English introduction.
+4. Read the Arabic explanation, the two English half-lines, the English explanation and the word cards together. Check who acts, which sense of a word each uses, and whether a possible reading has become a certainty in one language.
+
+Al-Mutanabbi pairs «رضاك» with «رضاي», then «سرّك» with «سرّي». Repeating “pleasure” in the first English half lets readers hear the same movement that they hear in “your secret is my secret” in the second. [Al-Mutanabbi, verse 1](../content/poems/ridaka-ridaya/en.json)
+
+In Shawqi’s fable, a short note on verse 6 catches the moment when the chick stops watching his mother and wants to be watched. The word card on verse 3 has room for the two printed readings of the twig she has chosen. [Shawqi, verses 3 and 6](../content/poems/al-qubbara-wabnuha/en.json) · [Editions](../content/poems/al-qubbara-wabnuha/sources.md)
+
+### Reviewing poems already in the app
+
+**Assignment.** Check the review record and give each writer this guide, a poem ID, a verse range and a separate draft. Say whether the title and introduction are included. Keep a copy of the starting files for comparison. One writer handles both languages of each assignment. For a long poem, divide it at changes of subject and pass the next writer the neighbouring verses and the English terms already in use.
+
+Run `python3 scripts/review.py status` to count current reviews, `pending` to list outstanding verse ranges and introductions, and `pending --pages` for poet, reciter and theme pages. Each verse has a SHA-256 digest covering its Arabic text, translations, explanations and word cards in every language layer. Framing has a separate digest covering the titles, introductions, source labels, public citations and poem metadata. Each profile or theme has its own digest. Formatting a JSON file leaves its review current.
+
+If fresh evidence changes a verse that has already been reviewed, use `python3 scripts/review.py amend DIRECTORY POEM --range FIRST LAST` to take a new copy of the current content. Check the revised text, both explanations and the affected word cards together. Keep the dated range in the record and attach the new evidence to the poem’s source notes.
+
+If an edition’s name is misspelled in the app’s source label, add `--source-name ar "corrected label"` or its English equivalent to the amendment command. Check the label and any word cards that cite the edition against its printed title.
+
+Use `python3 scripts/review.py packet media/work/review <poem-id>` to prepare the original and a separate bilingual draft. For a section add `--range FIRST LAST`. The opening section includes the title and introduction. Run `python3 scripts/review.py check-draft media/work/review/<poem-id>` before accepting the draft. This checks for edits outside the assignment and warns if another editor has changed the starting files.
+
+**Arabic writing guides.** Use Arabic Writing for idiom and grammar, Arabic Spot for the sense and effect of an image, and Arabic Editing for the final read and source checks. Compose the Arabic from the verse. Read it aloud and name the speaker or actor if a pronoun could point to two people. [Arabic Writing](https://github.com/ahmeddabak/claude-arabic-writing/blob/main/skills/arabic-writing/SKILL.md) · [Arabic Spot’s poetry guide](https://github.com/cj0rm/arabic-spot/blob/main/references/POETRY.md) · [Arabic Editing](https://github.com/specailm5/arabic-editing-skill/blob/master/skills/arabic-editing-skill/SKILL.md)
+
+**What every writer does**
+
+1. Read the assigned verses with their Arabic explanations, English translations and explanations, word notes, and `sources.md`. Keep wording that already works. For each edit, be able to name what it helps the reader understand.
+2. Apply the same editorial standards to both languages. Preserve the speaker, action, image and degree of certainty. Give a clear action little space and a difficult image or technical term as much as it needs. Use the examples above to judge the amount of detail.
+3. Open the relevant edition or commentary for a change of meaning, attribution, historical detail or technical definition. Match the quoted words to the poem, especially when the same source note appears under several titles. Record the page in `sources.md`. For a claim about the performance, check the timed passage and record the cue. Identify an interpretation as such when the source leaves more than one reading open.
+4. Submit the edited content in the existing file format. In a short handoff give the range covered, the reason for each group of edits, a page or recording time and a few supporting words for each substantive claim, any open question, and one passage worth keeping. Flag discoveries outside the assignment separately. An unchanged passage is a valid result.
+
+**What the coordinator validates**
+
+1. Compare the draft with the starting files. Check the assigned range, verse coverage, word-note addresses and the corresponding Arabic and English. Check neighbouring passages for consistent names and terminology.
+2. Open the cited evidence for each change of meaning and check a sample of passages the writer kept. If a change loses a useful detail or goes beyond the source, return that passage to its writer with the reason. Recheck the correction in both languages.
+3. Run the content checker and inspect the affected verses and word cards in the listening preview. On a phone, the explanation appears above all the verse’s word notes. Read it on its own, then with the notes below it. Keep the sentence that unlocks the verse in the explanation and trim any card that only repeats it.
+4. Apply the accepted draft and enter its range and date in [the review record](../content/reviewed-ranges.tsv). When an accepted passage changes, review it again. Record time spent and any mistakes caught in the batch handoff so the next batch can be sized from actual work.
+
+After accepting the current text, run `python3 scripts/review.py record poems POEM --range FIRST LAST` to record exactly those verses. Add `--include-intro` for the framing, or use that flag alone. For a page in [the page ledger](../content/reviewed-pages.tsv), run `python3 scripts/review.py record poets ID`, substituting `reciters` or `themes` as appropriate. Commit the updated [version record](../content/reviewed-versions.json) with the reviewed change. The dated ledgers retain the prior coverage when a subsequent edit makes a passage pending again.
 
 ## People
 
@@ -155,7 +197,7 @@ Every bayt has one, in Arabic and in English.
 ## English conventions
 
 - **Romanization.**
-  - Simple: no macrons or dots.
+  - Omit macrons and dots in romanization, including the metre names shown in the app (al-Tawil, al-Basit, al-Sari').
   - ʿayn and hamza are ' inside or at the end of a word (Ka'b, Rida', Marba'), and dropped at the start (Ali, Udhra).
   - `al-` is lowercase and unassimilated (al-Shabatat), and capitalized at the start of a sentence.
   - `ibn` is lowercase between names.
@@ -163,7 +205,8 @@ Every bayt has one, in Arabic and in English.
 - **Dates.**
   - English: "354 AH (965 CE)".
   - Arabic: «سنة ٣٥٤هـ», with Arabic-Indic digits throughout the Arabic text.
-- **Spelling.** British (neighbour, colour), as in the first poem.
+- **Titles.** Use sentence case for a title taken from an opening line (Grant the people redress). Use title case for a named work (The Lark and Her Chick). Preserve proper names in both.
+- **Spelling.** Use British English in the catalogue, interface and shop descriptions (neighbour, colour, favourite, metre).
 
 ## The steps, in order
 

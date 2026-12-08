@@ -32,3 +32,7 @@ Every final half was transcribed separately and compared with its Arabic text. 1
 | 2.2 (18.38 s) | «عضبا» → «عرضا» | The complete half matches Cohere in the continuous transcription. |
 | 1.2 (41.06 s) | «اذا تالي علي مكروهه صدقا» → «موسوعه النابلسي للعلوم الاسلاميه» | The complete half matches Cohere in the continuous transcription. |
 | 2.2 (53.80 s) | «عضبا» → «عظما» | The isolated transcript is inconclusive. The displayed wording is retained from the cited text. |
+
+## Editorial reading
+
+Al-Tabrizi I p. 13 explains «تألّى أي حلف», «الجأواء الكتيبة المخضرة من كثرة السلاح», and the result at 2 as «أصاب وسط رأسه فشقّه». The English now carries «فانفلقا». Al-Baghdadi III p. 142 notes how the poet first describes «قرنه» and «موضعه» before his own courage. [Al-Tabrizi I, p. 13](https://shamela.ws/book/6907/12) · [Al-Baghdadi III, p. 142](https://shamela.ws/book/150966/942)

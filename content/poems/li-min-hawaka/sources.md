@@ -32,3 +32,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 5.2 · 49.32 s | «حتي كان بك النسيب نسيبه» → «والارض الارض المومنين» | The words are present in expanded Audar, full Cohere, full Audar. |
 | 6.2 · 60.14 s | «تشيبه» → «تشيبهم» | The words are present in full Cohere. |
 | 7.2 · 71.12 s | «عني» → «اني» | The words are present in expanded Audar, full Cohere, full Audar. |
+
+## Editorial readings
+
+The diwan’s incipit is at the foot of p. 5, immediately after the close of a different poem. On p. 6 «أعيذ جماله بجلاله … من العيون تصيبه» gives the protective invocation. Ibn Hijja quotes «من العيوب تصيبه». The earlier recogniser spelling for the verb stays in the technical source record. [Diwan, pp. 5–6](https://archive.org/details/3337pdf_202001/page/n8/mode/1up) · [Ibn Hijja, I, p. 442](https://shamela.ws/book/8675/443)
+
+The displayed vocalisation at 5 is «أَلِفَ», grew accustomed to. The unvowelled wording in both printed witnesses is followed by «حتى كأن بك النسيب نسيبه». Ibn Hijja’s note gives «النسيب: التغزل والتشبيب». His following note on the pair in 6 explains «تشبه: تشعله» and «الفود: الشعر الذي على جانب الرأس». The last line of the diwan passes from «تضرم جمره» through «ندى» to «قاضي القضاة», with a new poem beginning beneath it. [Ibn Hijja, I, p. 442, nn. 2–3](https://shamela.ws/book/8675/443) · [Diwan, p. 6](https://archive.org/details/3337pdf_202001/page/n8/mode/1up)

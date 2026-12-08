@@ -31,3 +31,7 @@ Ibn Abi al-Dunya, *Islah al-mal*, report 479, p. 127, names Urwa for the four ba
 ## Final timing check
 
 The final highlight for 5.2 ends at 31.06 s on the app master. That half-line was transcribed again. Every final clip agrees with the displayed words after normalisation.
+
+### Reading the poem
+
+Al-Jahiz p. 239 quotes «له حسب وخير», inherited standing and worth, beside the displayed «له كرم وخير». At 3 the p. 240 text has the assembly itself doing the excluding, «ويقصيه الندي». His last line «قليل ذنبه والذنب جمّ» puts the contradiction in other people’s judgement. [Al-Jahiz, al-Bukhala’, pp. 239–240](https://shamela.ws/book/10501/231) · [Close, p. 240](https://shamela.ws/book/10501/232)

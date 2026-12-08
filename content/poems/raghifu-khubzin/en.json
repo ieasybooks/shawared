@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "A loaf of dry bread",
-  "intro": "This short poem attributed to Abu al-Atahiya commends contentment, reading and reflection on earlier generations. Its list begins with dry bread and water, reaching its conclusion only when these are compared with hours of palace luxury and their feared consequences. It closes as an explicit counsel, signed by the poet’s name in the rhyme. Abd al-Rahman al-Humayn performs the eleven-bayt sequence preserved in the diwan and Majmu’at al-Qasa’id al-Zuhdiyyat, with small differences of wording and vocalisation.",
+  "intro": "In this poem attributed to Abu al-Atahiya, the list begins with dry bread and a jug of water. Then there is a small room, or a quiet mosque where someone reads with his back against a column. Only after six verses do we learn what stands on the other side of the scales, hours spent in the shade of palaces. In the last verse the adviser gives his own name.",
   "abyat": {
     "1": {
       "sharh": "A dry loaf begins a list of modest necessities. The sentence remains open until the comparison with palace life in bayt 7.",
@@ -49,14 +49,14 @@
       ]
     },
     "7": {
-      "sharh": "Here the long list reaches its conclusion: these simple provisions are better than hours in lofty palaces. The following bayt explains the feared consequence of that pleasure.",
+      "sharh": "At last the list reaches the word “better”. The bread, water and book all go into the comparison with a few hours in the shade of a palace.",
       "translation": [
         "these are better than hours spent",
         "in the shade of lofty palaces,"
       ]
     },
     "8": {
-      "sharh": "The warning turns from present comfort to punishment after it. Palace luxury is weighed against its feared moral consequence.",
+      "sharh": "The pleasure can be followed by punishment. One reading makes the punishment burn its victim. The other turns to the listener, “you are made to burn”.",
       "translation": [
         "followed by a punishment",
         "that burns you in a blazing fire."
@@ -128,7 +128,7 @@
       "word": "لِسارِيَة",
       "head": "سارِيَة",
       "root": "س ر ي",
-      "meaning": "Sariya: a column supporting the mosque’s roof. The recording and al-Salman use li-; the diwan prints bi-, with the same sense of leaning against it."
+      "meaning": "Sariya, one of the columns of the mosque."
     },
     "6.1.1": {
       "word": "مُعتَبِراً",
@@ -158,7 +158,7 @@
       "word": "تُصلي",
       "head": "أَصلى",
       "root": "ص ل ي",
-      "meaning": "Burns or casts into fire: the punishment is the subject and its victim is understood. The studio prints tusli and the acoustic evidence leans towards it; the diwan and al-Salman have the passive tusla, “you are made to burn”. The sound difference is small."
+      "meaning": "Tusli means “causes to burn”. The printed tusla means “are made to burn”."
     },
     "8.2.3": {
       "word": "حامِيَة",
@@ -193,7 +193,7 @@
     "11.2.2-3": {
       "word": "أَبا العَتاهِيَة",
       "head": "أَبو العَتاهِيَة",
-      "meaning": "Abu al-Atahiya: the byname of Isma’il ibn al-Qasim, to whom the poem is attributed; his name signs its closing line."
+      "meaning": "Abu al-Atahiya: the byname of Isma'il ibn al-Qasim, to whom the poem is attributed; his name signs its closing line."
     }
   }
 }

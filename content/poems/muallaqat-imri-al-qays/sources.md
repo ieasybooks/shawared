@@ -177,3 +177,39 @@ Checked by the drafter, then read again independently on 2026-11-18: al-Zawzani'
 - **Intro:** Ibn al-Kalbi's report that Kalb gave the poem, or its first five abyat, to Ibn Khidham, which the brief asks the intro to mention for a disputed attribution; the English "a night as long as the sea" corrected to "like the waves of the sea" (al-Zawzani: «يحاكي أمواج البحر»).
 - **sources.md:** 65.1 «الجَزع» is al-Zawzani's own vowel in the critical edition (p. 160), not a departure; only the Dar Ihya' print has «الجِزع». 75.2: al-Zawzani prints «الكَنَهبُل» (p. 168). Ibn al-Anbari's comment on 11 is on p. 34, not 33. Credits for 58.1, 67.2 and 70.1 completed; the controls for the initial «فَ» and «تَ»; the title's use by al-Hurini; the two copies of Ibn al-Kalbi's report.
 - **Checked and left as drafted:** 52.2 «يَهزِل» (the *Jamhara*'s text on shamela has «يَهْزِلِ»; the scorer's −5.4 for «يُهزَل» is clear), 69.2 «تَسَفَّل» and 28.1 «تَمشي» (both transcribers), 10.2 «يَومٌ» and 26.1 «نَضَت» (ties, kept with the editions), the attributions of 3–4 and 49–52 (quotations checked on the page images), the reciter's bio (his channel and the studio's credits; the mosque guide matches by name only and is not used in the bio).
+
+### At the deserted camp, 1–9
+
+The opening «قفا نبك» halts the companion or companions and asks them to weep. The comparison «ناقف حنظل» gives the solitary man watering eyes. The opening orientation stays with the call to stop, then lets the earlier love affairs and the storm emerge in the poem. [Al-Zawzani, p. 35](https://shamela.ws/book/11253/46) · [Al-Zawzani, p. 36](https://shamela.ws/book/11253/47) · [Al-Zawzani, p. 37](https://shamela.ws/book/11253/48)
+
+The introduction now includes the morning hunt. On 2026-12-06 the separate report of Ibn al-Kalbi was left in the dossier. The doubt about the four wolf lines is given at 49 in both languages. Ibn al-Anbari reports al-Asma'i’s doubt about 3, despite its Bedouin transmission.
+
+### Remembered encounters and Fatima, 10–22
+
+At 14 «وقد مال الغبيط بنا معا» makes the litter tilt under both riders. Verse 21 gives the image of pulling his clothes free of hers. The action of the swaying litter and the plea to separate gently can be heard without a grammatical aside. [Al-Zawzani, p. 40](https://shamela.ws/book/11253/51) · [Al-Zawzani, p. 42](https://shamela.ws/book/11253/53) · [Al-Zawzani, p. 46](https://shamela.ws/book/11253/57) · [Al-Zawzani, p. 47](https://shamela.ws/book/11253/58)
+
+At 14 the camel’s back is already raw, p. 40 «قد أدبرت ظهر بعيري». The purpose of the comparison at 16 is the speaker’s boast to Unayza, p. 42 «فكيف تتخلصين مني».
+
+### Beyond the guards, 23–43
+
+«وهي تمشي» in the explanation of the trailing cloak assigns the covering of the tracks to the woman, although the printed verse has «أمشي». Pp. 52–53 give several objects for «بكر المقاناة». The cloak erases the pair’s footprints. The primary comparison for the white and yellow complexion is an ostrich egg. The pearl and reed remain alternatives. [Al-Zawzani, p. 48](https://shamela.ws/book/11253/59) · [Al-Zawzani, p. 49](https://shamela.ws/book/11253/60) · [Al-Zawzani, p. 50](https://shamela.ws/book/11253/61) · [Al-Zawzani, p. 52](https://shamela.ws/book/11253/63) · [Al-Zawzani, p. 53](https://shamela.ws/book/11253/64)
+
+She is waiting for him, p. 49 «مترقبة ومنتظرة». At 28 they walk together, p. 50 «تجر مرطها على أثرنا».
+
+### The protracted night and the wolf, 44–52
+
+The night first stretches its back, «تمطّى بصلبه», and its chest draws away, placing the beginning of the night further and further behind. Al-Zawzani transmits the waterskin and wolf lines together. The animal shape makes the weight and duration of the night tangible. The wolf becomes the traveller’s fellow in hunger. [Al-Zawzani, p. 59](https://shamela.ws/book/11253/70) · [Al-Zawzani, p. 60](https://shamela.ws/book/11253/71) · [Al-Zawzani, p. 61](https://shamela.ws/book/11253/72) · [Al-Zawzani, p. 62](https://shamela.ws/book/11253/73) · [Al-Zawzani, p. 63](https://shamela.ws/book/11253/74)
+
+Al-Zawzani pp. 59–60 glosses «ناء» by «بَعُد», explaining «بَعُد العهد بأوله». The poverty reading at 52 agrees with the Jamhara.
+
+### The horse in the hunt, 53–70
+
+«قيد الأوابد» likens the horse’s speed to a tether on the game. On p. 65 al-Zawzani permits rain or a person sliding off the smooth stone. The explanations keep the speed of the horse distinct from the quarry’s movements and the rider’s grip. [Al-Zawzani, p. 63](https://shamela.ws/book/11253/74) · [Al-Zawzani, p. 65](https://shamela.ws/book/11253/76) · [Al-Zawzani, p. 66](https://shamela.ws/book/11253/77) · [Al-Zawzani, p. 69](https://shamela.ws/book/11253/80) · [Al-Zawzani, p. 70](https://shamela.ws/book/11253/81) · [Al-Zawzani, p. 71](https://shamela.ws/book/11253/82) · [Al-Zawzani, p. 72](https://shamela.ws/book/11253/83)
+
+The horse sends the rider’s clothes flying, p. 66 «ويرمي بثياب الرجل العنيف الثقيل». The individual witnesses for 67 and 69 are given on the cards.
+
+### The storm, 71–82
+
+«البجاد: كساء مخطّط» (p. 76) explains the wrapping about Mount Thabir. The end sets singing birds beside the drowned wild animals deposited at the water’s edge. The storm can be followed from the first glint in the clouds to the debris that shows where the flood passed. [Al-Zawzani, p. 73](https://shamela.ws/book/11253/84) · [Al-Zawzani, p. 74](https://shamela.ws/book/11253/85) · [Al-Zawzani, p. 75](https://shamela.ws/book/11253/86) · [Al-Zawzani, p. 76](https://shamela.ws/book/11253/87) · [Al-Zawzani, p. 77](https://shamela.ws/book/11253/88)
+
+The lightning moves like hands, p. 73 «شبه لمعان البرق وتحركه بتحرك اليدين». The hilltop itself resembles the whorl, p. 77 «استدارة هذه الأكمة … باستدارة فلكة المغزل».

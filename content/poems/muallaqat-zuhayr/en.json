@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Zuhayr’s Muallaqa",
-  "intro": "Zuhayr praises al-Harith ibn Awf and Harim ibn Sinan for reconciling Abs and Dhubyan and paying compensation for the dead. Al-Tabrizi relates that Husayn ibn Damdam’s concealed plan for revenge endangered the settlement, and that further compensation helped preserve it. The poem moves from Umm Awfa’s deserted home and a departing caravan to the work of peacemaking, the recurring destruction of war and the lessons of a long life. This recording contains sixty-one bayts, with some readings and ordering that differ from the versions in al-Tabrizi and al-Zawzani.",
+  "intro": "Zuhayr praises al-Harith ibn Awf and Harim ibn Sinan. The two men offered their own camels in compensation for deaths they had not caused, to bring peace between Abs and Dhubyan. Memories of Umm Awfa and a departing caravan lead to a plea that both tribes remember what war cost them.",
   "abyat": {
     "1": {
       "translation": [
@@ -165,14 +165,14 @@
         "Wounds are effaced by camels in their hundreds;",
         "the instalments are paid by men innocent of the crime."
       ],
-      "sharh": "Compensation cannot undo injury, but it can end the demands that prolong a feud. The moral emphasis falls on innocent people taking responsibility for its cost."
+      "sharh": "Hundreds of camels settle the claims for blood, paid in instalments by men who took no part in the killings."
     },
     "24": {
       "translation": [
         "One people pays another in due instalments,",
         "though they shed not a cupping vessel’s fill between them."
       ],
-      "sharh": "The small cupping vessel makes the denial absolute: the payers have not shed even that amount of blood. Their payment is voluntary peacemaking, not an admission of guilt."
+      "sharh": "They pay another people’s debts in blood without having shed enough themselves to fill a cupper’s small vessel."
     },
     "25": {
       "translation": [
@@ -200,7 +200,7 @@
         "War is only what you have known and tasted;",
         "this account of it is no uncertain tale."
       ],
-      "sharh": "The audience already knows war through experience. Tasting it turns knowledge into suffering and gives the warning more force than an untested report."
+      "sharh": "His listeners have felt war for themselves. They can test every word of his warning against what they have already lived through."
     },
     "29": {
       "translation": [
@@ -214,7 +214,7 @@
         "It grinds you like a mill upon its leather sheet,",
         "conceives without respite, carries young, then bears twins."
       ],
-      "sharh": "The mill destroys its material, while the breeding animal multiplies the next generation. Together the images show a war that consumes people and continually creates fresh causes of suffering."
+      "sharh": "War grinds them like grain. Then it is a she-camel conceiving again before her time and bearing twins. Each round leaves twice the trouble to come."
     },
     "31": {
       "translation": [
@@ -340,7 +340,7 @@
         "I see death strike like a night-blind camel: whom it hits",
         "it kills; whom it misses ages into frailty."
       ],
-      "sharh": "Death’s blows appear as indiscriminate as the tread of a poorly sighted camel. Being missed means growing old, not winning permanent exemption."
+      "sharh": "Death blunders along like a camel that cannot see where she is treading. One man falls underfoot, another lives long enough to grow old."
     },
     "49": {
       "translation": [
@@ -424,14 +424,14 @@
         "A young man is half tongue and half heart;",
         "what remains is only flesh and blood’s outward form."
       ],
-      "sharh": "Mind and expression together constitute human worth in this aphorism. The division is figurative: thought needs a voice, and speech needs judgement."
+      "sharh": "A person’s judgement and the speech that gives it voice are worth half each. Take them away and all that is left is flesh and blood."
     },
     "61": {
       "translation": [
         "Whoever keeps making others bear his burden,",
         "and never makes himself independent, becomes wearisome."
       ],
-      "sharh": "The ending concerns habitual dependence rather than a single appeal for help. Making others continually responsible for one’s needs exhausts their willingness to bear the burden."
+      "sharh": "People grow weary of someone who always wants to be carried and never tries to stand on his own."
     }
   },
   "words": {
@@ -562,7 +562,7 @@
       "word": "ظَعائِنٍ",
       "head": "ظَعائِن",
       "root": "ظ ع ن",
-      "meaning": "Women travelling in camel litters; the term can also denote the litters themselves. The commentaries have the letter za, while its distinction from dad in this recording remains uncertain."
+      "meaning": "Women travelling in litters. The word can also name the litters."
     },
     "7.2.2": {
       "word": "بِالعَلياءِ",
@@ -675,7 +675,7 @@
       "word": "مُفَأَّمِ",
       "head": "مُفَأَّم",
       "root": "ف أ م",
-      "meaning": "Wide and spacious. The recording joins the two descriptions without the conjunction printed in al-Tabrizi and al-Zawzani."
+      "meaning": "Broad and spacious."
     },
     "13.1.3": {
       "word": "العِهنِ",
@@ -693,7 +693,7 @@
       "word": "جِمامُهُ",
       "head": "جِمام",
       "root": "ج م م",
-      "meaning": "Pools or accumulated bodies of water. The initial consonant in the recording is difficult to distinguish from d; the commentaries read j."
+      "meaning": "Pools where water collects."
     },
     "14.2.1-2": {
       "word": "وَضَعنَ عِصِيَّ",
@@ -982,7 +982,7 @@
     "39.2.2-3": {
       "word": "تَسيلُ بِالرِّماحِ",
       "head": "سالَ",
-      "meaning": "Run as though filled with spears, the reading recovered by both full transcriptions. Al-Tabrizi and al-Zawzani instead describe waters splitting open with weapons."
+      "meaning": "Run as if full of spears, as the reciter sings it. Al-Tabrizi and al-Zawzani have the weapons splitting the water open."
     },
     "40.1.5": {
       "word": "أَصدَروا",
@@ -1014,7 +1014,7 @@
       "word": "شارَكوا",
       "head": "شارَكَ",
       "root": "ش ر ك",
-      "meaning": "The recording makes the peacemakers the subject. Al-Tabrizi and al-Zawzani read a feminine singular referring to their spears in the previous verse; both constructions deny responsibility for the killings."
+      "meaning": "They took part, referring to the peacemakers. Al-Tabrizi and al-Zawzani give their spears as the subject of the verb the reciter gives to the men."
     },
     "42.2.2": {
       "word": "وَهَبٍ",
@@ -1065,7 +1065,7 @@
       "word": "طَلَعَت",
       "head": "طَلَعَ",
       "root": "ط ل ع",
-      "meaning": "Arrived or appeared, the reading in this recording. Al-Tabrizi and al-Zawzani read “came by night”."
+      "meaning": "Arrived, as the reciter sings it. Al-Tabrizi and al-Zawzani have “came in the night”."
     },
     "45.2.5": {
       "word": "بِمُعظَمِ",
@@ -1199,7 +1199,7 @@
       "word": "يَستَحمِلُ",
       "head": "اِستَحمَلَ",
       "root": "ح م ل",
-      "meaning": "Makes others carry the burden of his needs. The commentaries also transmit a verb that likens him to a riding-beast used by others."
+      "meaning": "Asks others to carry his burden. Another reading makes him the mount that other people ride."
     }
   }
 }

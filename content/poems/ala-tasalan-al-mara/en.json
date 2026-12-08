@@ -4,21 +4,21 @@
     "name": "Shawared commentary"
   },
   "title": "Will you two not ask a man what he seeks?",
-  "intro": "Ihsan Abbas’s edition places this poem among Labid’s elegies for al-Nu'man ibn al-Mundhir, king of Hira; al-Baghdadi explains its widening perspective on the fate of the kings of Ghassan. It begins by questioning the purpose of human striving, then recalls the king’s hospitality, gifts, horses, caravans and army before revealing their disappearance. Its famous declaration that everything apart from God passes away is the half-line praised in the prophetic report cited by al-Baghdadi. Osama al-Nahari performs all fifty-two bayts, first presenting that famous bayt separately and then repeating it in its place within the poem.",
+  "intro": "Labid mourns al-Nu'man ibn al-Mundhir, king of Hira. His court, horses and caravans crowd the valleys until a single word disperses them all, “they perished.” Osama al-Nahari opens with verse 9, “Everything apart from God passes away,” before returning to the beginning.",
   "abyat": {
     "1": {
       "translation": [
-        "Will you two not ask a man what he seeks:",
+        "Won’t you two ask the man what he seeks,",
         "a vow to fulfil, or error and emptiness?"
       ],
-      "sharh": "He asks two companions to examine the purpose of human striving. A vow can be fulfilled, but worldly ambitions may keep multiplying without a final goal."
+      "sharh": "He asks his companions to stop a man intent on getting on in the world. A vow would at least give him something he could finish."
     },
     "2": {
       "translation": [
         "Death’s snares lie scattered along his path;",
         "if the snares miss him, age wears him away."
       ],
-      "sharh": "The possessive in “its snares” refers to death, understood from the context. Escaping an accident does not escape mortality: the commentary explains the second half as growing old."
+      "sharh": "Death sets traps along his road. Even if he escapes them in youth, old age will wear him down."
     },
     "3": {
       "translation": [
@@ -29,24 +29,24 @@
     },
     "4": {
       "translation": [
-        "Tell him, if he weighs his affairs:",
-        "“Has time not taught you yet? Your mother mourn you—"
+        "Tell him, if he weighs his affairs,",
+        "“Has time not taught you yet, may your mother mourn you,"
       ],
       "sharh": "The two companions are to confront the busy planner with the lesson of earlier lives. The conventional curse intensifies the warning; the sentence continues into the next bayt."
     },
     "5": {
       "translation": [
-        "so you might learn: you cannot recover what has passed,",
-        "nor escape what your soul fears.”"
+        "that you cannot recover what has passed",
+        "or escape what you fear?”"
       ],
-      "sharh": "The verb “learn” continues the previous question: has time not taught him enough to recognise these limits? He can neither retrieve the past nor secure himself against every feared event."
+      "sharh": "Neither planning nor regret can give him back the past or shelter him from what he fears."
     },
     "6": {
       "translation": [
         "If your own soul has not told you the truth,",
         "trace your ancestry: earlier generations may guide you."
       ],
-      "sharh": "He turns genealogy into evidence of mortality. The ancestors normally invoked to support pride now teach their descendant that his own life must end."
+      "sharh": "If he cannot trust his own judgement, let him name his father and his father’s father. The very names he takes pride in tell him what became of those men."
     },
     "7": {
       "translation": [
@@ -64,10 +64,10 @@
     },
     "9": {
       "translation": [
-        "Everything apart from God is passing emptiness;",
-        "every pleasure must inevitably fade."
+        "Everything apart from God passes away,",
+        "and every pleasure is sure to fade."
       ],
-      "sharh": "The elegy concerns earthly splendour and its disappearance. Al-Baghdadi cites the prophetic praise of the first half and records the distinction later readers drew between worldly pleasure and enduring bliss in paradise."
+      "sharh": "Al-Baghdadi relates that the Prophet praised the first half of this verse. The pleasure Labid sees passing is the pleasure of this life, like the king’s splendour he is about to recall."
     },
     "10": {
       "translation": [
@@ -88,7 +88,7 @@
         "Let drinking companions and a singing woman mourn al-Nu'man,",
         "and hungry petitioners, gaunt as she-ghouls."
       ],
-      "sharh": "The loss reaches both the king’s pleasure-loving court and women who depended on his gifts. The final word includes destitute, hungry women; it need not mean only widows."
+      "sharh": "Now he names the dead king. Those who drank with him and those who came to his door hungry each have reason to mourn."
     },
     "13": {
       "translation": [
@@ -99,10 +99,10 @@
     },
     "14": {
       "translation": [
-        "When he tasted the hunted birds, wine shone for him,",
-        "water-mingled wine of Babylon’s aged stock."
+        "When he tasted the game birds, his wine shone clear,",
+        "mingled with water, from Babylon’s aged stock."
       ],
-      "sharh": "The commentator takes the birds as game served at the table. Wine from Babylon follows the meal, and its dilution gives it the brightness described in the second half."
+      "sharh": "The king dines on game birds. His wine is aged in Babylon and shines when water is mixed into it."
     },
     "15": {
       "translation": [
@@ -116,7 +116,7 @@
         "With clear water from a raincloud’s first outpouring,",
         "and bees’ honey gathered by a honey-seeker."
       ],
-      "sharh": "The mixture combines fresh rainwater and honey. The rare word “dabur” denotes bees here, while the last word identifies the person who collects their honey."
+      "sharh": "The king’s wine is mixed with the first rain from a cloud and honey fresh from the hive."
     },
     "17": {
       "translation": [
@@ -135,9 +135,9 @@
     "19": {
       "translation": [
         "One day he frees captives bound in iron;",
-        "another brings bridled chargers returning home."
+        "another day, bridled chargers come home."
       ],
-      "sharh": "The abundance has practical forms: release from captivity and gifts of valuable horses. “Returning” evokes horses back from an expedition, with the commentary also connecting them to military service."
+      "sharh": "One day the king frees prisoners from their chains. On another, his gifts are bridled horses coming home. The commentary also takes the horses as ones he sends to fight in someone’s aid."
     },
     "20": {
       "translation": [
@@ -151,7 +151,7 @@
         "When they lift the felt pads from their backs,",
         "their flanks and withers are wet with sweat,"
       ],
-      "sharh": "Removing the saddle pads exposes the sweat of hard exercise. The sentence continues into the next bayt, where the horses still resist restraint despite that exertion."
+      "sharh": "The riders lift the felt from the horses’ backs. The animals are streaked with sweat, but their spirit has outlasted the run."
     },
     "22": {
       "translation": [
@@ -205,7 +205,7 @@
     "29": {
       "translation": [
         "and the day their processions crossed al-Hazn’s high ground,",
-        "climbing Dhu Husan in companies,"
+        "companies climbing Dhu Husa,"
       ],
       "sharh": "The recollection follows the procession across successive landmarks. The groups can include both men and horses, making the passage a picture of organised movement on a large scale."
     },
@@ -221,7 +221,7 @@
         "driven with the calves of summer-calving mothers,",
         "like tender does bending over their fawns."
       ],
-      "sharh": "The mothers bend towards their young as the herd moves. The words used for the young and their mothers evoke wild animals with offspring, softening the imposing caravan scene."
+      "sharh": "Alongside the loaded camels come the summer calves. Their mothers bend over them like does over fawns."
     },
     "32": {
       "translation": [
@@ -235,14 +235,14 @@
         "And woven mail of David and his son,",
         "doubled, its rings set facing one another."
       ],
-      "sharh": "The armour is associated poetically with David and his son, evoking renowned craftsmanship. The claim presents an illustrious lineage for the mail rather than independently documenting its provenance."
+      "sharh": "The caravan carries coats of mail too. Labid traces their double weave, ring facing ring, back to David and his son."
     },
     "34": {
       "translation": [
         "An army inherited from them by Muharriq, grinding down foes,",
-        "its helmets like great white stones."
+        "its shields like great white stones."
       ],
-      "sharh": "The “grinding” force is a battalion in the commentary. Its armour links it to the preceding ancestral craftsmanship, and the bright helmets stand out like pale rocks within it."
+      "sharh": "The battalion Muharriq inherited grinds down those it meets. The commentary sees its shields as great white stones. The same word can also mean the riders’ helmets."
     },
     "35": {
       "translation": [
@@ -270,7 +270,7 @@
         "And fair women long sheltered by their howdahs’",
         "inner recesses, and singers trailing their robes,"
       ],
-      "sharh": "Protected women in the inner parts of their travelling litters appear beside richly dressed singers. The enumeration widens from armed strength to the domestic and ceremonial life around it."
+      "sharh": "The women have grown up sheltered in the inner seats of their litters. Alongside them come singers whose long robes trail on the ground."
     },
     "39": {
       "translation": [
@@ -281,10 +281,10 @@
     },
     "40": {
       "translation": [
-        "answering mellow lutes, readied and responsive,",
+        "answering husky lutes, readied and responsive,",
         "as fine strings set the fingertips to work."
       ],
-      "sharh": "The singers’ voices answer the lutes. The commentary notes the reversal in the second half: fingers normally urge the strings, but the verse makes the strings urge the fingers."
+      "sharh": "The singers answer the husky voices of the lutes. Fingers set the fine strings moving, yet Labid makes it sound as if the strings are urging the fingers on."
     },
     "41": {
       "translation": [
@@ -326,7 +326,7 @@
         "They perished; none of them remains upon the earth,",
         "by your life, save news told to one who asks."
       ],
-      "sharh": "The long, crowded procession collapses into a report of absence. People, wealth and armies survive only as a story passed to an inquirer."
+      "sharh": "The valleys scarcely held these people. Now someone looking for them can find only a person to tell their story."
     },
     "47": {
       "translation": [
@@ -354,7 +354,7 @@
         "He guarded the crown’s jewels for twenty years,",
         "and twenty more, until he died, wholly grey."
       ],
-      "sharh": "The crown’s beads stand for sovereignty; one commentary connects them with counting the years of a reign. In sequence this follows the Ghassanid example, so the forty years are not simply assigned to al-Nu'man."
+      "sharh": "One explanation has a bead added to the king’s crown for each year he reigns. The two spans of twenty years carry this king of Ghassan into white-haired old age and death."
     },
     "51": {
       "translation": [
@@ -481,7 +481,7 @@
       "word": "باطِلُ",
       "head": "باطِل",
       "root": "ب ط ل",
-      "meaning": "Passing away, without lasting existence in comparison with God; it does not declare every act or created thing unlawful."
+      "meaning": "Passing away, without lasting existence."
     },
     "10.2.1": {
       "word": "دُوَيهِيَةٌ",
@@ -556,7 +556,7 @@
       "word": "أَسآرَ",
       "head": "سُؤر",
       "root": "س أ ر",
-      "meaning": "Remnants or portions; the commentary takes the phrase as eating the birds brought in as game."
+      "meaning": "What remains of the game."
     },
     "14.2.1": {
       "word": "مُشَعشَعَةٌ",
@@ -686,7 +686,7 @@
       "word": "قَوافِلُ",
       "head": "قافِل",
       "root": "ق ف ل",
-      "meaning": "Returning from a journey or expedition."
+      "meaning": "Returning from a journey."
     },
     "20.1.2-3": {
       "word": "وِلدانُ الرِّهانِ",
@@ -920,7 +920,7 @@
     "29.2.3-4": {
       "word": "ذا حُسىً",
       "head": "ذو حُسى",
-      "meaning": "Dhu Husan: a place in the uplands of Ghatafan’s territory, according to the commentary."
+      "meaning": "Dhu Husa, a place in the uplands of Ghatafan."
     },
     "29.2.5": {
       "word": "وَقَنابِلُ",
@@ -1030,7 +1030,7 @@
       "word": "البَيضَ",
       "head": "بَيضَة",
       "root": "ب ي ض",
-      "meaning": "Iron helmets worn by the fighters. Both editions gloss the singular as a shield; the familiar martial sense of helmets better fits the visible battalion here."
+      "meaning": "Shields in the diwan commentary. The same Arabic word can also mean helmets."
     },
     "34.2.5": {
       "word": "الأَعابِلُ",
@@ -1312,7 +1312,7 @@
       "word": "سَحّاً",
       "head": "سَحّ",
       "root": "س ح ح",
-      "meaning": "Continuous grazing in the printed reading. Abbas cautiously suggests an alternative plant-name, while explicitly saying he is unsure of the emendation."
+      "meaning": "Steadily, of grazing. Abbas also suggests shajh, a plant grazed by horses, as a possible reading."
     },
     "47.2.6": {
       "word": "القَنابِلُ",
@@ -1341,7 +1341,7 @@
       "word": "ذِوى",
       "head": "ذِوى",
       "root": "ذ و ي",
-      "meaning": "Thin, weak ewes. Taj al-Arus gives the initial vowel as i and records a as an alternative. The text retains i, supported by the phoneme trace, although the acoustic comparison does not settle the short vowel."
+      "meaning": "Thin, weak ewes. The word also occurs as dhawa, with a different first vowel."
     },
     "48.2.2": {
       "word": "الضَّمرِ",
@@ -1403,7 +1403,7 @@
       "word": "تَصدُقكَ",
       "head": "صَدَقَ",
       "root": "ص د ق",
-      "meaning": "Tells you the truth. The transcripts omit the second k, but the phoneme trace preserves it; both printed editions and the metre support retaining it."
+      "meaning": "Tells you the truth about your own fate."
     }
   }
 }

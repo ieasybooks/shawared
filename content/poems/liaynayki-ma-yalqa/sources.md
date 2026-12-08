@@ -80,3 +80,9 @@ A second reader checked the text against the editions and the sharh against the 
 - **Heads and roots:** the head of 30.1.5, and roots for 29.1.4 and 35.1.4.
 - **English:** "Abu al-Hayja'", and several halves tightened.
 - **Arabic sharh:** paraphrase moved into the third person.
+
+## Notes on the explanations
+
+Ibn al-Iflili dates the envoy's letter and the request for prisoners to 341 AH, «الفداء الذي التمسه الرسول وكتاب ملك الروم الوارد معه». Al-Wahidi says the beloved at 6 kisses the poet's head when he covers his mouth, and explains restraint and courage at 8. The resemblance between separation and the prince's spears at 14 is the pivot. [Ibn al-Iflili, II, p. 325 in the digital sequence](https://shamela.ws/book/37065/325) · [Al-Wahidi, p. 250](https://shamela.ws/book/754/250) · [Al-Wahidi, p. 251](https://shamela.ws/book/754/251).
+
+At 24 the emperor's posture is figurative and his letter comes by envoy. At 30 «بمثل خضوع» ranks the effect of submission against other means. At 35 the published verse has «أثرت» while al-Wahidi has «أنرت», extending Sayf al-Dawla's designation as light. [Al-Wahidi, p. 252](https://shamela.ws/book/754/252).

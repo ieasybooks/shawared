@@ -50,3 +50,7 @@ Release `ca3a488c5f82c93d25bd83899c8f7f6876f0c5e7f9b53e6a2dee22ab033bfeec`. All 
 | 031_15.2 | برؤاها وتجاهلت السؤال | برؤاها وتجاهلت السؤال | Extra closing check: the full half is present twice, with no additional text. |
 
 Fifteen individual bilingual explanations, thirty English half-translations and **forty paired exact-span cards** were reviewed. Scoped content and house checks pass with only the pending-upload warning. Mobile and desktop typesetting proofs of the five spacious halves were inspected without wraps or collisions. Local sources, collation, full and clipped transcripts, phones, fits and release signatures are under `media/research/fi-tairatin/` and `media/work/uVHgmteha-E/`.
+
+## Bilingual editorial review
+
+Dar al-Awda introduces the Spanish traveller and the flight to Chile. At 1 «تسحب الذيل اختيالا» lets the plane glide like a proud figure trailing a garment. At 3 the page punctuates «أجمال؟ جلّ أن يسمّى جمالا» as a question and a reply. At 10 the first-person voice is hers. At 13 the edition prints «فنما المجد», and at 14–15 «فانتسب» elicits «وتجاهلت السؤالا». No particular vision or spoken answer is named. [Dar al-Awda, p. 89](https://archive.org/details/3547pdf/page/n88/mode/1up) · [p. 90](https://archive.org/details/3547pdf/page/n89/mode/1up) · [p. 91](https://archive.org/details/3547pdf/page/n90/mode/1up) · [p. 92](https://archive.org/details/3547pdf/page/n91/mode/1up)

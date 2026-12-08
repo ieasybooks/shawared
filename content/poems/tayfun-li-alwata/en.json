@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "An apparition of Alwa keeps coming to me",
-  "intro": "Al-Sayrafi heads the ode as a reproach and a tribute to the court companion Ibn Hamdun. Its first visitor, though, is Alwa’s likeness, which comes close in sleep when the woman herself is far away. The old puzzle of closeness and distance returns when al-Buhturi names a friend who has been listening to informers. He ends by claiming that friend’s people as his own.",
+  "intro": "Alwa turns away when she is near and visits al-Buhturi in his dreams when she is far away. Then he names a friend who was once kind to him, the court companion Ibn Hamdun. Ibn Hamdun has listened to informers and now answers praise with insults. Even so, the poet calls his friend’s family his own.",
   "abyat": {
     "1": {
       "translation": [
@@ -15,22 +15,22 @@
     },
     "2": {
       "translation": [
-        "May God’s greeting and peace be bestowed on",
-        "your likeness, visiting late at night to greet me."
+        "May God send his greeting and his peace",
+        "to the vision of you that comes to greet me late at night."
       ],
-      "sharh": "He gives the visitor the greeting ordinarily due to a guest. The last word answers the first, as if a salutation could travel both ways across the dream."
+      "sharh": "Alwa’s likeness greets him in the night, and he receives it as a guest. His greeting opens the line and the visitor’s greeting closes it."
     },
     "3": {
       "translation": [
-        "When you come near, your coldness drives me away.",
-        "When you are far away, your closeness draws me near."
+        "When you come near, you turn away and drive me off.",
+        "When you are far away, your visits in dreams draw me close."
       ],
       "sharh": "Living near Alwa can mean meeting her refusal. Distance, on the other hand, makes room for the dream in which she comes to him."
     },
     "4": {
       "translation": [
-        "Time has run away, with no meeting to give me hope",
-        "of what you hold, and no despair to console me."
+        "Time has slipped away, with no meeting to give me hope",
+        "of your love, and no despair to bring me peace."
       ],
       "sharh": "A meeting would give him grounds for hope. Even a final refusal might release him, but time goes by without either certainty."
     },
@@ -39,7 +39,7 @@
         "I can hardly marvel that your heart wilfully disobeys me",
         "when my own heart disobeys me over you."
       ],
-      "sharh": "He would like to command her affection, yet cannot command his own. His failure at home makes her resistance easier to understand."
+      "sharh": "He cannot get his own heart to obey him. That makes it easier to forgive Alwa’s heart for disobeying him too."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "I give love even on terms of humiliation. I recall",
         "how before loving you I gave nothing on such terms."
       ],
-      "sharh": "Love and humiliation nearly rhyme within the line. Remembering the terms on which he once gave makes his present generosity troubling to him."
+      "sharh": "The Arabic words for love and humiliation sound alike. Before he loved Alwa, he would have refused to give anything on such terms."
     },
     "9": {
       "translation": [
@@ -113,10 +113,10 @@
     },
     "16": {
       "translation": [
-        "A brother whose kindness I thanked, a trusted brother’s favour",
-        "that flourished with me, an unbroken bounty."
+        "He was a brother I could trust. I thanked him for a kindness",
+        "that bore fruit for me, and for his unfailing generosity."
       ],
-      "sharh": "Before describing the breach, he recalls the benefit that made brotherhood a fitting word. The favour continues to bear fruit in the recipient’s memory."
+      "sharh": "He can reproach Ibn Hamdun and still be grateful to him. The kindness he received from a friend he trusted went on bearing fruit."
     },
     "17": {
       "translation": [
@@ -162,31 +162,31 @@
     },
     "23": {
       "translation": [
-        "Sons of Zurara', no lowly ancestry",
-        "ever disgraced you. Ancient descent is no mean thing."
+        "Sons of Zurara', no low birth ever disgraced you.",
+        "A line as ancient as yours is far from lowly."
       ],
-      "sharh": "He turns from the individual to the whole family. Their long descent supplies a reason to expect the nobility of behaviour for which he has just appealed."
+      "sharh": "He now speaks to Ibn Hamdun’s whole family. He uses the word for ‘low’ twice to defend their ancestry before naming their place among the Persians."
     },
     "24": {
       "translation": [
-        "The ancestors of those Persian peoples trace you back",
-        "to their highest crests, their very chiefs."
+        "Your Persian ancestors trace you back",
+        "to the forelocks and high noses of their people."
       ],
-      "sharh": "Forelocks and the high ridge of the nose both project from the head. In the language of praise they designate the men at the forefront of a people."
+      "sharh": "The forelock and the bridge of the nose can both stand for a people’s chiefs. These are the men to whom he traces the family’s descent."
     },
     "25": {
       "translation": [
-        "The renown of the dihqans is handed down. Yours",
-        "of old made the very fathers of the dihqans great lords."
+        "The fame of the dihqans lives on. Your renown",
+        "long ago made lords of the dihqans’ own fathers."
       ],
-      "sharh": "A Persian title becomes an Arabic verb meaning to confer that standing. His claim is that the family’s distinction predates even the earliest holders of the title."
+      "sharh": "A dihqan was a Persian local lord. Al-Buhturi turns that title into a verb, as if the dihqans’ own fathers owed their rank to Ibn Hamdun’s family."
     },
     "26": {
       "translation": [
-        "I count you as my own kin, and hold you",
-        "dearer to protect than my honour and my faith."
+        "I count you as my own kin. I would sooner",
+        "defend you than my own honour or my faith."
       ],
-      "sharh": "Calling them his kin answers the informers’ attempt to drive a wedge between them. The startling comparison at the close is his pledge of protection."
+      "sharh": "He includes the whole family in his pledge. After all that the informers have done, he still claims these people as kin and puts their defence before his own honour and faith."
     }
   },
   "words": {
@@ -205,7 +205,7 @@
       "word": "الزّائِري",
       "head": "زائِر",
       "root": "ز و ر",
-      "meaning": "“Visiting me” includes a first-person object in the Arabic form printed by al-Sayrafi."
+      "meaning": "Visiting me. The visitor is Alwa’s likeness, and the person it visits is the poet."
     },
     "2.2.3": {
       "word": "وَهناً",
@@ -264,7 +264,7 @@
       "word": "حُبّيكِ",
       "head": "حُبّي إِيّاكِ",
       "root": "ح ب ب",
-      "meaning": "My love for you. The source noun carries both the lover and the beloved as pronouns. Some witnesses simplify the form to حبك."
+      "meaning": "My love for you. The first pronoun points to the poet who loves, the second to Alwa. Another reading gives the shorter «حبّكِ»."
     },
     "10.1.5": {
       "word": "مُشَنِّعَةً",
@@ -321,7 +321,7 @@
     "16.2.3-5": {
       "word": "وَمَنّاً غَيرَ مَمنونِ",
       "head": "مَنّ غَير مَمنون",
-      "meaning": "“A bounty uncut” plays on similar-sounding words for bestowing and cutting off."
+      "meaning": "An unending bounty. The two Arabic words sound alike, one meaning a gift and the other something cut off."
     },
     "17.1.2": {
       "word": "الوُشاةُ",
@@ -379,7 +379,7 @@
     "25.1.2": {
       "word": "الدَّهاقينِ",
       "head": "الدَّهاقين",
-      "meaning": "Dihqans, Persian landed notables or local chiefs."
+      "meaning": "Dihqans, local lords in Persia who governed a district or headed its farming community."
     },
     "25.2.3": {
       "word": "دَهقَنَ",

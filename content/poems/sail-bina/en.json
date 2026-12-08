@@ -3,15 +3,15 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Ask Our People About Us",
-  "intro": "Atika bint Abd al-Muttalib calls on Qays to tell how Quraysh and Kinana fared against them at Ukaz in the Fijar war. Abu Tammam gives the verses to Atika, while Ibn Tayfur also records an attribution to her sister Safiyya. The boast invites the enemy to testify, then follows the glint of a commander's helmet down to the bodies left on the plain.",
+  "title": "Ask About Us Among Our People",
+  "intro": "Abu Tammam attributes these verses to Atika bint Abd al-Muttalib. Ibn Tayfur also records her sister Safiyya’s name. The speaker boasts of the victory of Quraysh and Kinana over Qays at Ukaz in the Fijar war. She invites her listener to ask the defeated side how it happened.",
   "abyat": {
     "1": {
       "translation": [
         "Ask about us among our people.",
         "With such an evil, hearing of it should suffice."
       ],
-      "sharh": "She wants the listener to ask people who were there. A warning interrupts the invitation. To hear what happened on that field should be experience enough."
+      "sharh": "She invites the listener to ask after her people, then wishes him no closer acquaintance with this calamity than hearing about it. Pride in what her people did goes with grief at what the fighting cost their kin."
     },
     "2": {
       "translation": [
@@ -25,28 +25,28 @@
         "There were coats of mail and spears,",
         "and the ram of the host, his helmet flashing"
       ],
-      "sharh": "Among all the armour and spear shafts one figure stands out. Calling the commander the ram brings him to the head of the flock, where the flash from his helmet singles him out."
+      "sharh": "It is the army Qays gathered that wears this mail and carries these spears. Above them the flash of a helmet picks out the commander, the “ram” at the head of his men."
     },
     "4": {
       "translation": [
-        "at Ukaz, dazzling those who looked",
-        "whenever they caught a glimpse of its rays."
+        "at Ukaz. Its glare dazzled the onlookers",
+        "whenever they caught a glimpse of it."
       ],
-      "sharh": "The location comes into focus with the glare. Even a passing glimpse of the metal hurts the eyes trying to make out its wearer."
+      "sharh": "At Ukaz a glance at the helmet is enough for its glare to dazzle the onlookers. Another reading takes the light to be the flash of weapons across the gathering."
     },
     "5": {
       "translation": [
         "There we killed Malik by force,",
         "and his rabble abandoned him."
       ],
-      "sharh": "The massed forces shrink to one man. Malik is overpowered and the followers on whom his safety depended leave him to his opponents."
+      "sharh": "After the mass of weapons she names one man. Her people singled Malik out and overpowered him. The men who had rallied to him abandoned him."
     },
     "6": {
       "translation": [
-        "And many a man the horses left thrown down",
+        "The horses left a fallen man behind",
         "on the open plain, its hyenas tearing at him."
       ],
-      "sharh": "Al-Marzuqi takes the horses as the subject. They have galloped on, leaving fallen men to the hyenas. The plain at the end shows what the flash of armour at the beginning concealed."
+      "sharh": "The horses have gone on, leaving a fallen man on the level ground. What began as a warning about hearing of the battle ends with a sight from its aftermath."
     }
   },
   "words": {
@@ -116,7 +116,7 @@
       "word": "قَسراً",
       "head": "قَسر",
       "root": "ق س ر",
-      "meaning": "By force, overpowering him."
+      "meaning": "By force. Al-Marzuqi also takes this to mean they singled Malik out."
     },
     "5.2.3": {
       "word": "رَعاعُه",
@@ -140,7 +140,7 @@
       "word": "تَنهَشُهُ",
       "head": "نَهَشَ",
       "root": "ن ه ش",
-      "meaning": "Tear pieces of flesh away with their teeth."
+      "meaning": "Tear at him with their teeth. Al-Marzuqi also prints tanhasu, which he explains as biting with the front of the mouth."
     }
   }
 }

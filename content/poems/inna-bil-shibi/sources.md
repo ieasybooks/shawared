@@ -81,3 +81,9 @@ The release-timing Cohere pass covered 54 halves. It flagged 11, comprising 20 o
 | 21.2 | هو مو رعتهم فاشمع اللوم | ما هوى موعدهم فاشملوا | هوّموا and فاشمعلّوا are plural verbs surrounding رعتهم. It is the same band that nods off and then leaps up. Al-Farisi also glosses the second as being quick to move, although he gives ثملوا for the first. |
 | 23.1 | فسقيناك اس حتف هذيلا | فسقينا كأس حتف هذيلا عقب | The k belongs to كأس, the cup of death, and Hudhayl is the recipient. Both continuous transcripts preserve this complete verse. The narrow split falsely makes “you” the recipient before another noun. |
 | 26.2 | وبلاي ما الما اتحلوا | وبلأيم ألم التحل | ألمّت is a feminine verb with الخمر as its subject. The preceding بلأي supplies the idea of difficulty, and تحلّ resumes the opening of the verse. The narrow division obscures the verb without producing a different closing line. |
+
+## Editorial readings
+
+Al-Farisi identifies the mourning nephew and distinguishes the companion’s sweet and the enemy’s bitter experience. At 8 he says the uncle was «مؤثراً لهم بالزاد على نفسه». This explains why a generous man with food at his disposal is lean. At 16 the nephew returns to himself and the commentary reads «حتى يملوا معناه وإن ملوا». [Al-Farisi, II, pp. 385–386](https://shamela.ws/book/16435/376)
+
+For 18 Al-Farisi has «تضحك الضبع أي تفرح لقتلى هذيل … ويستهل الذئب أي يعوي فرحاً بها». In his own wording at 19, al-Marzuqi’s birds still manage to fly low, «بل تسف لثقلها». The performance’s birds walk. Al-Farisi glosses the retreat at 25, «اجفألوا أسرعوا», and the last speaker’s thinness, «لشدة مقاساته في طلب الثأر حتى أدركه». The card now gives the sense of the transmitted verb. The tested shorter form remains in the comparison table. [Al-Marzuqi, p. 593](https://shamela.ws/book/26536/572) · [Al-Farisi, II, p. 387](https://shamela.ws/book/16435/377)

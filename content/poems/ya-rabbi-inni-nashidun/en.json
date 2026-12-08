@@ -4,49 +4,49 @@
     "name": "Shawared"
   },
   "title": "Lord, I Appeal to Muhammad",
-  "intro": "Ibn Hisham records Amr ibn Salim’s journey to Medina to invoke Khuza'a’s alliance after the attack at al-Watir. He names the old bond before describing what happened to his people. The sixteen short rajaz lines are sung in eight pairs.",
+  "intro": "In Ibn Ishaq’s account, preserved by Ibn Hisham, Banu Bakr and Quraysh attacked Khuza'a, a tribe allied to the Prophet. Amr ibn Salim came to the mosque in Medina to ask for help for his people. He recalls a bond between their ancestors before telling the Prophet what happened at the watering place of al-Watir. Ibn Ishaq says the Prophet answered, “You shall have help, Amr ibn Salim.”",
   "abyat": {
     "1": {
       "translation": [
         "My Lord, I remind Muhammad",
         "of the ancient pact between our forefather and his."
       ],
-      "sharh": "Nashid invokes an obligation by solemnly recalling it. The speaker's appeal rests on a covenant older than the immediate quarrel."
+      "sharh": "He calls on God, then reminds Muhammad of an alliance their peoples inherited. It gives him a claim on Muhammad’s help."
     },
     "2": {
       "translation": [
-        "You were children and we were as a father.",
-        "Then we embraced Islam and did not withdraw a hand."
+        "You were the children and we the parent.",
+        "Then we made peace and never drew back our hand."
       ],
-      "sharh": "The family language describes an old relationship of protection. The hand stands for a pledge still being kept."
+      "sharh": "The kinship runs through mothers from Khuza'a, among them the mother of Quraysh’s ancestor Qusayy. Al-Suhayli reads the verb as making peace. It can also mean embracing Islam. The hand they never drew back is their pledge."
     },
     "3": {
       "translation": [
         "Help us, may God guide you, with mighty help.",
         "Call God's servants and they will come as reinforcements."
       ],
-      "sharh": "The old claim has a present purpose. The petitioner's blessing falls between two closely related words for help."
+      "sharh": "Amr asks the Prophet personally for help, then asks him to call his companions to Khuza'a’s aid."
     },
     "4": {
       "translation": [
-        "Among them is God's Messenger, fully committed.",
-        "When faced with humiliation, his face darkens."
+        "Among them is God’s Messenger, ready to act.",
+        "If anyone tries to humble him, his face darkens."
       ],
-      "sharh": "A change of complexion makes indignation visible. The image answers the humiliation the petitioner will describe."
+      "sharh": "Amr pictures the Prophet among those coming to help. Outrage shows in the darkening of his face if anyone tries to humble him."
     },
     "5": {
       "translation": [
-        "In a great host like the sea running white with foam.",
-        "Quraysh has broken its appointment with you."
+        "In a great host like the sea surging with foam.",
+        "Quraysh has broken its promise to you."
       ],
-      "sharh": "The sea image completes the preceding sentence. With the broken promise, the poem turns from the help imagined to the grievance behind it."
+      "sharh": "The approaching host fills his imagination like a foaming sea. Then he names Quraysh and accuses them of breaking their word to the Prophet."
     },
     "6": {
       "translation": [
         "They undid your binding covenant",
         "and set an ambush for me at Kada."
       ],
-      "sharh": "A named place gives the accusation a setting. The speaker uses “me” on behalf of those for whom he speaks."
+      "sharh": "Amr speaks for his people when he says that men were posted to watch for him at Kada', above Mecca."
     },
     "7": {
       "translation": [
@@ -60,7 +60,7 @@
         "They came upon us by night at al-Watir as we slept",
         "and killed us bowing and prostrate in prayer."
       ],
-      "sharh": "The place near Mecca and the two attitudes of prayer make the final charge specific. The petition ends with what happened to the people it represents."
+      "sharh": "He ends with the people for whom he speaks. Some were taken by surprise in their sleep, and some were killed as they prayed."
     }
   },
   "words": {
@@ -82,11 +82,23 @@
       "root": "ت ل د",
       "meaning": "Older and inherited from forebears, of an alliance."
     },
+    "2.2.2": {
+      "word": "أَسلَمنا",
+      "head": "أَسلَمَ",
+      "root": "س ل م",
+      "meaning": "We made peace, in al-Suhayli’s reading. The verb can also mean “we embraced Islam”."
+    },
     "3.1.5": {
       "word": "أَيِّدا",
       "head": "أَيِّد",
       "root": "أ ي د",
-      "meaning": "Strong or mighty. Ibn Hisham also transmits a reading meaning ready at hand."
+      "meaning": "Mighty. The other reading, a‘tada, describes help that is ready at hand."
+    },
+    "4.1.5": {
+      "word": "تَجَرَّدا",
+      "head": "تَجَرَّدَ",
+      "root": "ج ر د",
+      "meaning": "Made himself ready. With a different consonant, taharrada means that he grew angry."
     },
     "4.2.3": {
       "word": "خَسفاً",

@@ -54,3 +54,7 @@ Equal-word comparisons use the MMS scorer on the app master. The research files 
 | 16.1.3 | أعوجيّات −23.09 | أعوجيّة −23.09 | Both romanisations are identical. A plural of horses can take the feminine singular «مضمّرة», and either word shape fits basit. The studio card and the Beirut and al-Hashimi texts all show the plural. That written support decides the displayed form. The final vowel length remains acoustically uncertain. |
 | 17.1.6 | مندفقاً −19.03 | مندفعاً −26.78 | Beirut and Sa'id give the rushing motion of a flow. Al-Tayyib prints the second verb. The two full transcriptions retain the qāf. |
 | 17.2.3 | يضجّ −18.05 | يصيح −25.36 | Sa'id makes the saddle and strap cry aloud with «يصيح». Both full passes return the ḍād of «يضجّ», the din of the straining tack in Beirut and al-Hashimi. |
+
+## The printed threat and the last witnesses
+
+The Beirut heading calls this a threat to al-Nu'man. In its text the snakes precede the direct address that the received order puts first. The repercussion of earlier service is already present in «أرعى جمالهم / واليوم أحمي حماهم». Verse 13 allocates flesh specifically to birds and bones to beasts. Beirut 12 has «تعدو» where the app's 16 has «تحدو». The equipment and the tools of writing are both witnesses in the final line. [Beirut, p. 11](https://archive.org/details/AAlexandrina-027929/page/n14/mode/1up) · [p. 12](https://archive.org/details/AAlexandrina-027929/page/n15/mode/1up)

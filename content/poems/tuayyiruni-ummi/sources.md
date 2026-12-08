@@ -131,3 +131,7 @@ All use the same app audio and fixed word/phrase windows; log scores are compara
 ## Coverage
 
 18 individual Arabic explanations,18 English explanations and36 half-by-half translations;53 paired lexical cards with exact live spans. Scoped house-style and content checks pass, apart from the expected pending-upload warning. The release audit checks every aligned word, the plan and all36 narrow and36 widened clips against the master PCM.
+
+## Bilingual editorial review
+
+Ibn al-Sid’s Iqtidab, III, p. 262, relates «فسأل عمرو بن هند الحارث اليشكري … فادعاه» and explains the opening as «شرف الإنسان بنفسه». Turayfi’s Asma’iyyat p. 244 gives «يعرف هذا من هذا» for the mingled blood and «أينما كنت» for the end of 5. P. 245 records the staff as a reminder and several proposed names for the judge. At 11 it identifies the loss when a man attacks his own kin. P. 246 glosses the stitching «الكتب الخرز», the strands as «القوى جمع قُوّة», and contrasts «زعيماً» with the Diwan’s «زنيماً». The opening connective at 16 retains its genuine uncertainty. The scope and printed order are recorded in the collation above. [p. 244](https://archive.org/details/asmaiyyat/page/n243/mode/1up) · [p. 245](https://archive.org/details/asmaiyyat/page/n244/mode/1up) · [p. 246](https://archive.org/details/asmaiyyat/page/n245/mode/1up) · [Iqtidab, III, p. 262](https://shamela.ws/book/17681/775) · [Sayrafi, p. 40](https://archive.org/details/Mutalammis/page/n109/mode/1up)

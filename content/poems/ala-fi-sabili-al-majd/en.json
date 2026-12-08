@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "All I Do Is in the Cause of Glory",
-  "intro": "Al-Batalyawsi says al-Ma'arri addressed a Syrian host who had treated him badly and cast doubt on his beliefs. He turns the charges against him into a list of virtues, then lets a dim star accuse the sun of being hard to see. A night ride carries that reversal into the landscape, where a black horse becomes a second night beneath the first. The poem ends by asking what further rise is possible for a moon already full.",
+  "intro": "Al-Batalyawsi says a Syrian host treated al-Ma'arri badly and cast doubt on his beliefs. In reply the poet imagines a faint star finding fault with the sun and a miser calling Hatim stingy. On his ride before dawn he meets two nights, only one of them wearing stars. He ends with the full moon, which begins to wane just when it has reached its height.",
   "abyat": {
     "1": {
       "translation": [
@@ -186,7 +186,7 @@
         "I ride a wind lent a hoof of chrysolite,",
         "her body gold, her anklets silver."
       ],
-      "sharh": "A horse takes shape out of wind. The gold gives her body its colour, and the silver round her lower legs describes pale markings in the form of jewellery."
+      "sharh": "The wind takes the shape of a horse. Chrysolite gives its greenish colour and hardness to her hoof. Her coat gleams like gold, and the white markings on her lower legs look like silver anklets."
     },
     "27": {
       "translation": [
@@ -207,7 +207,7 @@
         "Two nights, one with stars adorning its middle,",
         "the other bare of all the stars' jewellery."
       ],
-      "sharh": "One darkness is overhead and one beneath the rider, his dark mount. Ornaments distinguish the two, as the silver on the earlier horse did. They are not two successive nights."
+      "sharh": "Al-Tabrizi and al-Batalyawsi see stars above the rider and an unmarked black horse beneath him. The horse is his second night. Al-Khwarazmi reads two nights in the sky, one clear and jewelled with stars, the other covered in cloud."
     },
     "30": {
       "translation": [
@@ -228,7 +228,7 @@
         "Deep in each place of dread I have the company",
         "of a night traveller whose ways have never sobered."
       ],
-      "sharh": "His companion is the night. The word for coming to one's senses invites the idea of a drunken gait, and the next verses make the companion's slow, unsteady progress visible."
+      "sharh": "Night keeps him company wherever he is afraid. It has the ways of someone who never sobers up. Al-Batalyawsi sees its changeable moods in the alternation of darkness and moonlight."
     },
     "33": {
       "translation": [
@@ -239,10 +239,10 @@
     },
     "34": {
       "translation": [
-        "The Pleiades, with morning at their heels, seem",
-        "a man stumbling, or a limping man forcing himself on."
+        "The Pleiades, as morning frightens them, seem",
+        "like one who stumbles, or limps painfully on."
       ],
-      "sharh": "Daylight ought to frighten the cluster into flight. Instead the stars labour across the sky with the effort of a stumbling traveller trying to put weight on a lame leg."
+      "sharh": "The Pleiades have every reason to hurry west before dawn, yet they seem painfully slow. Al-Batalyawsi sees a beast worn out by travel, stumbling as it tries to hurry or putting its weight on a lame leg."
     },
     "35": {
       "translation": [
@@ -684,7 +684,7 @@
       "word": "عاطِلُ",
       "head": "عاطِل",
       "root": "ع ط ل",
-      "meaning": "Bare of ornaments, the starless darkness of the horse's coat."
+      "meaning": "Bare of jewellery, the counterpart of the night that wears stars."
     },
     "30.2.4-5": {
       "word": "حِبٌّ مُماطِلُ",
@@ -717,7 +717,7 @@
       "word": "تَصحُ",
       "head": "صَحا",
       "root": "ص ح و",
-      "meaning": "Sober up or come round. The night has a drunkard's unsteady ways."
+      "meaning": "Sober up. Al-Khwarazmi also gives “never grew clear”, taking night for a dark and fearsome companion."
     },
     "33.1.2": {
       "word": "الزِّنجِ",
@@ -744,7 +744,7 @@
       "word": "يَروعُها",
       "head": "راعَ",
       "root": "ر و ع",
-      "meaning": "Frightens the Pleiades. The commentaries describe their alarm at daybreak. The middle consonant is unclear in this recording."
+      "meaning": "Frightens them. The Pleiades are surprised by the dawn."
     },
     "34.2.4": {
       "word": "ظالِعٌ",

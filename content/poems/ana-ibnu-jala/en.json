@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "I Am the Son of One Who Stands Revealed, a Climber of Passes",
-  "intro": "Al-Asma'i tells how al-Akhwas and al-Ubayrid sent Suhaym a challenge in verse. Staff in hand, the older poet walked up and down the valley composing his reply. He makes experience tangible in a camel’s teeth, a second yield of milk and the splinters of a spear shaft. Al-Hajjaj later took the opening of his address in Kufa from this poem.",
+  "intro": "Al-Asma'i relates that al-Akhwas and al-Ubayrid challenged Suhaym with a verse boasting of “my first burst of speed and my year’s running.” He took his staff and paced the valley with his answer. At fifty he still has strength in reserve. Al-Hajjaj later opened an address to the people of Kufa with Suhaym’s first verse.",
   "abyat": {
     "1": {
       "translation": [
         "I am the son of one who stands revealed, a climber of passes.",
         "When I lay my turban down, you will know me."
       ],
-      "sharh": "His standing is plain and he has made his way up difficult passes. The gesture with the turban turns an abstract claim about reputation into a moment when everyone can see his face."
+      "sharh": "He claims to be known already, a man who makes his way through difficult country and difficult affairs. Ibn al-Hajib connects setting aside the turban with recognition in battle, where men knew him by his helmet."
     },
     "2": {
       "translation": [
@@ -23,9 +23,9 @@
     "3": {
       "translation": [
         "My match never comes back to face me",
-        "on the return day without a companion,"
+        "the next day without a companion,"
       ],
-      "sharh": "One encounter teaches his opponent to bring help. Two near-identical words distinguish the man who takes him on from the companion that man must bring next time."
+      "sharh": "His opponent comes back the next day with help. Two words a vowel apart distinguish the rival who faced him first from the companion he now needs."
     },
     "4": {
       "translation": [
@@ -37,9 +37,9 @@
     "5": {
       "translation": [
         "I would excuse full-grown camels for challenging me.",
-        "What have I to do with a pair of yearlings?"
+        "What have I to do with two young camels?"
       ],
-      "sharh": "Older camels with their mature teeth make worthy competitors. Giving the two challengers the name for calves in their second year tells them exactly where he ranks them."
+      "sharh": "Suhaym accepts a challenge from men of his own age. His two young challengers, though, are like camels only just entering their third year."
     },
     "6": {
       "translation": [
@@ -60,7 +60,7 @@
         "Even my second yield, my running through a year,",
         "would tax a youngster of doubtful promise."
       ],
-      "sharh": "His rivals had boasted of their first burst of speed. He answers with what he has left in reserve, like milk still to be drawn at a second milking."
+      "sharh": "He gives the challengers back their phrase about a year’s running. They boasted of their first burst. Even what he has left after that would tax them."
     },
     "9": {
       "translation": [
@@ -81,7 +81,7 @@
         "Our spear shaft bristles with splinters.",
         "It pulls hard at the neck of anyone who grapples with it."
       ],
-      "sharh": "A man who lays hold of the shaft gets splinters in his hand and feels a pull on his own neck. Suhaym ends with what challenging his family feels like on the challenger’s side."
+      "sharh": "Touch the shaft and a splinter catches in your hand. Oppose his clan and it is your own neck you feel pulled. He leaves his challengers with that sensation."
     }
   },
   "words": {
@@ -99,7 +99,7 @@
       "word": "العِمامَةَ",
       "head": "عِمامَة",
       "root": "ع م م",
-      "meaning": "A turban, the headwrap he lays aside as he promises recognition."
+      "meaning": "A turban. One reading has him take it off to don his helmet. Another has him put it on and be recognised as a chief."
     },
     "2.1.4": {
       "word": "حِميَرِيٍّ",
@@ -122,7 +122,7 @@
       "word": "الغِبِّ",
       "head": "غِبّ",
       "root": "غ ب ب",
-      "meaning": "Watering on alternate days, here a return after an interval."
+      "meaning": "Watering camels on alternate days. The commentary applies the word here to the opponent’s returning the next day."
     },
     "3.2.5": {
       "word": "قَرينِ",
@@ -152,12 +152,12 @@
       "word": "خاطَرَتني",
       "head": "خاطَرَ",
       "root": "خ ط ر",
-      "meaning": "Challenged or competed against someone with stakes at risk."
+      "meaning": "Challenged me to a contest with something at stake."
     },
     "5.2.4-5": {
       "word": "اِبنَي لَبونِ",
       "head": "اِبنا لَبون",
-      "meaning": "“Two calves of milk-giving mothers”, males in their second year whose dams have calved again."
+      "meaning": "Two male camels that have completed their second year and entered their third. He means the young poets who challenged him."
     },
     "6.1.2": {
       "word": "يَدَّري",

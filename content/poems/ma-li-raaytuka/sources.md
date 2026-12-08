@@ -142,3 +142,7 @@ Actual outputs, including recogniser errors.
 | 24 | يا دهر قد أعظمت عبرتنا بمن دارت عليه من القرون رحاكا | يا دهر قد عظمت عبرتنا بمن دارت عليه من القرون رحاكا |
 
 The edition contains 24 individual Arabic and English explanations, 48 English half-translations and 49 paired word notes with exact Arabic spans. Batch publication handles the audio upload.
+
+### A wick and two closing images
+
+Faisal, pp. 264–265, no. 277, prints «لا تُكذَبَنّ», «ما زلت توعظ» and the lamp’s wick which «تحرق نفسها وتنير واقدها». His final «لهنّ شباكا» makes the nets belong to the calamities, and «دارت عليه … رحاكا» puts the earlier generations beneath the millstone. Al-Dubaykhi p. 294 quotes the last two verses together. [Faisal](https://archive.org/details/0017pdf_202002/page/n304/mode/1up) · [Al-Dubaykhi](https://shamela.ws/book/124/289)

@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "And Life Goes By",
-  "intro": "Faruq Juwayda opens “And Life Goes By” with a word that belongs both to passing time and to the woman he calls “my life”. He imagines tomorrow’s meeting and asks her to hold his poems close. Ziad Ayman moves the summer shore ahead of the stanza about building a home, then returns to the opening call.",
+  "intro": "Time goes by as Faruq Juwayda calls his beloved “my life” and imagines a day that will bring them together. In the book he builds a house for love before imagining the shore. Ziad Ayman sings the shore first.",
   "abyat": {
     "1": {
       "translation": [
@@ -16,14 +16,14 @@
     "2": {
       "translation": [
         "that love, for all the distance, will visit our bed,",
-        "and time, after turning us away, will listen again"
+        "and time, having turned away, will listen to us again"
       ],
       "sharh": "The imagined reconciliation reaches beyond the couple. Love comes in as a visitor and time itself turns back to hear them."
     },
     "3": {
       "translation": [
-        "and wipe away in life’s darkness",
-        "our grief and our tears."
+        "and wipe away, in the dark of our lives,",
+        "our complaints and our tears."
       ],
       "sharh": "Time can now touch as well as listen. Grief is made as tangible as the tears that a comforting hand wipes away."
     },
@@ -32,19 +32,19 @@
         "Tomorrow I will meet you as a song",
         "my heart longs to hear."
       ],
-      "sharh": "The beloved takes the form of a song already familiar enough for his heart to miss. Hearing it again would itself be a meeting."
+      "sharh": "He imagines meeting her in the sound of a song his heart longs to hear."
     },
     "5": {
       "translation": [
-        "How often our innermost selves have been drunk,",
+        "How often we felt drunk to our very core,",
         "and distance lost itself in nearness."
       ],
-      "sharh": "He remembers closeness so intoxicating that distance itself lost its way. The lovers get to stay where they are."
+      "sharh": "When they were close, distance itself lost its way."
     },
     "6": {
       "translation": [
-        "We knew only our whispered talk,",
-        "living out love for love’s own sake."
+        "We knew only our private whispers,",
+        "to live for love’s own sake."
       ],
       "sharh": "The whispered exchange needs no listener outside the couple. The repetition makes love both their way of living and their reason for it."
     },
@@ -53,7 +53,7 @@
         "Tomorrow, wish of all my days,",
         "our nights will bring us together."
       ],
-      "sharh": "Calling her the wish of all his days gives the answer to their nights. Every part of the day seems enlisted in the promise."
+      "sharh": "She has been the wish of all his days. Now he imagines their nights bringing them together."
     },
     "8": {
       "translation": [
@@ -67,7 +67,7 @@
         "There we will write an epic",
         "and entrust it with our wishes."
       ],
-      "sharh": "A private household has room for a story on an epic scale. Its unwritten future is what they entrust to the story."
+      "sharh": "In that house they will write their love story as an epic and entrust their wishes to it."
     },
     "10": {
       "translation": [
@@ -79,7 +79,7 @@
     "11": {
       "translation": [
         "and say that they are my life,",
-        "and what life have I except yours?"
+        "and my life is yours alone."
       ],
       "sharh": "First he identifies his life with his poems, then with hers. What she holds belongs to both of them."
     },
@@ -92,8 +92,8 @@
     },
     "13": {
       "translation": [
-        "Tomorrow on the shore we will be brought together",
-        "by summer nights and whispered words."
+        "Tomorrow, on the shore,",
+        "summer nights and whispered talk will bring us together."
       ],
       "sharh": "The promised meeting has a recognisable setting now. The open shore can still give the two a private place for conversation."
     },
@@ -120,10 +120,10 @@
     },
     "17": {
       "translation": [
-        "We have both lived in longing,",
-        "each at odds with the heart that loved."
+        "Both of us have lived in longing,",
+        "each resisting their own heart in love."
       ],
-      "sharh": "Both people miss each other and both have resisted their own wishes. Geography accounts for only part of the distance."
+      "sharh": "They have both longed to meet, and each has struggled against that longing."
     },
     "18": {
       "translation": [
@@ -154,7 +154,7 @@
       "word": "أُغنِيَةً",
       "head": "أُغنِيَة",
       "root": "غ ن ي",
-      "meaning": "A song. The singer softens the ghayn, making this sound close to the word for a wish. Both the book and his posted lyrics name the song whose singing follows."
+      "meaning": "A song. Another possible hearing is “a wish”. The singing in the next line fits “a song”."
     },
     "4.2.2": {
       "word": "لِشَدوِها",
@@ -221,7 +221,7 @@
     "18.2.2-3": {
       "word": "خالِدَ المَعنى",
       "head": "خالِد المَعنى",
-      "meaning": "“Lasting in meaning”. The sung ending also sounds like “for ever with us”. The book and the singer’s published lyric give “lasting in meaning”."
+      "meaning": "“Lasting in meaning”. Another possible hearing is “for ever with us”, with love remaining beside the couple."
     }
   }
 }

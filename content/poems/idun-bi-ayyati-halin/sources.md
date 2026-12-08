@@ -58,3 +58,9 @@ Final text/manifest signature **`98587edafc54a58d`**, superseding `f304b2286fdcb
 | 28.1 | وذا كان الفحول البيض عاجزه | وذاك أن الفحول البيضة عاجزة | Narrow resegmentation of وذاك أن; widened Audar restores the conjunction but appends a feminine ending to البيض. Both full transcripts and the printed witnesses give the retained wording. |
 
 Final review covers 28 Arabic and English explanations, 56 individually translated English halves, 69 paired word cards and 289 aligned words. The half plan, timeline, word strings, exact note spans and release signature agree. House harakat and scoped content checks pass; the audio upload is deferred until batch publication. The typesetting report's wide-spaced halves were rendered at mobile and desktop widths with no wrapping. Local `integrity.json`, `transcript.txt`, check logs and proof images preserve the audit.
+
+## Notes on the explanations
+
+The rubric dates the satire to Arafat «قبل مسيره من مصر بيوم واحد». Verses 1–3 put successive deserts between the poet and Eid, and the camel is «العظيمة الوجنات» or «الصلبة». The note keeps the previously documented uncertainty about its initial consonant. At 9 the printed «وأعجبها» points to the world or its wonders and the retained «وأعجبه» to what he has suffered. Al-Wahidi names the other poets' envy of his place with Kafur. [Mu'jiz Ahmad, p. 407](https://shamela.ws/book/753/407) · [Mu'jiz Ahmad, p. 408](https://shamela.ws/book/753/408) · [Al-Wahidi, p. 344](https://shamela.ws/book/754/344).
+
+The easy work of the treasurer at 10 comes from Kafur's promises. The stick at 13, the accusation of murder at 14 and the demand for a stick at 18 are the satirist's images and words. The explanation of 21 reads «التابع الذي يخدم الناس بطعام بطنه». The recording comparisons at 3, 9 and 21 remain in the source log. [Al-Wahidi, p. 344](https://shamela.ws/book/754/344) · [Al-Wahidi, p. 345](https://shamela.ws/book/754/345).

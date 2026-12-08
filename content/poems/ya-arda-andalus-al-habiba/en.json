@@ -4,14 +4,14 @@
     "name": "Shawared"
   },
   "title": "The Promised Paradise",
-  "intro": "Abd Allah ibn Muhammad al-Shahri dated The Promised Paradise to Ramadan 1411 AH (1991 CE) in the copy he gave Abd al-Rahman al-Shahri. He addresses al-Andalus as a living witness, then sends a visitor to greet its people. Muhammad al-Yafi'i begins on the second page and later returns to the opening. The sung refrain calls the land a lost paradise.",
+  "intro": "Abd Allah ibn Muhammad al-Shahri dated his poem to Ramadan 1411 AH (1991 CE) and called it The Promised Paradise. He remembers the land of al-Andalus calling to him and his own failure to answer. Muhammad al-Yafi'i opens with a later passage asking a visitor to greet its people, then returns to the poem’s first address to the land. The sung refrain calls it a lost paradise.",
   "abyat": {
     "1": {
       "translation": [
         "Beloved land of al-Andalus, speak.",
         "Know that I have wept at losing you."
       ],
-      "sharh": "He takes over from the traveller and addresses the land as a woman. The demand that she speak follows his admission that the ruins are silent."
+      "sharh": "He begs the land to speak to him. In the next verse we learn that it once called to him, and the silence then was his."
     },
     "2": {
       "translation": [
@@ -22,17 +22,17 @@
     },
     "3": {
       "translation": [
-        "I stayed behind while a land was destroyed, hills",
-        "that flourished for centuries in Muslim shelter."
+        "I sat idle while a land was being destroyed, and hills",
+        "that had flourished for centuries under Muslim rule."
       ],
-      "sharh": "He imagines himself a witness who held back. In the elegy, centuries of past prosperity make that failure more acute."
+      "sharh": "He imagines himself standing by as the land is destroyed. He looks back on centuries of Muslim rule as a time when these hills flourished."
     },
     "4": {
       "translation": [
-        "Alas for the worshippers of the cross. In their rancour",
-        "they tore down a beacon of civilisation and learning."
+        "Woe to the worshippers of the cross. In their rancour",
+        "they tore down a beacon of civilisation and progress."
       ],
-      "sharh": "In the speaker’s polemical account, conquerors are named by the cross and a civilisation by a beacon. These images convey his view of the conquest."
+      "sharh": "In his lament he names the conquerors by their cross. What he accuses them of destroying is a beacon by which other people could find their way."
     },
     "5": {
       "translation": [
@@ -60,14 +60,14 @@
         "Yesterday they were free women beyond all reach,",
         "as distant as the stars."
       ],
-      "sharh": "The stars return from the opening praise. Here their distance measures how safe the women once seemed from anyone who would lay hands on them."
+      "sharh": "Yesterday no one could reach these free women any more than they could reach the stars. The next verse tells what has happened to them today."
     },
     "9": {
       "translation": [
-        "Today they have tasted captivity and its humiliation.",
-        "They weep tears crimson as dragon’s blood."
+        "Today they tasted captivity, tasted its humiliation,",
+        "and wept tears crimson as red dye."
       ],
-      "sharh": "“Dragon’s blood” is a substance used as a red dye. Its colour makes the earlier rivers of blood return in an individual tear."
+      "sharh": "He repeats “tasted” for captivity and its humiliation. Then the image moves from the rivers of blood in the city to crimson tears on the captives’ faces."
     },
     "10": {
       "translation": [
@@ -134,7 +134,7 @@
     },
     "9.2.4": {
       "word": "كَالعَندَمِ",
-      "meaning": "Andam: dragon's blood, a deep-red dye."
+      "meaning": "Andam, a red dye identified as dragon’s blood resin or as dye from sappanwood."
     }
   }
 }

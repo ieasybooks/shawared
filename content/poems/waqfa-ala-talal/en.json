@@ -15,8 +15,8 @@
     },
     "2": {
       "translation": [
-        "Night, there are sighs I send back through you.",
-        "If only a sigh could help someone in sorrow."
+        "Night, I send my sighs through you again and again.",
+        "Ah, if only a sigh could ease a grieving heart."
       ],
       "sharh": "His repeated cry makes the night ring, yet brings him no relief."
     },
@@ -29,8 +29,8 @@
     },
     "4": {
       "translation": [
-        "Wherever you turn to look for Islam in a land,",
-        "you find a bird with both wings clipped."
+        "Wherever you turn to look for Islam,",
+        "you find it like a bird with both wings clipped."
       ],
       "sharh": "The image locates the injury in the wings, the very means of movement."
     },
@@ -43,7 +43,7 @@
     },
     "6": {
       "translation": [
-        "How often a hand we once directed has turned us aside.",
+        "How often a hand we once guided has guided us.",
         "A people we once ruled has come to rule us."
       ],
       "sharh": "The hand changes masters. Repeating the verb in reverse makes the political reversal audible."
@@ -53,14 +53,14 @@
         "Ask civilisation, both past and present,",
         "whether its two ages would meet without it."
       ],
-      "sharh": "He calls civilisation itself to testify to the historical bridge he sees in Islam."
+      "sharh": "Ghunaym asks civilisation to speak for itself. His own note identifies the two ages as ancient Greece and modern Europe."
     },
     "8": {
       "translation": [
-        "Who united the Arabs so closely that even a blood enemy,",
-        "seeing the son of the man he wronged, called him brother?"
+        "Who united the Arabs so that a man who owed a blood debt,",
+        "meeting the wronged man’s son, took him for a brother?"
       ],
-      "sharh": "The test of kinship is a meeting where custom could have called for vengeance."
+      "sharh": "The man who owes a blood debt welcomes as his brother the son of the man whose family he wronged."
     },
     "9": {
       "translation": [
@@ -81,7 +81,7 @@
         "How did they acquire learning and philosophy,",
         "and come to have ships and waters of their own?"
       ],
-      "sharh": "Ships extend the earlier desert image into an unfamiliar element. Learning belongs to the same widening of experience."
+      "sharh": "The camel herders of the previous verse are now scholars and sailors."
     },
     "12": {
       "translation": [
@@ -137,7 +137,7 @@
         "We walked behind the West to borrow some of its light.",
         "Splinters from it struck us."
       ],
-      "sharh": "Light encourages the approach. Flying fragments change the meaning of the same source of brightness."
+      "sharh": "They go looking for a light to guide them. What reaches them instead are sharp fragments."
     },
     "20": {
       "translation": [
@@ -158,7 +158,7 @@
         "Go down to Damascus and ask the stone of its mosque",
         "about its builder. Perhaps the stone will mourn him."
       ],
-      "sharh": "The Umayyad mosque carries memory in its very stone. He asks that stone to perform the human duty of announcing a death."
+      "sharh": "The stone of the Umayyad Mosque is still there to be questioned. In his imagination it might even announce its builder’s death."
     },
     "23": {
       "translation": [
@@ -193,7 +193,7 @@
         "O God, our desires have split us into factions.",
         "Grant us a shepherd who meets with Your approval."
       ],
-      "sharh": "The address changes to God. The shepherd belongs to the present political need the lament has uncovered."
+      "sharh": "He asks God to give the divided community a leader who will care for it as a shepherd cares for his flock."
     },
     "28": {
       "translation": [
@@ -212,9 +212,9 @@
     },
     "3.1.4": {
       "word": "مُؤَرِّقَةٌ",
-      "head": "مُؤَرَّقَة",
+      "head": "مُؤَرِّقَة",
       "root": "أ ر ق",
-      "meaning": "Kept awake at night."
+      "meaning": "Keeping someone awake at night."
     },
     "3.2.2": {
       "word": "تَليداً",
@@ -275,7 +275,7 @@
       "word": "تَراءَت",
       "head": "تَراءى",
       "root": "ر أ ي",
-      "meaning": "Became visible or showed itself."
+      "meaning": "Came into view."
     },
     "21.1.6": {
       "word": "كَثَبٍ",
@@ -297,7 +297,7 @@
     },
     "27.1.1": {
       "word": "لاهُمَّ",
-      "meaning": "A vocative addressed to God. Ghunaym prints the contraction in two parts, «لا هُمَّ». In the performance it sounds close to the familiar «اللهم»."
+      "meaning": "A form of address meaning “O God”."
     }
   }
 }

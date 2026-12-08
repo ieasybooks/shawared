@@ -39,3 +39,9 @@ The middle column shows edited words at left and the isolated transcript at righ
 | 17.1 · 121.14 s | «خضيبه» → «خطيبه» | Cohere, Audar recover the edited words. |
 | 18.2 · 132.62 s | «النصر» → «صروف» | Cohere, Audar recover the edited words. |
 | 21.2 · 155.16 s | «تضوع» → «تبوع» | Audar recovers the edited words. |
+
+### Reading the poem
+
+The annotated Diwan p. 215 places the ode under «وقال في الفخر». The note identifies its reply to Abu Firas’s «أراك عصيّ الدمع شيمتك الصبر». P. 217 explains the high tent poles and «اخضرار الأفنية» as signs of open-handed hospitality. Al-Jarim I, p. 342 also glosses the red flags and green forecourts. On p. 218, «ويثني برياه على الوابل الزهر» makes the fragrant flower the beneficiary that praises the rain.
+
+[Diwan, p. 215](https://archive.org/details/20191019_20191019_0929/page/n214/mode/1up) · [Diwan, p. 217](https://archive.org/details/20191019_20191019_0929/page/n216/mode/1up) · [Diwan, p. 218](https://archive.org/details/20191019_20191019_0929/page/n217/mode/1up) · [Al-Jarim I, p. 342](https://archive.org/details/AAlexandrina-126053/page/n375/mode/1up)

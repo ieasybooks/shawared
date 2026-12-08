@@ -50,3 +50,8 @@ The verifier transcribed 32 performed halves separately with Cohere. Its final r
 | 16.1 | 74.76–76.80 | «رأي الرعيات فيكم» / «ورأي الراعيات فيكم من ظلم» | All three scoring candidates tie. The head noun on the 75-second caption is «الرعية», agreeing with the two diwans and Arslan. Lengthening of the vowel before the linked t also occurs at 11.2. Keep the collective already introduced by «الرعايا» in bayt 2. |
 
 The separate edge report records 4.2 starts with «يا». The two words are «ذا / يسوس» in continuous syntax. The initial y of «يسوس» gives the isolated decoder an apparent vocative. Both full-take transcripts and the 24-second card put «يسوس» directly after «ذا».
+
+## Bilingual editorial review
+
+- Framing and 1–7. «مات الوزير فمن ذا / يسوس أمر الضواري»، «بكل انكسار»، «قال الحمار وزيري / قضى بهذا اختياري»، «وخلّفته وطارت / بمضحك الأخبار». The chosen minister and the lion’s own choice have the same possessive ending. The animals’ humility and laughter frame the visit. [Dar al-Awda IV, p. 147](https://archive.org/details/BBib-Alex-02915/page/n342/mode/1up)
+- Verses 8–16. «كليلة أو نهار»، «والقطّ بين يديه / يلهو بعظمة فار»، «فجاءه القرد سرّاً / وقال بعد اعتذار»، «رأي الرعية فيكم / من رأيكم في الحمار». The cat's game follows the salute to the lion's claws. The monkey speaks privately. The singular night and bone are clear in the translation. The dossier gives the reason for the established readings. [Hindawi, p. 882](https://archive.org/details/alshawkeyat/page/n882/mode/1up)

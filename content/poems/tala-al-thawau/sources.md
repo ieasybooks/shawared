@@ -46,3 +46,9 @@ The table records the isolated recogniser’s differences. A whole-track match u
 | 16.2 | «الهياج» → «الهياد» | Cohere matches in the whole-track context. |
 | 18.1 | «المنيه منهل» → «المني يتمنهل» | Cohere matches in the whole-track context. |
 | 18.2 | «لا بد» → «لابد» | Wider Audar clip matches. |
+
+## From the abandoned camp to the rear of the riders
+
+At 3 the printed «لعبت بها الأنواء» makes the dwelling the object; the frozen «بنا» includes people. At 15 Tammas p. 44 glosses «لا أوكل» as «لا أكون من أول يهرب في أوائل الخيل، بيد أنني أكون خلفهم لأحميهم». At 22 p. 45 reads the passive «حُمِلتُ». [Tammas, pp. 43–45](https://www.bookleaks.com/files/ketab/ketab2/217.pdf#page=43)
+
+At 15.2.2 the performer’s own caption at source 120 s has kasra below the doubled kaf. Ibn Tabataba, Iyar al-shi'r p. 87, quotes «أوَكِّلُ بالرَّعِيل الأوَّلِ» with the same active vocalisation, as does Ibn Sida, al-Muhkam II, p. 100. The fresh acoustic comparison favours the active by 3.75 on the whole half (app 117.82–121.32 s) and by 4.69 on the word. The coordinator retained the active. Tammas p. 44 and Ibn Abi Thabit, al-Farq p. 85, print passive «أُوَكَّلُ». The explanation that he stays at the rear to protect the others is specifically Tammas’s «أكون خلفهم لأحميهم». The caption, comparison and extracts are in evidence/. [Performer’s frame, 120 s](https://www.youtube.com/watch?v=hMczxZe0hN0&t=120s) · [Ibn Tabataba, p. 87](https://shamela.ws/book/6911/83) · [Ibn Sida, II, p. 100](https://shamela.ws/book/9757/630) · [Tammas, p. 44](https://www.bookleaks.com/files/ketab/ketab2/217.pdf#page=44) · [Ibn Abi Thabit, p. 85](https://shamela.ws/book/7055/69)

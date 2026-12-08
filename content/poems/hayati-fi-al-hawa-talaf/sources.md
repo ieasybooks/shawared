@@ -22,3 +22,9 @@ Every half-verse was cut from the mastered recording and transcribed independent
 | 4.2 · 23.26 s | «اصف» → «اصفه» | The words are present in expanded Audar, full Cohere, full Audar. |
 | 7.2 · 42.38 s | missing «ء» | The continuous transcript recovers the words across the word or half-line boundary. |
 | 8.2 · 48.68 s | «له الاكوان ترتجف» → «لفضيله الدكتور محمد راتب النابلسي» | The words are present in expanded Audar, full Cohere, full Audar. |
+
+### Reading the poem
+
+Hindawi, p. 190, places all nine lines between two separate poems. «وهبني فارس الهيجاء» grants the claim of bravery for the sake of argument. «أليس العشق سلطاناً» immediately precedes «إذا كان الهوى خصمي». The same power is thus both sovereign and opponent.
+
+[Diwan, p. 190](https://downloads.hindawi.org/books/41969168.pdf#page=190)

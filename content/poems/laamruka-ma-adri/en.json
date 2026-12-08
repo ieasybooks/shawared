@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "By Your Life, I Cannot Tell, and I Am Afraid",
-  "intro": "Al-Ghundajani says that Ma'n had divorced a friend’s sister and married again, and that the friend swore never to speak to him. Ma'n opens with a fear common to both men. Either might die before they make peace. He sets out what he would risk for his friend, then asks him to picture cutting off his own right hand. Abu Tammam included a selection in the Hamasa.",
+  "intro": "Al-Ghundajani says that Ma'n had divorced a friend's sister and married again, and that the friend swore never to speak to him. Either man might die before they make peace. Ma'n sets out what he would risk for his friend, then asks him to picture cutting off his own right hand. Abu Tammam included thirteen verses in the Hamasa.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,21 +18,21 @@
         "I am still your brother, true to my word,",
         "if a rival overcomes you or a home casts you out."
       ],
-      "sharh": "Brotherhood here is a promise between friends. Its test is the day the other man loses a contest or is made unwelcome where he lives."
+      "sharh": "He promises to stand by his friend if an opponent overcomes him or his home gives him no shelter. In another version he says he has never betrayed him."
     },
     "3": {
       "translation": [
         "I fight whichever enemy you fight.",
         "If you owe blood money, I set my wealth aside and pay."
       ],
-      "sharh": "His loyalty can cost him his life in battle or his herd in compensation. The old word for paying blood money recalls the hobbles on the camels handed over in settlement."
+      "sharh": "He takes his friend's side in a fight and pays any blood money his friend owes. In al-Buhturi's Hamasa the promise extends to fighting a kinsman."
     },
     "4": {
       "translation": [
         "If you hurt me today, I forgive until tomorrow,",
-        "hoping another day with you will follow."
+        "hoping tomorrow will bring me some kindness from you."
       ],
-      "sharh": "He gives the friend a whole day in which to act differently. Forgiveness has a modest time scale here, something one can actually practise."
+      "sharh": "He lets today's hurt pass in the hope that tomorrow his friend will give him cause for joy."
     },
     "5": {
       "translation": [
@@ -53,7 +53,7 @@
         "Much in you has long given me misgivings,",
         "yet even so I know how to pardon graciously."
       ],
-      "sharh": "He has had grounds for misgiving for years. His graciousness is a course he has chosen with his eyes open, which makes the friend’s haste harder to excuse."
+      "sharh": "His friend's behaviour has troubled him for years. Even so, he has treated him kindly and forgiven him."
     },
     "8": {
       "translation": [
@@ -74,7 +74,7 @@
         "He would sooner ride the sword’s edge than suffer your injustice",
         "if there were no moving clear of its blade."
       ],
-      "sharh": "Riding along a blade makes pain almost palpable. The qualification matters to the argument: a man driven into a corner can value his dignity even above his skin."
+      "sharh": "If the only way out hurts like the edge of a sword, a man of sense will take it before he lets a friend keep wronging him."
     },
     "11": {
       "translation": [
@@ -135,13 +135,13 @@
       "word": "أَحُل",
       "head": "حالَ",
       "root": "ح و ل",
-      "meaning": "Changed, here changed allegiance."
+      "meaning": "Change or go back on my word. Al-Tawhidi has ‘I did not betray you’."
     },
     "2.2.2": {
       "word": "أَبزاكَ",
       "head": "أَبزى",
       "root": "ب ز ي",
-      "meaning": "Overcame or got the better of an opponent."
+      "meaning": "Overcame you. Al-Baghdadi also pictures an opponent loading your back with more than you can bear."
     },
     "2.2.5-7": {
       "word": "نَبا بِكَ مَنزِلُ",
@@ -158,7 +158,7 @@
       "word": "فَأَعقِلُ",
       "head": "عَقَلَ",
       "root": "ع ق ل",
-      "meaning": "Paid blood money for someone liable for it."
+      "meaning": "I pay the blood money for you. In another reading I tether the camels at your door for you to hand over."
     },
     "4.1.4": {
       "word": "صَفَحتُ",
@@ -182,7 +182,7 @@
       "word": "ريبَتي",
       "head": "ريبَة",
       "root": "ر ي ب",
-      "meaning": "Cause for suspicion. Another reading means ‘my deliberate pace’."
+      "meaning": "Cause to suspect me. With the reading ‘my forbearance’, Ma'n asks why his friend is so quick to hurt him when he is slow to strike back."
     },
     "6.1.1": {
       "word": "لَحى",

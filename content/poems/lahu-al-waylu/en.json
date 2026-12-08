@@ -11,7 +11,7 @@
         "Pity him for a night whose end drags on,",
         "and for a clan about to leave, its camels being haltered."
       ],
-      "sharh": "He experiences two speeds at once. The night will not finish, yet hands are already fitting the camels with the ropes that mean the camp is breaking up."
+      "sharh": "His night drags on while the camels are already being haltered to leave. The recited “woe to him” keeps the distress at a distance. Another opening, “woe to you,” puts it on the listener."
     },
     "2": {
       "translation": [
@@ -29,8 +29,8 @@
     },
     "4": {
       "translation": [
-        "May it come to you in Yusuf ibn Muhammad’s likeness,",
-        "its scented breath soaking you, its rain falling lavishly."
+        "May the rain come to you in Yusuf ibn Muhammad’s likeness,",
+        "its sweet breath quenching your thirst, its showers drenching you."
       ],
       "sharh": "Usually a generous man is compared to rain. Here the cloud is asked to model itself on Yusuf, whose name enters a love passage without interrupting the prayer for water."
     },
@@ -92,10 +92,10 @@
     },
     "13": {
       "translation": [
-        "His might is feared, his open hand looked for.",
-        "Rain cannot come second to him, nor the lion make a tenth."
+        "Men fear his might and look to his open hand.",
+        "Rain cannot rank second to him, nor the lion claim a tenth of his strength."
       ],
-      "sharh": "Rain would ordinarily set the standard for giving and the lion for strength. Both now have to qualify against him, one for second place and one for a mere tenth of his power."
+      "sharh": "Rain falls so far behind Yusuf in generosity that it cannot even claim second place. In strength, the lion has less than a tenth of what Yusuf has."
     },
     "14": {
       "translation": [
@@ -190,8 +190,8 @@
     },
     "27": {
       "translation": [
-        "Iron took his body in its weight. Firmly wrought",
-        "were the anklets and bracelets fashioned from it."
+        "The weight of iron closed around him.",
+        "Its anklets and bracelets were tightly wrought."
       ],
       "sharh": "A craftsman's vocabulary gives the fetters a bitter finish. The ankles and wrists are indeed ornamented, but iron weight has taken the place of precious metal."
     },
@@ -309,17 +309,17 @@
     },
     "44": {
       "translation": [
-        "Little wonder you face the spears before him.",
-        "His own clans have taken no tithe of his bounty from you."
+        "Little wonder you faced the spears for him.",
+        "His own kin never took a tenth from what he gave you."
       ],
-      "sharh": "His kinsmen might have claimed the first share of his largesse. Their failure to levy even a tenth on Qays gives the poet a numerical way of expressing loyalty bought by no family preference."
+      "sharh": "Qays took the danger upon themselves and received Yusuf’s gifts in full. His clans exacted no tenth from them. In Arabic, the word for taking that tenth echoes the word for the clans themselves."
     },
     "45": {
       "translation": [
-        "If all you had were these deeds of yours,",
-        "enough to set his poet on his feet between the ranks."
+        "If you had only these deeds of yours",
+        "that his poet stands reciting between the two rows …"
       ],
-      "sharh": "The condition leaves its conclusion to the assembled audience. They can see the evidence standing between their two rows, the poet reciting these very lines."
+      "sharh": "He leaves “if these deeds were all you had” unfinished. Yusuf’s poet is already standing between the two rows reciting them, and the men of Qays can supply the rest."
     }
   },
   "words": {
@@ -669,7 +669,7 @@
     "38.1.2": {
       "word": "اِنبَثَّ",
       "root": "ب ث ث",
-      "meaning": "To spread out. The two editions and the reciter’s caption give this verb. The last consonant can sound like «انبتّ», “was cut off”. The next half describes the two wings of the army as it deploys."
+      "meaning": "Spread out, so that the two wings of the army come into view. The last sound can resemble inbatta, “broke off.” The printed verb is inbaththa, “spread out.”"
     },
     "38.1.6": {
       "word": "فَمَذحِجٌ",

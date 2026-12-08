@@ -33,3 +33,7 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 6.2 · 92.54 s | «التمام» → «التامان» | Full take recovers the edited half. |
 | 7.2 · 112.70 s | «الجناب» → «الجنان» | Full take recovers the edited half. |
 | 11.1 · 172.82 s | «تحلي» → «حل» | Full take recovers the edited half. |
+
+## Editorial reading
+
+The prayer for presence in 3–4 leads into «وأرى باب السلام». At 6 Bukhari’s lyrics give «مغرم والمدح فني يا بدر التمام», and at the close «وعليك الله صلى ربي ذو الجلال». His p. 22 table identifies the lyricist as «محمود أبو الشامات». These are song lyrics from a study of another arrangement. Its p. 21 has «يا سراج الكون» where this packet has «يا طراز الكون». The attribution stays qualified and this difference stays in the dossier. [Bukhari, pp. 21–22](https://e-biblio.univ-mosta.dz/server/api/core/bitstreams/583430fa-8d16-49bb-b017-c41c159e31fe/content#page=27)

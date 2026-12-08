@@ -101,3 +101,19 @@ A second reader checked the text against al-Mu'jib, the Cairo page images of Ibn
 - **Intro:** Ibn Badrun is no longer dated to the 6th century AH (12th CE), which al-A'lam does not support (he was alive in 608 AH); he is named as of Silves instead.
 - **sources.md:** Ibn Badrun's page numbers were the scan's leaf numbers, 4 more than the printed pages up to p. 287; all now printed pages. Qala'id al-Iqyan added; «قاصية» at 33.1 credited to al-Dhakhira's editor; al-Dhakhira added to «نابية»; the sources for 18, 62 and 68 added.
 - **Poet:** checked against al-A'lam; no change.
+
+### Verses 1–21
+
+Ibn Badrun’s Cairo text, p. 62, identifies «أخت طسم هي جديس». The footnote reorders its parallel construction «وأتبعت الليالي طسماً أختها جديس» and explains that the first destruction is followed by the second. At 15, p. 117 explains «قُتل بموضع لم يطلع عليه عين أحد ولا سمعته أذنه». In the sung 3.2 the first white things are days and the second are swords. The Cairo p. 299 sequence of colours differs from the sung words. [P. 62](https://archive.org/details/AAlexandrina-137835/page/n66/mode/1up) · [p. 117](https://archive.org/details/AAlexandrina-137835/page/n121/mode/1up) · [p. 299](https://archive.org/details/AAlexandrina-137835/page/n299/mode/1up).
+
+### Verses 22–44
+
+For the linked wells at 22, al-Fath’s preface names «ابني بدر بجفر الهباءة». Al-Mu‘jib p. 66 transmits «وأحمر قطرته نفحة القطر» but its note explains only Habbaba’s choking. Ibn al-Jawzi gives «بحبة رمان أو بعنبة وهي تضحك». At 39 Ibn Badrun p. 222 restores the order «وأشرقت جعفراً بريق الصارم الذكر» and identifies «أخاه وأباه» as the two looking, adding «كان ينظر أنه لا تأتيه منيته كسرعة ما أتته». The page’s footnote allows the plain scene of looking on. At 40 the new Ja‘far is al-Mutawakkil. [Al-Fath p. 37](https://shamela.ws/book/21510/35) · [al-Mu‘jib p. 66](https://shamela.ws/book/8559/73) · [al-Muntazam VII p. 111](https://shamela.ws/book/12406/2338) · [Cairo p. 222](https://archive.org/details/AAlexandrina-137835/page/n226/mode/1up) · [p. 242](https://archive.org/details/AAlexandrina-137835/page/n246/mode/1up).
+
+### Verses 45–68
+
+The Cairo printing, p. 301, has «وطوقت بالمنايا السود بيضهم» and «سقت ثرى الفضل والعباس هامية». The first allows both the white swords just named and the men themselves, with the collar of death at their necks. Al-Fath’s p. 40 has «بأحلام عاد في خطا الخضر». Al-Tha‘alibi’s account of the proverb, p. 79, begins «العرب تضرب المثل بأحلام عاد» and quotes a line pairing the minds of Ad with Luqman’s wisdom. That supports judgment as the first reading while the sense “dreams” remains possible. [Cairo p. 301](https://archive.org/details/AAlexandrina-137835/page/n301/mode/1up) · [al-Fath p. 40](https://shamela.ws/book/21510/38) · [Thimar al-qulub p. 79](https://shamela.ws/book/6896/77).
+
+### Verses 69–73
+
+Al-Mu‘jib p. 68 has the travelling poem «سيارة في أقاصي الأرض» and its hold on listeners «مطاعة الأمر في الألباب قاضية». The Cairo ending p. 302 has «ثم الصلاة على المختار سيدنا» and «والآل والصحب ثم التابعين له». The last pronoun refers back to the Prophet in this prayer, alongside the familiar designation of the generation after the Companions. The different endings do not interrupt the prayer on screen. [Al-Mu‘jib p. 68](https://shamela.ws/book/8559/75) · [Cairo p. 302](https://archive.org/details/AAlexandrina-137835/page/n302/mode/1up).

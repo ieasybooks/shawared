@@ -56,3 +56,9 @@ Earlier release `022a111af0c5e6fa` had 88 cues and the same 15 flagged occurrenc
 ## Intervals between cues
 
 The gap in the earlier 88-cue plan, 214.08–219.90 s, yielded «وخير مدعو دعيت» in Cohere and «وخير مدعو دعي» in Audar. The additional cue now covers those closing words at 214.10–216.66. The residual interval is 216.86–219.90. Its two labels, «إي» and «الله», follow the completed repeat and supply no corroborated third setting or further line. [Earlier gap and both transcripts](../../../media/work/E2hn2I_q40U/gap-review/5b5693b8c823a328/gaps.json) [Gap windows and both transcripts](../../../media/work/E2hn2I_q40U/gap-review/4b17ffcde4772335/gaps.json)
+
+## Abu Zayd’s vigil and the verses
+
+Al-Hariri, pp. 557–558, has Abu Zayd share food with his visitor, «وأسهمني في قرصه وزيته», and begin the verses at dawn after his vigil. In «ويحكِ يا نفسِ احرصي» at p. 560 he addresses his own soul. Pp. 561–562 carry his prayer and the resumption of al-Harith’s narrative. [P. 557](https://shamela.ws/book/26585/548) · [P. 560](https://shamela.ws/book/26585/551) · [P. 562](https://shamela.ws/book/26585/553)
+
+Al-Sharishi III, pp. 473–475, explains the skin garment, showers, greying hair, feminine command and water imagery. At 30 «القبر مورد للأولين والآخرين» and «الإنسان في الدنيا مسافر لا يقيم». He identifies «تبعاً الأكبر» at 34 and reproduces more than one traditional account of a Tubba' on pp. 475–476. The card gives his identification with attribution. At 36, p. 477 reads «المحتذي: المتبع» and «رعى: ملك». [III, p. 473](https://shamela.ws/book/760/1424) · [P. 475](https://shamela.ws/book/760/1426) · [P. 477](https://shamela.ws/book/760/1428)

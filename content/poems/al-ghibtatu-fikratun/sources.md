@@ -46,3 +46,8 @@ Release `1fe09f6b0b56a89a` contains 42 narrow Cohere clips and 12 widened Audar 
 | 20.2 | 108.38–111.40 | وَإِنَّ الْعِيْدَ مِثْلَ الْعُرْسِ مَرًّا | وإن العيد مثل العرس مرة | Keep مرّة, “once”. Widened and full Audar restore the word, and both pages print it after the wedding comparison. Narrow مرا reflects the rhyme in pause. |
 
 The gap between 13.2 and 14.1 runs from 62.56 to 67.80 s. Its isolated clips produce an unrelated spoiler warning and الله. The spectrogram shows a sustained pitched sound that fades towards 67.5 s. Unprompted phone decoding of the uninterrupted 59.60–70.42 s passage places the final vowel of ذرّة at 62.51 and the onset of أيّها at 67.83, without an intervening phone. Printed 25 leads directly into 26, as in the full Cohere transcript. The sustained interval therefore carries no additional timed verse.
+
+## Bilingual editorial review
+
+- Framing and local 1–5. In the 32-bayt print, «أقبل العيد ولكن / ليس في الناس المسرّة» leads into the description of faces. «ليس للقوم حديث / غير شكوى مستمرّة» turns to what the speaker hears. The existing recording account identifies the 20 verses selected. [Al-Khama’il, p. 170](https://archive.org/details/20210126_20210126_0412/page/n169/mode/1up) · [P. 171](https://archive.org/details/20210126_20210126_0412/page/n170/mode/1up)
+- Local 7–13 and 18–20. «ربّما استوطنت الكوخ … وخلت منها القصور»، «فإذا ضيّعتها / فالكون لا يعدل ذرّة»، «فتهلّل وترنّم»، «سكن الدهر وحانت / غفلة منه وغرّة». The listener has a part in losing joy. Time’s lapse opens the moment for Eid. [P. 172](https://archive.org/details/20210126_20210126_0412/page/n171/mode/1up) · [P. 173](https://archive.org/details/20210126_20210126_0412/page/n172/mode/1up)

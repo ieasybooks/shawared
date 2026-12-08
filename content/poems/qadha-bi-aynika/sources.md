@@ -69,3 +69,9 @@ Final signature **`18d801f64cd53e2dd90aea285ed3666a89cbf077e2f23025c3f73f508a4ed
 | 35.1 | لَا يَمْنَعُ الْقَوْمَ إِنْ سَأَلُوهُ خُلْعَتَهُمْ | لا يمنع القوم إن سالوه خلعته | Widened Audar removes narrow final m and gives singular خلعته; retain the possessive and original close. |
 
 The integrity audit compares all 70 narrow clips and 22 widened clips byte-for-byte with their intervals in the app master. All addressed halves and aligned words agree with the current poem and manifest. The edition has 35 Arabic and English explanations, 70 individually translated English halves and 92 paired word notes with exact spans. Mobile and desktop typesetting proofs have no wrapped halves; all marked halves were inspected. House-style and content checks pass, with audio publication deferred until the batch is ready.
+
+### Reading the poem
+
+P. 381 prints «إصغار وإكبار» with «إعلان وإسرار» in the apparatus; p. 382 describes presenting the stuffed skin «فيدنى من أمه فترأمه». P. 386 glosses «العلم: الجبل» (17). At 22 the p. 388 apparatus suggests the darknesses «الظلمات», rather than requiring clouds. At 24 «الصحن: العس» supplies the large bowl alongside the open court. At 27 p. 389 gives «للطافة بطنه وهيفه» for the bracelet; the d/dh forms of the verb are recorded on p. 388. P. 391 explicitly describes stars being hidden by light cloud, «الغيم الرقيق الذي يواري النجوم», in the travellers’ verse (34). [Tha’lab, p. 378](https://archive.org/details/KnSSa_TH/page/n377/mode/1up) · [pp. 381–382](https://archive.org/details/KnSSa_TH/page/n380/mode/1up) · [p. 386](https://archive.org/details/KnSSa_TH/page/n385/mode/1up) · [pp. 388–389](https://archive.org/details/KnSSa_TH/page/n387/mode/1up) · [p. 391](https://archive.org/details/KnSSa_TH/page/n390/mode/1up)
+
+The verse 5 explanation states the right to mourn affirmed in «وحق لها». [Tha’lab, p. 379](https://archive.org/details/KnSSa_TH/page/n378/mode/1up)

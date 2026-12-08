@@ -25,7 +25,7 @@
         "A scent reached us on the winds from the lowlands.",
         "Waking from sleep, we knew it for your fragrance."
       ],
-      "sharh": "The wind brings a sign of her before anyone sees her. He recognises the lowlands by something more intimate than a landmark."
+      "sharh": "What the travellers recognise on waking is her fragrance, carried all the way from the Hijazi lowlands."
     },
     "4": {
       "translation": [
@@ -106,8 +106,8 @@
     },
     "15": {
       "translation": [
-        "Even when the herd drew near, you brought none",
-        "of love's dead back to life or ransomed your captives."
+        "Even when the herd drew near, you never revived",
+        "those slain by longing for you, or ransomed your captives."
       ],
       "sharh": "Physical nearness might have revived a lover or won a captive his freedom. Neither release follows the approach of the women."
     },
@@ -116,7 +116,7 @@
         "How dear a breath that passed your lips and reached us,",
         "a drop of water in which your front teeth dipped."
       ],
-      "sharh": "He cherishes things that have actually touched her mouth. The water he imagines drinking answers the tears she was invited to drink at the opening."
+      "sharh": "A breath and a drop of water have come close enough to touch her lips. Even that brief contact makes them dear to him."
     },
     "17": {
       "translation": [
@@ -156,7 +156,7 @@
       "word": "مَدمَعيَ",
       "head": "مَدمَع",
       "root": "د م ع",
-      "meaning": "The place the tears flow from, here his own eye. Both the Diwan and the anthology preserve “my”."
+      "meaning": "Where tears flow, here his own weeping eye."
     },
     "3.1.5": {
       "word": "الغَورِ",
@@ -168,7 +168,7 @@
       "word": "بِرَيّاكِ",
       "head": "رَيّا",
       "root": "ر و ي",
-      "meaning": "The fragrance by which he recognises her."
+      "meaning": "Your fragrance, recognised in the wind from the lowlands."
     },
     "4.2.2": {
       "word": "الرِّحالِ",
@@ -190,13 +190,13 @@
     "6.2.2-3": {
       "word": "قُربَ ما",
       "root": "ق ر ب",
-      "meaning": "“How soon.” The two words run together in recitation."
+      "meaning": "“How soon”. Scarcely any time passed before the promise failed."
     },
     "6.2.4": {
       "word": "كَذَبَت",
       "head": "كَذَبَ",
       "root": "ك ذ ب",
-      "meaning": "To lie to someone. Her eyes have broken their promise to his. The single and doubled consonant score alike in the clip. The single consonant here gives the old expression for eyes deceiving their owner."
+      "meaning": "Deceived. Her eyes had led his to expect a promise she never kept."
     },
     "7.1.2": {
       "word": "لِحاظُكِ",
@@ -249,17 +249,17 @@
       "head": "الخَيف",
       "meaning": "Al-Khayf, a place at Mina. The common noun denotes ground above a watercourse at the foot of a mountain."
     },
-    "12.1.3-4": {
-      "word": "كُلُّ ذي",
+    "12.1.4-5": {
+      "word": "ذي دَينٍ",
       "head": "ذو دَين",
       "root": "د ي ن",
-      "meaning": "“One owed a debt.” A lover has a promise to collect. Ibn Aydamur has “the creditor”."
+      "meaning": "A creditor, someone still waiting for what is owed. Here the debt is a promised meeting."
     },
-    "12.1.5": {
-      "word": "دَينٍ",
+    "12.1.6": {
+      "word": "وَماطِلُهُ",
       "head": "ماطِل",
       "root": "م ط ل",
-      "meaning": "A debtor who puts off payment."
+      "meaning": "The one who keeps putting off payment."
     },
     "12.2.3": {
       "word": "المَشكُوُّ",
@@ -313,7 +313,7 @@
       "word": "ثَناياكِ",
       "head": "ثَنِيَّة",
       "root": "ث ن ي",
-      "meaning": "One of the front teeth that show when the lips part."
+      "meaning": "Your front teeth, the ones that show in a smile."
     },
     "17.1.4": {
       "word": "مُغتَفِلٌ",

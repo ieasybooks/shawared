@@ -4,19 +4,19 @@
     "name": "Shawared"
   },
   "title": "Whoever sees us should tell himself",
-  "intro": "In the account al-Mu'aybid quotes from the Book of Songs, Adi ibn Zayd and King al-Nu'man pass some graves. Adi asks the king what the graves are saying and gives them a voice. Al-Mubarrad tells the story with a tree speaking from the shade where the king has stopped. The voice recalls travellers who once drank there, then invites the listener to see himself in their place.",
+  "intro": "In the account al-Mu'aybid quotes from the Book of Songs, Adi ibn Zayd and King al-Nu'man pass some graves. Adi asks the king what the graves are saying, then speaks for them. They remember the riders who stopped beside them with their wine and horses. In al-Mubarrad’s account, Adi gives the words to the tree under which the king rests.",
   "abyat": {
     "1": {
       "translation": [
         "Whoever sees us should tell himself",
         "that he too stands on the brink of passing away."
       ],
-      "sharh": "The graves speak in the first person. The visitor is already poised at an edge like the tip of a spear, with very little distance left to travel."
+      "sharh": "The graves turn the visitor’s thoughts back on himself. He stands at the edge of the very fate he sees before him."
     },
     "2": {
       "translation": [
-        "Against time’s calamities nothing lasts,",
-        "even solid mountains give way to what it brings."
+        "Against the blows of time and all they bring,",
+        "even the solid mountains cannot stand."
       ],
       "sharh": "The sentence holds back its subject, the solid mass of the mountains, until the end. Even that mass cannot outlast what time brings against it."
     },
@@ -25,35 +25,35 @@
         "Many a band of riders made their camels kneel beside us",
         "and drank wine mixed with clear, cool water."
       ],
-      "sharh": "The verbs turn a graveyard into a stopping place again. Camels have been made to kneel and there is time to dilute the wine and sit together."
+      "sharh": "The graves remember when this was a place to rest. The riders made themselves comfortable and stayed to drink."
     },
     "4": {
       "translation": [
         "The pitchers had strainers over their mouths,",
         "and thoroughbred horses trotted about in their cloths."
       ],
-      "sharh": "A filter on each jug and coverings on the moving horses make the vanished party visible down to its equipment."
+      "sharh": "The little details convey the riders’ wealth. They had cloths to strain their wine and fine coverings even for their horses."
     },
     "5": {
       "translation": [
         "They spent their days in a good life,",
         "secure in their time and in no hurry."
       ],
-      "sharh": "The travellers felt they owned all the time ahead of them. Their unhurried pace leaves the sudden turn in the next line to do its work."
+      "sharh": "The riders lived comfortably. They counted on having plenty of time."
     },
     "6": {
       "translation": [
         "Then one day time had laid them low,",
         "as time brings down even mountains."
       ],
-      "sharh": "One morning is enough to change the whole scene. Mountains return from the second verse as a measure of how completely the riders have lost their strength."
+      "sharh": "Time laid the riders low after all those years of ease. The mountains return from the opening to show the force that overtook them."
     },
     "7": {
       "translation": [
         "So time tosses a man about",
         "from state to state as he seeks his living."
       ],
-      "sharh": "The man has a purpose of his own, the pursuit of a livelihood. Time is the other actor in the sentence and can throw him into circumstances he never sought."
+      "sharh": "A man sets out to earn his living. Time throws him into circumstances he never set out to find."
     }
   },
   "words": {
@@ -120,7 +120,7 @@
       "word": "عَمِروا",
       "head": "عَمِرَ",
       "root": "ع م ر",
-      "meaning": "Lived or passed their days. The diwan reads “for a time” and records the reciter’s definite form in its apparatus."
+      "meaning": "Lived, passed their days. The diwan also gives the reading “for a time”."
     },
     "5.2.1": {
       "word": "آمِني",

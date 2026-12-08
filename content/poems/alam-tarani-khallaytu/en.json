@@ -3,13 +3,13 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "Do You See How I Leave My Soul to Itself?",
-  "intro": "Al-Tabrizi and al-Suli introduce these verses as a lament for an enslaved woman in Abu Tammam’s household. Neither gives her name. He sees his loss in the grey on his cheeks and feels it in the hand that once held pleasure’s reins. When others tell him he could find ten women in her place, he answers by asking them to look at their own fingers.",
+  "title": "Haven’t You Seen Me Leave My Soul to Itself?",
+  "intro": "Abu Tammam’s diwan introduces these verses as a lament for an enslaved woman in his household. He sees grey hairs as smoke from the fire of the nights and remembers when he held pleasure’s reins. When his comforters suggest he can replace her, he asks them to look at their own hands.",
   "abyat": {
     "1": {
       "translation": [
-        "Do you see how I leave my soul to itself,",
-        "and pay the world and its upheavals no heed?"
+        "Haven’t you seen me leave my soul to itself,",
+        "heedless of the world and its upheavals?"
       ],
       "sharh": "He begins with a withdrawal the listener can already see. Its cause only becomes explicit when he speaks of the woman he has lost."
     },
@@ -30,7 +30,7 @@
     "4": {
       "translation": [
         "I have lost a young woman. I shall live on after her,",
-        "wed to grief, weeping for a long time for her days."
+        "grief my companion, mourning for years the days she knew."
       ],
       "sharh": "The repeated word for time measures two different stretches of life, the long mourning ahead and the time with her that it looks back on."
     },
@@ -39,21 +39,21 @@
         "I once held the reins of pleasure in my hand.",
         "When my companion died, pleasure took its reins back."
       ],
-      "sharh": "With his companion he could steer his own pleasures. Her death gives those pleasures agency of their own as they reclaim the reins."
+      "sharh": "While she was alive he could guide his pleasures as a rider guides a mount. When she dies, pleasure itself takes back the reins."
     },
     "6": {
       "translation": [
-        "I have given the living statues my absence. Their skilled ones",
-        "have no love from me, nor do their beauties stir my heart."
+        "I give those lovely statues only my absence. I have no love",
+        "for their accomplished women, no desire for their beauties."
       ],
-      "sharh": "“Statues” is the old comparison for beautiful women. Al-Tabrizi takes the skilled ones to be fine singers. Neither their music nor the sight of beauty draws him back."
+      "sharh": "He turns away from women as beautiful as carved figures. Al-Tabrizi takes the accomplished ones to be fine singers, though he also allows that the word simply adds emphasis to their beauty."
     },
     "7": {
       "translation": [
         "They ask, “Does a man weep for a young woman",
         "when he could take ten in her place whenever he chose?”"
       ],
-      "sharh": "His comforters assume that increasing the number of possible companions makes up for the loss of one particular person. Their arithmetic prompts his reply."
+      "sharh": "His comforters reckon grief in numbers. They think the prospect of ten other women should console him for losing this one."
     },
     "8": {
       "translation": [
@@ -145,7 +145,7 @@
       "word": "مُحسِناتِها",
       "head": "مُحسِنَة",
       "root": "ح س ن",
-      "meaning": "A woman accomplished at an art. Al-Tabrizi suggests an accomplished singer here."
+      "meaning": "Women accomplished at an art. Al-Tabrizi singles out fine singers and also allows a second description of the women’s beauty."
     },
     "7.1.5": {
       "word": "لِخَريدَةٍ",

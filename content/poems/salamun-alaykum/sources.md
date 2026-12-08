@@ -77,3 +77,8 @@ A second reader checked the text against al-Sayrafi's scan and the sharh, notes,
 - **English:** abyat 7, 11, 25, 31–34, 36 and 39, which said more than the bayt or the source.
 - The three "plurals" first taken from the transcribers (3.1, 4.1, 19.2) went back to the editions' singulars, for the reason given above.
 
+## Listening edition review
+
+Al-Sayrafi, p. 740, quotes Kushajim’s report of doubts about the poem and proposes c. 226 AH. P. 741 n. 9 prints «بني واصل» but proposes «بني وائل» on the evidence of the poet’s maternal kin. Pp. 742–744 carry the night journey into the meeting with the wolf; p. 743 glosses the twisted rope (24) and «الجَدّ» as luck (27). P. 744 n. 29 identifies the wild arrow; p. 745 prints «بجورها» (35). Its omitted printed verse 36 accounts for the shift in numbering at the close. [p. 740](https://archive.org/details/20230507_20230507_1209/page/n804/mode/1up) · [p. 741](https://archive.org/details/20230507_20230507_1209/page/n805/mode/1up) · [p. 742](https://archive.org/details/20230507_20230507_1209/page/n806/mode/1up) · [p. 743](https://archive.org/details/20230507_20230507_1209/page/n807/mode/1up) · [p. 744](https://archive.org/details/20230507_20230507_1209/page/n808/mode/1up) · [p. 745](https://archive.org/details/20230507_20230507_1209/page/n809/mode/1up)
+
+At 9 the warning to his mother’s people includes «له عزمات هزل آرائها جدّ». Al-Sayrafi, p. 741 n. 9, prints Wasil and proposes Wa’il. Verse 27 keeps «يحدّث نفسه / بصاحبه» across the halves, with the man and the wolf each thinking of a meal. Page 743 n. 27 glosses «الجدّ» as «الحظّ». [p. 741](https://archive.org/details/20230507_20230507_1209/page/n805/mode/1up) · [p. 743](https://archive.org/details/20230507_20230507_1209/page/n807/mode/1up)

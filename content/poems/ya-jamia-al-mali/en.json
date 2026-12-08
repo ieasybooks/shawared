@@ -3,34 +3,32 @@
   "source": {
     "name": "Shawared"
   },
-  "title": "You Who Hoard Money",
-  "intro": "Abu al-Atahiya addresses a man who saves everything because he fears want. In two verses he turns the argument inside out, showing how the habit already imposes the condition it seeks to escape. The closing image locates the resulting darkness in the heart.",
+  "title": "You Who Hoard Money While the Days Deceive You",
+  "intro": "Abu al-Atahiya addresses a man who hoards money for fear of want. The poet calls that way of living poverty in its own right and reproaches the man for doubting that God will provide for him.",
   "abyat": {
     "1": {
       "translation": [
         "You hoard money while the days deceive you,",
-        "fearing poverty. This itself is poverty and want."
+        "all for fear of poverty. That is poverty and want."
       ],
-      "sharh": "A man can have plenty of money and still impose on himself every deprivation he fears."
+      "sharh": "He has the money to meet his needs. His fear of being poor keeps him from using it."
     },
     "2": {
       "translation": [
-        "You have thought ill of God, to whom all necks bow,",
-        "and so darkness has clouded your heart."
+        "You have thought ill of God, before whom",
+        "every neck bows, and so darkness has clouded your heart."
       ],
-      "sharh": "All necks bent in submission contrast with a single heart unable to trust."
+      "sharh": "All bow their necks in submission to God. The darkness in this man's heart is his fear that God will leave him in want."
     }
   },
   "words": {
-    "1.1.5": {
-      "word": "تَخدَعُهُ",
-      "head": "خَدَعَ",
-      "root": "خ د ع",
-      "meaning": "Deceive him. The passing days tempt him to assume that he can always spend later."
+    "1.1.4-5": {
+      "word": "وَالأَيّامُ تَخدَعُهُ",
+      "meaning": "“The days deceive him.” They seem to promise him time. In another version, it is his hopes that deceive him."
     },
     "1.2.6": {
       "word": "وَالعَدَمُ",
-      "head": "العُدم",
+      "head": "العَدَم",
       "root": "ع د م",
       "meaning": "Want, lack of means."
     },
@@ -38,7 +36,7 @@
       "word": "فَشابَت",
       "head": "شابَ",
       "root": "ش و ب",
-      "meaning": "Mingled with or clouded. The darkness has entered his heart."
+      "meaning": "Mingled with. Darkness has worked its way into his heart as one substance mixes with another."
     }
   }
 }

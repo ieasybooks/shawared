@@ -52,3 +52,7 @@ The 4 comparisons use the signed alignment above and candidate set `d9b4efb1942f
 | 6.2.1 | 1 | 57.38–58.36 | لِنَحيا -17.65 · لِنُحيِيَ -26.80 |
 | 14.1.3 | 1 | 71.40–72.40 | الفَرحى -18.92 · الفَرِحَةِ -30.62 |
 | 18.2.2-3 | 1 | 172.88–175.10 | خالِدَ المَعنى -25.00 · خالِداً مَعَنا -25.26 |
+
+## Reading notes
+
+Juwayda prints «ويمضي العمر .. يا عمري» and «سوف يعود يسمعنا / ويمسح … شكوانا وأدمعنا» on p. 98. Time turns back to listen and wipe away both complaints and tears. The same page reads «أغنية / يحنّ لشدوها قلبي». On p. 99 the subject of «تجمعنا» is «ليالي الصيف والنجوى» and the last line reads «سيبقى خالد المعنى». The earlier listening notes preserve the possible hearings “a wish” and “for ever with us”. [Collected poems, p. 98](https://archive.org/details/elshandawily13798/page/n97/mode/1up) · [P. 99](https://archive.org/details/elshandawily13798/page/n98/mode/1up)

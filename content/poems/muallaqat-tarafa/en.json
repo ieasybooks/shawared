@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Tarafa's Muallaqa",
-  "intro": "Tarafa moves from Khawla's deserted camp and a powerful travelling camel to a defence of generosity, danger and pleasure. Al-Tabrizi connects his grievance against his cousin Malik with a request for help over his brother Ma'bad's lost camels, while preserving different accounts of their loss. Death repeatedly gives urgency to enjoyment and sets a limit that neither courage nor wealth can remove. Osama al-Nahari performs 104 bayts here: the same number as the numbered Zawzani printing, but with a different selection and order.",
+  "intro": "Tarafa stops where Khawla once camped. When grief presses on him he rides on, watching every movement of his camel, down to her ears and the swing of her tail. Later he answers those who blame him for spending. Death takes the miser and the spendthrift alike, so he will enjoy what he has first. He also asks why his cousin Malik failed him when his brother Ma'bad lost his camels.",
   "abyat": {
     "1": {
       "translation": [
@@ -18,14 +18,14 @@
         "My companions halt their mounts beside me there,",
         "saying, “Do not die of sorrow; stand firm.”"
       ],
-      "sharh": "His mounted companions stop beside him and urge him to master his grief. Their readiness to travel contrasts with his attachment to the abandoned camp."
+      "sharh": "His companions rein in beside him and urge him to bear the loss of Khawla."
     },
     "3": {
       "translation": [
         "The Maliki woman's howdahs that morning seemed",
         "great ships in the broad valleys of Dad,"
       ],
-      "sharh": "The howdahs sway like a fleet. The valley belongs to the actual caravan, not to the imagined ships: the Arabic places the location inside the comparison."
+      "sharh": "He remembers the women’s camel litters swaying across the wide valley of Dad like great ships."
     },
     "4": {
       "translation": [
@@ -39,7 +39,7 @@
         "Their bows cleave the ripples of the water,",
         "as a player's hand divides a mound of earth."
       ],
-      "sharh": "The bow parts the water like a hand splitting the earth in a guessing game. A small familiar action explains the movement of the much larger ship."
+      "sharh": "The bow parts the water like a hand splitting the earth in a guessing game."
     },
     "6": {
       "translation": [
@@ -67,21 +67,21 @@
         "Sunlight has watered it, save for its gums,",
         "dark as if dusted with kohl, untouched by biting."
       ],
-      "sharh": "Sunlight seems to have filled the teeth with brightness while leaving the gums dark. The commentaries differ over the final construction, but preserve the contrast of sound white teeth and kohl-dark gums."
+      "sharh": "Sunlight seems to have whitened her teeth, leaving the gums dark as kohl. The teeth have kept their fine edges."
     },
     "10": {
       "translation": [
         "And a face on which the sun has laid",
         "its robe: pure in colour, with no furrows."
       ],
-      "sharh": "The sun lends her its robe of light. The uncreased face completes the sequence of images of brightness and freshness."
+      "sharh": "The sun lends her its robe of light."
     },
     "11": {
       "translation": [
         "I drive sorrow away whenever it comes near,",
         "on a lean, swift camel, travelling morning and evening."
       ],
-      "sharh": "Travel becomes his answer to grief. The camel's sustained movement replaces the stillness at the ruins and introduces the long account of her strength."
+      "sharh": "When grief threatens to overtake him he sets out on his camel. She can keep moving from morning to evening."
     },
     "12": {
       "translation": [
@@ -116,21 +116,21 @@
         "As though a white eagle's two wings flanked it,",
         "pinned into the tailbone with an awl."
       ],
-      "sharh": "The spreading tail hair resembles an eagle's wings fixed to a central shaft. The awl image gives the plumelike tail a firm, almost crafted construction."
+      "sharh": "The hair spreads on either side of her tailbone like two eagle wings fastened there with an awl."
     },
     "17": {
       "translation": [
         "Now she strikes behind the rider with it,",
         "now her shrivelled udder, like a dry, worn waterskin."
       ],
-      "sharh": "The tail alternates between the rider's rear and her contracted udder. The old waterskin comparison describes its dryness and recalls that she is no longer nursing heavily."
+      "sharh": "She switches her tail behind the spot where a second rider would sit, then against her dry udder, wrinkled like an old waterskin."
     },
     "18": {
       "translation": [
         "Her two thighs are fully clothed in flesh,",
         "like the doors of a high, smoothly plastered palace."
       ],
-      "sharh": "Her thighs resemble the substantial doors of a tall plastered building. The architectural comparison stresses the mass and firmness that support her movement."
+      "sharh": "Her thighs resemble the substantial doors of a tall plastered building."
     },
     "19": {
       "translation": [
@@ -151,14 +151,14 @@
         "Her elbows turn out, as though",
         "twisted round a straining water-carrier's two buckets."
       ],
-      "sharh": "Her elbows stand clear of her sides like the arms of a man carrying two full buckets. The performance uses a different verb from the commentaries' main text; the physical comparison remains the same."
+      "sharh": "Her elbows stick out clear of her flanks, like a man’s when he carries two heavy buckets."
     },
     "22": {
       "translation": [
         "Like a Roman bridge whose builder swore",
         "to shore its sides until it rose in brick."
       ],
-      "sharh": "The camel's whole frame becomes a carefully supported brick bridge. The builder's oath emphasises the thoroughness of the construction."
+      "sharh": "The camel's whole frame becomes a carefully supported brick bridge."
     },
     "23": {
       "translation": [
@@ -186,21 +186,21 @@
         "The girth-marks across her ribs seem",
         "watercourses from smooth rock on a hard ridge."
       ],
-      "sharh": "The straps leave lines like runnels on smooth stone. The comparison describes both their pattern and the toughness of the surface that bears them."
+      "sharh": "The straps leave lines like runnels on smooth stone."
     },
     "27": {
       "translation": [
         "They meet, then sometimes part, like",
         "white gussets in a shirt cut into panels."
       ],
-      "sharh": "The strap-marks converge and separate like the widening panels sewn into a shirt. Cloth-making provides a second way to describe the pattern on her body."
+      "sharh": "The strap-marks converge and separate like the widening panels sewn into a shirt."
     },
     "28": {
       "translation": [
         "A long, rising neck, when she lifts it,",
         "like the rudder of a boat ascending the Tigris."
       ],
-      "sharh": "Her high neck resembles the steering oar of a boat working upstream. The poem returns to shipping imagery, now to describe strength and control."
+      "sharh": "Her high neck resembles the steering oar of a boat working upstream."
     },
     "29": {
       "translation": [
@@ -235,7 +235,7 @@
         "Two ears that truly catch sounds on a night journey,",
         "a faint rustle or a ringing call,"
       ],
-      "sharh": "Her hearing is trustworthy in darkness, from the smallest sound to a loud call. Alert senses complement the bodily strength needed for travel."
+      "sharh": "Her hearing is trustworthy in darkness, from the smallest sound to a loud call."
     },
     "34": {
       "translation": [
@@ -249,7 +249,7 @@
         "and a quick, beating, compact heart,",
         "like a pounding stone of hard, solid rock."
       ],
-      "sharh": "The heart is responsive and quick-beating, yet compact and strong as a pounding stone. Sensitivity to danger becomes readiness to move."
+      "sharh": "The heart is responsive and quick-beating, yet compact and strong as a pounding stone."
     },
     "36": {
       "translation": [
@@ -270,28 +270,28 @@
         "A cleft, pierced, supple, finely shaped muzzle:",
         "whenever she thrusts it earthwards, her pace increases."
       ],
-      "sharh": "The supple muzzle completes the description of her head. Lowering it towards the ground accompanies a fresh increase in speed."
+      "sharh": "Each time that supple muzzle dips towards the ground she quickens her stride."
     },
     "39": {
       "translation": [
         "On such a camel I travel when my companion says,",
         "“If only I could ransom you from this wilderness, and myself,”"
       ],
-      "sharh": "The description now returns to its purpose. Such a camel carries him through country that makes his companion wish he could buy their escape."
+      "sharh": "This is the camel that carries Tarafa across the wilderness. His frightened companion would pay whatever it took to get them both out."
     },
     "40": {
       "translation": [
         "his spirit surging within him in fear, imagining himself",
         "struck down, though no ambush lay ahead."
       ],
-      "sharh": "The frightened companion anticipates death even without an actual ambush. The wilderness itself produces the fear against which the speaker defines his courage."
+      "sharh": "His companion is so afraid that he thinks himself doomed even when nobody lies in wait."
     },
     "41": {
       "translation": [
         "When people say, “Who will act?”, I think",
         "they mean me; I neither slacken nor lose my wits."
       ],
-      "sharh": "He takes a general call for help as a personal summons. His boast centres on readiness and presence of mind."
+      "sharh": "He takes a general call for help as a personal summons."
     },
     "42": {
       "translation": [
@@ -305,7 +305,7 @@
         "She sways as a slave-girl at a gathering sways,",
         "showing her master the trailing folds of a long white robe."
       ],
-      "sharh": "A woman displaying a long robe supplies the image of an easy, swaying gait. The comparison adds grace to the camel's strength."
+      "sharh": "A woman displaying a long robe supplies the image of an easy, swaying gait."
     },
     "44": {
       "translation": [
@@ -319,7 +319,7 @@
         "Seek me in the people's council: you will find me;",
         "hunt me in the taverns: you will catch me."
       ],
-      "sharh": "He claims a place both in public deliberation and in drinking company. The hunting language gives the second claim a playful turn."
+      "sharh": "He claims a place both in public deliberation and in drinking company."
     },
     "46": {
       "translation": [
@@ -333,7 +333,7 @@
         "When the whole tribe assembles, you will find me",
         "at the summit of its honoured, much-sought house."
       ],
-      "sharh": "The house is a lineage, not simply a building. He places himself at the height of a distinguished family to which others turn."
+      "sharh": "When the clan gathers, he stands at the summit of its noblest house, the kind people turn to for help."
     },
     "48": {
       "translation": [
@@ -361,7 +361,7 @@
         "When she trills, you would think her voice",
         "the answering cries of foster-camels over a dead calf."
       ],
-      "sharh": "The responding camels supply a model of moving, plaintive sound. Grief enters the pleasure scene through the quality of the singer's voice."
+      "sharh": "The rise and fall of her singing reminds him of foster she-camels answering one another over a dead calf."
     },
     "52": {
       "translation": [
@@ -396,7 +396,7 @@
         "If you cannot turn my death away,",
         "let me outrun it with what my hand possesses."
       ],
-      "sharh": "He cannot beat death by surviving it, but can act before it arrives. Spending becomes his answer to an unavoidable limit."
+      "sharh": "His critic cannot put off his death. Tarafa wants to spend what is in his hand while he can still enjoy it."
     },
     "57": {
       "translation": [
@@ -410,7 +410,7 @@
         "One is forestalling the reproachful women with a draught",
         "of dark wine that foams when water is poured upon it;"
       ],
-      "sharh": "He takes his morning pleasure before reproach can stop him. The wine's dark colour and foam give this first chosen experience a physical immediacy."
+      "sharh": "His first pleasure is a draught of dark wine before the women can start their reproaches. It foams when water is added."
     },
     "59": {
       "translation": [
@@ -424,7 +424,7 @@
         "and shortening a cloudy day, pleasing in its gloom,",
         "with a full-formed woman beneath the outstretched leather tent."
       ],
-      "sharh": "Companionship makes a cloudy day pass quickly. This third pleasure is measured by the felt movement of time, not by the day's actual length."
+      "sharh": "Companionship makes a cloudy day pass quickly."
     },
     "61": {
       "translation": [
@@ -452,14 +452,14 @@
         "I see the grave of a groaning miser",
         "like the grave of a wastrel ruined by pleasure:"
       ],
-      "sharh": "Miser and spendthrift reach the same grave. Their different relations to money make no visible difference to the end he describes."
+      "sharh": "The miser and the spendthrift end up under the same earth."
     },
     "65": {
       "translation": [
         "two mounds of earth, with solid slabs",
         "of stone laid in layers above them."
       ],
-      "sharh": "The abstract equality becomes a pair of indistinguishable burial mounds. Earth and stone conceal the distinctions that mattered during life."
+      "sharh": "The abstract equality becomes a pair of indistinguishable burial mounds."
     },
     "66": {
       "translation": [
@@ -473,7 +473,7 @@
         "I see life as a treasure diminished every night;",
         "what days and time diminish must run out."
       ],
-      "sharh": "Life is a finite reserve spent by time itself. Unlike money, this treasure cannot be replenished by refusing to use it."
+      "sharh": "Every night a little more is spent from the treasure of a lifetime. What the days keep taking must run out."
     },
     "68": {
       "translation": [
@@ -487,28 +487,28 @@
         "Why do I find that, with my cousin Malik,",
         "the nearer I draw, the farther he withdraws?"
       ],
-      "sharh": "The argument turns from mortality to a particular family grievance. His attempt to close the distance only seems to increase it."
+      "sharh": "Tarafa keeps trying to draw his cousin Malik closer. Each attempt drives Malik further away."
     },
     "70": {
       "translation": [
         "He blames me, and I do not know for what,",
         "as Qurt ibn A'bad blamed me among the tribe."
       ],
-      "sharh": "Malik's reproach recalls an earlier critic. The speaker presents the repeated blame as something others impose without understanding him."
+      "sharh": "Malik's reproach recalls an earlier critic."
     },
     "71": {
       "translation": [
         "He has made me despair of every kindness I sought,",
         "as though we had laid him in a buried grave."
       ],
-      "sharh": "The cousin is alive, but hope of help from him is as dead as a buried man. The harshness comes from the expectation of support between relatives."
+      "sharh": "The cousin is alive, but hope of help from him is as dead as a buried man."
     },
     "72": {
       "translation": [
         "For nothing I had said, except that",
         "I searched and did not neglect Ma'bad's pack-camels."
       ],
-      "sharh": "He treats his search for Ma'bad's lost camels as the only possible charge against him. The commentary preserves differing accounts of how they were lost; the grievance does not depend on choosing one."
+      "sharh": "All he did, he says, was go looking for his brother Ma'bad’s camels. One account says they strayed, another that men of Mudar took them."
     },
     "73": {
       "translation": [
@@ -557,7 +557,7 @@
         "The injustice of kinsmen burns more bitterly",
         "than the stroke of an Indian sword."
       ],
-      "sharh": "Kinship deepens injury because support was expected there. Al-Tabrizi records an attribution of this bayt to Adi ibn Zayd; it is retained in the recited version of Tarafa's ode with that caveat."
+      "sharh": "Injustice from a kinsman hurts worse than a sword cut because help was what he expected. This verse is also attributed to Adi ibn Zayd."
     },
     "80": {
       "translation": [
@@ -592,7 +592,7 @@
         "I swear my flank will never cease to line",
         "a sharp Indian blade with two keen edges,"
       ],
-      "sharh": "The sword is as close as a lining against his side. Permanent readiness replaces dependence on an unreliable protector."
+      "sharh": "He swears to keep his sword so close that his flank serves as its lining."
     },
     "85": {
       "translation": [
@@ -641,14 +641,14 @@
         "He says, “What do you think of a drinker",
         "whose deliberate wrongdoing bears so hard upon you?”"
       ],
-      "sharh": "The owner appeals to those present. The performed “upon you” widens the complaint to the group; the printed commentaries read “upon us”."
+      "sharh": "The owner turns to the bystanders. He wants them to judge the drinker who knowingly wronged him."
     },
     "92": {
       "translation": [
         "Then one says, “Leave him; its benefit is his;",
         "unless you restrain the herd's straggler, he will do more.”"
       ],
-      "sharh": "An unnamed reply urges restraint of the remaining herd. The commentaries differ over who receives the benefit; the singular “he said” does not identify the respondent."
+      "sharh": "Someone calls on the others to leave Tarafa alone and gather the straying camels. The man said to benefit may be Tarafa, who gives the feast, or the old man whose camel it was."
     },
     "93": {
       "translation": [
@@ -662,7 +662,7 @@
         "If I die, mourn me for what I deserve,",
         "and tear your dress's opening for me, daughter of Ma'bad."
       ],
-      "sharh": "He imagines the mourning he wishes to receive. The gesture belongs to the lamentation custom represented in the poem, and the following bayts specify the reputation he wants preserved."
+      "sharh": "He pictures the daughter of Ma'bad mourning him and asks her to give him the lament his life deserves."
     },
     "95": {
       "translation": [
@@ -704,7 +704,7 @@
         "Many a day I held myself firm in its conflict,",
         "guarding its exposed places against threats,"
       ],
-      "sharh": "He holds his ground to protect vulnerable positions. The sentence continues into the next bayt, identifying the danger against which this self-command matters."
+      "sharh": "He holds his ground to protect vulnerable positions."
     },
     "101": {
       "translation": [
@@ -718,21 +718,21 @@
         "I see death as souls' unfailing wells; I do not see",
         "tomorrow far away: how near today is to tomorrow."
       ],
-      "sharh": "Al-Zawzani explains a'dad as inexhaustible water sources: every soul must eventually come to drink. The next half brings tomorrow close, joining the certainty of that destination to the shortness of the journey."
+      "sharh": "Death is a well that never runs dry. Every soul comes to it in time, and tomorrow is already close."
     },
     "103": {
       "translation": [
         "Days will show you what you did not know,",
         "and news will come from someone you never provisioned;"
       ],
-      "sharh": "Knowledge arrives through time and uncommissioned messengers. The proverb opens the future beyond what a person has deliberately arranged."
+      "sharh": "Time brings news you never went looking for. The man who brings it may be someone you never sent out."
     },
     "104": {
       "translation": [
         "news will come from one for whom you bought no travel gear",
         "and fixed no time of meeting."
       ],
-      "sharh": "The final bayt expands the uncommissioned messenger into a traveller with no supplied equipment or appointment. Events exceed the arrangements people make for them."
+      "sharh": "The traveller turns up all the same, though you bought him no provisions and made no appointment."
     }
   },
   "words": {
@@ -1120,7 +1120,7 @@
       "word": "بِمِسرَدِ",
       "head": "مِسرَد",
       "root": "س ر د",
-      "meaning": "An awl used to pierce leather. The transcriptions give sad here; the scoring system cannot distinguish it from sin. Both commentaries and the independent phone trace support retaining sin."
+      "meaning": "An awl for piercing leather."
     },
     "17.1.4": {
       "word": "الزَّميلِ",
@@ -1166,7 +1166,7 @@
       "word": "كَالحَنِيِّ",
       "head": "الحَنِيّ",
       "root": "ح ن ي",
-      "meaning": "Bent bows. The performed a vowel is attested in Nashwan’s Shams al-ulum; al-Tabrizi records u and i."
+      "meaning": "Like bent bows."
     },
     "19.1.4": {
       "word": "خُلوفُهُ",
@@ -1217,7 +1217,7 @@
       "word": "أُمِرّا",
       "head": "أُمِرَّ",
       "root": "م ر ر",
-      "meaning": "Were tightly twisted. This is the performed reading; the commentaries' main texts use tamurr/tumarr with different explanations."
+      "meaning": "Were twisted, as if under a load. The reciter sings this form. Both commentaries have tamurr, describing the elbows passing the buckets."
     },
     "21.2.2": {
       "word": "بِسَلمَي",
@@ -1504,7 +1504,7 @@
       "word": "لِجَرسٍ",
       "head": "جَرس",
       "root": "ج ر س",
-      "meaning": "A faint sound. The performance uses jars; the commentaries read hajs, with a closely related meaning."
+      "meaning": "At a faint sound. The reciter sings this form. Both commentaries have «لهجس», with much the same meaning."
     },
     "33.2.5": {
       "word": "مُنَدَّدِ",
@@ -1825,7 +1825,7 @@
       "word": "أَظآرٍ",
       "head": "ظِئر",
       "root": "ظ أ ر",
-      "meaning": "Foster-camels attached to a calf they nurse. The acoustic distinction between za and dad remains uncertain; the meaningful form with za in both commentaries is retained."
+      "meaning": "She-camels brought to suckle a foster calf."
     },
     "51.2.4-5": {
       "word": "رُبَعٍ رَدي",
@@ -1883,6 +1883,11 @@
       "head": "مُخلِد",
       "root": "خ ل د",
       "meaning": "One who can make me live for ever."
+    },
+    "46.2.4-5": {
+      "word": "ذا غِنىً",
+      "head": "ذو غِنىً",
+      "meaning": "Having no need of it."
     },
     "56.1.6": {
       "word": "مَنِيَّتي",
@@ -2064,6 +2069,10 @@
       "root": "ث ن ي",
       "meaning": "Its two ends, or the folded part held by the keeper."
     },
+    "58.2.3": {
+      "word": "ما",
+      "meaning": "Part of the expression for “whenever”. The commentaries and metre support it here, though the singer appears to pass over it."
+    },
     "69.1.6": {
       "word": "مالِكاً",
       "head": "مالِك",
@@ -2083,7 +2092,7 @@
       "word": "نَشَدتُ",
       "head": "نَشَدَ",
       "root": "ن ش د",
-      "meaning": "Searched for a lost animal or possession. The decoders lose the sh sound here, and the consonant remains acoustically uncertain; the meaningful reading of both commentaries is retained."
+      "meaning": "I went looking for the lost animals."
     },
     "72.2.4": {
       "word": "حَمولَةَ",
@@ -2164,7 +2173,7 @@
       "word": "مَضاضَةً",
       "head": "مَضاضَة",
       "root": "م ض ض",
-      "meaning": "Bitter pain. Al-Tabrizi records an attribution of this bayt to Adi ibn Zayd while transmitting it in the ode."
+      "meaning": "A bitter, burning hurt."
     },
     "79.2.5-6": {
       "word": "الحُسامِ المُهَنَّدِ",
@@ -2191,6 +2200,12 @@
       "head": "مُسَوَّد",
       "root": "س و د",
       "meaning": "To an acknowledged chief: the sons are chiefs born to a chief."
+    },
+    "73.2.3": {
+      "word": "عَهدٌ",
+      "head": "عَهد",
+      "root": "ع ه د",
+      "meaning": "A pledge or obligation. The reciter sings this word. Both commentaries have amr, an affair."
     },
     "83.1.3": {
       "word": "الضَّربُ",
@@ -2278,7 +2293,7 @@
       "word": "بَواديَها",
       "head": "بَوادي",
       "root": "ب د و",
-      "meaning": "Its exposed or outlying beasts in the performed reading. Al-Tabrizi has nawādiha, its strays, and also records hawādiha, its leaders."
+      "meaning": "Its exposed or outlying beasts in the performed reading. Al-Tabrizi has nawadiha (نواديها), its strays, and also records hawadiha (هواديها), its leaders."
     },
     "88.2.4": {
       "word": "مُجَرَّدِ",
@@ -2335,7 +2350,7 @@
     },
     "91.2.2": {
       "word": "عَلَيكُم",
-      "meaning": "Upon you, addressing the group in the performance. Both commentaries print “upon us”."
+      "meaning": "Upon you, addressing those present. The reciter sings this form. Both commentaries have “upon us”, including the owner."
     },
     "92.2.3-4": {
       "word": "قاصِيَ البَركِ",
@@ -2458,7 +2473,7 @@
       "word": "أَعدادَ النُّفوسِ",
       "head": "عِدّ",
       "root": "ع د د",
-      "meaning": "Unfailing water sources, plural of idd. Al-Zawzani explains death as water every soul must reach, not as a numerical count of souls."
+      "meaning": "Water sources that never run dry. The singular is idd."
     },
     "103.2.5": {
       "word": "تُزَوِّدِ",
@@ -2477,21 +2492,6 @@
       "head": "بَتات",
       "root": "ب ت ت",
       "meaning": "A traveller's gear or supplies."
-    },
-    "58.2.3": {
-      "word": "ما",
-      "meaning": "A particle present in both commentaries and needed by the metre. It appears omitted in the performance: neither full nor clipped transcription, nor the phone trace, recovers it. It is restored as an explicit correction."
-    },
-    "46.2.4-5": {
-      "word": "ذا غِنىً",
-      "head": "ذو غِنىً",
-      "meaning": "Having no need of it, the performed wording. Al-Tabrizi prints ghaniyan, with the same meaning."
-    },
-    "73.2.3": {
-      "word": "عَهدٌ",
-      "head": "عَهد",
-      "root": "ع ه د",
-      "meaning": "A pledge or obligation, the performed word. Both commentaries print amr, an affair, instead."
     }
   }
 }

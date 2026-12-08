@@ -11,7 +11,7 @@ Each bayt is sung once in order, with a cue for each half.
 
 Ibn al-Khatib knew Ibn Mushtamil. In *al-Ihata* he introduces this precise opening as something the poet recited to him, and says the last bayt is another poet’s. His *al-Katiba al-kamina* gives all eight bayts and a manuscript apparatus. Both books transmit Ibn al-Khatib’s testimony. [Al-Ihata, II, pp. 248–249](https://shamela.ws/book/11682/619) · [Al-Katiba, p. 66](https://shamela.ws/book/1027/60)
 
-The singer passes directly from the prayer for the abandoned dwelling to the borrowed farewell. In the latter the main text has جاز and manuscript ك has فاز. The recording supports the manuscript, which gives separation itself the victory. جاروا in the opening plays against جار at the rhyme.
+The singer passes directly from his wish that fate might bring its inhabitants back to the borrowed farewell. In the latter al-Katiba’s main text has جاز and the margin of manuscript ك has فاز. Al-Ihata prints فاز. The recording supports the manuscript, which gives separation itself the victory. جاروا in the opening plays against جار at the rhyme.
 
 [Reference text](https://mizanalarab.com/bab/30400001)
 
@@ -38,3 +38,9 @@ The table gives the time in the app file, the disputed words from the short-clip
 | 5.2 · 83.70 s | «ما لي» → «مالي» | Wider clip recovers the edited half. |
 | 6.2 · 100.68 s | missing «يا» «اقدار» → «اقداه» | Full take recovers the edited half. |
 | 7.2 · 116.66 s | «مدرار» → «مدري» | Full take recovers the edited half. |
+
+## Editorial readings
+
+Al-Ihata, II, p. 248, says «أنشدني أيضاً لنفسه، والبيت الأخير لغيره». Al-Katiba p. 66 calls the opening a lead-in to the last line, «موطّئاً على البيت الأخير». The singer goes straight from the wish that fate might help them return to the final farewell. Both texts put «ودعت منهم شموساً» between those verses. [Al-Ihata, II, pp. 248–249](https://shamela.ws/book/11682/619) · [Al-Katiba, p. 66](https://shamela.ws/book/1027/60)
+
+The two concrete images follow al-Katiba, p. 66: «بالقلب قد رحلوا … حملوا الجثمان» at 3 and «فخيّمت الأشواق … سوى الآماق أنصار» at 5. At 7 al-Ihata p. 249 prints «فاز الفراق بهم». Al-Katiba puts «جاز» in its text and «خ بهامش ك: فاز» in its apparatus. The card distinguishes what the two books print. [Al-Katiba, p. 66 and n. 4](https://shamela.ws/book/1027/60) · [Al-Ihata, II, p. 249](https://shamela.ws/book/11682/620)

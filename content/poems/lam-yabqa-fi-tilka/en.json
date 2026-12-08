@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "Nothing remains in those traces at Man'ij",
-  "intro": "Al-Buhturi asks Abu Nahshal Muhammad ibn Humayd ibn Abd al-Hamid al-Tusi for a mount for a journey towards the Byzantine frontier. Al-Sayrafi dates the poem tentatively to 229 AH. A vanished camp and a procession of litters give way to a choice of horses, each imagined down to its coat and hooves. Even the mule gets a pedigree and strong opinions about which side of the family to claim.",
+  "intro": "Al-Buhturi asks Abu Nahshal Muhammad ibn Humayd al-Tusi for a mount to ride to the Byzantine frontier. He can already picture a fiery chestnut, a black horse whose hooves raise no dust, even a mule who boasts of his horse ancestors on his mother’s side. Al-Sayrafi tentatively dates the ode to 229 AH.",
   "abyat": {
     "1": {
       "translation": [
@@ -263,7 +263,7 @@
         "I would drive him into the thorns of the lances",
         "and bring him back like a beast scratched by boxthorn."
       ],
-      "sharh": "The spearpoints become thorns on the way in. On the way back their marks resemble scratches on an animal that has run through a thorn bush."
+      "sharh": "He rides into a thicket of spearpoints and brings his horse back scratched like a wild animal that has run through thorns."
     },
     "38": {
       "translation": [
@@ -281,10 +281,10 @@
     },
     "40": {
       "translation": [
-        "Like a man born of a father's brothers",
-        "in Ghafiq and a mother's brothers in Khazraj."
+        "Like a man whose father’s brothers belong to Ghafiq",
+        "and whose mother’s brothers belong to Khazraj."
       ],
-      "sharh": "He explains the mule's preference through a human family in which the mother's kin enjoy greater standing. The joke now has an exact social counterpart."
+      "sharh": "The mule takes after a man who boasts about his mother’s relatives. In the poet’s comparison the Khazraj on her side outrank the Ghafiq on his father’s."
     },
     "41": {
       "translation": [
@@ -295,17 +295,17 @@
     },
     "42": {
       "translation": [
-        "Broad across the top of the back: if you covered it",
-        "with streaming quicksilver, it would not quiver."
+        "So broad and steady is its back",
+        "that even quicksilver poured on it would not stir."
       ],
       "sharh": "Quicksilver registers the slightest tremor. Even a sheet of it, he claims, would ride steadily on that back."
     },
     "43": {
       "translation": [
-        "Its solidly built legs have waded",
-        "through wave upon wave of well-graded curvature."
+        "Its powerfully built legs seem to have waded",
+        "through waves that left their curves behind."
       ],
-      "sharh": "The rounded lines of the legs rise one after another like waves. Shape conveys the spring of the animal's movement."
+      "sharh": "The curves of the animal’s strong legs put him in mind of successive waves. The horseman's term can describe a bend in the forelegs or the way the hind legs stand apart."
     },
     "44": {
       "translation": [
@@ -766,7 +766,7 @@
       "word": "كَالسِّمعِ",
       "head": "السِّمع",
       "root": "س م ع",
-      "meaning": "Sim', a wild animal described in traditional zoology as the offspring of a wolf and a hyena."
+      "meaning": "Sim', a creature that early Arabic writers described as the offspring of a wolf and a hyena."
     },
     "37.2.5": {
       "word": "العَوسَجِ",
@@ -784,7 +784,7 @@
       "word": "لِلشُّحَّجِ",
       "head": "الشُّحَّج",
       "root": "ش ح ج",
-      "meaning": "Braying beasts. The family claim points to the mule's donkey ancestry."
+      "meaning": "Braying mules. Set against the neighing horses, the sound hints at the mule’s mixed parentage."
     },
     "39.2.3": {
       "word": "الضُّبَيبِ",

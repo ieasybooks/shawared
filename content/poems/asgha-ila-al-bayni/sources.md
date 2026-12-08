@@ -193,3 +193,11 @@ These independently transcribed intervals test words lost or misdivided in short
 | 53 | قد قلت للناس إذ قاموا بشكركم الآن أحسنتم أن تحرسوا النعما | قد قلت للناس إذ قاموا بشكركم الآن أحسنتم أن تحرسوا النعمات |
 
 There are 53 individual Arabic and English explanations, 106 English half-translations and 130 paired exact-span word notes. House-style and scoped content checks pass; audio publication remains a batch-level step. The source review does not claim direct playback.
+
+## Bilingual reading
+
+Al-Tabrizi III, no. 135, heads the poem «وقال يمدح إسحاق بن إبراهيم». The location comes from v. 40, «غادرت بالجبل», rather than the heading. On the opening compare his account of the overheard departure, «كانوا يتشاورون في الارتحال», and al-Suli II, no. 148, whose main text has «في عقله» against «في قلبه». [III, pp. 165–166](https://archive.org/details/3901pdf/page/n1121/mode/1up) · [III, p. 173](https://archive.org/details/3901pdf/page/n1129/mode/1up) · [al-Suli II, p. 432](https://archive.org/download/diwan-abo-tamam-shareh-alsouly/Diwan%20Abo%20Tamam%20Shareh%20Alsouly%202/page/n433.jpg)
+
+At 6–7 the commentary gives both «كأنه قال إلا صبراً كاظماً» and «ويجوز أن يجعل كاظم صفة لرجل» and identifies the red plant with «البنان المخضوب». At 11 the governed phrase is personal, «فيمن جار أو ظلما». At 18 the bared teeth are explicit, «أبرزت شفتاه أسنانه من شدة الغضب». For 30 compare «أي يهيجون الشر». [III, p. 167](https://archive.org/details/3901pdf/page/n1123/mode/1up) · [p. 168](https://archive.org/details/3901pdf/page/n1124/mode/1up) · [p. 170](https://archive.org/details/3901pdf/page/n1126/mode/1up) · [p. 171](https://archive.org/details/3901pdf/page/n1127/mode/1up)
+
+At 39 al-Tabrizi transmits both feeding vultures and «رجال الحرب الذين كشفوا بسيوفهم لحوم الجماجم عنها». The criticism «وليس هذا بجيد» follows a third interpretation about helmets wearing away hair. At 42 he specifies «غير حرم مكة». At 46 «هرم بن سنان الذي مدحه زهير» explains the pun on the name and the adjective for an old man. [III, pp. 172–173](https://archive.org/details/3901pdf/page/n1128/mode/1up) · [p. 174](https://archive.org/details/3901pdf/page/n1130/mode/1up) · [p. 175](https://archive.org/details/3901pdf/page/n1131/mode/1up)

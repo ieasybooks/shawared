@@ -4,7 +4,7 @@
     "name": "Shawared"
   },
   "title": "A man blamed me, and I blamed him for it",
-  "intro": "Al-Tibrizi’s heading names Salih ibn Abd Allah ibn Salih al-Qurashi as the addressee. Abu Tammam begins by answering a critic, crosses difficult country and arrives at the door of a man who takes his praise and keeps him waiting. The swift, recurring rhyme comes to rest on an empty scabbard, the poet’s image for a gift that fails to reach its proper home.",
+  "intro": "Abu Tammam turns a rebuke back on the man who gave it, then tells of taking a praise poem to Salih ibn Abd Allah al-Qurashi. He gave Salih his verse and waited in vain for something in return. By the end he has a question of his own. What use is a scabbard without a blade, or a poem in the hands of someone who cannot value it?",
   "abyat": {
     "1": {
       "translation": [
@@ -15,10 +15,10 @@
     },
     "2": {
       "translation": [
-        "Nothing cheats a man like his own judgement.",
-        "Who ever gave you a brother flawless in every way?"
+        "Nothing cheats a man so badly as his own judgement.",
+        "Who ever found a friend entirely to his liking?"
       ],
-      "sharh": "A man can be worsted by his own reasoning. Al-Tibrizi recognises an old proverb in the second half. Even the friend you call a brother comes with faults."
+      "sharh": "A man can be the victim of his own poor judgement. The old saying reminds his critic that even the closest friend will have his faults."
     },
     "3": {
       "translation": [
@@ -81,7 +81,7 @@
         "A man like me rode through such a night on such a beast.",
         "And many a man, a king in his airs and station,"
       ],
-      "sharh": "The three occurrences of “like” point in turn to rider, night and mount, as al-Tibrizi explains. A new encounter begins with a man who has all the outward standing of a king."
+      "sharh": "Three things come together in the repeated “like”: a rider like him, a night like that one, a mount like that camel. Then we meet the man who carries himself like a king."
     },
     "12": {
       "translation": [
@@ -109,7 +109,7 @@
         "He marvels at my amazement and at his own stinginess.",
         "In earnest or in jest he looks at me"
       ],
-      "sharh": "Even the miser professes amazement at his behaviour and at the poet’s response. Whatever the conversation’s mood, the look in his eyes stays the same."
+      "sharh": "The poet marvels at the man’s stinginess. The man in turn seems amazed both by the poet’s reaction and by his own stinginess. In another reading he marvels only that the poet should be surprised by his stinginess."
     },
     "16": {
       "translation": [
@@ -123,7 +123,7 @@
         "You who stand alone in justice,",
         "you clothed him in wealth. Give him no further respite."
       ],
-      "sharh": "The address turns upward to the giver of wealth. Al-Tibrizi’s editor takes the difficult final verb from granting someone time. The prayer asks that the favour cease to shelter such conduct."
+      "sharh": "He turns to God, who gave the miser his wealth, and asks that he be granted no further respite. Another explanation takes the prayer to mean “Do not keep giving to him little by little.”"
     },
     "18": {
       "translation": [
@@ -150,7 +150,7 @@
       "word": "عَذلِهِ",
       "head": "عَذل",
       "root": "ع ذ ل",
-      "meaning": "His reproach. The poet turns the same word back on his critic three times. On the third occurrence the reciter’s consonant sounds close to d."
+      "meaning": "His reproach. The poet turns the critic’s own word back on him."
     },
     "2.1.1-2": {
       "word": "ما غَبَنَ",
@@ -195,7 +195,7 @@
       "word": "مُضطَلِعاً",
       "head": "اِضطَلَعَ",
       "root": "ض ل ع",
-      "meaning": "To have the strength to shoulder a task. The two middle consonants run together in the recitation. Both diwans use the word for bearing a load."
+      "meaning": "Able to shoulder what is asked of him."
     },
     "5.2.1": {
       "word": "مُنصَلِتاً",
@@ -292,7 +292,7 @@
       "word": "كَبلِهِ",
       "head": "كَبل",
       "root": "ك ب ل",
-      "meaning": "A heavy fetter. The recording sounds close to kabrihi, with r. The commentary identifies the links of a prisoner’s shackle."
+      "meaning": "His heavy fetter. The ending can sound like an r, though the prisoner is looking at the links of his chain."
     },
     "16.2.4": {
       "word": "بِعَزلِهِ",
@@ -304,7 +304,7 @@
       "word": "تُملِهِ",
       "head": "أَملى",
       "root": "م ل و",
-      "meaning": "To grant respite. The editor understands the manuscript wording in this sense."
+      "meaning": "Give him no more time, or do not keep adding to his wealth little by little."
     },
     "18.1.3": {
       "word": "الغِمدَ",
