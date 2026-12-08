@@ -11,6 +11,30 @@
   ],
   "abyat_in_full": 110,
   "added": "2026-11-29",
+  "references": [
+    {
+      "citation": {
+        "ar": "ديوان أبي طالب عمّ النبي، جمع وشرح محمد التونجي، ص ٦٧.",
+        "en": "Diwan Abi Talib, collected and explained by Muhammad al-Tunji, p. 67."
+      },
+      "url": "https://archive.org/details/20221025_20221025_1513/page/n66/mode/1up",
+      "note": {
+        "ar": "في البيت ٤٢ يقرأ المُنشد «وجزّآنا لآكل»، أي قطّعانا أجزاءً، وهي قراءة التونجي.",
+        "en": "At verse 42 the reciter follows al-Tunji’s reading, “the two cut us into pieces for a devourer”."
+      }
+    },
+    {
+      "citation": {
+        "ar": "ديوان أبي طالب، تحقيق محمد حسن آل ياسين، ص ٧٥–٧٦.",
+        "en": "Diwan Abi Talib, edited by Muhammad Hasan Al Yasin, pp. 75–76."
+      },
+      "url": "https://archive.org/details/20191019_20191019/page/n74/mode/1up",
+      "note": {
+        "ar": "يثبت آل ياسين «وَجْزاً بأكلة آكل»، ويفسّر «وَجْزاً» بمعنى سريعاً.",
+        "en": "Al Yasin prints a different word, wajzan, and explains it as “swiftly”."
+      }
+    }
+  ],
   "abyat": [
     {
       "n": 1,

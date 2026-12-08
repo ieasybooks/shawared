@@ -27,6 +27,21 @@ import {
 const withList: Saved = createPlaylist(EMPTY, "l1", "مساء", ["a", "b", "c"]);
 
 describe("favourites", () => {
+  it("keeps the first saved position when two poet profiles are merged", () => {
+    const poet = "sultan-al-shammari";
+    const former = "sultan-al-subhan";
+    for (const pair of [
+      [former, poet],
+      [poet, former],
+    ]) {
+      const saved = parseSaved({ poets: ["first", pair[0], "next", pair[1]], reciters: [former] });
+      expect(saved.poets).toEqual(["first", poet, "next"]);
+      expect(saved.reciters).toEqual([former]);
+      expect(toggleFavourite(saved, "poets", poet).poets).toEqual(["first", "next"]);
+    }
+    expect(parseSaved({ poets: [former] }).poets).toEqual([poet]);
+  });
+
   it("adds to the front and takes out again", () => {
     let s = toggleFavourite(EMPTY, "poems", "a");
     s = toggleFavourite(s, "poems", "b");

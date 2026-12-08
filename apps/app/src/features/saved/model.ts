@@ -1,4 +1,4 @@
-import type { Catalog } from "@shawared/contracts";
+import { canonicalPoetId, type Catalog } from "@shawared/contracts";
 
 export type FavouriteKind = "poems" | "poets" | "reciters";
 
@@ -38,7 +38,8 @@ export function parseSaved(raw: unknown): Saved {
     seen.add(id);
     playlists.push({ id, name: typeof name === "string" ? cleanName(name) : "", poems: ids(poems) });
   }
-  return { poems: ids(r.poems), poets: ids(r.poets), reciters: ids(r.reciters), playlists };
+  const poets = [...new Set(ids(r.poets).map(canonicalPoetId))];
+  return { poems: ids(r.poems), poets, reciters: ids(r.reciters), playlists };
 }
 
 export const isFavourite = (s: Saved, kind: FavouriteKind, id: string) => s[kind].includes(id);

@@ -68,6 +68,26 @@ async function dragOnto(page: Page, grip: Locator, target: Locator) {
 const stored = (page: Page) =>
   page.evaluate(() => JSON.parse(localStorage.getItem("shawared.saved.v1") ?? "{}") as { poems: string[]; playlists: { id: string }[] });
 
+test("both historic poet links and favourites open Sultan al-Sabhan's two poems", async ({ page }) => {
+  const canonical = "sultan-al-shammari";
+  const former = "sultan-al-subhan";
+  await open(page, "/en/library");
+  await page.evaluate((poets) => localStorage.setItem("shawared.saved.v1", JSON.stringify({ poets })), [former, canonical]);
+  await page.reload();
+  await expect(page.locator(`a[href="/en/poets/${canonical}"]`).filter({ visible: true })).toHaveCount(1);
+  await expect(page.locator(`a[href="/en/poets/${former}"]`)).toHaveCount(0);
+  for (const prefix of ["", "/en"]) {
+    await open(page, `${prefix}/poets/${former}`);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://shawared.com${prefix}/poets/${canonical}`);
+    for (const poem of ["jarra", "hadiyat-uli-al-fahm"]) {
+      await expect(page.locator(`a[href="${prefix}/poems/${poem}"]`).first()).toBeVisible();
+    }
+  }
+  await page.getByRole("button", { name: "Remove from favourites" }).click();
+  await open(page, `/en/poets/${canonical}`);
+  await expect(page.getByRole("button", { name: "Add to favourites" })).toBeVisible();
+});
+
 /** Closes a menu by tapping beside it. */
 async function closeMenu(page: Page) {
   const size = page.viewportSize()!;

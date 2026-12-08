@@ -8,7 +8,7 @@ The Arabic text is the backbone. Translations, explanations, word meanings and a
 content/
   themes.json                 poetic purposes and their representative verses
   poems/<poem>/
-    poem.json                 the Arabic text, as the recordings say it
+    poem.json                 the edited Arabic text and its public references
     sources.md                where the text and explanations come from
     ar.json, en.json          one language from one source
     ar.<source>.json          a second source in the same language
@@ -31,6 +31,7 @@ Every word note repeats the Arabic it points at (`word`), so a later text edit c
 ## Files
 
 - **poem.json** holds `id`, `poet`, `title`, `meter`, `rawiy` (rhyme letter), `themes`, `abyat_in_full`, `added` (the ISO date it joined the library) and `abyat` as `{ n, sadr, ajuz }`. Verse text uses Arabic letters, harakat and single spaces.
+- Optional `references` appear in the poem's introduction. Each has a bilingual `citation` naming the work, its editor or commentator where applicable, and the printed page where there is one. For a work published online by its author, give the dated publication. Add a public HTTP(S) `url` when available and a short bilingual `note` when a reading needs explanation. The published bundle carries these in the reader's language. Keep working transcripts and local evidence paths in `sources.md`.
 - **themes.json** gives each poetic purpose its Arabic and English name and definition, naming references and, for a primary purpose, one representative `{ poem, bayt }`. In each poem’s `themes` array, the first ID identifies the purpose that best explains the recited text as a whole. Further IDs identify substantial secondary subjects. Each poem counts once in the index. The vocabulary draws on [الديوان](https://www.aldiwan.net/Poem-topics) and [قوافي](https://qawafi.org/themes).
 - **&lt;lang&gt;.json**: `lang`, `source.name` (shown as the explanation's name), optional `title` and `intro`, then `abyat` keyed by bayt number, each with an optional `translation` (a pair, one per half, or one sentence) and `sharh`. `words` holds notes keyed by address, each with `word`, optional `head` and `root`, and `meaning`. Arabic files have no translation.
 - **recitations/&lt;id&gt;.json** holds `reciter`, `audio` ([audio keys](web-deployment.md#audio)), `duration`, optional `source` (where the recording was published: a YouTube video, or an islamweb or IslamHouse page; the poem's introduction ends with a link to it), and a `timeline` of `[address, start, end]` entries in performance order. Repeats and skips are allowed. An optional `interludes` array identifies a refrain or other words the performer adds. Each entry has `start` and `end` in seconds and a short `text` in Arabic and English. The intervals run in time order and occupy gaps between verses or before the first or after the final verse.
@@ -47,6 +48,8 @@ If a language is missing, the app shows nothing for it: no fallback.
 - `v1/catalog.json`: every poem, newest first, with its title, poet, meter, opening bayt (with its measure and kashida), recordings (with their audio keys, so the player can queue what plays next), the date it was added and a hash that changes with any of its files; every poet and reciter with how many poems they have and, where supplied, the poet’s literary era; and how many poems each meter has.
 - `v1/poems/<poem>/<lang>.json`: everything one reader needs, which is the Arabic text, that language's sources, the timings, the poet and the reciters. It also carries how the verses are set: the width every half shares (`measure`) and each half's kashida (`kashida`), worked out from the text ([typography](typography.md#verses-at-one-width)).
 - `v1/poets/<poet>/<lang>.json`, `v1/reciters/<reciter>/<lang>.json`: a person's page, which is their names, dates, bio and links in that language, and their poems.
+
+When two poet profiles are consolidated, keep the former ID in `POET_ALIASES`. Both old web addresses and v1 profile files then serve the combined profile. The directory and sitemap list its canonical ID, and saved favourites use that same ID.
 
 The apps and the web play the recordings from `audio.shawared.com` ([web deployment](web-deployment.md#audio)); local previews copy them from `media/audio` alongside the content. Schemas are in `packages/contracts/src/published.ts`. Apps keep a copy of every file they have read and ask once per session whether it changed. The web site is rendered from these files ahead of time (`bun run web:build`), so a content change on the web means a new build.
 

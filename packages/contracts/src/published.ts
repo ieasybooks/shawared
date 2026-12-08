@@ -143,6 +143,7 @@ export const PoemBundle = z.object({
     meter: z.string(),
     /** Primary first. The labels travel with a downloaded poem. */
     themes: z.array(z.object({ id: z.string(), name: z.string() })).optional(),
+    references: z.array(z.object({ citation: z.string(), url: z.string().optional(), note: z.string().optional() })).optional(),
     rawiy: z.string().optional(),
     abyat_in_full: z.number(),
     abyat: z.array(PublishedBayt),
@@ -183,6 +184,10 @@ export const PersonBundle = z.object({
 });
 export type PersonBundle = z.infer<typeof PersonBundle>;
 export type PersonKind = "poets" | "reciters";
+
+/** Former profile IDs are still valid in shared links, downloaded files and favourites. */
+export const POET_ALIASES: ReadonlyMap<string, string> = new Map([["sultan-al-subhan", "sultan-al-shammari"]]);
+export const canonicalPoetId = (id: string) => POET_ALIASES.get(id) ?? id;
 
 /** A half as shown: its text with the kashida of its plan inserted. */
 export function withKashida(text: string, plan: readonly (readonly [number, number])[] | undefined): string {

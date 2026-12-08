@@ -10,6 +10,19 @@
   "rawiy": "ق",
   "abyat_in_full": 21,
   "added": "2026-11-30",
+  "references": [
+    {
+      "citation": {
+        "ar": "حذيفة العرجي، مضاف إليك، دار ميلاد، ٢٠١٦، ص ٢١–٢٣.",
+        "en": "Hudhayfa al-Arji, Mudaf ilayk, Dar Milad, 2016, pp. 21–23."
+      },
+      "url": "https://www.neelwafurat.com/itempage.aspx?id=sab28118-20028204&search=books",
+      "note": {
+        "ar": "في نصّ الديوان سؤالان بعد البيت السادس يغيبان عن التسجيل. قوبلت كلمات التسجيل بالنصّ المفهرس لهذه الصفحات.",
+        "en": "The printed poem asks two questions after verse 6 that the singer omits. The comparison uses the searchable text of these pages."
+      }
+    }
+  ],
   "abyat": [
     { "n": 1, "sadr": "تَعَلَّقَ قَلبي لَيتَ قَلبي تَمَزَّقا", "ajuz": "وَلا فيكِ يا أَقسى النِّساءِ تَعَلَّقا" },
     { "n": 2, "sadr": "هُوَ القَدَرُ المَكتوبُ لَيسَ بِوُسعِنا", "ajuz": "إِذا جاءَ إِلّا أَن نُحِبَّ وَنَعشَقا" },

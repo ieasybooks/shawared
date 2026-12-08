@@ -20,6 +20,7 @@ import {
   Catalog,
   catalogPath,
   PersonBundle,
+  POET_ALIASES,
   personPath,
   PoemBundle,
   SCHEMA,
@@ -192,6 +193,15 @@ for (const id of directories(join(CONTENT, "poems"))) {
         poet: poem.poet,
         title: poem.title,
         meter: poem.meter,
+        ...(poem.references && (lang === "ar" || lang === "en")
+          ? {
+              references: poem.references.map((ref) => ({
+                citation: ref.citation[lang],
+                ...(ref.url ? { url: ref.url } : {}),
+                ...(ref.note ? { note: ref.note[lang] } : {}),
+              })),
+            }
+          : {}),
         ...(lang === "ar" || lang === "en" ? { themes: poem.themes.map((id) => ({ id, name: themes[id]!.name[lang] })) } : {}),
         ...(poem.rawiy ? { rawiy: poem.rawiy } : {}),
         abyat_in_full: poem.abyat_in_full,
@@ -292,6 +302,17 @@ for (const [kind, map] of [
         }),
       );
     }
+  }
+}
+
+// Older apps still request a saved poet by the original v1 file address.
+for (const [alias, poet] of POET_ALIASES) {
+  if (!poets.has(poet)) continue;
+  if (poets.has(alias)) throw new Error(`Both a poet and an alias use the ID ${alias}`);
+  for (const lang of UI_LANGS) {
+    const dest = join(OUT, personPath("poets", alias, lang));
+    mkdirSync(dirname(dest), { recursive: true });
+    copyFileSync(join(OUT, personPath("poets", poet, lang)), dest);
   }
 }
 
