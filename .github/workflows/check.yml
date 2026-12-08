@@ -49,6 +49,19 @@ jobs:
         run: command -v ffmpeg > /dev/null || { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; }
       - run: bun install --frozen-lockfile
       - run: bun run check
+      - name: Report editorial review coverage
+        run: |
+          {
+            echo '### Editorial review'
+            echo
+            echo 'Current coverage and any passages or pages awaiting review'
+            echo
+            echo '```text'
+            python3 scripts/review.py status
+            python3 scripts/review.py pending
+            python3 scripts/review.py pending --pages
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Bundle web for the smoke test
         run: bun run web:build:smoke
       - name: Check three pages, verse data and a recording

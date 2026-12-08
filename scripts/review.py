@@ -25,6 +25,46 @@ def ranges(numbers):
         yield block[0], block[-1]
 
 
+def digest(value):
+    text = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def poem_versions(poem):
+    folder = CONTENT / "poems" / poem
+    core = read(folder / "poem.json")
+    framing = {"poem": {k: v for k, v in core.items() if k not in ("abyat", "added")}}
+    passages = {str(b["n"]): {"verse": b} for b in core["abyat"]}
+    for file in sorted(folder.glob("*.json")):
+        if file.name == "poem.json":
+            continue
+        layer = read(file)
+        framing[file.name] = {k: v for k, v in layer.items() if k not in ("abyat", "words")}
+        for n, text in layer.get("abyat", {}).items():
+            passages[n][file.name] = {"text": text}
+        for address, card in layer.get("words", {}).items():
+            n = address.split(".", 1)[0]
+            entry = passages[n].setdefault(file.name, {})
+            entry.setdefault("words", {})[address] = card
+    return {"framing": digest(framing), **{n: digest(value) for n, value in passages.items()}}
+
+
+def page_versions():
+    values = {}
+    for kind in ("poets", "reciters"):
+        for file in sorted((CONTENT / kind).glob(f"*/{kind[:-1]}.json")):
+            data = {p.name: read(p) for p in file.parent.glob("*.json")}
+            values[kind, file.parent.name] = digest(data)
+    for key, value in read(CONTENT / "themes.json").items():
+        values["themes", key] = digest(value)
+    return values
+
+
+def accepted_versions():
+    file = CONTENT / "reviewed-versions.json"
+    return read(file) if file.exists() else {}
+
+
 def review_record():
     poems = {
         path.parent.name: {v["n"] for v in read(path)["abyat"]}
@@ -50,36 +90,99 @@ def review_record():
     return poems, reviewed, framed
 
 
-def coverage(list_pending):
+def current_record(versions):
     poems, reviewed, framed = review_record()
-    complete = 0
-    for poem, verses in poems.items():
-        remaining = verses - reviewed[poem]
-        if not remaining and poem in framed:
-            complete += 1
-        elif list_pending:
-            spans = ",".join(f"{a}-{b}" for a, b in ranges(remaining))
-            print(poem, spans, "yes" if poem not in framed else "no", sep="\t")
-    if not list_pending:
+    for poem, numbers in reviewed.items():
+        current = poem_versions(poem)
+        signed = versions.get(f"poems/{poem}", {})
+        reviewed[poem] = {n for n in numbers if signed.get(str(n)) == current[str(n)]}
+        if signed.get("framing") != current["framing"]:
+            framed.discard(poem)
+    return poems, reviewed, framed
+
+
+def page_record(current):
+    accepted = set()
+    file = CONTENT / "reviewed-pages.tsv"
+    if file.exists():
+        with file.open() as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                key = row["kind"], row["id"]
+                if key in accepted or key not in current:
+                    raise ValueError(f"{key}: duplicate or unknown review page")
+                date.fromisoformat(row["reviewed_on"])
+                accepted.add(key)
+    return accepted
+
+
+def coverage(list_pending, pages_only=False):
+    versions = accepted_versions()
+    if not pages_only:
+        poems, reviewed, framed = current_record(versions)
+        complete = 0
+        for poem, verses in poems.items():
+            remaining = verses - reviewed[poem]
+            if not remaining and poem in framed:
+                complete += 1
+            elif list_pending:
+                spans = ",".join(f"{a}-{b}" for a, b in ranges(remaining))
+                print(poem, spans, "yes" if poem not in framed else "no", sep="\t")
+        if list_pending:
+            return
         print(f"{complete}/{len(poems)} poems fully reviewed")
         print(f"{sum(map(len, reviewed.values()))}/{sum(map(len, poems.values()))} verses reviewed")
         print(f"{len(framed)}/{len(poems)} titles and introductions reviewed")
-        page_ids = {
-            "poets": {p.parent.name for p in (CONTENT / "poets").glob("*/poet.json")},
-            "reciters": {p.parent.name for p in (CONTENT / "reciters").glob("*/reciter.json")},
-            "themes": set(read(CONTENT / "themes.json")),
-        }
-        accepted = set()
-        if (CONTENT / "reviewed-pages.tsv").exists():
-            with (CONTENT / "reviewed-pages.tsv").open() as file:
-                for row in csv.DictReader(file, delimiter="\t"):
-                    key = row["kind"], row["id"]
-                    if key in accepted or key[1] not in page_ids[key[0]]:
-                        raise ValueError(f"{key}: duplicate or unknown review page")
-                    date.fromisoformat(row["reviewed_on"])
-                    accepted.add(key)
-        for kind, ids in page_ids.items():
-            print(f"{sum((kind, id_) in accepted for id_ in ids)}/{len(ids)} {kind} reviewed")
+
+    current = page_versions()
+    accepted = {key for key in page_record(current) if versions.get("/".join(key), {}).get("page") == current[key]}
+    if list_pending:
+        for key in sorted(current.keys() - accepted):
+            print(*key, sep="\t")
+    else:
+        for kind in ("poets", "reciters", "themes"):
+            print(f"{sum(k == kind for k, _ in accepted)}/{sum(k == kind for k, _ in current)} {kind} reviewed")
+
+
+def record_version(kind, key, span, framing):
+    if kind == "poems":
+        _, recorded, framed = review_record()
+        if not span and not framing:
+            raise ValueError("select the verses with --range or the framing with --include-intro")
+        parts = []
+        if span:
+            first, last = span
+            if last < first or not set(range(first, last + 1)) <= recorded[key]:
+                raise ValueError("the selected range must be in reviewed-ranges.tsv")
+            parts.extend(str(n) for n in range(first, last + 1))
+        if framing:
+            if key not in framed:
+                raise ValueError("the title and introduction must be in reviewed-ranges.tsv")
+            parts.append("framing")
+        current = poem_versions(key)
+        selected = {part: current[part] for part in parts}
+    else:
+        if span or framing:
+            raise ValueError("page reviews cover the whole page")
+        current = page_versions()
+        if (kind, key) not in page_record(current):
+            raise ValueError("the page must be in reviewed-pages.tsv")
+        selected = {"page": current[kind, key]}
+
+    # As with a Git index lock, concurrent writers cannot discard another review.
+    # The previous manifest stays readable until the complete new one replaces it.
+    path = CONTENT / "reviewed-versions.json"
+    lock = path.with_suffix(".json.lock")
+    stream = lock.open("x", encoding="utf-8")
+    try:
+        with stream:
+            versions = accepted_versions()
+            versions.setdefault(f"{kind}/{key}", {}).update(selected)
+            json.dump(dict(sorted(versions.items())), stream, indent=2)
+            stream.write("\n")
+        lock.replace(path)
+    except BaseException:
+        lock.unlink(missing_ok=True)
+        raise
 
 
 def check_draft(packet):
@@ -124,7 +227,7 @@ def check_draft(packet):
 
 
 def make_packet(directory, poem, span, include_intro, amendment=False, source_name=None):
-    poems, reviewed, framed = review_record()
+    poems, reviewed, framed = review_record() if amendment else current_record(accepted_versions())
     remaining = reviewed[poem] if amendment else poems[poem] - reviewed[poem]
     if span:
         start, end = span
@@ -178,7 +281,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("status")
-    commands.add_parser("pending", help="list poem, remaining ranges and whether the framing is due")
+    pending = commands.add_parser("pending", help="list outstanding verse ranges and framing")
+    pending.add_argument("--pages", action="store_true", help="list outstanding poet, reciter and theme pages")
+    record = commands.add_parser("record", help="record the version of a passage or page after review")
+    record.add_argument("kind", choices=("poems", "poets", "reciters", "themes"))
+    record.add_argument("id")
+    record.add_argument("--range", type=int, nargs=2, metavar=("FIRST", "LAST"))
+    record.add_argument("--include-intro", action="store_true")
     packet = commands.add_parser("packet", help="prepare an isolated bilingual draft for a writer")
     packet.add_argument("directory", type=Path)
     packet.add_argument("poem")
@@ -198,7 +307,9 @@ if __name__ == "__main__":
             check_draft(args.packet)
         elif args.command in ("packet", "amend"):
             make_packet(args.directory, args.poem, args.range, args.include_intro, args.command == "amend", getattr(args, "source_name", None))
+        elif args.command == "record":
+            record_version(args.kind, args.id, args.range, args.include_intro)
         else:
-            coverage(args.command == "pending")
+            coverage(args.command == "pending", getattr(args, "pages", False))
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(1, f"{exc}\n")

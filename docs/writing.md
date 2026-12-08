@@ -143,7 +143,7 @@ Every bayt has one, in Arabic and in English.
 ## Editing a draft
 
 1. Read the bayt alongside its neighbours. Where a reading changes the meaning, check the passage in the edition or commentary and record the page in `sources.md`. Name a live disagreement in the explanation if it changes how the reader understands the line.
-2. Ask what a reader could miss on first hearing. Give a difficult image room. Keep a clear action brief. A word definition belongs on its word card. A comparison with another poem can stay in `sources.md` when the line makes sense on its own.
+2. Ask what a reader could miss on first hearing. When shortening an English explanation, keep any wordplay or grammatical detail the translation cannot convey. Give a difficult image room. Keep a clear action brief. A word definition belongs on its word card. A comparison with another poem can stay in `sources.md` when the line makes sense on its own.
    Keep transcription scores and the spellings a recogniser guessed in `sources.md`. When the recording leaves two meanings open, give the reader those meanings on the word card.
 3. If a note depends on a letter or another poem, quote the few words the reader needs in the introduction and give their meaning in the English introduction.
 4. Read the Arabic explanation, the two English half-lines, the English explanation and the word cards together. Check who acts, which sense of a word each uses, and whether a possible reading has become a certainty in one language.
@@ -156,7 +156,7 @@ In Shawqi’s fable, a short note on verse 6 catches the moment when the chick s
 
 **Assignment.** Check the review record and give each writer this guide, a poem ID, a verse range and a separate draft. Say whether the title and introduction are included. Keep a copy of the starting files for comparison. One writer handles both languages of each assignment. For a long poem, divide it at changes of subject and pass the next writer the neighbouring verses and the English terms already in use.
 
-Run `python3 scripts/review.py status` to count accepted work or `python3 scripts/review.py pending` to list the outstanding ranges. A poem counts as complete once its title, introduction and every verse have been reviewed.
+Run `python3 scripts/review.py status` to count current reviews, `pending` to list outstanding verse ranges and introductions, and `pending --pages` for poet, reciter and theme pages. Each verse has a SHA-256 digest covering its Arabic text, translations, explanations and word cards in every language layer. Framing has a separate digest covering the titles, introductions, source labels, public citations and poem metadata. Each profile or theme has its own digest. Formatting a JSON file leaves its review current.
 
 If fresh evidence changes a verse that has already been reviewed, use `python3 scripts/review.py amend DIRECTORY POEM --range FIRST LAST` to take a new copy of the current content. Check the revised text, both explanations and the affected word cards together. Keep the dated range in the record and attach the new evidence to the poem’s source notes.
 
@@ -180,6 +180,8 @@ Use `python3 scripts/review.py packet media/work/review <poem-id>` to prepare th
 3. Run the content checker and inspect the affected verses and word cards in the listening preview. On a phone, the explanation appears above all the verse’s word notes. Read it on its own, then with the notes below it. Keep the sentence that unlocks the verse in the explanation and trim any card that only repeats it.
 4. Apply the accepted draft and enter its range and date in [the review record](../content/reviewed-ranges.tsv). When an accepted passage changes, review it again. Record time spent and any mistakes caught in the batch handoff so the next batch can be sized from actual work.
 
+After accepting the current text, run `python3 scripts/review.py record poems POEM --range FIRST LAST` to record exactly those verses. Add `--include-intro` for the framing, or use that flag alone. For a page in [the page ledger](../content/reviewed-pages.tsv), run `python3 scripts/review.py record poets ID`, substituting `reciters` or `themes` as appropriate. Commit the updated [version record](../content/reviewed-versions.json) with the reviewed change. The dated ledgers retain the prior coverage when a subsequent edit makes a passage pending again.
+
 ## People
 
 - **`poet.json`.**
@@ -195,7 +197,7 @@ Use `python3 scripts/review.py packet media/work/review <poem-id>` to prepare th
 ## English conventions
 
 - **Romanization.**
-  - Simple: no macrons or dots.
+  - Omit macrons and dots in romanization, including the metre names shown in the app (al-Tawil, al-Basit, al-Sari').
   - ʿayn and hamza are ' inside or at the end of a word (Ka'b, Rida', Marba'), and dropped at the start (Ali, Udhra).
   - `al-` is lowercase and unassimilated (al-Shabatat), and capitalized at the start of a sentence.
   - `ibn` is lowercase between names.
@@ -203,7 +205,8 @@ Use `python3 scripts/review.py packet media/work/review <poem-id>` to prepare th
 - **Dates.**
   - English: "354 AH (965 CE)".
   - Arabic: «سنة ٣٥٤هـ», with Arabic-Indic digits throughout the Arabic text.
-- **Spelling.** British (neighbour, colour), as in the first poem.
+- **Titles.** Use sentence case for a title taken from an opening line (Grant the people redress). Use title case for a named work (The Lark and Her Chick). Preserve proper names in both.
+- **Spelling.** Use British English in the catalogue, interface and shop descriptions (neighbour, colour, favourite, metre).
 
 ## The steps, in order
 
