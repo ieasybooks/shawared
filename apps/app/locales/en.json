@@ -1,4 +1,4 @@
 {
-  "ios": { "CFBundleDisplayName": "شوارد" },
+  "ios": { "CFBundleDisplayName": "شوارد", "NSPhotoLibraryAddUsageDescription": "To save images of the verses to your photo library." },
   "android": { "app_name": "شوارد" }
 }

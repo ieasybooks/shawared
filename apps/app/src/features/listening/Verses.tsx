@@ -20,6 +20,7 @@ import { useType } from "../../lib/type";
 import { useHydrated } from "../../lib/viewport";
 import { BaytRow } from "./BaytRow";
 import { useCurrentLine, useInterlude, usePlaying } from "./playback";
+import { useShare } from "../share/state";
 import { useCurrentBayt, useListening } from "./state";
 
 /** The fades over the list's top and bottom edges. */
@@ -52,7 +53,8 @@ function useShownRows(count: number, upTo: number): number {
 
 /**
  * The verse list. Keeps the playing bayt in view, moving only when it nears an edge, and
- * stops doing so for FOLLOW_RESUME_MS after the reader scrolls (the Faqieh rule).
+ * stops doing so for FOLLOW_RESUME_MS after the reader scrolls (the Faqieh rule), and while
+ * the reader picks abyat to share, so nothing moves under their finger.
  */
 export function Verses() {
   const { abyat, playback, recitation, pinned, followRef } = useListening();
@@ -93,9 +95,12 @@ export function Verses() {
   const resumeTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const currentRef = useRef(current);
   const playingRef = useRef(playing);
+  const picking = useShare().picked !== null;
+  const pickingRef = useRef(picking);
   useEffect(() => {
     currentRef.current = current;
     playingRef.current = playing;
+    pickingRef.current = picking;
   });
 
   const revealBayt = useCallback((r: { y: number; h: number }, animated: boolean) => {
@@ -124,7 +129,7 @@ export function Verses() {
       if (revealFrame.current !== undefined) return;
       revealFrame.current = requestAnimationFrame(() => {
         revealFrame.current = undefined;
-        if (Date.now() < userUntil.current) {
+        if (Date.now() < userUntil.current || pickingRef.current) {
           pending.current = null;
           return;
         }

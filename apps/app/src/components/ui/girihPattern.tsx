@@ -52,10 +52,10 @@ export function BandPattern({ lines, dots }: { lines: string; dots: string }) {
 }
 
 /**
- * The cover tile's stars, `cell` px apart, fading in toward the edges, in lines about 0.8 px
- * wide at any size (the pattern is drawn 40 units to a cell). Fills its box.
+ * The cover tile's stars, `cell` px apart, fading in toward the edges unless `faded` is false,
+ * in lines about 0.8 px wide at any size (the pattern is drawn 40 units to a cell). Fills its box.
  */
-export function TilePattern({ cell }: { cell: number }) {
+export function TilePattern({ cell, faded = true }: { cell: number; faded?: boolean }) {
   const id = svgId(useId());
   return (
     <Svg style={StyleSheet.absoluteFill} width="100%" height="100%">
@@ -75,7 +75,7 @@ export function TilePattern({ cell }: { cell: number }) {
           <Rect width="100%" height="100%" fill={`url(#${id}g)`} />
         </Mask>
       </Defs>
-      <Rect width="100%" height="100%" fill={`url(#${id}p)`} mask={`url(#${id}m)`} />
+      <Rect width="100%" height="100%" fill={`url(#${id}p)`} {...(faded ? { mask: `url(#${id}m)` } : {})} />
     </Svg>
   );
 }

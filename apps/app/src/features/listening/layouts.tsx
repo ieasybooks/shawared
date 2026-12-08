@@ -12,6 +12,9 @@ import { paths } from "../../lib/routes";
 import { useSettings } from "../../lib/settings";
 import { useType } from "../../lib/type";
 import { SIDEBAR_W, SidebarHead } from "../navigation/Sidebar";
+import { ShareBar } from "../share/ShareBar";
+import { SharePreview } from "../share/SharePreview";
+import { useShare } from "../share/state";
 import { TopBar, WideToolbar } from "../navigation/TopBar";
 import { Explanation } from "./Explanation";
 import { Meta } from "./Meta";
@@ -35,6 +38,7 @@ const web = Platform.OS === "web";
  */
 export function ListeningLayout() {
   const { bundle, sheetOpen, openSheet, closeSheet } = useListening();
+  const picking = useShare().picked !== null;
   const { palette, lang, href } = useSettings();
   const type = useType();
   const layout = useLayout();
@@ -68,13 +72,14 @@ export function ListeningLayout() {
             <Meta />
             <Verses />
             <Only on="wide">
+              {picking && <ShareBar />}
               <WidePlayer />
             </Only>
           </View>
           {(web || layout.wide) && explanation}
         </View>
         <Only on="phone">
-          <Peek onOpen={openSheet} />
+          {picking ? <ShareBar /> : <Peek onOpen={openSheet} />}
           <View
             onLayout={(e) => setPlayerH(e.nativeEvent.layout.height)}
             style={{ paddingBottom: insets.bottom, backgroundColor: palette.raise }}
@@ -85,6 +90,7 @@ export function ListeningLayout() {
         </Only>
       </View>
       {web && <WordPeek />}
+      <SharePreview />
     </View>
   );
 }

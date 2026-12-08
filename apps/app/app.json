@@ -20,7 +20,8 @@
         "tinted": "./assets/app/icon-tinted.png"
       },
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSPhotoLibraryAddUsageDescription": "To save images of the verses to your photo library."
       },
       "associatedDomains": ["applinks:shawared.com"]
     },

@@ -1,4 +1,5 @@
 import { waitForApp } from "./app-ready";
+import { pressPoemAction } from "./poem-actions";
 import { hasHandler, press, sessionTitle, watchMediaSession } from "./media-session";
 // What the reader keeps (features/saved): favourite poems, poets and reciters, and playlists,
 // saved in the browser and shown in the library tab. Downloads are the apps' only.
@@ -73,12 +74,13 @@ async function closeMenu(page: Page) {
   await live(page, page.getByLabel("إغلاق", { exact: true })).click({ position: { x: 8, y: size.height - 8 } });
 }
 
-test("a poem's heart keeps it in the library, after a reload too", async ({ page }) => {
+test("a poem's favourite keeps it in the library, after a reload too", async ({ page }, info) => {
   const errors = watchErrors(page);
   const [poem] = (await catalogOf(page)).poems;
   await open(page, `/poems/${poem!.id}`);
-  await button(page, "أضف إلى المفضّلة").click();
-  await expect(button(page, "أزل من المفضّلة")).toHaveAttribute("aria-pressed", "true");
+  // A heart beside the title on wide windows, a choice in ⋯ on phones.
+  await pressPoemAction(page, "أضف إلى المفضّلة");
+  if (info.project.name !== "phone") await expect(button(page, "أزل من المفضّلة")).toHaveAttribute("aria-pressed", "true");
 
   await openLibrary(page);
   await expect(live(page, page.getByText("القصائد المفضّلة"))).toBeVisible();
@@ -89,10 +91,9 @@ test("a poem's heart keeps it in the library, after a reload too", async ({ page
 
   // Taken out again on its page: the library has nothing left but the hint.
   await open(page, `/poems/${poem!.id}`);
-  await button(page, "أزل من المفضّلة").click();
-  await expect(button(page, "أضف إلى المفضّلة")).toBeVisible();
+  await pressPoemAction(page, "أزل من المفضّلة");
   await openLibrary(page);
-  await expect(live(page, page.getByText(/اضغط القلب في صفحة قصيدة/))).toBeVisible();
+  await expect(live(page, page.getByText(/أضفه إلى المفضّلة من صفحة القصيدة/))).toBeVisible();
   await expect(page.getByText("القصائد المفضّلة")).toHaveCount(0);
   expect(errors).toEqual([]);
 });
@@ -124,14 +125,14 @@ test("a playlist is made from a poem's page, reordered, renamed, played and dele
 
   // Made from the first poem's page, with it in it.
   await open(page, `/poems/${a!.id}`);
-  await button(page, "أضف إلى قائمة").click();
+  await pressPoemAction(page, "أضف إلى قائمة");
   await live(page, page.getByRole("menuitem", { name: "قائمة جديدة" })).click();
   await live(page, page.getByRole("textbox", { name: "اسم القائمة" })).fill("  قصائد   المساء ");
   await button(page, "أنشئ").click();
 
   // The second poem joins it from the menu, which ticks it.
   await open(page, `/poems/${b!.id}`);
-  await button(page, "أضف إلى قائمة").click();
+  await pressPoemAction(page, "أضف إلى قائمة");
   const entry = live(page, page.getByRole("menuitem", { name: "قصائد المساء" }));
   await entry.click();
   await expect(entry).toHaveAttribute("aria-checked", "true");

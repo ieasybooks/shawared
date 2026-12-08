@@ -19,6 +19,7 @@ export function IconButton({
   iconSize = 22,
   color,
   pressed: on,
+  expanded,
   showPressedMark = true,
   style,
   glass,
@@ -31,6 +32,8 @@ export function IconButton({
   iconSize?: number;
   color?: string;
   pressed?: boolean;
+  /** For a button that opens a menu: whether it's open. */
+  expanded?: boolean;
   showPressedMark?: boolean;
   style?: StyleProp<ViewStyle>;
   /** Frosted, for the top of a page over the girih band. */
@@ -44,8 +47,11 @@ export function IconButton({
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
-      // A toggle: selected to iOS and Android, pressed to the web (React Native Web drops accessibilityState).
-      {...(on === undefined ? {} : { accessibilityState: { selected: on }, "aria-pressed": on })}
+      // A toggle is selected to iOS and Android, pressed to the web; a menu's button expanded to
+      // all three. React Native Web drops accessibilityState.
+      accessibilityState={{ ...(on === undefined ? {} : { selected: on }), ...(expanded === undefined ? {} : { expanded }) }}
+      {...(on === undefined ? {} : { "aria-pressed": on })}
+      {...(expanded === undefined ? {} : { "aria-expanded": expanded, "aria-haspopup": "menu" })}
       {...hint.handlers}
       onPress={onPress}
       style={(s: PressState) => [
@@ -57,7 +63,7 @@ export function IconButton({
       ]}
     >
       <Icon name={icon} size={iconSize} color={color ?? palette.muted} />
-      {on && showPressedMark && <View style={[styles.onDot, { backgroundColor: palette.accent }]} />}
+      {(on || expanded) && showPressedMark && <View style={[styles.onDot, { backgroundColor: palette.accent }]} />}
       {tip && hint.shown && <Tip tip={tip} />}
     </Pressable>
   );
@@ -105,6 +111,44 @@ export function IconLink({
         {current && <View style={[styles.onDot, { backgroundColor: palette.accent }]} />}
       </Pressable>
     </Link>
+  );
+}
+
+/** A button with words: outlined, or with `strong` filled in ink, for the action a pair leads with. */
+export function Button({
+  label,
+  onPress,
+  strong,
+  icon,
+  disabled,
+}: {
+  label: string;
+  onPress: () => void;
+  strong?: boolean;
+  icon?: IconName;
+  disabled?: boolean;
+}) {
+  const { palette } = useSettings();
+  const type = useType();
+  const fill = disabled ? palette.line : strong ? palette.fg : "transparent";
+  const ink = disabled ? palette.muted : strong ? palette.bg : palette.fg;
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityState={{ disabled: !!disabled }}
+      aria-disabled={disabled}
+      disabled={disabled}
+      onPress={onPress}
+      style={(s: PressState) => [
+        styles.button,
+        { backgroundColor: fill, borderColor: strong || disabled ? fill : palette.line },
+        !strong && !disabled && (s.hovered || s.pressed) && { backgroundColor: palette.fold },
+        strong && !disabled && s.pressed && styles.pressed,
+      ]}
+    >
+      {icon && <Icon name={icon} size={18} color={ink} />}
+      <Text style={[strong ? type.controlStrong : type.control, { color: ink }]}>{label}</Text>
+    </Pressable>
   );
 }
 
@@ -210,6 +254,17 @@ export function TogglePill({ label, on, onPress }: { label: string; on: boolean;
 
 const styles = StyleSheet.create({
   icon: { alignItems: "center", justifyContent: "center" },
+  button: {
+    minHeight: 44,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: space.m,
+    borderWidth: 1,
+    borderRadius: 999,
+    paddingHorizontal: space.xl,
+  },
+  pressed: { opacity: 0.88 },
   onDot: { position: "absolute", bottom: 4, width: 4, height: 4, transform: [{ rotate: "45deg" }] },
   // Pills keep one height in both languages; the text box inside is its ink, centred.
   chip: { minHeight: 28, justifyContent: "center", borderWidth: 1, borderRadius: 999, paddingHorizontal: 11, paddingVertical: space.xxs },

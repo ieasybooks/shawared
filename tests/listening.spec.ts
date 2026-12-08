@@ -1,4 +1,5 @@
 import { waitForApp } from "./app-ready";
+import { pressPoemAction } from "./poem-actions";
 import { expect, test, type Page } from "@playwright/test";
 import { hasHandler, press, watchMediaSession } from "./media-session";
 import { scrollToRow } from "./scroll-to-row";
@@ -109,20 +110,21 @@ test("tapping a bayt holds the explanation until Now playing", async ({ page }) 
   await expect(panelTitle(page)).not.toHaveText("البيت ٧ · الشرح");
 });
 
-test("the poem opens on its introduction; the recitation and the info button move between it and the verses", async ({ page }) => {
+test("the poem opens on its introduction; the recitation and the info button move between it and the verses", async ({ page }, info) => {
   await open(page);
   const intro = page
     .getByText(/^رأت بثينة الشيب/)
     .filter({ visible: true })
     .first();
-  const about = page.getByRole("button", { name: "عن القصيدة" });
+  // Wide windows mark the info button while the introduction shows; phones keep it in ⋯.
+  const about = info.project.name === "desktop" ? page.getByRole("button", { name: "عن القصيدة" }) : null;
   await expect(intro).toBeVisible();
-  await expect(about).toHaveAttribute("aria-pressed", "true");
+  if (about) await expect(about).toHaveAttribute("aria-pressed", "true");
   await playButton(page).click();
   await expect(panelTitle(page)).toHaveText("البيت ١ · الشرح");
-  await expect(about).toHaveAttribute("aria-pressed", "false");
+  if (about) await expect(about).toHaveAttribute("aria-pressed", "false");
   // The info button brings the introduction back, and it stays while the recitation goes on.
-  await about.click();
+  await pressPoemAction(page, "عن القصيدة");
   await expect(
     page
       .getByText(/^رأت بثينة الشيب/)
@@ -141,7 +143,7 @@ test("the introduction ends with the original recording, which pauses the recita
   await open(page);
   await playButton(page).click();
   await expect.poll(() => page.evaluate(() => navigator.mediaSession.playbackState)).toBe("playing");
-  await page.getByRole("button", { name: "عن القصيدة" }).filter({ visible: true }).first().click();
+  await pressPoemAction(page, "عن القصيدة");
   const video = page.context().waitForEvent("page");
   await page.getByRole("link", { name: "التسجيل الأصلي على يوتيوب" }).filter({ visible: true }).first().click();
   expect((await video).url()).toBe("https://www.youtube.com/watch?v=QCB-8EGvfGM");
@@ -167,14 +169,13 @@ test("the poem badges fit closely between the title and the first verse and keep
   expect(gapBelow).toBeGreaterThanOrEqual(0);
   expect(gapBelow).toBeLessThanOrEqual(1);
   if (info.project.name === "phone") {
-    const [back, appearance, playlist, language, favourite, number] = await Promise.all(
-      ["رجوع", "المظهر الليلي", "أضف إلى قائمة", "اللغة", "أضف إلى المفضّلة", "شغّل من البيت ١"].map((name) =>
+    const [back, appearance, more, language, number] = await Promise.all(
+      ["رجوع", "المظهر الليلي", "المزيد", "اللغة", "شغّل من البيت ١"].map((name) =>
         page.getByRole("button", { name, exact: true }).boundingBox(),
       ),
     );
     expect(heading!.x + heading!.width).toBeCloseTo(back!.x + back!.width, 0);
-    expect(playlist!.x + playlist!.width / 2).toBeCloseTo(appearance!.x + appearance!.width / 2, 0);
-    expect(favourite!.x + favourite!.width / 2).toBeCloseTo(language!.x + language!.width / 2, 0);
+    expect(more!.x + more!.width / 2).toBeCloseTo(appearance!.x + appearance!.width / 2, 0);
     expect(number!.x + number!.width / 2).toBeCloseTo(back!.x + back!.width / 2, 0);
     const poet = await page
       .locator('a[href="/poets/jamil-buthayna"]')
@@ -244,13 +245,12 @@ test("translation layout changes keep the playing verse in view", async ({ page 
   await page.getByRole("button", { name: "Play from verse 9", exact: true }).click();
   await expect(row).toBeInViewport({ ratio: 1 });
   await page.getByRole("button", { name: "Pause", exact: true }).filter({ visible: true }).first().click();
-  const translation = page.getByRole("switch", { name: "Translation", exact: true });
   const translated = row.getByText("And you, like the marzuban's pearl,", { exact: true });
   await expect(translated).toBeVisible();
-  await translation.click();
+  await pressPoemAction(page, "Translation", "switch");
   await expect(translated).toHaveCount(0);
   await expect(row).toBeInViewport({ ratio: 1 });
-  await translation.click();
+  await pressPoemAction(page, "Translation", "switch");
   await expect(translated).toBeVisible();
   await expect(row).toBeInViewport({ ratio: 1 });
 });
@@ -280,11 +280,11 @@ test("space controls only the current poem when earlier poem pages stay mounted"
 test("English shows translations, and the switch hides them", async ({ page }) => {
   await open(page);
   await page.getByRole("button", { name: "اللغة" }).click();
-  await page.getByRole("menuitem", { name: "English" }).click();
+  await page.getByRole("radio", { name: "English" }).click();
   const line = page.getByText("And you, like the marzuban's pearl,");
   await expect(line).toHaveCount(1);
-  await expect(page.getByRole("menuitem")).toHaveCount(0);
-  await page.getByRole("switch", { name: "Translation" }).click();
+  await expect(page.getByRole("radio")).toHaveCount(0);
+  await pressPoemAction(page, "Translation", "switch");
   await expect(line).toHaveCount(0);
 });
 
@@ -384,4 +384,46 @@ test("the explanation shows its bayt at the poem's measure too", async ({ page }
   // 9.235 em of the 17 px verse.
   expect(sadr!.width).toBe(157);
   expect(Math.max(sadr!.height, ajuz!.height)).toBeLessThan(50);
+});
+
+test("on phones a poem's actions wait behind ⋯ beside the title", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "wide windows show them as buttons");
+  await open(page);
+  const more = page.getByRole("button", { name: "المزيد", exact: true });
+  const item = (name: string) => page.getByRole("menuitem", { name, exact: true });
+  for (const name of ["أضف إلى المفضّلة", "عن القصيدة"])
+    await expect(page.getByRole("button", { name, exact: true }).filter({ visible: true })).toHaveCount(0);
+  await expect(more).toHaveAttribute("aria-expanded", "false");
+
+  await more.click();
+  await expect(more).toHaveAttribute("aria-expanded", "true");
+  await expect(item("أضف إلى قائمة")).toBeVisible();
+  await expect(item("عن القصيدة")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(item("عن القصيدة")).toHaveCount(0);
+
+  // The favourite is in the menu only, and its choice says whether the poem is one.
+  await more.click();
+  await item("أضف إلى المفضّلة").click();
+  await expect(item("عن القصيدة")).toHaveCount(0);
+  await more.click();
+  await item("أزل من المفضّلة").click();
+  await more.click();
+  await expect(item("أضف إلى المفضّلة")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(item("عن القصيدة")).toHaveCount(0);
+
+  // The playlists open in the menu's place, and the first choice leads back.
+  await more.click();
+  await item("أضف إلى قائمة").click();
+  await expect(item("قائمة جديدة")).toBeVisible();
+  await expect(item("عن القصيدة")).toHaveCount(0);
+  await item("رجوع").click();
+  await expect(item("عن القصيدة")).toBeVisible();
+
+  // A tap beside the menu puts it away.
+  const size = page.viewportSize()!;
+  await page.getByLabel("إغلاق", { exact: true }).click({ position: { x: 8, y: size.height - 8 } });
+  await expect(item("عن القصيدة")).toHaveCount(0);
+  await expect(more).toHaveAttribute("aria-expanded", "false");
 });

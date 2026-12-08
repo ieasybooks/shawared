@@ -98,6 +98,32 @@ const poem = (lang: string, audio = KEY): PoemBundle => ({
   sources: [],
 });
 
+const catalog = (langs: string[]) => ({
+  schema: 1,
+  poems: [
+    {
+      id: "p",
+      title: "Poem",
+      poet: "poet",
+      meter: "tawil",
+      abyat: 1,
+      abyat_in_full: 1,
+      added: "2026-01-01",
+      opening: { n: 1, sadr: "أ", ajuz: "ب" },
+      langs,
+      hash: "h",
+    },
+  ],
+  poets: {},
+  reciters: {},
+});
+/** The catalog lists the poem in `langs`; its bundles come from `bundle`. */
+const serve = (bundle: (url: string) => Response, langs = ["ar", "en"]) =>
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async (url: string) => (url.endsWith("/catalog.json") ? new Response(JSON.stringify(catalog(langs))) : bundle(url))),
+  );
+
 beforeEach(() => {
   vi.resetModules();
   fs.files.clear();
@@ -108,12 +134,7 @@ beforeEach(() => {
   fs.failAudio = false;
   fs.failContentWrite = false;
   vi.stubGlobal("__DEV__", false);
-  vi.stubGlobal(
-    "fetch",
-    vi.fn(
-      async (url: string) => new Response(JSON.stringify(poem(url.endsWith("/en.json") ? "en" : "ar")), { headers: { etag: "bundle-v2" } }),
-    ),
-  );
+  serve((url) => new Response(JSON.stringify(poem(url.endsWith("/en.json") ? "en" : "ar")), { headers: { etag: "bundle-v2" } }));
 });
 afterEach(() => vi.unstubAllGlobals());
 
@@ -121,7 +142,7 @@ describe("offline download completion", () => {
   it("publishes complete audio and both retained texts before removing its previous recording", async () => {
     const { download, localAudio } = await import("./downloads");
     const { readCached } = await import("./diskCache");
-    expect(await download("p", KEY, ["ar", "en"])).toBe(true);
+    expect(await download("p", KEY)).toBe(true);
     expect(localAudio(KEY)).toBe(local(KEY));
     expect(localAudio(OLD)).toBeNull();
     expect(fs.files.has(local(`${KEY}.part`))).toBe(false);
@@ -131,13 +152,32 @@ describe("offline download completion", () => {
     }
   });
 
-  it("does not mark audio downloaded when a required text failed to load", async () => {
+  it("keeps the text only in the languages the catalog has the poem in", async () => {
+    serve((url) => new Response(JSON.stringify(poem(url.endsWith("/en.json") ? "en" : "ar"))), ["ar"]);
+    const { download } = await import("./downloads");
+    const { readCached } = await import("./diskCache");
+    expect(await download("p", KEY)).toBe(true);
+    expect(await readCached(bundlePath("p", "ar"))).not.toBeNull();
+    expect(await readCached(bundlePath("p", "en"))).toBeNull();
+  });
+
+  it("downloads nothing for a poem the catalog doesn't have", async () => {
     vi.stubGlobal(
       "fetch",
-      vi.fn(async () => new Response("offline", { status: 503 })),
+      vi.fn(
+        async (url: string) => new Response(JSON.stringify(url.endsWith("/catalog.json") ? { ...catalog([]), poems: [] } : poem("ar"))),
+      ),
     );
     const { download, localAudio } = await import("./downloads");
-    expect(await download("p", KEY, ["ar"])).toBe(false);
+    expect(await download("p", KEY)).toBe(false);
+    expect(localAudio(KEY)).toBeNull();
+    expect(localAudio(OLD)).toBe(local(OLD));
+  });
+
+  it("does not mark audio downloaded when a required text failed to load", async () => {
+    serve(() => new Response("offline", { status: 503 }));
+    const { download, localAudio } = await import("./downloads");
+    expect(await download("p", KEY)).toBe(false);
     expect(localAudio(KEY)).toBeNull();
     expect(localAudio(OLD)).toBe(local(OLD));
     expect(fs.files.has(local(`${KEY}.part`))).toBe(false);
@@ -147,7 +187,7 @@ describe("offline download completion", () => {
     fs.failContentWrite = true;
     const { download, localAudio } = await import("./downloads");
     const { loadPoem } = await import("./content");
-    expect(await download("p", KEY, ["ar"])).toBe(false);
+    expect(await download("p", KEY)).toBe(false);
     expect((await loadPoem("p", "ar"))?.poem.id).toBe("p");
     expect(localAudio(KEY)).toBeNull();
     expect(localAudio(OLD)).toBe(local(OLD));
@@ -156,19 +196,16 @@ describe("offline download completion", () => {
   it("keeps the previous recording if replacement audio fails without using it for the new key", async () => {
     fs.failAudio = true;
     const { download, localAudio } = await import("./downloads");
-    expect(await download("p", KEY, ["ar"])).toBe(false);
+    expect(await download("p", KEY)).toBe(false);
     expect(localAudio(OLD)).toBe(local(OLD));
     expect(localAudio(KEY)).toBeNull();
     expect(fs.files.has(local(`${KEY}.part`))).toBe(false);
   });
 
   it("requires the retained timing bundle to name the downloaded recording's exact key", async () => {
-    vi.stubGlobal(
-      "fetch",
-      vi.fn(async () => new Response(JSON.stringify(poem("ar", OLD)))),
-    );
+    serve(() => new Response(JSON.stringify(poem("ar", OLD))));
     const { download, localAudio } = await import("./downloads");
-    expect(await download("p", KEY, ["ar"])).toBe(false);
+    expect(await download("p", KEY)).toBe(false);
     expect(localAudio(KEY)).toBeNull();
     expect(localAudio(OLD)).toBe(local(OLD));
   });
